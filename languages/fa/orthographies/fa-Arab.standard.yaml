@@ -1,0 +1,44 @@
+id: fa-Arab/standard
+lang: fa-Arab
+case: none
+exemplars: cldr:fa                     # main/auxiliary/punctuation/numbers exemplars drive lints (§7.5)
+writing:                               # how the gate builder writes a spec's marks (Persian punctuation)
+  punctuation:
+    - { marks: "?", write: "\u061F" }
+    - { marks: ",", write: "\u060C" }
+    - { marks: ";", write: "\u061B" }
+# REVIEW: what the spelling writes of the sound, and what it loses (ADR 0148; profiles/README.md, "The sound
+# statement"). Letters Iranian Persian writes for one sound, from the Arabic loanwords (ADR 0142's sets, reviewed by
+# Ben, 2026-11-17), as fixed correspondences: the norm spells each word with one of them, so which is a word's own to
+# learn. A word spelled with the right sound and the wrong letter (سد for صد, ذهن for زهن) is never a typo: wrong,
+# with a note, or WRONG_WORD where it spells another word of the course; spelling-choice cards trade them. Dari tells
+# ق from غ (its ع and ء sound alike, as here): a Dari profile would leave out the last. The vowel marks are left
+# aside: a word unmarked says what it says marked, and the unmarked spelling is the usual one. The `says` values are
+# only compared with one another (ʔ the glottal stop, ɢ the one sound of ق and غ).
+# Not stated yet: the silent و of خواهر and خواب (خو before ا), which writing loses too; stating it would make
+# خاهر a spelling of خواهر's sound, for a reviewer to decide.
+sound: { from: spelling, ignores: "[\u064B-\u0652\u0670]" }
+correspondences:
+  - { says: s, written: [س, ص, ث], kind: fixed, note: sound-alike }
+  - { says: z, written: [ز, ذ, ض, ظ], kind: fixed, note: sound-alike }
+  - { says: t, written: [ت, ط], kind: fixed, note: sound-alike }
+  - { says: h, written: [ه, ح], kind: fixed, note: sound-alike }
+  - { says: ʔ, written: [ء, ع], kind: fixed, note: sound-alike }
+  - { says: ɢ, written: [ق, غ], kind: fixed, note: sound-alike }
+# How the course's Persian spells a lexical form (lexicons/fa/language.yaml, `notation`; docs/rules/fa.md): the
+# letters with neither the vowel marks (the sound statement leaves them aside) nor the sign of a silent letter;
+# the ezafe's hamza on a final ه (خانهٔ) is kept, as the course writes it. Checked against each lexeme's first
+# spelling and every token by the compiler (`form.projection`, `form.unaccounted`, `nabu forms`). REVIEW.
+spell:
+  from: lexical
+  rules:
+    - {find: "[\u064b-\u0652\u0670\u06df\u0640\u0301]", to: ""}
+# Its other layers over the same text: a marked text, or a reading in a scheme (schemes/).
+layers:
+  - id: vocalized
+    kind: vocalization
+    spell: { from: lexical, rules: [{find: "[\u0652\u06df\u0640\u0301]", to: ""}] }
+  - id: transcription
+    kind: reading
+    scheme: persian-transcription
+    lang: fa-Latn

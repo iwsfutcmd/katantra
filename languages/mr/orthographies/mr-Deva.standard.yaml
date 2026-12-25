@@ -1,0 +1,46 @@
+id: mr-Deva/standard
+lang: mr-Deva
+case: none
+exemplars: cldr:mr
+# REVIEW (ADR 0148): what the spelling writes of the sound. Vowel length is not contrastive in Marathi (the owner,
+# 2026-12-13): ि and ी, ु and ू say one vowel each, and the standard's rules fix which a word takes (कवी, पाणी,
+# गुरू). So a word typed with the other one has the right sound and the wrong letter: an orthographic miss, and the
+# word's spelling a leftover to learn. The vowel signs are units of their own (`splits`), so one statement names a
+# sign on whatever consonant carries it; a vowel letter (इ ई, उ ऊ) stands where a vowel begins a syllable, and is
+# stated apart (says #i), so a letter is never offered for a sign. Left out, for a reviewer: श and ष (one sound for
+# most speakers, but the owner is not sure: a retroflex ष in careful speech); the inherent a a word does not say
+# (मुलगा); च ज, which say ts dz before a back vowel and tsh dzh before a front one.
+# Names are written either way (अमित, अमीत): the standard's rules fix a common word's vowel, never a name's, so in a
+# proper noun each length is right and none is a leftover (`freeIn`; reported to the owner, 2026-12-19).
+sound: { from: spelling, splits: "[\u093E-\u094C]" }
+correspondences:
+  - { says: i, written: ["\u093F", "\u0940"], kind: fixed, freeIn: { pos: [PROPN] }, note: sound-alike }
+  - { says: u, written: ["\u0941", "\u0942"], kind: fixed, freeIn: { pos: [PROPN] }, note: sound-alike }
+  - { says: "#i", written: ["\u0907", "\u0908"], kind: fixed, freeIn: { pos: [PROPN] }, note: sound-alike }
+  - { says: "#u", written: ["\u0909", "\u090A"], kind: fixed, freeIn: { pos: [PROPN] }, note: sound-alike }
+# How the course writes a lexical form (lexicons/mr/language.yaml, `notation`; docs/rules/mr.md): its Latin letters as
+# Devanagari. A vowel at a word's start or after another vowel is its letter (आई, पाऊस); a consonant its letter, a
+# vowel after it its sign (मु, गा), an a after it nothing (its inherent a), _ a virama (त्र). A consonant before another
+# with nothing between keeps its inherent a, which the word does not say (मुलगा). REVIEW.
+spell:
+  from: lexical
+  rules:
+    # ai and au after a consonant are its sign at once (मैत्रीण), so the next rule never reads their i or u as a vowel after a.
+    - { find: "(ai|au)", after: "[kgṅcjñṭḍṇtdnpbmyrlvśṣshḷṟ]", map: { ai: "\u0948", au: "\u094C" } }
+    - { find: "(ai|au|[aāiīuūeoṛêô])", at: start, map: { a: "अ", "ā": "आ", i: "इ", "ī": "ई", u: "उ", "ū": "ऊ", e: "ए", ai: "ऐ", o: "ओ", au: "औ", "ṛ": "ऋ", "ê": "ॲ", "ô": "ऑ" } }
+    - { find: "(ai|au|[aāiīuūeoṛêô])", after: "[aāiīuūeoṛêôअ-औॲ]", map: { a: "अ", "ā": "आ", i: "इ", "ī": "ई", u: "उ", "ū": "ऊ", e: "ए", ai: "ऐ", o: "ओ", au: "औ", "ṛ": "ऋ", "ê": "ॲ", "ô": "ऑ" } }
+    - find: "(kh|gh|ch|jh|ṭh|ḍh|th|dh|ph|bh|[kgṅcjñṭḍṇtdnpbmyrlvśṣshḷṟ])"
+      map: { kh: "ख", gh: "घ", ch: "छ", jh: "झ", "ṭh": "ठ", "ḍh": "ढ", th: "थ", dh: "ध", ph: "फ", bh: "भ",
+             k: "क", g: "ग", "ṅ": "ङ", c: "च", j: "ज", "ñ": "ञ", "ṭ": "ट", "ḍ": "ड", "ṇ": "ण", t: "त", d: "द", n: "न",
+             p: "प", b: "ब", m: "म", y: "य", r: "र", l: "ल", v: "व", "ś": "श", "ṣ": "ष", s: "स", h: "ह", "ḷ": "ळ", "ṟ": "ऱ" }
+    - { find: "_", to: "्" }
+    - { find: "(ai|au|[āiīuūeoṛêô])", after: "[क-ह]", map: { "ā": "ा", i: "ि", "ī": "ी", u: "ु", "ū": "ू", e: "े", ai: "ै", o: "ो", au: "ौ", "ṛ": "ृ", "ê": "ॅ", "ô": "ॉ" } }
+    - { find: "a", after: "[क-ह]", to: "" }
+    - { find: "ṁ", to: "ं" }
+    - { find: "ḥ", to: "ः" }
+# Its other layers over the same text: a marked text, or a reading in a scheme (schemes/).
+layers:
+  - id: transcription
+    kind: reading
+    scheme: marathi-transcription
+    lang: mr-Latn

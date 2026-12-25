@@ -1,0 +1,33 @@
+# Words the built tables leave out (spec/tables.md). The rules of a grammar say what may merge with what; where they
+# still let something through that no word of the language is, the words are named here until the rules say it. Each
+# entry is a debt of the grammar named: when its rules are mended the entry leaves nothing out, and the build says so.
+#
+# An entry leaves out a word of `pos` that has every value of `features` (* is any), every lexeme of `all` and one or
+# more of `any`. One with `pos` alone leaves the whole part of speech to the engine.
+apc:
+  - pos: VERB
+    features: { Aspect: Part, Mood: Imp }
+    why: A participle takes no imperative person (*مكتوبي as a command).
+  - pos: VERB
+    lexemes: [fi.can]
+    features: { Aspect: Part }
+    why: The pseudo-verb fi has no participle.
+arb:
+  - pos: VERB
+    features: { VerbForm: Fin }
+    any: [masc, fem, sing, dual, mpl-sound, fpl-sound, al, indef, cons, nom, acc, gen]
+    why: A finite verb takes no participle's gender, number, article or case ending (*يالكتبن).
+  - pos: VERB
+    features: { Mood: Imp, Voice: Pass }
+    why: Arabic has no passive imperative.
+chg:
+  - pos: VERB
+    why: Each verb makes about 600 words, each with a dozen free spellings of its endings. The engine makes the ones asked for.
+jv:
+  - pos: NOUN
+    features: { Definite: Def, 'Person[psor]': '*' }
+    why: A possessor stands in the place of -é (omahku, never *omahéku). REVIEW.
+  - pos: VERB
+    all: [dwi]
+    any: [dak, kok, di, dipun, pass.kr, ka, in, ke, irr, imp, imp.pass]
+    why: Reduplication copies the stem and not a prefixed or suffixed word (*daktuka-daktuku). REVIEW.

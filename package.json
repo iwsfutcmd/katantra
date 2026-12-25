@@ -1,0 +1,26 @@
+{
+  "name": "katantra",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Grammars as data: phonology, morphology, syntax and spelling, and one small engine that runs them.",
+  "license": "(MIT OR Apache-2.0) AND CC0-1.0",
+  "type": "module",
+  "engines": { "node": ">=22.18" },
+  "scripts": {
+    "codegen": "node tools/codegen.ts",
+    "check": "node tools/check.ts",
+    "typecheck": "tsc -p tsconfig.json",
+    "vectors": "node tools/vectors.ts",
+    "build": "node tools/build.ts",
+    "test": "npm run typecheck && npm run check && npm run vectors && node --test engine/test/*.test.ts && npm run build && python3 -m unittest discover -s python -p 'test_*.py'"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.5",
+    "ajv": "^8.20.0",
+    "esbuild": "^0.28.2",
+    "json-schema-to-typescript": "^16.0.0",
+    "typescript": "~6.0.3",
+    "unicode-segmenter": "^0.17.3",
+    "yaml": "^2.9.1"
+  }
+}

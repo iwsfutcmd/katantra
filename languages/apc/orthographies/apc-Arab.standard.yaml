@@ -1,0 +1,84 @@
+# Phase 1 profile. Policies marked REVIEW are Claude's proposals awaiting Ben's linguistic sign-off.
+# Lebanese Arabic in Arabic script. There is no standard spelling (gameplan §6.3), so the folds that
+# MSA notes are silent here, and accept sets stay wide. No CLDR locale exists for apc (ADR 0016),
+# hence no `exemplars`. Content is tagged apc-Arab-LB.
+id: apc-Arab/standard
+lang: apc-Arab
+case: none
+writing:                               # how the gate builder writes a spec's marks (Arabic punctuation, as the course writes it)
+  punctuation:
+    - { marks: "?", write: "\u061F" }
+    - { marks: ",", write: "\u060C" }
+    - { marks: ";", write: "\u061B" }
+# What the letters write of the sound (ADR 0148). REVIEW: the sound is read off the spelling, its vowel marks left
+# aside (the unmarked spelling is the usual one, as fa's), and nothing is stated as lost: no correspondence a rule
+# could state holds for every word of an unstandardized variety, so accept sets keep carrying spellings by hand.
+# Considered and left out (REVIEW):
+#  - ث ذ ظ ق: each said two ways by word (ث t or s, ذ d or z, ظ ḍ or ẓ, ق a glottal stop or q in learned words), so
+#    no rule says them; and ء/ق/أ for the glottal stop likewise.
+#  - -o written ـه (as Kline writes it) or ـو: a word-final ه also writes -a (ta marbuta folded to it), h (الله) and
+#    a silent letter, and the damma before ـه that marks -o is a vowel mark the sound leaves aside: no context
+#    states it safely. The accept sets carry ـو (بيتو beside بيته).
+#  - ة/ه, ى/ي, the hamza seats, ڤ/ف and پ/ب: matching policies already (`equivalences`), never restated here.
+#  - The article's l before a sun letter (الشاي ish-shay): written and not said, but written in every spelling.
+sound: { from: spelling, ignores: "[ً-ْٰ]" }
+correspondences: []
+# How the course's Arabic spells a lexical form (docs/lexical-forms/apc.md, the projections' table; docs/rules-design.md,
+# section 3): the letters, no marks (a shadda is the writer's choice), a loan's گ پ ڤ as ك ب ف. Checked against each
+# lexeme's first spelling by the compiler (`form.projection`, `nabu forms`). REVIEW.
+spell:
+  from: lexical
+  rules:
+    # REVIEW: a hamza with no vowel after a fatha sits on alef (the owner, 2026-12-20, #345: مأخود, مأكول), the
+    # standard seat, as the course writes أ elsewhere; read off the vowels beside it, never a list of words.
+    - {find: "ء", after: "\u064E", before: "\u0652", to: "أ"}
+    - {find: "[\u064B-\u0652\u065C\u065D\u06DF]", to: ""}
+    - {find: "[گپڤ]", map: {"گ": "ك", "پ": "ب", "ڤ": "ف"}}
+    - {find: " ", after: "^و", to: ""}  # the conjunction w is written onto the word after it (أهلا وسهلا)
+# Its other layers over the same text: a marked text, or a reading in a scheme (schemes/).
+layers:
+  - id: vocalized
+    kind: vocalization
+    spell:
+      from: lexical
+      sets:
+        T: "[ءأ-ئبث-غف-ويپڤگ]"   # a consonant, not ت
+      rules:
+        # REVIEW: a hamza with no vowel after a fatha sits on alef, as in the unmarked spelling (#345: مَأْخود).
+        - {find: "ء", after: "\u064E", before: "\u0652", to: "أ"}
+        # REVIEW: the name of God at a word's end has no marks (والله، الحمدلله: the course); a final short e after a
+        # doubled letter is not written (هُوّ، هِيّ، هِنّ: the course; the voices say it).
+        - {find: "ل\u0652ل\u064Eه\u06DF", at: end, to: "لله"}
+        - {find: "\u0650", after: "\u0651", at: end, to: ""}
+        - {find: "^ا\u064Eل\u0652ل\u064Eه$", to: "الله"}
+        # REVIEW: ج after the article: the course marks it a sun letter (12 tokens: the owner's convention for new
+        # vocalizations; Kline p. 8) and a moon letter (24, older): both, until the owner chooses (re-marking makes clips again).
+        - {find: "ج\u0651", after: "ل\u06DF", to: "ج\u0651", alternatives: [{id: jim-moon, to: "ج"}]}
+        # The helping vowel (docs/lexical-forms/apc.md; the owner, 2026-11-21): a word that ends in two consonants says a
+        # vowel between them, a kasra, or a damma after a short u or o (not before the past's -t). Not in a doubled letter,
+        # not after a glide, not after a consonant with no vowel. Inside a word it is not written yet (the form does not say
+        # where an ending begins).
+        - {find: "\u0652", after: "[\u064F\u065D]{N}", before: "{T}({L}\u06DF)*$", to: "\u064F"}
+        - {find: "\u0652", after: "({V}|[اىيو]){N}", before: "{C}({L}\u06DF)*$", to: "\u0650"}
+        # The vowel of their (-on, a silent ه): on the ه, with a sukun before it (بيتْهُن).
+        - {find: "[\u064F\u065D]ه\u06DF", before: "{C}", to: "\u0652ه\u064F"}
+        # No sukun on the article's lam.
+        - {find: "\u0652", after: "^ا\u06DFل", to: ""}
+        - {find: "آ\u065C", to: "آ"}
+        # The fathatan after its alef seat (شُكْراً).
+        - {find: "\u064Bا", to: "ا\u064B"}
+        # REVIEW (#313): a vowel ending after a final long a is said with it and not marked: the alif keeps no mark
+        # (غَداه, ghada + -o; مَساي, masa + -i), and the fatha before it then goes as before any length alif.
+        - {find: "{V}", after: "[\u064E\u065C]ا", to: ""}
+        # A consonant before its length letter carries no sign: long e and o are not told from long a, i and u.
+        - {find: "[\u064E\u065C]", before: "({L}\u06DF)*ا({L}|$)", to: ""}  # not before the article's silent alef: عَالبيت, هَالجِمْعَة (the course)
+        - {find: "\u064E", before: "({L}\u06DF)*ى", to: ""}
+        - {find: "[\u0650\u065C]", before: "({L}\u06DF)*ي({L}|$)", to: ""}
+        - {find: "[\u064F\u065D]", before: "({L}\u06DF)*و({L}|$)", to: ""}
+        - {find: "ة\u0652", to: "ة"}
+        # U+065C is written as a kasra (U+065D is long o only: its sign goes before its و); a silent letter bare; a loan's
+        # letters as the course writes them.
+        - {find: "\u065C", to: "\u0650"}
+        - {find: "\u06DF", to: ""}
+        - {find: "[گپڤ]", map: {"گ": "ك", "پ": "ب", "ڤ": "ف"}}
+        - {find: " ", after: "^و", to: ""}  # the conjunction w, onto the word after it

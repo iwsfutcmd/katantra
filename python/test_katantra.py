@@ -1,0 +1,110 @@
+"""The built files as a project uses them: vendored, read, and run through QuickJS where it is installed."""
+
+from __future__ import annotations
+
+import importlib.util
+import json
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+DIST = ROOT / "dist"
+sys.path[:0] = [str(ROOT / "python"), str(ROOT / "tools")]
+
+import vendor  # noqa: E402
+from katantra import Engine, EngineError, Tables  # noqa: E402
+
+QUICKJS = importlib.util.find_spec("quickjs") is not None
+
+
+class TablesTest(unittest.TestCase):
+    def test_one_word_in_two_scripts(self) -> None:
+        tables = Tables(DIST / "tables/uz")
+        for text in ("китобим", "kitobim"):
+            words = tables.analyse(text)
+            self.assertEqual({w.lexeme for w in words}, {"kitob"})
+            self.assertTrue(any(w.features.get("Person[psor]") == "1" and w.features.get("Case") == "Nom" for w in words))
+        self.assertEqual(tables.analyse("китобим", "uz-Latn/standard"), [])
+
+    def test_decomposed_text_is_the_same_text(self) -> None:
+        import unicodedata
+
+        tables = Tables(DIST / "tables/es")
+        self.assertTrue(tables.analyse("habló"))
+        self.assertEqual(tables.analyse(unicodedata.normalize("NFD", "habló")), tables.analyse("habló"))
+
+    def test_javanese_aksara(self) -> None:
+        tables = Tables(DIST / "tables/jv")
+        (word,) = [w for w in tables.forms("omah", {"Person[psor]": "1"})]
+        self.assertEqual(word.spelled("jv-Latn/pujl"), "omahku")
+        self.assertIn(word, tables.analyse(word.spelled("jv-Java/simplified") or ""))
+
+    def test_no_impossible_arabic(self) -> None:
+        for word in Tables(DIST / "tables/arb").words:
+            if word.features.get("VerbForm") == "Fin":
+                self.assertNotIn("Case", word.features, word.form)
+                self.assertNotIn("Definite", word.features, word.form)
+
+
+class VendorTest(unittest.TestCase):
+    def test_add_check_update(self) -> None:
+        with tempfile.TemporaryDirectory() as folder:
+            to = Path(folder) / "vendor/katantra"
+            vendor.main(["add", "--from", str(DIST), "--to", str(to), "--languages", "jv", "--parts", "tables", "python"])
+            self.assertEqual(vendor.main(["check", str(to)]), 0)
+            self.assertFalse((to / "tables/uz").exists())
+            self.assertTrue((to / "LICENSE-DATA").is_file())
+            edited = to / "tables/jv/forms.tsv"
+            edited.write_text("mine", encoding="utf-8")
+            self.assertEqual(vendor.main(["check", str(to)]), 1)
+            with self.assertRaises(SystemExit):
+                vendor.main(["update", str(to), "--from", str(DIST)])
+            self.assertEqual(edited.read_text(encoding="utf-8"), "mine")
+
+    def test_an_unknown_language_is_refused(self) -> None:
+        with tempfile.TemporaryDirectory() as folder, self.assertRaises(SystemExit):
+            vendor.main(["add", "--from", str(DIST), "--to", folder, "--languages", "xx"])
+
+
+@unittest.skipUnless(QUICKJS, "quickjs-ng is not installed")
+class EngineTest(unittest.TestCase):
+    def setUp(self) -> None:
+        self.engine = Engine(DIST / "engine/katantra.iife.js")
+
+    def test_a_word_of_ones_own(self) -> None:
+        self.engine.open(DIST / "grammar/uz.json", [{"id": "lexeme:daraxt", "pos": "NOUN", "gloss": {"en": "tree"}, "form": "daraxt"}])
+        spelled = {self.engine.spell("uz-Cyrl/standard", w["realisation"]["form"]) for w in self.engine.words("uz", "daraxt")}
+        self.assertIn("дарахтимиздан", spelled)
+        with self.assertRaises(EngineError):
+            self.engine.ask("spell", orthography="uz-Cyrl/none", form="x")
+
+    def test_vectors(self) -> None:
+        """A share of the vectors, through the built engine: the runtime has no Intl and no modules."""
+        for grammar in sorted((DIST / "grammar").glob("*.json")):
+            self.engine.open(grammar)
+
+        def cut(actual: object, expected: object) -> object:
+            if isinstance(expected, dict) and isinstance(actual, dict):
+                return {k: cut(actual.get(k), v) for k, v in expected.items()}
+            if isinstance(expected, list) and isinstance(actual, list) and len(actual) == len(expected):
+                return [cut(a, e) for a, e in zip(actual, expected, strict=True)]
+            return actual
+
+        ran = 0
+        for path in sorted((ROOT / "vectors").glob("*.json")):
+            for v in json.loads(path.read_text(encoding="utf-8"))["vectors"][::4]:
+                with self.subTest(v["id"]):
+                    if "error" in v:
+                        with self.assertRaises(EngineError) as failed:
+                            self.engine.ask(v["op"], **v["args"])
+                        self.assertIn(v["error"], str(failed.exception))
+                    else:
+                        self.assertEqual(cut(self.engine.ask(v["op"], **v["args"]), v["expected"]), v["expected"])
+                ran += 1
+        self.assertGreater(ran, 1000)
+
+
+if __name__ == "__main__":
+    unittest.main()

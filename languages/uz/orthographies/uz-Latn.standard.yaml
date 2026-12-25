@@ -1,0 +1,15 @@
+id: uz-Latn/standard
+lang: uz-Latn
+case: { locale: uz }
+exemplars: cldr:uz                     # check how CLDR spells oʻ/gʻ in the exemplars and follow it
+letters: [a, b, d, e, f, g, "g\u02BB", h, i, j, k, l, m, n, ng, o, "o\u02BB", p, q, r, s, sh, t, u, v, x, y, z, ch, "\u02BC"]
+# REVIEW (ADR 0148): the 1995 Latin alphabet writes what standard (Tashkent) Uzbek says, one letter or digraph a
+# sound: nothing is stated as lost, so a wrong letter in a word is another sound (phonemic). x and h, o\u02BB and o, g\u02BB and
+# g, q and k are other sounds in the standard and stay apart. The apostrophes (o\u02BB, g\u02BB, the tutuq belgisi) are a matching
+# policy above, not a correspondence. Considered and not stated: ng (one letter) beside n + g across a morpheme's edge,
+# which the spelling does not tell apart; it is no second spelling of a sound, so nothing a statement could trade.
+sound: { from: spelling }
+correspondences: []
+# How a lexical form is written (docs/rules-design.md, section 3; docs/rules/uz.md): uz's notation is this
+# orthography's letters (lexicons/uz/language.yaml), so a form is written as it is, its boundaries dropped.
+spell: { from: lexical, rules: [] }

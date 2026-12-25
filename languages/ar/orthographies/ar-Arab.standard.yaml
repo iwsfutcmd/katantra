@@ -1,0 +1,20 @@
+# Phase 1 profile. Policies marked REVIEW are Claude's proposals awaiting Ben's linguistic sign-off.
+# Modern Standard Arabic (gameplan §6.3: folds hamza seats, alef maqsura/yeh and ta marbuta/ha, each with a note).
+id: ar-Arab/standard
+lang: ar-Arab
+case: none
+exemplars: cldr:ar
+# What the letters write of the sound (ADR 0148). REVIEW: no course uses this profile yet. Modern Standard Arabic's
+# consonant letters each say one sound, so the sound is read off the spelling, its vowel marks left aside (texts
+# leave them out), and nothing is stated as lost. Considered and left out (REVIEW):
+#  - ة/ه, ى/ي, the hamza seats: matching policies with their notes (`equivalences`), never restated here.
+#  - Long ā as ا, ى or a dagger alif (هذا hādhā; the dagger alif is a mark the sound leaves aside); tanwin's alif
+#    (كتابًا); the article's l before a sun letter; the silent alif of -ū (كتبوا): each is the one spelling the
+#    norm writes, with no other a learner could be taken to choose.
+#  - Regional readings of ق, ج, ث, ذ, ظ: the profile is the standard, and the standard says each one way.
+sound: { from: spelling, ignores: "[ً-ْٰ]" }
+correspondences: []
+# Its other layers over the same text: a marked text, or a reading in a scheme (schemes/).
+layers:
+  - id: vocalized
+    kind: vocalization

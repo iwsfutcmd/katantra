@@ -1,0 +1,94 @@
+# Policies marked REVIEW are Claude's proposals awaiting Ben's linguistic sign-off.
+# Biblical Hebrew in Hebrew script with the Tiberian pointing (ADR 0082). Content is written pointed,
+# as the Masoretic text is (vowels, dagesh, shin and sin dots, maqaf, sof pasuq), without the
+# cantillation accents or meteg. "Vowel marks" off shows the consonantal text alone, as a scroll has it.
+# Learners type unpointed Hebrew; any points they do type are ignored, like Arabic harakat.
+id: hbo-Hebr/tiberian
+lang: hbo-Hebr
+case: none
+exemplars: cldr:he
+# REVIEW: what CLDR 49's (Modern) Hebrew exemplars lack for the Masoretic text: sof pasuq, the verse end.
+exemplarsExtra: ["\u05c3"]
+# How the gate builder writes a spec's marks and joins (REVIEW): every sentence ends with sof pasuq, as the course's do,
+# and the closed words the course binds to the next word by maqaf (אֶת־, אֶל־, עַל־, כָּל־, מִן־) are joined so.
+writing:
+  punctuation:
+    - { marks: ".?!", write: "\u05C3" }
+  joins:
+    - { before: "^(\u05D0\u05B6\u05EA|\u05D0\u05B6\u05DC|\u05E2\u05B7\u05DC|\u05DB\u05B8\u05BC\u05DC|\u05DE\u05B4\u05DF)$", after: ".", insert: "\u05BE", bound: true }
+    # מַה־ (JM § 37c; REVIEW), with the doubling below: מַה־זֹּאת, מַה־תַּעֲשֶׂה, מַה־הוּא.
+    - { before: "^\u05DE\u05B7\u05D4$", after: ".", insert: "\u05BE", bound: true }
+  # Only what the words themselves settle: after מַה the next letter is doubled (JM § 18i, 37c), a yod with shewa aside
+  # (מַה־יְדַבֵּר: § 18m): in the Codex 212 of the 224 that can be. Whether a begadkefat is a spirant after any other word
+  # ending in a vowel depends on the accents, which the course does not write (6,796 without dagesh, 10,301 with), so
+  # nothing is stated of it, nor of וָ. REVIEW
+  beside:
+    - { take: dagesh-conjunctive, matches: "^(?!\u05D9\u05B0)", previous: { matches: "^\u05DE\u05B7\u05D4$" } }
+# The five final forms are the ordinary letters in another shape (the owner, 2026-12-22, #242): what a letter says is
+# learned once for both (ך and כ as k). Where each is written is `spell`'s, below.
+shapes: {ך: כ, ם: מ, ן: נ, ף: פ, ץ: צ}
+# REVIEW (ADR 0148): a word's sound is the Tiberian reading its token pins (SBL transliteration), and the tiberian
+# scheme's relation says how the consonantal text writes it (profiles/schemes/tiberian.yaml: each consonant its
+# letter, full and defective spellings free, the points passed over). So a typed spelling that relates to the
+# expected word's reading is the same sound (an accepted variant where it differs only by a mater); one that does not
+# (ס for ש read ś, ת for ט, כ for ק, א for ע: other sounds in the Tiberian reading, whatever later traditions merge) is
+# another sound. A word with no pinned reading is not asked.
+sound: { from: reading, scheme: tiberian }
+# REVIEW: the profile's own losses are the points, which are its marks policy (`match.marks`, ignored in answers) and
+# its vocalize and vocalize-build cards, not correspondences. No stress: the reading carries it (its acute), and no
+# written mark does that a rule places otherwise.
+correspondences: []
+# REVIEW (docs/rules/hbo.md): how the orthography writes a lexical form (lexicons/hbo/language.yaml, `notation`), read by
+# @nabu/core `spell` in the compiler only (never shipped): its letters, the points left out, as grading keys a typed
+# answer; the pointed text is its vocalized layer's (below).
+spell:
+  from: lexical
+  rules:
+    # The stress marks (the notation's `stress`) are never written.
+    - {find: "[\u05AB \u05A4]", to: ""}
+    # A long vowel written with or without its vowel letter, free, and the 2ms -tā as -tâ (as the vocalized layer, below).
+    - {find: "ו\u05B9", after: "[א-ת][\u05BC\u05C1\u05C2]*", to: "ו\u05B9", alternatives: [{id: defective, to: "\u05B9"}]}
+    - {find: "\u05B9", after: "[א-הז-ת][\u05BC\u05C1\u05C2]*", to: "\u05B9", alternatives: [{id: plene, to: "ו\u05B9"}]}
+    - {find: "ו\u05BC", after: "[א-ת][\u05BC\u05C1\u05C2]*", to: "ו\u05BC", alternatives: [{id: defective, to: "\u05BB"}]}
+    - {find: "\u05BB", after: "[א-ת][\u05BC\u05C1\u05C2]*", to: "\u05BB", alternatives: [{id: plene, to: "ו\u05BC"}]}
+    - {find: "\u05B4י", before: "[א-ת]|$", to: "\u05B4י", alternatives: [{id: defective, to: "\u05B4"}]}
+    - {find: "\u05B4", after: "[א-ת][\u05BC\u05C1\u05C2]*", before: "[א-טך-ת]", to: "\u05B4", alternatives: [{id: plene, to: "\u05B4י"}]}
+    - {find: "ת\u05BC\u05B8", before: "$", to: "ת\u05BC\u05B8", alternatives: [{id: plene-ta, to: "ת\u05BC\u05B8ה"}]}
+    - {find: "[\u05B0-\u05BC\u05C1\u05C2\u0640]", to: ""}
+    # A final letter where a letter follows (a suffix joined), a medial one at a word's end.
+    - {find: "[ךםןףץ]", before: "[\u05B0-\u05C2]*[א-ת]", map: {ך: כ, ם: מ, ן: נ, ף: פ, ץ: צ}}
+    - {find: "[כמנפצ]", after: "[א-ת][\u05B0-\u05C2]*", before: "[\u05B0-\u05C2]*$", map: {כ: ך, מ: ם, נ: ן, פ: ף, צ: ץ}}
+# Its other layers over the same text: a marked text, or a reading in a scheme (schemes/).
+layers:
+  - id: vocalized
+    kind: vocalization
+    spell:
+      from: lexical
+      sets: {NB: "[זטילמנסצקש]", GF: "[חע]", CL: "[ב-ת]"}
+      rules:
+        # The stress marks (the notation's `stress`) are never written.
+        - {find: "[\u05AB \u05A4]", to: ""}
+        # A final letter where a letter follows (a suffix joined), a medial one at a word's end.
+        - {find: "[ךםןףץ]", before: "[\u05B0-\u05C2]*[א-ת]", map: {ך: כ, ם: מ, ן: נ, ף: פ, ץ: צ}}
+        - {find: "[כמנפצ]", after: "[א-ת][\u05B0-\u05C2]*", before: "[\u05B0-\u05C2]*$", map: {כ: ך, מ: ם, נ: ן, פ: ף, צ: ץ}}
+        # The carrier is never written.
+        - {find: "\u0640", to: ""}
+        # A long vowel written with or without its vowel letter, free (JM § 7; the tiberian scheme's full and defective
+        # spellings): holem with or without vav, shureq or qibbuts, hiriq with or without yod; and the 2ms -tā as -tâ (JM § 42f).
+        - {find: "ו\u05B9", after: "[א-ת][\u05BC\u05C1\u05C2]*", to: "ו\u05B9", alternatives: [{id: defective, to: "\u05B9"}]}
+        - {find: "\u05B9", after: "[א-הז-ת][\u05BC\u05C1\u05C2]*", to: "\u05B9", alternatives: [{id: plene, to: "ו\u05B9"}]}
+        - {find: "ו\u05BC", after: "[א-ת][\u05BC\u05C1\u05C2]*", to: "ו\u05BC", alternatives: [{id: defective, to: "\u05BB"}]}
+        - {find: "\u05BB", after: "[א-ת][\u05BC\u05C1\u05C2]*", to: "\u05BB", alternatives: [{id: plene, to: "ו\u05BC"}]}
+        - {find: "\u05B4י", before: "[א-ת]|$", to: "\u05B4י", alternatives: [{id: defective, to: "\u05B4"}]}
+        - {find: "\u05B4", after: "[א-ת][\u05BC\u05C1\u05C2]*", before: "[א-טך-ת]", to: "\u05B4", alternatives: [{id: plene, to: "\u05B4י"}]}
+        - {find: "ת\u05BC\u05B8", before: "$", to: "ת\u05BC\u05B8", alternatives: [{id: plene-ta, to: "ת\u05BC\u05B8ה"}]}
+        # A final kaf with no vowel takes the shewa (חֹשֶׁךְ); so does the last letter of a final cluster (אַתְּ, שָׁמַרְתְּ).
+        - {find: "ך", before: "\u05BC?$", to: "ך\u05B0"}
+        - {find: "{CL}", after: "\u05B0", before: "\u05BC?$", to: "{CL}\u05B0"}
+        # The furtive patah: a final ח or ע after a long vowel (רוּחַ, שֹׁמֵעַ, הוֹשִׁיעַ).
+        - {find: "{GF}", after: "[\u05B4\u05B5\u05B9\u05BB]|ו\u05BC|[\u05B4\u05B5]י", before: "$", to: "{GF}\u05B7"}
+        # A word's first begadkefat: its dagesh lene, or none after a word ending in a vowel.
+        - {find: "{BGD}", at: start, before: "[\u05B0-\u05BB]|ו", to: "{BGD}\u05BC", alternatives: [{id: spirant, to: "{BGD}", beside: true}]}
+        - {find: "{NB}", at: start, before: "[\u05B0-\u05BB\u05C1\u05C2]|ו", to: "{NB}", alternatives: [{id: dagesh-conjunctive, to: "{NB}\u05BC", beside: true}]}
+        - {find: "ו\u05B0", at: start, to: "ו\u05B0", alternatives: [{id: waw-before-stress, to: "ו\u05B8"}]}
+        - {find: "ו\u05BC", at: start, before: "[א-ת]", to: "ו\u05BC", alternatives: [{id: waw-before-stress, to: "ו\u05B8"}]}

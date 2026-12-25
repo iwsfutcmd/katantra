@@ -1,0 +1,15 @@
+id: mr-Latn/transcription
+lang: mr-Latn
+case: { locale: mr }
+exemplars: cldr:en
+exemplarsExtra: ["ā", "ī", "ū", "ṛ", "ṅ", "ñ", "ṭ", "ḍ", "ṇ", "ś", "ṣ", "ḷ", "ṁ", "ḥ", "ê", "ô"]
+# The transcription writes the sound: nothing is lost.
+sound: { from: spelling }
+correspondences: []
+spell:
+  from: lexical
+  rules:
+    - { find: "j_ñ", to: "dny" }
+    - { find: "ṛ", to: "ru" }
+    - { find: "ṟ", to: "r" }
+    - { find: "_", to: "" }

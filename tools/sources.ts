@@ -1,0 +1,59 @@
+/** Reads the sources: the schemas, each language's grammar, the reading schemes. Built files are made from what this gives. */
+import { existsSync, readdirSync, readFileSync } from "node:fs";
+import { join, resolve } from "node:path";
+import { parse } from "yaml";
+import type { GrammarFile } from "../engine/src/grammar.ts";
+import type { GlossLabels, LanguageDeclaration, Lexicon, Orthography, ReadingScheme } from "../engine/src/generated/schema.ts";
+
+export const ROOT = resolve(import.meta.dirname, "..");
+export const SCHEMAS = ["common", "gloss-labels", "language", "lexicon", "orthography", "reading-scheme"] as const;
+
+const text = (path: string): string => readFileSync(join(ROOT, path), "utf8");
+const list = (path: string): readonly string[] => (existsSync(join(ROOT, path)) ? readdirSync(join(ROOT, path)).filter((f) => !f.startsWith(".")).sort() : []);
+
+export const version = (): string => (JSON.parse(text("package.json")) as { version: string }).version;
+export const readSchema = (name: string): object => JSON.parse(text(`schemas/${name}.schema.json`)) as object;
+export const languages = (): readonly string[] => list("languages").filter((f) => !f.includes("."));
+export const readVectors = (): readonly { readonly file: string; readonly vectors: readonly Vector[] }[] =>
+  list("vectors").map((file) => ({ file, vectors: (JSON.parse(text(`vectors/${file}`)) as { vectors: Vector[] }).vectors }));
+
+export interface Vector {
+  readonly id: string;
+  readonly op: string;
+  readonly args: Readonly<Record<string, unknown>>;
+  readonly expected?: unknown;
+  readonly error?: string;
+}
+
+/** Every source document with its schema's name, for the checks. */
+export const documents = (): readonly { readonly path: string; readonly schema: string; readonly data: unknown }[] => [
+  { path: "languages/gloss-labels.yaml", schema: "gloss-labels", data: parse(text("languages/gloss-labels.yaml")) },
+  ...list("schemes").map((f) => ({ path: `schemes/${f}`, schema: "reading-scheme", data: parse(text(`schemes/${f}`)) as unknown })),
+  ...languages().flatMap((id) => [
+    ...(["language", "lexicon"] as const).flatMap((schema) => {
+      const path = `languages/${id}/${schema === "lexicon" ? "lexemes" : "language"}.yaml`;
+      return existsSync(join(ROOT, path)) ? [{ path, schema, data: parse(text(path)) as unknown }] : [];
+    }),
+    ...list(`languages/${id}/orthographies`).map((f) => ({ path: `languages/${id}/orthographies/${f}`, schema: "orthography", data: parse(text(`languages/${id}/orthographies/${f}`)) as unknown })),
+  ]),
+];
+
+const at = <T>(docs: ReturnType<typeof documents>, path: string): T | undefined => docs.find((d) => d.path === path)?.data as T | undefined;
+
+/** A language as it ships: one object with everything the engine reads, and only the schemes its orthographies use. */
+export const grammarOf = (id: string, docs: ReturnType<typeof documents> = documents()): GrammarFile => {
+  const language = at<LanguageDeclaration>(docs, `languages/${id}/language.yaml`);
+  const lexicon = at<Lexicon>(docs, `languages/${id}/lexemes.yaml`);
+  const orthographies = docs.filter((d) => d.path.startsWith(`languages/${id}/orthographies/`)).map((d) => d.data as Orthography);
+  const used = new Set(orthographies.flatMap((o) => [...(o.layers ?? []).flatMap((l) => (l.scheme === undefined ? [] : [l.scheme])), ...(o.sound?.from === "reading" ? [o.sound.scheme] : [])]) as string[]);
+  const schemes = docs.filter((d) => d.schema === "reading-scheme").map((d) => d.data as ReadingScheme).filter((s) => used.has(s.id) || s.language === id);
+  return {
+    format: 1,
+    id,
+    ...(language !== undefined && { language }),
+    ...(lexicon !== undefined && { lexicon }),
+    orthographies: Object.fromEntries(orthographies.map((o) => [o.id, o])),
+    schemes: Object.fromEntries(schemes.map((s) => [s.id, s])),
+    glossLabels: at<GlossLabels>(docs, "languages/gloss-labels.yaml") as GlossLabels,
+  };
+};

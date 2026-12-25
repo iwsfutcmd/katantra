@@ -1,0 +1,31 @@
+id: mnc-Mong/standard
+lang: mnc-Mong
+case: none
+# CLDR has no locale for Manchu: the script's repertoire is listed here, and the audit checks against it. The
+# variation selectors and the vowel separator choose a letter's shape, never another letter.
+exemplarsExtra: ["\u1820", "\u1823", "\u1828", "\u1829", "\u182A", "\u182E", "\u182F", "\u1830", "\u1834", "\u1835", "\u1836", "\u1838", "\u183A", "\u185D", "\u1860", "\u1861", "\u1864", "\u1865", "\u1866", "\u1867", "\u1868", "\u1869", "\u186C", "\u186D", "\u186E", "\u186F", "\u1870", "\u1871", "\u1873", "\u1874", "\u1875", "\u1876", "\u1877", "\u185F", "\u180B", "\u180C", "\u180D", "\u180F", "\u180E", "\u1808", "\u1809"]
+letters: ["\u1871", "\u186E", "\u183A", "\u186C", "\u186D", "\u1829", "\u186F", "\u1877", "\u1820", "\u185D", "\u1873", "\u1823", "\u1860", "\u1861", "\u1828", "\u1874", "\u1864", "\u1865", "\u182A", "\u1866", "\u1830", "\u1867", "\u1868", "\u1869", "\u182F", "\u182E", "\u1834", "\u1835", "\u1836", "\u1875", "\u1876", "\u1838", "\u1870"]
+# How gate sentences are written (nabu gates build): the Manchu comma and full stop; a question and a
+# command end with the full stop too (the particle marks a question).
+writing:
+  punctuation:
+    - { marks: ".", write: "\u1809" }
+    - { marks: "?", write: "\u1809" }
+    - { marks: "!", write: "\u1809" }
+    - { marks: ",", write: "\u1808" }
+# REVIEW (ADR 0148): no `sound`. The script writes Manchu letter for letter as Möllendorff transliterates it, and a
+# learner picks the script's words or types them (Latin typed becomes them): the sound question is never asked here.
+correspondences: []
+# How the script writes a lexical form (docs/rules/mnc.md): each of Möllendorff's letters as its Manchu letter (the
+# chart's), the genitive's i in its inner shape (U+180B after it).
+spell:
+  from: lexical
+  rules:
+    - { find: "i\u0331", to: "\u1873\u180B" }
+    - { find: "(ts'|c'y|ng|k'|g'|h'|dz|sy|jy|a|e|i|o|u|ū|n|k|g|h|b|p|s|š|t|d|l|m|c|j|y|r|f|w|ž|A|E|I|O|U|\u016A|N|K|G|H|B|P|S|\u0160|T|D|L|M|C|J|Y|R|F|W|\u017D)", map: { "ts'": "\u186E", "c'y": "\u1871", "ng": "\u1829", "k'": "\u183A", "g'": "\u186C", "h'": "\u186D", "dz": "\u186F", "sy": "\u1830\u185F", "jy": "\u1877", "a": "\u1820", "e": "\u185D", "i": "\u1873", "o": "\u1823", "u": "\u1860", "ū": "\u1861", "n": "\u1828", "k": "\u1874", "g": "\u1864", "h": "\u1865", "b": "\u182A", "p": "\u1866", "s": "\u1830", "š": "\u1867", "t": "\u1868", "d": "\u1869", "l": "\u182F", "m": "\u182E", "c": "\u1834", "j": "\u1835", "y": "\u1836", "r": "\u1875", "f": "\u1876", "w": "\u1838", "ž": "\u1870", "A": "\u1820", "E": "\u185D", "I": "\u1873", "O": "\u1823", "U": "\u1860", "\u016A": "\u1861", "N": "\u1828", "K": "\u1874", "G": "\u1864", "H": "\u1865", "B": "\u182A", "P": "\u1866", "S": "\u1830", "\u0160": "\u1867", "T": "\u1868", "D": "\u1869", "L": "\u182F", "M": "\u182E", "C": "\u1834", "J": "\u1835", "Y": "\u1836", "R": "\u1875", "F": "\u1876", "W": "\u1838", "\u017D": "\u1870" } }
+# Its other layers over the same text: a marked text, or a reading in a scheme (schemes/).
+layers:
+  - id: mollendorff
+    kind: reading
+    scheme: mollendorff
+    lang: mnc-Latn

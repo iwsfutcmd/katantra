@@ -1,0 +1,16 @@
+id: mnc-Latn/mollendorff
+lang: mnc-Latn
+case: { locale: mnc }
+exemplars: cldr:en
+exemplarsExtra: ["ū", "š", "ž", "'"]
+letters: [ng, "c'y", "ts'", "k'", "g'", "h'", dz, sy, jy, a, e, i, o, u, ū, n, k, g, h, b, p, s, š, t, d, l, m, c, j, y, r, f, w, ž]
+sound: { from: spelling }
+# REVIEW (ADR 0148): a transliteration writes every letter of the script and nothing else: no letter stands for
+# another's sound, so nothing is stated as lost.
+correspondences: []
+# A lexical form is written in Möllendorff's letters (lexicons/mnc/language.yaml): this orthography writes it as it is,
+# but the genitive i's sign of its inner shape, which only the script writes.
+spell:
+  from: lexical
+  rules:
+    - { find: "\u0331", to: "" }
