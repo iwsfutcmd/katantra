@@ -45,7 +45,7 @@ await Promise.all([
   build({ ...shared, entryPoints: [join(ROOT, "engine/src/host.ts")], format: "iife", globalName: "katantra", outfile: join(DIST, "engine/katantra.iife.js") }),
 ]);
 execFileSync(join(ROOT, "node_modules/.bin/tsc"), ["-p", join(ROOT, "tsconfig.types.json")], { stdio: "inherit" });
-write("engine/katantra.d.mts", 'export * from "./types/index.d.ts";\n');
+write("engine/katantra.d.mts", 'export * from "./types/index.js";\n');
 
 const wanted = flag("--only")?.split(",") ?? languages();
 const docs = documents();

@@ -1,1 +1,67 @@
-# katantra
+# Katantra
+
+Grammars as data, and one small engine that runs them. Phonology, morphology, syntax and spelling for 19 languages, in
+their own scripts, for any project to copy in.
+
+*Kātantra* (कातन्त्र, "small treatise") is a Sanskrit grammar that made Pāṇini's shorter and easier to use.
+
+## What you can take
+
+| | Needs | For |
+| --- | --- | --- |
+| `tables/<lang>/` | nothing: TSV | Looking words up: every form, its analysis, its spelling in each script |
+| `grammar/<lang>.json` | an engine | Everything the rules say, in one file |
+| `engine/katantra.mjs` | any JavaScript runtime | Inflecting words no table has, phrases, comparing sounds. One file, 140 KB, no dependencies. |
+| `engine/katantra.iife.js` | an embedded runtime | The same for a host with no modules, asked in JSON |
+| `python/katantra.py` | Python 3.10 | Reads the tables with the standard library; runs the engine if `quickjs-ng` is installed |
+
+There is no package to depend on. A project copies the files it uses and commits them, with a lock that says which release
+they are from:
+
+```sh
+npm ci && npm run build     # writes dist/, about a minute
+python3 tools/vendor.py add --from dist --to ../my-project/vendor/katantra --languages jv uz --parts tables python
+python3 tools/vendor.py check ../my-project/vendor/katantra
+```
+
+Two projects, or two parts of one, can hold different releases side by side: nothing is global.
+
+```python
+from katantra import Tables
+
+for word in Tables("vendor/katantra/tables/uz").analyse("китобимда"):
+    print(word.lexeme, dict(word.features), word.gloss())
+```
+
+```ts
+import { openGrammar } from "./vendor/katantra/engine/katantra.mjs";
+
+const uz = openGrammar(JSON.parse(text), { lexemes: [{ id: "lexeme:daraxt", pos: "NOUN", gloss: { en: "tree" }, form: "daraxt" }] });
+if (uz.ok) for (const w of uz.value.words("daraxt").words) console.log(uz.value.spell("uz-Cyrl/standard", w.realisation.form).spelling);
+```
+
+## The languages
+
+Fully described: Levantine and Modern Standard Arabic (`apc`, `arb`), Bavarian (`bar`), Chagatai (`chg`), Spanish (`es`),
+Persian (`fa`), Ancient Greek (`grc`), Biblical Hebrew (`hbo`), Javanese (`jv`), Literary Chinese (`lzh`), Manchu (`mnc`),
+Marathi (`mr`), Slovak (`sk`), Toki Pona (`tok`), Uzbek (`uz`), Cantonese (`yue`). Spelling only: `ar`, `tg`, `tr`.
+
+The lexicons are a course's worth each, about 110 to 790 words. **Every grammar is a draft**: much of it was written by a language
+model from reference grammars, and REVIEW in the data marks what waits for a decision.
+
+## How it is laid out
+
+- `languages/`, `schemes/`: the grammars, in YAML. `schemas/`: what they may say. `vectors/`: what they must give.
+- `engine/`: the TypeScript engine. `python/`: the reader. `tables.yaml`: words the tables leave out.
+- `spec/`: what the data means, enough to write an engine in another language. `docs/plan.md`: what comes next.
+
+## Nabu is still the source
+
+The grammars grew up in Nabu, and are changed there until Nabu uses this repository. `node tools/sync-nabu.ts ../nabu`
+takes them over again, and overwrites `languages/`, `schemes/`, `schemas/`, `vectors/`, `engine/src/lexicon/`,
+`engine/src/project/` and `engine/src/text/unicode-set.ts`.
+
+## Licences
+
+Code is MIT or Apache-2.0, as you choose. Grammars, tables, schemas and vectors are CC0: take a table and ship it, with
+no notice to carry. The engine holds `unicode-segmenter` (MIT) and says so in its first line.

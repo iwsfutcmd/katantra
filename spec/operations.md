@@ -1,0 +1,67 @@
+# Operations
+
+A request is an object with `op` and its arguments, and an answer is JSON. In the engine, `createHost()` gives `open`,
+`ask` and `call` (text in, text out: `{"ok": true, "result": …}` or `{"ok": false, "error": "…"}`). From TypeScript,
+`openGrammar(file, overlay?)` gives the same as typed functions, and is the simpler way.
+
+`lang` is the id of an open grammar. In its place, an operation on words takes `language` and `lexicon` whole, or `lang`
+and a `lexicon` to run its rules over.
+
+A *cell* is an object of UD values, `{"Case": "Dat"}`. A *lexeme of a word* is `{"lexeme": "lexeme:kitob", "base": true}`,
+with `feats` where it chooses a value. A *word of a phrase* is `{"n": 1, "lexemes": […], "head": 2, "rel": "amod"}`.
+Operations marked † answer `{"ok": true, "value": …}` or `{"ok": false, "error": {"kind": …}}`: that a word cannot be
+made is an answer, not a failure.
+
+## Words
+
+| `op` | Arguments | Answer |
+| --- | --- | --- |
+| `words` | `lang`, `lexeme`, `budget`? | `{words: [{lexemes, feats, realisation}], truncated}`: every complete word the rules make of a lexeme |
+| `realise-token` † | `lexemes` | One word from its lexemes, in the order they are written: `form`, `feats`, `steps` (each rule taken), `alternatives`, `missing` |
+| `realise` † | `lexeme`, `cell` | The word of a lexeme in a cell |
+| `paradigm` | `lexeme`, `cells` | Each cell with what `realise` answers |
+| `composites` | | The lexicon with its composite lexemes worked out |
+| `atoms` | | Each lexeme's allomorphs and each rule's branches, where there is more than one |
+| `gloss-label` | `lang`, `realises`? or `feats`? | The Leipzig label |
+
+`words` gives what the rules allow, and a rule that is too loose allows too much. tables.md lists what is known of that.
+
+Options of the first, third and phrase operations: `strict` (a cell no rule speaks of is refused, not given the bare
+stem), `blocking: false` (as if no form were listed: *goed*), `pinned: false`, `spellings: false` (pass over forms that
+state a spelling only), `word` (one word of a phrase, from 0), `next` and `nextText` (the word after it), `context`,
+`variant`, `unsaid`. `RealiseOptions` in the engine describes each.
+
+## Phrases
+
+| `op` | Arguments | Answer |
+| --- | --- | --- |
+| `realise-phrase` † | `words` | Each word as it stands in the phrase: agreement, government, what is dropped |
+| `find-heads` † | `words` | The head and relation of each word that states none, and what could not be settled |
+| `phrase-variants` † | `words`, `open`? | Every order and choice of words that says the same |
+| `phrase-swaps` † | `words`, `n` | What may stand in place of word `n`, with all that changes with it |
+| `phrase-puts` † | `words`, `n`, `lexemes`, `tries`? | The same for lexemes given |
+| `frame-roles` | `lang`, `lexeme`, `written`? | The role each slot of a verb's frame plays |
+
+## Spelling, sound, readings
+
+`orthography` is an id, found in any open grammar, or an orthography given whole.
+
+| `op` | Arguments | Answer |
+| --- | --- | --- |
+| `spell` | `orthography`, `form`, `layer`? | `{spelling, alternatives: [{spelling, by}], atoms?}`. With `scheme` for `orthography`, the reading. |
+| `token-morphs` | `lang`, `orthography`, `lexemes`, `surface` | The letters each lexeme writes in a written word, or null |
+| `sound-read` | `orthography`, `text` | The places where the text's spelling leaves something open, and its stress |
+| `sound-compare` | `orthography`, `expected`, `typed` | `{same, free, differs}`: said alike, spelled freely, and where they differ |
+| `sound-spellings` | `orthography`, `text` | Other ways to write what it says |
+| `reading-spells` | `scheme`, `reading`, `spelling` | Whether, and by which correspondences, the spelling writes the reading |
+| `reading-variants`, `reading-open` | `scheme`, `reading`, `spelling`? | Readings written the same, and the places the script leaves open |
+
+## Text
+
+| `op` | Arguments | Answer |
+| --- | --- | --- |
+| `graphemes` | `text` | Its grapheme clusters (UAX #29) |
+| `case-fold` | `text`, `locale` | Folded by the locale's rules: Turkish, Azerbaijani and Lithuanian have their own |
+| `unicode-set` | `set` | The members of a UnicodeSet of the kind the data uses, in order |
+
+These are here so that an engine needs neither ICU nor `Intl`, and gives the same answer on every host.
