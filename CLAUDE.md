@@ -32,6 +32,25 @@ Grammars as data, one engine, and built files that other projects copy in. READM
   copyrighted book; facts cited by author, year and page are fine.
 - NFC; invisible characters as `\u` escapes; BCP 47 tags with the script. Never cut or count text by code point.
 
+## The linguistics library
+The owner's grammars and dictionaries, to settle a form, a paradigm or a claim before it goes in as a fact. They are read through the
+client in the owner's private `iwsfutcmd/bookshelf` repository, beside this checkout or beside whatever project this is a submodule of
+(or `BOOKSHELF_DIR`). In a cloud session, `add_repo` it, in an environment that has the relay's key (a network secret). Pull it first: its
+catalogue grows.
+
+    tools/library find <words>              # search the catalogue: title, author, language
+    tools/library toc <path>
+    tools/library text <path> --pages N-M   # also the notes this repository cites, `nabu/notes/<lang>/<name>.md`
+    tools/library page <path> <n>           # a page image
+    tools/library evict                     # empty the local cache when done
+
+- Read-only. A scan with no text yet: look at its pages (`page`), or read it from bookshelf (`distill`), which keeps the text in the
+  library for the next reader, by the rules there.
+- Follow "Answering questions" in bookshelf's CLAUDE.md: only the pages needed, the printed page cited, every non-Latin form checked on
+  the page image, `_personal` never touched.
+- **This repository is public.** What goes in is the fact and its citation (author, year, page): never a book's text, its example
+  sentences or definitions, a page image or a file. The key is the client's: never print, copy or commit it.
+
 ## Commands
 - `npm test`: everything (about 80 s). Alone: `npm run typecheck | check | vectors | notes -- --check | build`.
 - `node tools/vectors.ts spell/uz`: the vectors whose id has that in it.

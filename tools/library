@@ -1,0 +1,34 @@
+#!/bin/sh
+# Read-only access to the owner's linguistics library, through the relay client in the owner's bookshelf repository.
+# Usage: tools/library find|toc|text|page|evict ...   (--help on each)
+# The bookshelf checkout is $BOOKSHELF_DIR, else the nearest one beside this checkout or beside any folder it is in
+# (Katantra is a submodule of other projects). What Python packages the client needs, bookshelf's pyproject.toml says.
+# The key is the client's business (the cloud environment's proxy, or ~/.config/bookshelf/env): nothing here handles it.
+set -eu
+here=$(cd "$(dirname "$0")/.." && pwd)
+bookshelf=${BOOKSHELF_DIR:-}
+if [ -z "$bookshelf" ]; then
+  dir=$here
+  while [ "$dir" != / ]; do
+    dir=$(dirname "$dir")
+    if [ -f "$dir/bookshelf/src/bookshelf/read.py" ]; then bookshelf=$dir/bookshelf; break; fi
+  done
+fi
+if [ -z "$bookshelf" ] || [ ! -f "$bookshelf/src/bookshelf/read.py" ]; then
+  echo "No bookshelf checkout found: clone iwsfutcmd/bookshelf (private) beside this one, or set BOOKSHELF_DIR." >&2
+  exit 1
+fi
+bookshelf=$(cd "$bookshelf" && pwd)
+cmd=${1:-}
+case "$cmd" in
+  find|page|evict) shift; set -- "$cmd" "$@" ;;
+  # Storing what is read changes the library and bookshelf's catalogue: that is done from bookshelf itself.
+  text|toc) shift; set -- "$cmd" --no-store "$@" ;;
+  *) echo "usage: tools/library find|toc|text|page|evict ... (read-only)" >&2; exit 2 ;;
+esac
+cd "$bookshelf"
+export PYTHONDONTWRITEBYTECODE=1 PYTHONPATH="$bookshelf/src"
+if python3 -c 'import sys, icu, numpy, py3langid, pypdf; sys.exit(sys.version_info < (3, 12))' 2>/dev/null; then
+  exec python3 -m bookshelf.read "$@"
+fi
+exec uv run --quiet --no-project --python '>=3.12' --with "$bookshelf" python -m bookshelf.read "$@"
