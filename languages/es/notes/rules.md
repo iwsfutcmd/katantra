@@ -403,6 +403,18 @@ one word to take them from, so it stores its gender, its first noun's (REVIEW: a
 value its word gives is no part of the phrase (`Language.parts`): palma real and la Pequeña Habana lose theirs; a
 stored one is (fin de semana, fruta bomba and olla de presión gain theirs, always given).
 
+## Reflexive pronouns, and other words a phrase had no place for (2026-12-26, issue #13)
+
+- Me, te, nos and se before a reflexive verb are one word written as four lexemes (`phrase.PRON`, `expl:pv`, `among`): the
+  one whose person and number the subject has (tú te levantas, él se levanta), or, with no subject said, the ending's (me
+  levanto). Se now stores its Person=3, as UD does; it states no number, being one or several. REVIEW.
+- A verb cited with -se has a `frame` with that slot, by which the merge finds the pronoun beside it with no head stated.
+- A line whose pronoun is not beside its verb as a word of its own (él no quiere ducharse, Lili se está bañando) has no
+  subject swapped in it: the infinitive's -se would have to change too (yo no quiero ducharme), which is not made yet.
+- Como and que of a comparison stand before what is compared as a preposition does (como él). REVIEW.
+- Industriales and Marlins are plural names, so their article is los. REVIEW.
+- Still refused: *el Buena Vista Social Club*, masculine for the club, while its own words are vista's feminine.
+
 ## Sources
 
 The standard paradigms and spelling rules of the RAE and ASALE (Nueva gramática de la lengua española, 2009;

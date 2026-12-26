@@ -120,6 +120,15 @@ To try one, open the phrase explorer in debug mode (the course's Data pages link
 shorthand into its address: \`#/es/es-Latn/standard/phrases/w=yo>2:nsubj *hablar,pres,1sg\` (words apart by spaces, each
 its lexemes apart by commas, the base marked *, then \`>head:rel\`).
 `;
+const SET = [
+  ["agua-por-favor", "*agua,sg por-favor por-favor", "a set phrase's words need only what the phrase does: favor states no number"],
+  ["mucho-gusto", "mucho-gusto mucho-gusto", "mucho gusto, a formula"],
+  ["los-industriales", "*el,masc,pl>2:det industriales", "a name that is plural"],
+  ["como-él", "*cantar,pres,3sg como.like>3:case él>1:obl", "como before what is compared, as a preposition"],
+  ["yo-te-levanto", "yo>3:nsubj te>3:expl:pv *levantarse,pres,1sg", "a reflexive pronoun of another person is no reflexive"],
+] as const;
+out += `\n## Set phrases, names, como\n\n| | the phrase |\n|---|---|\n`;
+for (const [id, spec, why] of SET) out += `| ${why} (#13) | ${phrase(id, spec).text} |\n`;
 for (const [key, title, head] of HEADS) {
   out += `\n## ${title}\n\n| subject | | the phrase | the verb |\n|---|---|---|---|\n`;
   for (const [s, word, gloss] of SUBJECTS) {

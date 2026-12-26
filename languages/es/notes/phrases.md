@@ -22,6 +22,16 @@ To try one, open the phrase explorer in debug mode (the course's Data pages link
 shorthand into its address: `#/es/es-Latn/standard/phrases/w=yo>2:nsubj *hablar,pres,1sg` (words apart by spaces, each
 its lexemes apart by commas, the base marked *, then `>head:rel`).
 
+## Set phrases, names, como
+
+| | the phrase |
+|---|---|
+| a set phrase's words need only what the phrase does: favor states no number (#13) | <bdi lang="es-Latn-CU">agua por favor</bdi> |
+| mucho gusto, a formula (#13) | <bdi lang="es-Latn-CU">mucho gusto</bdi> |
+| a name that is plural (#13) | <bdi lang="es-Latn-CU">los Industriales</bdi> |
+| como before what is compared, as a preposition (#13) | <bdi lang="es-Latn-CU">canta como él</bdi> |
+| a reflexive pronoun of another person is no reflexive (#13) | ✗ twice Person (te, levantarse) |
+
 ## hablo, hablas, habla: a regular verb (hablar, to speak)
 
 | subject | | the phrase | the verb |

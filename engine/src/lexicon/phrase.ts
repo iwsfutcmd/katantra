@@ -15,7 +15,7 @@
  */
 import type { DropBefore, Lexeme, MergeOn, UdFeatures, Unmarked } from "../generated/schema.ts";
 import { err, ok, type Result } from "../result.ts";
-import { hasValues, hostVerdict, mergeFor, realiseToken, type CompiledLanguage, type MergeConditions, type Realisation, type RealiseError, type RealiseOptions, type WrittenLexeme } from "./realise.ts";
+import { baseRequires, hasValues, hostVerdict, mergeFor, realiseToken, type CompiledLanguage, type MergeConditions, type Realisation, type RealiseError, type RealiseOptions, type WrittenLexeme } from "./realise.ts";
 
 /** One word of a phrase: its lexemes as a token lists them (the base marked where there are several), and its relation. */
 export interface PhraseWord {
@@ -182,6 +182,14 @@ export const realisePhrase = (lang: CompiledLanguage, words: readonly PhraseWord
   const optionsOf = (word: PhraseWord): RealiseOptions => {
     const k = phraseWordOf(word);
     return k === undefined ? options : { ...options, word: k };
+  };
+
+  // What a word still lacks. A phrase lexeme is complete as its own category says (a formula requires nothing), so each
+  // word of it is, never as that word's would: es por favor's favor lacks no number.
+  const lacking = (word: PhraseWord, made: Realisation): readonly string[] => {
+    const phrase = phraseWordOf(word) === undefined ? undefined : lang.lexemes.get(lexemeId(baseOf(word)?.lexeme ?? ""));
+    const missing = made.missing ?? [];
+    return phrase === undefined ? missing : missing.filter((f) => baseRequires(lang, phrase).includes(f));
   };
 
   const baseLexemeOf = (word: PhraseWord): Result<Lexeme, PhraseError> => {
@@ -569,7 +577,8 @@ export const realisePhrase = (lang: CompiledLanguage, words: readonly PhraseWord
     if (missingValues.length === 0 && !marking) {
       const realised = realiseToken(lang, word.lexemes, realiseOptions);
       if (!realised.ok) return err({ kind: "word", n, error: realised.error });
-      if (realised.value.missing !== undefined && realised.value.missing.length > 0) return err({ kind: "incomplete", n, missing: realised.value.missing });
+      const missing = lacking(word, realised.value);
+      if (missing.length > 0) return err({ kind: "incomplete", n, missing });
       return ok({ n, lexemes: word.lexemes, added: baseSwap === undefined ? [] : [baseSwap.added], removed: baseSwap === undefined ? [] : [baseSwap.removed], ...(host.value !== undefined && host.value.framed !== true && { host: host.value.index }), agrees: [...agrees, ...honoured], phrase: [], realisation: realised.value });
     }
     // The word's values (those it keeps, then those its host gives and those it marks), and the lexemes that bring them

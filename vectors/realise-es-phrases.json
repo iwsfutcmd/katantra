@@ -2,6 +2,310 @@
  "$comment": "Cuban Spanish subjects marking their person and number on their verb, determiners and adjectives agreeing with their noun (merging across words: `marks`, `agrees`), a noun or adjective said of the subject taking its number unless it is a group noun (`notSemantic`), heads found by the merge (`find-heads`), and a pronoun subject left out, never one with words of its own (`phrase-variants`, `drop`), and a subject swapped, never for a clitic, remaking what is said of it (`phrase-swaps`), and another noun in a noun's place, one that nothing determines only within its class (`phrase-puts`, `bare`); languages/es/notes/phrases.md, written with these by tools/notes/es-phrases.ts. Every form is REVIEW.",
  "vectors": [
   {
+   "id": "realise/es/phrase/agua-por-favor",
+   "op": "realise-phrase",
+   "args": {
+    "lang": "es",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:agua",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:sg"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:por-favor"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:por-favor"
+       }
+      ]
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": [
+     {
+      "n": 1,
+      "added": [],
+      "removed": [],
+      "realisation": {
+       "form": "agua"
+      }
+     },
+     {
+      "n": 2,
+      "added": [],
+      "removed": [],
+      "realisation": {
+       "form": "por"
+      }
+     },
+     {
+      "n": 3,
+      "added": [],
+      "removed": [],
+      "realisation": {
+       "form": "favor"
+      }
+     }
+    ]
+   },
+   "note": "*agua,sg por-favor por-favor."
+  },
+  {
+   "id": "realise/es/phrase/mucho-gusto",
+   "op": "realise-phrase",
+   "args": {
+    "lang": "es",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:mucho-gusto"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:mucho-gusto"
+       }
+      ]
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": [
+     {
+      "n": 1,
+      "added": [],
+      "removed": [],
+      "realisation": {
+       "form": "mucho"
+      }
+     },
+     {
+      "n": 2,
+      "added": [],
+      "removed": [],
+      "realisation": {
+       "form": "gusto"
+      }
+     }
+    ]
+   },
+   "note": "mucho-gusto mucho-gusto."
+  },
+  {
+   "id": "realise/es/phrase/los-industriales",
+   "op": "realise-phrase",
+   "args": {
+    "lang": "es",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:el",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:masc"
+       },
+       {
+        "lexeme": "lexeme:pl"
+       }
+      ],
+      "head": 2,
+      "rel": "det"
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:industriales"
+       }
+      ]
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": [
+     {
+      "n": 1,
+      "added": [],
+      "removed": [],
+      "realisation": {
+       "form": "l+o+s"
+      }
+     },
+     {
+      "n": 2,
+      "added": [],
+      "removed": [],
+      "realisation": {
+       "form": "Industriales"
+      }
+     }
+    ]
+   },
+   "note": "*el,masc,pl>2:det industriales."
+  },
+  {
+   "id": "realise/es/phrase/como-él",
+   "op": "realise-phrase",
+   "args": {
+    "lang": "es",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:cantar",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:pres"
+       },
+       {
+        "lexeme": "lexeme:3sg"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:como.like"
+       }
+      ],
+      "head": 3,
+      "rel": "case"
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:él"
+       }
+      ],
+      "head": 1,
+      "rel": "obl"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": [
+     {
+      "n": 1,
+      "added": [],
+      "removed": [],
+      "realisation": {
+       "form": "cant+a"
+      }
+     },
+     {
+      "n": 2,
+      "added": [],
+      "removed": [],
+      "realisation": {
+       "form": "como"
+      }
+     },
+     {
+      "n": 3,
+      "added": [],
+      "removed": [],
+      "realisation": {
+       "form": "él"
+      }
+     }
+    ]
+   },
+   "note": "*cantar,pres,3sg como.like>3:case él>1:obl."
+  },
+  {
+   "id": "realise/es/phrase/yo-te-levanto",
+   "op": "realise-phrase",
+   "args": {
+    "lang": "es",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:yo"
+       }
+      ],
+      "head": 3,
+      "rel": "nsubj"
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:te"
+       }
+      ],
+      "head": 3,
+      "rel": "expl:pv"
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:levantarse",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:pres"
+       },
+       {
+        "lexeme": "lexeme:1sg"
+       }
+      ]
+     }
+    ]
+   },
+   "expected": {
+    "ok": false,
+    "error": {
+     "kind": "word",
+     "n": 2,
+     "error": {
+      "kind": "twice",
+      "feature": "Person",
+      "lexemes": [
+       "lexeme:te",
+       "lexeme:levantarse"
+      ]
+     }
+    }
+   },
+   "note": "yo>3:nsubj te>3:expl:pv *levantarse,pres,1sg: word."
+  },
+  {
    "id": "realise/es/phrase/hablar/yo",
    "op": "realise-phrase",
    "args": {

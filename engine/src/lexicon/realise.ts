@@ -1704,7 +1704,7 @@ const hasCell = (base: Lexeme, cell: UdFeatures): boolean => {
  * `requires`, or the base's own where it states them (a lexeme that never inflects: apc badd, 3am,
  * `requires: []`).
  */
-const baseRequires = (lang: CompiledLanguage, base: Lexeme): readonly string[] =>
+export const baseRequires = (lang: CompiledLanguage, base: Lexeme): readonly string[] =>
   base.requires ?? (base.pos === undefined ? [] : (lang.declared.requires?.[base.pos] ?? []));
 
 /** What a word requires (ADR 0158): its base's category's requirements and every requirement its lexemes raise. */

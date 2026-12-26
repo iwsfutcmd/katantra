@@ -677,7 +677,6 @@ lexemes:
   form: brindis
 - id: lexeme:buena-vista
   pos: PROPN
-  feats: {Gender: Masc}  # the club's, el Buena Vista, not vista's. REVIEW (#13)
   gloss: {en: Buena Vista Social Club (a band and album)}
   notes: {en: 'Named after a 1940s members'' club in Marianao, Havana. In 1996 old masters of son and bolero recorded an album under the name; with Wim Wenders''s film (1999) it took Cuban music around the world.'}
   lexemes: [lexeme:bueno, lexeme:vista, lexeme:social, lexeme:club]  # a phrase (ADR 0170): bueno agreeing with vista, social with club
@@ -2713,7 +2712,7 @@ lexemes:
   form: Marisol
 - id: lexeme:marlins
   pos: PROPN
-  feats: {Gender: Masc}
+  feats: {Gender: Masc, Number: Plur}
   gloss: {en: the Marlins (Miami's baseball team)}
   notes: {en: 'Los Marlins, said as in English. Many Cuban families in Miami root for the Marlins and for a team back in Cuba.'}
   form: Marlins
