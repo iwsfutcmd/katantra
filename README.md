@@ -59,8 +59,9 @@ model from reference grammars, and REVIEW in the data marks what waits for a dec
 ## Katantra and Nabu
 
 The **engine** is written here, and Nabu copies it in. The **grammars** are still written in Nabu, where most changes to
-one come with the lesson that needed it. `node tools/sync-nabu.ts ../nabu` brings them over, and overwrites `languages/`,
-`schemes/`, `schemas/` and `vectors/`.
+one come with the lesson that needed it. They are to move here, with everything else our projects know about a language
+([docs/plan.md](docs/plan.md)). Until then `node tools/sync-nabu.ts ../nabu` brings them over, and overwrites
+`languages/`, `schemes/`, `schemas/` and `vectors/`.
 
 ## Licences
 
