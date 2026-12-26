@@ -596,6 +596,9 @@ export interface SchemaIndex {
   readonly LexemeForm: LexemeForm;
   readonly Allomorph: Allomorph;
   readonly Scope: Scope;
+  readonly Numbers: Numbers;
+  readonly form: Form;
+  readonly word: Word;
   readonly Orthography: Orthography;
   readonly Writing: Writing;
   readonly BesideWriting: BesideWriting;
@@ -2180,6 +2183,111 @@ export interface FrameSlot {
    * @minItems 1
    */
   readonly expects?: readonly Slug[];
+}
+/**
+ * A language's number words (numbers/<id>.json), as counted: 0 to 100, those its sources have. Written in the language's own script, or in the transcription its sources use.
+ *
+ * This interface was referenced by `SchemaIndex`'s JSON-Schema
+ * via the `definition` "Numbers".
+ */
+export interface Numbers {
+  /**
+   * The language, a BCP 47 language subtag.
+   */
+  readonly id: string;
+  /**
+   * BCP 47, with the script the words are in.
+   */
+  readonly tag: string;
+  /**
+   * In English.
+   */
+  readonly name: string;
+  readonly autonym?: string;
+  /**
+   * The branch it is compared within.
+   */
+  readonly family: string;
+  /**
+   * Within the family, where that is divided.
+   */
+  readonly group?: string;
+  /**
+   * The numbering system it is written with (CLDR's name, BCP 47 -u-nu-), where that is not latn.
+   */
+  readonly digits?: string;
+  /**
+   * Which part comes first in a compound: the ones (seven and twenty) or the tens (twenty-seven).
+   */
+  readonly order?: {
+    readonly teens?: "ones" | "tens";
+    readonly above?: "ones" | "tens";
+  };
+  /**
+   * SPDX.
+   */
+  readonly license: string;
+  /**
+   * @minItems 1
+   */
+  readonly sources: readonly {
+    readonly cite: string;
+    readonly url?: string;
+  }[];
+  /**
+   * For a reader: which forms are built and why, what the source lacks.
+   */
+  readonly notes?: string;
+  readonly words: {
+    readonly [k: string]: Word;
+  };
+}
+/**
+ * This interface was referenced by `undefined`'s JSON-Schema definition
+ * via the `patternProperty` "^(0|[1-9][0-9]*)$".
+ *
+ * This interface was referenced by `SchemaIndex`'s JSON-Schema
+ * via the `definition` "word".
+ */
+export interface Word {
+  /**
+   * As it is written. Left out where only a transcription is known.
+   */
+  readonly text: string;
+  /**
+   * In Latin letters, where `text` is not the same.
+   */
+  readonly latin?: string;
+  /**
+   * Letter for letter, where that differs from `latin`.
+   */
+  readonly strict?: string;
+  /**
+   * Not in the sources in this form: the word is built by rule or read by hand, or only its Latin is.
+   */
+  readonly built?: "word" | "latin";
+  /**
+   * @minItems 1
+   */
+  readonly also?: readonly Form[];
+}
+/**
+ * This interface was referenced by `SchemaIndex`'s JSON-Schema
+ * via the `definition` "form".
+ */
+export interface Form {
+  /**
+   * As it is written. Left out where only a transcription is known.
+   */
+  readonly text?: string;
+  /**
+   * In Latin letters, where `text` is not the same.
+   */
+  readonly latin?: string;
+  /**
+   * Letter for letter, where that differs from `latin`.
+   */
+  readonly strict?: string;
 }
 /**
  * How one orthography writes a language: how it spells a lexical form (`spell`), what its letters say and what it does not write (`sound`, `correspondences`, `stress`), how words stand beside each other (`writing`), which texts are the same (`folds`), and which spellings differ and are still the same word (`variants`, `marks`, `joins`) or are not (`contrasts`). Whether a learner's variant is right, noted or wrong is no fact of the orthography: whoever uses these says so.

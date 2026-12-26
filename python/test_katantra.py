@@ -74,10 +74,12 @@ class VendorTest(unittest.TestCase):
             home, to = Path(folder) / "katantra", Path(folder) / "copy"
             subprocess.run(["git", "clone", "-q", "--no-hardlinks", str(ROOT), str(home)], check=True, capture_output=True)
             shutil.copytree(ROOT / "node_modules", home / "node_modules", symlinks=True)
-            for name in (sources := ("tools", "languages", "schemes", "keyboards", "characters", "schemas")):  # what is not committed yet, too
+            for name in (sources := ("tools", "languages", "schemes", "keyboards", "characters", "numbers", "schemas")):  # what is not committed yet, too
                 shutil.copytree(ROOT / name, home / name, dirs_exist_ok=True)
             shutil.copy(ROOT / ".gitignore", home / ".gitignore")
-            git("add", ".gitignore", *sources)
+            for licence in ROOT.glob("LICENSE-*"):
+                shutil.copy(licence, home / licence.name)
+            git("add", ".gitignore", "LICENSE-*", *sources)
             git("commit", "-q", "--allow-empty", "-m", "as it is")
             vendor.main(["add", "--from", str(home), "--to", str(to), "--languages", "jv", "--parts", "lexicons"])
             name = "languages/jv/language.yaml"

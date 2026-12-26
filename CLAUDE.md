@@ -8,7 +8,8 @@ Grammars as data, one engine, and built files that other projects copy in. READM
   what is about the language and what is an app's own, and what has yet to move.
 - **The engine is written here**, and Nabu copies `engine/src` in (`packages/katantra` there). A change of behaviour is
   checked by the vectors here, then by Nabu's own tests: build, `vendor.py update` in a Nabu branch, and open its PR.
-- **What is said of a language is written here**: all of `languages/`, `schemes/`, `keyboards/`, `characters/`, `vectors/` and their schemas. A project that changes them beside its own work edits its copy and brings the edits back
+- **What is said of a language is written here**: all of `languages/`, `schemes/`, `keyboards/`, `characters/`, `numbers/`, `vectors/`
+  and their schemas. A project that changes them beside its own work edits its copy and brings the edits back
   (`vendor.py save --to` this checkout; then `npm test`, push, `vendor.py update --from` it there).
 - `languages/<lang>/notes/rules.md` says how its rules were settled; read it before changing them, and add what a change settles.
   They were written while Nabu's courses were: "the course" is Nabu's, "ADR 0158" is in Nabu's docs/adr/, "the owner" is ours.
@@ -24,7 +25,7 @@ Grammars as data, one engine, and built files that other projects copy in. READM
 - A change old engines would misread raises `FORMAT` (engine/src/grammar.ts) and `spec/README.md` says how.
 - A word the tables should not have: mend the grammar. Only where that must wait, name it in `tables.yaml` with why.
 - Third-party data under a licence that asks anything (CC BY, CC BY-SA) stays out of the grammars, which are CC0. It goes in
-  files of its own that name its licence (`characters/`). Never text from a
+  files of its own that name its licence (`characters/`, `numbers/`). Never text from a
   copyrighted book; facts cited by author, year and page are fine.
 - NFC; invisible characters as `\u` escapes; BCP 47 tags with the script. Never cut or count text by code point.
 

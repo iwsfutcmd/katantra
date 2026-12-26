@@ -1,0 +1,31 @@
+{
+ "id": "cv",
+ "tag": "cv-Cyrl",
+ "name": "Chuvash",
+ "family": "turkic",
+ "order": {
+  "teens": "tens"
+ },
+ "license": "CC-BY-SA-4.0",
+ "sources": [
+  {
+   "cite": "CLDR"
+  }
+ ],
+ "words": {
+  "2": {
+   "text": "иккĕ",
+   "latin": "ikkĕ",
+   "also": [
+    {
+     "latin": "ikĕ"
+    }
+   ]
+  },
+  "11": {
+   "text": "вун пĕр",
+   "latin": "vun pĕr",
+   "built": true
+  }
+ }
+}

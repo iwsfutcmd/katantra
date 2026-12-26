@@ -46,12 +46,13 @@ PARTS = {
     "schemes": ["schemes/"],
     "keyboards": ["keyboards/"],
     "characters": ["characters/"],
+    "numbers": ["numbers/"],
     "vectors": ["vectors/"],
 }
 #: The parts whose files are Katantra's sources, unchanged.
-SOURCES = ("languages/", "schemes/", "keyboards/", "characters/", "vectors/")
+SOURCES = ("languages/", "schemes/", "keyboards/", "characters/", "numbers/", "vectors/")
 #: The licences that go with each part.
-LICENCES = {"tables": ["LICENSE-DATA"], "grammar": ["LICENSE-DATA"], "lexicons": ["LICENSE-DATA"], "orthographies": ["LICENSE-DATA"], "schemes": ["LICENSE-DATA"], "keyboards": ["LICENSE-DATA"], "characters": ["LICENSE-APACHE"], "notes": ["LICENSE-DATA"], "vectors": ["LICENSE-DATA"]}
+LICENCES = {"tables": ["LICENSE-DATA"], "grammar": ["LICENSE-DATA"], "lexicons": ["LICENSE-DATA"], "orthographies": ["LICENSE-DATA"], "schemes": ["LICENSE-DATA"], "keyboards": ["LICENSE-DATA"], "characters": ["LICENSE-APACHE"], "numbers": ["LICENSE-CC-BY-SA", "LICENSE-UNICODE"], "notes": ["LICENSE-DATA"], "vectors": ["LICENSE-DATA"]}
 CODE = ["LICENSE-MIT", "LICENSE-APACHE"]
 #: This script, which goes with every copy: a project checks and updates itself with it.
 SELF = "vendor.py"

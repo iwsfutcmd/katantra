@@ -54,6 +54,11 @@ the keys above yet.
 OpenCC: readings, variant forms, characters only Simplified Chinese uses. Each names its source and its licence, which is not
 CC0 (`characters/README.md`).
 
+`numbers/<id>.json` holds a language's number words from 0 to 100, for many languages with no grammar here: each `text` in the script
+of its `tag`, `latin` in Latin letters, `strict` letter for letter where that differs, and `also` its other forms. In a file whose
+`tag` is Latin script `latin` is left out where it is the `text`; in any other, a word without it has no known reading. `built`
+marks what no source gives in that form. Not CC0 (`numbers/README.md`).
+
 **Versions.** `format` grows only when a file no longer means to an old engine what it means to a new one: a key an old
 engine would pass over wrongly counts, a word more in a lexicon does not. Releases are numbered apart from it. A release
 holds data, engine and tables that were tested together.
