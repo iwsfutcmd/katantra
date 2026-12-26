@@ -14,6 +14,7 @@ their own scripts, for any project to copy in.
 | `engine/katantra.mjs` | any JavaScript runtime | Inflecting words no table has, phrases, comparing sounds. One file, 140 KB, no dependencies. |
 | `engine/src/` | a TypeScript project | The engine as it is written, no dependencies either, for a project that builds its own and takes only what it uses |
 | `engine/katantra.iife.js` | an embedded runtime | The same for a host with no modules, asked in JSON |
+| `languages/<lang>/` | a YAML reader | The sources as they are written, comments and all, for a project that adds to them |
 | `python/katantra.py` | Python 3.10 | Reads the tables with the standard library; runs the engine if `quickjs-ng` is installed |
 
 There is no package to depend on. A project copies the files it uses and commits them, with a lock that says which release
@@ -58,10 +59,16 @@ model from reference grammars, and REVIEW in the data marks what waits for a dec
 
 ## Katantra and Nabu
 
-The **engine** is written here, and Nabu copies it in. The **grammars** are still written in Nabu, where most changes to
-one come with the lesson that needed it. They are to move here, with everything else our projects know about a language
-([docs/plan.md](docs/plan.md)). Until then `node tools/sync-nabu.ts ../nabu` brings them over, and overwrites
-`languages/`, `schemes/`, `schemas/` and `vectors/`.
+The engine, the words and the rules are written here, and Nabu copies them in. Most changes to a language come with the
+lesson that needed them, so a copy may be edited and its edits brought back, merged with what has changed here since:
+
+```sh
+python3 packages/katantra/vendor.py save --to ../katantra       # in Nabu; then here: npm test, commit, push
+python3 packages/katantra/vendor.py update --from ../katantra   # in Nabu: its copy is of that commit
+```
+
+The **orthographies, reading schemes and vectors** are still written in Nabu and are to move here too, with everything else
+our projects know about a language ([docs/plan.md](docs/plan.md)). Until then `node tools/sync-nabu.ts ../nabu` brings them.
 
 ## Licences
 

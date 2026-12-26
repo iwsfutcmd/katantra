@@ -574,6 +574,7 @@ export interface SchemaIndex {
   readonly ReadingScheme: ReadingScheme;
   readonly SchemeNames: SchemeNames;
   readonly Tone: Tone;
+  readonly Vocalization: Vocalization;
 }
 /**
  * In a phrase, the features of its own phrase that its head word marks (head-marking agreement, ADR 0158 carried to phrases: chg's verb takes its subject's person, its predicate's copula the subject's person under UD's [subj] layer): each of its features (the key) and the head word's feature that takes its value. The head takes them where a lexeme of it brings one of those features (or its word lacks one it requires), its lexemes for them found by `mergeFor` in place of those it listed; a value no lexeme of the head can bring is left unmarked (chg's third person singular: no ending says Sing).
@@ -2634,4 +2635,40 @@ export interface Tone {
    * @maxItems 3
    */
   readonly template: readonly number[];
+}
+/**
+ * Words of an orthography that leaves marks out (the vowel signs of Arabic script), with their marks: each word's spelling as it is usually written, then in full. A spelling that several words share is `ambiguous`.
+ *
+ * This interface was referenced by `SchemaIndex`'s JSON-Schema
+ * via the `definition` "Vocalization".
+ */
+export interface Vocalization {
+  readonly orthography: OrthographyId;
+  readonly license: Spdx;
+  readonly provenance: Provenance;
+  /**
+   * A spelling → the same with its marks (its marks removed, it is the spelling).
+   */
+  readonly words: {
+    readonly [k: string]: string;
+  };
+  /**
+   * A lexeme's first spelling, vocalized, where `words` marks the same letters for another word (Lebanese daras دَرَس beside dars دَرِس). Its marks removed, it is that spelling.
+   */
+  readonly lexemes?: {
+    readonly [k: string]: string;
+  };
+  /**
+   * Spellings with more than one vocalization, each with all of them: only the sentence says which.
+   */
+  readonly ambiguous?: {
+    /**
+     * @minItems 2
+     */
+    readonly [k: string]: readonly string[];
+  };
+  /**
+   * Spellings the drafter was unsure of: a reviewer checks these first.
+   */
+  readonly uncertain?: readonly string[];
 }

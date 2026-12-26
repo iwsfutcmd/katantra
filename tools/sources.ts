@@ -6,7 +6,7 @@ import type { GrammarFile } from "../engine/src/grammar.ts";
 import type { GlossLabels, LanguageDeclaration, Lexicon, Orthography, ReadingScheme } from "../engine/src/generated/schema.ts";
 
 export const ROOT = resolve(import.meta.dirname, "..");
-export const SCHEMAS = ["common", "gloss-labels", "language", "lexicon", "orthography", "reading-scheme"] as const;
+export const SCHEMAS = ["common", "gloss-labels", "language", "lexicon", "orthography", "reading-scheme", "vocalization"] as const;
 
 const text = (path: string): string => readFileSync(join(ROOT, path), "utf8");
 const list = (path: string): readonly string[] => (existsSync(join(ROOT, path)) ? readdirSync(join(ROOT, path)).filter((f) => !f.startsWith(".")).sort() : []);
@@ -35,6 +35,7 @@ export const documents = (): readonly { readonly path: string; readonly schema: 
       return existsSync(join(ROOT, path)) ? [{ path, schema, data: parse(text(path)) as unknown }] : [];
     }),
     ...list(`languages/${id}/orthographies`).map((f) => ({ path: `languages/${id}/orthographies/${f}`, schema: "orthography", data: parse(text(`languages/${id}/orthographies/${f}`)) as unknown })),
+    ...list(`languages/${id}/vocalizations`).map((f) => ({ path: `languages/${id}/vocalizations/${f}`, schema: "vocalization", data: parse(text(`languages/${id}/vocalizations/${f}`)) as unknown })),
   ]),
 ];
 

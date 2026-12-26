@@ -3,8 +3,8 @@
  *
  *     node tools/sync-nabu.ts ../nabu
  *
- * Everything it writes is replaced whole: languages/, schemes/, schemas/ and vectors/. The engine is written here, and
- * Nabu copies it in. Comments and escapes in the YAML are kept, since blocks are cut out of the text and never dumped again.
+ * Everything it writes is replaced whole: languages/<lang>/orthographies/, schemes/, their schemas and vectors/. The engine,
+ * the lexicons, language.yaml, the gloss labels and the vocalizations are written here, and Nabu copies them in. Comments and escapes in the YAML are kept, since blocks are cut out of the text and never dumped again.
  * What is left out is Nabu's own: teaching, grading, keyboards, fonts, layout, speech and pictures.
  */
 import { execFileSync } from "node:child_process";
@@ -14,7 +14,7 @@ import { parse, parseDocument, isMap, isSeq, isNode } from "yaml";
 
 const ROOT = resolve(import.meta.dirname, "..");
 const NABU = resolve(process.argv[2] ?? join(ROOT, "../nabu"));
-if (!existsSync(join(NABU, "lexicons"))) throw new Error(`${NABU} is no checkout of Nabu`);
+if (!existsSync(join(NABU, "profiles"))) throw new Error(`${NABU} is no checkout of Nabu`);
 
 type Json = null | boolean | number | string | Json[] | { [key: string]: Json };
 type Obj = { [key: string]: Json };
@@ -27,14 +27,11 @@ const write = (path: string, text: string): void => {
 };
 const fresh = (path: string): void => rmSync(join(ROOT, path), { recursive: true, force: true });
 
-/** The licence of every grammar here (LICENSE-DATA). */
-const DATA_LICENCE = "CC0-1.0";
 
 /** What an orthography states here; the rest of a Nabu profile (`match`, `input`, `fonts`...) stays in Nabu. */
 const ORTHOGRAPHY_KEYS = ["id", "lang", "exemplars", "exemplarsExtra", "letters", "correspondences", "sound", "stress", "spell", "writing", "shapes"];
 const LAYER_KEYS = ["id", "kind", "scheme", "lang", "spell"];
 const SCHEME_KEYS = ["id", "names", "language", "lang", "answer", "latin", "bound", "tones", "spell", "of", "ignores", "correspondences"];
-const LEXEME_DROP = ["image"];
 
 // ------------------------------------------------------------------------------------------------ YAML, as text
 
@@ -102,30 +99,10 @@ const orthographyData = (data: Obj): Obj => {
   return out;
 };
 
-/** A lexicon without the fields that are Nabu's: each a line of its entry, with the deeper or listed lines under it. */
-const lexiconText = (text: string): string => {
-  const out: string[] = [];
-  let cutting = false;
-  for (const line of text.split("\n")) {
-    if (new RegExp(`^  (?:${LEXEME_DROP.join("|")}):`, "u").test(line)) cutting = true;
-    else if (cutting && !/^(?:    |  - |   )/u.test(line)) cutting = false;
-    if (!cutting) out.push(line);
-  }
-  return out.join("\n");
-};
-
-const licensed = (text: string): string => text.replace(/^license: .*$/mu, `license: ${DATA_LICENCE}`).replace("(schemas/", "(../../schemas/");
-
 // ------------------------------------------------------------------------------------------------ languages
 
-fresh("languages");
 fresh("schemes");
-for (const lang of readdirSync(join(NABU, "lexicons"), { withFileTypes: true }).filter((d) => d.isDirectory()).map((d) => d.name).sort()) {
-  write(`languages/${lang}/language.yaml`, licensed(nabu(`lexicons/${lang}/language.yaml`)));
-  write(`languages/${lang}/lexemes.yaml`, licensed(lexiconText(nabu(`lexicons/${lang}/lexemes.yaml`))));
-}
-write("languages/gloss-labels.yaml", licensed(nabu("lexicons/gloss-labels.yaml")).replace("(../../schemas/", "(../schemas/"));
-
+for (const lang of readdirSync(join(ROOT, "languages")).filter((f) => !f.includes("."))) fresh(`languages/${lang}/orthographies`);
 for (const f of files("profiles", ".yaml")) {
   const text = nabu(`profiles/${f}`);
   const data = parse(text) as Obj;
@@ -145,17 +122,6 @@ const only = (s: Obj, keys: readonly string[]): void => {
   for (const k of Object.keys(p)) if (!keys.includes(k)) delete p[k];
   if (Array.isArray(s["required"])) s["required"] = s["required"].filter((k) => keys.includes(k as string));
 };
-/** Every `$ref` under a value. */
-const refs = (v: Json, into: Set<string> = new Set()): Set<string> => {
-  if (Array.isArray(v)) v.forEach((x) => refs(x, into));
-  else if (isObj(v)) for (const [k, x] of Object.entries(v)) k === "$ref" && typeof x === "string" ? into.add(x) : refs(x, into);
-  return into;
-};
-
-const language = schema("language");
-const lexicon = schema("lexicon");
-for (const k of LEXEME_DROP) delete properties((lexicon["$defs"] as Obj)["Lexeme"] as Obj)[k];
-
 const orthography = schema("orthography-profile");
 {
   const p = properties(orthography);
@@ -173,42 +139,34 @@ const orthography = schema("orthography-profile");
 }
 const scheme = schema("reading-scheme");
 only(scheme, SCHEME_KEYS);
-const labels = schema("gloss-labels");
-const common = schema("common");
-common["title"] = "Common definitions";
-
-const documents: Readonly<Record<string, Obj>> = { language, lexicon, orthography, "reading-scheme": scheme, "gloss-labels": labels };
-const RENAMED: Readonly<Record<string, string>> = { "orthography-profile": "orthography" };
-/** Drops the definitions no document reaches, following references from file to file. */
-{
-  const all: Readonly<Record<string, Obj>> = { common, language, lexicon, "orthography-profile": orthography, "reading-scheme": scheme, "gloss-labels": labels };
+/** A schema without the definitions that nothing in it reaches, nor any `others` that another names. */
+const pruned = (doc: Obj, others: readonly string[] = []): Obj => {
+  const all = (doc["$defs"] ?? {}) as Obj;
   const reached = new Set<string>();
-  const follow = (v: Json, from: string): void => {
-    for (const ref of refs(v)) {
-      const [file = "", pointer = ""] = ref.split("#");
-      const doc = file === "" ? from : file.replace(".schema.json", "");
-      const name = pointer.replace("/$defs/", "");
-      const def = ((all[doc]?.["$defs"] ?? {}) as Obj)[name];
-      if (def === undefined) throw new Error(`${from}: ${ref} is nowhere`);
-      if (reached.has(`${doc}#${name}`)) continue;
-      reached.add(`${doc}#${name}`);
-      follow(def, doc);
-    }
+  const follow = (v: Json): void => {
+    if (Array.isArray(v)) v.forEach(follow);
+    else if (isObj(v))
+      for (const [k, x] of Object.entries(v)) {
+        const name = k === "$ref" && typeof x === "string" && x.startsWith("#/$defs/") ? x.slice(8) : undefined;
+        if (name === undefined) follow(x);
+        else if (!reached.has(name)) {
+          reached.add(name);
+          follow(all[name] as Json);
+        }
+      }
   };
-  for (const [name, { $defs: _defs, ...root }] of Object.entries(all)) follow(root as Obj, name);
-  // Named by the engine's own answers, not by any document.
-  follow({ $ref: "#/$defs/PartId" }, "common");
-  for (const [name, doc] of Object.entries(all)) {
-    const defs = (doc["$defs"] ?? {}) as Obj;
-    for (const d of Object.keys(defs)) if (!reached.has(`${name}#${d}`)) delete defs[d];
-    if (Object.keys(defs).length === 0) delete doc["$defs"];
-  }
-}
-
-fresh("schemas");
-for (const [name, doc] of Object.entries({ common, ...documents })) {
+  const { $defs: _defs, ...root } = doc;
+  follow(root);
+  for (const name of others) follow({ $ref: `#/$defs/${name}` });
+  return reached.size === 0 ? root : { ...doc, $defs: Object.fromEntries(Object.entries(all).filter(([k]) => reached.has(k))) };
+};
+/** The definitions of an orthography that a reading scheme names. */
+const namedIn = (doc: Obj): string[] => [...JSON.stringify(doc).matchAll(/orthography-profile\.schema\.json#\/\$defs\/(\w+)/gu)].map((m) => m[1] as string);
+// Definitions both reach are in schemas/common.schema.json, which is written here: tools/codegen.ts fails where one is missing.
+const RENAMED: Readonly<Record<string, string>> = { "orthography-profile": "orthography" };
+for (const [name, doc] of Object.entries({ orthography, "reading-scheme": scheme })) {
   doc["$id"] = `https://katantra.invalid/schemas/v1/${name}.schema.json`;
-  const text = JSON.stringify(doc, null, 2)
+  const text = JSON.stringify(pruned(doc, name === "orthography" ? namedIn(scheme) : []), null, 2)
     .replace(/(orthography-profile)(?=\.schema\.json)/gu, (m) => RENAMED[m] ?? m)
     // Invisible characters are written as escapes, never literally.
     .replace(/[\u00AD\u061C\u180E\u200B-\u200F\u202A-\u202E\u2060-\u2064\u2066-\u2069\uFEFF]/gu, (c) => `\\u${c.charCodeAt(0).toString(16).padStart(4, "0")}`);
@@ -240,6 +198,6 @@ for (const f of files("conformance", ".json").filter((x) => VECTOR_FILES.test(x)
 }
 
 const commit = execFileSync("git", ["-C", NABU, "rev-parse", "HEAD"], { encoding: "utf8" }).trim();
-const dirty = execFileSync("git", ["-C", NABU, "status", "--porcelain", "lexicons", "profiles", "schemas", "conformance"], { encoding: "utf8" }) !== "";
+const dirty = execFileSync("git", ["-C", NABU, "status", "--porcelain", "profiles", "schemas", "conformance"], { encoding: "utf8" }) !== "";
 write("nabu.json", `${JSON.stringify({ commit, ...(dirty && { dirty }) }, null, 2)}\n`);
 console.log(`synced from ${basename(NABU)} ${commit.slice(0, 10)}${dirty ? " (with uncommitted changes)" : ""}`);

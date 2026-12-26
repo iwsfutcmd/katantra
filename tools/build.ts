@@ -3,6 +3,7 @@
  * reader, the schemas and the spec, and a manifest with every file's checksum. Languages are built side by side.
  *
  *     node tools/build.ts [--only jv,uz]
+ *     node tools/build.ts --source          # dist-source/: only what ships as it is written, in a second
  */
 import { execFile, execFileSync } from "node:child_process";
 import { createHash } from "node:crypto";
@@ -14,7 +15,8 @@ import type { GrammarFile } from "../engine/src/index.ts";
 import { documents, grammarOf, languages, ROOT, version } from "./sources.ts";
 import { joined, leftOut, sliceOf, type Sliced } from "./tables.ts";
 
-const DIST = join(ROOT, "dist");
+const SOURCE = process.argv.includes("--source");
+const DIST = join(ROOT, SOURCE ? "dist-source" : "dist");
 const write = (path: string, text: string): void => {
   mkdirSync(dirname(join(DIST, path)), { recursive: true });
   writeFileSync(join(DIST, path), text);
@@ -41,8 +43,33 @@ if (at > 0) {
 
 async function main(): Promise<void> {
 rmSync(DIST, { recursive: true, force: true });
-mkdirSync(join(DIST, "engine"), { recursive: true });
+mkdirSync(DIST, { recursive: true });
 
+const lines: Record<string, unknown> = SOURCE ? Object.fromEntries(languages().map((id) => [id, {}])) : await made();
+
+for (const f of readdirSync(join(ROOT, "schemas"))) cpSync(join(ROOT, "schemas", f), join(DIST, "schemas", f));
+cpSync(join(ROOT, "spec"), join(DIST, "spec"), { recursive: true });
+// The languages as they are written (spec/README.md, "Sources").
+cpSync(join(ROOT, "languages"), join(DIST, "languages"), { recursive: true });
+// The engine as it is written, for a TypeScript project that builds its own (it takes only what it uses of it).
+cpSync(join(ROOT, "engine/src"), join(DIST, "engine/src"), { recursive: true });
+cpSync(join(ROOT, "tools/vendor.py"), join(DIST, "vendor.py"));
+cpSync(join(ROOT, "python/katantra.py"), join(DIST, "python/katantra.py"));
+for (const f of ["LICENSE-MIT", "LICENSE-APACHE", "LICENSE-DATA"]) cpSync(join(ROOT, f), join(DIST, f));
+
+const walk = (dir: string): readonly string[] =>
+  readdirSync(join(DIST, dir)).sort().flatMap((f) => {
+    const path = dir === "" ? f : `${dir}/${f}`;
+    return statSync(join(DIST, path)).isDirectory() ? walk(path) : [path];
+  });
+const files = Object.fromEntries(walk("").map((path) => [path, { sha256: createHash("sha256").update(readFileSync(join(DIST, path))).digest("hex"), bytes: statSync(join(DIST, path)).size }]));
+write("manifest.json", `${JSON.stringify({ format: 1, version: version(), commit: commit(), languages: Object.fromEntries(Object.entries(lines).sort(([a], [b]) => (a < b ? -1 : 1))), files }, null, 1)}\n`);
+console.log(`${SOURCE ? "dist-source" : "dist"}/: ${Object.keys(files).length} files, ${Object.keys(lines).length} languages`);
+}
+
+/** What is made from the sources: the engine in one file, the grammars as JSON and the tables. What the manifest says of each language. */
+async function made(): Promise<Record<string, unknown>> {
+mkdirSync(join(DIST, "engine"), { recursive: true });
 const notice = `/* katantra ${version()}, MIT OR Apache-2.0. Contains unicode-segmenter (MIT, (c) Hyeseong Kim), with Unicode data (Unicode-3.0). */`;
 const shared = { bundle: true, minify: true, target: "es2022", charset: "ascii", legalComments: "none", banner: { js: notice }, logLevel: "warning" } as const;
 await Promise.all([
@@ -71,8 +98,8 @@ await Promise.all(
       const text = await new Promise<string>((done, fail) => {
         execFile(process.execPath, [import.meta.filename, "--slice", id, String(part), String(of)], { maxBuffer: 1 << 28 }, (e, stdout, stderr) => (e ? fail(new Error(`${id}: ${stderr || e.message}`)) : done(stdout)));
       });
-      const made = JSON.parse(text) as Sliced | null;
-      if (made !== null) slices.get(id)?.push(made);
+      const slice = JSON.parse(text) as Sliced | null;
+      if (slice !== null) slices.get(id)?.push(slice);
     }
   }),
 );
@@ -102,21 +129,5 @@ for (const [id, file] of grammars) {
     }),
   };
 }
-
-for (const f of readdirSync(join(ROOT, "schemas"))) cpSync(join(ROOT, "schemas", f), join(DIST, "schemas", f));
-cpSync(join(ROOT, "spec"), join(DIST, "spec"), { recursive: true });
-// The engine as it is written, for a TypeScript project that builds its own (it takes only what it uses of it).
-cpSync(join(ROOT, "engine/src"), join(DIST, "engine/src"), { recursive: true });
-cpSync(join(ROOT, "tools/vendor.py"), join(DIST, "vendor.py"));
-cpSync(join(ROOT, "python/katantra.py"), join(DIST, "python/katantra.py"));
-for (const f of ["LICENSE-MIT", "LICENSE-APACHE", "LICENSE-DATA"]) cpSync(join(ROOT, f), join(DIST, f));
-
-const walk = (dir: string): readonly string[] =>
-  readdirSync(join(DIST, dir)).sort().flatMap((f) => {
-    const path = dir === "" ? f : `${dir}/${f}`;
-    return statSync(join(DIST, path)).isDirectory() ? walk(path) : [path];
-  });
-const files = Object.fromEntries(walk("").map((path) => [path, { sha256: createHash("sha256").update(readFileSync(join(DIST, path))).digest("hex"), bytes: statSync(join(DIST, path)).size }]));
-write("manifest.json", `${JSON.stringify({ format: 1, version: version(), commit: commit(), languages: Object.fromEntries(Object.entries(lines).sort(([a], [b]) => (a < b ? -1 : 1))), files }, null, 1)}\n`);
-console.log(`dist/: ${Object.keys(files).length} files, ${wanted.length} languages`);
+return lines;
 }

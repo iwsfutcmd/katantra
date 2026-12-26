@@ -20,6 +20,16 @@ for (const { path, schema, data } of docs) {
   if (schema === "reading-scheme" && basename(path) !== `${id}.yaml`) problems.push(`${path}: its id is ${id}`);
 }
 
+// Lexemes stand in the order of their ids, each once, so that an entry has one place and two edits rarely meet.
+for (const { path, schema, data } of docs) {
+  if (schema === "vocalization" && basename(path) !== `${(data as { orthography: string }).orthography.replace("/", ".")}.yaml`) problems.push(`${path}: its orthography is ${(data as { orthography: string }).orthography}`);
+  if (schema !== "lexicon") continue;
+  const ids = (data as { lexemes: { id: string }[] }).lexemes.map((l) => l.id);
+  ids.forEach((id, i) => {
+    if (i > 0 && !((ids[i - 1] as string) < id)) problems.push(`${path}: ${id} stands after ${String(ids[i - 1])}`);
+  });
+}
+
 const INVISIBLE = /[\u0000-\u0008\u000B-\u001F\u007F-\u009F\u00AD\u061C\u180E\u200B-\u200F\u202A-\u202E\u2060-\u2064\u2066-\u2069\uFEFF]/u;
 const walk = (dir: string): readonly string[] => readdirSync(join(ROOT, dir)).filter((f) => f !== "__pycache__").flatMap((f) => (statSync(join(ROOT, dir, f)).isDirectory() ? walk(`${dir}/${f}`) : [`${dir}/${f}`]));
 for (const path of ["languages", "schemes", "schemas", "vectors", "spec", "engine/src", "tools"].flatMap(walk)) {
