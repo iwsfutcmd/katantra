@@ -15,13 +15,11 @@ The test for a piece of data: is it true of the language whoever asks, or a choi
 | number words, names, word lists with counts | clips, voices, speech models, pictures, fonts |
 | what the rules rest on: sources, notes, rulings | courses' review state |
 
-1. **All of it is here.** The sync still leaves out what Nabu knows of a language outside the grammars: docs/rules/, the
-   vowel marks of a course's words (courses/*/vocalization.yaml), the variants and contrasts inside a profile's `match`
+1. **All of it is here.** The sync still leaves out what Nabu knows of a language outside the grammars: docs/rules/, the variants and contrasts inside a profile's `match`
    and `normalize`, the Unihan and OpenCC tables, keyboard layouts.
-2. **It is written here.** Nabu's lexicons/, profiles/ and conformance/ become a copy, like the engine's, with a file of
-   the app's own fields beside it. In the two weeks to 2026-12-25, 117 of the 154 commits to Nabu's lexicons changed a
-   course too, so its tools (`forms prune`, corrections, the generators) must write to a Katantra checkout and bring the
-   copy up to date in one step. Each pull request there pins a commit here. To be done when the open stack has merged.
+2. **It is written here.** Words, rules, gloss labels and vocalizations are (2026-12-26): Nabu holds a copy, which its tools
+   edit and `vendor.py save` brings back. Next, Nabu's profiles/ (what they say of the language), profiles/schemes/ and
+   conformance/, which `tools/sync-nabu.ts` still copies here from there.
 3. **The other projects' data comes in**: number-compare's number words, transliterasi-jawa's word lists and murda and
    swara lists, cldr-rbt's transforms, glossword's lexicon.tsv. What comes from Wiktionary, Wikimedia (CC BY-SA) or Leipzig
    (CC BY) keeps its licence, in files of its own: it cannot be made CC0.

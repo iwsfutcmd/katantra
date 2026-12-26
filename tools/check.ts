@@ -2,6 +2,7 @@
 import { readdirSync, readFileSync, statSync } from "node:fs";
 import { basename, join } from "node:path";
 import { Ajv2020 } from "ajv/dist/2020.js";
+import { parse } from "yaml";
 import { createHost } from "../engine/src/host.ts";
 import { documents, grammarOf, languages, readSchema, ROOT, SCHEMAS } from "./sources.ts";
 
@@ -30,6 +31,20 @@ for (const { path, schema, data } of docs) {
   });
 }
 
+// tests/schemas/<schema>/{valid,invalid}/*.yaml: what each schema must take and must refuse.
+let examples = 0;
+for (const schema of readdirSync(join(ROOT, "tests/schemas"))) {
+  const validate = ajv.getSchema(`https://katantra.invalid/schemas/v1/${schema}.schema.json`);
+  if (validate === undefined) throw new Error(`tests/schemas/${schema}: no such schema`);
+  for (const kind of ["valid", "invalid"] as const) {
+    for (const file of readdirSync(join(ROOT, "tests/schemas", schema, kind))) {
+      const path = `tests/schemas/${schema}/${kind}/${file}`;
+      examples += 1;
+      if (validate(parse(readFileSync(join(ROOT, path), "utf8"))) !== (kind === "valid")) problems.push(`${path}: ${kind === "valid" ? ajv.errorsText(validate.errors) : "the schema takes it"}`);
+    }
+  }
+}
+
 const INVISIBLE = /[\u0000-\u0008\u000B-\u001F\u007F-\u009F\u00AD\u061C\u180E\u200B-\u200F\u202A-\u202E\u2060-\u2064\u2066-\u2069\uFEFF]/u;
 const walk = (dir: string): readonly string[] => readdirSync(join(ROOT, dir)).filter((f) => f !== "__pycache__").flatMap((f) => (statSync(join(ROOT, dir, f)).isDirectory() ? walk(`${dir}/${f}`) : [`${dir}/${f}`]));
 for (const path of ["languages", "schemes", "schemas", "vectors", "spec", "engine/src", "tools"].flatMap(walk)) {
@@ -55,4 +70,4 @@ if (problems.length > 0) {
   console.error(problems.join("\n"));
   process.exit(1);
 }
-console.log(`${docs.length} documents and ${languages().length} grammars are sound`);
+console.log(`${docs.length} documents and ${languages().length} grammars are sound, ${examples} schema examples as they should be`);
