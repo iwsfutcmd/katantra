@@ -4,9 +4,11 @@ Grammars as data, one engine, and built files that other projects copy in. READM
 
 ## Rules
 - Push straight to `main`.
+- **Everything we know about a language belongs here**, and apps use it (the owner, 2026-12-26). docs/plan.md has the test for
+  what is about the language and what is an app's own, and what has yet to move.
 - **The engine is written here**, and Nabu copies `engine/src` in (`packages/katantra` there). A change of behaviour is
   checked by the vectors here, then by Nabu's own tests: build, `vendor.py update` in a Nabu branch, and open its PR.
-- **Nabu is still the source of the grammars**: `languages/`, `schemes/`, `schemas/`, `vectors/`. Never edit them here:
+- **Until they move, Nabu is the source of the grammars**: `languages/`, `schemes/`, `schemas/`, `vectors/`. Never edit them here:
   change Nabu (by its own rules) and run `node tools/sync-nabu.ts ../nabu`, from the top of its stack of open PRs. A
   rule that needs a new field: the schema and a vector in a Nabu branch, sync, the engine here, then back to Nabu.
 - Data never needs the engine, and the engine never names a language: no list of letters, endings or ids in code.
