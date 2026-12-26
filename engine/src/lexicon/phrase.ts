@@ -855,21 +855,25 @@ export const findHeads = (lang: CompiledLanguage, words: readonly PhraseWord[], 
   // (hbo הָאָדָם מִתְהַלֵּךְ בַּגָּן, its subject stated: the garden is none; #30).
   const filled = new Set(words.flatMap((d) => (d.head !== undefined && d.rel !== undefined ? [`${d.head} ${d.rel}`] : [])));
   const hasCase = new Set(words.flatMap((d) => (d.rel === "case" && d.head !== undefined ? [d.head] : [])));
-  // One of the lexemes that are a verb's own pronoun (`among`: es me levanto) stands under the nearest head whose frame
-  // has that slot, still open, where the two merge unchanged; the frame is the evidence.
+  // One of the lexemes that are a verb's own pronoun (`among`: es me levanto) stands under the nearest word of
+  // a part of speech that takes one, where its frame has that slot and the two merge unchanged; the frame is the
+  // evidence. One whose slot is filled is passed over (es se duerme se lo lleva), one with no such slot is not: its
+  // pronoun is an object (te congelaste. No te veo).
   const byFrame = (i: number): { head: number; rel: string; evidence: ReadonlySet<string>; given: ReadonlySet<string> } | undefined => {
     const w = words[i] as PhraseWord;
     const id = lexemeId(baseOf(w)?.lexeme ?? "");
     const role = roles[posOf(w) ?? ""]?.on;
-    const rels = new Set((role === undefined ? [] : [role, ...(role.or ?? [])]).flatMap((c) => (c.rel !== undefined && c.among?.some((l) => lexemeId(l) === id) === true ? [c.rel] : [])));
+    const own = (role === undefined ? [] : [role, ...(role.or ?? [])]).filter((c) => c.rel !== undefined && c.among?.some((l) => lexemeId(l) === id) === true);
+    const rels = new Set(own.map((c) => c.rel as string));
     if (rels.size === 0) return undefined;
     const near = [...words.keys()].filter((j) => j !== i).sort((a, b) => Math.abs(a - i) - Math.abs(b - i) || b - a);
     for (const j of near) {
       const h = words[j] as PhraseWord;
+      if (!own.some((c) => c.pos === undefined || c.pos.some((p) => p === posOf(h)))) continue;
       const frame = lang.lexemes.get(lexemeId(baseOf(h)?.lexeme ?? ""))?.frame ?? {};
       const rel = Object.keys(frame).find((r) => rels.has(r));
-      if (rel === undefined) continue;
-      if (filled.has(`${h.n} ${rel}`)) return undefined;
+      if (rel === undefined) return undefined;
+      if (filled.has(`${h.n} ${rel}`) || [...takes.values()].some((ts) => ts.some((t) => t.head === h.n && t.rel === rel))) continue;
       const dependent: PhraseWord = { n: w.n, lexemes: w.lexemes, head: h.n, rel };
       const host: PhraseWord = { n: h.n, lexemes: h.lexemes };
       const made = realisePhrase(lang, i < j ? [dependent, host] : [host, dependent], options);

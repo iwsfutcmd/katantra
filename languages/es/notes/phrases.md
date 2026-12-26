@@ -187,6 +187,8 @@ a course sentence's tokens.
 | s.cf08.33: que begins a clause with a subject of its own (#472) | <bdi lang="es-Latn-CU">él sabe que ella está aquí</bdi> | 1 → 2 nsubj, 4 → 5 nsubj |  |
 | s.cf07.22: a reflexive verb's pronoun is its verb's (`frame`, #13) | <bdi lang="es-Latn-CU">él se llama Pepe</bdi> | 1 → 3 nsubj, 2 → 3 expl:pv |  |
 | s.u07.6: each under the nearest such verb (#13) | <bdi lang="es-Latn-CU">me levanto me baño y desayuno</bdi> | 1 → 2 expl:pv, 3 → 4 expl:pv |  |
+| s.u22.9: the second te is ver's object, no pronoun of congelarse (#13) | <bdi lang="es-Latn-CU">te congelaste no te veo</bdi> | 1 → 2 expl:pv |  |
+| s.u23.4: each its own (#13) | `camarón que se *dormirse,pres,3sg se lo *llevarse,pres,3sg` | 3 → 4 expl:pv, 5 → 7 expl:pv |  |
 | me-duele: no reflexive verb: none (#13) | <bdi lang="es-Latn-CU">me duele</bdi> | none |  |
 
 ## Left out

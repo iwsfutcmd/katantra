@@ -213,6 +213,8 @@ const FOUND = [
   ["s.cf08.33", "él *saber,pres,3sg que ella *estar,pres,3sg aquí", "que begins a clause with a subject of its own (#472)"],
   ["s.cf07.22", "él se *llamarse,pres,3sg pepe", "a reflexive verb's pronoun is its verb's (`frame`, #13)"],
   ["s.u07.6", "me *levantarse,pres,1sg me *bañarse,pres,1sg y *desayunar,pres,1sg", "each under the nearest such verb (#13)"],
+  ["s.u22.9", "te *congelarse,pret,2sg no te *ver,pres,1sg", "the second te is ver's object, no pronoun of congelarse (#13)"],
+  ["s.u23.4", "camarón que se *dormirse,pres,3sg se lo *llevarse,pres,3sg", "each its own (#13)"],
   ["me-duele", "me *doler,pres,3sg", "no reflexive verb: none (#13)"],
 ] as const;
 for (const [id, spec, why] of FOUND) {
