@@ -3,6 +3,7 @@
 The number words of 259 languages, 21 of them reconstructed, 0 to 100 as far as their sources go, one file a language (`schemas/numbers.schema.json`; how to
 read one: `spec/README.md`). From [number-compare](https://github.com/iwsfutcmd/number-compare), whose page compares them.
 
+- A file is named by its `id`, with `_` after a name Windows keeps for devices: `prn_.json` is Prasun. Read the `id` in the file.
 - Edit a file directly. Anything no source gives in that form is `"built": "word"` (or `"latin"`, where only its reading is), and
   `notes` says why. Leave a gap rather than guess an irregular form.
 - A reconstructed language is `ine-pro`, `gem-pro`: Wiktionary's code, or whose reconstruction it is (`ine-beekes`). Its tag says

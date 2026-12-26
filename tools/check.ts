@@ -1,4 +1,5 @@
 /** Checks the sources: each document against its schema, ids and file names, NFC, no literal invisible characters, and that each grammar opens. */
+import { execFileSync } from "node:child_process";
 import { readdirSync, readFileSync, statSync } from "node:fs";
 import { basename, dirname, join } from "node:path";
 import { Ajv2020 } from "ajv/dist/2020.js";
@@ -12,6 +13,9 @@ const ajv = new Ajv2020({ strict: true, allErrors: true });
 ajv.addKeyword({ keyword: "tsType", schemaType: "string" });
 for (const name of SCHEMAS) ajv.addSchema(readSchema(name));
 
+/** Windows keeps these names for devices (and they are languages: con is Cofán, prn Prasun), so a file named so has `_` after it. */
+const DEVICE = /^(?:con|prn|aux|nul|com\d|lpt\d)(?=\.|$)/iu;
+
 const docs = documents();
 for (const { path, schema, data } of docs) {
   const validate = ajv.getSchema(`https://katantra.invalid/schemas/v1/${schema}.schema.json`);
@@ -19,7 +23,7 @@ for (const { path, schema, data } of docs) {
   if (!validate(data)) problems.push(...(validate.errors ?? []).slice(0, 5).map((e) => `${path}${e.instancePath}: ${e.message ?? ""}`));
   const id = String((data as { id?: unknown }).id);
   if (schema === "orthography" && basename(path) !== `${id.replace("/", ".")}.yaml`) problems.push(`${path}: its id is ${id}`);
-  if (["reading-scheme", "keyboard-layout", "character-table", "numbers"].includes(schema) && basename(path).replace(/\.\w+$/u, "") !== id) problems.push(`${path}: its id is ${id}`);
+  if (["reading-scheme", "keyboard-layout", "character-table", "numbers"].includes(schema) && basename(path).replace(/\.\w+$/u, "") !== id.replace(DEVICE, "$&_")) problems.push(`${path}: its id is ${id}`);
 }
 
 // Lexemes stand in the order of their ids, each once, so that an entry has one place and two edits rarely meet.
@@ -85,6 +89,16 @@ for (const schema of readdirSync(join(ROOT, "tests/schemas"))) {
       if (validate(parse(readFileSync(join(ROOT, path), "utf8"))) !== (kind === "valid")) problems.push(`${path}: ${kind === "valid" ? ajv.errorsText(validate.errors) : "the schema takes it"}`);
     }
   }
+}
+
+// Every path can be checked out on Windows and macOS: no device's name, no character refused there, no two that differ only in case.
+const tracked = execFileSync("git", ["-C", ROOT, "ls-files", "-z", "--cached", "--others", "--exclude-standard"], { encoding: "utf8" }).split("\0").filter((f) => f !== "");
+const folded = new Map<string, string>();
+for (const path of tracked) {
+  if (path.split("/").some((part) => DEVICE.test(part) || /[<>:"\\|?*]|[. ]$/u.test(part))) problems.push(`${path}: Windows cannot have a file of this name`);
+  const twin = folded.get(path.toLowerCase());
+  if (twin !== undefined && twin !== path) problems.push(`${path}: differs from ${twin} only in case`);
+  folded.set(path.toLowerCase(), path);
 }
 
 const INVISIBLE = /[\u0000-\u0008\u000B-\u001F\u007F-\u009F\u00AD\u061C\u180E\u200B-\u200F\u202A-\u202E\u2060-\u2064\u2066-\u2069\uFEFF]/u;

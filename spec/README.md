@@ -57,7 +57,8 @@ the grammars' (`characters/README.md`).
 `numbers/<id>.json` holds a language's number words from 0 to 100, for many languages with no grammar here: each `text` in the script
 of its `tag`, `latin` in Latin letters, `strict` letter for letter where that differs, and `also` its other forms. In a file whose
 `tag` is Latin script `latin` is left out where it is the `text`; in any other, a word without it has no known reading. `built`
-marks what no source gives in that form. A tag with `-x-proto` is a reconstructed language's. CC BY-SA 4.0 (`numbers/README.md`).
+marks what no source gives in that form. Prasun's file is
+`prn_.json`, since Windows can have no `prn.json`: go by the `id` inside. A tag with `-x-proto` is a reconstructed language's. CC BY-SA 4.0 (`numbers/README.md`).
 
 `words/<id>/` holds lists of a language's words as TSV, and `lists.json` what each column is and each list's licence
 (`words/README.md`). `transforms/` holds transforms between scripts in CLDR's XML, for ICU or ICU4X (`transforms/README.md`).
