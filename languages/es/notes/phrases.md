@@ -10,8 +10,11 @@ merges onto its head's phrase as a lexeme merges onto its word, by its part of s
   side is not stated. In a copular sentence the subject depends on the copula (ser, estar), whose ending says its
   person, where UD would hang it on the predicate: a departure, as fa's and bar's.
 - A pronoun subject may be left out (`drop`): the ending says who is meant. Never one with words of its own (yo mismo),
-  and never a clitic (me, nos, se: `expl:pv`, `obj`) or a pronoun after comparative como (`obl`), which the source
+  and never a clitic (me, nos, se: `obj`) or a pronoun after comparative como (`obl`), which the source
   states on their tokens.
+- A reflexive verb's own pronoun (`expl:pv`: me levanto, te levantas, se levanta) is one word written as four lexemes,
+  me, te, nos and se (`among`): the one whose person and number its subject has, or, with the subject left out, the one
+  the verb's ending says. Its verb's `frame` has a slot for it, by which the merge finds it with no head stated (#13).
 - A determiner (`det`, before its noun) and an adjective (`amod`, either side) take the noun's gender and number
   (`agrees`). A predicative adjective (la casa es blanca) takes the subject's (below).
 
@@ -172,6 +175,9 @@ a course sentence's tokens.
 | s.cf05.10: a pronoun after its verb, in a Cuban question | <bdi lang="es-Latn-CU">qué tú sabes</bdi> | 2 → 3 nsubj |  |
 | s.u10.49: a subject two verbs could take: its own clause's (#472) | <bdi lang="es-Latn-CU">yo quiero ir pero no puedo</bdi> | 1 → 2 nsubj |  |
 | s.cf08.33: que begins a clause with a subject of its own (#472) | <bdi lang="es-Latn-CU">él sabe que ella está aquí</bdi> | 1 → 2 nsubj, 4 → 5 nsubj |  |
+| s.cf07.22: a reflexive verb's pronoun is its verb's (`frame`, #13) | <bdi lang="es-Latn-CU">él se llama Pepe</bdi> | 1 → 3 nsubj, 2 → 3 expl:pv |  |
+| s.u07.6: each under the nearest such verb (#13) | <bdi lang="es-Latn-CU">me levanto me baño y desayuno</bdi> | 1 → 2 expl:pv, 3 → 4 expl:pv |  |
+| me-duele: no reflexive verb: none (#13) | <bdi lang="es-Latn-CU">me duele</bdi> | none |  |
 
 ## Left out
 
@@ -194,6 +200,7 @@ adds the variants to the accept sets.
 | <bdi lang="es-Latn-CU">yo mismo hice</bdi>: yo with mismo of its own: stays | none |
 | <bdi lang="es-Latn-CU">él sabe que ella está aquí</bdi>: ella stays: él would be taken for the one who is here (#472); él may go | <bdi lang="es-Latn-CU">sabe que ella está aquí</bdi> |
 | <bdi lang="es-Latn-CU">yo quiero ir pero yo puedo</bdi>: the same person twice: either yo may go (#472) | <bdi lang="es-Latn-CU">yo quiero ir pero puedo</bdi><br><bdi lang="es-Latn-CU">quiero ir pero yo puedo</bdi><br><bdi lang="es-Latn-CU">quiero ir pero puedo</bdi> |
+| <bdi lang="es-Latn-CU">yo me levanto</bdi>: a reflexive verb: yo goes, me stays (#13) | <bdi lang="es-Latn-CU">me levanto</bdi> |
 
 ## Swapped
 
@@ -228,6 +235,12 @@ A value a token chose is kept only where the new lexeme `chooses` it too (#478):
 | <bdi lang="es-Latn-CU">yo soy el último</bdi>: el último: the article on an adjective | <bdi lang="es-Latn-CU">ella es la última</bdi><br><bdi lang="es-Latn-CU">ellas son las últimas</bdi><br><bdi lang="es-Latn-CU">ellos son los últimos</bdi><br><bdi lang="es-Latn-CU">nosotras somos las últimas</bdi><br><bdi lang="es-Latn-CU">nosotros somos los últimos</bdi><br><bdi lang="es-Latn-CU">tú eres el último</bdi><br><bdi lang="es-Latn-CU">usted es el último</bdi><br><bdi lang="es-Latn-CU">ustedes son los últimos</bdi><br><bdi lang="es-Latn-CU">él es el último</bdi> |
 | <bdi lang="es-Latn-CU">yo soy mi familia</bdi>: a group noun keeps its own number | <bdi lang="es-Latn-CU">ella es mi familia</bdi><br><bdi lang="es-Latn-CU">ellas son mi familia</bdi><br><bdi lang="es-Latn-CU">ellos son mi familia</bdi><br><bdi lang="es-Latn-CU">nosotras somos mi familia</bdi><br><bdi lang="es-Latn-CU">nosotros somos mi familia</bdi><br><bdi lang="es-Latn-CU">tú eres mi familia</bdi><br><bdi lang="es-Latn-CU">usted es mi familia</bdi><br><bdi lang="es-Latn-CU">ustedes son mi familia</bdi><br><bdi lang="es-Latn-CU">él es mi familia</bdi> |
 | <bdi lang="es-Latn-CU">nosotros somos hermanos</bdi>: a value the token chose of what its lexeme has is not the new one's (#478) | <bdi lang="es-Latn-CU">ella es hermana</bdi><br><bdi lang="es-Latn-CU">ellas son hermanas</bdi><br><bdi lang="es-Latn-CU">ellos son hermanos</bdi><br><bdi lang="es-Latn-CU">nosotras somos hermanas</bdi><br><bdi lang="es-Latn-CU">tú eres hermano</bdi><br><bdi lang="es-Latn-CU">usted es hermano</bdi><br><bdi lang="es-Latn-CU">ustedes son hermanos</bdi><br><bdi lang="es-Latn-CU">yo soy hermano</bdi><br><bdi lang="es-Latn-CU">él es hermano</bdi> |
+| <bdi lang="es-Latn-CU">yo me levanto</bdi>: a reflexive verb's pronoun is its subject's (#13) | <bdi lang="es-Latn-CU">ella se levanta</bdi><br><bdi lang="es-Latn-CU">ellas se levantan</bdi><br><bdi lang="es-Latn-CU">ellos se levantan</bdi><br><bdi lang="es-Latn-CU">nosotras nos levantamos</bdi><br><bdi lang="es-Latn-CU">nosotros nos levantamos</bdi><br><bdi lang="es-Latn-CU">tú te levantas</bdi><br><bdi lang="es-Latn-CU">usted se levanta</bdi><br><bdi lang="es-Latn-CU">ustedes se levantan</bdi><br><bdi lang="es-Latn-CU">él se levanta</bdi> |
+| <bdi lang="es-Latn-CU">él se levanta</bdi>: and from se (#13) | <bdi lang="es-Latn-CU">ellas se levantan</bdi><br><bdi lang="es-Latn-CU">ellos se levantan</bdi><br><bdi lang="es-Latn-CU">nosotras nos levantamos</bdi><br><bdi lang="es-Latn-CU">nosotros nos levantamos</bdi><br><bdi lang="es-Latn-CU">tú te levantas</bdi><br><bdi lang="es-Latn-CU">ustedes se levantan</bdi><br><bdi lang="es-Latn-CU">yo me levanto</bdi> |
+| <bdi lang="es-Latn-CU">nosotros nos reímos</bdi>: from nos (#13) | <bdi lang="es-Latn-CU">ella se ríe</bdi><br><bdi lang="es-Latn-CU">ellas se ríen</bdi><br><bdi lang="es-Latn-CU">ellos se ríen</bdi><br><bdi lang="es-Latn-CU">tú te ríes</bdi><br><bdi lang="es-Latn-CU">usted se ríe</bdi><br><bdi lang="es-Latn-CU">ustedes se ríen</bdi><br><bdi lang="es-Latn-CU">yo me río</bdi><br><bdi lang="es-Latn-CU">él se ríe</bdi> |
+| <bdi lang="es-Latn-CU">ella quiere ducharse</bdi>: never where its se is in the word: yo quiero ducharme (#13) | none |
+| <bdi lang="es-Latn-CU">ella va a ducharse</bdi>: nor here (#13) | none |
+| <bdi lang="es-Latn-CU">tú te llamas</bdi>: nor with a pronoun no relation joins to its verb (#13) | none |
 | <bdi lang="es-Latn-CU">nosotros comíamos</bdi>: the imperfect: yo, él and usted take sg.verb (comía) | <bdi lang="es-Latn-CU">ella comía</bdi><br><bdi lang="es-Latn-CU">ellas comían</bdi><br><bdi lang="es-Latn-CU">ellos comían</bdi><br><bdi lang="es-Latn-CU">tú comías</bdi><br><bdi lang="es-Latn-CU">usted comía</bdi><br><bdi lang="es-Latn-CU">ustedes comían</bdi><br><bdi lang="es-Latn-CU">yo comía</bdi><br><bdi lang="es-Latn-CU">él comía</bdi> |
 
 ## Another noun in a noun's place

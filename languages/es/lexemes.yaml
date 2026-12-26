@@ -178,6 +178,7 @@ lexemes:
   gloss: {en: to go to bed; to lie down}
   notes: {en: 'The o becomes ue when stressed: me acuesto, te acuestas, se acuesta.'}
   form: acostar+se
+  frame: {'expl:pv': {pos: [PRON], required: true}}
 - id: lexeme:además
   pos: ADV
   gloss: {en: besides; also; in addition}
@@ -540,6 +541,7 @@ lexemes:
   gloss: {en: to take a shower; to bathe}
   notes: {en: 'Cubans, like most Latin Americans, say bañarse for a shower; ducharse is more usual in Spain. Without se, bañar is to bathe someone else.'}
   form: bañar+se
+  frame: {'expl:pv': {pos: [PRON], required: true}}
 - id: lexeme:baño
   pos: NOUN
   gloss: {en: bathroom}
@@ -675,6 +677,7 @@ lexemes:
   form: brindis
 - id: lexeme:buena-vista
   pos: PROPN
+  feats: {Gender: Masc}  # the club's, el Buena Vista, not vista's. REVIEW (#13)
   gloss: {en: Buena Vista Social Club (a band and album)}
   notes: {en: 'Named after a 1940s members'' club in Marianao, Havana. In 1996 old masters of son and bolero recorded an album under the name; with Wim Wenders''s film (1999) it took Cuban music around the world.'}
   lexemes: [lexeme:bueno, lexeme:vista, lexeme:social, lexeme:club]  # a phrase (ADR 0170): bueno agreeing with vista, social with club
@@ -744,6 +747,7 @@ lexemes:
   gloss: {en: to fall (down); to drop (a call)}
   notes: {en: 'Se cayó la llamada: the call dropped. Se me cayó el teléfono: I dropped my phone (it fell from me). Cayó and cayeron are written with y.'}
   form: caer+se
+  frame: {'expl:pv': {pos: [PRON], required: true}}
 - id: lexeme:cafecito
   pos: NOUN
   gloss: {en: Cuban coffee; a shot of Cuban espresso}
@@ -869,6 +873,7 @@ lexemes:
   gloss: {en: to get married}
   notes: {en: 'Casarse con alguien: to marry someone. Casar (to marry) and cazar (to hunt) sound the same in Cuba; the spelling tells them apart.'}
   form: casar+se
+  frame: {'expl:pv': {pos: [PRON], required: true}}
 - id: lexeme:catedral
   pos: NOUN
   feats: {Gender: Fem}
@@ -1104,6 +1109,7 @@ lexemes:
   gloss: {en: to freeze}
   notes: {en: 'Te congelaste: you froze (on the screen). Se congeló la imagen; se congeló el agua. With g before e: con-ge-lar.'}
   form: congelar+se
+  frame: {'expl:pv': {pos: [PRON], required: true}}
 - id: lexeme:congrí
   pos: NOUN
   semantic: [mass]  # REVIEW (#588)
@@ -1269,6 +1275,7 @@ lexemes:
   gloss: {en: to take care of yourself}
   notes: {en: '¡Cuídate (mucho)!: take care!, how a Cuban family says goodbye. Cuídate carries an accent. Without se, cuidar a alguien is to look after someone.'}
   form: cuidar+se
+  frame: {'expl:pv': {pos: [PRON], required: true}}
 - id: lexeme:cultivar
   pos: VERB
   gloss: {en: to grow (crops); to cultivate}
@@ -1566,6 +1573,7 @@ lexemes:
   gloss: {en: to fall asleep; to doze off}
   notes: {en: 'Dormir is to sleep; dormirse is to drop off: me dormí en la guagua. Overslept is me quedé dormido. The o becomes ue (se duerme) and, in the past, u (se durmió).'}
   form: dormir+se
+  frame: {'expl:pv': {pos: [PRON], required: true}}
 - id: lexeme:dos
   pos: NUM
   feats: {NumType: Card}
@@ -1577,6 +1585,7 @@ lexemes:
   gloss: {en: to take a shower}
   notes: {en: 'Reflexive: me ducho, te duchas, se ducha. Cubans more often say bañarse for a shower; ducharse is understood everywhere.'}
   form: duchar+se
+  frame: {'expl:pv': {pos: [PRON], required: true}}
 - id: lexeme:dudar
   pos: VERB
   gloss: {en: to doubt}
@@ -1670,6 +1679,7 @@ lexemes:
   gloss: {en: to fall in love}
   notes: {en: 'Enamorarse de alguien: to fall in love with someone. De, not con: me enamoré de él.'}
   form: enamorar+se
+  frame: {'expl:pv': {pos: [PRON], required: true}}
 - id: lexeme:encantado
   pos: ADJ
   gloss: {en: nice to meet you; delighted}
@@ -2244,7 +2254,7 @@ lexemes:
   form: incluir
 - id: lexeme:industriales
   pos: PROPN
-  feats: {Gender: Masc}
+  feats: {Gender: Masc, Number: Plur}
   gloss: {en: Industriales (Havana's baseball team)}
   notes: {en: 'Los Industriales, also los Azules (the Blues): the most famous team of Cuba''s Serie Nacional, and the one every other province loves to beat. Ser de los Industriales: to root for them.'}
   form: Industriales
@@ -2340,6 +2350,7 @@ lexemes:
   - {feats: {Mood: Imp, Number: Sing, Person: '2', Polarity: Neg}, stem: vay, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
   - {feats: {Mood: Imp, Person: '3'}, stem: vay, status: listed, free: true, statement: {author: 'llm:claude@rules-es', status: draft}}
   - {feats: {Mood: Imp, Polarity: Neg}, stem: vay, status: listed, free: true, statement: {author: 'llm:claude@rules-es', status: draft}}
+  frame: {'expl:pv': {pos: [PRON], required: true}}
 - id: lexeme:izquierda
   pos: NOUN
   gloss: {en: left (side)}
@@ -2378,6 +2389,7 @@ lexemes:
   gloss: {en: to retire (from work)}
   notes: {en: 'Un jubilado, una jubilada: a retiree, like Abuelo Pepe. La jubilación: retirement, or the pension. Retirarse is heard too, above all of sportsmen and soldiers.'}
   form: jubilar+se
+  frame: {'expl:pv': {pos: [PRON], required: true}}
 - id: lexeme:juego
   pos: NOUN
   gloss: {en: game; match}
@@ -2457,6 +2469,7 @@ lexemes:
   gloss: {en: to get up}
   notes: {en: 'Reflexive: me levanto, te levantas, se levanta. To wake up is despertarse.'}
   form: levantar+se
+  frame: {'expl:pv': {pos: [PRON], required: true}}
 - id: lexeme:libertad
   pos: NOUN
   gloss: {en: freedom; liberty}
@@ -2497,6 +2510,7 @@ lexemes:
   pos: VERB
   gloss: {en: 'to be called (me llamo: I''m called)'}
   form: llamar+se
+  frame: {'expl:pv': {pos: [PRON], required: true}}
 - id: lexeme:llegar
   pos: VERB
   gloss: {en: to arrive; to get (somewhere)}
@@ -2517,6 +2531,7 @@ lexemes:
   gloss: {en: 'to take away; to carry off; llevarse bien: to get along'}
   notes: {en: 'Llevar is to take or carry; llevarse is to take away for good: la corriente se lo lleva. Me llevo bien con mi primo: I get along with my cousin.'}
   form: llevar+se
+  frame: {'expl:pv': {pos: [PRON], required: true}}
 - id: lexeme:llorar
   pos: VERB
   gloss: {en: to cry}
@@ -2911,6 +2926,7 @@ lexemes:
   form: morir+se
   forms:
   - {feats: {Tense: Past, VerbForm: Part}, stem: muert, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  frame: {'expl:pv': {pos: [PRON], required: true}}
 - id: lexeme:morro
   pos: PROPN
   feats: {Gender: Masc}
@@ -2953,6 +2969,7 @@ lexemes:
   form: mudar+se
   allomorphs:
   - {spelled: {es-Latn/standard: [mudar]}}
+  frame: {'expl:pv': {pos: [PRON], required: true}}
 - id: lexeme:muela
   pos: NOUN
   gloss: {en: 'molar (tooth); dar muela: to talk on and on (Cuban)'}
@@ -3614,6 +3631,7 @@ lexemes:
   gloss: {en: 'to behave (portarse bien: to behave yourself)'}
   notes: {en: '¡Pórtate bien!: what every Cuban mother says at the door, at any age. Portarse mal: to misbehave. Pórtate carries an accent.'}
   form: portar+se
+  frame: {'expl:pv': {pos: [PRON], required: true}}
 - id: lexeme:posible
   pos: ADJ
   gloss: {en: possible}
@@ -3735,6 +3753,7 @@ lexemes:
   gloss: {en: to stay; to remain}
   notes: {en: 'Quedarse en Cuba: to stay in Cuba. Without se, quedar is to be (somewhere) or to arrange to meet: ¿dónde queda? Me quedé dormido: I overslept.'}
   form: quedar+se
+  frame: {'expl:pv': {pos: [PRON], required: true}}
 - id: lexeme:querer
   pos: VERB
   classes: [e-ie, strong, fut-syncope]
@@ -3859,6 +3878,7 @@ lexemes:
   gloss: {en: to get together; to be reunited}
   notes: {en: 'Reunirse con alguien: to get together with someone. Reúne and reúnen carry an accent on the ú. Una reunión: a gathering or a meeting.'}
   form: reunir+se
+  frame: {'expl:pv': {pos: [PRON], required: true}}
 - id: lexeme:revolver
   pos: VERB
   classes: [o-ue]
@@ -3880,6 +3900,7 @@ lexemes:
   gloss: {en: to laugh}
   notes: {en: 'Reflexive: me río, te ríes, se ríe. In the past se rio: the RAE writes it without an accent since 2010 (one syllable), though many still write rió.'}
   form: reír+se
+  frame: {'expl:pv': {pos: [PRON], required: true}}
 - id: lexeme:rico
   pos: ADJ
   gloss: {en: delicious; tasty; rich}
@@ -3902,6 +3923,7 @@ lexemes:
   form: romper+se
   forms:
   - {feats: {Tense: Past, VerbForm: Part}, stem: rot, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  frame: {'expl:pv': {pos: [PRON], required: true}}
 - id: lexeme:ropa
   pos: NOUN
   semantic: [mass]  # REVIEW (#588)
@@ -3983,7 +4005,7 @@ lexemes:
 - id: lexeme:se
   pos: PRON
   'on': {at: after, pos: [VERB, AUX], complete: true, has: {VerbForm: Inf}, or: [{pos: [VERB, AUX], complete: true, has: {VerbForm: Ger}}, {pos: [VERB, AUX], complete: true, has: {Mood: Imp}}]}  # REVIEW: ADR 0166; joined after an infinitive, a gerund or a command (RAE, Ortografía 2010)
-  feats: {PronType: Prs, Reflex: 'Yes'}
+  feats: {Person: '3', PronType: Prs, Reflex: 'Yes'}
   gloss: {en: 'himself, herself, yourself (usted), themselves'}
   notes: {en: 'Se llama: his or her name is. Sé with an accent is I know.'}
   form: se
@@ -4037,6 +4059,7 @@ lexemes:
   gloss: {en: to sit down; to sit}
   notes: {en: 'E becomes ie: me siento, te sientas, se sienta. Me siento is also I feel (from sentirse): me siento bien. Telling someone to sit: siéntate (tú), siéntese (usted).'}
   form: sentar+se
+  frame: {'expl:pv': {pos: [PRON], required: true}}
 - id: lexeme:sentido
   pos: NOUN
   gloss: {en: 'sense; meaning; tener sentido: to make sense'}
@@ -4054,11 +4077,13 @@ lexemes:
   gloss: {en: 'to feel (well, ill, tired)'}
   notes: {en: 'Me siento bien, ¿cómo se siente usted? E becomes ie: siento, sientes. Without se, sentir is to feel something or to be sorry (lo siento). Me siento is also I sit down (sentarse).'}
   form: sentir+se
+  frame: {'expl:pv': {pos: [PRON], required: true}}
 - id: lexeme:separarse
   pos: VERB
   gloss: {en: to be separated; to split up}
   notes: {en: 'La familia se separó: the family was split up. Of a couple: to separate. Spelled with a after the p, like English separate.'}
   form: separar+se
+  frame: {'expl:pv': {pos: [PRON], required: true}}
 - id: lexeme:ser
   pos: AUX
   gloss: {en: 'to be (who or what): soy Daniel'}

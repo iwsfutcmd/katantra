@@ -288,6 +288,11 @@ export const realisePhrase = (lang: CompiledLanguage, words: readonly PhraseWord
       // base (the owner on #453: es familia, sk rodina, of the class group, keep their own number).
       const classes = base.value.semantic ?? [];
       for (const host of all) {
+        // Only one of the lexemes that are the one word standing here (`among`: es me, te, nos, se).
+        if (host.conditions.among?.some((l) => lexemeId(l) === base.value.id) === false) {
+          judged.push({ host, kind: "refuses", error: { kind: "attach", lexeme: base.value.id, rel: word.rel ?? "" } });
+          continue;
+        }
         if (host.conditions.at !== undefined && host.conditions.at !== side) {
           judged.push({ host, kind: "refuses", error: { kind: "attach", lexeme: base.value.id, at: host.conditions.at } });
           continue;
@@ -472,6 +477,18 @@ export const realisePhrase = (lang: CompiledLanguage, words: readonly PhraseWord
       base = next;
       baseEntry = put;
     }
+    // One of several lexemes that are the one word standing here (`among`: es me, te, nos, se): in a swap, one whose own
+    // values are no longer those it agrees with gives way to the first that fits. None that fits: refused, as it is.
+    if (remake && c?.among !== undefined) {
+      const fits = (l: Lexeme): boolean => agrees.every((d) => { const v = (lang.own.get(l.id) ?? l.feats ?? {})[d.feature]; return v === undefined || v.split(",").includes(d.value); });
+      const put = fits(baseEntry) ? undefined : c.among.flatMap((id) => lang.lexemes.get(lexemeId(id)) ?? []).find(fits);
+      if (put !== undefined) {
+        const next = putIn(lang, base, baseEntry, put);
+        word = { ...word, lexemes: word.lexemes.map((l) => (l === base ? next : l)) };
+        base = next;
+        baseEntry = put;
+      }
+    }
     const baseSwap = baseEntry.id === swappedFrom ? undefined : { added: baseEntry.id, removed: swappedFrom };
     // In a swap (`remake`), the features it agrees in that a lexeme it lists brings otherwise than its host's phrase
     // now has: those lexemes are taken away, as for what it marks, and found again with the host's values. So are those of
@@ -547,7 +564,8 @@ export const realisePhrase = (lang: CompiledLanguage, words: readonly PhraseWord
       const v = theirs.value.value;
       if (v !== undefined && !fitsGiven(g, v)) return err({ kind: "word", n, error: { kind: "twice", feature: f, lexemes: [g.by, lexemeId(headId)] } });
     }
-    const missingValues = agrees.filter((d) => given[d.feature] === undefined && !apart.has(d.feature) && ownDefault?.[d.feature] !== d.value);
+    // Nor is one an `among` lexeme has no value of (es se, one or several).
+    const missingValues = agrees.filter((d) => given[d.feature] === undefined && !(c?.among !== undefined && d.by === "agrees") && !apart.has(d.feature) && ownDefault?.[d.feature] !== d.value);
     if (missingValues.length === 0 && !marking) {
       const realised = realiseToken(lang, word.lexemes, realiseOptions);
       if (!realised.ok) return err({ kind: "word", n, error: realised.error });
@@ -828,10 +846,36 @@ export const findHeads = (lang: CompiledLanguage, words: readonly PhraseWord[], 
   // (hbo הָאָדָם מִתְהַלֵּךְ בַּגָּן, its subject stated: the garden is none; #30).
   const filled = new Set(words.flatMap((d) => (d.head !== undefined && d.rel !== undefined ? [`${d.head} ${d.rel}`] : [])));
   const hasCase = new Set(words.flatMap((d) => (d.rel === "case" && d.head !== undefined ? [d.head] : [])));
+  // One of the lexemes that are a verb's own pronoun (`among`: es me levanto) stands under the nearest head whose frame
+  // has that slot, still open, where the two merge unchanged; the frame is the evidence.
+  const byFrame = (i: number): { head: number; rel: string; evidence: ReadonlySet<string>; given: ReadonlySet<string> } | undefined => {
+    const w = words[i] as PhraseWord;
+    const id = lexemeId(baseOf(w)?.lexeme ?? "");
+    const role = roles[posOf(w) ?? ""]?.on;
+    const rels = new Set((role === undefined ? [] : [role, ...(role.or ?? [])]).flatMap((c) => (c.rel !== undefined && c.among?.some((l) => lexemeId(l) === id) === true ? [c.rel] : [])));
+    if (rels.size === 0) return undefined;
+    const near = [...words.keys()].filter((j) => j !== i).sort((a, b) => Math.abs(a - i) - Math.abs(b - i) || b - a);
+    for (const j of near) {
+      const h = words[j] as PhraseWord;
+      const frame = lang.lexemes.get(lexemeId(baseOf(h)?.lexeme ?? ""))?.frame ?? {};
+      const rel = Object.keys(frame).find((r) => rels.has(r));
+      if (rel === undefined) continue;
+      if (filled.has(`${h.n} ${rel}`)) return undefined;
+      const dependent: PhraseWord = { n: w.n, lexemes: w.lexemes, head: h.n, rel };
+      const host: PhraseWord = { n: h.n, lexemes: h.lexemes };
+      const made = realisePhrase(lang, i < j ? [dependent, host] : [host, dependent], options);
+      return made.ok && made.value.every((r) => r.added.length === 0 && r.removed.length === 0) ? { head: h.n, rel, evidence: new Set(), given: new Set() } : undefined;
+    }
+    return undefined;
+  };
   for (const [i, w] of words.entries()) {
     if (w.head !== undefined || w.rel !== undefined || hasCase.has(w.n) || marksItself(w)) continue;
     // Nor is a pronoun that is a clitic (a lexeme with `on`) its verb's subject by agreement: es me baño, nos bañamos.
-    if (isClitic(w)) continue;
+    if (isClitic(w)) {
+      const found = byFrame(i);
+      if (found !== undefined) takes.set(w.n, [found]);
+      continue;
+    }
     const pos = posOf(w);
     const on = pos === undefined ? undefined : roles[pos]?.on;
     if (on === undefined) continue;
@@ -1182,7 +1226,8 @@ const swapFindings = (lang: CompiledLanguage, before: readonly PhraseWord[], aft
  * remakes what agrees with what changed, a gender its head does not mark too (es él es cubano, ella es cubana) (`remake`: sk ja som brat, my sme bratia; a group noun keeps its number where
  * its role says so, `notSemantic`: my sme rodina).
  * Only a word that depends on a head marking something for it, in a phrase with no reflexive (a role's `binding`
- * `reflexive`, else UD Reflex=Yes: its antecedent, perhaps in a clause above, the merge does not join yet); never a
+ * `reflexive`, else UD Reflex=Yes: its antecedent, perhaps in a clause above, the merge does not join yet) but a verb's
+ * own pronoun, made again with its subject (`among`: es tú te levantas, él se levanta); never a
  * first person, in either number, where a first-person personal pronoun is no head's dependent in its clause (an
  * object: we are I and others, so it would need a reflexive; `clausesOf`, where a role states `binding`, else the
  * whole phrase) and the base was not a first person already (ADR 0183: a second person may be another addressee), nor a
@@ -1211,8 +1256,19 @@ export const swapsAt = (lang: CompiledLanguage, words: readonly PhraseWord[], n:
   // A reflexive (chg öz) agrees with its antecedent, which the merge does not join yet: ul öz kitābini oqudi would
   // become biz öz kitābini oquduq. Such a phrase is not swapped, whatever clause it stands in (a Turkic reflexive may
   // take its antecedent from a clause above).
-  const reflexive = words.some((w) => w.lexemes.some((l) => isReflexive(lang.lexemes.get(lexemeId(l.lexeme)))));
+  // One that is its verb's own pronoun and merges with it (`among`: es él se levanta) is made again with the subject. A
+  // verb whose frame has that slot, with no word merged there (es quiere ducharse, its se in the word; se está bañando,
+  // its se beside another verb), would keep the old subject's: not swapped either.
+  const ownPronoun = new Map(Object.entries(roles).flatMap(([pos, role]) => (role.on === undefined ? [] : [role.on, ...(role.on.or ?? [])]).flatMap((c) => (c.among !== undefined && c.rel !== undefined ? [[`${pos} ${c.rel}`, c.rel] as const] : []))));
+  const joinedPronoun = (w: PhraseWord): boolean => {
+    const pos = lang.lexemes.get(lexemeId(baseOf(w)?.lexeme ?? ""))?.pos;
+    return w.head !== undefined && w.rel !== undefined && ownPronoun.has(`${pos ?? ""} ${w.rel}`);
+  };
+  const reflexive = words.some((w) => !joinedPronoun(w) && w.lexemes.some((l) => isReflexive(lang.lexemes.get(lexemeId(l.lexeme)))));
   if (reflexive) return ok([]);
+  const ownRels = new Set(ownPronoun.values());
+  const apart = words.some((w) => Object.keys(lang.lexemes.get(lexemeId(baseOf(w)?.lexeme ?? ""))?.frame ?? {}).some((rel) => ownRels.has(rel) && !words.some((d) => d.head === w.n && d.rel === rel && joinedPronoun(d))));
+  if (apart) return ok([]);
   const { or, ...first } = on;
   const conditions: readonly MergeOn[] = [first, ...(or ?? []).map((c) => ({ ...c, at: on.at }) as MergeOn)];
   if (Object.keys(conditions[mine.host]?.marks ?? {}).length === 0) return ok([]);

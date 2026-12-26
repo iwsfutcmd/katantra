@@ -376,6 +376,9 @@
               "controller": {
                 "$ref": "#/$defs/UdRelation"
               },
+              "among": {
+                "$ref": "#/$defs/Among"
+              },
               "required": {
                 "const": true
               },
@@ -453,6 +456,9 @@
           "description": "In a phrase, values its host word may also have because of this word, where neither has a value of the feature (ADR 0189, Proposed: a chg numeral leaves its noun singular, or takes it in the plural for emphasis, Eckmann 1966 §94: toqquz at, toqquz atlar; bir, singular itself, opens none). Read by core `phraseVariants` alone, so the accept sets take both: the host is made with the values by the one merge, and what agrees with it follows.",
           "$ref": "#/$defs/UdFeatures"
         },
+        "among": {
+          "$ref": "#/$defs/Among"
+        },
         "required": {
           "description": "In a phrase, with `rel` and `controller`: a head these conditions hold of, read with its dependent by `controller`, must have a word by this relation (ADR 0188, Proposed: sk's -l form with a first or second person subject takes its auxiliary, ja som bola, never ja bola; a third person none). As a verb frame's `required` slot, but asked by what the head and its subject are, not by the head's lexeme. Says nothing where the head has no dependent by `controller` (a subject left out).",
           "const": true
@@ -524,6 +530,15 @@
             "after"
           ]
         }
+      }
+    },
+    "Among": {
+      "description": "In a phrase, with `agrees`: the lexemes that are, between them, the one word that stands here, each written for some values of what it agrees in (es me, te, nos and se, a reflexive verb's pronoun). Only one of them merges here. A value one of them has must be the one it agrees with; a feature it has no value of says nothing (es se: the third person, one or several). Where a swap changes what it agrees with (`swapsAt`, `putsAt`), the first of them that fits takes its place: tú te levantas, él se levanta. `findHeads` finds one under the nearest head whose `frame` has a slot of this relation.",
+      "type": "array",
+      "minItems": 2,
+      "uniqueItems": true,
+      "items": {
+        "$ref": "#/$defs/LexemeId"
       }
     },
     "UdRelation": {

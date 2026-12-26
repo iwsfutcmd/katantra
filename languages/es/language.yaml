@@ -100,6 +100,16 @@ phrase:
         has: {VerbForm: Fin}
         lacks: [Person]
         marks: {Person: Person, Number: Number}
+      # A reflexive verb's own pronoun (me levanto, te levantas, se levanta) is its subject's, or, with the subject left
+      # out, the one its verb's ending says. Se is the third person's, one or several. REVIEW (#13).
+      - rel: expl:pv
+        pos: [VERB]
+        controller: nsubj
+        agrees: [Person, Number]
+        among: ['lexeme:me', 'lexeme:te', 'lexeme:nos', 'lexeme:se']
+      # A complement with a word of its own before it (con él, como tú), stated on the token, as a noun's. REVIEW (#13).
+      - rel: obl
+        pos: [VERB, AUX]
     notes: {en: 'A subject pronoun marks its person and number on its verb: yo hablo, tú hablas, nosotros hablamos. It may be left out (hablo), since the ending says who is meant; Cuban Spanish keeps it more than most (¿Qué tú quieres?). Usted and ustedes take the third person. Beside a verb whose ending says only that it is one person (yo iría, yo era: I, he or she) it is as much the subject, but is not left out: nothing else would say who. REVIEW.'}
   NOUN:
     'on':
@@ -171,6 +181,11 @@ phrase:
   # que (than) stand before a noun compared. One opening the sentence leaves its clause and the next together.
   SCONJ:
     clause: {lacks: ['lexeme:como.like', 'lexeme:que.than']}
+    # Como and que of a comparison stand before what is compared, as a preposition does (como él, más que yo). REVIEW (#13)
+    'on':
+      rel: case
+      at: before
+      pos: [NOUN, PROPN, PRON, ADJ, DET, NUM]
     notes: {en: 'A subordinator ends the clause it stands in: in él sabe que ella está aquí each verb has its own subject.'}
   ADP:
     'on':

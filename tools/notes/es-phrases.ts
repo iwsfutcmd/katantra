@@ -108,8 +108,11 @@ merges onto its head's phrase as a lexeme merges onto its word, by its part of s
   side is not stated. In a copular sentence the subject depends on the copula (ser, estar), whose ending says its
   person, where UD would hang it on the predicate: a departure, as fa's and bar's.
 - A pronoun subject may be left out (\`drop\`): the ending says who is meant. Never one with words of its own (yo mismo),
-  and never a clitic (me, nos, se: \`expl:pv\`, \`obj\`) or a pronoun after comparative como (\`obl\`), which the source
+  and never a clitic (me, nos, se: \`obj\`) or a pronoun after comparative como (\`obl\`), which the source
   states on their tokens.
+- A reflexive verb's own pronoun (\`expl:pv\`: me levanto, te levantas, se levanta) is one word written as four lexemes,
+  me, te, nos and se (\`among\`): the one whose person and number its subject has, or, with the subject left out, the one
+  the verb's ending says. Its verb's \`frame\` has a slot for it, by which the merge finds it with no head stated (#13).
 - A determiner (\`det\`, before its noun) and an adjective (\`amod\`, either side) take the noun's gender and number
   (\`agrees\`). A predicative adjective (la casa es blanca) takes the subject's (below).
 
@@ -199,6 +202,9 @@ const FOUND = [
   ["s.cf05.10", "Qué tú *saber,pres,2sg", "a pronoun after its verb, in a Cuban question"],
   ["s.u10.49", "yo *querer,pres,1sg *ir,inf pero no *poder,pres,1sg", "a subject two verbs could take: its own clause's (#472)"],
   ["s.cf08.33", "él *saber,pres,3sg que ella *estar,pres,3sg aquí", "que begins a clause with a subject of its own (#472)"],
+  ["s.cf07.22", "él se *llamarse,pres,3sg pepe", "a reflexive verb's pronoun is its verb's (`frame`, #13)"],
+  ["s.u07.6", "me *levantarse,pres,1sg me *bañarse,pres,1sg y *desayunar,pres,1sg", "each under the nearest such verb (#13)"],
+  ["me-duele", "me *doler,pres,3sg", "no reflexive verb: none (#13)"],
 ] as const;
 for (const [id, spec, why] of FOUND) {
   const words = parsePhrase(spec.replace("Qué ", "qué "));
@@ -243,6 +249,7 @@ const VARIANTS = [
   ["yo-mismo", "yo>3:nsubj *mismo,masc,sg>1:det *hacer,pret,1sg", "yo with mismo of its own: stays"],
   ["s.cf08.33", "él>2:nsubj *saber,pres,3sg que ella>5:nsubj *estar,pres,3sg aquí", "ella stays: él would be taken for the one who is here (#472); él may go"],
   ["s.u10.49/yo", "yo>2:nsubj *querer,pres,1sg *ir,inf pero yo>6:nsubj *poder,pres,1sg", "the same person twice: either yo may go (#472)"],
+  ["yo-me-levanto", "yo>3:nsubj me>3:expl:pv *levantarse,pres,1sg", "a reflexive verb: yo goes, me stays (#13)"],
 ] as const;
 for (const [id, spec, why] of VARIANTS) {
   const words = parsePhrase(spec);
@@ -291,6 +298,12 @@ const SWAPS = [
   ["yo-ultimo", "yo>2:nsubj *ser,pres,1sg *el,masc,sg>4:det *último,masc,sg>2:xcomp", "el último: the article on an adjective"],
   ["yo-familia", "yo>2:nsubj *ser,pres,1sg *mi,fem,sg>4:det *familia,sg>2:xcomp", "a group noun keeps its own number"],
   ["nosotros-number", "nosotros@Number=Plur>2:nsubj *ser,pres,1pl *hermano,masc,pl>2:xcomp", "a value the token chose of what its lexeme has is not the new one's (#478)"],
+  ["yo-me-levanto", "yo>3:nsubj me>3:expl:pv *levantarse,pres,1sg", "a reflexive verb's pronoun is its subject's (#13)"],
+  ["él-se-levanta", "él>3:nsubj se>3:expl:pv *levantarse,pres,3sg", "and from se (#13)"],
+  ["nosotros-nos-reímos", "nosotros>3:nsubj nos@Number=Plur>3:expl:pv *reírse,pres,1pl", "from nos (#13)"],
+  ["ella-ducharse", "ella>2:nsubj *querer,pres,3sg *ducharse,inf", "never where its se is in the word: yo quiero ducharme (#13)"],
+  ["ella-ir-a-ducharse", "ella>2:nsubj *ir,pres,3sg a *ducharse,inf", "nor here (#13)"],
+  ["tú-te-veo", "tú>3:nsubj te *llamarse,pres,2sg", "nor with a pronoun no relation joins to its verb (#13)"],
   ["nosotros-impf", "nosotros>2:nsubj *comer,impf,1pl", "the imperfect: yo, él and usted take sg.verb (comía)"],
 ] as const;
 for (const [id, spec, why] of SWAPS) {
