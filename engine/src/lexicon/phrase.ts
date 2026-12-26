@@ -1179,7 +1179,7 @@ const swapFindings = (lang: CompiledLanguage, before: readonly PhraseWord[], aft
  * The phrases made by putting in word `n`'s place each lexeme that differs from its base only in what a head marks
  * for it (chg: man for ular as a subject, both PronType=Prs; never kim, an interrogative): the word keeps its other
  * lexemes, and the one merge across words makes the head mark the new values (kättim for män, kättilär for ular), and
- * remakes what agrees with what changed (`remake`: sk ja som brat, my sme bratia; a group noun keeps its number where
+ * remakes what agrees with what changed, a gender its head does not mark too (es él es cubano, ella es cubana) (`remake`: sk ja som brat, my sme bratia; a group noun keeps its number where
  * its role says so, `notSemantic`: my sme rodina).
  * Only a word that depends on a head marking something for it, in a phrase with no reflexive (a role's `binding`
  * `reflexive`, else UD Reflex=Yes: its antecedent, perhaps in a clause above, the merge does not join yet); never a
@@ -1218,9 +1218,20 @@ export const swapsAt = (lang: CompiledLanguage, words: readonly PhraseWord[], n:
   // What a head of any of its hosts marks for it (chg siz's Polite is marked on a verb, not on a predicate): a lexeme
   // differing from the base only there may stand in its place.
   const marked = new Set(conditions.flatMap((c) => Object.keys(c.marks ?? {})));
+  // What is said of it agrees in more than its head marks (es: ella es cubana, a gender no Spanish verb writes): a role
+  // read off a `controller` by this word's relation. A lexeme differing there may stand in its place too, but one that
+  // differs in nothing its head marks only where another word is written otherwise for it (él es cubano, ella es
+  // cubana; never él habla, ella habla).
+  const said = new Set(
+    Object.values(roles).flatMap((role) => {
+      if (role.on === undefined) return [];
+      const { or: alternatives, ...head } = role.on;
+      return [head, ...(alternatives ?? [])].flatMap((c) => (c.controller !== undefined && c.controller === word.rel ? (c.agrees ?? []) : []));
+    }).filter((f) => !marked.has(f)),
+  );
   const own = (feats: Readonly<Record<string, string>> | undefined, keep: boolean): string =>
     Object.entries(feats ?? {})
-      .filter(([f]) => marked.has(f) === keep)
+      .filter(([f]) => marked.has(f) === keep && !said.has(f))
       .sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0))
       .map(([f, v]) => `${f}=${v}`)
       .join("|");
@@ -1277,7 +1288,9 @@ export const swapsAt = (lang: CompiledLanguage, words: readonly PhraseWord[], n:
   );
   const out: PhraseSwap[] = [];
   for (const [id, other] of [...lang.lexemes].sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0))) {
-    if (id === lexemeId(base.lexeme) || other.pos !== entry.pos || own(other.feats, false) !== rest || own(other.feats, true) === values) continue;
+    if (id === lexemeId(base.lexeme) || other.pos !== entry.pos || own(other.feats, false) !== rest) continue;
+    const alike = own(other.feats, true) === values;
+    if (alike && [...said].every((f) => other.feats?.[f] === entry.feats?.[f])) continue;
     // A clitic is no free word's stand-in, nor a free word a clitic's: a lexeme that merges onto a host (`on`: es nos,
     // me, te) never takes the place of one that does not (nosotros, yo), nor the other way (es #49: Nos volvimos).
     if ((other.on === undefined) !== (entry.on === undefined)) continue;
@@ -1310,6 +1323,8 @@ export const swapsAt = (lang: CompiledLanguage, words: readonly PhraseWord[], n:
       // A value chosen that changes nothing the phrase writes is the plain lexeme's phrase again (sk vy ste rodina).
       const forms = (ws: readonly PhraseRealisedWord[]): string => JSON.stringify(ws.map((x) => x.realisation.form));
       if (chosen !== undefined && out.some((o) => o.lexeme === id && forms(o.words) === forms(r.value))) continue;
+      const besides = (ws: readonly PhraseRealisedWord[]): string => forms(ws.filter((x) => x.n !== n));
+      if (alike && besides(r.value) === besides(made.value)) continue;
       out.push({ lexeme: id, words: r.value, ...(chosen !== undefined && { chosen }), ...(found.absurd && { absurd: true as const }) });
     }
   }

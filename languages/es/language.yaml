@@ -40,7 +40,8 @@ bare:
 closed:
   pos: [ADP, AUX, CCONJ, DET, NUM, PART, PRON, SCONJ]
   also: ['lexeme:ahora', 'lexeme:ahí', 'lexeme:allá', 'lexeme:anoche', 'lexeme:antes', 'lexeme:aquí', 'lexeme:así', 'lexeme:ayer', 'lexeme:bien', 'lexeme:cerca', 'lexeme:cuándo', 'lexeme:cuánto.adv', 'lexeme:cómo', 'lexeme:deber', 'lexeme:después', 'lexeme:donde', 'lexeme:dónde', 'lexeme:entonces', 'lexeme:gustar', 'lexeme:hacer', 'lexeme:hay', 'lexeme:hoy', 'lexeme:ir', 'lexeme:lejos', 'lexeme:mal', 'lexeme:mañana', 'lexeme:menos', 'lexeme:muy', 'lexeme:más', 'lexeme:mucho.adv', 'lexeme:no', 'lexeme:nunca', 'lexeme:poder', 'lexeme:pronto', 'lexeme:querer', 'lexeme:saber', 'lexeme:siempre', 'lexeme:también', 'lexeme:tampoco', 'lexeme:tan', 'lexeme:tarde', 'lexeme:temprano', 'lexeme:tener', 'lexeme:tener-que', 'lexeme:todavía', 'lexeme:ya']
-  except: ['lexeme:2pl', 'lexeme:bolá', 'lexeme:lo.art', 'lexeme:tanto']  # bolá, lo (the article) and tanto: said only in qué bolá, lo que and por lo tanto (phrases, ADR 0170)
+  # Ellas and nosotras: accepted beside ellos and nosotros, taught by no lesson yet (iwsfutcmd/nabu#465).
+  except: ['lexeme:2pl', 'lexeme:bolá', 'lexeme:ellas', 'lexeme:lo.art', 'lexeme:nosotras', 'lexeme:tanto']  # bolá, lo (the article) and tanto: said only in qué bolá, lo que and por lo tanto (phrases, ADR 0170)
 # What a word requires before it is whole (ADR 0158; notes/rules.md): a verb or an auxiliary its form (a tense or
 # mood, the command, the participle, the gerund, the infinitive), a tense or mood then a number, and in the present,
 # the preterite and the future a person (the imperfect, the conditional and the subjunctive leave it out where I and
@@ -105,6 +106,15 @@ phrase:
       pos: [VERB, AUX]
       marks: {Person: Person, Number: Number}
       or:
+      # Said of its subject (`controller`, ADR 0187), a noun that names someone by sex takes the subject's gender (él es mi
+      # hermano, ella es mi hermana), where the subject has one: yo, tú, usted and ustedes have none. Any other noun keeps
+      # its own (él es una buena persona). REVIEW (#12; the owner, 2026-12-26).
+      - rel: xcomp
+        pos: [AUX]
+        controller: nsubj
+        semantic: sexed
+        has: {Gender: 'Fem,Masc'}
+        agrees: [Gender, Number]
       - rel: xcomp
         pos: [AUX]
         notSemantic: group
@@ -131,7 +141,7 @@ phrase:
       determined: [{rel: det, notSemantic: amount}, {rel: case, has: {Number: Sing}}]
       stands: [name, mass, language, weekday]
       beside: [PROPN]
-    notes: {en: 'A noun heads a third person''s phrase: as a subject its verb takes the third person and its number (el niño juega, los niños juegan). It stands before or after its verb, so its side is not stated. A noun said of the subject after ser or estar takes its number (nosotros somos hermanos), unless it names a group (semantic class `group`: somos familia; the owner on #453, 2026-12-20; REVIEW); a subject swapped remakes it (#318). Stated on its token (`xcomp` of the copula: a departure from UD, which makes the noun the head and ser its `cop`, as the phrase makes ser its subject''s head), and so far only where a pronoun subject says who (a sentence the composer swaps); its gender is its own.'}
+    notes: {en: 'A noun heads a third person''s phrase: as a subject its verb takes the third person and its number (el niño juega, los niños juegan). It stands before or after its verb, so its side is not stated. A noun said of the subject after ser or estar takes its number (nosotros somos hermanos), unless it names a group (semantic class `group`: somos familia; the owner on #453, 2026-12-20; REVIEW); a subject swapped remakes it (#318). Stated on its token (`xcomp` of the copula: a departure from UD, which makes the noun the head and ser its `cop`, as the phrase makes ser its subject''s head), and so far only where a pronoun subject says who (a sentence the composer swaps); a noun that names someone by sex takes the subject''s gender too (#12), any other keeps its own.'}
   PROPN:
     'on':
       rel: nsubj
@@ -174,10 +184,15 @@ phrase:
       pos: [NOUN, PROPN]
       agrees: [Gender, Number]
       or:
+      - rel: xcomp  # said of a subject that has a gender (ella es cubana); of yo, tú, usted, ustedes, the next
+        pos: [AUX]
+        controller: nsubj
+        has: {Gender: 'Fem,Masc'}
+        agrees: [Gender, Number]
       - rel: xcomp
         pos: [AUX]
         agrees: [Number]
-    notes: {en: 'An adjective beside its noun takes its gender and number, after it (una casa blanca) or before it (una buena amiga). After ser or estar it takes the subject''s (la casa es blanca, nosotros somos cubanos): stated on its token (`xcomp` of the copula, as a noun said of the subject), so far only where a pronoun subject says who, and only its number, which the copula marks; a subject swapped remakes it (#318). Its gender is the subject''s too, but es''s personal pronouns store none of their own (él, ellos, nosotros), so it is not stated (#465). REVIEW.'}
+    notes: {en: 'An adjective beside its noun takes its gender and number, after it (una casa blanca) or before it (una buena amiga). After ser or estar it takes the subject''s (la casa es blanca, nosotros somos cubanos): stated on its token (`xcomp` of the copula, as a noun said of the subject), so far only where a pronoun subject says who, and its number and its gender (ella es cubana, nosotras somos cubanas); a subject swapped remakes it (#318). Yo, tú, usted and ustedes have no gender: the adjective keeps its own (yo soy cubana), which says whose it is (#12). REVIEW.'}
 rules:
 - id: 'rule:es-reflexive'
   name: {en: "a reflexive verb's se"}
@@ -266,6 +281,8 @@ labels:
 # predicate noun's host). Marked: familia, gente, pueblo, club; pareja is not
 # marked: in the course it is a partner, a person (ustedes son mis parejas). Each noun marked is REVIEW.
 semanticClasses:
+  # Read by `phrase`'s NOUN: which nouns said of a subject take its gender (#12; REVIEW). Not cliente, poeta or turista, said of either.
+  sexed: {gloss: {en: 'names someone by sex: its gender is theirs (hermano, hermana; abuela; mujer)'}}
   group: {gloss: {en: 'a group noun: said of several, it keeps its own number (somos familia, never somos familias)'}}
   # Which nouns stand with no determiner, and as what (`bare`, #588; the owner, 2026-12-23). Read off the course's own lines:
   # abuela, abuelo, mami and papi stand as a name does; tía only before a name, primo, asere, mi'jo and señora only as an

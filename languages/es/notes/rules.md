@@ -311,7 +311,8 @@ run over the merged word, as before. Every line is REVIEW.
   word covers the lexemes whose values it names, so both name theirs now (had `{Mood: Ind, Tense: Imp}`, now with
   `Number: Sing`; habrá with `Person: '3'` too).
 - **Pronouns**: ella, ellos, nos, nosotros and ustedes were cited in one cell (`citation`); in a merging language a
-  word's own values are its `feats` (as grc's ἡμεῖς and sk's ja), so their number (and ella's gender) is theirs now,
+  word's own values are its `feats` (as grc's ἡμεῖς and sk's ja), so their number is theirs now (and the gender of él, ella,
+  ellos, ellas, nosotros and nosotras: #12, 2026-12-26; yo, tú, usted, ustedes and nos have none),
   and no lexeme brings it again; nor does a gender merge onto ellos or nos: the number stands outside the gender (`sg`,
   `pl`: `outside: [Gender]`), and a base's own values are innermost (ADR 0158, amended 2026-12-01). lo and le take
   the gender and number lexemes standing alone (la: lo + fem + sg; les: le + pl); beside a verb in one token

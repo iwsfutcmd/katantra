@@ -151,12 +151,12 @@ lexemes:
   - {feats: {Tense: Past, VerbForm: Part}, stem: abiert, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
 - id: lexeme:abuela
   pos: NOUN
-  semantic: [name]  # REVIEW (#588)
+  semantic: [name, sexed]  # REVIEW (#588)
   gloss: {en: grandmother; grandma}
   form: abuela
 - id: lexeme:abuelo
   pos: NOUN
-  semantic: [name]  # REVIEW (#588)
+  semantic: [name, sexed]  # REVIEW (#588)
   gloss: {en: grandfather; grandpa}
   notes: {en: 'Los abuelos: the grandparents, grandma and grandpa. Abuelito and abuelita are the loving forms.'}
   form: abuelo
@@ -326,6 +326,7 @@ lexemes:
   form: americano
 - id: lexeme:amigo
   pos: NOUN
+  semantic: [sexed]
   gloss: {en: friend}
   notes: {en: 'Amiga for a woman. Cubans also say mi socio, and asere among men.'}
   form: amigo
@@ -511,6 +512,7 @@ lexemes:
   form: balsa
 - id: lexeme:balsero
   pos: NOUN
+  semantic: [sexed]
   gloss: {en: rafter (someone who left Cuba on a raft)}
   notes: {en: 'In August 1994, after the Maleconazo protest in Havana, Cuba stopped holding back those who left, and some 35,000 Cubans set out on rafts. The US Coast Guard took those it picked up to the naval base at Guantánamo; most were let into the US in 1995. Many died at sea.'}
   form: balsero
@@ -601,6 +603,7 @@ lexemes:
   form: bilingüe
 - id: lexeme:bisabuelo
   pos: NOUN
+  semantic: [sexed]
   gloss: {en: 'great-grandfather (bisabuela: great-grandmother)'}
   notes: {en: 'Bis- means twice: bisabuelo, bisnieto (great-grandson). With b in both places: bi-sa-bue-lo. One more generation back: el tatarabuelo.'}
   form: bisabuelo
@@ -655,6 +658,7 @@ lexemes:
   form: bongó
 - id: lexeme:botero
   pos: NOUN
+  semantic: [sexed]
   gloss: {en: shared-taxi driver (Cuban)}
   notes: {en: 'The driver of an almendrón or another taxi de ruta. You flag him down and say how far you are going: ¿Hasta el Capitolio? Coger un botero: to take a shared taxi. Elsewhere a botero is a boatman.'}
   form: botero
@@ -802,6 +806,7 @@ lexemes:
   form: caminar
 - id: lexeme:campesino
   pos: NOUN
+  semantic: [sexed]
   gloss: {en: farmer; peasant; country person}
   notes: {en: 'The general word for someone who lives and works on the land, from el campo; guajiro is the Cuban, warmer word. Campesina for a woman.'}
   form: campesino
@@ -1508,6 +1513,7 @@ lexemes:
   form: doce
 - id: lexeme:doctor
   pos: NOUN
+  semantic: [sexed]
   chooses: [Gender]
   gloss: {en: 'doctor (what you call one: doctora for a woman)'}
   notes: {en: 'What a patient calls a physician to their face: Buenos días, doctora. Written in small letters in a sentence; Dr. and Dra. before a name. El médico is the job; doctor is the title.'}
@@ -1632,9 +1638,15 @@ lexemes:
   feats: {Gender: Fem, Number: Sing, Person: '3', PronType: Prs}
   gloss: {en: she; her}
   form: ella
+- id: lexeme:ellas
+  pos: PRON
+  feats: {Gender: Fem, Number: Plur, Person: '3', PronType: Prs}
+  gloss: {en: they (all women)}
+  notes: {en: Ellos if there is a man among them.}
+  form: ellas
 - id: lexeme:ellos
   pos: PRON
-  feats: {Number: Plur, Person: '3', PronType: Prs}
+  feats: {Gender: Masc, Number: Plur, Person: '3', PronType: Prs}
   gloss: {en: they}
   notes: {en: Ellas if they are all women.}
   form: ellos
@@ -1999,6 +2011,7 @@ lexemes:
   form: guagua
 - id: lexeme:guajiro
   pos: NOUN
+  semantic: [sexed]
   gloss: {en: 'guajiro: a Cuban country person; a farmer'}
   notes: {en: 'Said with pride: el guajiro is the Cuban countryman, with his sombrero de yarey and his machete, and la música guajira (el punto, la guajira) is his music: Guantanamera is the guajira from Guantánamo. A popular story derives the word from English war hero, in 1898, but it is older than that. In Miami, calling someone guajiro can also mean a bit of a hick.'}
   form: guajiro
@@ -2119,12 +2132,14 @@ lexemes:
   form: hecho
 - id: lexeme:hermano
   pos: NOUN
+  semantic: [sexed]
   chooses: [Gender]
   gloss: {en: 'brother (hermana: sister)'}
   notes: {en: 'Hermanos is brothers, or brothers and sisters: siblings. Cubans also call a close friend mi hermano, or mi herma.'}
   form: hermano
 - id: lexeme:herrero
   pos: NOUN
+  semantic: [sexed]
   gloss: {en: blacksmith}
   notes: {en: 'From hierro, iron; both with h, which no one says. En casa del herrero, cuchillo de palo: the blacksmith''s house has wooden knives; the shoemaker''s children go barefoot.'}
   form: herrero
@@ -2136,6 +2151,7 @@ lexemes:
   form: Hialeah
 - id: lexeme:hijo
   pos: NOUN
+  semantic: [sexed]
   chooses: [Gender]
   gloss: {en: 'son (hija: daughter)'}
   notes: {en: 'Los hijos: sons, or children. Said fast, mi hijo and mi hija become mi''jo and mi''ja.'}
@@ -2162,6 +2178,7 @@ lexemes:
   form: Holguín
 - id: lexeme:hombre
   pos: NOUN
+  semantic: [sexed]
   feats: {Gender: Masc}
   gloss: {en: man}
   notes: {en: 'With a silent h: hom-bre; plural hombres. ¡Hombre! is also an exclamation: ¡Claro, hombre!, of course! Martí''s first poem in Versos sencillos opens with a sincere man saying who he is.'}
@@ -2182,6 +2199,7 @@ lexemes:
   form: hueso
 - id: lexeme:héroe
   pos: NOUN
+  semantic: [sexed]
   feats: {Gender: Masc}
   gloss: {en: hero}
   notes: {en: 'With an accent: hé-ro-e, three syllables. Martí is el Héroe Nacional: his birthday, 28 January, is marked in Cuban schools, and his bust stands in schools and parks in Havana and in Miami. A woman is una heroína.'}
@@ -2615,7 +2633,7 @@ lexemes:
   form: mamar
 - id: lexeme:mami
   pos: NOUN
-  semantic: [name]  # REVIEW (#588)
+  semantic: [name, sexed]  # REVIEW (#588)
   feats: {Gender: Fem}
   gloss: {en: mom; mommy (what Cubans call their mother at any age)}
   notes: {en: 'Grown Cuban men still say mami; mamá is more usual elsewhere, and madre is formal. Mami is also a pet name for a girl or a girlfriend.'}
@@ -2737,6 +2755,7 @@ lexemes:
   form: me
 - id: lexeme:mecánico
   pos: NOUN
+  semantic: [sexed]
   chooses: [Gender]
   gloss: {en: mechanic}
   notes: {en: Stress and accent on the cá. In Cuba a good mechanic keeps a seventy-year-old car running with parts he makes himself.}
@@ -2904,6 +2923,7 @@ lexemes:
   form: Moré
 - id: lexeme:muchacho
   pos: NOUN
+  semantic: [sexed]
   chooses: [Gender]
   gloss: {en: 'boy; young man (muchacha: girl, young woman)'}
   notes: {en: 'The everyday Cuban word for a young person, up to about forty: una muchacha seria; ¡muchachos, a comer! Chico and chica are used too.'}
@@ -2940,6 +2960,7 @@ lexemes:
   form: muela
 - id: lexeme:mujer
   pos: NOUN
+  semantic: [sexed]
   feats: {Gender: Fem}
   gloss: {en: woman; wife}
   notes: {en: 'Mi mujer: my wife (also mi esposa). With j: mu-jer; plural mujeres.'}
@@ -2965,6 +2986,7 @@ lexemes:
   form: más
 - id: lexeme:médico
   pos: NOUN
+  semantic: [sexed]
   gloss: {en: doctor; physician}
   notes: {en: 'With an accent on the é: medico without it is I medicate. Ir al médico: to go to the doctor''s. A woman is la médica (or la doctora). In Cuba every neighbourhood has its médico de la familia.'}
   form: médico
@@ -3050,6 +3072,7 @@ lexemes:
   form: ni
 - id: lexeme:nieto
   pos: NOUN
+  semantic: [sexed]
   gloss: {en: 'grandson (nieta: granddaughter; nietos: grandchildren)'}
   notes: {en: 'Abuela Cachita''s nietos: Daniel, Lili and Yunior. A great-grandchild is un bisnieto. Mi nieto lindo: what every Cuban grandmother says.'}
   form: nieto
@@ -3063,6 +3086,7 @@ lexemes:
   - {form: ningún, before: {pos: NOUN}, spelled: {es-Latn/standard: [ningún]}}  # REVIEW (closed-first track): before a noun, as bueno's buen
 - id: lexeme:niño
   pos: NOUN
+  semantic: [sexed]
   chooses: [Gender]
   gloss: {en: 'child; boy (niña: girl)'}
   notes: {en: 'De niño: as a child (de niña for a girl). Cubans often say chiquito instead: cuando yo era chiquito. With ñ: niño, never nino.'}
@@ -3091,9 +3115,15 @@ lexemes:
   gloss: {en: us; ourselves; each other}
   notes: {en: 'Nos bañábamos: we bathed (ourselves). Abuelo nos hacía papalotes: Grandpa made kites for us.'}
   form: nos
+- id: lexeme:nosotras
+  pos: PRON
+  feats: {Gender: Fem, Number: Plur, Person: '1', PronType: Prs}
+  gloss: {en: we (all women)}
+  notes: {en: 'Nosotros if there is a man among us. Usually left out: somos, tenemos.'}
+  form: nosotras
 - id: lexeme:nosotros
   pos: PRON
-  feats: {Number: Plur, Person: '1', PronType: Prs}
+  feats: {Gender: Masc, Number: Plur, Person: '1', PronType: Prs}
   gloss: {en: we}
   notes: {en: 'Nosotras if the group is all women. Usually left out: somos, tenemos.'}
   form: nosotros
@@ -3110,6 +3140,7 @@ lexemes:
   form: noventa
 - id: lexeme:novio
   pos: NOUN
+  semantic: [sexed]
   chooses: [Gender]
   gloss: {en: 'boyfriend; fiancé; groom (novia: girlfriend; bride)'}
   notes: {en: 'One word for boyfriend, fiancé and groom. In Abuela''s day a novio visited at the house, with the family in the sala.'}
@@ -3218,6 +3249,7 @@ lexemes:
   form: oír
 - id: lexeme:padre
   pos: NOUN
+  semantic: [sexed]
   feats: {Gender: Masc}
   gloss: {en: 'father; padres: parents'}
   notes: {en: 'Mis padres: my parents. Parientes is a false friend: it means relatives. At home Cubans say papi and mami.'}
@@ -3268,7 +3300,7 @@ lexemes:
   form: papel
 - id: lexeme:papi
   pos: NOUN
-  semantic: [name]  # REVIEW (#588)
+  semantic: [name, sexed]  # REVIEW (#588)
   feats: {Gender: Masc}
   gloss: {en: 'dad; daddy (Cuban, at any age)'}
   notes: {en: Papá is more usual elsewhere; padre is formal. Papi is also a pet name for a little boy or a boyfriend.}
@@ -3363,6 +3395,7 @@ lexemes:
   form: pelota
 - id: lexeme:pelotero
   pos: NOUN
+  semantic: [sexed]
   gloss: {en: baseball player}
   notes: {en: 'From la pelota; beisbolista elsewhere. Cuban peloteros in the Major Leagues include Tony Pérez and José Abreu, who, like Papi, comes from Cienfuegos.'}
   form: pelotero
@@ -3639,6 +3672,7 @@ lexemes:
   - {form: primer, before: {pos: NOUN}, spelled: {es-Latn/standard: [primer]}}  # REVIEW: before a noun (un buen día, un gran poeta, el primer cliente)
 - id: lexeme:primo
   pos: NOUN
+  semantic: [sexed]
   chooses: [Gender]
   gloss: {en: cousin}
   notes: {en: 'Prima for a woman; los primos, cousins. A first cousin is a primo hermano.'}
@@ -3682,6 +3716,7 @@ lexemes:
   form: pulóver
 - id: lexeme:puro
   pos: NOUN
+  semantic: [sexed]
   gloss: {en: 'dad, the old man (Cuban slang; la pura: mom)'}
   notes: {en: 'Los puros: your folks, your parents. Young Cubans'' slang, said with affection. Un puro is also a cigar.'}
   form: puro
@@ -3733,6 +3768,7 @@ lexemes:
   form: quince
 - id: lexeme:quinceañera
   pos: NOUN
+  semantic: [sexed]
   gloss: {en: quinceañera (a girl turning fifteen)}
   notes: {en: 'Quince + año, with ñ. In Cuba la quinceañera is the girl, and the party is los quince or la fiesta de quince: a big dance, photos and a gown.'}
   form: quinceañera
@@ -3832,6 +3868,7 @@ lexemes:
   - {feats: {Tense: Past, VerbForm: Part}, stem: revuelt, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
 - id: lexeme:rey
   pos: NOUN
+  semantic: [sexed]
   feats: {Gender: Masc}
   gloss: {en: 'king; los Reyes (Magos): the Three Kings'}
   notes: {en: 'On the night of January 5 children leave grass and water for the camels, and los Reyes Magos leave presents. Before 1959 this, not Christmas, was the day of presents in Cuba; Little Havana holds a Three Kings parade every year.'}
@@ -4079,11 +4116,13 @@ lexemes:
   form: setenta
 - id: lexeme:señor
   pos: NOUN
+  semantic: [sexed]
   gloss: {en: sir; Mr; gentleman}
   notes: {en: 'Señora for a woman, señorita for a young one. Before a surname it takes el when you talk about him (el señor Díaz) but not when you talk to him (buenos días, señor Díaz).'}
   form: señor
 - id: lexeme:señora
   pos: NOUN
+  semantic: [sexed]
   gloss: {en: madam; ma'am; Mrs; lady}
   notes: {en: Señor for a man.}
   form: señora
@@ -4507,6 +4546,7 @@ lexemes:
   form: té
 - id: lexeme:tío
   pos: NOUN
+  semantic: [sexed]
   chooses: [Gender]
   gloss: {en: 'uncle (tía: aunt)'}
   notes: {en: 'Los tíos: uncles, or aunts and uncles. Like abuela, tía goes before a name: tía Marisol.'}
@@ -4591,6 +4631,7 @@ lexemes:
   form: Varadero
 - id: lexeme:vecino
   pos: NOUN
+  semantic: [sexed]
   chooses: [Gender]
   gloss: {en: 'neighbour (vecina: a woman)'}
   notes: {en: 'La vecina de al lado: the next-door neighbour. With v, and c before i: vecino, vecina.'}
@@ -4820,7 +4861,7 @@ lexemes:
   form: árbol
 - id: lexeme:él
   pos: PRON
-  feats: {Number: Sing, Person: '3', PronType: Prs}
+  feats: {Gender: Masc, Number: Sing, Person: '3', PronType: Prs}
   gloss: {en: he; him}
   notes: {en: With its accent. El without one means the.}
   form: él

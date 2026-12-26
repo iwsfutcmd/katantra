@@ -111,7 +111,7 @@ merges onto its head's phrase as a lexeme merges onto its word, by its part of s
   and never a clitic (me, nos, se: \`expl:pv\`, \`obj\`) or a pronoun after comparative como (\`obl\`), which the source
   states on their tokens.
 - A determiner (\`det\`, before its noun) and an adjective (\`amod\`, either side) take the noun's gender and number
-  (\`agrees\`). A predicative adjective (la casa es blanca) takes the subject's: not stated here.
+  (\`agrees\`). A predicative adjective (la casa es blanca) takes the subject's (below).
 
 To try one, open the phrase explorer in debug mode (the course's Data pages link it), or write the phrase in this page's
 shorthand into its address: \`#/es/es-Latn/standard/phrases/w=yo>2:nsubj *hablar,pres,1sg\` (words apart by spaces, each
@@ -140,11 +140,19 @@ for (const [noun, number, gloss] of NOUNS) {
   }
 }
 
-out += `\n## Said of the subject\n\nA noun or an adjective said of the subject after ser or estar is stated on its token (\`xcomp\` of the copula) and takes\nthe number the copula marks (\`agrees: [Number]\`), unless it is a group noun (semantic class \`group\`, \`notSemantic\` on the agreeing host;\nthe owner on #453): REVIEW.\n\n| | |\n|---|---|\n`;
+out += `\n## Said of the subject\n\nA noun or an adjective said of the subject after ser or estar is stated on its token (\`xcomp\` of the copula) and takes\nthe number the copula marks (\`agrees: [Number]\`), unless it is a group noun (semantic class \`group\`, \`notSemantic\` on the agreeing host;\nthe owner on #453). An adjective, and a noun that names someone by sex (class \`sexed\`), takes its subject's gender too\n(\`controller: nsubj\`), where the subject has one: yo, tú, usted and ustedes have none, and it keeps its own (#12; the owner,\n2026-12-26). REVIEW.\n\n| | |\n|---|---|\n`;
 const PREDICATES = [
   ["nosotros-cubanos", "nosotros>2:nsubj *ser,pres,1pl *cubano,masc,pl>2:xcomp", "an adjective in its subject's number"],
   ["nosotros-hermanos", "nosotros>2:nsubj *ser,pres,1pl *hermano,masc,pl>2:xcomp", "a noun in its subject's number"],
   ["nosotros-familia", "nosotros>2:nsubj *ser,pres,1pl *familia,sg>2:xcomp", "a group noun keeps its own number"],
+  ["ella-cubana", "ella>2:nsubj *ser,pres,3sg *cubano,fem,sg>2:xcomp", "an adjective in its subject's gender"],
+  ["nosotras-cubanas", "nosotras>2:nsubj *ser,pres,1pl *cubano,fem,pl>2:xcomp", "and its number"],
+  ["yo-cubana", "yo>2:nsubj *ser,pres,1sg *cubano,fem,sg>2:xcomp", "yo has no gender: the adjective keeps its own"],
+  ["ella-hermana", "ella>2:nsubj *ser,pres,3sg *mi,fem,sg>4:det *hermano,fem,sg>2:xcomp", "a noun that names someone by sex (class `sexed`)"],
+  ["él-molestia", "él>2:nsubj *ser,pres,3sg *un,fem,sg>4:det *molestia,sg>2:xcomp", "any other noun keeps its own gender"],
+  ["la-casa-blanca", "*el,fem,sg>2:det *casa,sg>3:nsubj *ser,pres,3sg *blanco,fem,sg>3:xcomp", "said of a noun"],
+  ["refused/él-cubana", "él>2:nsubj *ser,pres,3sg *cubano,fem,sg>2:xcomp", "refused: a feminine adjective said of él (#12)"],
+  ["refused/él-abuela", "él>2:nsubj *ser,pres,3sg *mi,fem,sg>4:det *abuela,sg>2:xcomp", "refused: abuela said of él"],
   ["refused/nosotros-cubano", "nosotros>2:nsubj *ser,pres,1pl *cubano,masc,sg>2:xcomp", "refused: a singular adjective said of a plural subject"],
 ] as const;
 for (const [key, spec, why] of PREDICATES) out += `| ${why} | ${phrase(`predicate/${key}`, spec).text} |\n`;
@@ -255,7 +263,8 @@ the one merge. Only a pronoun differing in what the verb marks (person, number) 
 se: a lexeme that merges onto a verb, \`on\`), though nos stores the values nosotros does. What agrees with what changed
 is made again (#318): a noun or an adjective said of the subject (\`xcomp\` of ser or estar, stated on its token) takes
 its new number, and its article or possessive with it, but a group noun (class \`group\`: familia, gente, pueblo, club)
-keeps its own (the owner on #453, 2026-12-20). Its gender stays as written: es's pronouns store none (#465).
+keeps its own (the owner on #453, 2026-12-20). So with its gender, where the new subject has one (yo soy cubana, él es
+cubano), and él and ella stand in each other's place where the predicate says which (#12).
 A value a token chose is kept only where the new lexeme \`chooses\` it too (#478): *nosotros* with Number=Plur gives *yo soy*.
 
 | phrase | swapped |
@@ -267,6 +276,10 @@ const SWAPS = [
   ["yo-en-la-casa", "yo>2:nsubj *vivir,pres,1sg en>5:case *el,fem,sg>5:det *casa,sg", "a line with a preposition (#560)"],
   ["yo-cond", "yo>2:nsubj *ir,cond,sg.verb", "the conditional: a verb that says one person, not which (#560)"],
   ["yo-cubano", "yo>2:nsubj *ser,pres,1sg *cubano,masc,sg>2:xcomp", "an adjective said of the subject takes its number"],
+  ["yo-cubana", "yo>2:nsubj *ser,pres,1sg *cubano,fem,sg>2:xcomp", "and its gender, where the new subject has one (#12)"],
+  ["él-cubano", "él>2:nsubj *ser,pres,3sg *cubano,masc,sg>2:xcomp", "él and ella, where the predicate says which"],
+  ["él-hablar", "él>2:nsubj *hablar,pres,3sg", "never ella for él where nothing else is written otherwise"],
+  ["ella-abuela", "ella>2:nsubj *ser,pres,3sg *mi,fem,sg>4:det *abuela,sg>2:xcomp", "a noun of one gender: no subject of the other"],
   ["yo-hermano", "yo>2:nsubj *ser,pres,1sg *mi,masc,sg>4:det *hermano,masc,sg>2:xcomp", "a noun said of the subject, and its possessive"],
   ["yo-ultimo", "yo>2:nsubj *ser,pres,1sg *el,masc,sg>4:det *último,masc,sg>2:xcomp", "el último: the article on an adjective"],
   ["yo-familia", "yo>2:nsubj *ser,pres,1sg *mi,fem,sg>4:det *familia,sg>2:xcomp", "a group noun keeps its own number"],
