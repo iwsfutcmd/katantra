@@ -27,6 +27,8 @@ language: mnc
 lang: mnc-Latn
 answer: mnc-Latn/mollendorff
 latin: mnc-Latn/mollendorff
+# Over the whole word: the script's letters join, and a ruby over each would stand apart from its letter.
+ruby: word
 # REVIEW (ADR 0148): no `of`, and nothing stated. A transliteration writes each letter of the script as one Latin letter
 # or fixed group, so the script leaves no piece of the reading open: there is no set a reading card could trade within.
 correspondences: []

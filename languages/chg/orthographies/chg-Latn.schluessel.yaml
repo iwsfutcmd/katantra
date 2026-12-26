@@ -23,6 +23,28 @@ exemplars: cldr:en
 # REVIEW: what Schluessel's letters need beyond English's (ä ö ü ā ī ū à are in its auxiliary set): č š ž ǧ ŋ,
 # the dotted and underdotted letters, ź, the macron below of s̱ (U+0331), and the half rings for ʿayn and hamza.
 exemplarsExtra: ["č", "š", "ž", "ǧ", "ŋ", "ḥ", "ḫ", "ṭ", "ṣ", "ẓ", "ż", "ź", "ṗ", "\u0331", "ʿ", "ʾ"]
+# Spellings that are the same text: another code for a letter, a sign that says nothing, another way to type it.
+folds:
+  # An apostrophe typed for ʿayn's half ring (’ ' `). The ‘ of an elided Arabic article (Abū ‘l-Ǧāzī) is punctuation.
+  - { id: half-rings, map: { "\u2019": "\u02BF", "'": "\u02BF", "`": "\u02BF" } }
+# The marks that are written on letters, which many a text leaves out or writes otherwise.
+marks:
+  set: "[\u0300\u0301\u0304\u0307\u0308\u030C\u0323\u032E\u0331]"
+  distinguishes: true
+# Other ways the same word is written, letter for letter.
+variants:
+  # REVIEW: ng typed for ŋ (Schluessel, xxv: ŋ is n + k in the script), and the hamza's half ring for ʿayn's.
+  - { id: ng, map: { "ng": "ŋ" } }
+  - { id: half-rings, map: { "\u02BE": "\u02BF" } }
+# REVIEW (ADR 0066): endings one or two letters apart that change the meaning, compared without marks. A slip
+# that trades one for another at the end of a word (kördüm for kördi, öydä for öydin) is WRONG_WORD, not a typo.
+# A list groups the spellings of one ending (by harmony: -ǧa -gä -qa -kä; after a vowel: -m, -im).
+contrasts:
+  - { id: person, members: [män, sän, siz, miz, sizlär, [lar, lär]] }
+  - { id: past, members: [[dim, dum, düm, tim, tum, tüm], [diŋ, duŋ, düŋ, tiŋ, tuŋ, tüŋ], [diŋiz, tiŋiz], [di, ti], [duq, dük, tuq, tük], [dilär, dilar, tilär, tilar]] }
+  - { id: possessive, members: [[im, um, üm, m], [iŋ, uŋ, üŋ, ŋ], [i, si], [imiz, umiz, ümiz, miz], [iŋiz, uŋiz, üŋiz, ŋiz]] }
+  - { id: case, members: [ni, niŋ, [ǧa, gä, qa, kä], [da, dä, ta, tä], [din, tin, dan, dän]] }
+  - { id: pronoun, members: [män, sän, siz, biz, sizlär, [ular, alar]] }
 # What the transliteration writes of the sound (ADR 0148). REVIEW: one letter for each letter or sound, so the
 # sound is read off the spelling and nothing is lost: every letter says itself, and a wrong letter is another
 # sound. The marks are matching policy, not correspondences: the vowels' and š ž ḫ ǧ's `required` (another sound),

@@ -26,6 +26,7 @@ language: cmn
 lang: zh-Latn-pinyin
 # A reading card offers and grades its readings as zh-Latn/pinyin: typed with marks or tone numbers.
 answer: zh-Latn/pinyin
+typedByProfile: true
 # REVIEW (ADR 0148): the characters write no tone. Each tone of a vowel is said and not written, and a reading
 # card's wrong options give a syllable another tone, the marked vowel traded for the same vowel with another tone's
 # mark (`loses`; ADR 0131's sets, ADR 0138). No `of`: a character's reading is listed, not a rule.

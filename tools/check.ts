@@ -18,7 +18,7 @@ for (const { path, schema, data } of docs) {
   if (!validate(data)) problems.push(...(validate.errors ?? []).slice(0, 5).map((e) => `${path}${e.instancePath}: ${e.message ?? ""}`));
   const id = String((data as { id?: unknown }).id);
   if (schema === "orthography" && basename(path) !== `${id.replace("/", ".")}.yaml`) problems.push(`${path}: its id is ${id}`);
-  if (schema === "reading-scheme" && basename(path) !== `${id}.yaml`) problems.push(`${path}: its id is ${id}`);
+  if (["reading-scheme", "keyboard-layout", "character-table"].includes(schema) && basename(path).replace(/\.\w+$/u, "") !== id) problems.push(`${path}: its id is ${id}`);
 }
 
 // Lexemes stand in the order of their ids, each once, so that an entry has one place and two edits rarely meet.
@@ -47,7 +47,7 @@ for (const schema of readdirSync(join(ROOT, "tests/schemas"))) {
 
 const INVISIBLE = /[\u0000-\u0008\u000B-\u001F\u007F-\u009F\u00AD\u061C\u180E\u200B-\u200F\u202A-\u202E\u2060-\u2064\u2066-\u2069\uFEFF]/u;
 const walk = (dir: string): readonly string[] => readdirSync(join(ROOT, dir)).filter((f) => f !== "__pycache__").flatMap((f) => (statSync(join(ROOT, dir, f)).isDirectory() ? walk(`${dir}/${f}`) : [`${dir}/${f}`]));
-for (const path of ["languages", "schemes", "schemas", "vectors", "spec", "engine/src", "tools"].flatMap(walk)) {
+for (const path of ["languages", "schemes", "keyboards", "characters", "schemas", "vectors", "spec", "engine/src", "tools"].flatMap(walk)) {
   readFileSync(join(ROOT, path), "utf8").split("\n").forEach((line, i) => {
     // Joiners inside a word of running prose (a Persian example in a comment or a note) are its spelling, not data.
     const prose = /^\s*(?:- )?notes?:/u.test(line) ? 0 : line.lastIndexOf("# ");

@@ -1,8 +1,14 @@
-# Modern Standard Arabic in Arabic script, as the rules in lexicons/arb spell it (ADR 0158). No course uses it yet: it is
+# Modern Standard Arabic in Arabic script, as the rules in languages/arb spell it (ADR 0158). No course uses it yet: it is
 # for the rules explorer (debug mode), where the owner checks the rules. Policies and spelling rules are REVIEW.
 id: arb-Arab/standard
 lang: arb-Arab
 case: none
+# Spellings that are the same text: another code for a letter, a sign that says nothing, another way to type it.
+folds:
+  - { id: kashida, remove: ["\u0640"] }   # tatweel
+# The marks that are written on letters, which many a text leaves out or writes otherwise.
+marks:
+  set: "[\u064B-\u0652\u0670]"
 # The standard spelling: the hamza on its seat, no vowel marks, no shadda.
 spell:
   from: lexical
@@ -29,6 +35,7 @@ spell:
     - {find: "[\u064B-\u0652\u0670\u06DF]", to: ""}
 # Its other layers over the same text: a marked text, or a reading in a scheme (schemes/).
 layers:
+  # Fully vocalized, as a grammar or a textbook writes it.
   - id: vocalized
     kind: vocalization
     spell:

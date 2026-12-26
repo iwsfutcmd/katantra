@@ -1,0 +1,13 @@
+# What is one word written otherwise, and what is another word.
+id: apc-Latn/arabizi
+lang: apc-Latn
+folds:
+  - { id: letters, map: { "\u2019": "2" } }
+  - { id: articles, detach: { prefixes: [el] } }
+variants:
+  - { id: ch-sh, map: { ch: sh } }
+marks: { set: "[\u0301]", distinguishes: true }
+joins:
+  - { id: article, forms: [el, l], assimilates: { before: "[s{sh}]", forms: ["e{next}"] } }
+contrasts:
+  - { id: verb-prefix, at: start, inflected: true, members: ["", b, [bt, bit]] }

@@ -6,7 +6,7 @@ import type { GrammarFile } from "../engine/src/grammar.ts";
 import type { GlossLabels, LanguageDeclaration, Lexicon, Orthography, ReadingScheme } from "../engine/src/generated/schema.ts";
 
 export const ROOT = resolve(import.meta.dirname, "..");
-export const SCHEMAS = ["common", "gloss-labels", "language", "lexicon", "orthography", "reading-scheme", "vocalization"] as const;
+export const SCHEMAS = ["character-table", "common", "gloss-labels", "keyboard-layout", "language", "lexicon", "orthography", "reading-scheme", "vocalization"] as const;
 
 const text = (path: string): string => readFileSync(join(ROOT, path), "utf8");
 const list = (path: string): readonly string[] => (existsSync(join(ROOT, path)) ? readdirSync(join(ROOT, path)).filter((f) => !f.startsWith(".")).sort() : []);
@@ -28,6 +28,8 @@ export interface Vector {
 /** Every source document with its schema's name, for the checks. */
 export const documents = (): readonly { readonly path: string; readonly schema: string; readonly data: unknown }[] => [
   { path: "languages/gloss-labels.yaml", schema: "gloss-labels", data: parse(text("languages/gloss-labels.yaml")) },
+  ...list("characters").filter((f) => f.endsWith(".json")).map((f) => ({ path: `characters/${f}`, schema: "character-table", data: JSON.parse(text(`characters/${f}`)) as unknown })),
+  ...list("keyboards").map((f) => ({ path: `keyboards/${f}`, schema: "keyboard-layout", data: parse(text(`keyboards/${f}`)) as unknown })),
   ...list("schemes").map((f) => ({ path: `schemes/${f}`, schema: "reading-scheme", data: parse(text(`schemes/${f}`)) as unknown })),
   ...languages().flatMap((id) => [
     ...(["language", "lexicon"] as const).flatMap((schema) => {

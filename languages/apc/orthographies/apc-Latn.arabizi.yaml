@@ -8,6 +8,52 @@
 id: apc-Latn/arabizi
 lang: apc-Latn
 case: { locale: apc }
+# Spellings that are the same text: another code for a letter, a sign that says nothing, another way to type it.
+folds:
+  - { id: apostrophes, map: { "'": "2", "\u2019": "2", "\u2018": "2" } }   # REVIEW: an apostrophe written for the hamza
+  # REVIEW: the article, alone or fused with a preposition or ha-, written onto its noun, as Arabic script
+  # writes it (الشاي، عالبحر، بالبيت، للولد، هالشارع): elshay = el shay, 3alba7r = 3al ba7r (el-shay too).
+  - { id: articles, detach: { prefixes: [el, il, 3al, bel, bil, lal, lel, wel, wil, hal] } }
+# Other ways the same word is written, letter for letter.
+variants:
+  - { id: ch-sh, map: { ch: sh } }
+  - { id: french-ou, map: { ou: u } }   # REVIEW: "chou", "kifak/kifik" spellings after French
+  - { id: long-vowels, map: { aa: a, ee: e, ii: i, oo: o, uu: u } }   # REVIEW
+  - { id: kh-5, map: { "5": kh } }   # REVIEW: 5 for kh (5obz = khobz), as Lebanese Arabizi writes it
+  - { id: gh-8, map: { "8": gh } }   # REVIEW: 8 for gh (8ali = ghali), the digit Kline (2022, ch. 2) gives for غ beside 5 for خ
+# REVIEW: the article, el, il or l, written onto its noun or apart; before a sun letter (t d r z s sh l n, and j as
+# the course's vocalizations mark it) assimilated or not, its l written or not, the letter after it doubled or single:
+# el salame, elsalame, essalame, es salame, ssalame, lssalame, esalame. Stated free by the owner (2026-11-23,
+# docs/rules-design.md, question 6). A statement of sounds compares a word with a word and cannot say it: the course
+# writes the article as a word (el shay: 213 tokens) and the detach step above splits a joined el or il off, so
+# l7amdella is one word against el 7amdella's two, and essalame one against el salame's two. A join is read only where
+# the accepted answer has the article: el, il or l followed by a word, or a word that begins with e, i or nothing and
+# a doubled sun letter (essalame, the course's one); never in a typed word alone (elf, lebnen, lazem stay as they
+# are), never in one the course writes as another lexeme's, and the word after it is graded as any word is (the free
+# spellings below, a slip, the other-lexeme and other-form guards). The article is never nothing: salame for
+# essalame (the article left out) stays wrong, the one spelling of the owner's twelve not accepted; an article added
+# stays wrong too. The word after it has three letters at least (minRest: el li, which the detach step makes of elli,
+# who, is no article and word) and is never one the course writes only as a verb (notBefore: el bos and el 3ab, which
+# the detach step makes of elbos, I wear, and el3ab, I play). Counted on 2026-11-23: 11 of the owner's 12 spellings
+# are variants; the 351 alternatives the accept sets list by hand that differ from their canonical answer only in the
+# article ((el|l|il), kept) all grade as accepted against the canonical answer alone (196 were wrong before); no two
+# different expected answers of the course, nor one with its article respelled, newly compare alike. Cost: none
+# counted in the course; a word the detach step splits that the course has not written yet (a verb with no token, a
+# noun beginning el) could be read as the article and a word. The prepositions written with the article (3al, bel,
+# lal, wel) are not read: 3a l ba7r and b el bet stay wrong for 3al ba7r and bel bet, as before (accept sets list
+# them where they are meant).
+joins:
+  - id: article
+    forms: [el, il, l]
+    assimilates: { before: "[dlnrstzj{sh}]", forms: ["e{next}", "i{next}", "{next}", "el{next}", "il{next}", "l{next}", e, i] }
+    notBefore: [VERB, AUX]
+# REVIEW (ADR 0081): as apc-Arab, prefixes on the course's verbs, endings on words it inflects. Each prefix with the vowel spellings it takes
+# (b2ra, be2ra, bi2ra; bt2ra, bti2ra): b- I, bt- you/she, by- he/they, mn- we; t-, y-, n-, and none or a vowel (I)
+# without b-. Endings: none (masculine, a man), -e/-a/-i (feminine, a woman; her), -o/-u (several people; him).
+contrasts:
+  # The forms it is asked of: as in the Arabic letters' profile (REVIEW there).
+  - { id: verb-prefix, at: start, forms: [{ feats: { Aspect: "Imp,Perf" } }, { feats: { Mood: Imp, Gender: Fem } }, { feats: { Mood: Imp, Number: Plur } }], members: [[b, bi, be], [bt, bti, bte], [by, byi, bye], [mn, mni, mne], [t, ti, te], [y, yi, ye], [n, ni, ne], ["", e, a, i]] }
+  - { id: agreement, inflected: true, members: ["", [e, a, i], [o, u]] }
 # For a tool that writes new sentences (`nabu gates build`): sentences in lower case, as the course writes them
 # (names keep their capital: the builder copies a word as the course writes it).
 writing: { capitalise: false }

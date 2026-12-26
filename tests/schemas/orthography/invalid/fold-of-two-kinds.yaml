@@ -1,0 +1,5 @@
+# A fold does one thing.
+id: fa-Arab/standard
+lang: fa-Arab
+folds:
+  - { id: letters, map: { "\u0643": "\u06A9" }, remove: ["\u0640"] }

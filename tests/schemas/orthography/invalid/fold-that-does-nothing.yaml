@@ -1,0 +1,5 @@
+# A fold says what is the same.
+id: fa-Arab/standard
+lang: fa-Arab
+folds:
+  - id: letters

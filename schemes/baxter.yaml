@@ -26,6 +26,7 @@ language: ltc
 lang: ltc-Latn-x-baxter
 # A reading card offers and grades its readings as ltc-Latn/baxter: his ASCII, case folded (ADR 0138).
 answer: ltc-Latn/baxter
+typedByProfile: true
 # REVIEW (ADR 0148): the characters write none of a reading. A reading card's wrong options trade x and h, which are
 # his tone letters at a syllable's end (X, H) and initials at its start (ADR 0138): neither is written, and a card
 # may trade one for the other (`loses`). No `of`: a character's reading is listed, not a rule.

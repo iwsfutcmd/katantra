@@ -1,10 +1,31 @@
+# Spanish in Latin script, as the RAE and ASALE spell it (Ortografía, 2010), for the es course (Cuban Spanish, ADR 0076).
+# Policies marked REVIEW are Claude's proposals awaiting Ben's linguistic sign-off.
+#  - The acute accent and the diaeresis carry sound (ADR 0148, amending ADR 0076): they are required marks, so one
+#    left out, added or moved is never folded away nor a typo. The sound statement below labels the miss: tambien
+#    for también and pinguino for pingüino say another sound (phonemic), háblo for hablo the same with the accent
+#    where the rule already puts the stress (orthographic); esta for está, tu for tú are another word of the course
+#    too (lexical). Not accepted either way (WRONG_WORD), with the note accent (accent-word where it makes another
+#    word). Until ADR 0148 a missing accent was accepted with a note (CORRECT_MARKS).
+#  - ñ is a letter of its own, not n with a mark: año and ano are different words.
 id: es-Latn/standard
 lang: es-Latn
 case: { locale: es }
 exemplars: cldr:es
 letters: [a, b, c, d, e, f, g, h, i, j, k, l, m, n, "\u00F1", o, p, q, r, s, t, u, v, w, x, y, z]
-# REVIEW: what the spelling writes of the sound, and what it loses (ADR 0148; profiles/README.md, "The sound
-# statement"). The course teaches Cuban Spanish, so the sounds are Cuban: seseo (s, z, and c before e or i are one
+# Spellings that are the same text: another code for a letter, a sign that says nothing, another way to type it.
+folds:
+  - { id: apostrophes, map: { "\u2019": "'", "\u2018": "'" } }   # curly apostrophes (rare in Spanish; names like O'Farrill)
+# The marks that are written on letters, which many a text leaves out or writes otherwise.
+marks:
+  set: "[\u0301\u0308]"
+  distinguishes: true
+# REVIEW (ADR 0066): endings one or two letters apart that change the meaning: person and tense on verbs
+# (hablo, habla, hablas, hablan; hablé, habló; hable), gender and number on nouns and adjectives (niño, niña,
+# niños). A word whose accent differs (habló/hablo, hablé/habló) is never a typo: the required marks above.
+contrasts:
+  - { id: ending, members: [o, a, e, os, as, es, an, en, amos, emos, imos, aste, iste, aron, ieron, io, i, aba, abas, aban, ia, ias, ian] }
+  - { id: pronoun, members: [yo, tu, el, ella, ellos, ellas, usted, ustedes, nosotros, nosotras] }
+# REVIEW: what the spelling writes of the sound, and what it loses (ADR 0148; spec/sound.md). The course teaches Cuban Spanish, so the sounds are Cuban: seseo (s, z, and c before e or i are one
 # sound), yeísmo (ll and y are one sound), b and v one sound, h silent but in ch, and g before e or i the sound of j
 # (in Cuba a breathy [h], so it says "h" here; the letter h itself is silent). The `says` values are only compared
 # with one another: "rr" is the trill, "ʝ" the sound of ll and y, "tʃ" ch, "gw" gü, "ks" x.
@@ -53,7 +74,7 @@ correspondences:
   - { says: rr, written: [r], kind: fixed, when: { after: "[lns]" }, note: sound-alike }
   # x is k and s (taxi, examen). México's x (the sound of j) is that word's own, not a rule.
   - { says: ks, written: [x], kind: fixed }
-# How the orthography writes a lexical form (docs/rules-design.md, section 3; lexicons/es/language.yaml `notation`):
+# How the orthography writes a lexical form (docs/rules-design.md, section 3; languages/es/language.yaml `notation`):
 # as it is, its boundaries dropped (Spanish's lexical form is its spelling). REVIEW: the two clipped words the course
 # writes beside their lemma (agro, tele) are free spellings of it, read only by the compiler.
 spell:

@@ -4,6 +4,16 @@ lang: uz-Cyrl
 case: { locale: uz }
 exemplars: cldr:uz-Cyrl
 letters: [а, б, в, г, ғ, д, е, ё, ж, з, и, й, к, қ, л, м, н, о, п, р, с, т, у, ў, ф, х, ҳ, ч, ш, ъ, э, ю, я]
+# Other ways the same word is written, letter for letter.
+variants:
+  # REVIEW: Russian-keyboard stand-ins for Uzbek letters are wrong, but say why.
+  - { id: uzbek-letters, map: { "\u045E": "\u0443", "\u049B": "\u043A", "\u0493": "\u0433", "\u04B3": "\u0445" } }
+# REVIEW (erratum 46): as uz-Latn/standard, in Cyrillic: Сен for Мен, талабасан for талабаман are WRONG_WORD.
+contrasts:
+  - { id: person, members: [ман, сан, дир, миз, сиз, лар] }
+  - { id: possessive, members: [[им, м], [инг, нг], [и, си], [имиз, миз], [ингиз, нгиз], лари] }
+  - { id: case, members: [ни, нинг, [га, ка, қа], [да, та], [дан, тан]] }
+  - { id: pronoun, members: [мен, сен, у, биз, сиз, улар] }
 # REVIEW (ADR 0148): Uzbek Cyrillic writes a sound with one letter, but for the letters that write й and a vowel together,
 # and ц. Each is stated with the usual letter `written` and the spelling the norm never uses there `rare`: read as the
 # same sound, so a typed йахши for яхши or сирк for цирк is the right sound in the wrong letters (orthographic, never
@@ -28,7 +38,7 @@ correspondences:
   - { says: е, written: [е], rare: [йе], kind: fixed, when: { after: "[аеёиоуўэюя]" }, note: sound-alike }
   - { says: с, written: [с], rare: [ц], kind: fixed, when: { at: start }, note: sound-alike }
 # How a lexical form is written (docs/rules-design.md, section 3; docs/rules/uz.md): uz's notation is the Latin
-# alphabet (lexicons/uz/language.yaml), written here letter by letter, in order. REVIEW: the Cyrillic of the
+# alphabet (languages/uz/language.yaml), written here letter by letter, in order. REVIEW: the Cyrillic of the
 # 1940-1995 norm as the course writes it; every word of the course comes out so. No loan of the course keeps a
 # Russian spelling (ц, ь, щ): such a word would be spelled whole here, first.
 spell:

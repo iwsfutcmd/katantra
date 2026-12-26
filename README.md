@@ -1,6 +1,6 @@
 # Katantra
 
-Grammars as data, and one small engine that runs them. Phonology, morphology, syntax and spelling for 19 languages, in
+Grammars as data, and one small engine that runs them. Phonology, morphology, syntax and spelling for 22 languages, in
 their own scripts, for any project to copy in.
 
 *Kātantra* (कातन्त्र, "small treatise") is a Sanskrit grammar that made Pāṇini's shorter and easier to use.
@@ -46,20 +46,20 @@ if (uz.ok) for (const w of uz.value.words("daraxt").words) console.log(uz.value.
 
 Fully described: Levantine and Modern Standard Arabic (`apc`, `arb`), Bavarian (`bar`), Chagatai (`chg`), Spanish (`es`),
 Persian (`fa`), Ancient Greek (`grc`), Biblical Hebrew (`hbo`), Javanese (`jv`), Literary Chinese (`lzh`), Manchu (`mnc`),
-Marathi (`mr`), Slovak (`sk`), Toki Pona (`tok`), Uzbek (`uz`), Cantonese (`yue`). Spelling only: `ar`, `tg`, `tr`.
+Marathi (`mr`), Slovak (`sk`), Toki Pona (`tok`), Uzbek (`uz`), Cantonese (`yue`). Spelling only: `ar`, `en`, `ltc`, `tg`, `tr`, `zh`.
 
 The lexicons are a course's worth each, about 110 to 790 words. **Every grammar is a draft**: much of it was written by a language
 model from reference grammars, and REVIEW in the data marks what waits for a decision.
 
 ## How it is laid out
 
-- `languages/`, `schemes/`: the grammars, in YAML. `schemas/`: what they may say. `vectors/`: what they must give.
+- `languages/`, `schemes/`: the grammars, in YAML. `keyboards/`: where keys are. `characters/`: tables of Chinese characters. `schemas/`: what they may say. `vectors/`: what they must give.
 - `engine/`: the TypeScript engine. `python/`: the reader. `tables.yaml`: words the tables leave out.
 - `spec/`: what the data means, enough to write an engine in another language. `docs/plan.md`: what comes next.
 
 ## Katantra and Nabu
 
-The engine, the words and the rules are written here, and Nabu copies them in. Most changes to a language come with the
+The engine and everything said of a language are written here, and Nabu copies them in. Most changes to a language come with the
 lesson that needed them, so a copy may be edited and its edits brought back, merged with what has changed here since:
 
 ```sh
@@ -67,10 +67,11 @@ python3 packages/katantra/vendor.py save --to ../katantra       # in Nabu; then 
 python3 packages/katantra/vendor.py update --from ../katantra   # in Nabu: its copy is of that commit
 ```
 
-The **orthographies, reading schemes and vectors** are still written in Nabu and are to move here too, with everything else
-our projects know about a language ([docs/plan.md](docs/plan.md)). Until then `node tools/sync-nabu.ts ../nabu` brings them.
+The **vectors** are still made in Nabu, by scripts that are to move here too, with the notes on each language's rules
+([docs/plan.md](docs/plan.md)). Until then `node tools/sync-nabu.ts ../nabu` brings them.
 
 ## Licences
 
 Code is MIT or Apache-2.0, as you choose. Grammars, tables, schemas and vectors are CC0: take a table and ship it, with
-no notice to carry. The engine holds `unicode-segmenter` (MIT) and says so where it does.
+no notice to carry. The tables in `characters/` are not: they are made from Unihan (Unicode-3.0) and OpenCC (Apache-2.0),
+and no grammar needs them. The engine holds `unicode-segmenter` (MIT) and says so where it does.

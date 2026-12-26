@@ -1,3 +1,13 @@
+# Slovak in Latin script, as the Pravidlá slovenského pravopisu spell it, for the sk course (ADR 0155).
+# Facts from Mistrík, A Grammar of Contemporary Slovak (1988), 12-16. Policies marked REVIEW are Claude's proposals
+# awaiting Ben's linguistic sign-off.
+#  - All four marks carry sound (ADR 0155, as es's do since ADR 0148): the acute (dĺžeň) writes a long vowel or a
+#    long syllabic l or r; the caron (mäkčeň) makes another consonant (č š ž ď ť ň ľ, the stroke on ď ť ľ is how the
+#    caron is printed there); ä (dve bodky) and ô (vokáň) are letters of their own. One left out, added or moved is
+#    never folded away nor a typo: the sound statement below labels the miss (pas for pás, cas for čas: phonemic),
+#    and where the marks make another word of the course it is that word (lexical).
+#  - An apostrophe typed for the caron (d'akujem) is not folded into it: it is a missing caron (the owner, 2026-11-23).
+#  - ch, dz and dž are letters of the alphabet, two characters each.
 id: sk-Latn/standard
 lang: sk-Latn
 case: { locale: sk }
@@ -5,8 +15,20 @@ exemplars: cldr:sk
 letters: [a, "\u00E1", "\u00E4", b, c, "\u010D", d, "\u010F", dz, "d\u017E", e, "\u00E9", f, g, h, ch, i, "\u00ED", j, k, l,
           "\u013A", "\u013E", m, n, "\u0148", o, "\u00F3", "\u00F4", p, q, r, "\u0155", s, "\u0161", t, "\u0165", u, "\u00FA",
           v, w, x, y, "\u00FD", z, "\u017E"]
-# REVIEW: what the spelling writes of the sound, and what it loses (ADR 0148, 0155; profiles/README.md, "The sound
-# statement"). Standard Slovak as Mistrík describes it (12-16). Stress is always on a word's first syllable and never
+# Spellings that are the same text: another code for a letter, a sign that says nothing, another way to type it.
+folds:
+  - { id: apostrophes, map: { "\u2019": "'", "\u2018": "'" } }   # curly apostrophes (rare in Slovak: names like O'Brien)
+# The marks that are written on letters, which many a text leaves out or writes otherwise.
+marks:
+  set: "[\u0301\u030C\u0308\u0302]"
+  distinguishes: true
+# REVIEW (ADR 0066): endings one or two letters apart that change the meaning. Case and number on nouns,
+# adjectives and pronouns (žena, ženy, ženu, ženou; dom, domu, domy, domov), person and number on verbs (robím,
+# robíš, robíme, robíte), the past's gender (robil, robila, robilo, robili). The empty member is the bare word (dom, domy).
+contrasts:
+  - { id: ending, members: ["", "a", "u", "e", "i", "y", "o", "\u00E1", "\u00E9", "\u00ED", "\u00FD", "\u00FA", "om", "ou", "ov", "\u00E1m", "\u00E1ch", "ami", "\u00FDm", "\u00FDch", "\u00FDmi", "\u00EDm", "\u00EDch", "\u00EDmi", "ej", "ia", "iu", "ie", "ho", "mu", "m", "\u0161", "me", "te", "l", "la", "lo", "li"] }
+  - { id: pronoun, members: ["ja", "ty", "on", "ona", "ono", "my", "vy", "oni", "ony", "ma", "\u0165a", "ho", "ju", "mi", "ti", "mu", "jej", "n\u00E1s", "v\u00E1s", "ich", "im", "n\u00E1m", "v\u00E1m"] }
+# REVIEW: what the spelling writes of the sound, and what it loses (ADR 0148, 0155; spec/sound.md). Standard Slovak as Mistrík describes it (12-16). Stress is always on a word's first syllable and never
 # written, so there is no `stress`; length needs no statement either, a long vowel being a letter of its own (á is not
 # a). The `says` values are only compared with one another: "x" is the sound of ch, "u\u032F" the short u that ends a
 # diphthong. Every correspondence is fixed: the norm spells each word one way. Longest written form first wins, the
@@ -89,7 +111,7 @@ writing:
     - { take: vo, next: { matches: "^([vVfF]|[sS]\u030Ctvrt|mne$)" } }
     - { take: ku, next: { matches: "^([kKgG]|mne$)" } }
     - { take: o, next: { matches: "^mn(\u030Ca|ou)$" } }
-# How a lexical form is written (docs/rules-design.md, section 3; lexicons/sk/language.yaml `notation`): as it is, its
+# How a lexical form is written (docs/rules-design.md, section 3; languages/sk/language.yaml `notation`): as it is, its
 # boundaries dropped, but for the caron of ď ť ň ľ, which the spelling leaves out before e, i and í, and so before ia, ie
 # and iu (Mistrík 14): choď+i+ť is written chodiť, treť+í tretí, učiteľ+ia učitelia. REVIEW.
 spell:

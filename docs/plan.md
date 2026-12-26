@@ -15,11 +15,11 @@ The test for a piece of data: is it true of the language whoever asks, or a choi
 | number words, names, word lists with counts | clips, voices, speech models, pictures, fonts |
 | what the rules rest on: sources, notes, rulings | courses' review state |
 
-1. **All of it is here.** The sync still leaves out what Nabu knows of a language outside the grammars: docs/rules/, the variants and contrasts inside a profile's `match`
-   and `normalize`, the Unihan and OpenCC tables, keyboard layouts.
-2. **It is written here.** Words, rules, gloss labels and vocalizations are (2026-12-26): Nabu holds a copy, which its tools
-   edit and `vendor.py save` brings back. Next, Nabu's profiles/ (what they say of the language), profiles/schemes/ and
-   conformance/, which `tools/sync-nabu.ts` still copies here from there.
+1. **All of it is here.** Left in Nabu: its docs/rules/ notes on each language.
+2. **It is written here.** Words, rules, gloss labels, vocalizations, orthographies, reading schemes, keyboards and
+   the character tables are (2026-12-26): Nabu holds a copy, which its tools edit and `vendor.py save` brings back. Next, the
+   grammar vectors and the scripts that make them, which `tools/sync-nabu.ts` still copies here from Nabu's conformance/, and
+   the script that makes the character tables (Nabu's `nabu tables`).
 3. **The other projects' data comes in**: number-compare's number words, transliterasi-jawa's word lists and murda and
    swara lists, cldr-rbt's transforms, glossword's lexicon.tsv. What comes from Wiktionary, Wikimedia (CC BY-SA) or Leipzig
    (CC BY) keeps its licence, in files of its own: it cannot be made CC0.

@@ -8,18 +8,20 @@ Grammars as data, one engine, and built files that other projects copy in. READM
   what is about the language and what is an app's own, and what has yet to move.
 - **The engine is written here**, and Nabu copies `engine/src` in (`packages/katantra` there). A change of behaviour is
   checked by the vectors here, then by Nabu's own tests: build, `vendor.py update` in a Nabu branch, and open its PR.
-- **The words and rules are written here**: `languages/<lang>/{language,lexemes}.yaml`, `vocalizations/`, the gloss labels and
-  their schemas. A project that changes them beside its own work edits its copy and brings the edits back
+- **What is said of a language is written here**: all of `languages/`, `schemes/`, `keyboards/`, `characters/` and their schemas. A project that changes them beside its own work edits its copy and brings the edits back
   (`vendor.py save --to` this checkout; then `npm test`, push, `vendor.py update --from` it there).
-- **Until they move, Nabu is the source of the rest**: `languages/<lang>/orthographies/`, `schemes/`, their two schemas and
-  `vectors/`. Never edit those here: change Nabu and run `node tools/sync-nabu.ts ../nabu`.
+- **Until they move, Nabu is the source of `vectors/`** (its generators are there). Never edit those here: change Nabu and run
+  `node tools/sync-nabu.ts ../nabu`.
+- An orthography says what is so (`variants`: these spellings are one word), never what an app does about it (accept, note,
+  refuse, how a slip is scored).
 - Data never needs the engine, and the engine never names a language: no list of letters, endings or ids in code.
 - What ships depends on nothing. No runtime dependencies, no `Intl`, no I/O, no clock, no global state in `engine/src`;
   standard library only in `python/katantra.py` (quickjs-ng optional) and `tools/vendor.py`.
 - The vectors are the contract. New behaviour gets a vector; never change one to make an engine pass.
 - A change old engines would misread raises `FORMAT` (engine/src/grammar.ts) and `spec/README.md` says how.
 - A word the tables should not have: mend the grammar. Only where that must wait, name it in `tables.yaml` with why.
-- Third-party data under a licence that asks anything (CC BY, CC BY-SA) stays out: the data is CC0. Never text from a
+- Third-party data under a licence that asks anything (CC BY, CC BY-SA) stays out of the grammars, which are CC0. It goes in
+  files of its own that name its licence (`characters/`). Never text from a
   copyrighted book; facts cited by author, year and page are fine.
 - NFC; invisible characters as `\u` escapes; BCP 47 tags with the script. Never cut or count text by code point.
 

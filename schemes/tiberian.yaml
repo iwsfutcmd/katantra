@@ -12,7 +12,7 @@ lang: hbo-Latn
 # and the maqaf agree, and compares bound words apart from free ones (saʿar-, sáʿar; ADR 0135).
 bound: { mark: "-", before: "\u05BE" }
 # REVIEW (ADR 0148): how hbo-Hebr/tiberian writes each piece of the reading, the relation the grader (the profile's
-# `sound: {from: reading}`), reading cards and the compiler read (profiles/README.md, "The sound statement"). It is a
+# `sound: {from: reading}`), reading cards and the compiler read (spec/sound.md). It is a
 # relation of the consonantal text: the points (vowels, shewa, dagesh, the shin and sin dots), and any accents or meteg,
 # are passed over (`ignores`), so a pointed and an unpointed spelling relate alike; what the points write is the
 # profile's marks policy and its vocalize cards, not this. Nothing is implied: a reading this does not relate to its

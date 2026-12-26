@@ -5,6 +5,7 @@ what the data means, so that an engine can be written in any language. The engin
 
 - [rules.md](rules.md): lexical forms, the two pattern languages, and the order rules run in
 - [operations.md](operations.md): what an engine answers
+- [sound.md](sound.md): what an orthography writes of the sound, and what it loses
 - [tables.md](tables.md): the tables, for programs with no engine
 
 **The schemas** (`schemas/`, JSON Schema 2020-12) are the reference for every field: each has a description of what it
@@ -21,7 +22,7 @@ does. **The vectors** (`vectors/`) are the contract: where this text and a vecto
 | `version` | The release it came with |
 | `language` | How words are built: categories, features, stems, allomorphs' conditions, sound changes, phrases (`language.schema.json`). Absent where only the spelling is described. |
 | `lexicon` | Its lexemes, affixes and clitics among them (`lexicon.schema.json`). Absent with `language`. |
-| `orthographies` | By id (`uz-Cyrl/standard`), how each writes a form and what its letters say (`orthography.schema.json`) |
+| `orthographies` | By id (`uz-Cyrl/standard`), how each writes a form, what its letters say, and which spellings are the same word (below; `orthography.schema.json`) |
 | `schemes` | By id, ways to write a reading: Jyutping, Tiberian (`reading-scheme.schema.json`) |
 | `glossLabels` | The Leipzig abbreviations of feature values |
 
@@ -29,6 +30,29 @@ does. **The vectors** (`vectors/`) are the contract: where this text and a vecto
   the script where text is meant (`apc-Arab`), and the direction of text is read from the script, never the language.
 - An id (`lexeme:kitob`, `rule:uz-voicing`, `uz-Cyrl/standard`) is stable: it may be kept by programs.
 - `status: draft` and REVIEW in the data mean what they say. No grammar here has been signed off by a specialist yet.
+
+## An orthography
+
+Beside how it spells a form (`spell`) and what its letters say (`sound`), an orthography says when two spellings are the same:
+
+| Key | Two texts that differ so are | Example |
+| --- | --- | --- |
+| `folds` | the same text | a tatweel left out; Arabic *kaf* for Persian *kaf*; `xue2` for `xué` |
+| `variants` | the same word, spelled otherwise | an alif with its hamza or without |
+| `marks` | the same word, with fewer marks: all of `optional`, or those a text leaves out | *marḥabā* with or without its *fatha* |
+| `joins` | the same words, written together or apart | Arabizi *el shay*, *elshay*, *esh shay* |
+| `contrasts` | **not** the same word, however close | Uzbek *kitobim* "my book", *kitobing* "your book" |
+
+`signs` and `subjoins` say which signs of an abugida stand for letters, and `shapes` which letters are one letter in two
+shapes. These are facts of the writing. What a program makes of them is its own: a search may pass over every variant,
+and a teacher may note some and refuse others. The engine reads `spell`, `sound` and `writing`; it does not compare texts by
+the keys above yet.
+
+## Beside the grammars
+
+`keyboards/<id>.yaml` says where a layout's keys are. `characters/<id>.json` holds tables of characters made from Unihan and
+OpenCC: readings, variant forms, characters only Simplified Chinese uses. Each names its source and its licence, which is not
+CC0 (`characters/README.md`).
 
 **Versions.** `format` grows only when a file no longer means to an old engine what it means to a new one: a key an old
 engine would pass over wrongly counts, a word more in a lexicon does not. Releases are numbered apart from it. A release

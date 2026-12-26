@@ -5,6 +5,9 @@ lang: tr-Latn
 case: { locale: tr }
 exemplars: cldr:tr
 letters: [a, b, c, "\u00E7", d, e, f, g, "\u011F", h, "\u0131", i, j, k, l, m, n, o, "\u00F6", p, r, s, "\u015F", t, u, "\u00FC", v, y, z]
+# Other ways the same word is written, letter for letter.
+variants:
+  - { id: circumflex, map: { "\u00E2": a, "\u00EE": i, "\u00FB": u } }   # REVIEW: optional in modern spelling
 # REVIEW (ADR 0148): Turkish spelling (1928, TDK) writes a sound with one letter: nothing is stated as lost, so a wrong
 # letter in a word is another sound. The circumflex is a matching policy above (accepted), not a correspondence.
 # Considered and not stated: ğ, which lengthens the vowel before it or glides between vowels rather than saying a sound

@@ -1,9 +1,57 @@
+# Javanese in aksara Jawa, as the Simplified (Prasaja) system of the First Javanese Script Congress writes it (Tim Kongres
+# Aksara Jawa I, Tata Tulis Aksara Jawa: Simplified dan Tradisional, 2021; ADR 0174), and as the owner's transliterator
+# (transliterasi-jawa, cldr-rbt's jv-Latn-t-jv-java) writes it: the course's spellings are checked against it.
+#  - The twenty letters of the carakan, no murda and no mahaprana: a word is spelled from its sounds (a capital, a name,
+#    is written as any word). A vowel that begins a Javanese word is written with ha (aku ꦲꦏꦸ); vowels in a row are
+#    joined by ha after a and the pepet (keombé ꦏꦼꦲꦺꦴꦩ꧀ꦧꦺ), ya after i and é, wa after u and o (kaé ꦏꦲꦺ, diombé ꦢꦶꦪꦺꦴꦩ꧀ꦧꦺ).
+#  - The aksara swara (KAJ pp. 6-7, 25), in Simplified as in Tradisional: a loan's or a name's vowel with no consonant
+#    before it, at its start or after another vowel (Inggris ꦆꦁꦒꦿꦶꦱ꧀, Amérika ꦄꦩꦺꦫꦶꦏ, maaf ꦩꦄꦥ꦳꧀), ꦄꦼ for a pepet.
+#    Which words take them no rule can say: the lexical form marks the vowel with ˆ (U+02C6, as the owner's transforms
+#    read it: languages/jv/language.yaml), and a native word keeps ha.
+#  - h, r and ng closing a syllable are wignyan, layar and cecak (omah ꦲꦺꦴꦩꦃ, kerja ꦏꦼꦂꦗ, mangga ꦩꦁꦒ); r and y after a
+#    consonant are cakra and pengkal (griya ꦒꦿꦶꦪ, Yogyakarta ꦪꦺꦴꦒꦾꦏꦂꦠ), re after one keret (kreteg ꦏꦽꦠꦼꦒ꧀); re and le
+#    elsewhere are pa cerek and nga lelet (arep ꦲꦉꦥ꧀, lemah ꦊꦩꦃ).
+#  - A consonant with no vowel is written with pangkon; before another letter, in the word or the next, the font draws
+#    the other as its pasangan. A word that begins with a nasal before a stop takes ha (ndadi ꦲꦤ꧀ꦢꦢꦶ, mbuwang ꦲꦩ꧀ꦧꦸꦮꦁ).
+#  - Simplified shows where a derived word's root ends (KAJ pp. 39-51): the root's last consonant is written twice
+#    before a suffix that begins with a vowel (omahé ꦲꦺꦴꦩꦃꦲꦺ, tulisan ꦠꦸꦭꦶꦱ꧀ꦱꦤ꧀), and -a after a takes ha (after i, é, u or o ya or wa: tukua ꦠꦸꦏꦸꦮ).
+#  - Words are written without spaces. The course's source marks them with U+200B between words (`wordMark`): the
+#    compiler checks and drops the marks, since a mark between words would keep the font from joining them (a pasangan
+#    after a pangkon). Where a word's last pangkon stands before a word whose first letter carries a pasangan of its own,
+#    a ZWNJ after it keeps a third tier from the stack (benik klambi ꦧꦼꦤꦶꦏ꧀\u200Cꦏ꧀ꦭꦩ꧀ꦧꦶ: KAJ's rule, as the transliterator
+#    has it).
+#  - Punctuation: pada lingsa ꧈ for a comma and, after a pangkon, for a full stop; pada lungsi ꧉ for a full stop, a
+#    question or an exclamation elsewhere; a comma after a pangkon is left out (the pangkon pauses) and a ZWNJ keeps the
+#    next letter from its pasangan. Numerals in Javanese digits between pada pangkat (꧇꧑꧐꧇).
+# Policies marked REVIEW are Claude's proposals awaiting Ben's linguistic sign-off.
 id: jv-Java/simplified
 lang: jv-Java
 case: none
 # CLDR has no Javanese locale in this script (cldr:jv is Latin): the letters, signs, digits and punctuation Simplified
 # uses are listed here, and the audit checks against them.
 exemplarsExtra: ["ꦲ", "ꦤ", "ꦕ", "ꦫ", "ꦏ", "ꦢ", "ꦠ", "ꦱ", "ꦮ", "ꦭ", "ꦥ", "ꦝ", "ꦗ", "ꦪ", "ꦚ", "ꦩ", "ꦒ", "ꦧ", "ꦛ", "ꦔ", "ꦄ", "ꦆ", "ꦈ", "ꦌ", "ꦎ", "ꦉ", "ꦊ", "ꦶ", "ꦸ", "ꦺ", "ꦼ", "ꦴ", "ꦁ", "ꦂ", "ꦃ", "ꦿ", "ꦽ", "ꦾ", "꧀", "꦳", "꧈", "꧉", "꧇", "꧐", "꧑", "꧒", "꧓", "꧔", "꧕", "꧖", "꧗", "꧘", "꧙"]
+# Spellings that are the same text: another code for a letter, a sign that says nothing, another way to type it.
+folds:
+  # The ZWNJ that keeps a third tier from a stack: an answer typed without it is the same answer. REVIEW.
+  - { id: joiner, remove: ["\u200C"] }
+  # The word marks of the source are spaces: the accept sets' words are the units compared (ADR 0174). A learner types
+  # none, or spaces where a Latin habit puts them; Simplified writes no space between words, and a space after a pada
+  # is the writer's choice, so an answer is cut into the words of the accepted answer it is closest to, whatever its
+  # spaces (never by a dictionary: gameplan §6.5).
+  - { id: word-mark, map: { "\u200B": " " } }
+# What stands for a ZWNJ where the orthography writes one.
+zwnj: ["\u200C", ""]
+# REVIEW (ADR 0066), as jv-Latn's: a possessor's -ku, -mu and -né, and the passive's dak- (tak-), kok- and di-, say
+# whose a thing is and who did it, and a slip that trades one for another is WRONG_WORD. Left out: -é after a
+# consonant, which Simplified writes with the root's last consonant again (omahé ꦲꦺꦴꦩꦃꦲꦺ, pitiké ꦥꦶꦠꦶꦏ꧀ꦏꦺ), no one
+# spelling a member can name.
+contrasts:
+  - { id: possessor, members: [ꦏꦸ, ꦩꦸ, ꦤꦺ], inflected: true }
+  - { id: passive, at: start, members: [[ꦢꦏ꧀, ꦠꦏ꧀], ꦏꦺꦴꦏ꧀, ꦢꦶ], inflected: true }
+# The signs written on a letter that are letters' own work (a vowel, a consonant with none), not marks a text leaves out.
+signs: "[\uA980-\uA983\uA9B3-\uA9C0]"
+# After these the next letter is written in a shape of its own.
+subjoins: "[\uA9C0]"
 # How a sentence is written from its words (`nabu gates build`; the comments above), after KAJ (2021): a comma after a
 # pangkon is left out, the pangkon standing for it (p. 24), and a ZWNJ ends the word before it; a full stop after one
 # is pada lingsa (p. 24), a full stop elsewhere pada lungsi (p. 31); KAJ names no question or exclamation sign, so they
@@ -30,7 +78,7 @@ writing:
 # and nga with pangkon, and pa cerek and nga lelet beside ra and la with pepet, which say the same and which KAJ keeps
 # apart by place.
 correspondences: []
-# How Simplified writes a lexical form (lexicons/jv/language.yaml, `notation`; docs/rules/jv.md): PUJL's letters, with
+# How Simplified writes a lexical form (languages/jv/language.yaml, `notation`; docs/rules/jv.md): PUJL's letters, with
 # + where a prefix or suffix joins and = where a clitic does, as aksara. REVIEW, every rule: checked against the
 # transliterator on the course's words (conformance/spell-jv.json).
 spell:

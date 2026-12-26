@@ -9,6 +9,48 @@ case: none
 exemplars: cldr:he
 # REVIEW: what CLDR 49's (Modern) Hebrew exemplars lack for the Masoretic text: sof pasuq, the verse end.
 exemplarsExtra: ["\u05c3"]
+# The five final forms are the ordinary letters in another shape (the owner, 2026-12-22, #242): what a letter says is
+# learned once for both (ך and כ as k). Where each is written is `spell`'s, below.
+shapes: {ך: כ, ם: מ, ן: נ, ף: פ, ץ: צ}
+# Spellings that are the same text: another code for a letter, a sign that says nothing, another way to type it.
+folds:
+  # Cantillation accents, meteg, rafe, paseq and the upper and lower dots are not part of the pointing a
+  # learner writes: an answer copied from an accented text compares as its letters and points.
+  - { id: accents, remove: ["\u0591", "\u0592", "\u0593", "\u0594", "\u0595", "\u0596", "\u0597", "\u0598", "\u0599", "\u059a", "\u059b", "\u059c", "\u059d", "\u059e", "\u059f", "\u05a0", "\u05a1", "\u05a2", "\u05a3", "\u05a4", "\u05a5", "\u05a6", "\u05a7", "\u05a8", "\u05a9", "\u05aa", "\u05ab", "\u05ac", "\u05ad", "\u05ae", "\u05af", "\u05bd", "\u05bf", "\u05c0", "\u05c4", "\u05c5"] }
+  # Maqaf: a learner may type it, a hyphen or a space. Qamats qatan and holam haser for vav, where an
+  # edition or a keyboard has them, are the qamets and holem the course writes.
+  - { id: letters, map: { "\u05be": " ", "-": " ", "\u05c7": "\u05b8", "\u05ba": "\u05b9" } }
+# The marks that are written on letters, which many a text leaves out or writes otherwise.
+marks:
+  set: "[\u05b0-\u05b9\u05bb\u05bc\u05c1\u05c2]"
+# REVIEW (erratum 46, ADR 0066): endings and pronouns a letter apart that mean different things. A slip that
+# trades one for another at the end of a word (סוסו for סוסי, הוא for היא) is WRONG_WORD, not a typo.
+# Members compare without points. Suffixes (Joüon-Muraoka § 61, 94, P1): -î my, -ḵā/-ēḵ your (also plene -ḵâ),
+# -ô/-hû his, -āh her, -ēnû our, -ḵem your (pl.), -hem/-ām their. Perfect endings (§ 42), on perfects only
+# (ADR 0084): none he, -â she, -tā/-t you (2ms and 2fs are one unpointed: ת, תה), -tî I, -û they, -tem/-ten you
+# (pl.), -nû we. אתה/את stay one member: apart, a plene 2ms perfect (קראתה) would read as the pronoun.
+contrasts:
+  - { id: pronoun, members: [[אני, אנכי], [אתה, את], הוא, היא, [אנחנו, נחנו], אתם, [הם, המה], [הן, הנה]] }
+  # The forms it is asked of: the perfect (Aspect Perf, no Tense: the wayyiqtol is perfective too, and past),
+  # and the perfect after vav (weqatal, Tense Fut).
+  - { id: person, forms: [{ feats: { Aspect: Perf, VerbForm: Fin }, lacks: [Tense] }, { feats: { Tense: Fut, VerbForm: Fin } }], members: ["", ה, [ת, תה], תי, ו, תם, תן, נו] }
+  - { id: suffix, members: [י, [ך, כה], [ו, הו], ה, נו, כם, [הם, ם]] }
+  # REVIEW (ADR 0084): a verb's person prefix (Joüon-Muraoka § 44, P2), on verbs only (a noun's first letter stays
+  # a typo): א I, ת you/she, י he/they, נ we, after ו (wayyiqtol, weqatal). No prefix (the perfect, imperative,
+  # infinitive) and the ה of hiphil and hithpael perfects and imperatives are members too: ילך for נלך, יגיד for
+  # הגיד, שמר for ישמר change the sentence. Participles are out (their מ/נ is the stem's).
+  - { id: verb-prefix, at: start, after: [ו], forms: [{ feats: { VerbForm: "Fin,Inf,InfAbs" } }], members: [א, ת, י, נ, "", ה] }
+  # REVIEW (ADR 0084): the prefix conjugation's endings (§ 44d-f): none, -î (you, to a woman), -û (they, you
+  # pl.), -nâ (they f., you f. pl.), with paragogic -ûn/-în and -n for -nâ as the same member. The cohortative and
+  # long imperative -â is no member: it changes no person.
+  # The forms it is asked of: the imperfect with the jussive and the cohortative (Aspect Imp, no Tense: the
+  # weqatal is imperfective too, and future), the wayyiqtol (Tense Past) and the imperative.
+  - { id: verb-ending, forms: [{ feats: { Aspect: Imp, VerbForm: Fin }, lacks: [Tense] }, { feats: { Tense: Past, VerbForm: Fin } }, { feats: { Mood: Imp } }], members: ["", [י, ין], [ו, ון], [נה, ן]] }
+  # REVIEW (ADR 0084): agreement and number (§ 89-90): none, the feminine -â/-eṯ (one member: a participle takes
+  # either), the plurals -îm and -ôṯ, on words whose sense the course pins as feminine, participle or plural.
+  # The forms it is asked of: a feminine or a plural of a noun, an adjective, a pronoun or a demonstrative
+  # (never a verb's feminine or plural, whose endings are the person's), and a participle.
+  - { id: agreement, forms: [{ pos: [NOUN, PROPN, ADJ, PRON, DET, NUM], feats: { Gender: Fem } }, { pos: [NOUN, PROPN, ADJ, PRON, DET, NUM], feats: { Number: Plur } }, { feats: { VerbForm: Part } }], members: ["", [ה, ת], ים, ות] }
 # How the gate builder writes a spec's marks and joins (REVIEW): every sentence ends with sof pasuq, as the course's do,
 # and the closed words the course binds to the next word by maqaf (אֶת־, אֶל־, עַל־, כָּל־, מִן־) are joined so.
 writing:
@@ -24,22 +66,19 @@ writing:
   # nothing is stated of it, nor of וָ. REVIEW
   beside:
     - { take: dagesh-conjunctive, matches: "^(?!\u05D9\u05B0)", previous: { matches: "^\u05DE\u05B7\u05D4$" } }
-# The five final forms are the ordinary letters in another shape (the owner, 2026-12-22, #242): what a letter says is
-# learned once for both (ך and כ as k). Where each is written is `spell`'s, below.
-shapes: {ך: כ, ם: מ, ן: נ, ף: פ, ץ: צ}
 # REVIEW (ADR 0148): a word's sound is the Tiberian reading its token pins (SBL transliteration), and the tiberian
-# scheme's relation says how the consonantal text writes it (profiles/schemes/tiberian.yaml: each consonant its
+# scheme's relation says how the consonantal text writes it (schemes/tiberian.yaml: each consonant its
 # letter, full and defective spellings free, the points passed over). So a typed spelling that relates to the
 # expected word's reading is the same sound (an accepted variant where it differs only by a mater); one that does not
 # (ס for ש read ś, ת for ט, כ for ק, א for ע: other sounds in the Tiberian reading, whatever later traditions merge) is
 # another sound. A word with no pinned reading is not asked.
 sound: { from: reading, scheme: tiberian }
-# REVIEW: the profile's own losses are the points, which are its marks policy (`match.marks`, ignored in answers) and
+# REVIEW: the orthography's own losses are the points, which are its marks policy (`marks`, ignored in answers) and
 # its vocalize and vocalize-build cards, not correspondences. No stress: the reading carries it (its acute), and no
 # written mark does that a rule places otherwise.
 correspondences: []
-# REVIEW (docs/rules/hbo.md): how the orthography writes a lexical form (lexicons/hbo/language.yaml, `notation`), read by
-# @nabu/core `spell` in the compiler only (never shipped): its letters, the points left out, as grading keys a typed
+# REVIEW (docs/rules/hbo.md): how the orthography writes a lexical form (languages/hbo/language.yaml, `notation`), read by
+# the engine's `spell` in the compiler only (never shipped): its letters, the points left out, as grading keys a typed
 # answer; the pointed text is its vocalized layer's (below).
 spell:
   from: lexical
@@ -60,6 +99,16 @@ spell:
     - {find: "[כמנפצ]", after: "[א-ת][\u05B0-\u05C2]*", before: "[\u05B0-\u05C2]*$", map: {כ: ך, מ: ם, נ: ן, פ: ף, צ: ץ}}
 # Its other layers over the same text: a marked text, or a reading in a scheme (schemes/).
 layers:
+  # REVIEW (docs/rules/hbo.md): the pointed text, as the course writes it (the Westminster Leningrad Codex: no
+  # accents, no meteg). The notation leaves to it a word's final letter forms, the shewa under a final kaf and under the
+  # last letter of a final cluster, the furtive patah (JM § 21c), and the dagesh lene of a begadkefat that begins a
+  # word (JM § 19): left out after a word that ends in a vowel and is joined to it, which the text says and the word
+  # does not (`spirant`). Two more variations of the text, not of the word: a first letter doubled after such a
+  # word (dagesh forte conjunctive, JM § 18i: מַה־זֶּה, `dagesh-conjunctive`), and וָ before a stressed syllable, in
+  # pairs and at pause (JM § 104c-d: יוֹם וָלַיְלָה, `waw-before-stress`).
+  # `beside` says which of them the word before chooses (#461, REVIEW): the first two, so a composed sentence writes such
+  # a word only as the course writes it beside the same neighbour. וָ is not one: the word's own stress allows it, whatever
+  # word stands before, so a word the course writes with it is copied so (לַיְלָה וָיוֹם, then אוֹר וָיוֹם).
   - id: vocalized
     kind: vocalization
     spell:

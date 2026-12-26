@@ -1,3 +1,8 @@
+# Classical (Literary) Chinese in Traditional characters (ADR 0071). A written language: the course
+# practises reading and writing its characters, never their sounds. Readings are three ruby layers, three
+# reading traditions: the learner shows one or none, and reading cards ask the one they last chose, each
+# with its own progress (ADR 0138). Over new words only, a layer shows where the learner has not yet read
+# the word in that tradition.
 id: lzh-Hant/standard
 lang: lzh-Hant
 exemplars: cldr:zh_Hant

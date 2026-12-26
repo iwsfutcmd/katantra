@@ -74,10 +74,10 @@ class VendorTest(unittest.TestCase):
             home, to = Path(folder) / "katantra", Path(folder) / "copy"
             subprocess.run(["git", "clone", "-q", "--no-hardlinks", str(ROOT), str(home)], check=True, capture_output=True)
             shutil.copytree(ROOT / "node_modules", home / "node_modules", symlinks=True)
-            for name in ("tools", "languages", "schemas"):  # what is not committed yet, too
+            for name in (sources := ("tools", "languages", "schemes", "keyboards", "characters", "schemas")):  # what is not committed yet, too
                 shutil.copytree(ROOT / name, home / name, dirs_exist_ok=True)
             shutil.copy(ROOT / ".gitignore", home / ".gitignore")
-            git("add", ".gitignore", "tools", "languages", "schemas")
+            git("add", ".gitignore", *sources)
             git("commit", "-q", "--allow-empty", "-m", "as it is")
             vendor.main(["add", "--from", str(home), "--to", str(to), "--languages", "jv", "--parts", "lexicons"])
             name = "languages/jv/language.yaml"
@@ -85,13 +85,19 @@ class VendorTest(unittest.TestCase):
             mine.write_text(mine.read_text(encoding="utf-8") + "# mine\n", encoding="utf-8")
             theirs.write_text("# theirs\n" + theirs.read_text(encoding="utf-8"), encoding="utf-8")
             git("commit", "-qam", "theirs")
+            added = to / "keyboards/xx.yaml"
+            added.parent.mkdir()
+            added.write_text("id: xx\n", encoding="utf-8")
+            self.assertEqual(vendor.main(["check", str(to)]), 1)
             with self.assertRaises(SystemExit):
                 vendor.main(["update", str(to), "--from", str(home)])
             self.assertEqual(vendor.main(["save", str(to), "--to", str(home)]), 0)
             merged = theirs.read_text(encoding="utf-8")
             self.assertTrue(merged.startswith("# theirs\n") and merged.endswith("# mine\n"))
+            self.assertEqual((home / "keyboards/xx.yaml").read_text(encoding="utf-8"), "id: xx\n")
+            git("add", "keyboards")
             git("commit", "-qam", "both")
-            vendor.main(["update", str(to), "--from", str(home)])
+            vendor.main(["update", str(to), "--from", str(home), "--parts", "keyboards"])
             self.assertEqual(vendor.main(["check", str(to)]), 0)
 
     def test_an_unknown_language_is_refused(self) -> None:

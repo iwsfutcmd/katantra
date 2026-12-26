@@ -1,0 +1,5 @@
+# Whether a variant is accepted is for whoever uses the orthography to say.
+id: apc-Latn/arabizi
+lang: apc-Latn
+variants:
+  - { id: ch-sh, map: { ch: sh }, policy: accept }
