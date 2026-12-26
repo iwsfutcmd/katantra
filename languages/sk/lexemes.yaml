@@ -951,7 +951,7 @@ lexemes:
 - id: lexeme:ich.poss
   pos: DET
   requires: []  # their (possessive) never changes, as jej: the third person's possessive shows no gender or case concordance (Mistrík 1988, p. 57)
-  feats: {Poss: 'Yes', PronType: Prs}
+  feats: {'Number[psor]': Plur, 'Person[psor]': '3', Poss: 'Yes', PronType: Prs}
   gloss: {en: their; theirs}
   notes: {en: 'It never changes: ich byt, ich izba.'}
   form: ich
@@ -1162,14 +1162,14 @@ lexemes:
 - id: lexeme:jeho.poss
   pos: DET
   requires: []  # his (possessive) never changes, as jej: the third person's possessive shows no gender or case concordance (Mistrík 1988, p. 57)
-  feats: {Poss: 'Yes', PronType: Prs}
+  feats: {'Number[psor]': Sing, 'Person[psor]': '3', Poss: 'Yes', PronType: Prs}
   gloss: {en: his; its}
   notes: {en: 'It never changes: jeho byt, jeho izba, jeho okno.'}
   form: jeho
 - id: lexeme:jej.poss
   pos: DET
   requires: []  # her (possessive) never changes: the third person's possessive shows no gender or case concordance (Mistrík 1988, p. 57)
-  feats: {Poss: 'Yes', PronType: Prs}
+  feats: {'Gender[psor]': Fem, 'Number[psor]': Sing, 'Person[psor]': '3', Poss: 'Yes', PronType: Prs}
   gloss: {en: her; hers}
   notes: {en: 'It never changes: jej byt, jej izba.'}
   form: jej
@@ -1688,7 +1688,7 @@ lexemes:
   - {feats: {Tense: Past}, stem: moh, status: listed, statement: {author: 'llm:claude@sk-rules-v1', status: draft}}
 - id: lexeme:môj
   pos: DET
-  feats: {Poss: 'Yes', PronType: Prs}
+  feats: {'Number[psor]': Sing, 'Person[psor]': '1', Poss: 'Yes', PronType: Prs}
   classes: [pronominal-soft]
   gloss: {en: my; mine}
   notes: {en: 'Môj byt, moja izba, moje okno.'}
@@ -1915,7 +1915,7 @@ lexemes:
   form: námest+ie
 - id: lexeme:náš
   pos: DET
-  feats: {Poss: 'Yes', PronType: Prs}
+  feats: {'Number[psor]': Plur, 'Person[psor]': '1', Poss: 'Yes', PronType: Prs}
   classes: [pronominal-soft]
   gloss: {en: our; ours}
   form: náš
@@ -2987,7 +2987,7 @@ lexemes:
   form: tunel
 - id: lexeme:tvoj
   pos: DET
-  feats: {Poss: 'Yes', PronType: Prs}
+  feats: {'Number[psor]': Sing, 'Person[psor]': '2', Poss: 'Yes', PronType: Prs}
   classes: [pronominal-soft]
   gloss: {en: your (ty); yours}
   form: tvoj
@@ -3321,7 +3321,7 @@ lexemes:
   form: Váh
 - id: lexeme:váš
   pos: DET
-  feats: {Poss: 'Yes', PronType: Prs}
+  feats: {'Number[psor]': Plur, 'Person[psor]': '2', Poss: 'Yes', PronType: Prs}
   classes: [pronominal-soft]
   gloss: {en: your (vy); yours}
   form: váš

@@ -77,10 +77,13 @@ features:
   Case: [Acc, Dat, Gen, Ins, Loc, Nom]
   Degree: [Cmp, Pos, Sup]
   Gender: [Fem, Masc, Neut]
+  Gender[psor]: [Fem]
   Mood: [Cnd, Imp, Ind]
   NumType: [Card, Ord]
   Number: [Plur, Sing]
+  Number[psor]: [Plur, Sing]
   Person: ['1', '2', '3']
+  Person[psor]: ['1', '2', '3']  # whose a possessive says it is (môj, tvoj)
   Polarity: [Neg]
   PrepCase: [Npr, Pre]
   Polite: [Form]

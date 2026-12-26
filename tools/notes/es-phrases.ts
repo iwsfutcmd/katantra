@@ -265,6 +265,8 @@ is made again (#318): a noun or an adjective said of the subject (\`xcomp\` of s
 its new number, and its article or possessive with it, but a group noun (class \`group\`: familia, gente, pueblo, club)
 keeps its own (the owner on #453, 2026-12-20). So with its gender, where the new subject has one (yo soy cubana, él es
 cubano), and él and ella stand in each other's place where the predicate says which (#12).
+No one is made their own relation (#17, ADR 0183): \`mi\` or \`nuestro\` on what is said of the subject bars yo and nosotros, \`tu\` bars tú
+(él es mi hermano, never yo soy mi hermano). REVIEW.
 A value a token chose is kept only where the new lexeme \`chooses\` it too (#478): *nosotros* with Number=Plur gives *yo soy*.
 
 | phrase | swapped |
@@ -281,6 +283,11 @@ const SWAPS = [
   ["él-hablar", "él>2:nsubj *hablar,pres,3sg", "never ella for él where nothing else is written otherwise"],
   ["ella-abuela", "ella>2:nsubj *ser,pres,3sg *mi,fem,sg>4:det *abuela,sg>2:xcomp", "a noun of one gender: no subject of the other"],
   ["yo-hermano", "yo>2:nsubj *ser,pres,1sg *mi,masc,sg>4:det *hermano,masc,sg>2:xcomp", "a noun said of the subject, and its possessive"],
+  ["él-mi-hermano", "él>2:nsubj *ser,pres,3sg *mi,masc,sg>4:det *hermano,masc,sg>2:xcomp", "never yo or nosotros: no one is one's own brother (#17)"],
+  ["él-tu-hermano", "él>2:nsubj *ser,pres,3sg *tu,masc,sg>4:det *hermano,masc,sg>2:xcomp", "never tú; ustedes may be others (#17)"],
+  ["ellos-su-hermano", "ellos>2:nsubj *ser,pres,3pl *su,masc,pl>4:det *hermano,masc,pl>2:xcomp", "su: a third person names anyone"],
+  ["él-mi-vida", "él>2:nsubj *ser,pres,3sg *mi,fem,sg>4:det *vida,sg>2:xcomp", "nor with any other noun said of the subject"],
+  ["él-en-mi-casa", "él>2:nsubj *vivir,pres,3sg en>5:case *mi,fem,sg>5:det *casa,sg", "a possessive elsewhere is nothing said of the subject"],
   ["yo-ultimo", "yo>2:nsubj *ser,pres,1sg *el,masc,sg>4:det *último,masc,sg>2:xcomp", "el último: the article on an adjective"],
   ["yo-familia", "yo>2:nsubj *ser,pres,1sg *mi,fem,sg>4:det *familia,sg>2:xcomp", "a group noun keeps its own number"],
   ["nosotros-number", "nosotros@Number=Plur>2:nsubj *ser,pres,1pl *hermano,masc,pl>2:xcomp", "a value the token chose of what its lexeme has is not the new one's (#478)"],

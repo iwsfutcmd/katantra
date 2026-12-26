@@ -63,7 +63,9 @@ features:
   Mood: [Cnd, Imp, Ind, Sub]
   NumType: [Card, Ord]
   Number: [Plur, Sing]
+  Number[psor]: [Plur, Sing]
   Person: ['1', '2', '3']
+  Person[psor]: ['1', '2', '3']  # whose a possessive says it is (mi, tu)
   Polarity: [Neg]
   Poss: ['Yes']
   PrepCase: [Pre]

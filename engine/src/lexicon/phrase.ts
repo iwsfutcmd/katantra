@@ -1185,7 +1185,8 @@ const swapFindings = (lang: CompiledLanguage, before: readonly PhraseWord[], aft
  * `reflexive`, else UD Reflex=Yes: its antecedent, perhaps in a clause above, the merge does not join yet); never a
  * first person, in either number, where a first-person personal pronoun is no head's dependent in its clause (an
  * object: we are I and others, so it would need a reflexive; `clausesOf`, where a role states `binding`, else the
- * whole phrase) and the base was not a first person already (ADR 0183: a second person may be another addressee); never a clitic (a lexeme with `on`) for a free word or a free word for a clitic; a lexeme the
+ * whole phrase) and the base was not a first person already (ADR 0183: a second person may be another addressee), nor a
+ * first or second person said to be its own relation (es él es mi hermano, never yo soy mi hermano); never a clitic (a lexeme with `on`) for a free word or a free word for a clitic; a lexeme the
  * merge refuses there is left out. In the lexicon's order. The words are a phrase whole, with their relations (the course's, or those `findHeads` found).
  */
 export const swapsAt = (lang: CompiledLanguage, words: readonly PhraseWord[], n: number, options: Pick<RealiseOptions, "blocking" | "pinned" | "spellings"> = {}): Result<readonly PhraseSwap[], PhraseError> => {
@@ -1277,6 +1278,38 @@ export const swapsAt = (lang: CompiledLanguage, words: readonly PhraseWord[], n:
       return d === undefined ? [] : [d];
     }),
   );
+  // A possessor is bound as well (ADR 0183, amended; es él es mi hermano, never yo soy mi hermano): what is said of the
+  // subject, possessed by the person the subject names, says that one is one's own brother. The relations of what is
+  // said of it are the language's: a role's `controller`, or a frame's slot `of` it. The possessor is read off the word
+  // itself (fa barādaram) or a possessive of its own (es mi).
+  const hostFrame = baseOf(words.find((w) => w.n === word.head) ?? { n: 0, lexemes: [] });
+  const predicative = new Set([
+    ...Object.values(roles).flatMap((role) => {
+      if (role.on === undefined) return [];
+      const { or: alternatives, ...head } = role.on;
+      return [head, ...(alternatives ?? [])].flatMap((c) => (c.controller !== undefined && c.controller === word.rel && c.rel !== undefined ? [c.rel] : []));
+    }),
+    ...Object.entries((hostFrame === undefined ? undefined : lang.lexemes.get(lexemeId(hostFrame.lexeme)))?.frame ?? {}).flatMap(([rel, slot]) => (slot.of !== undefined && slot.of === word.rel ? [rel] : [])),
+  ]);
+  const possessorOf = (l: WrittenLexeme): { readonly person: string; readonly number: string | undefined } | undefined => {
+    const e = lang.lexemes.get(lexemeId(l.lexeme));
+    const feats = e === undefined ? {} : { ...(lang.own.get(e.id) ?? e.feats ?? {}), ...e.realises };
+    const person = feats["Person[psor]"];
+    return person === undefined ? undefined : { person, number: feats["Number[psor]"] };
+  };
+  const possessors = words
+    .filter((w) => w.head === word.head && w.rel !== undefined && predicative.has(w.rel))
+    .flatMap((w) => [
+      ...w.lexemes,
+      ...words.filter((d) => d.head === w.n).flatMap((d) => { const b = baseOf(d); return b !== undefined && (lang.lexemes.get(lexemeId(b.lexeme))?.feats?.["Poss"] === "Yes") ? [b] : []; }),
+    ])
+    .flatMap((l) => possessorOf(l) ?? []);
+  // The first person is one referent in either number (we are I and others); a second person is the same addressee only
+  // in the same number (ustedes son tus primos is said of others); a third names anyone (él es su hermano).
+  const ownPossessor = (l: Lexeme): boolean => {
+    const feats = lang.own.get(l.id) ?? l.feats ?? {};
+    return feats["PronType"] === "Prs" && possessors.some((p) => p.person === feats["Person"] && (p.person === "1" || (p.person === "2" && p.number === feats["Number"])));
+  };
   // Features a role's conditions read (`has`, `lacks`): a lexeme put in that chooses one (sk vy, Polite: a polite vy
   // takes a singular predicate, ADR 0187) is put in with each of its values too, as a token would choose it.
   const read = new Set(
@@ -1298,6 +1331,7 @@ export const swapsAt = (lang: CompiledLanguage, words: readonly PhraseWord[], n:
     // author's, kept with a first-person subject in either number (kula → aku).
     const referent = deictic(other);
     if (referent !== undefined && bound.has(referent) && referent !== deictic(entry)) continue;
+    if (possessors.length > 0 && ownPossessor(other) && !ownPossessor(entry)) continue;
     const crosses = honour.filter((h) => {
       const was = valueOf(entry, h.from);
       const now = valueOf(other, h.from);

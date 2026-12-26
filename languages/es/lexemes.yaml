@@ -2809,7 +2809,7 @@ lexemes:
   form: mesa
 - id: lexeme:mi
   pos: DET
-  feats: {Poss: 'Yes', PronType: Prs}
+  feats: {'Number[psor]': Sing, 'Person[psor]': '1', Poss: 'Yes', PronType: Prs}
   gloss: {en: my}
   notes: {en: Mis before a plural. Mí with an accent means me (para mí).}
   form: mi
@@ -3147,7 +3147,7 @@ lexemes:
   form: novio
 - id: lexeme:nuestro
   pos: DET
-  feats: {Poss: 'Yes', PronType: Prs}
+  feats: {'Number[psor]': Plur, 'Person[psor]': '1', Poss: 'Yes', PronType: Prs}
   gloss: {en: our}
   notes: {en: 'It agrees with what is owned, not with the owners: nuestra familia, nuestros abuelos, nuestras raíces. El nuestro: ours.'}
   form: nuestro
@@ -4252,7 +4252,7 @@ lexemes:
   form: soñar
 - id: lexeme:su
   pos: DET
-  feats: {Poss: 'Yes', PronType: Prs}
+  feats: {'Person[psor]': '3', Poss: 'Yes', PronType: Prs}
   gloss: {en: 'his; her; its; their; your (usted, ustedes)'}
   notes: {en: 'Sus before a plural. Su hijo can be his, her, their or your son: what comes before tells you whose.'}
   form: su
@@ -4512,7 +4512,7 @@ lexemes:
   form: tres
 - id: lexeme:tu
   pos: DET
-  feats: {Poss: 'Yes', PronType: Prs}
+  feats: {'Number[psor]': Sing, 'Person[psor]': '2', Poss: 'Yes', PronType: Prs}
   gloss: {en: your (tú)}
   notes: {en: 'Tus before a plural: tus primos. Without the accent it means your; with it, tú means you: ¿Tú tienes tu teléfono?'}
   form: tu
