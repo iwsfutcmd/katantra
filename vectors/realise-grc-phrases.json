@@ -1,5 +1,5 @@
 {
- "$comment": "Attic Greek subjects marking their person and number on their verb, the article, possessives and adjectives agreeing with their noun, prepositions governing its case, owners in the genitive (merging across words: `marks`, `agrees`, `as`), heads found by the merge (`find-heads`), and the first and second persons' pronouns left out and a neuter plural's verb left singular (`phrase-variants`, `drop`, `unmarked`); docs/rules/grc-phrases.md, written with these by packages/core/scripts/grc-phrases.ts. Every form is REVIEW.",
+ "$comment": "Attic Greek subjects marking their person and number on their verb, the article, possessives and adjectives agreeing with their noun, prepositions governing its case, owners in the genitive (merging across words: `marks`, `agrees`, `as`), heads found by the merge (`find-heads`), and the first and second persons' pronouns left out and a neuter plural's verb left singular (`phrase-variants`, `drop`, `unmarked`); languages/grc/notes/phrases.md, written with these by tools/notes/grc-phrases.ts. Every form is REVIEW.",
  "vectors": [
   {
    "id": "realise/grc/phrase/eimi/ego-nom",

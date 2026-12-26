@@ -1,5 +1,5 @@
 {
- "$comment": "Spelling Marathi's lexical forms (docs/rules/mr.md): mr-Deva/standard writes the notation's ISO 15919 letters in Devanagari (a vowel after a consonant as its sign, the inherent a as nothing, _ as the virama, ṁ as the anusvara), mr-Latn/transcription as the word is said (no schwa the word does not say). From the forms realise-mr.json gives.",
+ "$comment": "Spelling Marathi's lexical forms (languages/mr/notes/rules.md): mr-Deva/standard writes the notation's ISO 15919 letters in Devanagari (a vowel after a consonant as its sign, the inherent a as nothing, _ as the virama, ṁ as the anusvara), mr-Latn/transcription as the word is said (no schwa the word does not say). From the forms realise-mr.json gives.",
  "vectors": [
   {
    "id": "spell/mr/script/verb/prs/1sg-m",

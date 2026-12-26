@@ -1,5 +1,5 @@
 {
- "$comment": "Cantonese classifiers merging onto the nouns that list them (merging across words, `listed: classifiers`: government by lexeme), the forms refused, and heads found by the merge (`find-heads`); docs/rules/yue-phrases.md, written with these by packages/core/scripts/yue-phrases.ts. Every noun's list is REVIEW.",
+ "$comment": "Cantonese classifiers merging onto the nouns that list them (merging across words, `listed: classifiers`: government by lexeme), the forms refused, and heads found by the merge (`find-heads`); languages/yue/notes/phrases.md, written with these by tools/notes/yue-phrases.ts. Every noun's list is REVIEW.",
  "vectors": [
   {
    "id": "realise/yue/phrase/noun/人/個",

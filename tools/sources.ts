@@ -1,6 +1,6 @@
 /** Reads the sources: the schemas, each language's grammar, the reading schemes. Built files are made from what this gives. */
-import { existsSync, readdirSync, readFileSync } from "node:fs";
-import { join, resolve } from "node:path";
+import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
+import { dirname, join, resolve } from "node:path";
 import { parse } from "yaml";
 import type { GrammarFile } from "../engine/src/grammar.ts";
 import type { GlossLabels, LanguageDeclaration, Lexicon, Orthography, ReadingScheme } from "../engine/src/generated/schema.ts";
@@ -24,6 +24,33 @@ export interface Vector {
   readonly expected?: unknown;
   readonly error?: string;
 }
+
+const INVISIBLE = /[\u00AD\u061C\u180E\u200B-\u200F\u202A-\u202E\u2060-\u2064\u2066-\u2069\uFEFF]/gu;
+
+/** With NOTES_CHECK set, nothing is written: a file that would change is an error (`npm run notes -- --check`). */
+const write = (path: string, data: string): void => {
+  if (process.env["NOTES_CHECK"] !== undefined) {
+    if (!existsSync(join(ROOT, path)) || text(path) !== data) throw new Error(`${path} is not what the rules give now: npm run notes, and read the change`);
+    return;
+  }
+  mkdirSync(dirname(join(ROOT, path)), { recursive: true });
+  writeFileSync(join(ROOT, path), data);
+};
+
+/** Writes vectors/<name>.json, invisible characters as escapes. */
+export const writeVectors = (name: string, doc: { readonly $comment: string; readonly vectors: readonly unknown[] }): void =>
+  write(`vectors/${name}.json`, `${JSON.stringify(doc, null, 1).replace(INVISIBLE, (c) => `\\u${c.charCodeAt(0).toString(16).padStart(4, "0")}`)}\n`);
+
+/** Writes a table that is made from the rules: languages/<language>/notes/<name>.md, invisible characters as Markdown reads them (`&#x200C;`). */
+export const writeNote = (language: string, name: string, markdown: string): void => write(`languages/${language}/notes/${name}.md`, markdown.replace(INVISIBLE, (c) => `&#x${c.charCodeAt(0).toString(16).toUpperCase()};`));
+
+/** An orthography by its id, `uz-Latn/standard`, whichever language it is of. */
+export const readOrthography = (id: string): Orthography => {
+  const file = `${id.replace("/", ".")}.yaml`;
+  const language = languages().find((l) => existsSync(join(ROOT, `languages/${l}/orthographies/${file}`)));
+  if (language === undefined) throw new Error(`no orthography ${id}`);
+  return parse(text(`languages/${language}/orthographies/${file}`)) as Orthography;
+};
 
 /** Every source document with its schema's name, for the checks. */
 export const documents = (): readonly { readonly path: string; readonly schema: string; readonly data: unknown }[] => [

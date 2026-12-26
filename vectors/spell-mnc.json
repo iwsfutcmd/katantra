@@ -1,5 +1,5 @@
 {
- "$comment": "Spelling Manchu's lexical forms (docs/rules/mnc.md): mnc-Mong/standard writes each of Möllendorff's letters as its letter in the Mongolian block (Vovin et al. 2023, pp. xxiv-xxv), the genitive's i (i with U+0331) in its inner shape (U+1873 U+180B); mnc-Latn/mollendorff writes the form as it is, its boundaries and the U+0331 dropped. From the course's own lexical forms.",
+ "$comment": "Spelling Manchu's lexical forms (languages/mnc/notes/rules.md): mnc-Mong/standard writes each of Möllendorff's letters as its letter in the Mongolian block (Vovin et al. 2023, pp. xxiv-xxv), the genitive's i (i with U+0331) in its inner shape (U+1873 U+180B); mnc-Latn/mollendorff writes the form as it is, its boundaries and the U+0331 dropped. From the course's own lexical forms.",
  "vectors": [
   {
    "id": "spell/mnc/script/letters",

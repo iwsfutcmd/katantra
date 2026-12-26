@@ -1,5 +1,5 @@
 {
- "$comment": "Persian subjects marking their person and number on their verb or copula (merging across words, `marks`), heads found by the merge (`find-heads`), and left out or left unmarked (`phrase-variants`); docs/rules/fa-phrases.md, written with these by packages/core/scripts/fa-phrases.ts. Every form is REVIEW.",
+ "$comment": "Persian subjects marking their person and number on their verb or copula (merging across words, `marks`), heads found by the merge (`find-heads`), and left out or left unmarked (`phrase-variants`); languages/fa/notes/phrases.md, written with these by tools/notes/fa-phrases.ts. Every form is REVIEW.",
  "vectors": [
   {
    "id": "realise/fa/phrase/past/man",

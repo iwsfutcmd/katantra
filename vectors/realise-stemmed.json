@@ -1,5 +1,5 @@
 {
- "$comment": "A category whose lexical forms are stems (language.schema.json `stemmed`; docs/rules/bar.md): its citation cell is realised by the rules as any other, where elsewhere a string form in its citation cell is that form. realise/stemmed runs on zz, an invented fixture language given whole, and once on the same lexicon without the key.",
+ "$comment": "A category whose lexical forms are stems (language.schema.json `stemmed`; languages/bar/notes/rules.md): its citation cell is realised by the rules as any other, where elsewhere a string form in its citation cell is that form. realise/stemmed runs on zz, an invented fixture language given whole, and once on the same lexicon without the key.",
  "vectors": [
   {
    "id": "realise/stemmed/citation-by-rule",

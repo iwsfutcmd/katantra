@@ -1,5 +1,5 @@
 {
- "$comment": "Lebanese Arabic subjects marking their person, gender and number on their verb and their gender and number on a predicate, adjectives agreeing with their noun, the construct (merging across words), heads found by the merge (`find-heads`), and subject pronouns left out (`phrase-variants`); docs/rules/apc-phrases.md, written with these by packages/core/scripts/apc-phrases.ts. Every form is REVIEW.",
+ "$comment": "Lebanese Arabic subjects marking their person, gender and number on their verb and their gender and number on a predicate, adjectives agreeing with their noun, the construct (merging across words), heads found by the merge (`find-heads`), and subject pronouns left out (`phrase-variants`); languages/apc/notes/phrases.md, written with these by tools/notes/apc-phrases.ts. Every form is REVIEW.",
  "vectors": [
   {
    "id": "realise/apc/phrase/past/ana",

@@ -1,5 +1,5 @@
 {
- "$comment": "Uzbek subjects marking their person and number on their verb or predicate and possessors on the noun they own (merging across words, `marks`), heads found by the merge (`find-heads`), and left out or left unmarked (`phrase-variants`); docs/rules/uz-phrases.md, written with these by packages/core/scripts/uz-phrases.ts. Every form is REVIEW.",
+ "$comment": "Uzbek subjects marking their person and number on their verb or predicate and possessors on the noun they own (merging across words, `marks`), heads found by the merge (`find-heads`), and left out or left unmarked (`phrase-variants`); languages/uz/notes/phrases.md, written with these by tools/notes/uz-phrases.ts. Every form is REVIEW.",
  "vectors": [
   {
    "id": "realise/uz/phrase/past/men",

@@ -1,5 +1,5 @@
 {
- "$comment": "Marathi agreement across words: a subject marking its person and number (and a noun its gender) on its verb, a past transitive verb agreeing with its object, an adjective or possessive with its noun (`marks`, `agrees`), heads found by the merge (`find-heads`), and subjects left out (`phrase-variants`); docs/rules/mr-phrases.md, written with these by packages/core/scripts/mr-phrases.ts. Every form is REVIEW.",
+ "$comment": "Marathi agreement across words: a subject marking its person and number (and a noun its gender) on its verb, a past transitive verb agreeing with its object, an adjective or possessive with its noun (`marks`, `agrees`), heads found by the merge (`find-heads`), and subjects left out (`phrase-variants`); languages/mr/notes/phrases.md, written with these by tools/notes/mr-phrases.ts. Every form is REVIEW.",
  "vectors": [
   {
    "id": "realise/mr/phrase/present/mi",

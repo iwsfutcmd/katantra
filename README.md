@@ -53,7 +53,7 @@ model from reference grammars, and REVIEW in the data marks what waits for a dec
 
 ## How it is laid out
 
-- `languages/`, `schemes/`: the grammars, in YAML. `keyboards/`: where keys are. `characters/`: tables of Chinese characters. `schemas/`: what they may say. `vectors/`: what they must give.
+- `languages/`, `schemes/`: the grammars, in YAML. `keyboards/`: where keys are. `characters/`: tables of Chinese characters. `schemas/`: what they may say. `vectors/`: what they must give. `languages/<lang>/notes/`: how the rules were settled (`rules.md`), and what they give, laid out for a reviewer.
 - `engine/`: the TypeScript engine. `python/`: the reader. `tables.yaml`: words the tables leave out.
 - `spec/`: what the data means, enough to write an engine in another language. `docs/plan.md`: what comes next.
 
@@ -67,8 +67,7 @@ python3 packages/katantra/vendor.py save --to ../katantra       # in Nabu; then 
 python3 packages/katantra/vendor.py update --from ../katantra   # in Nabu: its copy is of that commit
 ```
 
-The **vectors** are still made in Nabu, by scripts that are to move here too, with the notes on each language's rules
-([docs/plan.md](docs/plan.md)). Until then `node tools/sync-nabu.ts ../nabu` brings them.
+After a change to a language's rules, `npm run notes <lang>` writes its tables and vectors again.
 
 ## Licences
 

@@ -1,5 +1,5 @@
 {
- "$comment": "Realisation on zz, an invented fixture language given whole (docs/rules/es.md, engine changes): a lexical form that stores a boundary (levantar+se: a clitic its citation carries) is read by a rule's `ends` and `endsIn` up to it, and is itself in its citation cell; a word a token writes beside its base, given values there and with no allomorph to choose, is realised in them (buscarlos: lo in the plural), its steps after the base's; one with an allomorph, or given no values, is as before.",
+ "$comment": "Realisation on zz, an invented fixture language given whole (languages/es/notes/rules.md, engine changes): a lexical form that stores a boundary (levantar+se: a clitic its citation carries) is read by a rule's `ends` and `endsIn` up to it, and is itself in its citation cell; a word a token writes beside its base, given values there and with no allomorph to choose, is realised in them (buscarlos: lo in the plural), its steps after the base's; one with an allomorph, or given no values, is as before.",
  "vectors": [
   {
    "id": "realise/stored-boundary/ends",

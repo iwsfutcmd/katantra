@@ -1,5 +1,5 @@
 {
- "$comment": "South Tyrolean subjects marking their person and number on their verb, articles and adjectives agreeing with their noun, prepositions governing its case (merging across words: `marks`, `agrees`, `as`), heads found by the merge (`find-heads`), and the second person's pronoun left out after its verb (`phrase-variants`, `drop` with `where` and `at`); docs/rules/bar-phrases.md, written with these by packages/core/scripts/bar-phrases.ts. Every form is REVIEW.",
+ "$comment": "South Tyrolean subjects marking their person and number on their verb, articles and adjectives agreeing with their noun, prepositions governing its case (merging across words: `marks`, `agrees`, `as`), heads found by the merge (`find-heads`), and the second person's pronoun left out after its verb (`phrase-variants`, `drop` with `where` and `at`); languages/bar/notes/phrases.md, written with these by tools/notes/bar-phrases.ts. Every form is REVIEW.",
  "vectors": [
   {
    "id": "realise/bar/phrase/sein/i",

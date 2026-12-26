@@ -1,5 +1,5 @@
 {
- "$comment": "Realisation in a language that does not inflect (docs/rules/tok.md): Toki Pona declares a notation and no realisation rules, so a token stands in its citation cell and is its lexeme's form, with no step. It merges lexemes and requires nothing (requires: {}): no lexeme brings a value, so a cell with one, asked strictly, has no rule.",
+ "$comment": "Realisation in a language that does not inflect (languages/tok/notes/rules.md): Toki Pona declares a notation and no realisation rules, so a token stands in its citation cell and is its lexeme's form, with no step. It merges lexemes and requires nothing (requires: {}): no lexeme brings a value, so a cell with one, asked strictly, has no rule.",
  "vectors": [
   {
    "id": "realise/tok/citation",

@@ -1,5 +1,5 @@
 {
- "$comment": "Spelling Javanese's lexical forms (docs/rules/jv.md): jv-Java/simplified writes the PUJL letters in aksara Jawa as the Simplified convention of the KAJ 2021 does (the pangkon, pasangan, cakra, keret, pa cerek and nga lelet, a nasal before a stop at a word's start after ha, the last consonant doubled before a vowel that begins a suffix, ha between a and a vowel), jv-Latn/pujl the PUJL spelling (é è for the e's). From the forms realise-jv.json gives.",
+ "$comment": "Spelling Javanese's lexical forms (languages/jv/notes/rules.md): jv-Java/simplified writes the PUJL letters in aksara Jawa as the Simplified convention of the KAJ 2021 does (the pangkon, pasangan, cakra, keret, pa cerek and nga lelet, a nasal before a stop at a word's start after ha, the last consonant doubled before a vowel that begins a suffix, ha between a and a vowel), jv-Latn/pujl the PUJL spelling (é è for the e's). From the forms realise-jv.json gives.",
  "vectors": [
   {
    "id": "spell/jv/script/verb/av/nasal-w",

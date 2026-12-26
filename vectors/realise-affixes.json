@@ -1,5 +1,5 @@
 {
- "$comment": "Realisation (docs/rules-design.md, sections 2 and 4; docs/rules/uz.md, where it was built): on zz, an invented language given whole, an exponent that writes an affix lexeme (`lexeme`, in place of `add`) in the allomorph its conditions choose by what it follows or stands before, as a token that lists it is realised; a language that does not compile with one.",
+ "$comment": "Realisation (spec/rules.md; languages/uz/notes/rules.md, where it was built): on zz, an invented language given whole, an exponent that writes an affix lexeme (`lexeme`, in place of `add`) in the allomorph its conditions choose by what it follows or stands before, as a token that lists it is realised; a language that does not compile with one.",
  "vectors": [
   {
    "id": "realise/exponent-lexeme/elsewhere",

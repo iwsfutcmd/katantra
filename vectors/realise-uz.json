@@ -1,5 +1,5 @@
 {
- "$comment": "Realisation in uz (docs/rules/uz.md; ADR 0158): uz merges lexemes, so a cell is realised through the lexemes that bring it (a finite verb's VerbForm=Fin and person, a nominal's case, the zeros nom, p3 and imp.sg among them) and a token as the course lists its lexemes, with `spellings: false`; the steps are the rewrites that ran (vowel drop, voicing), never a merge. One vector or more per affix and allomorph condition, each a form the course writes but where a note says otherwise (a lexeme of the lexicon, or one given with uz's affixes, where no word of the course has it); then tokens as the course lists their lexemes.",
+ "$comment": "Realisation in uz (languages/uz/notes/rules.md; ADR 0158): uz merges lexemes, so a cell is realised through the lexemes that bring it (a finite verb's VerbForm=Fin and person, a nominal's case, the zeros nom, p3 and imp.sg among them) and a token as the course lists its lexemes, with `spellings: false`; the steps are the rewrites that ran (vowel drop, voicing), never a merge. One vector or more per affix and allomorph condition, each a form the course writes but where a note says otherwise (a lexeme of the lexicon, or one given with uz's affixes, where no word of the course has it); then tokens as the course lists their lexemes.",
  "vectors": [
   {
    "id": "realise/uz/verb/neg",

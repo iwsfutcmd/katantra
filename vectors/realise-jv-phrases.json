@@ -1,5 +1,5 @@
 {
- "$comment": "Javanese subjects and the honour their verbs and adjectives mark (merging across words, `marks` with `marksOnly`), heads found by the merge (`find-heads`), and no subject left out (`phrase-variants`); docs/rules/jv-phrases.md, written with these by packages/core/scripts/jv-phrases.ts. Every form is REVIEW.",
+ "$comment": "Javanese subjects and the honour their verbs and adjectives mark (merging across words, `marks` with `marksOnly`), heads found by the merge (`find-heads`), and no subject left out (`phrase-variants`); languages/jv/notes/phrases.md, written with these by tools/notes/jv-phrases.ts. Every form is REVIEW.",
  "vectors": [
   {
    "id": "realise/jv/phrase/lunga/aku",

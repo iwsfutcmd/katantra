@@ -8,10 +8,13 @@ Grammars as data, one engine, and built files that other projects copy in. READM
   what is about the language and what is an app's own, and what has yet to move.
 - **The engine is written here**, and Nabu copies `engine/src` in (`packages/katantra` there). A change of behaviour is
   checked by the vectors here, then by Nabu's own tests: build, `vendor.py update` in a Nabu branch, and open its PR.
-- **What is said of a language is written here**: all of `languages/`, `schemes/`, `keyboards/`, `characters/` and their schemas. A project that changes them beside its own work edits its copy and brings the edits back
+- **What is said of a language is written here**: all of `languages/`, `schemes/`, `keyboards/`, `characters/`, `vectors/` and their schemas. A project that changes them beside its own work edits its copy and brings the edits back
   (`vendor.py save --to` this checkout; then `npm test`, push, `vendor.py update --from` it there).
-- **Until they move, Nabu is the source of `vectors/`** (its generators are there). Never edit those here: change Nabu and run
-  `node tools/sync-nabu.ts ../nabu`.
+- `languages/<lang>/notes/rules.md` says how its rules were settled; read it before changing them, and add what a change settles.
+  They were written while Nabu's courses were: "the course" is Nabu's, "ADR 0158" is in Nabu's docs/adr/, "the owner" is ours.
+- `npm run notes [lang]` writes the other notes (phrases, verbs, nominals) and the vectors that pin them, by `tools/notes/<lang>-*.ts`.
+  Run it after changing a rule, and read every change: a vector that moves is a claim about the language. `npm test` fails while they
+  are stale. `vectors/realise-chg.json` and `spell-chg.json` are made of what Nabu's course writes, by a script there.
 - An orthography says what is so (`variants`: these spellings are one word), never what an app does about it (accept, note,
   refuse, how a slip is scored).
 - Data never needs the engine, and the engine never names a language: no list of letters, endings or ids in code.
@@ -26,8 +29,9 @@ Grammars as data, one engine, and built files that other projects copy in. READM
 - NFC; invisible characters as `\u` escapes; BCP 47 tags with the script. Never cut or count text by code point.
 
 ## Commands
-- `npm test`: everything (about 80 s). Alone: `npm run typecheck | check | vectors | build`.
+- `npm test`: everything (about 80 s). Alone: `npm run typecheck | check | vectors | notes -- --check | build`.
 - `node tools/vectors.ts spell/uz`: the vectors whose id has that in it.
+- `npm run characters`: the tables of Chinese characters from Unihan, OpenCC and CLDR, each pinned (network).
 - `node tools/build.ts --only jv,uz`: a `dist/` of some languages.
 - The Python tests read `dist/`, so build first; `pip install quickjs-ng` or the engine's are skipped.
 - `node tools/build.ts --source`: `dist-source/`, only what ships as it is written, in a second (what `vendor.py --from` a

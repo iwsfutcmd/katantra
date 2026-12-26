@@ -1,5 +1,5 @@
 {
- "$comment": "Biblical Hebrew subjects marking their person, gender and number on their verb, and gender and number on a participle or adjective predicate; adjectives agreeing with their noun (merging across words: `marks`, `agrees`, `as`), heads found by the merge (`find-heads`), and a subject pronoun left out before a finite verb (`phrase-variants`, `drop`); docs/rules/hbo-phrases.md, written with these by packages/core/scripts/hbo-phrases.ts. Every form is REVIEW.",
+ "$comment": "Biblical Hebrew subjects marking their person, gender and number on their verb, and gender and number on a participle or adjective predicate; adjectives agreeing with their noun (merging across words: `marks`, `agrees`, `as`), heads found by the merge (`find-heads`), and a subject pronoun left out before a finite verb (`phrase-variants`, `drop`); languages/hbo/notes/phrases.md, written with these by tools/notes/hbo-phrases.ts. Every form is REVIEW.",
  "vectors": [
   {
    "id": "realise/hbo/phrase/qatal/ani",

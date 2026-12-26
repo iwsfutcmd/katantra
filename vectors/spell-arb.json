@@ -1,5 +1,5 @@
 {
- "$comment": "Spelling arb's lexical forms (docs/rules/arb.md): arb-Arab/standard without marks, and its vocalized layer: the hamza's seat, the madda, the silent alif, the diphthong's sukun. Every spelling is REVIEW.",
+ "$comment": "Spelling arb's lexical forms (languages/arb/notes/rules.md): arb-Arab/standard without marks, and its vocalized layer: the hamza's seat, the madda, the silent alif, the diphthong's sukun. Every spelling is REVIEW.",
  "vectors": [
   {
    "id": "spell/arb/vocalized/kataba/perf-3ms",

@@ -1,5 +1,5 @@
 {
- "$comment": "Spelling a Slovak lexical form (docs/rules/sk.md; lexicons/sk/language.yaml `notation`): sk-Latn/standard's `spell` writes a form as it is, its boundaries dropped, but for the caron of ď ť ň ľ, which the spelling leaves out before e, i, í (Mistrík p. 14). From the course's own lexical forms.",
+ "$comment": "Spelling a Slovak lexical form (languages/sk/notes/rules.md; lexicons/sk/language.yaml `notation`): sk-Latn/standard's `spell` writes a form as it is, its boundaries dropped, but for the caron of ď ť ň ľ, which the spelling leaves out before e, i, í (Mistrík p. 14). From the course's own lexical forms.",
  "vectors": [
   {
    "id": "spell/sk/caron-d",

@@ -1,5 +1,5 @@
 {
- "$comment": "Spelling a Classical Chinese lexical form (docs/rules/lzh.md): the characters write a form as it is (a `spell` with no rules); with `expected`, the course's spelling compared as the profile keys a word.",
+ "$comment": "Spelling a Classical Chinese lexical form (languages/lzh/notes/rules.md): the characters write a form as it is (a `spell` with no rules); with `expected`, the course's spelling compared as the profile keys a word.",
  "vectors": [
   {
    "id": "spell/lzh-hant/word",

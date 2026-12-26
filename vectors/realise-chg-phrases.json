@@ -1,5 +1,5 @@
 {
- "$comment": "Chaghatay subjects marking their person and number on their verb or predicate (merging across words, `marks`), subjects found by the merge in course sentences (`find-heads`), swapped (`phrase-swaps`), a noun put in another's place (`phrase-puts`), and left out or left unmarked (`phrase-variants`); docs/rules/chg-phrases.md, written with these by packages/core/scripts/chg-phrases.ts. Every form is REVIEW.",
+ "$comment": "Chaghatay subjects marking their person and number on their verb or predicate (merging across words, `marks`), subjects found by the merge in course sentences (`find-heads`), swapped (`phrase-swaps`), a noun put in another's place (`phrase-puts`), and left out or left unmarked (`phrase-variants`); languages/chg/notes/phrases.md, written with these by tools/notes/chg-phrases.ts. Every form is REVIEW.",
  "vectors": [
   {
    "id": "realise/chg/phrase/past/man",

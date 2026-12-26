@@ -15,11 +15,10 @@ The test for a piece of data: is it true of the language whoever asks, or a choi
 | number words, names, word lists with counts | clips, voices, speech models, pictures, fonts |
 | what the rules rest on: sources, notes, rulings | courses' review state |
 
-1. **All of it is here.** Left in Nabu: its docs/rules/ notes on each language.
-2. **It is written here.** Words, rules, gloss labels, vocalizations, orthographies, reading schemes, keyboards and
-   the character tables are (2026-12-26): Nabu holds a copy, which its tools edit and `vendor.py save` brings back. Next, the
-   grammar vectors and the scripts that make them, which `tools/sync-nabu.ts` still copies here from Nabu's conformance/, and
-   the script that makes the character tables (Nabu's `nabu tables`).
+1. **All of it is here** (2026-12-26). Nabu's docs/rules/*-closed.md stay there: they say in what order its courses teach the
+   closed classes.
+2. **It is written here** (2026-12-26). Nabu holds a copy, which its tools edit and `vendor.py save` brings back. One script is
+   still there: the one that makes Chagatai's vectors of the words its course writes.
 3. **The other projects' data comes in**: number-compare's number words, transliterasi-jawa's word lists and murda and
    swara lists, cldr-rbt's transforms, glossword's lexicon.tsv. What comes from Wiktionary, Wikimedia (CC BY-SA) or Leipzig
    (CC BY) keeps its licence, in files of its own: it cannot be made CC0.

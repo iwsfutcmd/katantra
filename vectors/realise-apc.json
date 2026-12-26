@@ -1,5 +1,5 @@
 {
- "$comment": "Lebanese Arabic under ADR 0167 (docs/rules/apc.md): the past vowel by default from the present (vowelDefaults), the 1sg's alef a spelling after b-, the feminine's t and the plurals -at and -in by rule and class. Every form is REVIEW. The passive participle (Kline 2022 ch. 19; the owner on #445): every Form I verb has one but the hollow ones, a gap stated on the class (a stem that is `none`: no-rule); Form VII has no passive stem, so `pass` falls back to the participle `ptcp` selected and its passive participle is its active one.",
+ "$comment": "Lebanese Arabic under ADR 0167 (languages/apc/notes/rules.md): the past vowel by default from the present (vowelDefaults), the 1sg's alef a spelling after b-, the feminine's t and the plurals -at and -in by rule and class. Every form is REVIEW. The passive participle (Kline 2022 ch. 19; the owner on #445): every Form I verb has one but the hollow ones, a gap stated on the class (a stem that is `none`: no-rule); Form VII has no passive stem, so `pass` falls back to the participle `ptcp` selected and its passive participle is its active one.",
  "vectors": [
   {
    "id": "realise/apc/shereb/perf-3ms",

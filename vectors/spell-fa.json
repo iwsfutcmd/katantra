@@ -1,5 +1,5 @@
 {
- "$comment": "Spelling fa's lexical forms (docs/rules/fa.md): fa-Arab/standard's `spell` (the vowel marks, the sign of no vowel and U+06DF dropped; the ezafe's hamza kept; a clitic's = and its tatweel dropped) and its vocalized layer's (the signs of no vowel and of a silent letter dropped), over each realisation of realise-fa.json, against the course's spelling and its vocalization where it writes the token. fa-Latn/transcription's (the persian-transcription readings, ADR 0160): each realisation of realise-fa.json and the lexical forms that show a rule of it, against what it writes, which a reviewer checks.",
+ "$comment": "Spelling fa's lexical forms (languages/fa/notes/rules.md): fa-Arab/standard's `spell` (the vowel marks, the sign of no vowel and U+06DF dropped; the ezafe's hamza kept; a clitic's = and its tatweel dropped) and its vocalized layer's (the signs of no vowel and of a silent letter dropped), over each realisation of realise-fa.json, against the course's spelling and its vocalization where it writes the token. fa-Latn/transcription's (the persian-transcription readings, ADR 0160): each realisation of realise-fa.json and the lexical forms that show a rule of it, against what it writes, which a reviewer checks.",
  "vectors": [
   {
    "id": "spell/fa-arab/past/stem/vowel-ending",
