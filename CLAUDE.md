@@ -14,6 +14,8 @@ Grammars as data, one engine, and built files that other projects copy in. READM
   (`vendor.py save --to` this checkout; then `npm test`, push, `vendor.py update --from` it there).
 - `languages/<lang>/notes/rules.md` says how its rules were settled; read it before changing them, and add what a change settles.
   They were written while Nabu's courses were: "the course" is Nabu's, "ADR 0158" is in Nabu's docs/adr/, "the owner" is ours.
+- Issues about a language or the engine are filed here, whichever project found them (the owner, 2026-12-26), labelled `lang:<code>`. One
+  that also needs work in an app has an issue there too, linked. Those moved from Nabu on 2026-12-26 give Nabu's old paths.
 - `npm run notes [lang]` writes the other notes (phrases, verbs, nominals) and the vectors that pin them, by `tools/notes/<lang>-*.ts`.
   Run it after changing a rule, and read every change: a vector that moves is a claim about the language. `npm test` fails while they
   are stale. `vectors/realise-chg.json` and `spell-chg.json` are made of what Nabu's course writes, by a script there.
