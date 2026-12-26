@@ -244,6 +244,15 @@ def main(argv: list[str] | None = None) -> int:
         return 0
     lock = json.loads((a.folder / LOCK).read_text(encoding="utf-8"))
     if a.command == "update":
+        # The release's own script knows which files it has: one of another release hands over to it.
+        theirs = a.source / "tools" / SELF
+        script = theirs.read_bytes() if theirs.is_file() else reader(a.source)(SELF)
+        if script != Path(__file__).read_bytes():
+            with tempfile.TemporaryDirectory() as tmp:
+                newer = Path(tmp) / SELF
+                newer.write_bytes(script)
+                asked = [*(["--languages", *a.languages] if a.languages else []), *(["--parts", *a.parts] if a.parts else []), *(["--discard-edits"] if a.discard_edits else [])]
+                return subprocess.run([sys.executable, newer, "update", a.folder.resolve(), "--from", a.source.resolve(), *asked], check=False).returncode
         languages, parts = ({*lock[k], *getattr(a, k)} for k in ("languages", "parts"))
         copy(a.source, a.folder, sorted(languages), sorted(parts), over=a.discard_edits)
         return 0

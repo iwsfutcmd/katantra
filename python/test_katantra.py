@@ -66,6 +66,21 @@ class VendorTest(unittest.TestCase):
                 vendor.main(["update", str(to), "--from", str(DIST)])
             self.assertEqual(edited.read_text(encoding="utf-8"), "mine")
 
+    def test_an_older_script_hands_over_to_the_release(self) -> None:
+        with tempfile.TemporaryDirectory() as folder:
+            to = Path(folder) / "katantra"
+            vendor.main(["add", "--from", str(DIST), "--to", str(to), "--languages", "jv", "--parts", "tables"])
+            # As an older release had it: a licence file that is gone since.
+            old = (to / "vendor.py").read_text(encoding="utf-8").replace('"tables": ["LICENSE-CC-BY"]', '"tables": ["LICENSE-OLD"]')
+            lock = json.loads((to / "katantra.lock.json").read_text(encoding="utf-8"))
+            lock["files"]["vendor.py"] = vendor.digest(old.encode())
+            (to / "vendor.py").write_text(old, encoding="utf-8")
+            (to / "katantra.lock.json").write_text(json.dumps(lock), encoding="utf-8")
+            run = subprocess.run([sys.executable, to / "vendor.py", "update", "--from", str(DIST)], check=False)
+            self.assertEqual(run.returncode, 0)
+            self.assertEqual((to / "vendor.py").read_bytes(), (DIST / "vendor.py").read_bytes())
+            self.assertEqual(vendor.main(["check", str(to)]), 0)
+
     def test_save_merges_edits_into_a_checkout(self) -> None:
         def git(*args: str) -> None:
             subprocess.run(["git", "-C", str(home), "-c", "user.name=t", "-c", "user.email=t@t.invalid", *args], check=True, capture_output=True)
