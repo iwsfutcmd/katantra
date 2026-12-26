@@ -1278,7 +1278,7 @@ export const swapsAt = (lang: CompiledLanguage, words: readonly PhraseWord[], n:
       return d === undefined ? [] : [d];
     }),
   );
-  // A possessor is bound as well (ADR 0183, amended; es él es mi hermano, never yo soy mi hermano): what is said of the
+  // A possessor is held to it too (iwsfutcmd/katantra#17; es él es mi hermano, never yo soy mi hermano): what is said of the
   // subject, possessed by the person the subject names, says that one is one's own brother. The relations of what is
   // said of it are the language's: a role's `controller`, or a frame's slot `of` it. The possessor is read off the word
   // itself (fa barādaram) or a possessive of its own (es mi).

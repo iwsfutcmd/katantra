@@ -40,8 +40,7 @@ bare:
 closed:
   pos: [ADP, AUX, CCONJ, DET, NUM, PART, PRON, SCONJ]
   also: ['lexeme:ahora', 'lexeme:ahí', 'lexeme:allá', 'lexeme:anoche', 'lexeme:antes', 'lexeme:aquí', 'lexeme:así', 'lexeme:ayer', 'lexeme:bien', 'lexeme:cerca', 'lexeme:cuándo', 'lexeme:cuánto.adv', 'lexeme:cómo', 'lexeme:deber', 'lexeme:después', 'lexeme:donde', 'lexeme:dónde', 'lexeme:entonces', 'lexeme:gustar', 'lexeme:hacer', 'lexeme:hay', 'lexeme:hoy', 'lexeme:ir', 'lexeme:lejos', 'lexeme:mal', 'lexeme:mañana', 'lexeme:menos', 'lexeme:muy', 'lexeme:más', 'lexeme:mucho.adv', 'lexeme:no', 'lexeme:nunca', 'lexeme:poder', 'lexeme:pronto', 'lexeme:querer', 'lexeme:saber', 'lexeme:siempre', 'lexeme:también', 'lexeme:tampoco', 'lexeme:tan', 'lexeme:tarde', 'lexeme:temprano', 'lexeme:tener', 'lexeme:tener-que', 'lexeme:todavía', 'lexeme:ya']
-  # Ellas and nosotras: accepted beside ellos and nosotros, taught by no lesson yet (iwsfutcmd/nabu#465).
-  except: ['lexeme:2pl', 'lexeme:bolá', 'lexeme:ellas', 'lexeme:lo.art', 'lexeme:nosotras', 'lexeme:tanto']  # bolá, lo (the article) and tanto: said only in qué bolá, lo que and por lo tanto (phrases, ADR 0170)
+  except: ['lexeme:2pl', 'lexeme:bolá', 'lexeme:lo.art', 'lexeme:tanto']  # bolá, lo (the article) and tanto: said only in qué bolá, lo que and por lo tanto (phrases, ADR 0170)
 # What a word requires before it is whole (ADR 0158; notes/rules.md): a verb or an auxiliary its form (a tense or
 # mood, the command, the participle, the gerund, the infinitive), a tense or mood then a number, and in the present,
 # the preterite and the future a person (the imperfect, the conditional and the subjunctive leave it out where I and

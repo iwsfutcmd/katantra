@@ -265,7 +265,7 @@ is made again (#318): a noun or an adjective said of the subject (\`xcomp\` of s
 its new number, and its article or possessive with it, but a group noun (class \`group\`: familia, gente, pueblo, club)
 keeps its own (the owner on #453, 2026-12-20). So with its gender, where the new subject has one (yo soy cubana, él es
 cubano), and él and ella stand in each other's place where the predicate says which (#12).
-No one is made their own relation (#17, ADR 0183): \`mi\` or \`nuestro\` on what is said of the subject bars yo and nosotros, \`tu\` bars tú
+No one is made their own relation (#17): \`mi\` or \`nuestro\` on what is said of the subject bars yo and nosotros, \`tu\` bars tú
 (él es mi hermano, never yo soy mi hermano). REVIEW.
 A value a token chose is kept only where the new lexeme \`chooses\` it too (#478): *nosotros* with Number=Plur gives *yo soy*.
 
