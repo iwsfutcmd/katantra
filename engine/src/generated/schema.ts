@@ -2195,11 +2195,11 @@ export interface FrameSlot {
  */
 export interface Numbers {
   /**
-   * The language, a BCP 47 language subtag.
+   * The language, a BCP 47 language subtag. A reconstructed one has its family's and a name: Wiktionary's code (ine-pro, cel-bry-pro), or whose reconstruction it is (ine-beekes).
    */
   readonly id: string;
   /**
-   * BCP 47, with the script the words are in.
+   * BCP 47, with the script the words are in. A reconstructed language's says so in private use (ine-Latn-x-proto), and its words have the asterisk.
    */
   readonly tag: string;
   /**

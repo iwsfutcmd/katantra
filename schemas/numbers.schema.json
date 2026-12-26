@@ -7,8 +7,8 @@
   "additionalProperties": false,
   "required": ["id", "tag", "name", "family", "license", "sources", "words"],
   "properties": {
-    "id": { "type": "string", "pattern": "^[a-z]{2,3}$", "description": "The language, a BCP 47 language subtag." },
-    "tag": { "type": "string", "pattern": "^[a-z]{2,3}-[A-Z][a-z]{3}$", "description": "BCP 47, with the script the words are in." },
+    "id": { "type": "string", "pattern": "^[a-z]{2,3}(-[a-z]+)*$", "description": "The language, a BCP 47 language subtag. A reconstructed one has its family's and a name: Wiktionary's code (ine-pro, cel-bry-pro), or whose reconstruction it is (ine-beekes)." },
+    "tag": { "type": "string", "pattern": "^[a-z]{2,3}-[A-Z][a-z]{3}(-x-proto(-[a-z]{1,8})?)?$", "description": "BCP 47, with the script the words are in. A reconstructed language's says so in private use (ine-Latn-x-proto), and its words have the asterisk." },
     "name": { "type": "string", "minLength": 1, "description": "In English." },
     "autonym": { "type": "string", "minLength": 1 },
     "family": { "type": "string", "pattern": "^[a-z]+(-[a-z]+)*$", "description": "The branch it is compared within." },

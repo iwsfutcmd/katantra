@@ -32,11 +32,14 @@ for (const { path, schema, data } of docs) {
   });
 }
 
-// Number words: every string in NFC, the tag the language's own.
+// Number words: every string in NFC, the tag the language's own; the asterisk on a reconstructed language's words, and on no other's.
 for (const { path, schema, data } of docs) {
   if (schema !== "numbers") continue;
-  const { id, tag } = data as { id: string; tag: string };
-  if (!tag.startsWith(`${id}-`)) problems.push(`${path}: its tag is ${tag}`);
+  const { id, tag, words } = data as { id: string; tag: string; words: Record<string, { text: string; also?: { text?: string }[] }> };
+  const proto = tag.includes("-x-proto");
+  if (!tag.startsWith(`${id.split("-")[0] as string}-`) || id.includes("-") !== proto) problems.push(`${path}: its tag is ${tag}`);
+  for (const [n, w] of Object.entries(words))
+    for (const { text } of [w, ...(w.also ?? [])]) if (text?.startsWith("*") !== proto && text !== undefined) problems.push(`${path}: ${n} is ${text}`);
   const whole = JSON.stringify(data);
   if (whole !== whole.normalize("NFC")) problems.push(`${path}: not in NFC`);
 }
