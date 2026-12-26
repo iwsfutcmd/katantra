@@ -305,6 +305,7 @@ lexemes:
   notes: {en: 'With suffixes בְּנִי bənî ''my son'', בִּנְךָ binḵā ''your son''; plural בָּנִים bānîm ''sons, children''.'}
   form: בֵן
   classes: [construct-same, short-tsere]
+  quirks: ['rule:hbo-short-tsere|suffix']  # of ben and shem alone (the owner, 2026-12-25, #242)
   forms:
   - {feats: {Number: Plur}, spelled: {hbo-Hebr/tiberian: [בָנֶי, בָּנֶי]}, status: listed, statement: {author: 'llm:claude@provisional', status: draft}}  # JM § 98, no. 4 (p. 292): the plural בָּנִים, irregular (REVIEW)
   - {feats: {Number: Plur}, form: בָנִים, status: listed, statement: {author: 'llm:claude@provisional', status: draft}}  # REVIEW (closed-first track)
@@ -490,6 +491,7 @@ lexemes:
   gloss: {en: God; gods}
   notes: {en: 'Plural in form (-îm), but as the name of Israel''s God it takes singular verbs: וַיֹּאמֶר אֱלֹהִים ''and God said''.'}
   form: אֱלֹהִים
+  cells: [{Number: Sing}, {Number: Plur}]  # REVIEW: God, and gods; no dual
   classes: [alef-quiescent, plural-only]
   allomorphs:
   - {spelled: {hbo-Hebr/tiberian: [אֱלֹהֶי, אֱלֹהֵי, אלֹהַיִ, אֱלֹהַיִ]}}
@@ -1175,6 +1177,7 @@ lexemes:
   gloss: {en: 'water, waters'}
   notes: {en: 'Always plural in form: "מַיִם" máyim, ''water''.'}
   form: "מַ\u05ABיִם"
+  cells: [{Number: Plur}]  # REVIEW: only a plural
 - id: lexeme:meat
   pos: NOUN
   gloss: {en: 'a little, a few'}
@@ -1365,6 +1368,7 @@ lexemes:
   gloss: {en: to give; to put}
   lexemes: [lexeme:√נתנ, lexeme:קל, lexeme:קל.perf-a.impf-ee]
   classes: [nun-assimilating]
+  quirks: ['rule:hbo-assimilation|nun']  # irregular: no other verb's nun goes into the ת (the owner, 2026-12-23, #242)
 - id: lexeme:navi
   pos: NOUN
   classes: [plural-im]
@@ -1435,6 +1439,7 @@ lexemes:
   gloss: {en: 'face; front, surface'}
   notes: {en: 'Always plural in form. Before another noun it is פְּנֵי pənê, ''the face of'': עַל־פְּנֵי הַמָּיִם.'}
   form: פָנִים
+  cells: [{Number: Plur}]  # REVIEW: only a plural
 - id: lexeme:par
   pos: PART
   label: PAR
@@ -1624,6 +1629,7 @@ lexemes:
   classes: [plural-only]
   gloss: {en: 'compassion, mercy'}
   form: רַחֲמִים
+  cells: [{Number: Plur}]  # REVIEW: only a plural
 - id: lexeme:raq
   pos: ADV
   gloss: {en: 'only; but'}
@@ -1927,6 +1933,7 @@ lexemes:
   gloss: {en: 'heaven, heavens; sky'}
   notes: {en: 'Always plural in form: "הַשָּׁמַיִם" haššāmáyim, ''the heavens'', also ''the sky''.'}
   form: "שָׁמַ\u05ABיִם"
+  cells: [{Number: Plur}]  # REVIEW: only a plural
 - id: lexeme:shatah
   gloss: {en: to drink}
   lexemes: [lexeme:√שׁתה, lexeme:קל]
@@ -1948,6 +1955,7 @@ lexemes:
   gloss: {en: name}
   form: שֵׁם
   classes: [construct-same, short-tsere]
+  quirks: ['rule:hbo-short-tsere|suffix']  # of ben and shem alone (the owner, 2026-12-25, #242)
   allomorphs:
   - {spelled: {hbo-Hebr/tiberian: [שְׁמ, שְׁמֶ, שְּׁמֶ, שְׁמִ]}}
 - id: lexeme:sheqer
@@ -2175,6 +2183,10 @@ lexemes:
   form: יְהוָה
   classes: [qere-adonay]
   # Its reading is its own, no rule another word shows (the owner, 2026-12-22, #242).
+  quirks:
+  - 'rule:hbo-qere|adonay'
+  - 'reading:tiberian|יהוה=ʾăḏōnāy'
+  - 'reading:tiberian|יהוה=ʾḏōnāy'
   forms:
   - {form: יְהֹוָה, status: listed, free: true, statement: {author: 'llm:claude@provisional', status: draft}}  # REVIEW: the Codex also points it with the qere's holem (Gen 3:14)
 - id: lexeme:yiqtol

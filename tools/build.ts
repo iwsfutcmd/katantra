@@ -24,6 +24,12 @@ const flag = (name: string): string | undefined => {
   return i < 0 ? undefined : process.argv[i + 1];
 };
 
+/** The commit built, with `+` where files are changed since. */
+const commit = (): string => {
+  const git = (...args: string[]): string => execFileSync("git", ["-C", ROOT, ...args], { encoding: "utf8" }).trim();
+  return git("rev-parse", "HEAD") + (git("status", "--porcelain") === "" ? "" : "+");
+};
+
 /** A slice of a language's tables is made in a process of its own, which prints it: `--slice jv 0 8`. */
 const at = process.argv.indexOf("--slice");
 if (at > 0) {
@@ -99,6 +105,9 @@ for (const [id, file] of grammars) {
 
 for (const f of readdirSync(join(ROOT, "schemas"))) cpSync(join(ROOT, "schemas", f), join(DIST, "schemas", f));
 cpSync(join(ROOT, "spec"), join(DIST, "spec"), { recursive: true });
+// The engine as it is written, for a TypeScript project that builds its own (it takes only what it uses of it).
+cpSync(join(ROOT, "engine/src"), join(DIST, "engine/src"), { recursive: true });
+cpSync(join(ROOT, "tools/vendor.py"), join(DIST, "vendor.py"));
 cpSync(join(ROOT, "python/katantra.py"), join(DIST, "python/katantra.py"));
 for (const f of ["LICENSE-MIT", "LICENSE-APACHE", "LICENSE-DATA"]) cpSync(join(ROOT, f), join(DIST, f));
 
@@ -108,6 +117,6 @@ const walk = (dir: string): readonly string[] =>
     return statSync(join(DIST, path)).isDirectory() ? walk(path) : [path];
   });
 const files = Object.fromEntries(walk("").map((path) => [path, { sha256: createHash("sha256").update(readFileSync(join(DIST, path))).digest("hex"), bytes: statSync(join(DIST, path)).size }]));
-write("manifest.json", `${JSON.stringify({ format: 1, version: version(), languages: Object.fromEntries(Object.entries(lines).sort(([a], [b]) => (a < b ? -1 : 1))), files }, null, 1)}\n`);
+write("manifest.json", `${JSON.stringify({ format: 1, version: version(), commit: commit(), languages: Object.fromEntries(Object.entries(lines).sort(([a], [b]) => (a < b ? -1 : 1))), files }, null, 1)}\n`);
 console.log(`dist/: ${Object.keys(files).length} files, ${wanted.length} languages`);
 }

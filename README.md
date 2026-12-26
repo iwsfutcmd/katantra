@@ -12,6 +12,7 @@ their own scripts, for any project to copy in.
 | `tables/<lang>/` | nothing: TSV | Looking words up: every form, its analysis, its spelling in each script |
 | `grammar/<lang>.json` | an engine | Everything the rules say, in one file |
 | `engine/katantra.mjs` | any JavaScript runtime | Inflecting words no table has, phrases, comparing sounds. One file, 140 KB, no dependencies. |
+| `engine/src/` | a TypeScript project | The engine as it is written, no dependencies either, for a project that builds its own and takes only what it uses |
 | `engine/katantra.iife.js` | an embedded runtime | The same for a host with no modules, asked in JSON |
 | `python/katantra.py` | Python 3.10 | Reads the tables with the standard library; runs the engine if `quickjs-ng` is installed |
 
@@ -21,7 +22,7 @@ they are from:
 ```sh
 npm ci && npm run build     # writes dist/, about a minute
 python3 tools/vendor.py add --from dist --to ../my-project/vendor/katantra --languages jv uz --parts tables python
-python3 tools/vendor.py check ../my-project/vendor/katantra
+python3 ../my-project/vendor/katantra/vendor.py check     # the script goes along; `update --from` takes a newer build
 ```
 
 Two projects, or two parts of one, can hold different releases side by side: nothing is global.
@@ -55,13 +56,13 @@ model from reference grammars, and REVIEW in the data marks what waits for a dec
 - `engine/`: the TypeScript engine. `python/`: the reader. `tables.yaml`: words the tables leave out.
 - `spec/`: what the data means, enough to write an engine in another language. `docs/plan.md`: what comes next.
 
-## Nabu is still the source
+## Katantra and Nabu
 
-The grammars grew up in Nabu, and are changed there until Nabu uses this repository. `node tools/sync-nabu.ts ../nabu`
-takes them over again, and overwrites `languages/`, `schemes/`, `schemas/`, `vectors/`, `engine/src/lexicon/`,
-`engine/src/project/` and `engine/src/text/unicode-set.ts`.
+The **engine** is written here, and Nabu copies it in. The **grammars** are still written in Nabu, where most changes to
+one come with the lesson that needed it. `node tools/sync-nabu.ts ../nabu` brings them over, and overwrites `languages/`,
+`schemes/`, `schemas/` and `vectors/`.
 
 ## Licences
 
 Code is MIT or Apache-2.0, as you choose. Grammars, tables, schemas and vectors are CC0: take a table and ship it, with
-no notice to carry. The engine holds `unicode-segmenter` (MIT) and says so in its first line.
+no notice to carry. The engine holds `unicode-segmenter` (MIT) and says so where it does.

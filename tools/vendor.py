@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Copies the parts of a Katantra release that a project uses into it, and checks them later.
 
-    python3 vendor.py add  --from ../katantra/dist --to vendor/katantra --languages jv uz --parts tables python
-    python3 vendor.py check vendor/katantra
-    python3 vendor.py update vendor/katantra --from katantra-0.2.0.zip
+    python3 vendor.py add --from ../katantra/dist --to vendor/katantra --languages jv uz --parts tables python
+    python3 vendor/katantra/vendor.py check
+    python3 vendor/katantra/vendor.py update --from katantra-0.2.0.zip
 
 `--from` is a built `dist/` folder or a release's .zip. What was chosen, the version and each file's checksum are kept
 in `katantra.lock.json` beside the files, to be committed with them, so a project never needs Katantra to be built or
@@ -23,11 +23,13 @@ from pathlib import Path, PurePosixPath
 from typing import Any
 
 LOCK = "katantra.lock.json"
+HERE = Path(__file__).resolve().parent
 #: What a part holds: the files whose path begins so, `{}` a language chosen.
 PARTS = {
     "tables": ["tables/{}/"],
     "grammar": ["grammar/{}.json"],
     "engine": ["engine/katantra.mjs", "engine/katantra.d.mts", "engine/types/"],
+    "engine-src": ["engine/src/"],
     "engine-iife": ["engine/katantra.iife.js"],
     "python": ["python/katantra.py"],
     "schemas": ["schemas/"],
@@ -36,6 +38,8 @@ PARTS = {
 #: The licences that go with each part.
 LICENCES = {"tables": ["LICENSE-DATA"], "grammar": ["LICENSE-DATA"]}
 CODE = ["LICENSE-MIT", "LICENSE-APACHE"]
+#: This script, which goes with every copy: a project checks and updates itself with it.
+SELF = "vendor.py"
 
 
 def reader(source: Path) -> Callable[[str], bytes]:
@@ -75,7 +79,7 @@ def copy(source: Path, root: Path, languages: list[str], parts: list[str]) -> No
     unknown = [x for x in languages if x not in manifest["languages"]]
     if unknown:
         raise SystemExit(f"no language {', '.join(unknown)}: there are {', '.join(manifest['languages'])}")
-    wanted: list[str] = []
+    wanted = [SELF, *CODE]
     for part in parts:
         prefixes = [p.format(x) for p in PARTS[part] for x in (languages if "{}" in p else [""])]
         for prefix in prefixes:
@@ -105,6 +109,7 @@ def copy(source: Path, root: Path, languages: list[str], parts: list[str]) -> No
         path.write_bytes(data)
     lock = {
         "version": manifest["version"],
+        "commit": manifest["commit"],
         "languages": sorted(languages),
         "parts": sorted(parts),
         "files": {n: digest(d) for n, d in files.items()},
@@ -122,11 +127,13 @@ def main(argv: list[str] | None = None) -> int:
     add.add_argument("--languages", nargs="*", default=[])
     add.add_argument("--parts", nargs="+", choices=list(PARTS), default=["tables"])
     update = commands.add_parser("update", help="the same languages and parts from another release")
-    update.add_argument("folder", type=Path)
+    update.add_argument("folder", type=Path, nargs="?", default=HERE)
     update.add_argument("--from", dest="source", type=Path, required=True)
     check = commands.add_parser("check", help="compare the files with the lock")
-    check.add_argument("folder", type=Path)
+    check.add_argument("folder", type=Path, nargs="?", default=HERE)
     a = parser.parse_args(argv)
+    if a.command != "add" and not (a.folder / LOCK).is_file():
+        raise SystemExit(f"{a.folder} has no {LOCK}: name the folder that has")
     if a.command == "add":
         copy(a.source, a.to, a.languages, a.parts)
         return 0

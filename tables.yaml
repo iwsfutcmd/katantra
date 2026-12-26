@@ -12,14 +12,6 @@ apc:
     lexemes: [fi.can]
     features: { Aspect: Part }
     why: The pseudo-verb fi has no participle.
-arb:
-  - pos: VERB
-    features: { VerbForm: Fin }
-    any: [masc, fem, sing, dual, mpl-sound, fpl-sound, al, indef, cons, nom, acc, gen]
-    why: A finite verb takes no participle's gender, number, article or case ending (*يالكتبن).
-  - pos: VERB
-    features: { Mood: Imp, Voice: Pass }
-    why: Arabic has no passive imperative.
 chg:
   - pos: VERB
     why: Each verb makes about 600 words, each with a dozen free spellings of its endings. The engine makes the ones asked for.

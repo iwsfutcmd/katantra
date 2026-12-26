@@ -1791,6 +1791,11 @@ lexemes:
   pos: NOUN
   gloss: {en: park}
   form: پارک
+- id: lexeme:parvane
+  pos: NOUN
+  gloss: {en: butterfly; moth}
+  notes: {en: 'REVIEW: added 2026-12-25 (#30) beside شلوار, to show و read v after a consonant twice.'}
+  form: پَروانِه
 - id: lexeme:pas
   pos: CCONJ
   gloss:
@@ -2467,6 +2472,7 @@ lexemes:
   form: او
 - id: lexeme:va
   pos: CCONJ
+  quirks: ['spell:fa-Latn/transcription|find=^و$']  # the letter alone is this word (REVIEW: the owner's ruling of 2026-12-24, for the owner to check)
   gloss: {en: and}
   form: و
 - id: lexeme:vaght

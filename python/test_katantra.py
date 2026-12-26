@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import importlib.util
 import json
+import subprocess
 import sys
 import tempfile
 import unittest
@@ -56,6 +57,7 @@ class VendorTest(unittest.TestCase):
             self.assertEqual(vendor.main(["check", str(to)]), 0)
             self.assertFalse((to / "tables/uz").exists())
             self.assertTrue((to / "LICENSE-DATA").is_file())
+            self.assertEqual(subprocess.run([sys.executable, to / "vendor.py", "check"], check=False).returncode, 0)
             edited = to / "tables/jv/forms.tsv"
             edited.write_text("mine", encoding="utf-8")
             self.assertEqual(vendor.main(["check", str(to)]), 1)

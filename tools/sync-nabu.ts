@@ -1,10 +1,10 @@
 /**
- * Brings the grammar over from a checkout of Nabu, where it is still edited, until Nabu reads it from here:
+ * Brings the grammars over from a checkout of Nabu, where they are still edited beside the courses that need them:
  *
  *     node tools/sync-nabu.ts ../nabu
  *
- * Everything it writes is replaced whole: languages/, schemes/, schemas/, vectors/ and the engine's text/, lexicon/ and
- * project/. Comments and escapes in the YAML are kept, since blocks are cut out of the text and never dumped again.
+ * Everything it writes is replaced whole: languages/, schemes/, schemas/ and vectors/. The engine is written here, and
+ * Nabu copies it in. Comments and escapes in the YAML are kept, since blocks are cut out of the text and never dumped again.
  * What is left out is Nabu's own: teaching, grading, keyboards, fonts, layout, speech and pictures.
  */
 import { execFileSync } from "node:child_process";
@@ -34,7 +34,7 @@ const DATA_LICENCE = "CC0-1.0";
 const ORTHOGRAPHY_KEYS = ["id", "lang", "exemplars", "exemplarsExtra", "letters", "correspondences", "sound", "stress", "spell", "writing", "shapes"];
 const LAYER_KEYS = ["id", "kind", "scheme", "lang", "spell"];
 const SCHEME_KEYS = ["id", "names", "language", "lang", "answer", "latin", "bound", "tones", "spell", "of", "ignores", "correspondences"];
-const LEXEME_DROP = ["image", "quirks"];
+const LEXEME_DROP = ["image"];
 
 // ------------------------------------------------------------------------------------------------ YAML, as text
 
@@ -239,52 +239,7 @@ for (const f of files("conformance", ".json").filter((x) => VECTOR_FILES.test(x)
   write(`vectors/${f}`, `${text}\n`);
 }
 
-// ------------------------------------------------------------------------------------------------ engine
-
-const ENGINE: Readonly<Record<string, readonly string[]>> = {
-  lexicon: ["accent", "gloss-label", "phrase", "realise-pattern", "realise", "roles", "segment", "spell", "stress"],
-  project: ["reading", "rules", "sound"],
-  text: ["unicode-set"],
-};
-/** A change the port needs: it must find its place, so a change in Nabu that moves it is seen. */
-const swap = (text: string, from: string | RegExp, to: string, what: string): string => {
-  const out = text.replace(from, to);
-  if (out === text) throw new Error(`${what}: ${String(from)} is not there any more: look at what Nabu changed`);
-  return out;
-};
-const PORT: Readonly<Record<string, (text: string) => string>> = {
-  "lexicon/spell": (t) => {
-    let s = swap(t, 'import type { CompiledProfile } from "../profile/compile.ts";\n', "", "spell");
-    // How a spelling is keyed for comparison is the grader's (Nabu's), not the grammar's.
-    s = swap(s, /\/\*\*\n \* How a spelling is compared with what the course writes[\s\S]*?\n\};\n\n/u, "", "spell");
-    // A table of a whole language needs no atoms, and they are near half the work.
-    s = swap(s, "export const spell = (speller: Speller, form: string): Spelled => {", "export const spell = (speller: Speller, form: string, options: { readonly atoms?: boolean } = {}): Spelled => {", "spell");
-    s = swap(s, "const atoms = atomsOf(speller, kept);", "const atoms = options.atoms === false ? [] : atomsOf(speller, kept);", "spell");
-    return swap(s, "(profile.annotations ?? [])", "(profile.layers ?? [])", "spell");
-  },
-  "project/sound": (t) => {
-    let s = swap(t, 'import { inForm, type WordForm } from "../match/compare.ts";', 'import { inForm, type WordForm } from "../form.ts";', "sound");
-    s = swap(s, 'import { graphemes } from "../text/graphemes.ts";', 'import { upperCase } from "../text/case.ts";\nimport { graphemes } from "../text/graphemes.ts";', "sound");
-    return swap(s, "first.toLocaleUpperCase(locale)", "upperCase(first, locale)", "sound");
-  },
-  "project/reading": (t) => {
-    let s = swap(t, 'import { graphemes } from "../text/graphemes.ts";', 'import { lowerCase, upperCase } from "../text/case.ts";\nimport { graphemes } from "../text/graphemes.ts";', "reading");
-    s = swap(s, 'text.normalize("NFC").toLocaleLowerCase(locale)', 'lowerCase(text.normalize("NFC"), locale)', "reading");
-    return swap(s, "first.toLocaleUpperCase(locale)", "upperCase(first, locale)", "reading");
-  },
-};
-for (const [dir, names] of Object.entries(ENGINE)) {
-  for (const name of names) {
-    const at = `${dir}/${name}`;
-    let text = nabu(`packages/core/src/${at}.ts`).replaceAll('"@nabu/schema"', '"../generated/schema.ts"').replace(/\bOrthographyProfile\b/gu, "Orthography");
-    text = PORT[at]?.(text) ?? text;
-    const intl = /toLocale\w+|\bIntl\./u.exec(text);
-    if (intl !== null) throw new Error(`${at}: ${intl[0]} asks the host for locale data: port it (engine/src/text)`);
-    write(`engine/src/${at}.ts`, text);
-  }
-}
-
 const commit = execFileSync("git", ["-C", NABU, "rev-parse", "HEAD"], { encoding: "utf8" }).trim();
-const dirty = execFileSync("git", ["-C", NABU, "status", "--porcelain", "lexicons", "profiles", "schemas", "conformance", "packages/core/src"], { encoding: "utf8" }) !== "";
+const dirty = execFileSync("git", ["-C", NABU, "status", "--porcelain", "lexicons", "profiles", "schemas", "conformance"], { encoding: "utf8" }) !== "";
 write("nabu.json", `${JSON.stringify({ commit, ...(dirty && { dirty }) }, null, 2)}\n`);
 console.log(`synced from ${basename(NABU)} ${commit.slice(0, 10)}${dirty ? " (with uncommitted changes)" : ""}`);

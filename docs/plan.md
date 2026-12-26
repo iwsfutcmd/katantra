@@ -1,7 +1,8 @@
 # What comes next
 
-1. **Nabu uses it.** Nabu copies the engine and its grammars in with `tools/vendor.py`, its pipeline and player call them,
-   and its own copies go. From then on the grammars are changed here. A pull request on Nabu's stack.
+1. **The grammars' home.** Nabu runs this engine; the grammars are still written there and synced here. In the two weeks to
+   2026-12-25, 117 of the 154 commits to Nabu's lexicons changed a course too, and its tools edit them in place, so moving
+   them here would cut most of those changes in two. For the owner to decide.
 2. **transliterasi-jawa asks it.** The aksara of an inflected word depend on where its root ends, which the spelling alone
    does not show. The two agree on 1,386 of the 1,498 Javanese words in the table (2026-12-25). Most of the rest are words
    whose root the package cannot see: ꦲꦤꦏ꧀ꦏꦸ *anakku* begins with ha because *anak* is a native word.

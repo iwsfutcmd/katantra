@@ -1,5 +1,6 @@
 /** What the vectors do not ask: overlays, versions side by side, and what is refused. */
 import assert from "node:assert/strict";
+import { readdirSync, readFileSync } from "node:fs";
 import { test } from "node:test";
 import { createHost, graphemes, openGrammar, type Grammar, type GrammarFile, type Overlay } from "../src/index.ts";
 import { grammarOf } from "../../tools/sources.ts";
@@ -64,5 +65,13 @@ test("the engine asks nothing of the host's locale data", () => {
     assert.ok(open(uz).words("kitob").words.length > 50);
   } finally {
     globalThis.Intl = had;
+  }
+});
+
+test("the engine's source depends on nothing but itself", () => {
+  const files = readdirSync(new URL("../src", import.meta.url), { recursive: true, encoding: "utf8" }).filter((f) => /\.[jt]s$/u.test(f));
+  assert.ok(files.length > 20);
+  for (const f of files) {
+    for (const [, from] of readFileSync(new URL(`../src/${f}`, import.meta.url), "utf8").matchAll(/^(?:import|export)\b[^;]*? from "([^"]+)"/gmu)) assert.match(from as string, /^\.\.?\//u, f);
   }
 });

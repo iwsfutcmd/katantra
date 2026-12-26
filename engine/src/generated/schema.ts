@@ -1677,6 +1677,12 @@ export interface Lexeme {
    */
   readonly classifiers?: readonly LexemeId[];
   /**
+   * What is this word's own though a rule or a scheme states it (ADR 0172, the ruling of 2026-12-22): atoms as `nabu atoms` names them (rule:hbo-qere|adonay, reading:tiberian|יהוה=ʾăḏōnāy: the divine name's reading). No second word is asked for them, by the report or a gate. Two words may share one, each stating it (hbo's ben and shem). Holds only while every word of the course that takes the atom states it: a rule that reaches further is no quirk, and the report says so. The owner's call, word by word.
+   *
+   * @minItems 1
+   */
+  readonly quirks?: readonly string[];
+  /**
    * Where a composite's Form and vowels are from, for reviewers (ADR 0170; a root's radicals carry their own): a reference and page, course or deduced.
    */
   readonly source?: string;
