@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://katantra.invalid/schemas/v1/language.schema.json",
   "title": "LanguageDeclaration",
-  "description": "What a language declares beside its lexicon (lexicons/<lang>/language.yaml; ADR 0145, 0148): the varieties and registers a scope ranges over, the dimensions of each category, the features and values its tokens and lexemes carry, its defaults and its classes. A category is a UD tag: no category system is declared (the owner, round 6). Every statement here is content: drafted `llm:` and REVIEW until signed off.",
+  "description": "What a language declares beside its lexicon (languages/<lang>/language.yaml; ADR 0145, 0148): the varieties and registers a scope ranges over, the dimensions of each category, the features and values its tokens and lexemes carry, its defaults and its classes. A category is a UD tag: no category system is declared (the owner, round 6). Every statement here is content: drafted `llm:` and REVIEW until signed off.",
   "type": "object",
   "required": [
     "id",
@@ -150,7 +150,7 @@
       }
     },
     "glossLabels": {
-      "description": "Where a UD value covers two meanings and this language means the other (ADR 0164): the gloss label its Leipzig line writes in place of the shared table's (lexicons/gloss-labels.yaml), with why. grc: Aspect=Perf is the perfect, PRF, not a perfective. Several values joined by + are labelled together where a word has each (grc: Tense=Past+Aspect=Perf, the aorist, AOR).",
+      "description": "Where a UD value covers two meanings and this language means the other (ADR 0164): the gloss label its Leipzig line writes in place of the shared table's (languages/gloss-labels.yaml), with why. grc: Aspect=Perf is the perfect, PRF, not a perfective. Several values joined by + are labelled together where a word has each (grc: Tense=Past+Aspect=Perf, the aorist, AOR).",
       "type": "object",
       "minProperties": 1,
       "propertyNames": {

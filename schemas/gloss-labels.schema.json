@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://katantra.invalid/schemas/v1/gloss-labels.schema.json",
   "title": "GlossLabels",
-  "description": "The gloss labels every language's Leipzig line takes (lexicons/gloss-labels.yaml; ADR 0164): for each UD value a bound lexeme brings or carries, the abbreviation the line shows, Leipzig's where it has one meaning that value, else UniMorph's, else the UD value in capitals. A language overrides a row in its language.yaml (`glossLabels`); a lexeme may state a label of its own (`label`). Core works a lexeme's label out (`glossLabel`); the compiler writes it into the bundle. Every row is content: drafted and REVIEW until signed off.",
+  "description": "The gloss labels every language's Leipzig line takes (languages/gloss-labels.yaml; ADR 0164): for each UD value a bound lexeme brings or carries, the abbreviation the line shows, Leipzig's where it has one meaning that value, else UniMorph's, else the UD value in capitals. A language overrides a row in its language.yaml (`glossLabels`); a lexeme may state a label of its own (`label`). Core works a lexeme's label out (`glossLabel`); the compiler writes it into the bundle. Every row is content: drafted and REVIEW until signed off.",
   "type": "object",
   "required": [
     "license",

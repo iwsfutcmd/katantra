@@ -741,7 +741,7 @@ export interface Provenance {
   readonly reviewedAt?: string;
 }
 /**
- * The gloss labels every language's Leipzig line takes (lexicons/gloss-labels.yaml; ADR 0164): for each UD value a bound lexeme brings or carries, the abbreviation the line shows, Leipzig's where it has one meaning that value, else UniMorph's, else the UD value in capitals. A language overrides a row in its language.yaml (`glossLabels`); a lexeme may state a label of its own (`label`). Core works a lexeme's label out (`glossLabel`); the compiler writes it into the bundle. Every row is content: drafted and REVIEW until signed off.
+ * The gloss labels every language's Leipzig line takes (languages/gloss-labels.yaml; ADR 0164): for each UD value a bound lexeme brings or carries, the abbreviation the line shows, Leipzig's where it has one meaning that value, else UniMorph's, else the UD value in capitals. A language overrides a row in its language.yaml (`glossLabels`); a lexeme may state a label of its own (`label`). Core works a lexeme's label out (`glossLabel`); the compiler writes it into the bundle. Every row is content: drafted and REVIEW until signed off.
  *
  * This interface was referenced by `SchemaIndex`'s JSON-Schema
  * via the `definition` "GlossLabels".
@@ -788,7 +788,7 @@ export interface GlossLabels {
   }[];
 }
 /**
- * What a language declares beside its lexicon (lexicons/<lang>/language.yaml; ADR 0145, 0148): the varieties and registers a scope ranges over, the dimensions of each category, the features and values its tokens and lexemes carry, its defaults and its classes. A category is a UD tag: no category system is declared (the owner, round 6). Every statement here is content: drafted `llm:` and REVIEW until signed off.
+ * What a language declares beside its lexicon (languages/<lang>/language.yaml; ADR 0145, 0148): the varieties and registers a scope ranges over, the dimensions of each category, the features and values its tokens and lexemes carry, its defaults and its classes. A category is a UD tag: no category system is declared (the owner, round 6). Every statement here is content: drafted `llm:` and REVIEW until signed off.
  *
  * This interface was referenced by `SchemaIndex`'s JSON-Schema
  * via the `definition` "LanguageDeclaration".
@@ -869,7 +869,7 @@ export interface LanguageDeclaration {
     readonly [k: string]: readonly string[];
   };
   /**
-   * Where a UD value covers two meanings and this language means the other (ADR 0164): the gloss label its Leipzig line writes in place of the shared table's (lexicons/gloss-labels.yaml), with why. grc: Aspect=Perf is the perfect, PRF, not a perfective. Several values joined by + are labelled together where a word has each (grc: Tense=Past+Aspect=Perf, the aorist, AOR).
+   * Where a UD value covers two meanings and this language means the other (ADR 0164): the gloss label its Leipzig line writes in place of the shared table's (languages/gloss-labels.yaml), with why. grc: Aspect=Perf is the perfect, PRF, not a perfective. Several values joined by + are labelled together where a word has each (grc: Tense=Past+Aspect=Perf, the aorist, AOR).
    */
   readonly glossLabels?: {
     readonly [k: string]: {
@@ -1553,7 +1553,7 @@ export interface Bare {
   readonly beside?: readonly PartOfSpeech[];
 }
 /**
- * A language's lexicon (lexicons/<lang>/lexemes.yaml; ADR 0145): every lexeme, in one list sorted by id. It is flat (the owner, 2026-11-20): no entry says which unit of which course teaches it. Courses point at it.
+ * A language's lexicon (languages/<lang>/lexemes.yaml; ADR 0145): every lexeme, in one list sorted by id. It is flat (the owner, 2026-11-20): no entry says which unit of which course teaches it. Courses point at it.
  *
  * This interface was referenced by `SchemaIndex`'s JSON-Schema
  * via the `definition` "Lexicon".
