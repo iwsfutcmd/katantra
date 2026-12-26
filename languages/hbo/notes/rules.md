@@ -836,11 +836,9 @@ Each fix is tied to the Codex; every one REVIEW.
 - **Pause, -āḵ:** `pause/akh` is the light prepositions' and אֵת's, wherever they stand (לָךְ, בָּךְ, עִמָּךְ, אֹתָךְ: JM § 103d,
   paradigm 20). The allomorph sfx-2ms ך after qamets duplicated it and is gone; so is sfx-3ms נּוּ after segol, which
   the energic already gives (יִרְאֶנּוּ, תִּרְאֶנּוּ Num 23:13).
-- **III-he nouns' apparent plurals:** before -hem and -hā, מַרְאֶה and מִקְנֶה write the stem's vowel with yod
-  (מַרְאֵיהֶם Dn 1:15, Gn 41:21; מִקְנֵיהֶם 1 Sm 23:5; JM § 96Ce). מַרְאֶיהָ and מִקְנֶיהָ are deduced the same way (no
-  singular noun with -ֶיהָ is in the Codex). Stated per noun as stem allomorphs, as JM lists them; the suffixes'
-  -hem after -ēy and -hā (now also after a verb's -û: רָאוּהָ Song 6:9, יֹאכְלוּהָ Lev 6:9, עִזְבוּהָ Jer 51:9) have
-  hosts on both tracks.
+- **III-he nouns' apparent plurals:** before -hem, מַרְאֶה and מִקְנֶה write the stem's vowel with yod (מַרְאֵיהֶם Dn 1:15,
+  Gn 41:21; מִקְנֵיהֶם 1 Sm 23:5; JM § 96Ce). Not before -hā, as was deduced here first: see "Nouns in -eh with a suffix".
+  -hā also stands after a verb's -û: רָאוּהָ (Song 6:9), יֹאכְלוּהָ (Lev 6:9), עִזְבוּהָ (Jer 51:9).
 - **Not yet:** a III-he noun with other suffixes (שָׂדֶה: שָׂדֵהוּ, שָׂדָהּ, שָׂדְךָ, JM paradigm 20) is not modelled: #512.
 
 ## Verbs before an object suffix (#523, #513, #495; 2026-12-21)
@@ -866,10 +864,13 @@ OpenScriptures' WLC): the rules gave 562 as the Codex writes them, and now give 
 
 `rule:hbo-iii-he-noun` (JM § 96Bf, paradigm 20; REVIEW). The suffixes are the singular noun's, but -ēhû for "his".
 
-- **suffix:** -eh goes before a suffix that begins with a vowel: שָׂדִי, שָׂדְךָ (in pause שָׂדֶךָ), שָׂדֵךְ, שָׂדֵהוּ, שָׂדָהּ; מִקְנֵהוּ,
+- **suffix:** -eh goes before a suffix that begins with a vowel: שָׂדִי, שָׂדְךָ (in pause שָׂדֶךָ), שָׂדֵךְ, שָׂדֵהוּ, שָׂדֶהָ; מִקְנֵהוּ,
   מַעֲשֵׂהוּ, מַרְאֵהוּ; מִקְנֵנוּ, מִקְנֵכֶם.
 - **apparent-plural:** before -hem the -ê is written with yod: מִקְנֵיהֶם (8 in the Codex, beside מִקְנֵהֶם 3), מַרְאֵיהֶם, מִשְׁתֵּיהֶם
-  (§ 96Ce). It replaces the stems stored on מִקְנֶה and מַרְאֶה; their -ehā with yod (מִקְנֶיהָ, מַרְאֶיהָ) stays stored.
+  (§ 96Ce). It replaces the stems stored on מִקְנֶה and מַרְאֶה.
+- **Her: -ehā** (2026-12-26, #15; JM § 96Bf, p. 281): שָׂדֶהָ beside שָׂדֵהוּ, and so מַרְאֶהָ (Lv 13:4, 13:20, 13:25), with no yod;
+  מִקְנֶהָ, in no text, by the same rule. -āh (שָׂדָהּ, 2 Kgs 8:3, 8:5) is the rare form, free beside it. Until then the rule gave -āh,
+  and the two nouns stored a stem with yod (מַרְאֶיהָ, מִקְנֶיהָ) that no text has.
 - **The construct** (`rule:hbo-construct`, branch eh) is -ēh: שְׂדֵה, מַעֲשֵׂה, מַטֵּה.
 - **Not the rule's:** שֶׂה (שְׂיֵהוּ, שֵׂיוֹ), -āw beside -ēhû (מִשְׁתָּיו, מַרְאָיו), plene before other suffixes (מַחֲנֵיכֶם).
 

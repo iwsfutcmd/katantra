@@ -17653,7 +17653,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "שָׂדָ֫+הּ",
+     "form": "שָׂדֶ֫+הָ",
      "status": "given",
      "steps": [
       {
@@ -17664,10 +17664,78 @@
        "rule": "rule:hbo-stress",
        "branch": "stress"
       }
+     ],
+     "alternatives": [
+      {
+       "form": "שָׂדָ֫+הּ",
+       "steps": [
+        {
+         "rule": "rule:hbo-iii-he-noun",
+         "branch": "suffix"
+        },
+        {
+         "rule": "rule:hbo-stress",
+         "branch": "stress"
+        }
+       ]
+      }
      ]
     }
    },
-   "note": "שָׂדָהּ: -āh (JM paradigm 20). REVIEW."
+   "note": "שָׂדֶהָ: -ehā, as שָׂדֵהוּ has -ēhû; beside it the rare -āh, שָׂדָהּ (2 Kgs 8:3) (JM § 96Bf, p. 281). REVIEW."
+  },
+  {
+   "id": "realise/hbo/iii-he-noun/marah-3fs",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:marah",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:sg"
+     },
+     {
+      "lexeme": "lexeme:sfx-3fs"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "מַרְאֶ֫+הָ",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-iii-he-noun",
+       "branch": "suffix"
+      },
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ],
+     "alternatives": [
+      {
+       "form": "מַרְאָ֫+הּ",
+       "steps": [
+        {
+         "rule": "rule:hbo-iii-he-noun",
+         "branch": "suffix"
+        },
+        {
+         "rule": "rule:hbo-stress",
+         "branch": "stress"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "note": "מַרְאֶהָ (Lv 13:4, 13:20, 13:25), written without a yod (iwsfutcmd/katantra#15). REVIEW."
   },
   {
    "id": "realise/hbo/iii-he-noun/1cp",
