@@ -57,14 +57,18 @@ model from reference grammars, and REVIEW in the data marks what waits for a dec
 - `engine/`: the TypeScript engine. `python/`: the reader. `tables.yaml`: words the tables leave out.
 - `spec/`: what the data means, enough to write an engine in another language. `docs/plan.md`: what comes next.
 
-## Katantra and Nabu
+## Taking it, and giving back
 
-The engine and everything said of a language are written here, and Nabu copies them in. Most changes to a language come with the
-lesson that needed them, so a copy may be edited and its edits brought back, merged with what has changed here since:
+The engine and everything said of a language are written here. A project takes them in one of two ways:
+
+- **As a Git submodule**, for one that also edits them, as [Nabu](https://github.com/iwsfutcmd/nabu) does: the sources as they are, at a
+  commit it names. `import … from "katantra"` finds the TypeScript engine by `package.json`'s `exports`; nothing needs installing.
+- **As a copy** of the parts it uses, with `vendor.py`, which needs nothing of whoever clones the project. A copy may be edited
+  too, and its edits brought back, merged with what has changed here since:
 
 ```sh
-python3 packages/katantra/vendor.py save --to ../katantra       # in Nabu; then here: npm test, commit, push
-python3 packages/katantra/vendor.py update --from ../katantra   # in Nabu: its copy is of that commit
+python3 katantra/vendor.py save katantra --to ../katantra       # in the project; then here: npm test, commit, push
+python3 katantra/vendor.py update katantra --from ../katantra   # in the project: its copy is of that commit
 ```
 
 After a change to a language's rules, `npm run notes <lang>` writes its tables and vectors again.

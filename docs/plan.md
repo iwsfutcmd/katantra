@@ -17,7 +17,7 @@ The test for a piece of data: is it true of the language whoever asks, or a choi
 
 1. **All of it is here** (2026-12-26). Nabu's docs/rules/*-closed.md stay there: they say in what order its courses teach the
    closed classes.
-2. **It is written here** (2026-12-26). Nabu holds a copy, which its tools edit and `vendor.py save` brings back. One script is
+2. **It is written here** (2026-12-26). Nabu has this repository as a submodule and edits it in place. One script is
    still there: the one that makes Chagatai's vectors of the words its course writes.
 3. **The other projects' data is here** (2026-12-26): number-compare's number words (`numbers/`), transliterasi-jawa's word lists
    and the owner's rulings on Javanese spelling (`words/jv/`), glossword's translations (`words/en/`), cldr-rbt's transforms

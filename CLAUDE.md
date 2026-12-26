@@ -6,10 +6,11 @@ Grammars as data, one engine, and built files that other projects copy in. READM
 - Push straight to `main`.
 - **Everything we know about a language belongs here**, and apps use it (the owner, 2026-12-26). docs/plan.md has the test for
   what is about the language and what is an app's own, and what has yet to move.
-- **The engine is written here**, and Nabu copies `engine/src` in (`packages/katantra` there). A change of behaviour is
-  checked by the vectors here, then by Nabu's own tests: build, `vendor.py update` in a Nabu branch, and open its PR.
+- **The engine is written here**, and Nabu runs `engine/src` as it is: this repository is its submodule (`packages/katantra` there, its
+  ADR 0195). A change of behaviour is checked by the vectors here, then by Nabu's own tests, in the pull request there that names
+  the commit.
 - **What is said of a language is written here**: all of `languages/`, `schemes/`, `keyboards/`, `characters/`, `numbers/`, `words/`, `vectors/`
-  and their schemas. A project that changes them beside its own work edits its copy and brings the edits back
+  and their schemas. Nabu edits them in place, in its submodule. A project that holds a copy edits that and brings the edits back
   (`vendor.py save --to` this checkout; then `npm test`, push, `vendor.py update --from` it there).
 - `languages/<lang>/notes/rules.md` says how its rules were settled; read it before changing them, and add what a change settles.
   They were written while Nabu's courses were: "the course" is Nabu's, "ADR 0158" is in Nabu's docs/adr/, "the owner" is ours.
