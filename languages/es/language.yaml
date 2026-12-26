@@ -307,6 +307,7 @@ classes:
 - {id: fut-dr, pos: VERB, gloss: {en: 'a future with d: tendré, vendré, pondré, saldré, valdré (and tendría)'}, notes: {en: 'The infinitive''s e or i gives way to d before the future''s and the conditional''s endings (tener, tendré; salir, saldré): the NGLE''s futures with an epenthetic d.'}}
 - {id: fut-syncope, pos: VERB, gloss: {en: 'a future that drops its e: podré, querré, sabré, habré (and podría)'}, notes: {en: 'The infinitive''s e is not said before the future''s and the conditional''s endings (poder, podré; saber, sabré): the NGLE''s futures that lose the theme vowel. hacer and decir (haré, diré) are listed.'}}
 - {id: oy, pos: VERB, gloss: {en: '-oy for I in the present: estoy (doy, voy, soy are listed)'}, notes: {en: 'The present''s -o for I is -oy (estar, estoy).'}}
+- {id: diacritic, pos: PRON, gloss: {en: 'an accent that marks the question word, not the stress (quién: quiénes)'}, notes: {en: 'REVIEW: the accent of a question word (Ortografía, 2010, chapter 3) says that it asks, so the plural keeps it: ¿quiénes?, where inglés gives ingleses.'}}
 - {id: end-stress, pos: VERB, gloss: {en: 'the present stressed on its ending: estás, está, están, esté (estar)'}, notes: {en: 'Estar''s present, subjunctive and commands stress the ending, not the stem, so an ending of one vowel, alone or before s or n, is written with its accent (estás, está, están; esté, estés, estén); estamos, estáis, estemos as any -ar verb.'}}
 - {id: short-imperative, pos: VERB, gloss: {en: 'a short command for tú: ten, pon, ven, sal, haz'}, notes: {en: 'REVIEW: the command for tú without its -e (decir''s di is listed: no rule gives it).'}}
 - {id: short-masculine, pos: DET, gloss: {en: 'a masculine singular that is not the -o form: este, ese, un (estos, esto, unos)'}, notes: {en: 'REVIEW: its other forms are those of a word in -o: esta, estos, estas, esto; una, unos, unas.'}}
@@ -384,11 +385,12 @@ phonology:
 # or x (los jueves); -es after a stressed í or ú (ajíes: the RAE also takes ajís; REVIEW). With it the stress stays where
 # it was: an accent is written where it now falls on the third syllable from the end (jóvenes) and goes where the
 # last syllable is now the next to last (canciones, ingleses); an í or ú after a vowel keeps its (países).
+# An accent that marks a question word, not the stress, stays (class diacritic: quién, quiénes).
 - {id: 'rule:es-plural', branch: same, when: {feats: {Number: Plur}}, find: "+s", at: end, after: ["{AV}{C}{U}s", "{AV}{C}{C}{U}s", "{AV}{C}{C}{C}{U}s", "{AV}{C}{U}x"], to: ""}
 - {id: 'rule:es-plural', branch: es, when: {feats: {Number: Plur}}, find: "+s", at: end, after: ["[dljnrsxyz]", "ch"], to: "+es"}  # not after another consonant (shoppings, clubs: the Ortografía)
 - {id: 'rule:es-plural', branch: ies, when: {feats: {Number: Plur}}, find: "+s", at: end, after: "[íú]", to: "+es"}
 - {id: 'rule:es-plural', branch: accent-gain, when: {feats: {Number: Plur}}, find: "{U}", before: ["{C}{U}n+es#", "{C}{C}{U}n+es#"], map: {a: "á", e: "é", i: "í", o: "ó", u: "ú"}}
-- {id: 'rule:es-plural', branch: accent-loss, when: {feats: {Number: Plur}}, find: "[áéó]", before: ["n+es#", "s+es#"], map: {"á": a, "é": e, "ó": o}}
+- {id: 'rule:es-plural', branch: accent-loss, when: {notClass: diacritic, feats: {Number: Plur}}, find: "[áéó]", before: ["n+es#", "s+es#"], map: {"á": a, "é": e, "ó": o}}
 - {id: 'rule:es-plural', branch: accent-loss, when: {feats: {Number: Plur}}, find: "[íú]", after: "{C}", before: ["n+es#", "s+es#"], map: {"í": i, "ú": u}}
 - {id: 'rule:es-final-vowel', branch: gender, when: {feats: {Gender: 'Fem,Masc,Neut'}}, find: "[aeo]+", before: ["[aeo]#", "[aeo]+"], to: "+"}  # a word's last vowel gives way to its gender's: buena, esta, la
 # Spelling: the stem's last consonant keeps its sound before the ending's vowel (the Ortografía's c/qu, g/gu, g/j, z/c).

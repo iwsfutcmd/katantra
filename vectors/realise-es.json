@@ -9701,6 +9701,42 @@
      }
     }
    }
+  },
+  {
+   "id": "realise/es/plural/diacritic",
+   "op": "realise-token",
+   "args": {
+    "lang": "es",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:quién",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:pl"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "quién+es",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:es-plural",
+       "branch": "es"
+      }
+     ],
+     "feats": {
+      "PronType": "Int",
+      "Number": "Plur"
+     },
+     "inflected": true
+    }
+   },
+   "note": "Quiénes: a question word's accent says that it asks, not where the stress falls, so the plural keeps it (class diacritic), where inglés gives ingleses. REVIEW."
   }
  ]
 }

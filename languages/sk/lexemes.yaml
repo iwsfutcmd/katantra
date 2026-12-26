@@ -134,6 +134,7 @@ lexemes:
   notes: {en: 'A pronoun''s number is its own (ja, my), so its case is a lexeme of its own, never the nouns'' case and number in one ending. The pronoun''s own forms say it: mne, ma, mnou (Mistrík pp. 55-57). REVIEW.'}
   allomorphs:
   - {form: oho, after: {class: kto}}  # the kto declension (Mistrík p. 60)
+  - {none: true, after: {with: ['lexeme:si.refl']}}  # the reflexive's short accusative is sa (Mistrík 1988, p. 56)
   - {form: ''}  # REVIEW: the pronoun's listed forms hold the case (the owner, 2026-12-08: pronouns merge their case)
 - id: lexeme:acc.pl
   realises: {Case: Acc, Number: Plur}
@@ -500,6 +501,7 @@ lexemes:
   allomorphs:
   - {form: omu, after: {class: kto}}  # the kto declension (Mistrík p. 60)
   - {form: omu, after: {class: co}}  # the čo declension (Mistrík p. 60)
+  - {none: true, after: {with: ['lexeme:sa']}}  # the reflexive's short dative is si, a lexeme of its own (Mistrík 1988, p. 56)
   - {form: ''}  # REVIEW: the pronoun's listed forms hold the case (the owner, 2026-12-08: pronouns merge their case)
 - id: lexeme:dat.pl
   realises: {Case: Dat, Number: Plur}

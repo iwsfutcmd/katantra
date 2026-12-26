@@ -2610,6 +2610,15 @@ export interface Writing {
    */
   readonly punctuation?: readonly PunctuationWriting[];
   /**
+   * Marks a sentence opens with where it closes with another: for each closing mark (`marks`, as a spec writes it), what is written before the first word (es ¿ before a question that closes with ?). Absent: a sentence opens with its first word.
+   *
+   * @minItems 1
+   */
+  readonly opens?: readonly {
+    readonly marks: string;
+    readonly write: string;
+  }[];
+  /**
    * What is written at the end of a word before the next where no mark stands between them: the first entry whose `before` the word matches and whose `after` the next word matches.
    */
   readonly joins?: readonly WordJoin[];

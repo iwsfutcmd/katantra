@@ -219,7 +219,8 @@ Every line is REVIEW (the owner was asleep; these are the session's choices).
   masculine an animacy. A pronoun requires its case (issue #17, 2026-12-15: it merges its case alone, `nom` … `ins`,
   its number its own, stored or chosen: on, ona, ono; the owner, 2026-12-08), so the reflexive sa lists `acc` and si
   `dat` (66 tokens: Mistrík p. 56 gives sa as the reflexive's short genitive and accusative, si its short dative; issue
-  #106 confirmed it); a numeral requires nothing (most never change); `by` requires its mood; jej, ich and jeho (her,
+  #106 confirmed it; since 2026-12-26 `dat` has no form after sa, nor `acc` after si.refl, so neither can be written for
+  the other); a numeral requires nothing (most never change); `by` requires its mood; jej, ich and jeho (her,
   their, his: the third person's possessive shows no gender or case concordance, Mistrík p. 57), Veľká noc and Štedrý
   večer require nothing (the course writes them as they are).
 - **A case and a number are one ending** (fusional: Mistrík's tables), twelve lexemes `nom.sg` … `ins.pl`, each with its

@@ -170,6 +170,46 @@
     "alternatives": []
    },
    "note": "The clipped spelling is of the whole word only: a plural keeps its letters."
+  },
+  {
+   "id": "spell/es/beside/y-e",
+   "op": "spell",
+   "args": {
+    "orthography": "es-Latn/standard",
+    "form": "y"
+   },
+   "expected": {
+    "spelling": "y",
+    "alternatives": [
+     {
+      "spelling": "e",
+      "by": [
+       "e"
+      ]
+     }
+    ]
+   },
+   "note": "Y, written e before the sound i (español e inglés): the next word chooses (`writing.beside`). REVIEW."
+  },
+  {
+   "id": "spell/es/beside/o-u",
+   "op": "spell",
+   "args": {
+    "orthography": "es-Latn/standard",
+    "form": "o"
+   },
+   "expected": {
+    "spelling": "o",
+    "alternatives": [
+     {
+      "spelling": "u",
+      "by": [
+       "u"
+      ]
+     }
+    ]
+   },
+   "note": "O, written u before the sound o (siete u ocho): the next word chooses (`writing.beside`). REVIEW."
   }
  ]
 }

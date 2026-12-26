@@ -3775,6 +3775,7 @@ lexemes:
 - id: lexeme:quién
   pos: PRON
   feats: {PronType: Int}
+  classes: [diacritic]
   gloss: {en: who}
   notes: {en: 'With the accent when it asks: ¿Quién es? Who is it? For more than one person: ¿quiénes?'}
   form: quién

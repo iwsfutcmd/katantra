@@ -82,7 +82,7 @@ with every grammar open, ask `op` with `args` (operations.md).
 
 ## Open
 
-- `writing.beside`, `writing.never` and `writing.space` (how words change beside each other: Greek's grave, *de el* →
-  *del*) are carried in the data, and this engine does not run them. Nabu does, in its pipeline. Their patterns are
+- `writing.beside`, `writing.never`, `writing.opens` and `writing.space` (how words change beside each other: Greek's
+  grave, *de el* → *del*; what a sentence opens with: *¿*) are carried in the data, and this engine does not run them. Nabu does, in its pipeline. Their patterns are
   regular expressions over the word in NFD, and two of them use a lookahead (`(?!…)`), so they are not yet in either
   pattern language of rules.md. They will move here with a vector file, and the lookaheads will go.

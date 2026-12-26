@@ -53,6 +53,11 @@ status draft) until the owner signs it off.
   clipped words the course writes for agromercado and televisión (`spelled: [agromercado, agro]`), are free
   spellings of the lemma (`alternatives`, id `clipped`; read only by the compiler). REVIEW: a clipping is a word of
   its own, arguably a lexeme or a listed form; no form can say "this cell, another spelling" today.
+- *Y* is written *e* before the sound i and *o* is written *u* before the sound o (español e inglés, siete u ocho):
+  `beside` alternatives of the two words, chosen by `writing.beside`. *Y* stays before a glide (agua y hielo) and where it
+  opens its sentence (¿Y Inés?). After a comma or another mark it also stays *y*, which is wrong (…, e Inés): the entry
+  cannot tell a mark from the sentence's start. REVIEW, from the norm as commonly stated (#14).
+- A question opens with ¿ and an exclamation with ¡ (`writing.opens`).
 - A reflexive verb's form is `levantar+se`: spelled `levantarse` (its lemma); the rules read `levantar` (engine
   change 1) and `rule:es-reflexive` drops `+se` before an ending or a joined pronoun (me levanto; mudarme).
 
@@ -156,7 +161,8 @@ Rewrites, in order, each once over the whole form (`phonology`):
 - `rule:es-zco` (class): c → zc before a or o (conozco, agradezca).
 - `rule:es-plural` (cells with Number=Plur): `|same` (an unstressed last syllable in s or x: los jueves),
   `|es` (after d l j n r s x y z ch: ciudades, reyes; another consonant takes -s: shoppings), `|ies` (after a
-  stressed í or ú: ajíes), `|accent-gain` (jóvenes, exámenes), `|accent-loss` (canciones, ingleses; países keeps it).
+  stressed í or ú: ajíes), `|accent-gain` (jóvenes, exámenes), `|accent-loss` (canciones, ingleses; países keeps it, and
+  so does quiénes: class `diacritic`, an accent that says the word asks, not where its stress is. REVIEW).
 - `rule:es-final-vowel` (cells with a gender): a word's last vowel gives way to its ending (buena, esta, la).
 - `rule:es-spelling`: `|c-qu` (-car: busqué), `|g-gu` (-gar: llegué, juegue), `|g-j` (-ger, -gir: cojo),
   `|gu-g` (-guir: consigo), `|z-c` (hice, felices, realicé).

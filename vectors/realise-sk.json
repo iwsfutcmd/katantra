@@ -20962,6 +20962,56 @@
      }
     }
    }
+  },
+  {
+   "id": "realise/sk/reflexive/sa-dat",
+   "op": "realise-token",
+   "args": {
+    "lang": "sk",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:sa",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:dat"
+     }
+    ]
+   },
+   "expected": {
+    "ok": false,
+    "error": {
+     "kind": "form",
+     "lexeme": "lexeme:dat"
+    }
+   },
+   "note": "The reflexive's short dative is si, a lexeme of its own (Mistrík 1988, p. 56): sa has none."
+  },
+  {
+   "id": "realise/sk/reflexive/si-acc",
+   "op": "realise-token",
+   "args": {
+    "lang": "sk",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:si.refl",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:acc"
+     }
+    ]
+   },
+   "expected": {
+    "ok": false,
+    "error": {
+     "kind": "form",
+     "lexeme": "lexeme:acc"
+    }
+   },
+   "note": "The reflexive's short accusative is sa (Mistrík 1988, p. 56): si has none."
   }
  ]
 }
