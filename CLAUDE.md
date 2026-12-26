@@ -10,7 +10,7 @@ Grammars as data, one engine, and built files that other projects copy in. READM
   ADR 0195). A change of behaviour is checked by the vectors here, then by Nabu's own tests, in the pull request there that names
   the commit.
 - **What is said of a language is written here**: all of `languages/`, `schemes/`, `keyboards/`, `characters/`, `numbers/`, `words/`, `vectors/`
-  and their schemas. Nabu edits them in place, in its submodule. A project that holds a copy edits that and brings the edits back
+  and their schemas. Nabu, number-compare, glossword and transliterasi-jawa edit them in place, in their submodules. A project that holds a copy edits that and brings the edits back
   (`vendor.py save --to` this checkout; then `npm test`, push, `vendor.py update --from` it there).
 - `languages/<lang>/notes/rules.md` says how its rules were settled; read it before changing them, and add what a change settles.
   They were written while Nabu's courses were: "the course" is Nabu's, "ADR 0158" is in Nabu's docs/adr/, "the owner" is ours.

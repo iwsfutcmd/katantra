@@ -1,0 +1,2 @@
+# The same bytes on every system: some files are checked by checksum, and Windows would change their line ends.
+* -text

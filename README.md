@@ -61,8 +61,11 @@ model from reference grammars, and REVIEW in the data marks what waits for a dec
 
 The engine and everything said of a language are written here. A project takes them in one of two ways:
 
-- **As a Git submodule**, for one that also edits them, as [Nabu](https://github.com/iwsfutcmd/nabu) does: the sources as they are, at a
-  commit it names. `import … from "katantra"` finds the TypeScript engine by `package.json`'s `exports`; nothing needs installing.
+- **As a Git submodule**, for one that also edits them, as [Nabu](https://github.com/iwsfutcmd/nabu),
+  [number-compare](https://github.com/iwsfutcmd/number-compare), [glossword](https://github.com/iwsfutcmd/glossword) and
+  [transliterasi-jawa](https://github.com/iwsfutcmd/transliterasi-jawa) do: the sources as they are, at a commit it names.
+  `import … from "katantra"` finds the TypeScript engine by `package.json`'s `exports`; the data is read as files. Nothing needs
+  installing.
 - **As a copy** of the parts it uses, with `vendor.py`, which needs nothing of whoever clones the project. A copy may be edited
   too, and its edits brought back, merged with what has changed here since:
 
