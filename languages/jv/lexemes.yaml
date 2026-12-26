@@ -6,7 +6,7 @@
 # its feature Polite (Infm ngoko, Form krama, Elev krama inggil, Humb krama andhap); a concept links the words
 # that differ only in level (ADR 0175).
 language: jv
-license: CC0-1.0
+license: CC-BY-4.0
 provenance: {author: 'llm:claude@jv-draft-v1', status: draft}
 lexemes:
 - id: lexeme:adhem

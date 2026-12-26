@@ -1,6 +1,6 @@
 # apc-Arab/standard's words with their vowel marks (schemas/vocalization.schema.json). Drafted by an LLM: every entry awaits a native reviewer; check `uncertain` first.
 orthography: apc-Arab/standard
-license: CC0-1.0
+license: CC-BY-4.0
 provenance:
   author: llm:claude@vocalization-v1
   status: draft

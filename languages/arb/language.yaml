@@ -1,7 +1,7 @@
 # Modern Standard Arabic (arb), as rules in a lexicon in the merge model (ADR 0158): stems by Form, root
 # class and the word's values; sound rules where lexemes meet. Every rule and template is REVIEW.
 id: arb
-license: CC0-1.0
+license: CC-BY-4.0
 provenance:
   author: llm:claude@arb-rules
   status: draft

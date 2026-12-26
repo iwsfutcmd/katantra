@@ -5,7 +5,7 @@
 # (language.yaml `notation`): _ joins a conjunct, ṁ is the anusvara; a verb's form is its stem (बोल bol), its
 # spelling the infinitive (बोलणे).
 language: mr
-license: CC0-1.0
+license: CC-BY-4.0
 provenance: {author: 'llm:claude@mr-draft-v1', status: draft}
 lexemes:
 - id: lexeme:1pl

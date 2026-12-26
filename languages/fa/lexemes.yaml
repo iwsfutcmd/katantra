@@ -1,6 +1,6 @@
 # The lexicon of fa (../../schemas/lexicon.schema.json): every lexeme, sorted by id.
 language: fa
-license: CC0-1.0
+license: CC-BY-4.0
 provenance: {author: 'llm:claude@83a16c835c32', status: draft}
 lexemes:
 - id: lexeme:1pl

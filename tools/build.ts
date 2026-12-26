@@ -55,7 +55,7 @@ for (const d of ["languages", "schemes", "keyboards", "characters", "numbers", "
 cpSync(join(ROOT, "engine/src"), join(DIST, "engine/src"), { recursive: true });
 cpSync(join(ROOT, "tools/vendor.py"), join(DIST, "vendor.py"));
 cpSync(join(ROOT, "python/katantra.py"), join(DIST, "python/katantra.py"));
-for (const f of ["LICENSE-MIT", "LICENSE-APACHE", "LICENSE-DATA", "LICENSE-CC-BY-SA", "LICENSE-CC-BY", "LICENSE-UNICODE"]) cpSync(join(ROOT, f), join(DIST, f));
+for (const f of ["LICENSE-MIT", "LICENSE-APACHE", "LICENSE-CC-BY-SA", "LICENSE-CC-BY", "LICENSE-UNICODE"]) cpSync(join(ROOT, f), join(DIST, f));
 
 const walk = (dir: string): readonly string[] =>
   readdirSync(join(DIST, dir)).sort().flatMap((f) => {

@@ -1,7 +1,7 @@
 # What uz declares beside its lexicon (../../schemas/language.schema.json): its dimensions, features,
 # defaults, labels and named rules.
 id: uz
-license: CC0-1.0
+license: CC-BY-4.0
 provenance: {author: 'llm:claude@c6cfd8081cf7', status: draft}
 varieties: [uz-UZ]
 registers: [formal, neutral, colloquial]

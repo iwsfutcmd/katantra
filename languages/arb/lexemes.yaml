@@ -2,7 +2,7 @@
 # (ADR 0158): each brings its values (`realises`), says what it merges onto (`on`) and what the word then
 # requires (`requires`).
 language: arb
-license: CC0-1.0
+license: CC-BY-4.0
 provenance: &id001
   author: llm:claude@arb-rules
   status: draft

@@ -6,7 +6,7 @@
 # Three cases: the dialect has no genitive (Weiß 46: none anywhere in Bavarian but one village). No defaults: a
 # noun's gender is stored on every noun, since the dialect drops the endings that tell it in German (Kuchl, Schual).
 id: bar
-license: CC0-1.0
+license: CC-BY-4.0
 provenance: {author: 'llm:claude@bar-course-v1', status: draft}
 varieties: [bar-IT]
 registers: [formal, neutral]

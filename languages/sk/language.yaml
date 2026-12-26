@@ -7,7 +7,7 @@
 # A masculine noun stores its animacy: no ending gives it (a person or an animal is animate), and a
 # default that gave it would reach the feminine nouns that end in a consonant too (noc, jar, tvár).
 id: sk
-license: CC0-1.0
+license: CC-BY-4.0
 provenance: {author: 'llm:claude@sk-course-v1', status: draft}
 varieties: [sk-SK]
 registers: [formal, neutral, colloquial]

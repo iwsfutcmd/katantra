@@ -1,7 +1,7 @@
 # What yue declares beside its lexicon (../../schemas/language.schema.json): its dimensions, features,
 # defaults, labels and named rules.
 id: yue
-license: CC0-1.0
+license: CC-BY-4.0
 provenance: {author: 'llm:claude@25f7b45586f0', status: draft}
 varieties: [yue-HK]
 registers: [formal, neutral, colloquial]

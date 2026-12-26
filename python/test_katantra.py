@@ -57,7 +57,7 @@ class VendorTest(unittest.TestCase):
             vendor.main(["add", "--from", str(DIST), "--to", str(to), "--languages", "jv", "--parts", "tables", "python"])
             self.assertEqual(vendor.main(["check", str(to)]), 0)
             self.assertFalse((to / "tables/uz").exists())
-            self.assertTrue((to / "LICENSE-DATA").is_file())
+            self.assertTrue((to / "LICENSE-CC-BY").is_file())
             self.assertEqual(subprocess.run([sys.executable, to / "vendor.py", "check"], check=False).returncode, 0)
             edited = to / "tables/jv/forms.tsv"
             edited.write_text("mine", encoding="utf-8")

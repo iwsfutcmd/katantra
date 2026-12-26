@@ -1,6 +1,6 @@
 # The lexicon of yue (../../schemas/lexicon.schema.json): every lexeme, sorted by id.
 language: yue
-license: CC0-1.0
+license: CC-BY-4.0
 provenance: {author: 'llm:claude@4c3f4acef278', status: draft}
 lexemes:
 - id: lexeme:pl

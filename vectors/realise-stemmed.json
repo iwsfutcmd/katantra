@@ -7,7 +7,7 @@
    "args": {
     "language": {
      "id": "zz",
-     "license": "CC0-1.0",
+     "license": "CC-BY-4.0",
      "provenance": {
       "author": "llm:claude@rules-bar-fixture",
       "status": "draft"
@@ -110,7 +110,7 @@
     },
     "lexicon": {
      "language": "zz",
-     "license": "CC0-1.0",
+     "license": "CC-BY-4.0",
      "provenance": {
       "author": "llm:claude@rules-bar-fixture",
       "status": "draft"
@@ -177,7 +177,7 @@
    "args": {
     "language": {
      "id": "zz",
-     "license": "CC0-1.0",
+     "license": "CC-BY-4.0",
      "provenance": {
       "author": "llm:claude@rules-bar-fixture",
       "status": "draft"
@@ -280,7 +280,7 @@
     },
     "lexicon": {
      "language": "zz",
-     "license": "CC0-1.0",
+     "license": "CC-BY-4.0",
      "provenance": {
       "author": "llm:claude@rules-bar-fixture",
       "status": "draft"
@@ -349,7 +349,7 @@
    "args": {
     "language": {
      "id": "zz",
-     "license": "CC0-1.0",
+     "license": "CC-BY-4.0",
      "provenance": {
       "author": "llm:claude@rules-bar-fixture",
       "status": "draft"
@@ -452,7 +452,7 @@
     },
     "lexicon": {
      "language": "zz",
-     "license": "CC0-1.0",
+     "license": "CC-BY-4.0",
      "provenance": {
       "author": "llm:claude@rules-bar-fixture",
       "status": "draft"
@@ -520,7 +520,7 @@
    "args": {
     "language": {
      "id": "zz",
-     "license": "CC0-1.0",
+     "license": "CC-BY-4.0",
      "provenance": {
       "author": "llm:claude@rules-bar-fixture",
       "status": "draft"
@@ -623,7 +623,7 @@
     },
     "lexicon": {
      "language": "zz",
-     "license": "CC0-1.0",
+     "license": "CC-BY-4.0",
      "provenance": {
       "author": "llm:claude@rules-bar-fixture",
       "status": "draft"
@@ -685,7 +685,7 @@
    "args": {
     "language": {
      "id": "zz",
-     "license": "CC0-1.0",
+     "license": "CC-BY-4.0",
      "provenance": {
       "author": "llm:claude@rules-bar-fixture",
       "status": "draft"
@@ -788,7 +788,7 @@
     },
     "lexicon": {
      "language": "zz",
-     "license": "CC0-1.0",
+     "license": "CC-BY-4.0",
      "provenance": {
       "author": "llm:claude@rules-bar-fixture",
       "status": "draft"
@@ -850,7 +850,7 @@
    "args": {
     "language": {
      "id": "zz",
-     "license": "CC0-1.0",
+     "license": "CC-BY-4.0",
      "provenance": {
       "author": "llm:claude@rules-bar-fixture",
       "status": "draft"
@@ -950,7 +950,7 @@
     },
     "lexicon": {
      "language": "zz",
-     "license": "CC0-1.0",
+     "license": "CC-BY-4.0",
      "provenance": {
       "author": "llm:claude@rules-bar-fixture",
       "status": "draft"

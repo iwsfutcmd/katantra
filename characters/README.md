@@ -1,7 +1,7 @@
 # Tables of Chinese characters
 
 Generated from published data by `npm run characters` (`tools/characters.ts`); each file names its source and
-licence. **These are not CC0**: whoever ships one ships its notice.
+licence. **These are not CC BY** as the grammars are: whoever ships one ships its notice.
 
 | File | What it says | From | Licence |
 | --- | --- | --- | --- |

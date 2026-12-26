@@ -3,8 +3,14 @@
   "version": "0.2.0",
   "private": true,
   "description": "Grammars as data: phonology, morphology, syntax and spelling, and one small engine that runs them.",
-  "license": "(MIT OR Apache-2.0) AND CC0-1.0",
+  "repository": "github:iwsfutcmd/katantra",
+  "license": "(MIT OR Apache-2.0) AND CC-BY-4.0",
   "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": "./engine/src/index.ts",
+    "./*": "./engine/src/*.ts"
+  },
   "engines": { "node": ">=22.18" },
   "scripts": {
     "codegen": "node tools/codegen.ts",

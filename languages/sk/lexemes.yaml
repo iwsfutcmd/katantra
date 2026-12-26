@@ -1,7 +1,7 @@
 # The lexicon of sk (../../schemas/lexicon.schema.json): every lexeme, sorted by id.
 # Written by the course's generator (library: nabu/notes/sk/generator) from its compact source; edit here now.
 language: sk
-license: CC0-1.0
+license: CC-BY-4.0
 provenance: {author: 'llm:claude@sk-course-v1', status: draft}
 lexemes:
 - id: lexeme:1pl

@@ -9,7 +9,7 @@
 # prefix (mangan), which merges onto it as the lexeme `av`. Profiles' `spell` write a form in aksara (jv-Java,
 # Simplified) and in Latin (jv-Latn, PUJL).
 id: jv
-license: CC0-1.0
+license: CC-BY-4.0
 provenance: {author: 'llm:claude@jv-draft-v1', status: draft}
 varieties: [jv-ID]
 # The four speech levels (ADR 0175): ngoko lugu (plain), ngoko alus (plain, honouring the one spoken to), krama lugu

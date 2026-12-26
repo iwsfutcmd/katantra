@@ -18,7 +18,7 @@
 # ending follows the tense and the gender zero beside it (बोलतो, बोलते; बोललो, बोलले). Pronouns and demonstratives
 # choose their case (and a demonstrative its gender and number) on their tokens, each form listed.
 id: mr
-license: CC0-1.0
+license: CC-BY-4.0
 provenance: {author: 'llm:claude@mr-draft-v1', status: draft}
 varieties: [mr-IN]
 registers: [formal, neutral, colloquial]

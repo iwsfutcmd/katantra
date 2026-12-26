@@ -24,8 +24,8 @@ Grammars as data, one engine, and built files that other projects copy in. READM
 - The vectors are the contract. New behaviour gets a vector; never change one to make an engine pass.
 - A change old engines would misread raises `FORMAT` (engine/src/grammar.ts) and `spec/README.md` says how.
 - A word the tables should not have: mend the grammar. Only where that must wait, name it in `tables.yaml` with why.
-- Third-party data under a licence that asks anything (CC BY, CC BY-SA) stays out of the grammars, which are CC0. It goes in
-  files of its own that name its licence (`characters/`, `numbers/`, `words/`). Never text from a
+- The grammars are CC BY 4.0, the owner's own. Data by others stays out of them, whatever its licence. It goes in
+  files of its own that name it (`characters/`, `numbers/`, `words/`). Never text from a
   copyrighted book; facts cited by author, year and page are fine.
 - NFC; invisible characters as `\u` escapes; BCP 47 tags with the script. Never cut or count text by code point.
 

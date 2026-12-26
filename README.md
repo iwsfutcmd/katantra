@@ -71,8 +71,18 @@ After a change to a language's rules, `npm run notes <lang>` writes its tables a
 
 ## Licences
 
-Code is MIT or Apache-2.0, as you choose. Grammars, tables, schemas and vectors are CC0: take a table and ship it, with
-no notice to carry. The tables in `characters/` are not: they are made from Unihan (Unicode-3.0) and OpenCC (Apache-2.0),
-and no grammar needs them. The number words in `numbers/` are CC BY-SA 4.0, since
-many come from Wiktionary, and some from CLDR (Unicode-3.0): `numbers/README.md`. Each list in `words/` names its own
-licence, and `transforms/` are Unicode-3.0. The engine holds `unicode-segmenter` (MIT) and says so where it does.
+Code is MIT or Apache-2.0, as you choose. What is said of the languages (grammars, tables, orthographies, schemas, vectors, notes)
+is **CC BY 4.0**: use it for anything, and say where it is from. A line like this, wherever you give your credits, is enough:
+
+> Language data from [Katantra](https://github.com/iwsfutcmd/katantra), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+Say too if you changed it. Data made by others keeps its own licence, in folders of its own that no grammar needs:
+
+| | Licence |
+| --- | --- |
+| `characters/` | Unicode-3.0 (from Unihan), Apache-2.0 (from OpenCC) |
+| `numbers/` | CC BY-SA 4.0, much of it from Wiktionary; some from CLDR (Unicode-3.0) |
+| `words/` | as each list says: CC BY-SA 4.0, CC BY 4.0 |
+| `transforms/` | Unicode-3.0 |
+
+The engine holds `unicode-segmenter` (MIT) and says so where it does.

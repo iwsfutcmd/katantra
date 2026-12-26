@@ -1,6 +1,6 @@
 # The lexicon of es (../../schemas/lexicon.schema.json): every lexeme, sorted by id.
 language: es
-license: CC0-1.0
+license: CC-BY-4.0
 provenance: {author: 'llm:claude@1ebc6e7db77a', status: draft}
 lexemes:
 - id: lexeme:1pl

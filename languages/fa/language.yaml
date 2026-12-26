@@ -1,7 +1,7 @@
 # What fa declares beside its lexicon (../../schemas/language.schema.json): its dimensions, features,
 # defaults, labels and named rules.
 id: fa
-license: CC0-1.0
+license: CC-BY-4.0
 provenance: {author: 'llm:claude@136c8bd66194', status: draft}
 varieties: [fa-IR]
 registers: [formal, neutral, colloquial]

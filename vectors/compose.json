@@ -7,7 +7,7 @@
    "args": {
     "language": {
      "id": "zz",
-     "license": "CC0-1.0",
+     "license": "CC-BY-4.0",
      "provenance": {
       "author": "llm:claude@adr-0170",
       "status": "draft"
@@ -31,7 +31,7 @@
     },
     "lexicon": {
      "language": "zz",
-     "license": "CC0-1.0",
+     "license": "CC-BY-4.0",
      "provenance": {
       "author": "llm:claude@adr-0170",
       "status": "draft"
@@ -145,7 +145,7 @@
    "args": {
     "language": {
      "id": "zz",
-     "license": "CC0-1.0",
+     "license": "CC-BY-4.0",
      "provenance": {
       "author": "llm:claude@adr-0170",
       "status": "draft"
@@ -169,7 +169,7 @@
     },
     "lexicon": {
      "language": "zz",
-     "license": "CC0-1.0",
+     "license": "CC-BY-4.0",
      "provenance": {
       "author": "llm:claude@adr-0170",
       "status": "draft"
@@ -288,7 +288,7 @@
    "args": {
     "language": {
      "id": "zz",
-     "license": "CC0-1.0",
+     "license": "CC-BY-4.0",
      "provenance": {
       "author": "llm:claude@adr-0170",
       "status": "draft"
@@ -312,7 +312,7 @@
     },
     "lexicon": {
      "language": "zz",
-     "license": "CC0-1.0",
+     "license": "CC-BY-4.0",
      "provenance": {
       "author": "llm:claude@adr-0170",
       "status": "draft"
@@ -390,7 +390,7 @@
    "args": {
     "language": {
      "id": "zz",
-     "license": "CC0-1.0",
+     "license": "CC-BY-4.0",
      "provenance": {
       "author": "llm:claude@adr-0170",
       "status": "draft"
@@ -414,7 +414,7 @@
     },
     "lexicon": {
      "language": "zz",
-     "license": "CC0-1.0",
+     "license": "CC-BY-4.0",
      "provenance": {
       "author": "llm:claude@adr-0170",
       "status": "draft"
@@ -493,7 +493,7 @@
    "args": {
     "language": {
      "id": "zz",
-     "license": "CC0-1.0",
+     "license": "CC-BY-4.0",
      "provenance": {
       "author": "llm:claude@adr-0170",
       "status": "draft"
@@ -517,7 +517,7 @@
     },
     "lexicon": {
      "language": "zz",
-     "license": "CC0-1.0",
+     "license": "CC-BY-4.0",
      "provenance": {
       "author": "llm:claude@adr-0170",
       "status": "draft"
@@ -604,7 +604,7 @@
    "args": {
     "language": {
      "id": "zz",
-     "license": "CC0-1.0",
+     "license": "CC-BY-4.0",
      "provenance": {
       "author": "llm:claude@adr-0170",
       "status": "draft"
@@ -628,7 +628,7 @@
     },
     "lexicon": {
      "language": "zz",
-     "license": "CC0-1.0",
+     "license": "CC-BY-4.0",
      "provenance": {
       "author": "llm:claude@adr-0170",
       "status": "draft"
@@ -717,7 +717,7 @@
    "args": {
     "language": {
      "id": "zz",
-     "license": "CC0-1.0",
+     "license": "CC-BY-4.0",
      "provenance": {
       "author": "llm:claude@adr-0170",
       "status": "draft"
@@ -741,7 +741,7 @@
     },
     "lexicon": {
      "language": "zz",
-     "license": "CC0-1.0",
+     "license": "CC-BY-4.0",
      "provenance": {
       "author": "llm:claude@adr-0170",
       "status": "draft"
@@ -834,7 +834,7 @@
    "args": {
     "language": {
      "id": "zz",
-     "license": "CC0-1.0",
+     "license": "CC-BY-4.0",
      "provenance": {
       "author": "llm:claude@adr-0170",
       "status": "draft"
@@ -858,7 +858,7 @@
     },
     "lexicon": {
      "language": "zz",
-     "license": "CC0-1.0",
+     "license": "CC-BY-4.0",
      "provenance": {
       "author": "llm:claude@adr-0170",
       "status": "draft"
@@ -956,7 +956,7 @@
    "args": {
     "language": {
      "id": "zz",
-     "license": "CC0-1.0",
+     "license": "CC-BY-4.0",
      "provenance": {
       "author": "llm:claude@adr-0170",
       "status": "draft"
@@ -980,7 +980,7 @@
     },
     "lexicon": {
      "language": "zz",
-     "license": "CC0-1.0",
+     "license": "CC-BY-4.0",
      "provenance": {
       "author": "llm:claude@adr-0170",
       "status": "draft"
@@ -1071,7 +1071,7 @@
    "args": {
     "language": {
      "id": "zz",
-     "license": "CC0-1.0",
+     "license": "CC-BY-4.0",
      "provenance": {
       "author": "llm:claude@adr-0170",
       "status": "draft"
@@ -1095,7 +1095,7 @@
     },
     "lexicon": {
      "language": "zz",
-     "license": "CC0-1.0",
+     "license": "CC-BY-4.0",
      "provenance": {
       "author": "llm:claude@adr-0170",
       "status": "draft"
@@ -1176,7 +1176,7 @@
    "args": {
     "language": {
      "id": "zz",
-     "license": "CC0-1.0",
+     "license": "CC-BY-4.0",
      "provenance": {
       "author": "llm:claude@adr-0170",
       "status": "draft"
@@ -1200,7 +1200,7 @@
     },
     "lexicon": {
      "language": "zz",
-     "license": "CC0-1.0",
+     "license": "CC-BY-4.0",
      "provenance": {
       "author": "llm:claude@adr-0170",
       "status": "draft"
@@ -1269,7 +1269,7 @@
    "args": {
     "language": {
      "id": "zz",
-     "license": "CC0-1.0",
+     "license": "CC-BY-4.0",
      "provenance": {
       "author": "llm:claude@adr-0170",
       "status": "draft"
@@ -1293,7 +1293,7 @@
     },
     "lexicon": {
      "language": "zz",
-     "license": "CC0-1.0",
+     "license": "CC-BY-4.0",
      "provenance": {
       "author": "llm:claude@adr-0170",
       "status": "draft"
@@ -1431,7 +1431,7 @@
    "args": {
     "language": {
      "id": "zz",
-     "license": "CC0-1.0",
+     "license": "CC-BY-4.0",
      "provenance": {
       "author": "llm:claude@adr-0170",
       "status": "draft"
@@ -1455,7 +1455,7 @@
     },
     "lexicon": {
      "language": "zz",
-     "license": "CC0-1.0",
+     "license": "CC-BY-4.0",
      "provenance": {
       "author": "llm:claude@adr-0170",
       "status": "draft"
@@ -1562,7 +1562,7 @@
    "args": {
     "language": {
      "id": "zz",
-     "license": "CC0-1.0",
+     "license": "CC-BY-4.0",
      "provenance": {
       "author": "llm:claude@issue-120",
       "status": "draft"
@@ -1603,7 +1603,7 @@
     },
     "lexicon": {
      "language": "zz",
-     "license": "CC0-1.0",
+     "license": "CC-BY-4.0",
      "provenance": {
       "author": "llm:claude@issue-120",
       "status": "draft"
@@ -1804,7 +1804,7 @@
    "args": {
     "language": {
      "id": "zz",
-     "license": "CC0-1.0",
+     "license": "CC-BY-4.0",
      "provenance": {
       "author": "llm:claude@apc-teens",
       "status": "draft"
@@ -1828,7 +1828,7 @@
     },
     "lexicon": {
      "language": "zz",
-     "license": "CC0-1.0",
+     "license": "CC-BY-4.0",
      "provenance": {
       "author": "llm:claude@apc-teens",
       "status": "draft"

@@ -54,7 +54,7 @@ PARTS = {
 #: The parts whose files are Katantra's sources, unchanged.
 SOURCES = ("languages/", "schemes/", "keyboards/", "characters/", "numbers/", "words/", "vectors/")
 #: The licences that go with each part.
-LICENCES = {"tables": ["LICENSE-DATA"], "grammar": ["LICENSE-DATA"], "lexicons": ["LICENSE-DATA"], "orthographies": ["LICENSE-DATA"], "schemes": ["LICENSE-DATA"], "keyboards": ["LICENSE-DATA"], "characters": ["LICENSE-APACHE"], "numbers": ["LICENSE-CC-BY-SA", "LICENSE-UNICODE"], "transforms": ["LICENSE-UNICODE"], "words": ["LICENSE-DATA", "LICENSE-CC-BY-SA", "LICENSE-CC-BY"], "notes": ["LICENSE-DATA"], "vectors": ["LICENSE-DATA"]}
+LICENCES = {"tables": ["LICENSE-CC-BY"], "grammar": ["LICENSE-CC-BY"], "lexicons": ["LICENSE-CC-BY"], "orthographies": ["LICENSE-CC-BY"], "schemes": ["LICENSE-CC-BY"], "keyboards": ["LICENSE-CC-BY"], "characters": ["LICENSE-APACHE"], "numbers": ["LICENSE-CC-BY-SA", "LICENSE-UNICODE"], "transforms": ["LICENSE-UNICODE"], "words": ["LICENSE-CC-BY", "LICENSE-CC-BY-SA"], "notes": ["LICENSE-CC-BY"], "vectors": ["LICENSE-CC-BY"]}
 CODE = ["LICENSE-MIT", "LICENSE-APACHE"]
 #: This script, which goes with every copy: a project checks and updates itself with it.
 SELF = "vendor.py"
@@ -152,6 +152,7 @@ def copy(source: Path, root: Path, languages: list[str], parts: list[str], *, ov
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_bytes(data)
     lock = {
+        "source": "Katantra, https://github.com/iwsfutcmd/katantra",
         "version": manifest["version"],
         "commit": manifest["commit"],
         "languages": sorted(languages),

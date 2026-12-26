@@ -14,7 +14,7 @@
 # -re; o alone: -ho, -ro); a stem with only i and u is lexical (bi-he, ji-he, but aci-ha), and a stem ending in i or u
 # takes -re (taci-ha but taci-re). The classes say what the stem's letters cannot.
 id: mnc
-license: CC0-1.0
+license: CC-BY-4.0
 provenance: {author: 'llm:claude@mnc-draft-v1', status: draft}
 varieties: [mnc]
 registers: [formal, neutral]

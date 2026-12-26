@@ -4,7 +4,7 @@
 # is its Möllendorff transcription (language.yaml `notation`); i̱ (i, U+0331) is the genitive's i, written
 # apart from its noun in the shape it has inside a word.
 language: mnc
-license: CC0-1.0
+license: CC-BY-4.0
 provenance: {author: 'llm:claude@mnc-draft-v1', status: draft}
 lexemes:
 - id: lexeme:abalambi
