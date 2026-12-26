@@ -1,0 +1,21 @@
+{
+ "id": "jv",
+ "lists": [
+  {
+   "file": "aksara.tsv",
+   "about": "How the aksara of Javanese Wikisource and Wikipedia spell a word, and how often.",
+   "columns": {
+    "word": "In Latin (PUJL), lower case",
+    "jgst": "The spelling, letter for letter (JGST)",
+    "count": "Times seen"
+   },
+   "sources": [
+    {
+     "cite": "Javanese Wikisource and Wikipedia, by their contributors: dumps of December 2026, the pages not held out",
+     "url": "https://jv.wikisource.org/"
+    }
+   ],
+   "made": "transliterasi-jawa, tools/aksara_spellings.py"
+  }
+ ]
+}

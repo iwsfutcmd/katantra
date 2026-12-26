@@ -47,12 +47,14 @@ PARTS = {
     "keyboards": ["keyboards/"],
     "characters": ["characters/"],
     "numbers": ["numbers/"],
+    "transforms": ["transforms/"],
+    "words": ["words/{}/", "words/README.md"],
     "vectors": ["vectors/"],
 }
 #: The parts whose files are Katantra's sources, unchanged.
-SOURCES = ("languages/", "schemes/", "keyboards/", "characters/", "numbers/", "vectors/")
+SOURCES = ("languages/", "schemes/", "keyboards/", "characters/", "numbers/", "words/", "vectors/")
 #: The licences that go with each part.
-LICENCES = {"tables": ["LICENSE-DATA"], "grammar": ["LICENSE-DATA"], "lexicons": ["LICENSE-DATA"], "orthographies": ["LICENSE-DATA"], "schemes": ["LICENSE-DATA"], "keyboards": ["LICENSE-DATA"], "characters": ["LICENSE-APACHE"], "numbers": ["LICENSE-CC-BY-SA", "LICENSE-UNICODE"], "notes": ["LICENSE-DATA"], "vectors": ["LICENSE-DATA"]}
+LICENCES = {"tables": ["LICENSE-DATA"], "grammar": ["LICENSE-DATA"], "lexicons": ["LICENSE-DATA"], "orthographies": ["LICENSE-DATA"], "schemes": ["LICENSE-DATA"], "keyboards": ["LICENSE-DATA"], "characters": ["LICENSE-APACHE"], "numbers": ["LICENSE-CC-BY-SA", "LICENSE-UNICODE"], "transforms": ["LICENSE-UNICODE"], "words": ["LICENSE-DATA", "LICENSE-CC-BY-SA", "LICENSE-CC-BY"], "notes": ["LICENSE-DATA"], "vectors": ["LICENSE-DATA"]}
 CODE = ["LICENSE-MIT", "LICENSE-APACHE"]
 #: This script, which goes with every copy: a project checks and updates itself with it.
 SELF = "vendor.py"
@@ -90,7 +92,7 @@ def changed(root: Path, lock: dict[str, Any]) -> list[tuple[str, str]]:
     for folder in SOURCES if lock["files"] else ():
         for path in sorted((root / folder).rglob("*")):
             name = path.relative_to(root).as_posix()
-            if (path.suffix in (".yaml", ".json") or path.parent.name == "notes") and path.is_file() and name not in lock["files"]:
+            if (path.suffix in (".yaml", ".json", ".tsv", ".txt") or path.parent.name == "notes") and path.is_file() and name not in lock["files"]:
                 out.append((name, "new"))
     return out
 

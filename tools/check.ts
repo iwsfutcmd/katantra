@@ -1,8 +1,9 @@
 /** Checks the sources: each document against its schema, ids and file names, NFC, no literal invisible characters, and that each grammar opens. */
 import { readdirSync, readFileSync, statSync } from "node:fs";
-import { basename, join } from "node:path";
+import { basename, dirname, join } from "node:path";
 import { Ajv2020 } from "ajv/dist/2020.js";
 import { parse } from "yaml";
+import type { WordLists } from "../engine/src/generated/schema.ts";
 import { createHost } from "../engine/src/host.ts";
 import { documents, grammarOf, languages, readSchema, ROOT, SCHEMAS } from "./sources.ts";
 
@@ -40,6 +41,35 @@ for (const { path, schema, data } of docs) {
   if (whole !== whole.normalize("NFC")) problems.push(`${path}: not in NFC`);
 }
 
+const walk = (dir: string): readonly string[] => readdirSync(join(ROOT, dir)).filter((f) => f !== "__pycache__").flatMap((f) => (statSync(join(ROOT, dir, f)).isDirectory() ? walk(`${dir}/${f}`) : [`${dir}/${f}`]));
+
+// Word lists: each file described, and as it is described: NFC, a word a line, its columns.
+const present = new Set(docs.filter((d) => d.schema === "word-lists").flatMap(({ path }) => walk(dirname(path)).filter((f) => !f.endsWith("/lists.json"))));
+for (const { path, schema, data } of docs) {
+  if (schema !== "word-lists") continue;
+  const { id, lists } = data as unknown as WordLists;
+  if (dirname(path) !== `words/${id}`) problems.push(`${path}: its id is ${id}`);
+  for (const l of lists) {
+    const file = `${dirname(path)}/${l.file}`;
+    if (!present.delete(file)) {
+      problems.push(`${path}: there is no ${l.file}`);
+      continue;
+    }
+    const whole = readFileSync(join(ROOT, file), "utf8");
+    if (whole !== whole.normalize("NFC")) problems.push(`${file}: not in NFC`);
+    if (!whole.endsWith("\n")) problems.push(`${file}: its last line is not ended`);
+    const lines = whole.split("\n").slice(0, -1);
+    const columns = l.header === true ? (lines[0] ?? "").split("\t").length : Object.keys(l.columns).length;
+    lines.forEach((line, i) => {
+      if (l.comments !== undefined && line.startsWith(l.comments)) return;
+      const cells = line.split("\t");
+      if (l.comments !== undefined && cells.at(-1)?.startsWith(l.comments) === true) cells.pop();
+      if (cells.length !== columns || cells[0] === "") problems.push(`${file}:${i + 1}: ${cells.length} columns, not ${columns}`);
+    });
+  }
+}
+problems.push(...[...present].map((f) => `${f}: not in its lists.json`));
+
 // tests/schemas/<schema>/{valid,invalid}/*.yaml: what each schema must take and must refuse.
 let examples = 0;
 for (const schema of readdirSync(join(ROOT, "tests/schemas"))) {
@@ -55,8 +85,7 @@ for (const schema of readdirSync(join(ROOT, "tests/schemas"))) {
 }
 
 const INVISIBLE = /[\u0000-\u0008\u000B-\u001F\u007F-\u009F\u00AD\u061C\u180E\u200B-\u200F\u202A-\u202E\u2060-\u2064\u2066-\u2069\uFEFF]/u;
-const walk = (dir: string): readonly string[] => readdirSync(join(ROOT, dir)).filter((f) => f !== "__pycache__").flatMap((f) => (statSync(join(ROOT, dir, f)).isDirectory() ? walk(`${dir}/${f}`) : [`${dir}/${f}`]));
-for (const path of ["languages", "schemes", "keyboards", "characters", "numbers", "schemas", "vectors", "spec", "engine/src", "tools"].flatMap(walk)) {
+for (const path of ["languages", "schemes", "keyboards", "characters", "numbers", "words", "schemas", "vectors", "spec", "engine/src", "tools"].flatMap(walk)) {
   readFileSync(join(ROOT, path), "utf8").split("\n").forEach((line, i) => {
     // Joiners inside a word of running prose (a Persian example in a comment or a note) are its spelling, not data.
     const prose = /^\s*(?:- )?notes?:/u.test(line) ? 0 : line.lastIndexOf("# ");

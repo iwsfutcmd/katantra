@@ -1,0 +1,219 @@
+# jv-Java-t-jv-latn: Latin Javanese → aksara Jawa
+# Orthography: Tata Tulis Aksara Jawa, Simplified (Kongres Aksara Jawa I, 2021); "p. n" is its printed page.
+# Groups citing sections (II.B, IV …) are from the Pedoman Penulisan Aksara Jawa (1996), where KAJ agrees.
+# Pasangan and the closing sandhangan wignyan, layar, cecak (I.A, II.B)
+gajah	ꦒꦗꦃ
+bolah	ꦧꦺꦴꦭꦃ
+cahya	ꦕꦃꦪ
+wahyu	ꦮꦃꦪꦸ
+mayar	ꦩꦪꦂ
+kursi	ꦏꦸꦂꦱꦶ
+pawarta	ꦥꦮꦂꦠ
+bawang	ꦧꦮꦁ
+ringkes	ꦫꦶꦁꦏꦼꦱ꧀
+pinggir	ꦥꦶꦁꦒꦶꦂ
+aben ajeng	ꦲꦧꦼꦤ꧀ꦲꦗꦼꦁ
+arek-arek	ꦲꦉꦏ꧀ꦲꦉꦏ꧀
+samak buku	ꦱꦩꦏ꧀ꦧꦸꦏꦸ
+massa	ꦩꦱ꧀ꦱ
+banyu	ꦧꦚꦸ
+urip	ꦲꦸꦫꦶꦥ꧀
+prahara	ꦥꦿꦲꦫ
+kanca	ꦏꦤ꧀ꦕ
+nyuwun	ꦚꦸꦮꦸꦤ꧀
+omah	ꦲꦺꦴꦩꦃ
+éling	ꦲꦺꦭꦶꦁ
+ngisi	ꦔꦶꦱꦶ
+# Pepet, pa cerek and nga lelet (II.A.2); after a dead consonant, pasangan pa cerek, and for le pasangan la with pepet in a word, pasangan nga lelet across words (KAJ p. 7)
+enem	ꦲꦼꦤꦼꦩ꧀
+seger	ꦱꦼꦒꦼꦂ
+remed-remeden bèn remuk	ꦉꦩꦼꦢ꧀ꦉꦩꦼꦢꦼꦤ꧀ꦧꦺꦤ꧀ꦉꦩꦸꦏ꧀
+karem emping lan lemper	ꦏꦉꦩ꧀ꦲꦼꦩ꧀ꦥꦶꦁꦭꦤ꧀ꦊꦩ꧀ꦥꦼꦂ
+legeg-legeg lenggah ijèn	ꦊꦒꦼꦒ꧀ꦊꦒꦼꦒ꧀ꦊꦁꦒꦃꦲꦶꦗꦺꦤ꧀
+salak sepet lan pelem legi	ꦱꦭꦏ꧀ꦱꦼꦥꦼꦠ꧀ꦭꦤ꧀ꦥꦼꦊꦩ꧀ꦊꦒꦶ
+lenga	ꦊꦔ
+kêlingan	ꦏꦼꦭꦶꦔꦤ꧀
+sêndhok	ꦱꦼꦤ꧀ꦝꦺꦴꦏ꧀
+# Cakra, keret, péngkal, panjingan (III)
+grana	ꦒꦿꦤ
+saprapat	ꦱꦥꦿꦥꦠ꧀
+arep nrajang	ꦲꦉꦥ꧀ꦤꦿꦗꦁ
+sambel trasi	ꦱꦩ꧀ꦧꦼꦭ꧀ꦠꦿꦱꦶ
+kroco	ꦏꦿꦺꦴꦕꦺꦴ
+kréta	ꦏꦿꦺꦠ
+cangkring	ꦕꦁꦏꦿꦶꦁ
+anggrèk	ꦲꦁꦒꦿꦺꦏ꧀
+Sri	ꦱꦿꦶ
+kreteg	ꦏꦽꦠꦼꦒ꧀
+KRETEG	ꦏꦽꦠꦼꦒ꧀
+tresna	ꦠꦽꦱ꧀ꦤ
+srengéngé	ꦱꦽꦔꦺꦔꦺ
+trenggiling	ꦠꦽꦁꦒꦶꦭꦶꦁ
+asrep	ꦲꦱꦽꦥ꧀
+bludreg	ꦧ꧀ꦭꦸꦢꦽꦒ꧀
+tyas	ꦠꦾꦱ꧀
+fidyah	ꦥ꦳ꦶꦢꦾꦃ
+Dyah Pitaloka	ꦢꦾꦃꦥꦶꦠꦭꦺꦴꦏ
+kapyarsa	ꦏꦥꦾꦂꦱ
+Kyai	ꦏꦾꦲꦶ
+dwitunggal	ꦢ꧀ꦮꦶꦠꦸꦁꦒꦭ꧀
+klapa	ꦏ꧀ꦭꦥ
+mlaku	ꦩ꧀ꦭꦏꦸ
+ngrungu	ꦔꦿꦸꦔꦸ
+nglumpuk	ꦔ꧀ꦭꦸꦩ꧀ꦥꦸꦏ꧀
+# Pangkon, not a third tier of stacking (II.B.4c); these lines hold U+200C ZWNJ after the pangkon
+benik klambi	ꦧꦼꦤꦶꦏ꧀‌ꦏ꧀ꦭꦩ꧀ꦧꦶ
+ngedhuk blumbang	ꦔꦼꦝꦸꦏ꧀‌ꦧ꧀ꦭꦸꦩ꧀ꦧꦁ
+rimbag dwipurwa	ꦫꦶꦩ꧀ꦧꦒ꧀‌ꦢ꧀ꦮꦶꦥꦸꦂꦮ
+adol klasa	ꦲꦢꦺꦴꦭ꧀‌ꦏ꧀ꦭꦱ
+anak nglumpuk	ꦲꦤꦏ꧀‌ꦔ꧀ꦭꦸꦩ꧀ꦥꦸꦏ꧀
+anak k lumpuk	ꦲꦤꦏ꧀‌ꦏ꧀ꦭꦸꦩ꧀ꦥꦸꦏ꧀
+# Rekan (KAJ p. 8)
+khatib arep khutbah	ꦏ꦳ꦠꦶꦧ꧀ꦲꦉꦥ꧀ꦏ꦳ꦸꦠ꧀ꦧꦃ
+wong dzalim kesèd dzikir	ꦮꦺꦴꦁꦢ꦳ꦭꦶꦩ꧀ꦏꦼꦱꦺꦢ꧀ꦢ꦳ꦶꦏꦶꦂ
+fungsiné vitamin	ꦥ꦳ꦸꦁꦱꦶꦤꦺꦮ꦳ꦶꦠꦩꦶꦤ꧀
+zakat	ꦗ꦳ꦏꦠ꧀
+Ghazali	ꦒ꦳ꦗ꦳ꦭꦶ
+# Words (IV): ha for a vowel with no consonant, a nasal prefix with ha, compounds and dwilingga
+baé	ꦧꦲꦺ
+prau	ꦥꦿꦲꦸ
+ndadi	ꦲꦤ꧀ꦢꦢꦶ
+mbuwang	ꦲꦩ꧀ꦧꦸꦮꦁ
+nggawa	ꦲꦁꦒꦮ
+nggih	ꦲꦁꦒꦶꦃ
+njaluk	ꦲꦤ꧀ꦗꦭꦸꦏ꧀
+mangan ati	ꦩꦔꦤ꧀ꦲꦠꦶ
+bedhil angin	ꦧꦼꦝꦶꦭ꧀ꦲꦔꦶꦤ꧀
+abang-abang	ꦲꦧꦁꦲꦧꦁ
+lårå	ꦭꦫ
+# Numbers and punctuation (KAJ pp. 24, 27-31); no space after a pangkon that stands for a comma (p. 24)
+Bapak macul, bakyu mangsak, aku angon sapi, adhiku dolanan ijèn.	ꦧꦥꦏ꧀ꦩꦕꦸꦭ꧀‌ꦧꦏꦾꦸꦩꦁꦱꦏ꧀‌ꦲꦏꦸꦲꦔꦺꦴꦤ꧀ꦱꦥꦶ꧈ ꦲꦝꦶꦏꦸꦢꦺꦴꦭꦤꦤ꧀ꦲꦶꦗꦺꦤ꧀꧈
+Tamu sing rawuh ana 42.	ꦠꦩꦸꦱꦶꦁꦫꦮꦸꦃꦲꦤ ꧇꧔꧒꧇꧉
+Senèn, 8 Juli 1996, pukul 8.45	ꦱꦼꦤꦺꦤ꧀꧇꧘꧇ ꦗꦸꦭꦶ ꧇꧑꧙꧙꧖꧇ ꦥꦸꦏꦸꦭ꧀ ꧇꧘꧈꧔꧕꧇
+Jakèt kuwi rega 325.000	ꦗꦏꦺꦠ꧀ꦏꦸꦮꦶꦉꦒ ꧇꧓꧒꧕꧐꧐꧐꧇
+Aku arep tuku bala pecah: mangkok, piring, cangkir, lan gelas.	ꦲꦏꦸꦲꦉꦥ꧀ꦠꦸꦏꦸꦧꦭꦥꦼꦕꦃ꧇ ꦩꦁꦏꦺꦴꦏ꧀‌ꦥꦶꦫꦶꦁ꧈ ꦕꦁꦏꦶꦂ꧈ ꦭꦤ꧀ꦒꦼꦭꦱ꧀꧈
+Ibu ngendika, “Sapa kancamu mau?”	ꦲꦶꦧꦸꦔꦼꦤ꧀ꦢꦶꦏ꧇ꦱꦥꦏꦤ꧀ꦕꦩꦸꦩꦲꦸ꧇꧉
+ana?	ꦲꦤ꧉
+wis turu.	ꦮꦶꦱ꧀ꦠꦸꦫꦸ꧉
+R.M. Sularta	ꦫ꧈ꦩ꧈ ꦱꦸꦭꦂꦠ
+G.B.P.H. Puger	ꦒ꧈ꦧ꧈ꦥ꧈ꦲ꧈ ꦥꦸꦒꦼꦂ
+kebo 5, sapi 7	ꦏꦼꦧꦺꦴ ꧇꧕꧇ ꦱꦥꦶ ꧇꧗꧇
+# Aksara swara: a capitalized word that does not start a sentence (KAJ pp. 6-7); one that does keeps ha
+ngajak Abdul	ꦔꦗꦏ꧀ꦄꦧ꧀ꦢꦸꦭ꧀
+agama Islam	ꦲꦒꦩꦆꦱ꧀ꦭꦩ꧀
+Islam	ꦲꦶꦱ꧀ꦭꦩ꧀
+Gusti Allah	ꦒꦸꦱ꧀ꦠꦶꦄꦭ꧀ꦭꦃ
+miturut Undang-Undang	ꦩꦶꦠꦸꦫꦸꦠ꧀ꦈꦤ꧀ꦢꦁꦈꦤ꧀ꦢꦁ
+kertas Emas	ꦏꦼꦂꦠꦱ꧀ꦄꦼꦩꦱ꧀
+karo Èlèktrik	ꦏꦫꦺꦴꦌꦭꦺꦏ꧀ꦠꦿꦶꦏ꧀
+Aku mangan sega	ꦲꦏꦸꦩꦔꦤ꧀ꦱꦼꦒ
+ISLAM	ꦲꦶꦱ꧀ꦭꦩ꧀
+# Two vowels in a word (KAJ pp. 58-62): aa swara, eu swara u, ya and wa glides, ha after a
+maaf	ꦩꦄꦥ꦳꧀
+taat	ꦠꦄꦠ꧀
+néutron	ꦤꦺꦈꦠꦿꦺꦴꦤ꧀
+sosial	ꦱꦺꦴꦱꦶꦪꦭ꧀
+pasièn	ꦥꦱꦶꦪꦺꦤ꧀
+géografi	ꦒꦺꦪꦺꦴꦒꦿꦥ꦳ꦶ
+radio	ꦫꦢꦶꦪꦺꦴ
+# A long vowel written twice at the start of a word: swara dirga (KAJ p. 7)
+aakara	ꦄꦴꦏꦫ
+iiswara	ꦇꦱ꧀ꦮꦫ
+uupama	ꦈꦴꦥꦩ
+kualitas	ꦏꦸꦮꦭꦶꦠꦱ꧀
+kuitansi	ꦏꦸꦮꦶꦠꦤ꧀ꦱꦶ
+saiki	ꦱꦲꦶꦏꦶ
+mau	ꦩꦲꦸ
+# More rekan (KAJ p. 8)
+pak khatib	ꦥꦏ꧀ꦏ꦳ꦠꦶꦧ꧀
+idul qurban	ꦲꦶꦢꦸꦭ꧀ꦐꦸꦂꦧꦤ꧀
+Muḥammad	ꦩꦸꦲ꦳ꦩ꧀ꦩꦢ꧀
+ʿidul fitri	ꦔ꦳ꦶꦢꦸꦭ꧀ꦥ꦳ꦶꦠꦿꦶ
+‘idul fitri	ꦔ꦳ꦶꦢꦸꦭ꧀ꦥ꦳ꦶꦠꦿꦶ
+ghafur	ꦒ꦳ꦥ꦳ꦸꦂ
+faham	ꦥ꦳ꦲꦩ꧀
+vakum	ꦮ꦳ꦏꦸꦩ꧀
+zamzam	ꦗ꦳ꦩ꧀ꦗ꦳ꦩ꧀
+tsanawiyah	ꦱ꦳ꦤꦮꦶꦪꦃ
+shabar	ꦰ꦳ꦧꦂ
+syarat	ꦯ꦳ꦫꦠ꧀
+zhohir	ꦝ꦳ꦺꦴꦲꦶꦂ
+karo Alèxa	ꦏꦫꦺꦴꦄꦭꦺꦑ꦳
+Jum'at	ꦗꦸꦩ꧀ꦔ꦳ꦠ꧀
+Ka’bah	ꦏꦔ꦳꧀ꦧꦃ
+# KAJ examples of pangkon and pada (pp. 24, 29-31)
+bapak, ibu	ꦧꦥꦏ꧀‌ꦲꦶꦧꦸ
+bapak.	ꦧꦥꦏ꧀꧈
+Bapak saré, ibu wungu.	ꦧꦥꦏ꧀ꦱꦫꦺ꧈ ꦲꦶꦧꦸꦮꦸꦔꦸ꧉
+Simbah sampun dhahar.	ꦱꦶꦩ꧀ꦧꦃꦱꦩ꧀ꦥꦸꦤ꧀ꦝꦲꦂ꧉
+Dhèwèké kandha, “Ora sida”.	ꦝꦺꦮꦺꦏꦺꦏꦤ꧀ꦝ꧇ꦲꦺꦴꦫꦱꦶꦢ꧇꧉
+Matur nuwun.	ꦩꦠꦸꦂꦤꦸꦮꦸꦤ꧀꧈
+Tangki banyu iki amot 10.000 liter	ꦠꦁꦏꦶꦧꦚꦸꦲꦶꦏꦶꦲꦩꦺꦴꦠ꧀ ꧇꧑꧐꧐꧐꧐꧇ ꦭꦶꦠꦼꦂ
+0,5	꧇꧐꧈꧕꧇
+# Sandhangan wyanjana, prefixes, infixes (KAJ pp. 24, 40-41)
+krasa	ꦏꦿꦱ
+prelu	ꦥꦽꦭꦸ
+setya	ꦱꦼꦠꦾ
+ngrusak	ꦔꦿꦸꦱꦏ꧀
+kerelip	ꦏꦼꦉꦭꦶꦥ꧀
+krelip	ꦏꦽꦭꦶꦥ꧀
+# ˆ (U+02C6) before a vowel marks swara wherever it stands (for a converter that knows the word); ^ is read the same
+ˆAllah akbar	ꦄꦭ꧀ꦭꦃꦲꦏ꧀ꦧꦂ
+ngajak ˆabdul	ꦔꦗꦏ꧀ꦄꦧ꧀ꦢꦸꦭ꧀
+maˆaf	ꦩꦄꦥ꦳꧀
+# ꜽ and ꜷ (U+A73D, U+A737) for ai and au with dirga mure (KAJ p. 74; one way: the reading is plain ai and au)
+santꜽ	ꦱꦤ꧀ꦠꦻ
+tꜷlan	ꦠꦻꦴꦭꦤ꧀
+ꜽpon	ꦍꦥꦺꦴꦤ꧀
+ꜷs	ꦎꦴꦱ꧀
+pakˆali	ꦥꦏ꧀ꦄꦭꦶ
+ˆéropa	ꦌꦫꦺꦴꦥ
+ˆekonomi	ꦄꦼꦏꦺꦴꦤꦺꦴꦩꦶ
+ma^af	ꦩꦄꦥ꦳꧀
+# ê is pepet, as in the Dutch-era spelling
+Sêrat Rama	ꦱꦼꦫꦠ꧀ꦫꦩ
+pêpêt	ꦥꦼꦥꦼꦠ꧀
+
+# Pangkon for a comma before a rekan word (ZWNJ, p. 24); a capitalized pepet before a nasal cluster takes no ha
+Matur nuwun, Fauzi.	ꦩꦠꦸꦂꦤꦸꦮꦸꦤ꧀‌ꦥ꦳ꦲꦸꦗ꦳ꦶ꧉
+Pak Ahmad, Khotib	ꦥꦏ꧀ꦄꦃꦩꦢ꧀‌ꦏ꦳ꦺꦴꦠꦶꦧ꧀
+Bu Endang	ꦧꦸꦄꦼꦤ꧀ꦢꦁ
+Pak Embun	ꦥꦏ꧀ꦄꦼꦩ꧀ꦧꦸꦤ꧀
+# Single quotation marks are pada piseleh (KAJ p. 33); ‘ opens one where a closing ’ or ' follows, and is ‘ain otherwise (p. 8)
+Tembung ‘sega’ iku	ꦠꦼꦩ꧀ꦧꦸꦁ꧌ꦱꦼꦒ꧍ꦲꦶꦏꦸ
+'Aku mangan' jaré	꧌ꦲꦏꦸꦩꦔꦤ꧀꧍ꦗꦫꦺ
+‘Jum'at iku’ jaré	꧌ꦗꦸꦩ꧀ꦔ꦳ꦠ꧀ꦲꦶꦏꦸ꧍ꦗꦫꦺ
+‘idul fitri	ꦔ꦳ꦶꦢꦸꦭ꧀ꦥ꦳ꦶꦠꦿꦶ
+Hari-‘Id	ꦲꦫꦶꦔ꦳ꦶꦢ꧀
+# 2 or ² after a letter is pangrangkep (KAJ p. 34)
+pirang2	ꦥꦶꦫꦁꧏ
+pirang² iki	ꦥꦶꦫꦁꧏꦲꦶꦏꦶ
+jam 2	ꦗꦩ꧀ ꧇꧒꧇
+# A vowel letter in an abbreviation is swara (KAJ p. 63); two vowels after the swara of a name (pp. 58-62)
+R.A. Kartini	ꦫ꧈ꦄ꧈ ꦏꦂꦠꦶꦤꦶ
+Bu Aan	ꦧꦸꦄꦄꦤ꧀
+Bu Ian	ꦧꦸꦆꦪꦤ꧀
+Bu Eunike	ꦧꦸꦄꦼꦈꦤꦶꦏꦼ
+
+# Murda where a converter asks for it, one way (KAJ pp. 4-5; the reverse reads murda as the plain letter): ʺ (U+02BA) before a revered name, every letter with a murda; ʹ (U+02B9) before an ordinary person's name, the first in the word
+iki ʹBudi lan ʺPaku	ꦲꦶꦏꦶꦨꦸꦢꦶꦭꦤ꧀ꦦꦑꦸ
+ʺPaku ʺAlam	ꦦꦑꦸꦄꦭꦩ꧀
+ʺNabi ʺNuh	ꦟꦨꦶꦟꦸꦃ
+ʺGusti ʺHayu	ꦓꦸꦯ꧀ꦡꦶꦲꦪꦸ
+ʺRadèn ʺRahmat	ꦬꦢꦺꦟ꧀ꦬꦃꦩꦡ꧀
+ʺSurakarta	ꦯꦸꦬꦑꦂꦡ
+ʺCandrakirana	ꦖꦟ꧀ꦢꦿꦑꦶꦬꦟ
+ʺKangjeng ʺSunan ʺKudus	ꦑꦁꦙꦼꦁꦯꦸꦟꦟ꧀ꦑꦸꦢꦸꦯ꧀
+ʺNyai	ꦘꦲꦶ
+ʺPrabawa	ꦦꦿꦨꦮ
+ʺPrelu	ꦦꦽꦭꦸ
+aku ʺPakubuwana	ꦲꦏꦸꦦꦑꦸꦨꦸꦮꦟ
+ʹBudi Harja	ꦨꦸꦢꦶꦲꦂꦗ
+ʹSuratman	ꦯꦸꦫꦠ꧀ꦩꦤ꧀
+ngajak ʹAbdul	ꦔꦗꦏ꧀ꦄꦨ꧀ꦢꦸꦭ꧀
+ʹWahyu	ꦮꦃꦪꦸ
+ʹIndra lunga	ꦲꦶꦟ꧀ꦢꦿꦭꦸꦔ
+# Mixed scripts and spaces outside the transform (one way)
+東京 sapa Αθήνα	東京 ꦱꦥ Αθήνα
+東京 αβγ	東京 αβγ
+sapa 🦉 東京	ꦱꦥ 🦉 東京

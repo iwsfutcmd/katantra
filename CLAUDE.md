@@ -8,7 +8,7 @@ Grammars as data, one engine, and built files that other projects copy in. READM
   what is about the language and what is an app's own, and what has yet to move.
 - **The engine is written here**, and Nabu copies `engine/src` in (`packages/katantra` there). A change of behaviour is
   checked by the vectors here, then by Nabu's own tests: build, `vendor.py update` in a Nabu branch, and open its PR.
-- **What is said of a language is written here**: all of `languages/`, `schemes/`, `keyboards/`, `characters/`, `numbers/`, `vectors/`
+- **What is said of a language is written here**: all of `languages/`, `schemes/`, `keyboards/`, `characters/`, `numbers/`, `words/`, `vectors/`
   and their schemas. A project that changes them beside its own work edits its copy and brings the edits back
   (`vendor.py save --to` this checkout; then `npm test`, push, `vendor.py update --from` it there).
 - `languages/<lang>/notes/rules.md` says how its rules were settled; read it before changing them, and add what a change settles.
@@ -25,13 +25,14 @@ Grammars as data, one engine, and built files that other projects copy in. READM
 - A change old engines would misread raises `FORMAT` (engine/src/grammar.ts) and `spec/README.md` says how.
 - A word the tables should not have: mend the grammar. Only where that must wait, name it in `tables.yaml` with why.
 - Third-party data under a licence that asks anything (CC BY, CC BY-SA) stays out of the grammars, which are CC0. It goes in
-  files of its own that name its licence (`characters/`, `numbers/`). Never text from a
+  files of its own that name its licence (`characters/`, `numbers/`, `words/`). Never text from a
   copyrighted book; facts cited by author, year and page are fine.
 - NFC; invisible characters as `\u` escapes; BCP 47 tags with the script. Never cut or count text by code point.
 
 ## Commands
 - `npm test`: everything (about 80 s). Alone: `npm run typecheck | check | vectors | notes -- --check | build`.
 - `node tools/vectors.ts spell/uz`: the vectors whose id has that in it.
+- `npm run transforms -- <commit>`: transforms/ from cldr-rbt, where they are written (network).
 - `npm run characters`: the tables of Chinese characters from Unihan, OpenCC and CLDR, each pinned (network).
 - `node tools/build.ts --only jv,uz`: a `dist/` of some languages.
 - The Python tests read `dist/`, so build first; `pip install quickjs-ng` or the engine's are skipped.

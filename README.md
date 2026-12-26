@@ -53,7 +53,7 @@ model from reference grammars, and REVIEW in the data marks what waits for a dec
 
 ## How it is laid out
 
-- `languages/`, `schemes/`: the grammars, in YAML. `keyboards/`: where keys are. `characters/`: tables of Chinese characters. `numbers/`: number words, 0 to 100. `schemas/`: what they may say. `vectors/`: what they must give. `languages/<lang>/notes/`: how the rules were settled (`rules.md`), and what they give, laid out for a reviewer.
+- `languages/`, `schemes/`: the grammars, in YAML. `keyboards/`: where keys are. `characters/`: tables of Chinese characters. `numbers/`: number words, 0 to 100. `words/`: lists of words, with counts, spellings and translations. `transforms/`: script to script, in CLDR's format. `schemas/`: what they may say. `vectors/`: what they must give. `languages/<lang>/notes/`: how the rules were settled (`rules.md`), and what they give, laid out for a reviewer.
 - `engine/`: the TypeScript engine. `python/`: the reader. `tables.yaml`: words the tables leave out.
 - `spec/`: what the data means, enough to write an engine in another language. `docs/plan.md`: what comes next.
 
@@ -74,4 +74,5 @@ After a change to a language's rules, `npm run notes <lang>` writes its tables a
 Code is MIT or Apache-2.0, as you choose. Grammars, tables, schemas and vectors are CC0: take a table and ship it, with
 no notice to carry. The tables in `characters/` are not: they are made from Unihan (Unicode-3.0) and OpenCC (Apache-2.0),
 and no grammar needs them. The number words in `numbers/` are CC BY-SA 4.0, since
-many come from Wiktionary, and some from CLDR (Unicode-3.0): `numbers/README.md`. The engine holds `unicode-segmenter` (MIT) and says so where it does.
+many come from Wiktionary, and some from CLDR (Unicode-3.0): `numbers/README.md`. Each list in `words/` names its own
+licence, and `transforms/` are Unicode-3.0. The engine holds `unicode-segmenter` (MIT) and says so where it does.

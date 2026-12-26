@@ -597,8 +597,9 @@ export interface SchemaIndex {
   readonly Allomorph: Allomorph;
   readonly Scope: Scope;
   readonly Numbers: Numbers;
-  readonly form: Form;
-  readonly word: Word;
+  readonly Citation: Citation;
+  readonly NumberForm: NumberForm;
+  readonly NumberWord: NumberWord;
   readonly Orthography: Orthography;
   readonly Writing: Writing;
   readonly BesideWriting: BesideWriting;
@@ -632,6 +633,8 @@ export interface SchemaIndex {
   readonly SchemeNames: SchemeNames;
   readonly Tone: Tone;
   readonly Vocalization: Vocalization;
+  readonly WordLists: WordLists;
+  readonly WordList: WordList;
 }
 /**
  * A table about characters, generated from a published source whose licence it keeps (characters/<id>.json): variant forms, readings, or the characters one script variety alone uses.
@@ -2230,26 +2233,31 @@ export interface Numbers {
   /**
    * @minItems 1
    */
-  readonly sources: readonly {
-    readonly cite: string;
-    readonly url?: string;
-  }[];
+  readonly sources: readonly Citation[];
   /**
    * For a reader: which forms are built and why, what the source lacks.
    */
   readonly notes?: string;
   readonly words: {
-    readonly [k: string]: Word;
+    readonly [k: string]: NumberWord;
   };
+}
+/**
+ * This interface was referenced by `SchemaIndex`'s JSON-Schema
+ * via the `definition` "Citation".
+ */
+export interface Citation {
+  readonly cite: string;
+  readonly url?: string;
 }
 /**
  * This interface was referenced by `undefined`'s JSON-Schema definition
  * via the `patternProperty` "^(0|[1-9][0-9]*)$".
  *
  * This interface was referenced by `SchemaIndex`'s JSON-Schema
- * via the `definition` "word".
+ * via the `definition` "NumberWord".
  */
-export interface Word {
+export interface NumberWord {
   /**
    * As it is written. Left out where only a transcription is known.
    */
@@ -2269,13 +2277,13 @@ export interface Word {
   /**
    * @minItems 1
    */
-  readonly also?: readonly Form[];
+  readonly also?: readonly NumberForm[];
 }
 /**
  * This interface was referenced by `SchemaIndex`'s JSON-Schema
- * via the `definition` "form".
+ * via the `definition` "NumberForm".
  */
-export interface Form {
+export interface NumberForm {
   /**
    * As it is written. Left out where only a transcription is known.
    */
@@ -3197,4 +3205,58 @@ export interface Vocalization {
    * Spellings the drafter was unsure of: a reviewer checks these first.
    */
   readonly uncertain?: readonly string[];
+}
+/**
+ * What the lists of a language's words beside it hold (words/<id>/lists.json). A list is UTF-8 text in NFC, a word a line, its columns separated by tabs; nothing is quoted.
+ *
+ * This interface was referenced by `SchemaIndex`'s JSON-Schema
+ * via the `definition` "WordLists".
+ */
+export interface WordLists {
+  /**
+   * The language of the words, a BCP 47 language subtag.
+   */
+  readonly id: string;
+  /**
+   * @minItems 1
+   */
+  readonly lists: readonly WordList[];
+}
+/**
+ * This interface was referenced by `SchemaIndex`'s JSON-Schema
+ * via the `definition` "WordList".
+ */
+export interface WordList {
+  readonly file: string;
+  readonly about: string;
+  /**
+   * The first line names the columns.
+   */
+  readonly header?: true;
+  /**
+   * A line that begins so is a comment; so is a last column that does.
+   */
+  readonly comments?: "#";
+  /**
+   * Each column in order, and what it holds.
+   */
+  readonly columns: {
+    readonly [k: string]: string;
+  };
+  /**
+   * What the columns after these hold, which the header names.
+   */
+  readonly others?: string;
+  /**
+   * SPDX. LicenseRef-word-list: a bare list of the words a book has, which are facts; nobody grants a licence to it.
+   */
+  readonly license: string;
+  /**
+   * @minItems 1
+   */
+  readonly sources: readonly Citation[];
+  /**
+   * What wrote it: run that again rather than edit the list.
+   */
+  readonly made?: string;
 }

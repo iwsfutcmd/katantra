@@ -19,9 +19,10 @@ The test for a piece of data: is it true of the language whoever asks, or a choi
    closed classes.
 2. **It is written here** (2026-12-26). Nabu holds a copy, which its tools edit and `vendor.py save` brings back. One script is
    still there: the one that makes Chagatai's vectors of the words its course writes.
-3. **The other projects' data comes in**: number-compare's number words are here (`numbers/`, 2026-12-26). To come: transliterasi-jawa's word lists and murda and
-   swara lists, cldr-rbt's transforms, glossword's lexicon.tsv. What comes from Wiktionary, Wikimedia (CC BY-SA) or Leipzig
-   (CC BY) keeps its licence, in files of its own: it cannot be made CC0.
+3. **The other projects' data is here** (2026-12-26): number-compare's number words (`numbers/`), transliterasi-jawa's word lists
+   and the owner's rulings on Javanese spelling (`words/jv/`), glossword's translations (`words/en/`), cldr-rbt's transforms
+   (`transforms/`, a pinned copy: they are written there, on their way to CLDR). What comes from Wiktionary, Wikimedia (CC BY-SA) or
+   Leipzig (CC BY) keeps its licence, in files of its own: it cannot be made CC0.
 4. **transliterasi-jawa asks it.** The aksara of an inflected word depend on where its root ends, which the spelling alone
    does not show. The two agree on 1,386 of the 1,498 Javanese words in the table (2026-12-25). Most of the rest are words
    whose root the package cannot see: ꦲꦤꦏ꧀ꦏꦸ *anakku* begins with ha because *anak* is a native word.

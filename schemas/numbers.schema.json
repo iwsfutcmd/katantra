@@ -24,23 +24,24 @@
     "sources": {
       "type": "array",
       "minItems": 1,
-      "items": {
-        "type": "object",
-        "additionalProperties": false,
-        "required": ["cite"],
-        "properties": { "cite": { "type": "string", "minLength": 1 }, "url": { "type": "string", "pattern": "^https?://" } }
-      }
+      "items": { "$ref": "#/$defs/Citation" }
     },
     "notes": { "type": "string", "minLength": 1, "description": "For a reader: which forms are built and why, what the source lacks." },
     "words": {
       "type": "object",
       "minProperties": 1,
       "additionalProperties": false,
-      "patternProperties": { "^(0|[1-9][0-9]*)$": { "$ref": "#/$defs/word" } }
+      "patternProperties": { "^(0|[1-9][0-9]*)$": { "$ref": "#/$defs/NumberWord" } }
     }
   },
   "$defs": {
-    "form": {
+    "Citation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["cite"],
+      "properties": { "cite": { "type": "string", "minLength": 1 }, "url": { "type": "string", "pattern": "^https?://" } }
+    },
+    "NumberForm": {
       "type": "object",
       "additionalProperties": false,
       "minProperties": 1,
@@ -50,16 +51,16 @@
         "strict": { "type": "string", "minLength": 1, "description": "Letter for letter, where that differs from `latin`." }
       }
     },
-    "word": {
+    "NumberWord": {
       "type": "object",
       "additionalProperties": false,
       "required": ["text"],
       "properties": {
-        "text": { "$ref": "#/$defs/form/properties/text" },
-        "latin": { "$ref": "#/$defs/form/properties/latin" },
-        "strict": { "$ref": "#/$defs/form/properties/strict" },
+        "text": { "$ref": "#/$defs/NumberForm/properties/text" },
+        "latin": { "$ref": "#/$defs/NumberForm/properties/latin" },
+        "strict": { "$ref": "#/$defs/NumberForm/properties/strict" },
         "built": { "enum": ["word", "latin"], "description": "Not in the sources in this form: the word is built by rule or read by hand, or only its Latin is." },
-        "also": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/form" } }
+        "also": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/NumberForm" } }
       }
     }
   }

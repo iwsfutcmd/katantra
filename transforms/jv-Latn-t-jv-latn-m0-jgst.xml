@@ -1,0 +1,323 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE supplementalData SYSTEM "../../common/dtd/ldmlSupplemental.dtd">
+<!--
+Copyright © 1991-2026 Unicode, Inc.
+CLDR data files are interpreted according to the LDML specification (http://unicode.org/reports/tr35/)
+For terms of use, see http://www.unicode.org/copyright.html
+-->
+<supplementalData>
+	<version number="$Revision$"/>
+	<transforms>
+		<transform source="jv_Latn" target="jv_Latn" variant="JGST" direction="forward" draft="contributed" alias="jv-Latn-t-jv-latn-m0-jgst">
+		<!-- The transform described in prose:
+		  Javanese in everyday Latin (PUJL) to the Javanese General System of
+		  Transliteration (JGST), spelling as the Traditional system of Tata Tulis
+		  Aksara Jawa (Kongres Aksara Jawa I, Yogyakarta, 2021) does. Followed by
+		  jv-Java-t-jv-latn-m0-jgst it writes Traditional aksara Jawa.
+		-->
+			<tRule><![CDATA[
+#
+# Javanese: everyday Latin (PUJL) → JGST, in the Traditional system
+# (jv-Latn → jv-Latn/JGST)
+#
+# Orthography: Tata Tulis Aksara Jawa: Simplified dan Tradisional
+# (Kongres Aksara Jawa I, Yogyakarta, 2021), the Traditional system;
+# "KAJ p. n" is its printed page. The output is its letter-for-letter
+# Latin, JGST (KAJ pp. ii-ix), which jv-Java-t-jv-latn-m0-jgst writes in
+# aksara Jawa. The JGST shows each choice the Traditional system makes:
+#
+#   wignyan and cecak only at the end of a word (KAJ p. 84); inside
+#   one, ha and nga take a pasangan:
+#       gajah → gajaḥ, mahkota → mahkota, bangkit → baṅkit, kacang → kacaŋ
+#   layar inside a word, before a mahaprana letter or a doubled one,
+#   except before ha, nga, nya (KAJ pp. 84, 97-98):
+#       karsa → kaṙṣa, warna → waṙṇa, karma → kaṙmma, parkir → paṙkkiṙ,
+#       sakarya → sakaṙyỿa, dirham → diṙham, kernya → kěṙña
+#   a nasal or s before a pasangan of another class takes that class
+#   (KAJ pp. 98-99, 125-128):
+#       kanca → kañca, kandha → kaṇḍa, pascima → paścima,
+#       mesjid → měśjid, pesthi → pěṣṭi, miskin → miṣkin
+#   ka with pasangan sa in a word is kṣa (KAJ p. 126): paksa → pakṣa,
+#       but Pak Salim → pak salim
+#   PUJL dh th are ḍa ṭa (ꦝ ꦛ), not dha tha (ꦣ ꦡ) (KAJ p. 129)
+#   ha at the start of a word and between vowels (KAJ pp. 124, 127):
+#       ana → hana, taun → tahun, lungaa → luṅaha
+#   ya and wa glides (KAJ p. 127): biologi → biyologi, buat → buwat;
+#   after é, swara u (KAJ p. 122: néutron → néˆutŕon)
+#   eu is pepet with tarung (KAJ p. 84): peuyeum → pöyöm
+#   cakra, keret and pengkal for r, re and y after a consonant; re and
+#   le elsewhere are pa cerek and nga lelet: krasa → kŕasa, prelu →
+#   pŕělu, setya → sětỿa, resik → ṛsik
+#   a nasal prefix that does not fuse with the root is written with ha
+#   (KAJ p. 101): ndadi → handadi, mbuwang → hambuwaŋ
+#   pangkon (/) instead of a third tier, unless the bottom is la, wa,
+#   cakra, keret or pengkal or the middle is a pasangan written beside
+#   the line, ha sa pa (KAJ p. 126): pelabuhan Gdansk → pělabuhan/ gdansk
+#   rekan by the Arabic letter they write (KAJ p. 68; see the JGST
+#   transform): kh ḫ, gh ġ, dz ḏ, ts ṯ, sy š, zh ẓ, sh s̤, ḥ h̤; f v z x
+#   q and ‘ain ʿ stay
+#
+# What the Latin does not say, and what the transform does instead:
+#   - Aksara swara for names and loanwords: a capitalized word that
+#     does not start a sentence (Islam, Abdul) begins with swara, so
+#     with a bare vowel in JGST; Ai and Au there are the swara ai and
+#     au (ꜽ ꜷ: Airlangga). Every other vowel at the start of a word
+#     gets ha.
+#   - Which words are roots, prefixed or compounds: the rules above
+#     apply wherever the letters meet in a word.
+#   - Murda, dirgha (ā ī ū) and mahaprana letters chosen by etymology
+#     (dharma, bhakti): the Latin does not mark them, but for a long
+#     vowel written twice at the start of a word, lowercase (aakara →
+#     ākara, KAJ p. 7). A converter that
+#     knows the word can ask for murda (KAJ pp. 4-5): ʺ (U+02BA) before a
+#     revered name writes every letter that has a murda with it (ʺPaku
+#     ʺAlam → p̣aḳu alam), ʹ (U+02B9) before an ordinary person's name
+#     only the first in the word (ʹBudi Harja → ḅudi haṙja). Both are
+#     letters (Lm).
+#   - JGST is written lowercase.
+#
+
+:: [[:Latin:][:Common:][:Inherited:]] ;
+
+:: NFD ;
+
+######################################################################
+# 0. Vowels starting a word: swara for a capitalized word after another
+#    word, a comma or a hyphen (KAJ pp. 79-81); ha everywhere else.
+######################################################################
+
+$lc = [:Ll:] ;
+$prevWord = [[:L:][:M:][:N:] , ;] ;
+$hyphen = [\- ‐ ‑] ;
+$mm = [\u02B9 \u02BA] ;                 # murda marks (section 3b): seen through here
+
+'^' → \u02C6 ;                    # ^ for ˆ, a letter (Lm): no ha or glide after it
+[[:L:][:M:]] { [\u2018 \u2019 \u0027 \u02BC] } [:L:] → ʿ ;   # ‘ain: Jum'at, Ka‘bah, Mé'raj
+
+:: Null ;
+
+# Single quotation marks (written ‘ ’ here): ‘ or ' where a word starts opens a
+# quotation if a closing ’ or ' (one not before a letter) follows on the
+# line; otherwise ‘ before a letter is ‘ain (KAJ p. 8: ‘idul).
+[^[:L:][:M:]] { [\u2018 \u0027] } [^\u2018\u2019\u0027\n]* [\u2019 \u0027] [^[:L:][:M:]] → ‘ ;
+[^[:L:][:M:]] { \u2018 } [:L:] → ʿ ;
+‘ [^‘’\n]* { [\u2019 \u0027] } [^[:L:][:M:]] → ’ ;
+
+:: Null ;
+
+# A capital vowel with a full stop is an abbreviation, written with
+# swara (KAJ p. 63): R.A. Kartini → ra, a, kaṙttini
+[^[:L:][:M:]] $mm? { ([A I U O]) '.' → $1 ',' ;
+[^[:L:][:M:]] $mm? { E '.' → E \u0301 ',' ;
+
+# A long vowel written twice at the start of a word, lowercase (Aan, Iin
+# and Uus are names of two syllables): the swara dirga
+# (KAJ p. 7: aakara → ākara ꦄꦴꦏꦫ, iiswara → īswara ꦇꦱ꧀ꦮꦫ)
+[^[:L:][:M:]] $mm? { a a } [^[:M:]] → \u0101 ;
+[^[:L:][:M:]] $mm? { i i } [^[:M:]] → \u012B ;
+[^[:L:][:M:]] $mm? { u u } [^[:M:]] → \u016B ;
+$prevWord [:Zs:]+ $mm? { A i } $lc → ꜽ ;
+[:L:] $hyphen $mm? { A i } $lc → ꜽ ;
+$prevWord [:Zs:]+ $mm? { A u } $lc → ꜷ ;
+[:L:] $hyphen $mm? { A u } $lc → ꜷ ;
+$prevWord [:Zs:]+ $mm? { ([AEIOU]) } [:M:]* $lc → $1 ;
+[:L:] $hyphen $mm? { ([AEIOU]) } [:M:]* $lc → $1 ;
+[^[:L:][:M:]] $mm? { ([aeiouAEIOU]) → h $1 ;
+
+:: Lower ;
+
+######################################################################
+# 1. Spelling variants, and placeholders for digraphs: the lowercased
+#    text holds no capitals.
+######################################################################
+
+e [\u0300 \u0301] → é ;
+d \u0323 → D ;                   # ḍ ṭ = dh th
+t \u0323 → T ;
+n \u0303 → Y ;                   # ñ
+n \u0307 → N ;                   # ṅ
+h \u0323 → H ;                   # ḥ = rekan ha
+s \u0323 → S ;                   # ṣ = rekan sha
+ŋ → N ;
+ə → e ;
+[[:Latin:]] { [\u0300-\u036F]+ → ;   # any other diacritic: ê ě ô å …
+
+# A nasal prefix that does not fuse with the root is written with ha
+# (KAJ p. 101): ndadi → handadi, mbuwang → hambuwaŋ, nggawa → haṅgawa
+[^[:L:][:M:]] $mm? { (m) } [b p] → ha $1 ;
+[^[:L:][:M:]] $mm? { (n) } [d t c j] → ha $1 ;
+[^[:L:][:M:]] $mm? { (n g) } [g k] → ha $1 ;
+
+# A single letter with a full stop is an abbreviation (KAJ p. 92):
+# R.M. Sularta → ra, ma, sularta
+[^[:L:]] { ([b-d f-h j-n p-t v-z]) '.' → $1 a ',' ;
+
+:: NFC ;
+
+c h → X ;                        # cha = ca murda ꦖ (p. iii)
+j h → W ;                        # jha = ja mahaprana ꦙ (p. iii)
+k h → K ;                        # rekan kha
+g h → G ;                        # gha
+d z → J ;                        # dza
+z h → Q ;                        # zha
+t s → C ;                        # tsa
+s h → S ;                        # sha
+s y → Z ;                        # sya
+d h → D ;
+t h → T ;
+n g → N ;
+n y → Y ;
+
+:: Null ;
+
+######################################################################
+# 2. Two vowels in a row in a word (KAJ p. 127)
+######################################################################
+
+e u → ö ;
+é { u → \u02C6 u ;                     # éu: swara u (KAJ p. 122: néutron → néˆutron)
+[i e é] { ([a e é i o u]) → y $1 ;     # biologi, kréasi
+u { ([a e é i o u]) → w $1 ;           # buat, suatu
+[a o ö] { ([a e é i o u]) → h $1 ;     # baik, saos, hoaks (KAJ p. 127)
+
+:: Null ;
+
+######################################################################
+# 3. Consonants in their syllables. Rules see the letters to their
+#    right as they were, and to their left as already written.
+######################################################################
+
+$V = [a e é i o u ö ꜽ ꜷ] ;
+$C = [b c d f g h j k l m n p q r s t v w x y z ʿ K G J Q C S Z D T N Y H W X ñ ṅ ṇ ś ṣ ŕ ỿ] ;
+
+# re and le: keret, or pasangan la with pepet, after a consonant in the
+# word; pa cerek and nga lelet everywhere else (KAJ pp. 77, 85-86)
+$C { r e → ŕě ;
+$C { r ö → ŕö ;
+r e → ṛ ;
+r ö → ṛö ;
+$C { l e → lě ;
+$C { l ö → lö ;
+l e → ḷ ;
+l ö → ḷö ;
+
+# r: cakra after a consonant; layar closing a syllable, with the next
+# letter mahaprana or doubled (KAJ pp. 84, 97)
+[$C - [r ŕ]] { r } $V → ŕ ;
+r } $V → r ;
+# The doubling is for a syllable onset, not a final cluster: smart →
+# smaṙt, not smaṙtt (KAJ p. 127).
+r s → ṙṣ ;
+r n → ṙṇ ;
+r y } $V → ṙyỿ ;
+# Not ha, nga or nya (p. 84), so not ‘ain or ḥ, the rekan written on
+# nga and ha either (KAJ gives no example): Qur'an → quṙʿan
+r ([b c d f g j k l m p q t v w x z K G J Q C S Z D T]) } [$V r l w y] → ṙ $1 $1 ;
+r → ṙ ;
+
+# ha and nga: wignyan and cecak only at the end of a word (KAJ p. 84)
+h } [[:L:][:M:]] → h ;
+h → ḥ ;
+N } [[:L:][:M:]] → ṅ ;
+N → ŋ ;
+Y → ñ ;
+
+# A nasal or s before a pasangan of another class (KAJ pp. 125-128)
+n } [c j] → ñ ;
+n } [T D] → ṇ ;
+k { s → ṣ ;                      # kṣa in a word (KAJ p. 126)
+s } [c j] → ś ;
+s } k u [^[:L:][:M:]] → s ;      # not across the suffix -ku: berasku (KAJ's rules are for roots and prefixes)
+s } [T D k] → ṣ ;
+
+# pengkal after a consonant (KAJ p. 85)
+[$C - [r ŕ]] { y } $V → ỿ ;
+
+:: Null ;
+
+######################################################################
+# 3b. Murda (KAJ pp. 4-5), where a converter asks for it: ḳ g̣ c̣ j̣ ṇ
+#     th p̣ ḅ ś jñ ṟ (ꦑ ꦓ ꦖ ꦙ ꦟ ꦡ ꦦ ꦨ ꦯ ꦘ ꦬ). ʺ: every such letter of
+#     the word, closing a syllable too (KAJ p. 5, e: ṟadèṇ). ʹ: the
+#     first in the word, or none (KAJ p. 4, d). Ra only starting a
+#     syllable (r here), not cakra, layar or pa cerek (ŕ ṙ ṛ).
+#     Placeholders until section 5: Ǥ g̣, Ƥ p̣, Ŧ th, Ñ jñ.
+######################################################################
+
+$m1 = [\u02B9] ;
+$m2 = [\u02BA] ;
+# Only a murda mark starts a rule in this pass. Copy unmarked runs
+# together so linear matchers skip the table until the next mark.
+([^$mm]+) → $1 ;
+$m2 k → ḳ | \u02BA ;
+$m2 g → Ǥ | \u02BA ;
+$m2 c → X | \u02BA ;
+$m2 j → W | \u02BA ;
+$m2 n → ṇ | \u02BA ;
+$m2 ñ → Ñ | \u02BA ;
+$m2 t → Ŧ | \u02BA ;
+$m2 s → ś | \u02BA ;
+$m2 p → Ƥ | \u02BA ;
+$m2 b → ḅ | \u02BA ;
+$m2 r → ṟ | \u02BA ;
+$m1 ([ṇ ś X W]) → $1 ;                   # murda already: the first
+$m1 k → ḳ ;
+$m1 g → Ǥ ;
+$m1 c → X ;
+$m1 j → W ;
+$m1 n → ṇ ;
+$m1 ñ → Ñ ;
+$m1 t → Ŧ ;
+$m1 s → ś ;
+$m1 p → Ƥ ;
+$m1 b → ḅ ;
+$m1 r → ṟ ;
+($mm) ([[:L:][:M:]]) → $2 | $1 ;          # any other letter: on through the word
+$mm → ;
+
+:: Null ;
+
+######################################################################
+# 4. Pangkon instead of a third tier (KAJ p. 126)
+######################################################################
+
+$T = [b c d f g h j k l m n p q r s t v w x y z ʿ K G J Q C S Z D T Y H W X ñ ṅ ṇ ś ṣ ḳ ḅ ṟ Ǥ Ƥ Ŧ Ñ] ;
+$beside = [h p s f C H Ƥ] ;
+$sp = [[:Zs:] $hyphen] ;
+($T) } $sp+ [$T - $beside] [$T - [l w r y]] → $1 '/' ;
+
+:: Null ;
+
+######################################################################
+# 5. Letters
+######################################################################
+
+e → ě ;
+D } h → ḍ ' ' ;                 # ḍ h, not ḍh (ꦞ): madhhab → maḍ hab
+D → ḍ ;
+T } h → ṭ ' ' ;
+T → ṭ ;
+X → c \u0323 ;
+W → j \u0323 ;
+K → h \u032E ;                   # ḫ
+G → g \u0307 ;                   # ġ
+J → d \u0331 ;                   # ḏ
+Q → z \u0323 ;                   # ẓ
+C → t \u0331 ;                   # ṯ
+S → s \u0324 ;                   # s̤
+Z → s \u030C ;                   # š
+H → h \u0324 ;                   # h̤
+Ǥ → g \u0323 ;                   # murda (3b)
+Ƥ → p \u0323 ;
+Ŧ → t h ;
+Ñ → j ñ ;
+
+# ˆ stays only where JGST needs it: after a letter, inside a word
+[^[:L:][:M:]] { \u02C6 → ;
+\u02C6 } [^[:L:]] → ;
+
+:: NFC ;
+			]]></tRule>
+		</transform>
+	</transforms>
+</supplementalData>

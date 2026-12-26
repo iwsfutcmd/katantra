@@ -50,12 +50,12 @@ const lines: Record<string, unknown> = SOURCE ? Object.fromEntries(languages().m
 for (const f of readdirSync(join(ROOT, "schemas"))) cpSync(join(ROOT, "schemas", f), join(DIST, "schemas", f));
 cpSync(join(ROOT, "spec"), join(DIST, "spec"), { recursive: true });
 // The languages as they are written (spec/README.md, "Sources").
-for (const d of ["languages", "schemes", "keyboards", "characters", "numbers", "vectors"]) cpSync(join(ROOT, d), join(DIST, d), { recursive: true });
+for (const d of ["languages", "schemes", "keyboards", "characters", "numbers", "transforms", "words", "vectors"]) cpSync(join(ROOT, d), join(DIST, d), { recursive: true });
 // The engine as it is written, for a TypeScript project that builds its own (it takes only what it uses of it).
 cpSync(join(ROOT, "engine/src"), join(DIST, "engine/src"), { recursive: true });
 cpSync(join(ROOT, "tools/vendor.py"), join(DIST, "vendor.py"));
 cpSync(join(ROOT, "python/katantra.py"), join(DIST, "python/katantra.py"));
-for (const f of ["LICENSE-MIT", "LICENSE-APACHE", "LICENSE-DATA", "LICENSE-CC-BY-SA", "LICENSE-UNICODE"]) cpSync(join(ROOT, f), join(DIST, f));
+for (const f of ["LICENSE-MIT", "LICENSE-APACHE", "LICENSE-DATA", "LICENSE-CC-BY-SA", "LICENSE-CC-BY", "LICENSE-UNICODE"]) cpSync(join(ROOT, f), join(DIST, f));
 
 const walk = (dir: string): readonly string[] =>
   readdirSync(join(DIST, dir)).sort().flatMap((f) => {

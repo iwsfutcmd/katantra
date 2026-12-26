@@ -1,0 +1,18 @@
+{
+ "id": "jv",
+ "lists": [
+  {
+   "file": "aksara.tsv",
+   "about": "How the aksara of Javanese Wikisource and Wikipedia spell a word, and how often.",
+   "columns": {},
+   "license": "CC-BY-SA-4.0",
+   "sources": [
+    {
+     "cite": "Javanese Wikisource and Wikipedia, by their contributors: dumps of December 2026, the pages not held out",
+     "url": "https://jv.wikisource.org/"
+    }
+   ],
+   "made": "transliterasi-jawa, tools/aksara_spellings.py"
+  }
+ ]
+}

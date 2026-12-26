@@ -1,0 +1,302 @@
+# jv-Java-t-jv-latn-m0-jgst: JGST → aksara Jawa
+# JGST as in Tata Tulis Aksara Jawa (Kongres Aksara Jawa I, 2021), pp. ii-ix; "p. n" is its printed page.
+# Groups citing a page are KAJ's Traditional examples, in the JGST that jv-Latn-t-jv-latn-m0-jgst
+# makes of their PUJL, with KAJ's aksara as checked on page images.
+# JGST letters, one syllable each (pp. ii-vi)
+ka ḳa qa ga g̣a ṅa ca c̣a ja jña jạ jha ña ṭa ṭha ḍa ḍha ṇa ta tha da dha na pa p̣a ba ḅa ma ya ra ṟa la wa śa ṣa sa ha	ꦏꦑꦐꦒꦓꦔꦕꦖꦗꦘꦙꦙꦚꦛꦜꦝꦞꦟꦠꦡꦢꦣꦤꦥꦦꦧꦨꦩꦪꦫꦬꦭꦮꦯꦰꦱꦲ
+a ā i ī u ū ꜷ ṛ ṛö ḷ ḷö é ꜽ o ě	ꦄꦄꦴꦆꦇꦈꦈꦴꦎꦴꦉꦉꦴꦊꦋꦌꦍꦎꦄꦼ
+ka kā ki kī ku kū ké kꜽ ko kõ kꜹ kã kě kö	ꦏꦏꦴꦏꦶꦏꦷꦏꦸꦏꦹꦏꦺꦏꦻꦏꦺꦴꦏꦺꦵꦏꦻꦴꦏꦻꦵꦏꦼꦏꦼꦴ
+kŕa kŕě kỿa kaṙ kaṝ kaŋ kaḥ kaṃ kar/	ꦏꦿꦏꦽꦏꦾꦏꦂꦏꦂꦏꦁꦏꦃꦏꦀꦏꦫ꧀
+# / is pangkon; a visible one before a letter gets ZWNJ. Word-final consonants take the next word as pasangan
+bapak/ hibu	ꦧꦥꦏ꧀‌ꦲꦶꦧꦸ
+kěṙtas ěmas/	ꦏꦼꦂꦠꦱ꧀ꦄꦼꦩꦱ꧀
+cacaḥ	ꦕꦕꦃ
+babaṙ	ꦧꦧꦂ
+ḷgěg ḷgěg/	ꦊꦒꦼꦒ꧀ꦊꦒꦼꦒ꧀
+piraŋ2	ꦥꦶꦫꦁꧏ
+# Rekan, by the Arabic letter (DMG); two dots below where JGST has the dot-below letter
+ḫa ġa ḏa ṯa ša ẓa za ʿa fa va xa qa	ꦏ꦳ꦒ꦳ꦢ꦳ꦱ꦳ꦯ꦳ꦣ꦳ꦗ꦳ꦔ꦳ꦥ꦳ꦮ꦳ꦑ꦳ꦐ
+h̤a s̤a d̤a t̤a	ꦲ꦳ꦰ꦳ꦝ꦳ꦡ꦳
+fath̤	ꦥ꦳ꦠ꧀ꦲ꦳꧀
+ḫatḫa	ꦏ꦳ꦠ꧀ꦏ꦳
+# Any letter with cecak telu: U+20DB after it, or ꦳ itself
+k⃛a ṅ⃛a l⃛a ḳ⃛a	ꦏ꦳ꦔ꦳ꦭ꦳ꦑ꦳
+k꦳a	ꦏ꦳
+# KAJ's own JGST for rekan (p. 8, Simplified section), where it is not ambiguous
+dzikiṙ	ꦢ꦳ꦶꦏꦶꦂ
+zamzam	ꦗ꦳ꦩ꧀ꦗ꦳ꦩ꧀
+‘idul fitŕi	ꦔ꦳ꦶꦢꦸꦭ꧀ꦥ꦳ꦶꦠꦿꦶ
+faham/	ꦥ꦳ꦲꦩ꧀
+vakum/	ꦮ꦳ꦏꦸꦩ꧀
+zhohiṙ	ꦣ꦳ꦺꦴꦲꦶꦂ
+alèxa	ꦄꦭꦺꦑ꦳
+iqŕa	ꦆꦐꦿ
+idul quṙban/	ꦆꦢꦸꦭ꧀ꦐꦸꦂꦧꦤ꧀
+# KAJ's murda examples (p. 5): ḳ g̣ ṣ ś are ꦑ ꦓ ꦰ ꦯ, not rekan
+ḳaŋjěŋ śunan ḳuduś/	ꦑꦁꦗꦼꦁꦯꦸꦤꦤ꧀ꦑꦸꦢꦸꦯ꧀
+p̣aḳu alam/	ꦦꦑꦸꦄꦭꦩ꧀
+ḅudi haṙj̣a	ꦨꦸꦢꦶꦲꦂꦙ
+g̣uśthi j̣aya	ꦓꦸꦯ꧀ꦡꦶꦙꦪ
+# ˆ (or ^) before a vowel: swara there, as after a space
+maˆaf	ꦩꦄꦥ꦳꧀
+pakˆali	ꦥꦏ꧀ꦄꦭꦶ
+ma^af	ꦩꦄꦥ꦳꧀
+# Variants of KAJ's spellings: jạ (the PDF text layer) and jh for j̣; ṛě (p. ii) for ṛö
+jạya	ꦙꦪ
+jhaya	ꦙꦪ
+ṛěṅö	ꦉꦴꦔꦼꦴ
+# Wignyan and layar inside a word (p. 84)
+gajaḥ	ꦒꦗꦃ
+mahkota	ꦩꦲ꧀ꦏꦺꦴꦠ
+sawaḥ	ꦱꦮꦃ
+bŕahmana	ꦧꦿꦲ꧀ꦩꦤ
+homaḥ	ꦲꦺꦴꦩꦃ
+bahtěra	ꦧꦲ꧀ꦠꦼꦫ
+kaṙṣa	ꦏꦂꦰ
+diṙham	ꦢꦶꦂꦲꦩ꧀
+kaṙmma	ꦏꦂꦩ꧀ꦩ
+paṙṅat	ꦥꦂꦔꦠ꧀
+paṙkkiṙ	ꦥꦂꦏ꧀ꦏꦶꦂ
+kěṙña	ꦏꦼꦂꦚ
+# Cecak inside a word, pangkon, cakra, keret, pengkal (p. 85)
+kacaŋ	ꦏꦕꦁ
+baṅkit	ꦧꦔ꧀ꦏꦶꦠ꧀
+bawaŋ	ꦧꦮꦁ
+paṅkuṙ	ꦥꦔ꧀ꦏꦸꦂ
+lawaŋ	ꦭꦮꦁ
+kaṅgo	ꦏꦔ꧀ꦒꦺꦴ
+bapak	ꦧꦥꦏ꧀
+bapak, hibu	ꦧꦥꦏ꧀‌ꦲꦶꦧꦸ
+bapak.	ꦧꦥꦏ꧀꧈
+kŕasa	ꦏꦿꦱ
+pŕělu	ꦥꦽꦭꦸ
+sětỿa	ꦱꦼꦠꦾ
+# Pa cerek, nga lelet, swara dirgha (p. 67)
+ṛsik-ṛsik	ꦉꦱꦶꦏ꧀ꦉꦱꦶꦏ꧀
+ḷgěg-ḷgěg	ꦊꦒꦼꦒ꧀ꦊꦒꦼꦒ꧀
+ṛöṅö	ꦉꦴꦔꦼꦴ
+hěḷö	ꦲꦼꦋ
+# Taling tarung, wanda sigeg (p. 70)
+naṅka	ꦤꦔ꧀ꦏ
+kañca	ꦏꦚ꧀ꦕ
+taṅga	ꦠꦔ꧀ꦒ
+sakaṙyỿa	ꦱꦏꦂꦪꦾ
+hanak	ꦲꦤꦏ꧀
+sigaṙ	ꦱꦶꦒꦂ
+dal	ꦢꦭ꧀
+panaḥ	ꦥꦤꦃ
+paŋ	ꦥꦁ
+# Kata dasar (p. 97)
+massa	ꦩꦱ꧀ꦱ
+bañu	ꦧꦚꦸ
+ḷṅa	ꦊꦔ
+pŕahara	ꦥꦿꦲꦫ
+bahé	ꦧꦲꦺ
+punika	ꦥꦸꦤꦶꦏ
+waṙṇa	ꦮꦂꦟ
+pěṙllu	ꦥꦼꦂꦭ꧀ꦭꦸ
+makatěn	ꦩꦏꦠꦼꦤ꧀
+# Kata dasar: nasal before a pasangan (p. 98)
+tampa	ꦠꦩ꧀ꦥ
+taṇḍa	ꦠꦟ꧀ꦝ
+raṇḍa	ꦫꦟ꧀ꦝ
+raṅka	ꦫꦔ꧀ꦏ
+ramba	ꦫꦩ꧀ꦧ
+saṅga	ꦱꦔ꧀ꦒ
+# Ha; nasal and s before a pasangan of another class (p. 125)
+pisahan	ꦥꦶꦱꦲꦤ꧀
+tahun	ꦠꦲꦸꦤ꧀
+saha	ꦱꦲ
+pahugěran	ꦥꦲꦸꦒꦼꦫꦤ꧀
+wahana	ꦮꦲꦤ
+mahido	ꦩꦲꦶꦢꦺꦴ
+maṅkat	ꦩꦔ꧀ꦏꦠ꧀
+hiṅgiḥ	ꦲꦶꦔ꧀ꦒꦶꦃ
+haṅgo	ꦲꦔ꧀ꦒꦺꦴ
+huṅgul	ꦲꦸꦔ꧀ꦒꦸꦭ꧀
+pañcal	ꦥꦚ꧀ꦕꦭ꧀
+hañjlog	ꦲꦚ꧀ꦗ꧀ꦭꦺꦴꦒ꧀
+mañcuṙ	ꦩꦚ꧀ꦕꦸꦂ
+měśjid	ꦩꦼꦯ꧀ꦗꦶꦢ꧀
+paścima	ꦥꦯ꧀ꦕꦶꦩ
+huñjuk	ꦲꦸꦚ꧀ꦗꦸꦏ꧀
+kaṇṭoŋ	ꦏꦟ꧀ꦛꦺꦴꦁ
+paṇḍérék	ꦥꦟ꧀ꦝꦺꦫꦺꦏ꧀
+kaṇṭil	ꦏꦟ꧀ꦛꦶꦭ꧀
+ṛṇḍaŋ	ꦉꦟ꧀ꦝꦁ
+muṇḍak	ꦩꦸꦟ꧀ꦝꦏ꧀
+pěṣṭi	ꦥꦼꦰ꧀ꦛꦶ
+raṇḍu	ꦫꦟ꧀ꦝꦸ
+suṣḍuk	ꦱꦸꦰ꧀ꦝꦸꦏ꧀
+# Dental class; kṣa in a word, ksa across words; three tiers (p. 126)
+hantěb	ꦲꦤ꧀ꦠꦼꦧ꧀
+héstu	ꦲꦺꦱ꧀ꦠꦸ
+hantěŋ	ꦲꦤ꧀ꦠꦼꦁ
+mustika	ꦩꦸꦱ꧀ꦠꦶꦏ
+handum	ꦲꦤ꧀ꦢꦸꦩ꧀
+kasdu	ꦏꦱ꧀ꦢꦸ
+pěkṣa	ꦥꦼꦏ꧀ꦰ
+pakṣi	ꦥꦏ꧀ꦰꦶ
+bakṣo	ꦧꦏ꧀ꦰꦺꦴ
+pak salim	ꦥꦏ꧀ꦱꦭꦶꦩ꧀
+pak sigit	ꦥꦏ꧀ꦱꦶꦒꦶꦠ꧀
+tumbas susu	ꦠꦸꦩ꧀ꦧꦱ꧀ꦱꦸꦱꦸ
+hanak kỿahi	ꦲꦤꦏ꧀ꦏꦾꦲꦶ
+ménék klapa	ꦩꦺꦤꦺꦏ꧀ꦏ꧀ꦭꦥ
+liwat kŕětěg	ꦭꦶꦮꦠ꧀ꦏꦽꦠꦼꦒ꧀
+maṅan kwéni	ꦩꦔꦤ꧀ꦏ꧀ꦮꦺꦤꦶ
+nulis status	ꦤꦸꦭꦶꦱ꧀ꦱ꧀ꦠꦠꦸꦱ꧀
+jurusan psikologi	ꦗꦸꦫꦸꦱꦤ꧀ꦥ꧀ꦱꦶꦏꦺꦴꦭꦺꦴꦒꦶ
+# Rangkep sigeg; ya and wa with pangkon; panglancar ha (p. 127)
+smaṙt	ꦱ꧀ꦩꦂꦠ꧀
+hohakṣ	ꦲꦺꦴꦲꦏ꧀ꦰ꧀
+ménstŕuwasi	ꦩꦺꦤ꧀ꦱ꧀ꦠꦿꦸꦮꦱꦶ
+taktik dan stŕatěgi	ꦠꦏ꧀ꦠꦶꦏ꧀ꦢꦤ꧀ꦱ꧀ꦠꦿꦠꦼꦒꦶ
+boy	ꦧꦺꦴꦪ꧀
+wow	ꦮꦺꦴꦮ꧀
+joyko	ꦗꦺꦴꦪ꧀ꦏꦺꦴ
+royko	ꦫꦺꦴꦪ꧀ꦏꦺꦴ
+réynaldi	ꦫꦺꦪ꧀ꦤꦭ꧀ꦢꦶ
+luṅaha	ꦭꦸꦔꦲ
+macaha	ꦩꦕꦲ
+gawaha	ꦒꦮꦲ
+jagaha	ꦗꦒꦲ
+zahénal	ꦗ꦳ꦲꦺꦤꦭ꧀
+bahik	ꦧꦲꦶꦏ꧀
+jahuḥ	ꦗꦲꦸꦃ
+sahos	ꦱꦲꦺꦴꦱ꧀
+# Panglancar ya and wa; na before ca ja and dha tha (p. 128)
+baliya	ꦧꦭꦶꦪ
+taṅiya	ꦠꦔꦶꦪ
+mŕénéya	ꦩꦿꦺꦤꦺꦪ
+biyologi	ꦧꦶꦪꦺꦴꦭꦺꦴꦒꦶ
+géyogŕafi	ꦒꦺꦪꦺꦴꦒꦿꦥ꦳ꦶ
+kŕéyasi	ꦏꦿꦺꦪꦱꦶ
+turuwa	ꦠꦸꦫꦸꦮ
+mětuwa	ꦩꦼꦠꦸꦮ
+mlěbuwa	ꦩ꧀ꦭꦼꦧꦸꦮ
+buwat	ꦧꦸꦮꦠ꧀
+suwatu	ꦱꦸꦮꦠꦸ
+pěluwaŋ	ꦥꦼꦭꦸꦮꦁ
+kañji	ꦏꦚ꧀ꦗꦶ
+kuñcuŋ	ꦏꦸꦚ꧀ꦕꦸꦁ
+kěṇḍil	ꦏꦼꦟ꧀ꦝꦶꦭ꧀
+# Sa before dha tha ca ja ka; ka with pasangan ṣa (p. 129)
+kaṣḍut	ꦏꦰ꧀ꦝꦸꦠ꧀
+miṣkin	ꦩꦶꦰ꧀ꦏꦶꦤ꧀
+maṣkěṙ	ꦩꦰ꧀ꦏꦼꦂ
+muṣkil	ꦩꦸꦰ꧀ꦏꦶꦭ꧀
+pakṣa	ꦥꦏ꧀ꦰ
+mukṣa	ꦩꦸꦏ꧀ꦰ
+# Hanuswara prefixes (pp. 100-101)
+nantaŋ	ꦤꦤ꧀ꦠꦁ
+ñamběṙ	ꦚꦩ꧀ꦧꦼꦂ
+ṅěliṙ	ꦔꦼꦭꦶꦂ
+ṅédan	ꦔꦺꦢꦤ꧀
+ṅŕusak	ꦔꦿꦸꦱꦏ꧀
+ṅlamaṙ	ꦔ꧀ꦭꦩꦂ
+ṅỿakinaké	ꦔꦾꦏꦶꦤꦏꦺ
+mulaŋ	ꦩꦸꦭꦁ
+ñulik	ꦚꦸꦭꦶꦏ꧀
+maṅan	ꦩꦔꦤ꧀
+handadi	ꦲꦤ꧀ꦢꦢꦶ
+haṇḍěḍěṙ	ꦲꦟ꧀ꦝꦼꦝꦼꦂ
+hambuwaŋ	ꦲꦩ꧀ꦧꦸꦮꦁ
+paněmbaḥ	ꦥꦤꦼꦩ꧀ꦧꦃ
+pañěrat	ꦥꦚꦼꦫꦠ꧀
+# Rekan (p. 68)
+ḫutbaḥ	ꦏ꦳ꦸꦠ꧀ꦧꦃ
+pak ḫatib	ꦥꦏ꧀ꦏ꦳ꦠꦶꦧ꧀
+ḏikiṙ	ꦢ꦳ꦶꦏꦶꦂ
+zamzam	ꦗ꦳ꦩ꧀ꦗ꦳ꦩ꧀
+ġafuṙ	ꦒ꦳ꦥ꦳ꦸꦂ
+faham	ꦥ꦳ꦲꦩ꧀
+vakum	ꦮ꦳ꦏꦸꦩ꧀
+ṯanawiyaḥ	ꦱ꦳ꦤꦮꦶꦪꦃ
+s̤abaṙ	ꦰ꦳ꦧꦂ
+šarat	ꦯ꦳ꦫꦠ꧀
+ẓohiṙ	ꦣ꦳ꦺꦴꦲꦶꦂ
+# Seselan -in- with -an; panambang -a (p. 104)
+kaṇḍa	ꦏꦟ꧀ꦝ
+kaṇḍaha	ꦏꦟ꧀ꦝꦲ
+rumaṅsa	ꦫꦸꦩꦔ꧀ꦱ
+rumaṅsaha	ꦫꦸꦩꦔ꧀ꦱꦲ
+sinamakan	ꦱꦶꦤꦩꦏꦤ꧀
+tiniṇḍihan	ꦠꦶꦤꦶꦟ꧀ꦝꦶꦲꦤ꧀
+linakonan	ꦭꦶꦤꦏꦺꦴꦤꦤ꧀
+tinampanan	ꦠꦶꦤꦩ꧀ꦥꦤꦤ꧀
+pinayuṅan	ꦥꦶꦤꦪꦸꦔꦤ꧀
+winěḍakan	ꦮꦶꦤꦼꦝꦏꦤ꧀
+# Panambang -i and -an: no doubled consonant in Traditional (p. 108)
+ñŕiyosi	ꦚꦿꦶꦪꦺꦴꦱꦶ
+digaṇḍuli	ꦢꦶꦒꦟ꧀ꦝꦸꦭꦶ
+kaḷbětan	ꦏꦊꦧꦼꦠꦤ꧀
+tinulisan	ꦠꦶꦤꦸꦭꦶꦱꦤ꧀
+karatanan	ꦏꦫꦠꦤꦤ꧀
+tinibanan	ꦠꦶꦤꦶꦧꦤꦤ꧀
+# Ater-ater dak- before a root with s: kṣa across the prefix (p. 117)
+dakṣloñjoraké	ꦢꦏ꧀ꦰ꧀ꦭꦺꦴꦚ꧀ꦗꦺꦴꦫꦏꦺ
+# This transform's choices: numbers, punctuation and the rest, from the PUJL cases
+maḫluk	ꦩꦏ꦳꧀ꦭꦸꦏ꧀
+zaman	ꦗ꦳ꦩꦤ꧀
+fikiṙ	ꦥ꦳ꦶꦏꦶꦂ
+vokal	ꦮ꦳ꦺꦴꦏꦭ꧀
+xěnon	ꦑ꦳ꦼꦤꦺꦴꦤ꧀
+quran	ꦐꦸꦫꦤ꧀
+ḫusus	ꦏ꦳ꦸꦱꦸꦱ꧀
+ġahib	ꦒ꦳ꦲꦶꦧ꧀
+ṯunami	ꦱ꦳ꦸꦤꦩꦶ
+s̤alat	ꦰ꦳ꦭꦠ꧀
+h̤aji	ꦲ꦳ꦗꦶ
+jumʿat	ꦗꦸꦩ꧀ꦔ꦳ꦠ꧀
+kaʿbaḥ	ꦏꦔ꦳꧀ꦧꦃ
+ṅajak abdul	ꦔꦗꦏ꧀ꦄꦧ꧀ꦢꦸꦭ꧀
+hagama islam	ꦲꦒꦩꦆꦱ꧀ꦭꦩ꧀
+hundaŋ-undaŋ	ꦲꦸꦤ꧀ꦢꦁꦈꦤ꧀ꦢꦁ
+haku maṅan sěga.	ꦲꦏꦸꦩꦔꦤ꧀ꦱꦼꦒ꧉
+hanak ṅlumpuk	ꦲꦤꦏ꧀ꦔ꧀ꦭꦸꦩ꧀ꦥꦸꦏ꧀
+běnik klambi	ꦧꦼꦤꦶꦏ꧀ꦏ꧀ꦭꦩ꧀ꦧꦶ
+wis mlěbu	ꦮꦶꦱ꧀ꦩ꧀ꦭꦼꦧꦸ
+pělabuhan/ gdanṣk	ꦥꦼꦭꦧꦸꦲꦤ꧀‌ꦒ꧀ꦢꦤ꧀ꦰ꧀ꦏ꧀
+homaḥ-homaḥ	ꦲꦺꦴꦩꦃꦲꦺꦴꦩꦃ
+piraŋ-piraŋ	ꦥꦶꦫꦁꦥꦶꦫꦁ
+ḍaṙmma	ꦝꦂꦩ꧀ꦩ
+ṅabduṙrahman	ꦔꦧ꧀ꦢꦸꦂꦫꦲ꧀ꦩꦤ꧀
+sastŕa	ꦱꦱ꧀ꦠꦿ
+takṣiḥ	ꦠꦏ꧀ꦰꦶꦃ
+ḍuwit	ꦝꦸꦮꦶꦠ꧀
+ñañi	ꦚꦚꦶ
+ṅaṅa	ꦔꦔ
+jam 3	ꦗꦩ꧀ ꧇꧓꧇
+10.000	꧇꧑꧐꧐꧐꧐꧇
+taṅgal 17 maṛt 2020	ꦠꦔ꧀ꦒꦭ꧀ ꧇꧑꧗꧇ ꦩꦉꦠ꧀ ꧇꧒꧐꧒꧐꧇
+ḍéwéké kaṇḍa, “hora sida”.	ꦝꦺꦮꦺꦏꦺꦏꦟ꧀ꦝ꧇ꦲꦺꦴꦫꦱꦶꦢ꧇꧉
+ra,ma, sulaṙtta	ꦫ꧈ꦩ꧈ ꦱꦸꦭꦂꦠ꧀ꦠ
+c̣andŕa	ꦖꦤ꧀ꦢꦿ
+j̣anaka	ꦙꦤꦏ
+allaḥ hakbaṙ	ꦄꦭ꧀ꦭꦃꦲꦏ꧀ꦧꦂ
+maˆaf	ꦩꦄꦥ꦳꧀
+pakˆali	ꦥꦏ꧀ꦄꦭꦶ
+aku	ꦄꦏꦸ
+běrasku	ꦧꦼꦫꦱ꧀ꦏꦸ
+tasku.	ꦠꦱ꧀ꦏꦸ꧉
+sěrat rama	ꦱꦼꦫꦠ꧀ꦫꦩ
+pěpět	ꦥꦼꦥꦼꦠ꧀
+
+# Cecak telu after a dotted letter (as ꦳ before NFD); ‘ain after a mark; pangkon before an apostrophe; pangkon and pada lungsi; a hyphen after /
+ḳ꦳i	ꦑ꦳ꦶ
+ṭ꦳a	ꦛ꦳
+mé'raj	ꦩꦺꦔ꦳꧀ꦫꦗ꧀
+maṅan'	ꦩꦔꦤ꧀'
+maṅan/.	ꦩꦔꦤ꧀꧉
+d/-ṅp	ꦢ꧀‌ꦔ꧀ꦥ꧀
+# Single quotation marks are pada piseleh (KAJ p. 33); 2 or ² after a letter is pangrangkep (p. 34)
+těmbuŋ ‘sěga’ hiku	ꦠꦼꦩ꧀ꦧꦸꦁ꧌ꦱꦼꦒ꧍ꦲꦶꦏꦸ
+‘haku maṅan’ jaré	꧌ꦲꦏꦸꦩꦔꦤ꧀꧍ꦗꦫꦺ
+ʿidul	ꦔ꦳ꦶꦢꦸꦭ꧀
+piraŋ²	ꦥꦶꦫꦁꧏ
+quṙʿan	ꦐꦸꦂꦔ꦳ꦤ꧀
+# Mixed scripts and spaces outside the transform (one way)
+東京 sapa Αθήνα	東京 ꦱꦥ Αθήνα
+東京 αβγ	東京 αβγ
+sapa 🦉 東京	ꦱꦥ 🦉 東京

@@ -59,6 +59,9 @@ of its `tag`, `latin` in Latin letters, `strict` letter for letter where that di
 `tag` is Latin script `latin` is left out where it is the `text`; in any other, a word without it has no known reading. `built`
 marks what no source gives in that form. Not CC0 (`numbers/README.md`).
 
+`words/<id>/` holds lists of a language's words as TSV, and `lists.json` what each column is and each list's licence
+(`words/README.md`). `transforms/` holds transforms between scripts in CLDR's XML, for ICU or ICU4X (`transforms/README.md`).
+
 **Versions.** `format` grows only when a file no longer means to an old engine what it means to a new one: a key an old
 engine would pass over wrongly counts, a word more in a lexicon does not. Releases are numbered apart from it. A release
 holds data, engine and tables that were tested together.
