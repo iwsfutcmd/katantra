@@ -747,7 +747,7 @@ Every one REVIEW; vectors `realise/hbo/article/unwritten`, `construct-i/2ms`, `m
   wayyiqtol's 1cs (וָאֶשְׁמַע), the 1cs prefix before a shewa (אֲדַבֵּר, אֲכַבֵּד), the hollow verbs' -î and -û (קוּמִי,
   שׁוּבִי, קוּמוּ, יָקוּמוּ), the cohortative (נְדַבְּרָה, נַעֲלֶה) and the 3fp (תְּדַבֵּרְנָה). Built with the gate
   builder; every form is the rules' and was read against the Codex's or a paradigm's. Readings by
-  nabu.audio.pointing, the stress corrected where its rules erred (the readings stress what the Codex accents:
+  schemes/tiberian.yaml's `rewrites.reading` (then Nabu's), the stress corrected where its rules erred (the readings stress what the Codex accents:
   עַבְדֵיהֶם final, בָּנֶ֫יהָ, תִּשְׁמַ֫עְנָה, יָק֫וּמוּ); REVIEW. Atoms on fewer than two lesson words: main 59 → 54,
   closed-first 82 → 62.
 - Forms the rules gave wrong, so left out (each a rule to fix, issue #63's follow-up; fixed by issue #241, below): the construct of עֵץ (עְצֵי for
@@ -790,7 +790,7 @@ vectors/realise-hbo.json; `nabu forms`: 3,649 tokens given, 61 listed (3,648 and
 - **שֵׁם before -ḵā** was right: the rules give שִׁמְךָ out of pause and שְׁמֶךָ in it. The gate builder had copied the
   course's pausal שְּׁמֶךָ (u06, its dagesh after מַה־). It now copies no token read in a `context`, and first one
   written as core spells it (Nabu's pipeline/src/nabu/gate_builder.py; shared code, every course's builds).
-- **nabu.audio.pointing's stress rules** (where no accent says): the heavy suffixes and the perfect's -tem are final
+- **The stress rules of schemes/tiberian.yaml's `rewrites.reading`** (then Nabu's) (where no accent says): the heavy suffixes and the perfect's -tem are final
   (diḇrêhem, ûšəmartem; the segolate rule had stressed the ê), the weqatal's -tî and -tā final (wəšāmartî), a hollow
   verb's -û after its long vowel and the -nâ after -ê- not (qû́mû, yāḇṓʾû, təšûḇếnâ). The readings of #63's lines were
   corrected by hand already; nothing pinned changes. Reading the rules' computed stress instead is not done.
