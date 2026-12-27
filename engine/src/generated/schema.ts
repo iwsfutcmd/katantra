@@ -815,7 +815,7 @@ export interface MergeOn {
   readonly opens?: UdFeatures2;
   readonly among?: Among;
   /**
-   * In a phrase, with `rel` and `controller`: a head these conditions hold of, read with its dependent by `controller`, must have a word by this relation (ADR 0188, Proposed: sk's -l form with a first or second person subject takes its auxiliary, ja som bola, never ja bola; a third person none). As a verb frame's `required` slot, but asked by what the head and its subject are, not by the head's lexeme. Says nothing where the head has no dependent by `controller` (a subject left out).
+   * In a phrase, with `rel` and `controller`: a head these conditions hold of, read with its dependent by `controller`, must have a word by this relation (ADR 0188: sk's -l form with a first or second person subject takes its auxiliary, ja som bola, never ja bola; a third person none). As a verb frame's `required` slot, but asked by what the head and its subject are, not by the head's lexeme. Says nothing where the head has no dependent by `controller` (a subject left out).
    */
   readonly required?: true;
   /**

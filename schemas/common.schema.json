@@ -453,14 +453,14 @@
           "$ref": "#/$defs/UdRelation"
         },
         "opens": {
-          "description": "In a phrase, values its host word may also have because of this word, where neither has a value of the feature (ADR 0189, Proposed: a chg numeral leaves its noun singular, or takes it in the plural for emphasis, Eckmann 1966 §94: toqquz at, toqquz atlar; bir, singular itself, opens none). Read by core `phraseVariants` alone, so the accept sets take both: the host is made with the values by the one merge, and what agrees with it follows.",
+          "description": "In a phrase, values its host word may also have because of this word, where neither has a value of the feature (ADR 0189: a chg numeral leaves its noun singular, or takes it in the plural for emphasis, Eckmann 1966 §94: toqquz at, toqquz atlar; bir, singular itself, opens none). Read by core `phraseVariants` alone, so the accept sets take both: the host is made with the values by the one merge, and what agrees with it follows.",
           "$ref": "#/$defs/UdFeatures"
         },
         "among": {
           "$ref": "#/$defs/Among"
         },
         "required": {
-          "description": "In a phrase, with `rel` and `controller`: a head these conditions hold of, read with its dependent by `controller`, must have a word by this relation (ADR 0188, Proposed: sk's -l form with a first or second person subject takes its auxiliary, ja som bola, never ja bola; a third person none). As a verb frame's `required` slot, but asked by what the head and its subject are, not by the head's lexeme. Says nothing where the head has no dependent by `controller` (a subject left out).",
+          "description": "In a phrase, with `rel` and `controller`: a head these conditions hold of, read with its dependent by `controller`, must have a word by this relation (ADR 0188: sk's -l form with a first or second person subject takes its auxiliary, ja som bola, never ja bola; a third person none). As a verb frame's `required` slot, but asked by what the head and its subject are, not by the head's lexeme. Says nothing where the head has no dependent by `controller` (a subject left out).",
           "const": true
         },
         "agrees": {
