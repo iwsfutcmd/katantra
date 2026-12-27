@@ -2699,7 +2699,13 @@
    "expected": {
     "ok": true,
     "value": {
-     "found": [],
+     "found": [
+      {
+       "n": 2,
+       "head": 3,
+       "rel": "obj"
+      }
+     ],
      "unsettled": [
       {
        "n": 1,
@@ -2717,7 +2723,7 @@
      ]
     }
    },
-   "note": "s.cf04.15: a plural object takes -lar too: unsettled."
+   "note": "s.cf04.15: a plural object takes -lar too: the subject is unsettled."
   },
   {
    "id": "find-heads/uz/s.cv07.10",
@@ -2769,6 +2775,526 @@
     }
    },
    "note": "s.cv07.10: a third person: the verb's zero marks it."
+  },
+  {
+   "id": "find-heads/uz/frame-obj",
+   "op": "find-heads",
+   "args": {
+    "lang": "uz",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:men",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:nom"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:olma",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:nom"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:olmoq",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:past"
+       },
+       {
+        "lexeme": "lexeme:past-1sg"
+       }
+      ]
+     }
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "found": [
+      {
+       "n": 1,
+       "head": 3,
+       "rel": "nsubj"
+      },
+      {
+       "n": 2,
+       "head": 3,
+       "rel": "obj"
+      }
+     ],
+     "unsettled": []
+    }
+   },
+   "note": "frame-obj: an indefinite object, in the nominative, by the verb's frame (ADR 0186)."
+  },
+  {
+   "id": "find-heads/uz/frame-either",
+   "op": "find-heads",
+   "args": {
+    "lang": "uz",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:olma",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:nom"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:olmoq",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:past"
+       },
+       {
+        "lexeme": "lexeme:p3"
+       }
+      ]
+     }
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "found": [],
+     "unsettled": []
+    }
+   },
+   "note": "frame-either: the subject or the object: unsettled, so nothing is found."
+  },
+  {
+   "id": "find-heads/uz/frame-beside",
+   "op": "find-heads",
+   "args": {
+    "lang": "uz",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ota",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:poss-1sg"
+       },
+       {
+        "lexeme": "lexeme:nom"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:choy",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:nom"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ichmoq",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:pres"
+       },
+       {
+        "lexeme": "lexeme:pres-3sg"
+       }
+      ]
+     }
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "found": [
+      {
+       "n": 1,
+       "head": 3,
+       "rel": "nsubj"
+      },
+      {
+       "n": 2,
+       "head": 3,
+       "rel": "obj"
+      }
+     ],
+     "unsettled": []
+    }
+   },
+   "note": "frame-beside: an object with no ending stands right before its verb, so the first is the subject."
+  },
+  {
+   "id": "find-heads/uz/frame-joined",
+   "op": "find-heads",
+   "args": {
+    "lang": "uz",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:men",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:nom"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:quti",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:nom"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:va"
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:divan",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:nom"
+       }
+      ]
+     },
+     {
+      "n": 5,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:olmoq",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:past"
+       },
+       {
+        "lexeme": "lexeme:past-1sg"
+       }
+      ]
+     }
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "found": [
+      {
+       "n": 1,
+       "head": 5,
+       "rel": "nsubj"
+      }
+     ],
+     "unsettled": [
+      {
+       "n": 2,
+       "heads": [
+        {
+         "head": 5,
+         "rel": "obj"
+        }
+       ],
+       "joined": true
+      },
+      {
+       "n": 4,
+       "heads": [
+        {
+         "head": 5,
+         "rel": "obj"
+        }
+       ],
+       "joined": true
+      }
+     ]
+    }
+   },
+   "note": "frame-joined: two objects a conjunction joins: one place, two words, unsettled."
+  },
+  {
+   "id": "find-heads/uz/frame-nsubj",
+   "op": "find-heads",
+   "args": {
+    "lang": "uz",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:olma",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:nom"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:juda"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:qimmat"
+       }
+      ]
+     }
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "found": [
+      {
+       "n": 1,
+       "head": 3,
+       "rel": "nsubj"
+      }
+     ],
+     "unsettled": []
+    }
+   },
+   "note": "frame-nsubj: a noun subject the predicate shows nothing of, by its frame (`alone`)."
+  },
+  {
+   "id": "find-heads/uz/frame-amod",
+   "op": "find-heads",
+   "args": {
+    "lang": "uz",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:bobur",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:nom"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:yaxshi"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:bola",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:nom"
+       }
+      ]
+     }
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "found": [],
+     "unsettled": []
+    }
+   },
+   "note": "frame-amod: an adjective before a noun is no predicate."
+  },
+  {
+   "id": "find-heads/uz/frame-izofa",
+   "op": "find-heads",
+   "args": {
+    "lang": "uz",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:avtobus",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:nom"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:bekat",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:poss-3"
+       },
+       {
+        "lexeme": "lexeme:nom"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:yaqin"
+       }
+      ]
+     }
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "found": [
+      {
+       "n": 2,
+       "head": 3,
+       "rel": "nsubj"
+      }
+     ],
+     "unsettled": []
+    }
+   },
+   "note": "frame-izofa: the subject is the stop: the noun before it says what kind of stop."
+  },
+  {
+   "id": "find-heads/uz/frame-case",
+   "op": "find-heads",
+   "args": {
+    "lang": "uz",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ona",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:nom"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:uchun"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:olma",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:nom"
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:olmoq",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:past"
+       },
+       {
+        "lexeme": "lexeme:past-1sg"
+       }
+      ]
+     }
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "found": [
+      {
+       "n": 3,
+       "head": 4,
+       "rel": "obj"
+      }
+     ],
+     "unsettled": []
+    }
+   },
+   "note": "frame-case: a postposition's noun is no object."
   },
   {
    "id": "phrase-variants/uz/drop-verb",
@@ -3270,6 +3796,458 @@
     "value": []
    },
    "note": "*bu,nom *kitob,nom: asked by nothing its gloss says: bu alone."
+  },
+  {
+   "id": "phrase-puts/uz/drink",
+   "op": "phrase-puts",
+   "args": {
+    "lang": "uz",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:choy",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:nom"
+       }
+      ],
+      "head": 2,
+      "rel": "obj"
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ichmoq",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:imp"
+       }
+      ]
+     }
+    ],
+    "n": 1,
+    "lexemes": [
+     "lexeme:suv",
+     "lexeme:som"
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": [
+     {
+      "lexeme": "lexeme:suv",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "suv"
+        }
+       },
+       {
+        "n": 2,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "ich+ing"
+        }
+       }
+      ]
+     },
+     {
+      "lexeme": "lexeme:som",
+      "absurd": true,
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "soʻm"
+        }
+       },
+       {
+        "n": 2,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "ich+ing"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "note": "drink: ichmoq's object expects a drink."
+  },
+  {
+   "id": "phrase-puts/uz/dear",
+   "op": "phrase-puts",
+   "args": {
+    "lang": "uz",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:olma",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:nom"
+       }
+      ],
+      "head": 2,
+      "rel": "nsubj"
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:qimmat"
+       }
+      ]
+     }
+    ],
+    "n": 1,
+    "lexemes": [
+     "lexeme:mashina",
+     "lexeme:singil"
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": [
+     {
+      "lexeme": "lexeme:mashina",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "mashina"
+        }
+       },
+       {
+        "n": 2,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "qimmat"
+        }
+       }
+      ]
+     },
+     {
+      "lexeme": "lexeme:singil",
+      "absurd": true,
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "singil"
+        }
+       },
+       {
+        "n": 2,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "qimmat"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "note": "dear: a predicate adjective expects something with a price."
+  },
+  {
+   "id": "phrase-puts/uz/rain",
+   "op": "phrase-puts",
+   "args": {
+    "lang": "uz",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:qish",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:loc"
+       }
+      ],
+      "head": 3,
+      "rel": "obl"
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:yomgir",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:nom"
+       }
+      ],
+      "head": 3,
+      "rel": "nsubj"
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:yogmoq",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:pres"
+       },
+       {
+        "lexeme": "lexeme:pres-3sg"
+       }
+      ]
+     }
+    ],
+    "n": 1,
+    "lexemes": [
+     "lexeme:bahor",
+     "lexeme:divan"
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": [
+     {
+      "lexeme": "lexeme:bahor",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "bahor+da"
+        }
+       },
+       {
+        "n": 2,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "yomgʻir"
+        }
+       },
+       {
+        "n": 3,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "yogʻ+a+di"
+        }
+       }
+      ]
+     },
+     {
+      "lexeme": "lexeme:divan",
+      "absurd": true,
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "divan+da"
+        }
+       },
+       {
+        "n": 2,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "yomgʻir"
+        }
+       },
+       {
+        "n": 3,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "yogʻ+a+di"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "note": "rain: what falls, and when or where."
+  },
+  {
+   "id": "phrase-puts/uz/give",
+   "op": "phrase-puts",
+   "args": {
+    "lang": "uz",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:men",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:nom"
+       }
+      ],
+      "head": 4,
+      "rel": "nsubj"
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:dost",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:dat"
+       }
+      ],
+      "head": 4,
+      "rel": "iobj"
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:kitob",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:acc"
+       }
+      ],
+      "head": 4,
+      "rel": "obj"
+     },
+     {
+      "n": 4,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:bermoq",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:past"
+       },
+       {
+        "lexeme": "lexeme:past-1sg"
+       }
+      ]
+     }
+    ],
+    "n": 2,
+    "lexemes": [
+     "lexeme:ona",
+     "lexeme:stol"
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": [
+     {
+      "lexeme": "lexeme:ona",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "men"
+        }
+       },
+       {
+        "n": 2,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "ona+ga"
+        }
+       },
+       {
+        "n": 3,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "kitob+ni"
+        }
+       },
+       {
+        "n": 4,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "ber+di+m"
+        }
+       }
+      ]
+     },
+     {
+      "lexeme": "lexeme:stol",
+      "absurd": true,
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "men"
+        }
+       },
+       {
+        "n": 2,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "stol+ga"
+        }
+       },
+       {
+        "n": 3,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "kitob+ni"
+        }
+       },
+       {
+        "n": 4,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "ber+di+m"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "note": "give: the one given to, in the dative (`iobj`)."
   }
  ]
 }

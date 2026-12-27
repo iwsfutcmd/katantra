@@ -11,7 +11,7 @@ import { readFileSync } from "node:fs";
 import { resolve } from "node:path";
 import type { LanguageDeclaration, Lexicon } from "../../engine/src/index.ts";
 import { parse } from "yaml";
-import { compileLanguage, compileSpeller, findHeads, phraseVariants, realisePhrase, spell, type PhraseRealisedWord, type PhraseWord } from "../../engine/src/index.ts";
+import { compileLanguage, compileSpeller, findHeads, phraseVariants, putsAt, realisePhrase, spell, type PhraseRealisedWord, type PhraseWord } from "../../engine/src/index.ts";
 import { readOrthography, writeNote, writeVectors } from "../sources.ts";
 
 const ROOT = resolve(import.meta.dirname, "../..");
@@ -154,6 +154,11 @@ const FOUND = [
   ["s.u03.1", "aku av,*mangan", "a plain subject and its plain verb: the head agrees in honour"],
   ["s.u07.25", "aku av,*ngajak *kanca,ku dolan", "a subject two verbs would take: unsettled until stated"],
   ["s.u09.72", "panjenengan sare", "an honoured subject and its verb"],
+  ["frame-obj", "ibu av,*tuku roti kanggo bapak", "a noun's place in the verb's frame (ADR 0186); a preposition's noun has none"],
+  ["frame-owner", "*anak,e guru av,*maca buku", "the owner after what is owned is no argument"],
+  ["frame-passive", "*roti,e di,*mangan ibu", "a passive: what is eaten its subject, who eats after it"],
+  ["frame-command", "*teh,e *ngombe,imp.pass", "a command about the thing done"],
+  ["frame-for", "ibu av,*nggoreng,ake adhi iwak", "-aké: the object is who it is done for, and the verb's frame says nothing of it"],
 ] as const;
 for (const [id, spec, why] of FOUND) {
   const words = parsePhrase(spec);
@@ -199,6 +204,37 @@ for (const [id, spec, why, asked] of VARIANTS as readonly (readonly [string, str
   const self = made.ok ? spelled(made.value) : "✗";
   const text = !r.ok ? `✗ ${r.error.kind}` : r.value.length === 0 ? "none" : r.value.map((x) => spelled(x.words)).join("<br>");
   out += `| ${self}: ${why} | ${text} |\n`;
+}
+
+out += `
+## A noun put in another's place
+
+A composed sentence may put another noun in a noun's place (engine \`putsAt\`). A head's \`frame\` (ADR 0186, REVIEW)
+names the classes of meaning (\`semanticClasses\`) each of its slots expects: a noun that has classes and none of these is
+marked absurd, never refused (the owner: absurd is fine, ungrammatical is not). A passive has its slots moved (\`alternations\`): its subject is what the active takes as its object.
+
+| phrase | offered | the puts |
+|---|---|---|
+`;
+const PUTS = [
+  ["eat", "aku av,*mangan roti", 3, ["lexeme:gedhang", "lexeme:kursi"], "mangan's object expects food"],
+  ["sleep", "*kucing,e turu", 1, ["lexeme:bocah", "lexeme:kursi"], "turu's subject expects a person or an animal"],
+  ["passive", "*roti,e di,*mangan ibu", 1, ["lexeme:gedhang", "lexeme:guru"], "a passive's subject is the eaten"],
+  ["passive-agent", "*roti,e di,*mangan ibu", 3, ["lexeme:kucing", "lexeme:kursi"], "and the eater stands after it"],
+  ["command", "*teh,e *ngombe,imp.pass", 1, ["lexeme:kopi", "lexeme:kabar"], "a command about the thing done"],
+] as const;
+for (const [id, spec, n, offered, why] of PUTS) {
+  const given = parsePhrase(spec);
+  const heads = findHeads(lang.value, given, { spellings: false });
+  const words = given.map((w) => {
+    const f = heads.ok ? heads.value.found.find((x) => x.n === w.n) : undefined;
+    return f === undefined ? w : { ...w, head: f.head, rel: f.rel };
+  });
+  const r = putsAt(lang.value, words, n, offered, { spellings: false });
+  const shown = r.ok ? r.value.map((x) => ({ lexeme: x.lexeme, ...(x.absurd === true && { absurd: true }), words: x.words.map((w) => ({ n: w.n, added: w.added, removed: w.removed, realisation: { form: w.realisation.form } })) })) : [];
+  vectors.push({ id: `phrase-puts/jv/${id}`, op: "phrase-puts", args: { lang: "jv", words, n, lexemes: offered, spellings: false }, expected: r.ok ? { ok: true, value: shown } : { ok: false, error: r.error }, note: `${id}: ${why}.` });
+  const text = !r.ok ? `✗ ${r.error.kind}` : r.value.length === 0 ? "none" : r.value.map((x) => `${spelled(x.words)}${x.absurd === true ? " (absurd)" : ""}`).join("<br>");
+  out += `| ${id}: ${why} | ${offered.map((o) => `\`${short(o)}\``).join(", ")} | ${text} |\n`;
 }
 
 writeNote("jv", "phrases", out);

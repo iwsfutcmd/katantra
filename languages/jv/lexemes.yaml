@@ -11,23 +11,27 @@ provenance: {author: 'llm:claude@jv-draft-v1', status: draft}
 lexemes:
 - id: lexeme:adhem
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person, animal, body, food, drink, place, nature, weather, time, vehicle, clothing, artefact]}}  # REVIEW (ADR 0186)
   feats: {Polite: Infm}
   concept: concept:cold
   gloss: {en: 'cold, cool'}
   form: adhem
 - id: lexeme:adhi
   pos: NOUN
+  semantic: [person]  # REVIEW
   concept: concept:sibling
   gloss: {en: younger brother or sister}
   form: adhi
 - id: lexeme:adoh
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person, animal, body, food, drink, place, nature, time, vehicle, clothing, artefact, text, event]}}  # REVIEW (ADR 0186)
   feats: {Polite: Infm}
   concept: concept:far
   gloss: {en: far}
   form: adoh
 - id: lexeme:adol
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], expects: [animal, food, drink, place, nature, vehicle, clothing, artefact, text, money]}}  # REVIEW (ADR 0186)
   classes: [bare-active]
   feats: {Polite: Infm}
   concept: concept:sell
@@ -39,6 +43,7 @@ lexemes:
   - {feats: {Voice: Pass}, stem: dol, status: listed, statement: {author: 'llm:claude@jv-draft-v1', status: draft}}
 - id: lexeme:adus
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person, animal]}}  # REVIEW (ADR 0186)
   requires: []
   classes: [no-voice, salin-swara]
   concept: concept:bathe
@@ -46,6 +51,7 @@ lexemes:
   form: adus
 - id: lexeme:ageng
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person, animal, body, food, place, nature, weather, vehicle, clothing, artefact, text, money, saying, event]}}  # REVIEW (ADR 0186)
   feats: {Polite: Form}
   concept: concept:big
   gloss: {en: big}
@@ -93,6 +99,7 @@ lexemes:
   form: aku
 - id: lexeme:alit
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person, animal, body, food, place, nature, weather, vehicle, clothing, artefact, text, money, saying, event]}}  # REVIEW (ADR 0186)
   feats: {Polite: Form}
   concept: concept:small
   gloss: {en: 'small, little'}
@@ -111,6 +118,7 @@ lexemes:
   form: amargi
 - id: lexeme:amerika
   pos: PROPN
+  semantic: [place]  # REVIEW
   gloss: {en: America}
   form: ˆAmérika
 - id: lexeme:an
@@ -132,11 +140,13 @@ lexemes:
   form: ana
 - id: lexeme:anak
   pos: NOUN
+  semantic: [person]  # REVIEW
   concept: concept:child
   gloss: {en: child (son or daughter)}
   form: anak
 - id: lexeme:anem
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person, animal]}}  # REVIEW (ADR 0186)
   feats: {Polite: Form}
   concept: concept:young
   gloss: {en: young}
@@ -174,36 +184,42 @@ lexemes:
   form: arep
 - id: lexeme:arta
   pos: NOUN
+  semantic: [money]  # REVIEW
   feats: {Polite: Form}
   concept: concept:money
   gloss: {en: money}
   form: arta
 - id: lexeme:asma
   pos: NOUN
+  semantic: [saying]  # REVIEW
   feats: {Polite: Elev}
   concept: concept:name
   gloss: {en: name (honouring)}
   form: asma
 - id: lexeme:asrep
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person, animal, body, food, drink, place, nature, weather, time, vehicle, clothing, artefact]}}  # REVIEW (ADR 0186)
   feats: {Polite: Form}
   concept: concept:cold
   gloss: {en: 'cold, cool'}
   form: asrep
 - id: lexeme:asta
   pos: NOUN
+  semantic: [body]  # REVIEW
   feats: {Polite: Elev}
   concept: concept:hand
   gloss: {en: 'hand, arm (honouring)'}
   form: asta
 - id: lexeme:asu
   pos: NOUN
+  semantic: [animal]  # REVIEW
   feats: {Polite: Infm}
   concept: concept:dog
   gloss: {en: dog}
   form: asu
 - id: lexeme:atur
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person]}}  # REVIEW (ADR 0186)
   feats: {Polite: Humb}
   concept: concept:give
   gloss: {en: 'give, offer (to someone honoured)'}
@@ -225,18 +241,21 @@ lexemes:
   - {form: N}
 - id: lexeme:awan
   pos: NOUN
+  semantic: [time]  # REVIEW
   feats: {Polite: Infm}
   concept: concept:midday
   gloss: {en: 'midday, daytime'}
   form: awan
 - id: lexeme:awis
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [animal, food, drink, place, nature, vehicle, clothing, artefact, text, money, event]}}  # REVIEW (ADR 0186)
   feats: {Polite: Form}
   concept: concept:dear
   gloss: {en: expensive}
   form: awis
 - id: lexeme:ayam
   pos: NOUN
+  semantic: [animal, food]  # REVIEW
   feats: {Polite: Form}
   concept: concept:chicken
   gloss: {en: chicken}
@@ -254,6 +273,7 @@ lexemes:
   form: badhé
 - id: lexeme:bali
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person, animal, vehicle]}}  # REVIEW (ADR 0186)
   requires: []
   classes: [no-voice, salin-swara]
   feats: {Polite: Infm}
@@ -262,6 +282,7 @@ lexemes:
   form: bali
 - id: lexeme:bambang
   pos: PROPN
+  semantic: [person]  # REVIEW
   gloss: {en: Bambang (a name)}
   form: Bambang
 - id: lexeme:banget
@@ -278,22 +299,26 @@ lexemes:
   form: banjur
 - id: lexeme:banyu
   pos: NOUN
+  semantic: [drink, nature]  # REVIEW
   feats: {Polite: Infm}
   concept: concept:water
   gloss: {en: water}
   form: banyu
 - id: lexeme:bapak
   pos: NOUN
+  semantic: [person]  # REVIEW
   concept: concept:father
   gloss: {en: 'father; sir, Mr (Pak)'}
   form: bapak
 - id: lexeme:basa
   pos: NOUN
+  semantic: [saying]  # REVIEW
   gloss: {en: language}
   notes: {en: 'basa Jawa (Javanese), basa Inggris (English); also a speech level: basa krama. REVIEW.'}
   form: basa
 - id: lexeme:bengi
   pos: NOUN
+  semantic: [time]  # REVIEW
   feats: {Polite: Infm}
   concept: concept:night
   gloss: {en: night}
@@ -306,12 +331,14 @@ lexemes:
   form: bénjing
 - id: lexeme:benter
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person, animal, body, food, drink, place, nature, weather, time, vehicle, clothing, artefact]}}  # REVIEW (ADR 0186)
   feats: {Polite: Form}
   concept: concept:hot
   gloss: {en: hot}
   form: bentèr
 - id: lexeme:bidhal
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person, animal, vehicle]}}  # REVIEW (ADR 0186)
   requires: []
   classes: [no-voice]
   feats: {Polite: Form}
@@ -326,12 +353,14 @@ lexemes:
   form: bisa
 - id: lexeme:bocah
   pos: NOUN
+  semantic: [person]  # REVIEW
   feats: {Polite: Infm}
   concept: concept:kid
   gloss: {en: 'child, young person'}
   form: bocah
 - id: lexeme:bojo
   pos: NOUN
+  semantic: [person]  # REVIEW
   feats: {Polite: Infm}
   concept: concept:spouse
   gloss: {en: 'husband, wife'}
@@ -342,6 +371,7 @@ lexemes:
   form: Bu
 - id: lexeme:budhal
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person, animal, vehicle]}}  # REVIEW (ADR 0186)
   requires: []
   classes: [no-voice]
   feats: {Polite: Infm}
@@ -350,20 +380,24 @@ lexemes:
   form: budhal
 - id: lexeme:budi
   pos: PROPN
+  semantic: [person]  # REVIEW
   gloss: {en: Budi (a name)}
   form: Budi
 - id: lexeme:buku
   pos: NOUN
+  semantic: [text]  # REVIEW
   gloss: {en: book}
   form: buku
 - id: lexeme:caket
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person, animal, body, food, drink, place, nature, time, vehicle, clothing, artefact, text, event]}}  # REVIEW (ADR 0186)
   feats: {Polite: Form}
   concept: concept:near
   gloss: {en: 'near, close'}
   form: caket
 - id: lexeme:caos
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person]}}  # REVIEW (ADR 0186)
   requires: []
   classes: [no-voice]
   feats: {Polite: Humb}
@@ -371,18 +405,21 @@ lexemes:
   form: caos
 - id: lexeme:cedhak
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person, animal, body, food, drink, place, nature, time, vehicle, clothing, artefact, text, event]}}  # REVIEW (ADR 0186)
   feats: {Polite: Infm}
   concept: concept:near
   gloss: {en: 'near, close'}
   form: cedhak
 - id: lexeme:cilik
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person, animal, body, food, place, nature, weather, vehicle, clothing, artefact, text, money, saying, event]}}  # REVIEW (ADR 0186)
   feats: {Polite: Infm}
   concept: concept:small
   gloss: {en: 'small, little'}
   form: cilik
 - id: lexeme:criyos
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person]}}  # REVIEW (ADR 0186)
   requires: []
   classes: [no-voice]
   feats: {Polite: Form}
@@ -403,18 +440,21 @@ lexemes:
   - {form: dak}
 - id: lexeme:dalan
   pos: NOUN
+  semantic: [place]  # REVIEW
   feats: {Polite: Infm}
   concept: concept:road
   gloss: {en: 'road, street, way'}
   form: dalan
 - id: lexeme:dalem
   pos: NOUN
+  semantic: [place]  # REVIEW
   feats: {Polite: Elev}
   concept: concept:house
   gloss: {en: 'house, home (honouring)'}
   form: dalem
 - id: lexeme:dalu
   pos: NOUN
+  semantic: [time]  # REVIEW
   feats: {Polite: Form}
   concept: concept:night
   gloss: {en: night}
@@ -427,16 +467,19 @@ lexemes:
   form: dèrèng
 - id: lexeme:desa
   pos: NOUN
+  semantic: [place]  # REVIEW
   feats: {Polite: Infm}
   concept: concept:village
   gloss: {en: village}
   form: désa
 - id: lexeme:dewi
   pos: PROPN
+  semantic: [person]  # REVIEW
   gloss: {en: Dewi (a name)}
   form: Déwi
 - id: lexeme:dhahar
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], expects: [food]}}  # REVIEW (ADR 0186)
   classes: [bare-active]
   feats: {Polite: Elev}
   concept: concept:eat
@@ -451,6 +494,7 @@ lexemes:
   form: dhateng
 - id: lexeme:dhateng.come
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person, animal, weather, time, vehicle]}}  # REVIEW (ADR 0186)
   requires: []
   classes: [no-voice]
   feats: {Polite: Form}
@@ -465,12 +509,14 @@ lexemes:
   form: dhèwèk+é
 - id: lexeme:dhusun
   pos: NOUN
+  semantic: [place]  # REVIEW
   feats: {Polite: Form}
   concept: concept:village
   gloss: {en: village}
   form: dhusun
 - id: lexeme:dhuwit
   pos: NOUN
+  semantic: [money]  # REVIEW
   feats: {Polite: Infm}
   concept: concept:money
   gloss: {en: money}
@@ -489,12 +535,14 @@ lexemes:
   - {form: di}
 - id: lexeme:dina
   pos: NOUN
+  semantic: [time]  # REVIEW
   feats: {Polite: Infm}
   concept: concept:day
   gloss: {en: day}
   form: dina
 - id: lexeme:dinten
   pos: NOUN
+  semantic: [time]  # REVIEW
   feats: {Polite: Form}
   concept: concept:day
   gloss: {en: day}
@@ -513,11 +561,13 @@ lexemes:
   - {form: dipun}
 - id: lexeme:dolan
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person]}}  # REVIEW (ADR 0186)
   requires: []
   classes: [no-voice]
   gloss: {en: 'visit, go out for fun, play'}
   form: dolan
 - id: lexeme:dolanan
+  semantic: [artefact]  # REVIEW
   gloss: {en: 'toy, game'}
   lexemes: ['lexeme:dolan', 'lexeme:an']
 - id: lexeme:dudu
@@ -535,6 +585,7 @@ lexemes:
   form: durung
 - id: lexeme:duwe
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person, animal, place]}}  # REVIEW (ADR 0186)
   requires: []
   classes: [no-voice]
   feats: {Polite: Infm}
@@ -563,18 +614,21 @@ lexemes:
   - {form: é}
 - id: lexeme:eca
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [body, food, drink, place, nature, weather, vehicle, clothing, artefact, text, saying, event]}}  # REVIEW (ADR 0186)
   feats: {Polite: Form}
   concept: concept:tasty
   gloss: {en: 'tasty, delicious; pleasant'}
   form: éca
 - id: lexeme:enak
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [body, food, drink, place, nature, weather, vehicle, clothing, artefact, text, saying, event]}}  # REVIEW (ADR 0186)
   feats: {Polite: Infm}
   concept: concept:tasty
   gloss: {en: 'tasty, delicious; pleasant'}
   form: énak
 - id: lexeme:endhog
   pos: NOUN
+  semantic: [food]  # REVIEW
   feats: {Polite: Infm}
   concept: concept:egg
   gloss: {en: egg}
@@ -591,22 +645,26 @@ lexemes:
   form: énggal
 - id: lexeme:enjing
   pos: NOUN
+  semantic: [time]  # REVIEW
   feats: {Polite: Form}
   concept: concept:morning
   gloss: {en: morning}
   form: énjing
 - id: lexeme:enom
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person, animal]}}  # REVIEW (ADR 0186)
   feats: {Polite: Infm}
   concept: concept:young
   gloss: {en: young}
   form: enom
 - id: lexeme:eropah
   pos: PROPN
+  semantic: [place]  # REVIEW
   gloss: {en: Europe}
   form: ˆÉropah
 - id: lexeme:esuk
   pos: NOUN
+  semantic: [time]  # REVIEW
   feats: {Polite: Infm}
   concept: concept:morning
   gloss: {en: morning}
@@ -617,6 +675,7 @@ lexemes:
   form: èwu
 - id: lexeme:gadhah
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person, animal, place]}}  # REVIEW (ADR 0186)
   requires: []
   classes: [no-voice]
   feats: {Polite: Form}
@@ -631,18 +690,21 @@ lexemes:
   form: gangsal
 - id: lexeme:garwa
   pos: NOUN
+  semantic: [person]  # REVIEW
   feats: {Polite: Elev}
   concept: concept:spouse
   gloss: {en: 'husband, wife (honouring)'}
   form: garwa
 - id: lexeme:gedhang
   pos: NOUN
+  semantic: [food]  # REVIEW
   feats: {Polite: Infm}
   concept: concept:banana
   gloss: {en: banana}
   form: gedhang
 - id: lexeme:gedhe
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person, animal, body, food, place, nature, weather, vehicle, clothing, artefact, text, money, saying, event]}}  # REVIEW (ADR 0186)
   feats: {Polite: Infm}
   concept: concept:big
   gloss: {en: big}
@@ -655,34 +717,40 @@ lexemes:
   form: gelem
 - id: lexeme:geni
   pos: NOUN
+  semantic: [nature]  # REVIEW
   feats: {Polite: Infm}
   concept: concept:fire
   gloss: {en: fire}
   form: geni
 - id: lexeme:gerah
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person]}}  # REVIEW (ADR 0186)
   feats: {Polite: Elev}
   concept: concept:ill
   gloss: {en: 'ill, sick (honouring)'}
   form: gerah
 - id: lexeme:griya
   pos: NOUN
+  semantic: [place]  # REVIEW
   feats: {Polite: Form}
   concept: concept:house
   gloss: {en: 'house, home'}
   form: griya
 - id: lexeme:gunung
   pos: NOUN
+  semantic: [nature]  # REVIEW
   feats: {Polite: Infm}
   concept: concept:mountain
   gloss: {en: mountain}
   form: gunung
 - id: lexeme:guru
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: teacher}
   form: guru
 - id: lexeme:heri
   pos: PROPN
+  semantic: [person]  # REVIEW
   gloss: {en: Heri (a name)}
   form: Heri
 - id: lexeme:i
@@ -697,6 +765,7 @@ lexemes:
   - {form: i}
 - id: lexeme:ibu
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: 'mother; madam, Mrs (Bu)'}
   form: ibu
 - id: lexeme:iki
@@ -739,6 +808,7 @@ lexemes:
   - {form: in}
 - id: lexeme:indonesia
   pos: PROPN
+  semantic: [place]  # REVIEW
   gloss: {en: Indonesia}
   form: ˆIndonésia
 - id: lexeme:ing
@@ -753,6 +823,7 @@ lexemes:
   form: inggih
 - id: lexeme:inggris
   pos: PROPN
+  semantic: [place, saying]  # REVIEW
   gloss: {en: 'England; English (basa Inggris, the English language)'}
   form: ˆInggris
 - id: lexeme:ingkang
@@ -788,6 +859,7 @@ lexemes:
   form: isih
 - id: lexeme:iwak
   pos: NOUN
+  semantic: [animal, food]  # REVIEW
   feats: {Polite: Infm}
   concept: concept:fish
   gloss: {en: fish; meat (as food)}
@@ -800,44 +872,52 @@ lexemes:
   form: iya
 - id: lexeme:jakarta
   pos: PROPN
+  semantic: [place]  # REVIEW
   gloss: {en: Jakarta}
   form: Jakarta
 - id: lexeme:jam
   pos: NOUN
+  semantic: [time, artefact]  # REVIEW
   gloss: {en: hour; o'clock; clock}
   form: jam
 - id: lexeme:jaran
   pos: NOUN
+  semantic: [animal]  # REVIEW
   feats: {Polite: Infm}
   concept: concept:horse
   gloss: {en: horse}
   form: jaran
 - id: lexeme:jawah
   pos: NOUN
+  semantic: [weather]  # REVIEW
   feats: {Polite: Form}
   concept: concept:rain
   gloss: {en: rain}
   form: jawah
 - id: lexeme:jeneng
   pos: NOUN
+  semantic: [saying]  # REVIEW
   feats: {Polite: Infm}
   concept: concept:name
   gloss: {en: name}
   form: jeneng
 - id: lexeme:jeram
   pos: NOUN
+  semantic: [food]  # REVIEW
   feats: {Polite: Form}
   concept: concept:orange
   gloss: {en: 'orange, citrus fruit'}
   form: jeram
 - id: lexeme:jeruk
   pos: NOUN
+  semantic: [food]  # REVIEW
   feats: {Polite: Infm}
   concept: concept:orange
   gloss: {en: 'orange, citrus fruit'}
   form: jeruk
 - id: lexeme:jogja
   pos: PROPN
+  semantic: [place]  # REVIEW
   gloss: {en: Yogyakarta (Jogja)}
   form: Jogja
 - id: lexeme:ka
@@ -852,6 +932,7 @@ lexemes:
   - {form: ka}
 - id: lexeme:kabar
   pos: NOUN
+  semantic: [saying]  # REVIEW
   gloss: {en: news; how someone is}
   form: kabar
 - id: lexeme:kabeh
@@ -868,6 +949,7 @@ lexemes:
   form: kaé
 - id: lexeme:kagungan
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person, animal, place]}}  # REVIEW (ADR 0186)
   requires: []
   classes: [no-voice]
   feats: {Polite: Elev}
@@ -888,6 +970,7 @@ lexemes:
   form: kaliyan
 - id: lexeme:kamar
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: room}
   form: kamar
 - id: lexeme:kana
@@ -898,12 +981,14 @@ lexemes:
   form: kana
 - id: lexeme:kanca
   pos: NOUN
+  semantic: [person]  # REVIEW
   feats: {Polite: Infm}
   concept: concept:friend
   gloss: {en: friend}
   form: kanca
 - id: lexeme:kandha
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person]}}  # REVIEW (ADR 0186)
   requires: []
   classes: [no-voice]
   feats: {Polite: Infm}
@@ -924,10 +1009,12 @@ lexemes:
   form: kanggo
 - id: lexeme:kantor
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: office}
   form: kantor
 - id: lexeme:kapal
   pos: NOUN
+  semantic: [animal]  # REVIEW
   feats: {Polite: Form}
   concept: concept:horse
   gloss: {en: horse}
@@ -967,6 +1054,7 @@ lexemes:
   form: kedah
 - id: lexeme:kembang
   pos: NOUN
+  semantic: [nature]  # REVIEW
   feats: {Polite: Infm}
   concept: concept:flower
   gloss: {en: flower}
@@ -985,6 +1073,7 @@ lexemes:
   form: kersa
 - id: lexeme:kesah
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person, animal, vehicle]}}  # REVIEW (ADR 0186)
   requires: []
   classes: [no-voice]
   feats: {Polite: Form}
@@ -993,6 +1082,7 @@ lexemes:
   form: kesah
 - id: lexeme:kesel
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person, animal]}}  # REVIEW (ADR 0186)
   feats: {Polite: Infm}
   concept: concept:tired
   gloss: {en: tired}
@@ -1005,12 +1095,14 @@ lexemes:
   form: kita
 - id: lexeme:kitha
   pos: NOUN
+  semantic: [place]  # REVIEW
   feats: {Polite: Form}
   concept: concept:town
   gloss: {en: 'town, city'}
   form: kitha
 - id: lexeme:klambi
   pos: NOUN
+  semantic: [clothing]  # REVIEW
   feats: {Polite: Infm}
   concept: concept:shirt
   gloss: {en: 'shirt, clothes'}
@@ -1028,6 +1120,7 @@ lexemes:
   - {form: kok}
 - id: lexeme:kondur
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person]}}  # REVIEW (ADR 0186)
   requires: []
   classes: [no-voice]
   feats: {Polite: Elev}
@@ -1037,6 +1130,7 @@ lexemes:
   form: kondur
 - id: lexeme:kondur.return
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person]}}  # REVIEW (ADR 0186)
   requires: []
   classes: [no-voice]
   feats: {Polite: Elev}
@@ -1052,14 +1146,17 @@ lexemes:
   form: kono
 - id: lexeme:kopi
   pos: NOUN
+  semantic: [drink]  # REVIEW
   gloss: {en: coffee}
   form: kopi
 - id: lexeme:koran
   pos: NOUN
+  semantic: [text]  # REVIEW
   gloss: {en: newspaper}
   form: koran
 - id: lexeme:kori
   pos: NOUN
+  semantic: [artefact]  # REVIEW
   feats: {Polite: Form}
   concept: concept:door
   gloss: {en: door}
@@ -1074,6 +1171,7 @@ lexemes:
   form: kowé
 - id: lexeme:krungu
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person, animal]}, obj: {at: after, pos: [NOUN, PROPN], expects: [person, animal, weather, vehicle, saying]}}  # REVIEW (ADR 0186)
   requires: []
   classes: [no-voice]
   feats: {Polite: Infm}
@@ -1091,6 +1189,7 @@ lexemes:
   - {form: ku}
 - id: lexeme:kucing
   pos: NOUN
+  semantic: [animal]  # REVIEW
   gloss: {en: cat}
   form: kucing
 - id: lexeme:kudu
@@ -1113,10 +1212,12 @@ lexemes:
   lexemes: ['lexeme:kula', 'lexeme:nuwun']
 - id: lexeme:kursi
   pos: NOUN
+  semantic: [artefact]  # REVIEW
   gloss: {en: chair}
   form: kursi
 - id: lexeme:kutha
   pos: NOUN
+  semantic: [place]  # REVIEW
   feats: {Polite: Infm}
   concept: concept:town
   gloss: {en: 'town, city'}
@@ -1141,6 +1242,7 @@ lexemes:
   form: lajeng
 - id: lexeme:lami
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [animal, body, food, drink, place, nature, time, vehicle, clothing, artefact, text, money, saying, event]}}  # REVIEW (ADR 0186)
   feats: {Polite: Form}
   concept: concept:oldthing
   gloss: {en: old (not new); long (of time)}
@@ -1151,52 +1253,61 @@ lexemes:
   form: lan
 - id: lexeme:lara
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person, animal, body]}}  # REVIEW (ADR 0186)
   feats: {Polite: Infm}
   concept: concept:ill
   gloss: {en: 'ill, sick; sore'}
   form: lara
 - id: lexeme:larang
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [animal, food, drink, place, nature, vehicle, clothing, artefact, text, money, event]}}  # REVIEW (ADR 0186)
   feats: {Polite: Infm}
   concept: concept:dear
   gloss: {en: expensive}
   form: larang
 - id: lexeme:lare
   pos: NOUN
+  semantic: [person]  # REVIEW
   feats: {Polite: Form}
   concept: concept:kid
   gloss: {en: 'child, young person'}
   form: laré
 - id: lexeme:latu
   pos: NOUN
+  semantic: [nature]  # REVIEW
   feats: {Polite: Form}
   concept: concept:fire
   gloss: {en: fire}
   form: latu
 - id: lexeme:lawang
   pos: NOUN
+  semantic: [artefact]  # REVIEW
   feats: {Polite: Infm}
   concept: concept:door
   gloss: {en: door}
   form: lawang
 - id: lexeme:lawas
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [animal, body, food, drink, place, nature, time, vehicle, clothing, artefact, text, money, saying, event]}}  # REVIEW (ADR 0186)
   feats: {Polite: Infm}
   concept: concept:oldthing
   gloss: {en: old (not new)}
   form: lawas
 - id: lexeme:layang
   pos: NOUN
+  semantic: [text]  # REVIEW
   feats: {Polite: Infm}
   concept: concept:letter
   gloss: {en: letter}
   form: layang
 - id: lexeme:legi
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [food, drink]}}  # REVIEW (ADR 0186)
   gloss: {en: sweet}
   form: legi
 - id: lexeme:lenggah
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person]}}  # REVIEW (ADR 0186)
   requires: []
   classes: [no-voice]
   feats: {Polite: Elev}
@@ -1211,6 +1322,7 @@ lexemes:
   form: lima
 - id: lexeme:linggih
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person, animal]}}  # REVIEW (ADR 0186)
   requires: []
   classes: [no-voice]
   feats: {Polite: Form}
@@ -1219,6 +1331,7 @@ lexemes:
   form: linggih
 - id: lexeme:lintang
   pos: NOUN
+  semantic: [nature]  # REVIEW
   gloss: {en: star}
   form: lintang
 - id: lexeme:loro
@@ -1229,6 +1342,7 @@ lexemes:
   form: loro
 - id: lexeme:lunga
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person, animal, vehicle]}}  # REVIEW (ADR 0186)
   requires: []
   classes: [no-voice]
   feats: {Polite: Infm}
@@ -1237,6 +1351,7 @@ lexemes:
   form: lunga
 - id: lexeme:lungguh
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person, animal]}}  # REVIEW (ADR 0186)
   requires: []
   classes: [no-voice, salin-swara]
   feats: {Polite: Infm}
@@ -1245,6 +1360,7 @@ lexemes:
   form: lungguh
 - id: lexeme:maca
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], expects: [text, saying]}}  # REVIEW (ADR 0186)
   classes: [salin-swara]
   feats: {Polite: Infm}
   concept: concept:read
@@ -1253,6 +1369,7 @@ lexemes:
   citation: {Voice: Act}
 - id: lexeme:mangan
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person, animal]}, obj: {at: after, pos: [NOUN, PROPN], expects: [food]}}  # REVIEW (ADR 0186)
   feats: {Polite: Infm}
   concept: concept:eat
   gloss: {en: eat}
@@ -1270,6 +1387,7 @@ lexemes:
   form: mangké
 - id: lexeme:mantuk
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person, animal, vehicle]}}  # REVIEW (ADR 0186)
   requires: []
   classes: [no-voice]
   feats: {Polite: Form}
@@ -1278,12 +1396,14 @@ lexemes:
   form: mantuk
 - id: lexeme:manuk
   pos: NOUN
+  semantic: [animal]  # REVIEW
   feats: {Polite: Infm}
   concept: concept:bird
   gloss: {en: bird}
   form: manuk
 - id: lexeme:maos
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], expects: [text, saying]}}  # REVIEW (ADR 0186)
   feats: {Polite: Form}
   concept: concept:read
   gloss: {en: read}
@@ -1291,11 +1411,13 @@ lexemes:
   citation: {Voice: Act}
 - id: lexeme:margi
   pos: NOUN
+  semantic: [place]  # REVIEW
   feats: {Polite: Form}
   concept: concept:road
   gloss: {en: 'road, street, way'}
   form: margi
 - id: lexeme:maringi
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person]}}  # REVIEW (ADR 0186)
   feats: {Polite: Elev}
   concept: concept:giveto
   gloss: {en: give (someone something; of someone honoured)}
@@ -1307,12 +1429,14 @@ lexemes:
   form: Mas
 - id: lexeme:masak
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], expects: [food, drink]}}  # REVIEW (ADR 0186)
   classes: [bare-active]
   gloss: {en: cook}
   form: masak
   citation: {Voice: Act}
 - id: lexeme:matur
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person]}}  # REVIEW (ADR 0186)
   requires: []
   classes: [no-voice]
   feats: {Polite: Humb}
@@ -1330,11 +1454,13 @@ lexemes:
   form: Mbak
 - id: lexeme:mbayar
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], expects: [person, animal, food, drink, place, nature, vehicle, clothing, artefact, text, money, event]}}  # REVIEW (ADR 0186)
   gloss: {en: pay (for)}
   form: bayar
   citation: {Voice: Act}
 - id: lexeme:mbekta
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person, animal, vehicle]}, obj: {at: after, pos: [NOUN, PROPN], expects: [person, animal, food, drink, nature, vehicle, clothing, artefact, text, money]}}  # REVIEW (ADR 0186)
   feats: {Polite: Form}
   concept: concept:bring
   gloss: {en: 'bring, carry, take along'}
@@ -1342,6 +1468,7 @@ lexemes:
   citation: {Voice: Act}
 - id: lexeme:mbikak
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], expects: [body, food, drink, place, vehicle, clothing, artefact, text]}}  # REVIEW (ADR 0186)
   feats: {Polite: Form}
   concept: concept:open
   gloss: {en: open}
@@ -1356,6 +1483,7 @@ lexemes:
   form: mboten
 - id: lexeme:mbucal
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], expects: [animal, food, drink, nature, clothing, artefact, text, money]}}  # REVIEW (ADR 0186)
   feats: {Polite: Form}
   concept: concept:throwaway
   gloss: {en: 'throw away, throw out'}
@@ -1363,6 +1491,7 @@ lexemes:
   citation: {Voice: Act}
 - id: lexeme:mbukak
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], expects: [body, food, drink, place, vehicle, clothing, artefact, text]}}  # REVIEW (ADR 0186)
   feats: {Polite: Infm}
   concept: concept:open
   gloss: {en: open}
@@ -1370,6 +1499,7 @@ lexemes:
   citation: {Voice: Act}
 - id: lexeme:mbuwang
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], expects: [animal, food, drink, nature, clothing, artefact, text, money]}}  # REVIEW (ADR 0186)
   feats: {Polite: Infm}
   concept: concept:throwaway
   gloss: {en: 'throw away, throw out'}
@@ -1378,6 +1508,7 @@ lexemes:
   citation: {Voice: Act}
 - id: lexeme:meja
   pos: NOUN
+  semantic: [artefact]  # REVIEW
   gloss: {en: table}
   form: méja
 - id: lexeme:menawi
@@ -1389,12 +1520,14 @@ lexemes:
   form: menawi
 - id: lexeme:mendhet
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person, animal]}, obj: {at: after, pos: [NOUN, PROPN], expects: [person, animal, food, drink, nature, vehicle, clothing, artefact, text, money]}}  # REVIEW (ADR 0186)
   feats: {Polite: Form}
   concept: concept:take
   gloss: {en: 'take, fetch'}
   form: pendhet
   citation: {Voice: Act}
 - id: lexeme:meneh
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person]}}  # REVIEW (ADR 0186)
   feats: {Polite: Infm}
   concept: concept:giveto
   gloss: {en: give (someone something)}
@@ -1414,12 +1547,14 @@ lexemes:
   form: menyang
 - id: lexeme:methik
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], expects: [food, nature]}}  # REVIEW (ADR 0186)
   gloss: {en: 'pick, pluck'}
   notes: {en: 'R&W: pethik, methik; said in every level. REVIEW.'}
   form: pethik
   citation: {Voice: Act}
 - id: lexeme:midhanget
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], expects: [person, animal, weather, vehicle, saying]}}  # REVIEW (ADR 0186)
   requires: []
   classes: [no-voice]
   feats: {Polite: Elev}
@@ -1429,26 +1564,31 @@ lexemes:
   form: midhanget
 - id: lexeme:mikir
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person]}}  # REVIEW (ADR 0186)
   gloss: {en: think}
   form: pikir
   citation: {Voice: Act}
 - id: lexeme:milih
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person]}}  # REVIEW (ADR 0186)
   gloss: {en: choose}
   form: pilih
   citation: {Voice: Act}
 - id: lexeme:minggu
   pos: NOUN
+  semantic: [time]  # REVIEW
   gloss: {en: week; Sunday}
   form: minggu
 - id: lexeme:mirah
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [animal, food, drink, place, nature, vehicle, clothing, artefact, text, money, event]}}  # REVIEW (ADR 0186)
   feats: {Polite: Form}
   concept: concept:cheap
   gloss: {en: cheap}
   form: mirah
 - id: lexeme:mireng
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person, animal]}, obj: {at: after, pos: [NOUN, PROPN], expects: [person, animal, weather, vehicle, saying]}}  # REVIEW (ADR 0186)
   requires: []
   classes: [no-voice]
   feats: {Polite: Form}
@@ -1456,6 +1596,7 @@ lexemes:
   gloss: {en: hear}
   form: mireng
 - id: lexeme:mirsani
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person]}}  # REVIEW (ADR 0186)
   feats: {Polite: Elev}
   concept: concept:see
   gloss: {en: 'look at, see, watch (honouring)'}
@@ -1463,6 +1604,7 @@ lexemes:
   lexemes: ['lexeme:pirsa', 'lexeme:i']
 - id: lexeme:mlaku
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person, animal, vehicle, artefact]}}  # REVIEW (ADR 0186)
   requires: []
   classes: [no-voice, salin-swara]
   feats: {Polite: Infm}
@@ -1471,6 +1613,7 @@ lexemes:
   form: mlaku
 - id: lexeme:mlampah
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person, animal, vehicle, artefact]}}  # REVIEW (ADR 0186)
   requires: []
   classes: [no-voice]
   feats: {Polite: Form}
@@ -1479,10 +1622,12 @@ lexemes:
   form: mlampah
 - id: lexeme:montor
   pos: NOUN
+  semantic: [vehicle]  # REVIEW
   gloss: {en: car}
   form: montor
 - id: lexeme:mripat
   pos: NOUN
+  semantic: [body]  # REVIEW
   concept: concept:eye
   gloss: {en: eye}
   form: mripat
@@ -1497,6 +1642,7 @@ lexemes:
   - {form: mu}
 - id: lexeme:mulih
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person, animal, vehicle]}}  # REVIEW (ADR 0186)
   requires: []
   classes: [no-voice]
   feats: {Polite: Infm}
@@ -1505,6 +1651,7 @@ lexemes:
   form: mulih
 - id: lexeme:mundhut
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], expects: [animal, food, drink, place, nature, vehicle, clothing, artefact, text, money]}}  # REVIEW (ADR 0186)
   feats: {Polite: Elev}
   concept: concept:buy
   gloss: {en: buy; take (honouring)}
@@ -1513,6 +1660,7 @@ lexemes:
   citation: {Voice: Act}
 - id: lexeme:mundhut.take
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person, animal]}, obj: {at: after, pos: [NOUN, PROPN], expects: [person, animal, food, drink, nature, vehicle, clothing, artefact, text, money]}}  # REVIEW (ADR 0186)
   feats: {Polite: Elev}
   concept: concept:take
   gloss: {en: 'take, fetch (honouring)'}
@@ -1527,22 +1675,26 @@ lexemes:
   form: mung
 - id: lexeme:murah
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [animal, food, drink, place, nature, vehicle, clothing, artefact, text, money, event]}}  # REVIEW (ADR 0186)
   feats: {Polite: Infm}
   concept: concept:cheap
   gloss: {en: cheap}
   form: murah
 - id: lexeme:murid
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: 'pupil, student'}
   form: murid
 - id: lexeme:nami
   pos: NOUN
+  semantic: [saying]  # REVIEW
   feats: {Polite: Form}
   concept: concept:name
   gloss: {en: name}
   form: nami
 - id: lexeme:nampa
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], expects: [animal, food, drink, nature, vehicle, clothing, artefact, text, money, saying]}}  # REVIEW (ADR 0186)
   feats: {Polite: Infm}
   concept: concept:receive
   gloss: {en: 'receive, accept'}
@@ -1551,6 +1703,7 @@ lexemes:
   citation: {Voice: Act}
 - id: lexeme:nampi
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], expects: [animal, food, drink, nature, vehicle, clothing, artefact, text, money, saying]}}  # REVIEW (ADR 0186)
   feats: {Polite: Form}
   concept: concept:receive
   gloss: {en: 'receive, accept'}
@@ -1568,6 +1721,7 @@ lexemes:
   form: nanging
 - id: lexeme:ndamel
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], expects: [food, drink, place, nature, vehicle, clothing, artefact, text, event]}}  # REVIEW (ADR 0186)
   feats: {Polite: Form}
   concept: concept:make
   gloss: {en: 'make, do'}
@@ -1575,6 +1729,7 @@ lexemes:
   citation: {Voice: Act}
 - id: lexeme:ndangu
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person]}}  # REVIEW (ADR 0186)
   requires: []
   classes: [no-voice]
   feats: {Polite: Elev}
@@ -1583,12 +1738,14 @@ lexemes:
   form: ndangu
 - id: lexeme:ndeleng
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person, animal]}}  # REVIEW (ADR 0186)
   feats: {Polite: Infm}
   concept: concept:see
   gloss: {en: 'look at, see, watch'}
   form: deleng
   citation: {Voice: Act}
 - id: lexeme:nduweni
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person, animal, place]}}  # REVIEW (ADR 0186)
   feats: {Polite: Infm}
   concept: concept:own
   gloss: {en: 'own, possess'}
@@ -1596,6 +1753,7 @@ lexemes:
   lexemes: ['lexeme:duwe', 'lexeme:i']
 - id: lexeme:nedha
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person, animal]}, obj: {at: after, pos: [NOUN, PROPN], expects: [food]}}  # REVIEW (ADR 0186)
   feats: {Polite: Form}
   concept: concept:eat
   gloss: {en: eat}
@@ -1604,6 +1762,7 @@ lexemes:
   citation: {Voice: Act}
 - id: lexeme:nengga
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person, animal]}}  # REVIEW (ADR 0186)
   feats: {Polite: Form}
   concept: concept:wait
   gloss: {en: wait (for)}
@@ -1611,11 +1770,13 @@ lexemes:
   citation: {Voice: Act}
 - id: lexeme:ngajak
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person, animal]}}  # REVIEW (ADR 0186)
   gloss: {en: 'invite along, ask (someone) to come'}
   form: ajak
   citation: {Voice: Act}
 - id: lexeme:ngasta
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person, animal, vehicle]}, obj: {at: after, pos: [NOUN, PROPN], expects: [person, animal, food, drink, nature, vehicle, clothing, artefact, text, money]}}  # REVIEW (ADR 0186)
   feats: {Polite: Elev}
   concept: concept:bring
   gloss: {en: 'bring, carry, take along (honouring)'}
@@ -1624,6 +1785,7 @@ lexemes:
   citation: {Voice: Act}
 - id: lexeme:ngasta.hold
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person, animal]}, obj: {at: after, pos: [NOUN, PROPN], expects: [person, animal, body, food, drink, nature, vehicle, clothing, artefact, text, money]}}  # REVIEW (ADR 0186)
   feats: {Polite: Elev}
   concept: concept:hold
   gloss: {en: hold (honouring)}
@@ -1631,6 +1793,7 @@ lexemes:
   form: asta
   citation: {Voice: Act}
 - id: lexeme:ngaturi
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person]}}  # REVIEW (ADR 0186)
   feats: {Polite: Humb}
   concept: concept:giveto
   gloss: {en: give (to someone honoured); invite}
@@ -1644,6 +1807,7 @@ lexemes:
   form: ngendi
 - id: lexeme:ngendika
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person]}}  # REVIEW (ADR 0186)
   requires: []
   classes: [no-voice]
   feats: {Polite: Elev}
@@ -1652,6 +1816,7 @@ lexemes:
   form: ngendika
 - id: lexeme:ngerti
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person]}}  # REVIEW (ADR 0186)
   requires: []
   classes: [no-voice]
   feats: {Polite: Infm}
@@ -1660,6 +1825,7 @@ lexemes:
   form: ngerti
 - id: lexeme:ngertos
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person]}}  # REVIEW (ADR 0186)
   requires: []
   classes: [no-voice]
   feats: {Polite: Form}
@@ -1668,11 +1834,13 @@ lexemes:
   form: ngertos
 - id: lexeme:ngethok
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person, animal]}, obj: {at: after, pos: [NOUN, PROPN], expects: [body, food, nature, clothing, artefact, text]}}  # REVIEW (ADR 0186)
   gloss: {en: cut (off)}
   notes: {en: 'R&W: kethok, ngethok; said in every level. REVIEW.'}
   form: kethok
   citation: {Voice: Act}
 - id: lexeme:nggadhahi
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person, animal, place]}}  # REVIEW (ADR 0186)
   feats: {Polite: Form}
   concept: concept:own
   gloss: {en: 'own, possess'}
@@ -1680,6 +1848,7 @@ lexemes:
   lexemes: ['lexeme:gadhah', 'lexeme:i']
 - id: lexeme:nggawa
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person, animal, vehicle]}, obj: {at: after, pos: [NOUN, PROPN], expects: [person, animal, food, drink, nature, vehicle, clothing, artefact, text, money]}}  # REVIEW (ADR 0186)
   feats: {Polite: Infm}
   concept: concept:bring
   gloss: {en: 'bring, carry, take along'}
@@ -1687,6 +1856,7 @@ lexemes:
   citation: {Voice: Act}
 - id: lexeme:nggawe
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], expects: [food, drink, place, nature, vehicle, clothing, artefact, text, event]}}  # REVIEW (ADR 0186)
   feats: {Polite: Infm}
   concept: concept:make
   gloss: {en: 'make, do'}
@@ -1694,12 +1864,14 @@ lexemes:
   citation: {Voice: Act}
 - id: lexeme:nggoreng
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], expects: [food]}}  # REVIEW (ADR 0186)
   gloss: {en: fry}
   notes: {en: 'R&W: nggoreng; said in every level. REVIEW.'}
   form: goreng
   citation: {Voice: Act}
 - id: lexeme:ngimbah
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], expects: [body, food, vehicle, clothing, artefact]}}  # REVIEW (ADR 0186)
   feats: {Polite: Form}
   concept: concept:wash
   gloss: {en: wash}
@@ -1707,6 +1879,7 @@ lexemes:
   citation: {Voice: Act}
 - id: lexeme:ngintun
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], expects: [animal, food, drink, nature, vehicle, clothing, artefact, text, money, saying]}}  # REVIEW (ADR 0186)
   feats: {Polite: Form}
   concept: concept:send
   gloss: {en: send}
@@ -1714,6 +1887,7 @@ lexemes:
   citation: {Voice: Act}
 - id: lexeme:ngirim
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], expects: [animal, food, drink, nature, vehicle, clothing, artefact, text, money, saying]}}  # REVIEW (ADR 0186)
   feats: {Polite: Infm}
   concept: concept:send
   gloss: {en: send}
@@ -1721,6 +1895,7 @@ lexemes:
   citation: {Voice: Act}
 - id: lexeme:ngombe
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person, animal]}, obj: {at: after, pos: [NOUN, PROPN], expects: [drink]}}  # REVIEW (ADR 0186)
   concept: concept:drink
   gloss: {en: drink}
   notes: {en: 'R&W give no krama of its own: ngombé is krama too; ngunjuk honours. REVIEW.'}
@@ -1746,6 +1921,7 @@ lexemes:
   form: ngriku
 - id: lexeme:ngumbah
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], expects: [body, food, vehicle, clothing, artefact]}}  # REVIEW (ADR 0186)
   feats: {Polite: Infm}
   concept: concept:wash
   gloss: {en: wash}
@@ -1753,17 +1929,20 @@ lexemes:
   citation: {Voice: Act}
 - id: lexeme:ngundang
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person, animal]}}  # REVIEW (ADR 0186)
   gloss: {en: 'call, invite'}
   form: undang
   citation: {Voice: Act}
 - id: lexeme:ngunjuk
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], expects: [drink]}}  # REVIEW (ADR 0186)
   feats: {Polite: Elev}
   concept: concept:drink
   gloss: {en: drink (honouring)}
   form: unjuk
   citation: {Voice: Act}
 - id: lexeme:ningali
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person, animal]}}  # REVIEW (ADR 0186)
   feats: {Polite: Form}
   concept: concept:see
   gloss: {en: 'look at, see, watch'}
@@ -1771,6 +1950,7 @@ lexemes:
   lexemes: ['lexeme:tingal', 'lexeme:i']
 - id: lexeme:njaluk
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], expects: [animal, food, drink, nature, time, vehicle, clothing, artefact, text, money, saying]}}  # REVIEW (ADR 0186)
   feats: {Polite: Infm}
   concept: concept:askfor
   gloss: {en: ask for}
@@ -1778,6 +1958,7 @@ lexemes:
   citation: {Voice: Act}
 - id: lexeme:njupuk
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person, animal]}, obj: {at: after, pos: [NOUN, PROPN], expects: [person, animal, food, drink, nature, vehicle, clothing, artefact, text, money]}}  # REVIEW (ADR 0186)
   feats: {Polite: Infm}
   concept: concept:take
   gloss: {en: 'take, fetch'}
@@ -1785,6 +1966,7 @@ lexemes:
   citation: {Voice: Act}
 - id: lexeme:nulis
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], expects: [text, saying]}}  # REVIEW (ADR 0186)
   classes: [salin-swara]
   feats: {Polite: Infm}
   concept: concept:write
@@ -1793,6 +1975,7 @@ lexemes:
   citation: {Voice: Act}
 - id: lexeme:nunggu
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person, animal]}}  # REVIEW (ADR 0186)
   feats: {Polite: Infm}
   concept: concept:wait
   gloss: {en: wait (for)}
@@ -1800,6 +1983,7 @@ lexemes:
   citation: {Voice: Act}
 - id: lexeme:nuthuk
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], expects: [person, animal, body, place, nature, vehicle, artefact]}}  # REVIEW (ADR 0186)
   feats: {Polite: Infm}
   gloss: {en: 'knock on, hit'}
   notes: {en: 'thuthuk, nuthuk; thinuthuk (literary). Added 2026-12-25 (#30) beside dhahar, so that the infix after dh or th stands on two words. REVIEW.'}
@@ -1807,6 +1991,7 @@ lexemes:
   citation: {Voice: Act}
 - id: lexeme:nutup
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], expects: [body, food, drink, place, vehicle, clothing, artefact, text]}}  # REVIEW (ADR 0186)
   gloss: {en: 'close, shut'}
   form: tutup
   citation: {Voice: Act}
@@ -1821,11 +2006,13 @@ lexemes:
   lexemes: ['lexeme:nuwun', 'lexeme:sewu']
 - id: lexeme:nyapu
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], expects: [place]}}  # REVIEW (ADR 0186)
   gloss: {en: sweep}
   form: sapu
   citation: {Voice: Act}
 - id: lexeme:nyekel
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person, animal]}, obj: {at: after, pos: [NOUN, PROPN], expects: [person, animal, body, food, drink, nature, vehicle, clothing, artefact, text, money]}}  # REVIEW (ADR 0186)
   feats: {Polite: Infm}
   concept: concept:hold
   gloss: {en: hold}
@@ -1833,6 +2020,7 @@ lexemes:
   citation: {Voice: Act}
 - id: lexeme:nyepeng
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person, animal]}, obj: {at: after, pos: [NOUN, PROPN], expects: [person, animal, body, food, drink, nature, vehicle, clothing, artefact, text, money]}}  # REVIEW (ADR 0186)
   feats: {Polite: Form}
   concept: concept:hold
   gloss: {en: hold}
@@ -1840,6 +2028,7 @@ lexemes:
   citation: {Voice: Act}
 - id: lexeme:nyerat
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], expects: [text, saying]}}  # REVIEW (ADR 0186)
   feats: {Polite: Form}
   concept: concept:write
   gloss: {en: write}
@@ -1847,11 +2036,13 @@ lexemes:
   citation: {Voice: Act}
 - id: lexeme:nyimpen
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], expects: [animal, food, drink, nature, vehicle, clothing, artefact, text, money, saying]}}  # REVIEW (ADR 0186)
   gloss: {en: 'keep, store, put away'}
   notes: {en: 'R&W: simpen, nyimpen; said in every level. REVIEW.'}
   form: simpen
   citation: {Voice: Act}
 - id: lexeme:nyukani
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person]}}  # REVIEW (ADR 0186)
   feats: {Polite: Form}
   concept: concept:giveto
   gloss: {en: give (someone something)}
@@ -1859,6 +2050,7 @@ lexemes:
   lexemes: ['lexeme:suka', 'lexeme:i']
 - id: lexeme:nyuwun
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], expects: [animal, food, drink, nature, time, vehicle, clothing, artefact, text, money, saying]}}  # REVIEW (ADR 0186)
   feats: {Polite: Humb}
   concept: concept:askfor
   gloss: {en: 'ask for, request (humbly)'}
@@ -1866,10 +2058,12 @@ lexemes:
   citation: {Voice: Act}
 - id: lexeme:oktober
   pos: PROPN
+  semantic: [time]  # REVIEW
   gloss: {en: October}
   form: ˆOktober
 - id: lexeme:omah
   pos: NOUN
+  semantic: [place]  # REVIEW
   feats: {Polite: Infm}
   concept: concept:house
   gloss: {en: 'house, home'}
@@ -1886,12 +2080,14 @@ lexemes:
   form: Pak
 - id: lexeme:panas
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person, animal, body, food, drink, place, nature, weather, time, vehicle, clothing, artefact]}}  # REVIEW (ADR 0186)
   feats: {Polite: Infm}
   concept: concept:hot
   gloss: {en: hot}
   form: panas
 - id: lexeme:panganan
   pos: NOUN
+  semantic: [food]  # REVIEW
   feats: {Polite: Infm}
   concept: concept:food
   gloss: {en: 'food, snack'}
@@ -1929,6 +2125,7 @@ lexemes:
   form: papat
 - id: lexeme:paring
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person]}}  # REVIEW (ADR 0186)
   feats: {Polite: Elev}
   concept: concept:give
   gloss: {en: give (of someone honoured)}
@@ -1936,6 +2133,7 @@ lexemes:
   citation: {Voice: Act}
 - id: lexeme:pasar
   pos: NOUN
+  semantic: [place]  # REVIEW
   feats: {Polite: Infm}
   concept: concept:market
   gloss: {en: market}
@@ -1954,22 +2152,26 @@ lexemes:
   - {form: ''}
 - id: lexeme:pawon
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: kitchen}
   form: pawon
 - id: lexeme:peken
   pos: NOUN
+  semantic: [place]  # REVIEW
   feats: {Polite: Form}
   concept: concept:market
   gloss: {en: market}
   form: peken
 - id: lexeme:peksi
   pos: NOUN
+  semantic: [animal]  # REVIEW
   feats: {Polite: Form}
   concept: concept:bird
   gloss: {en: bird}
   form: peksi
 - id: lexeme:pinarak
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person]}}  # REVIEW (ADR 0186)
   requires: []
   classes: [no-voice]
   feats: {Polite: Elev}
@@ -1989,22 +2191,26 @@ lexemes:
   form: pira
 - id: lexeme:pirsa
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person, animal]}}  # REVIEW (ADR 0186)
   feats: {Polite: Elev}
   gloss: {en: 'see, know (honouring: mirsani)'}
   form: pirsa
   citation: {Voice: Act}
 - id: lexeme:pisang
   pos: NOUN
+  semantic: [food]  # REVIEW
   feats: {Polite: Form}
   concept: concept:banana
   gloss: {en: banana}
   form: pisang
 - id: lexeme:pit
   pos: NOUN
+  semantic: [vehicle]  # REVIEW
   gloss: {en: bicycle}
   form: pit
 - id: lexeme:pitik
   pos: NOUN
+  semantic: [animal, food]  # REVIEW
   feats: {Polite: Infm}
   concept: concept:chicken
   gloss: {en: chicken}
@@ -2027,6 +2233,7 @@ lexemes:
   form: piyé
 - id: lexeme:priksa
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person]}}  # REVIEW (ADR 0186)
   requires: []
   classes: [no-voice]
   feats: {Polite: Elev}
@@ -2074,28 +2281,33 @@ lexemes:
   form: purun
 - id: lexeme:putra
   pos: NOUN
+  semantic: [person]  # REVIEW
   feats: {Polite: Elev}
   concept: concept:child
   gloss: {en: 'child, son or daughter (honouring)'}
   form: putra
 - id: lexeme:putri
   pos: PROPN
+  semantic: [person]  # REVIEW
   gloss: {en: Putri (a name)}
   form: Putri
 - id: lexeme:rama
   pos: NOUN
+  semantic: [person]  # REVIEW
   feats: {Polite: Elev}
   concept: concept:father
   gloss: {en: father (honouring)}
   form: rama
 - id: lexeme:rasukan
   pos: NOUN
+  semantic: [clothing]  # REVIEW
   feats: {Polite: Form}
   concept: concept:shirt
   gloss: {en: 'shirt, clothes'}
   form: rasuk+an
 - id: lexeme:rawuh
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person]}}  # REVIEW (ADR 0186)
   requires: []
   classes: [no-voice]
   feats: {Polite: Elev}
@@ -2104,56 +2316,66 @@ lexemes:
   form: rawuh
 - id: lexeme:rayi
   pos: NOUN
+  semantic: [person]  # REVIEW
   feats: {Polite: Elev}
   concept: concept:sibling
   gloss: {en: younger brother or sister (honouring)}
   form: rayi
 - id: lexeme:redi
   pos: NOUN
+  semantic: [nature]  # REVIEW
   feats: {Polite: Form}
   concept: concept:mountain
   gloss: {en: mountain}
   form: redi
 - id: lexeme:rega
   pos: NOUN
+  semantic: [money]  # REVIEW
   feats: {Polite: Infm}
   concept: concept:price
   gloss: {en: price}
   form: rega
 - id: lexeme:regi
   pos: NOUN
+  semantic: [money]  # REVIEW
   feats: {Polite: Form}
   concept: concept:price
   gloss: {en: price}
   form: regi
 - id: lexeme:remen
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person, animal]}}  # REVIEW (ADR 0186)
   feats: {Polite: Form}
   concept: concept:like
   gloss: {en: happy; to like}
   form: remen
 - id: lexeme:rena
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person, animal]}}  # REVIEW (ADR 0186)
   feats: {Polite: Elev}
   concept: concept:like
   gloss: {en: happy; to like (honouring)}
   form: rena
 - id: lexeme:rencang
   pos: NOUN
+  semantic: [person]  # REVIEW
   feats: {Polite: Form}
   concept: concept:friend
   gloss: {en: friend}
   form: réncang
 - id: lexeme:rini
   pos: PROPN
+  semantic: [person]  # REVIEW
   gloss: {en: Rini (a name)}
   form: Rini
 - id: lexeme:roti
   pos: NOUN
+  semantic: [food]  # REVIEW
   gloss: {en: bread}
   form: roti
 - id: lexeme:rudi
   pos: PROPN
+  semantic: [person]  # REVIEW
   gloss: {en: Rudi (a name)}
   form: Rudi
 - id: lexeme:saben
@@ -2162,6 +2384,7 @@ lexemes:
   form: saben
 - id: lexeme:sade
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], expects: [animal, food, drink, place, nature, vehicle, clothing, artefact, text, money]}}  # REVIEW (ADR 0186)
   classes: [bare-active]
   feats: {Polite: Form}
   concept: concept:sell
@@ -2200,12 +2423,14 @@ lexemes:
   form: saking
 - id: lexeme:sakit
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person, animal, body]}}  # REVIEW (ADR 0186)
   feats: {Polite: Form}
   concept: concept:ill
   gloss: {en: 'ill, sick; sore'}
   form: sakit
 - id: lexeme:sambel
   pos: NOUN
+  semantic: [food]  # REVIEW
   gloss: {en: chilli sauce}
   form: sambel
 - id: lexeme:sami-sami
@@ -2263,6 +2488,7 @@ lexemes:
   form: sapunika
 - id: lexeme:sare
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person]}}  # REVIEW (ADR 0186)
   requires: []
   classes: [no-voice]
   feats: {Polite: Elev}
@@ -2271,6 +2497,7 @@ lexemes:
   form: saré
 - id: lexeme:sari
   pos: PROPN
+  semantic: [person]  # REVIEW
   gloss: {en: Sari (a name)}
   form: Sari
 - id: lexeme:saweg
@@ -2281,6 +2508,7 @@ lexemes:
   form: saweg
 - id: lexeme:sayah
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person, animal]}}  # REVIEW (ADR 0186)
   feats: {Polite: Form}
   concept: concept:tired
   gloss: {en: tired}
@@ -2299,18 +2527,21 @@ lexemes:
   form: sedaya
 - id: lexeme:sega
   pos: NOUN
+  semantic: [food]  # REVIEW
   feats: {Polite: Infm}
   concept: concept:rice
   gloss: {en: rice (cooked)}
   form: sega
 - id: lexeme:segawon
   pos: NOUN
+  semantic: [animal]  # REVIEW
   feats: {Polite: Form}
   concept: concept:dog
   gloss: {en: dog}
   form: segawon
 - id: lexeme:sekar
   pos: NOUN
+  semantic: [nature]  # REVIEW
   feats: {Polite: Form}
   concept: concept:flower
   gloss: {en: flower}
@@ -2323,36 +2554,43 @@ lexemes:
   form: sekawan
 - id: lexeme:sekolah
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: school}
   form: sekolah
 - id: lexeme:sekul
   pos: NOUN
+  semantic: [food]  # REVIEW
   feats: {Polite: Form}
   concept: concept:rice
   gloss: {en: rice (cooked)}
   form: sekul
 - id: lexeme:semah
   pos: NOUN
+  semantic: [person]  # REVIEW
   feats: {Polite: Form}
   concept: concept:spouse
   gloss: {en: 'husband, wife'}
   form: semah
 - id: lexeme:semarang
   pos: PROPN
+  semantic: [place]  # REVIEW
   gloss: {en: Semarang}
   form: Semarang
 - id: lexeme:seneng
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person, animal]}}  # REVIEW (ADR 0186)
   feats: {Polite: Infm}
   concept: concept:like
   gloss: {en: happy; to like}
   form: seneng
 - id: lexeme:sepatu
   pos: NOUN
+  semantic: [clothing]  # REVIEW
   gloss: {en: shoes}
   form: sepatu
 - id: lexeme:sepuh
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person, animal]}}  # REVIEW (ADR 0186)
   feats: {Polite: Form}
   concept: concept:old
   gloss: {en: old (of people)}
@@ -2365,15 +2603,18 @@ lexemes:
   form: sepuluh
 - id: lexeme:sepur
   pos: NOUN
+  semantic: [vehicle]  # REVIEW
   gloss: {en: train}
   form: sepur
 - id: lexeme:serat
   pos: NOUN
+  semantic: [text]  # REVIEW
   feats: {Polite: Form}
   concept: concept:letter
   gloss: {en: letter}
   form: serat
 - id: lexeme:seratan
+  semantic: [text]  # REVIEW
   feats: {Polite: Form}
   concept: concept:writing
   gloss: {en: 'writing, handwriting; something written'}
@@ -2403,10 +2644,12 @@ lexemes:
   form: siji
 - id: lexeme:simbah
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: grandparent}
   form: simbah
 - id: lexeme:sinau
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person]}}  # REVIEW (ADR 0186)
   requires: []
   classes: [no-voice]
   gloss: {en: 'study, learn'}
@@ -2425,6 +2668,7 @@ lexemes:
   form: sinten
 - id: lexeme:siram
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person, animal]}}  # REVIEW (ADR 0186)
   requires: []
   classes: [no-voice]
   feats: {Polite: Elev}
@@ -2433,6 +2677,7 @@ lexemes:
   form: siram
 - id: lexeme:siyang
   pos: NOUN
+  semantic: [time]  # REVIEW
   feats: {Polite: Form}
   concept: concept:midday
   gloss: {en: 'midday, daytime'}
@@ -2440,32 +2685,38 @@ lexemes:
   form: siyang
 - id: lexeme:slamet
   pos: PROPN
+  semantic: [person]  # REVIEW
   gloss: {en: Slamet (a name)}
   form: Slamet
 - id: lexeme:soca
   pos: NOUN
+  semantic: [body]  # REVIEW
   feats: {Polite: Elev}
   concept: concept:eye
   gloss: {en: eye (honouring)}
   form: soca
 - id: lexeme:solo
   pos: PROPN
+  semantic: [place]  # REVIEW
   gloss: {en: Surakarta (Solo)}
   form: Solo
 - id: lexeme:sonten
   pos: NOUN
+  semantic: [time]  # REVIEW
   feats: {Polite: Form}
   concept: concept:evening
   gloss: {en: 'late afternoon, evening'}
   form: sonten
 - id: lexeme:sore
   pos: NOUN
+  semantic: [time]  # REVIEW
   feats: {Polite: Infm}
   concept: concept:evening
   gloss: {en: 'late afternoon, evening'}
   form: soré
 - id: lexeme:sowan
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person]}}  # REVIEW (ADR 0186)
   requires: []
   classes: [no-voice]
   feats: {Polite: Humb}
@@ -2473,10 +2724,12 @@ lexemes:
   form: sowan
 - id: lexeme:srengenge
   pos: NOUN
+  semantic: [nature]  # REVIEW
   gloss: {en: sun}
   form: srengéngé
 - id: lexeme:sugeng
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person]}}  # REVIEW (ADR 0186)
   gloss: {en: 'well, safe (in greetings)'}
   notes: {en: 'R&W: krama inggil of slamet; in greetings it is a formula of every polite level. REVIEW.'}
   form: sugeng
@@ -2507,6 +2760,7 @@ lexemes:
   lexemes: ['lexeme:sugeng', 'lexeme:sonten']
 - id: lexeme:suka
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person]}}  # REVIEW (ADR 0186)
   feats: {Polite: Form}
   concept: concept:give
   gloss: {en: give}
@@ -2514,6 +2768,7 @@ lexemes:
   citation: {Voice: Act}
 - id: lexeme:taken
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person]}}  # REVIEW (ADR 0186)
   requires: []
   classes: [no-voice]
   feats: {Polite: Form}
@@ -2522,6 +2777,7 @@ lexemes:
   form: takèn
 - id: lexeme:takon
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person]}}  # REVIEW (ADR 0186)
   requires: []
   classes: [no-voice, salin-swara]
   feats: {Polite: Infm}
@@ -2536,11 +2792,13 @@ lexemes:
   form: taksih
 - id: lexeme:tangan
   pos: NOUN
+  semantic: [body]  # REVIEW
   concept: concept:hand
   gloss: {en: 'hand, arm'}
   form: tangan
 - id: lexeme:tangi
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person, animal]}}  # REVIEW (ADR 0186)
   requires: []
   classes: [no-voice]
   concept: concept:getup
@@ -2548,24 +2806,29 @@ lexemes:
   form: tangi
 - id: lexeme:tas
   pos: NOUN
+  semantic: [artefact]  # REVIEW
   gloss: {en: bag}
   form: tas
 - id: lexeme:taun
   pos: NOUN
+  semantic: [time]  # REVIEW
   gloss: {en: year}
   form: taun
 - id: lexeme:tebih
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person, animal, body, food, drink, place, nature, time, vehicle, clothing, artefact, text, event]}}  # REVIEW (ADR 0186)
   feats: {Polite: Form}
   concept: concept:far
   gloss: {en: far}
   form: tebih
 - id: lexeme:teh
   pos: NOUN
+  semantic: [drink]  # REVIEW
   gloss: {en: tea}
   form: tèh
 - id: lexeme:teka
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person, animal, weather, time, vehicle]}}  # REVIEW (ADR 0186)
   requires: []
   classes: [no-voice]
   feats: {Polite: Infm}
@@ -2586,12 +2849,14 @@ lexemes:
   form: tiga
 - id: lexeme:tigan
   pos: NOUN
+  semantic: [food]  # REVIEW
   feats: {Polite: Form}
   concept: concept:egg
   gloss: {en: egg}
   form: tigan
 - id: lexeme:tilem
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person, animal]}}  # REVIEW (ADR 0186)
   requires: []
   classes: [no-voice]
   feats: {Polite: Form}
@@ -2600,6 +2865,7 @@ lexemes:
   form: tilem
 - id: lexeme:tindak
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person]}}  # REVIEW (ADR 0186)
   requires: []
   classes: [no-voice]
   feats: {Polite: Elev}
@@ -2608,28 +2874,33 @@ lexemes:
   form: tindak
 - id: lexeme:tingal
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person, animal]}}  # REVIEW (ADR 0186)
   feats: {Polite: Form}
   gloss: {en: 'see (krama: ningali)'}
   form: tingal
   citation: {Voice: Act}
 - id: lexeme:tiyang
   pos: NOUN
+  semantic: [person]  # REVIEW
   feats: {Polite: Form}
   concept: concept:person
   gloss: {en: person}
   form: tiyang
 - id: lexeme:toko
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: shop}
   form: toko
 - id: lexeme:toya
   pos: NOUN
+  semantic: [drink, nature]  # REVIEW
   feats: {Polite: Form}
   concept: concept:water
   gloss: {en: water}
   form: toya
 - id: lexeme:tuku
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], expects: [animal, food, drink, place, nature, vehicle, clothing, artefact, text, money]}}  # REVIEW (ADR 0186)
   classes: [bare-active, salin-swara]
   feats: {Polite: Infm}
   concept: concept:buy
@@ -2638,12 +2909,14 @@ lexemes:
   form: tuku
   citation: {Voice: Act}
 - id: lexeme:tulisan
+  semantic: [text]  # REVIEW
   feats: {Polite: Infm}
   concept: concept:writing
   gloss: {en: 'writing, handwriting; something written'}
   lexemes: ['lexeme:nulis', 'lexeme:an']
 - id: lexeme:tumbas
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], expects: [animal, food, drink, place, nature, vehicle, clothing, artefact, text, money]}}  # REVIEW (ADR 0186)
   classes: [bare-active]
   feats: {Polite: Form}
   concept: concept:buy
@@ -2652,6 +2925,7 @@ lexemes:
   citation: {Voice: Act}
 - id: lexeme:turu
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person, animal]}}  # REVIEW (ADR 0186)
   requires: []
   classes: [no-voice, salin-swara]
   feats: {Polite: Infm}
@@ -2660,16 +2934,19 @@ lexemes:
   form: turu
 - id: lexeme:tutik
   pos: PROPN
+  semantic: [person]  # REVIEW
   gloss: {en: Tutik (a name)}
   form: Tutik
 - id: lexeme:tuwa
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person, animal]}}  # REVIEW (ADR 0186)
   feats: {Polite: Infm}
   concept: concept:old
   gloss: {en: old (of people)}
   form: tuwa
 - id: lexeme:udan
   pos: NOUN
+  semantic: [weather]  # REVIEW
   feats: {Polite: Infm}
   concept: concept:rain
   gloss: {en: rain}
@@ -2688,12 +2965,14 @@ lexemes:
   form: ugi
 - id: lexeme:ulam
   pos: NOUN
+  semantic: [animal, food]  # REVIEW
   feats: {Polite: Form}
   concept: concept:fish
   gloss: {en: fish; meat (as food)}
   form: ulam
 - id: lexeme:umar
   pos: PROPN
+  semantic: [person]  # REVIEW
   gloss: {en: Umar (a name)}
   form: ˆUmar
 - id: lexeme:utawa
@@ -2709,16 +2988,19 @@ lexemes:
   gloss: {en: or}
   form: utawi
 - id: lexeme:wacan
+  semantic: [text]  # REVIEW
   feats: {Polite: Infm}
   concept: concept:reading
   gloss: {en: 'reading, something to read, a text'}
   lexemes: ['lexeme:maca', 'lexeme:an']
 - id: lexeme:wahyu
   pos: PROPN
+  semantic: [person]  # REVIEW
   gloss: {en: Wahyu (a name)}
   form: Wahyu
 - id: lexeme:wangsul
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person, animal, vehicle]}}  # REVIEW (ADR 0186)
   requires: []
   classes: [no-voice, salin-swara]
   feats: {Polite: Form}
@@ -2726,29 +3008,34 @@ lexemes:
   gloss: {en: 'come back, return'}
   form: wangsul
 - id: lexeme:waosan
+  semantic: [text]  # REVIEW
   feats: {Polite: Form}
   concept: concept:reading
   gloss: {en: 'reading, something to read, a text'}
   lexemes: ['lexeme:maos', 'lexeme:an']
 - id: lexeme:wedang
   pos: NOUN
+  semantic: [drink]  # REVIEW
   gloss: {en: hot drink}
   notes: {en: R&W give krama bentèran; wédang is said in krama too. REVIEW.}
   form: wédang
 - id: lexeme:wekdal
   pos: NOUN
+  semantic: [time]  # REVIEW
   feats: {Polite: Form}
   concept: concept:time
   gloss: {en: time}
   form: wekdal
 - id: lexeme:wektu
   pos: NOUN
+  semantic: [time]  # REVIEW
   feats: {Polite: Infm}
   concept: concept:time
   gloss: {en: time}
   form: wektu
 - id: lexeme:weneh
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person]}}  # REVIEW (ADR 0186)
   feats: {Polite: Infm}
   concept: concept:give
   gloss: {en: give}
@@ -2766,6 +3053,7 @@ lexemes:
   form: wis
 - id: lexeme:wit
   pos: NOUN
+  semantic: [nature]  # REVIEW
   gloss: {en: tree}
   form: wit
 - id: lexeme:wolu
@@ -2774,6 +3062,7 @@ lexemes:
   form: wolu
 - id: lexeme:wong
   pos: NOUN
+  semantic: [person]  # REVIEW
   feats: {Polite: Infm}
   concept: concept:person
   gloss: {en: person}
@@ -2788,10 +3077,12 @@ lexemes:
   form: wonten
 - id: lexeme:wulan
   pos: PROPN
+  semantic: [person]  # REVIEW
   gloss: {en: Wulan (a name)}
   form: Wulan
 - id: lexeme:wungu
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person]}}  # REVIEW (ADR 0186)
   requires: []
   classes: [no-voice]
   feats: {Polite: Elev}

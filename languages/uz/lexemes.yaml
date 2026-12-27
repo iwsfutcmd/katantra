@@ -25,6 +25,7 @@ lexemes:
   form: "agar"
 - id: lexeme:aka
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: older brother}
   form: "aka"
 - id: lexeme:ammo
@@ -40,27 +41,33 @@ lexemes:
   form: "ana"
 - id: lexeme:angliya
   pos: PROPN
+  semantic: [place]  # REVIEW
   gloss: {en: England}
   form: "Angliya"
 - id: lexeme:arzon
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [animal, food, drink, place, nature, vehicle, clothing, artefact, text, money, event]}}  # REVIEW (ADR 0186)
   gloss: {en: cheap}
   form: "arzon"
 - id: lexeme:avtobus
   pos: NOUN
+  semantic: [vehicle]  # REVIEW
   gloss: {en: bus}
   notes: {en: 'Avtobusda: by bus (in the bus).'}
   form: "avtobus"
 - id: lexeme:aziz
   pos: PROPN
+  semantic: [person]  # REVIEW
   gloss: {en: Aziz (a name)}
   form: "Aziz"
 - id: lexeme:bahor
   pos: NOUN
+  semantic: [time]  # REVIEW
   gloss: {en: spring}
   form: "bahor"
 - id: lexeme:band
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person, place, time, vehicle, artefact, event]}}  # REVIEW (ADR 0186)
   gloss: {en: 'busy'}
   notes: {en: 'REVIEW (closed-first host).'}
   form: "band"
@@ -72,6 +79,7 @@ lexemes:
   form: "barcha"
 - id: lexeme:bekat
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: 'stop, station'}
   notes: {en: 'Metro bekati: metro station. Avtobus bekati: bus stop.'}
   form: "bekat"
@@ -82,6 +90,7 @@ lexemes:
   form: "beri"
 - id: lexeme:bermoq
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], as: {Case: 'Nom,Acc'}, beside: {Case: Nom}, expects: [animal, food, drink, nature, vehicle, clothing, artefact, text, money, saying]}, iobj: {at: before, pos: [NOUN, PROPN], as: {Case: Dat}, expects: [person, animal]}}  # REVIEW (ADR 0186)
   gloss: {en: to give}
   form: "ber"
   allomorphs:
@@ -104,10 +113,12 @@ lexemes:
   form: "bilan"
 - id: lexeme:bilet
   pos: NOUN
+  semantic: [artefact]  # REVIEW
   gloss: {en: ticket}
   form: "bilet"
 - id: lexeme:bilmoq
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], as: {Case: 'Nom,Acc'}, beside: {Case: Nom}, expects: [person, animal, body, food, drink, place, nature, time, vehicle, clothing, artefact, text, money, saying, event]}}  # REVIEW (ADR 0186)
   gloss: {en: to know}
   form: "bil"
   citation: {Number: Sing, Person: '1', Polarity: Neg, Tense: Pres, VerbForm: Fin}  # the course's lemma is this cell's form, not the bare word (for the owner)
@@ -132,10 +143,12 @@ lexemes:
   form: "biz"
 - id: lexeme:bobur
   pos: PROPN
+  semantic: [person]  # REVIEW
   gloss: {en: Bobur (a name)}
   form: "Bobur"
 - id: lexeme:bola
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: 'child, kid; boy'}
   form: "bola"
 - id: lexeme:bolmoq
@@ -152,6 +165,7 @@ lexemes:
   form: "bor"
 - id: lexeme:bormoq
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person, animal, vehicle]}, obl: {at: before, pos: [NOUN, PROPN], as: {Case: Dat}, expects: [person, place, nature, event]}}  # REVIEW (ADR 0186)
   gloss: {en: to go}
   notes: {en: 'Boraman: I go, I will go. Boring: go (polite).'}
   form: "bor"
@@ -159,6 +173,7 @@ lexemes:
   - {spelled: {uz-Latn/standard: [bor], uz-Cyrl/standard: [бор]}}  # its lexical form
 - id: lexeme:boshlamoq
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], as: {Case: 'Nom,Acc'}, beside: {Case: Nom}, expects: [text, event]}}  # REVIEW (ADR 0186)
   gloss: {en: 'to begin'}
   notes: {en: 'Sjoberg 129-131. REVIEW (closed-first track).'}
   form: "boshla"
@@ -174,6 +189,7 @@ lexemes:
   - {spelled: {uz-Latn/standard: [boshqa], uz-Cyrl/standard: [бошқа]}}  # its lexical form
 - id: lexeme:bozor
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: 'bazaar, market'}
   form: "bozor"
 - id: lexeme:bu
@@ -189,16 +205,19 @@ lexemes:
   form: "bugun"
 - id: lexeme:burilmoq
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person, animal, place, vehicle]}}  # REVIEW (ADR 0186)
   gloss: {en: to turn}
   form: "buril"
   allomorphs:
   - {spelled: {uz-Latn/standard: [buril], uz-Cyrl/standard: [бурил]}}  # its lexical form
 - id: lexeme:buvi
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: grandmother}
   form: "buvi"
 - id: lexeme:buxoro
   pos: PROPN
+  semantic: [place]  # REVIEW
   gloss: {en: Bukhara}
   form: "Buxoro"
 - id: lexeme:chap
@@ -207,6 +226,7 @@ lexemes:
   form: "chap"
 - id: lexeme:charchamoq
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person, animal]}}  # REVIEW (ADR 0186)
   gloss: {en: to get tired}
   notes: {en: 'Charchadim: I''m tired (I have got tired).'}
   form: "charcha"
@@ -225,11 +245,13 @@ lexemes:
   form: "chiroyli"
 - id: lexeme:chorshanba
   pos: PROPN
+  semantic: [time]  # REVIEW
   gloss: {en: Wednesday}
   notes: {en: 'Chorshanba kuni: on Wednesday.'}
   form: "chorshanba"
 - id: lexeme:choy
   pos: NOUN
+  semantic: [drink]  # REVIEW
   gloss: {en: tea}
   form: "choy"
 - id: lexeme:chunki
@@ -303,6 +325,7 @@ lexemes:
   - {form: ib, spelled: {uz-Latn/standard: [ib], uz-Cyrl/standard: [иб]}}
 - id: lexeme:dam
   pos: NOUN
+  semantic: [event]  # REVIEW
   gloss: {en: rest}
   notes: {en: 'Dam olmoq: to rest, to have time off.'}
   form: "dam"
@@ -317,6 +340,7 @@ lexemes:
   - {form: qa, after: {endsIn: q}}  # after q: qishloqqa (HP p. 59)
 - id: lexeme:demoq
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person]}}  # REVIEW (ADR 0186)
   gloss: {en: 'to say'}
   notes: {en: 'Sjoberg 158. REVIEW (closed-first track).'}
   form: "de"
@@ -324,14 +348,17 @@ lexemes:
   - {spelled: {uz-Latn/standard: [de], uz-Cyrl/standard: [де]}}  # its lexical form
 - id: lexeme:deraza
   pos: NOUN
+  semantic: [artefact]  # REVIEW
   gloss: {en: window}
   form: "deraza"
 - id: lexeme:divan
   pos: NOUN
+  semantic: [artefact]  # REVIEW
   gloss: {en: 'sofa, couch'}
   form: "divan"
 - id: lexeme:dost
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: friend}
   form: "doʻst"
   citation: {Case: Nom, 'Number[psor]': Sing, 'Person[psor]': '1'}  # the course's lemma is this cell's form, not the bare word (for the owner)
@@ -339,6 +366,7 @@ lexemes:
   - {spelled: {uz-Latn/standard: [doʻst], uz-Cyrl/standard: [дўст]}}  # its lexical form
 - id: lexeme:dushanba
   pos: PROPN
+  semantic: [time]  # REVIEW
   gloss: {en: Monday}
   form: "dushanba"
 - id: lexeme:edi
@@ -385,19 +413,23 @@ lexemes:
   form: "ertalab"
 - id: lexeme:eshik
   pos: NOUN
+  semantic: [artefact]  # REVIEW
   gloss: {en: 'door'}
   notes: {en: 'host. REVIEW (closed-first track).'}
   form: "eshik"
 - id: lexeme:eski
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [food, place, nature, vehicle, clothing, artefact, text, money, saying, event]}}  # REVIEW (ADR 0186)
   gloss: {en: old (of things)}
   form: "eski"
 - id: lexeme:farzand
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: child (son or daughter)}
   form: "farzand"
 - id: lexeme:fasl
   pos: NOUN
+  semantic: [time]  # REVIEW
   gloss: {en: season}
   form: "fasl"
 - id: lexeme:gen
@@ -410,6 +442,7 @@ lexemes:
   - {form: ning, spelled: {uz-Latn/standard: [ning], uz-Cyrl/standard: [нинг]}}
 - id: lexeme:gosht
   pos: NOUN
+  semantic: [food]  # REVIEW
   gloss: {en: meat}
   form: "goʻsht"
 - id: lexeme:ha
@@ -418,6 +451,7 @@ lexemes:
   form: "ha"
 - id: lexeme:hafta
   pos: NOUN
+  semantic: [time]  # REVIEW
   gloss: {en: week}
   form: "hafta"
 - id: lexeme:ham
@@ -441,6 +475,7 @@ lexemes:
   form: "har"
 - id: lexeme:havo
   pos: NOUN
+  semantic: [weather]  # REVIEW
   gloss: {en: weather; air}
   form: "havo"
 - id: lexeme:hech
@@ -455,6 +490,7 @@ lexemes:
   form: "hozir"
 - id: lexeme:ichmoq
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person, animal]}, obj: {at: before, pos: [NOUN, PROPN], as: {Case: 'Nom,Acc'}, beside: {Case: Nom}, expects: [drink]}}  # REVIEW (ADR 0186)
   gloss: {en: to drink}
   notes: {en: 'Ich! Drink! (to a friend or a child). Iching! (polite). Ichaman: I drink.'}
   form: "ich"
@@ -496,20 +532,24 @@ lexemes:
   - {form: moq, spelled: {uz-Latn/standard: [moq], uz-Cyrl/standard: [моқ]}}  # REVIEW: HP p. 39: the stem is the infinitive minus -moq
 - id: lexeme:ish
   pos: NOUN
+  semantic: [event]  # REVIEW
   gloss: {en: 'work, job'}
   form: "ish"
 - id: lexeme:ishlamoq
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person, animal, place, vehicle, artefact]}, obl: {at: before, pos: [NOUN, PROPN], as: {Case: Loc}, expects: [place, time, vehicle, event]}}  # REVIEW (ADR 0186)
   gloss: {en: to work}
   form: "ishla"
   allomorphs:
   - {spelled: {uz-Latn/standard: [ishla], uz-Cyrl/standard: [ишла]}}  # its lexical form
 - id: lexeme:ism
   pos: NOUN
+  semantic: [saying]  # REVIEW
   gloss: {en: name}
   form: "ism"
 - id: lexeme:issiq
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person, animal, body, food, drink, place, nature, weather, time, vehicle, clothing, artefact]}}  # REVIEW (ADR 0186)
   gloss: {en: 'hot, warm'}
   form: "issiq"
 - id: lexeme:juda
@@ -518,6 +558,7 @@ lexemes:
   form: "juda"
 - id: lexeme:juma
   pos: PROPN
+  semantic: [time]  # REVIEW
   gloss: {en: Friday}
   form: "juma"
 - id: lexeme:kabi
@@ -527,10 +568,12 @@ lexemes:
   form: "kabi"
 - id: lexeme:kalit
   pos: NOUN
+  semantic: [artefact]  # REVIEW
   gloss: {en: key}
   form: "kalit"
 - id: lexeme:katta
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person, animal, body, food, place, nature, vehicle, clothing, artefact, text, money, saying, event]}}  # REVIEW (ADR 0186)
   gloss: {en: big; older}
   form: "katta"
 - id: lexeme:kech
@@ -543,6 +586,7 @@ lexemes:
   form: "kecha"
 - id: lexeme:kechirmoq
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], as: {Case: 'Nom,Acc'}, beside: {Case: Nom}, expects: [person, saying, event]}}  # REVIEW (ADR 0186)
   gloss: {en: to forgive}
   notes: {en: 'Kechirasiz: excuse me; sorry (lit. you will forgive).'}
   form: "kechir"
@@ -560,6 +604,7 @@ lexemes:
   form: "kelasi"
 - id: lexeme:kelmoq
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person, animal, weather, time, vehicle]}, obl: {at: before, pos: [NOUN, PROPN], as: {Case: 'Dat,Abl'}, expects: [person, place, nature, event]}}  # REVIEW (ADR 0186)
   gloss: {en: to come}
   form: "kel"
   allomorphs:
@@ -571,6 +616,7 @@ lexemes:
   form: "kerak"
 - id: lexeme:ketmoq
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person, animal, time, vehicle]}, obl: {at: before, pos: [NOUN, PROPN], as: {Case: Dat}, expects: [person, place, nature, event]}}  # REVIEW (ADR 0186)
   gloss: {en: 'to leave, to go away'}
   form: "ket"
   allomorphs:
@@ -581,6 +627,7 @@ lexemes:
   form: "keyin"
 - id: lexeme:kichik
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person, animal, body, food, place, nature, vehicle, clothing, artefact, text, money, saying, event]}}  # REVIEW (ADR 0186)
   gloss: {en: 'small, little; younger'}
   form: "kichik"
 - id: lexeme:kilo
@@ -595,15 +642,18 @@ lexemes:
   form: "kim"
 - id: lexeme:kino
   pos: NOUN
+  semantic: [place, event]  # REVIEW
   gloss: {en: 'cinema; film, movie'}
   notes: {en: 'Kino koʻrmoq: to watch a film.'}
   form: "kino"
 - id: lexeme:kishi
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: person; people (after numbers)}
   form: "kishi"
 - id: lexeme:kitob
   pos: NOUN
+  semantic: [text]  # REVIEW
   gloss: {en: book}
   form: "kitob"
 - id: lexeme:kop
@@ -612,12 +662,14 @@ lexemes:
   form: "koʻp"
 - id: lexeme:kormoq
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person, animal]}}  # REVIEW (ADR 0186)
   gloss: {en: to see; to watch}
   form: "koʻr"
   allomorphs:
   - {spelled: {uz-Latn/standard: [koʻr], uz-Cyrl/standard: [кўр]}}  # its lexical form
 - id: lexeme:kulmoq
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person]}}  # REVIEW (ADR 0186)
   gloss: {en: 'to laugh'}
   notes: {en: 'host. REVIEW (closed-first track).'}
   form: "kul"
@@ -625,10 +677,12 @@ lexemes:
   - {spelled: {uz-Latn/standard: [kul], uz-Cyrl/standard: [кул]}}  # its lexical form
 - id: lexeme:kun
   pos: NOUN
+  semantic: [time]  # REVIEW
   gloss: {en: day}
   form: "kun"
 - id: lexeme:kuz
   pos: NOUN
+  semantic: [time]  # REVIEW
   gloss: {en: 'autumn, fall'}
   form: "kuz"
   citation: {Case: Loc}  # the course's lemma is this cell's form, not the bare word (for the owner)
@@ -652,10 +706,12 @@ lexemes:
   form: "lozim"
 - id: lexeme:maktab
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: school}
   form: "maktab"
 - id: lexeme:malika
   pos: PROPN
+  semantic: [person]  # REVIEW
   gloss: {en: Malika (a name)}
   form: "Malika"
 - id: lexeme:mana
@@ -669,19 +725,23 @@ lexemes:
   form: "marhamat"
 - id: lexeme:markaz
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: 'centre, center'}
   notes: {en: 'Shahar markazi: the city centre.'}
   form: "markaz"
 - id: lexeme:mashina
   pos: NOUN
+  semantic: [vehicle]  # REVIEW
   gloss: {en: car}
   form: "mashina"
 - id: lexeme:mazali
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [food, drink, event]}}  # REVIEW (ADR 0186)
   gloss: {en: 'tasty, delicious'}
   form: "mazali"
 - id: lexeme:mehmonxona
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: hotel}
   form: "mehmonxona"
 - id: lexeme:men
@@ -691,10 +751,12 @@ lexemes:
   form: "men"
 - id: lexeme:metro
   pos: NOUN
+  semantic: [place, vehicle]  # REVIEW
   gloss: {en: 'metro, subway, underground'}
   form: "metro"
 - id: lexeme:meva
   pos: NOUN
+  semantic: [food]  # REVIEW
   gloss: {en: fruit}
   form: "meva"
 - id: lexeme:million
@@ -715,6 +777,7 @@ lexemes:
   form: "mumkin"
 - id: lexeme:mushuk
   pos: NOUN
+  semantic: [animal]  # REVIEW
   gloss: {en: cat}
   form: "mushuk"
 - id: lexeme:necha
@@ -751,15 +814,18 @@ lexemes:
   - {form: ""}  # REVIEW: the nominative has no ending (Sjoberg p. 84; HP p. 57)
 - id: lexeme:non
   pos: NOUN
+  semantic: [food]  # REVIEW
   gloss: {en: bread (round flatbread)}
   form: "non"
 - id: lexeme:nonushta
   pos: NOUN
+  semantic: [event]  # REVIEW
   gloss: {en: breakfast}
   notes: {en: 'Nonushta qilmoq: to have breakfast.'}
   form: "nonushta"
 - id: lexeme:ochmoq
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], as: {Case: 'Nom,Acc'}, beside: {Case: Nom}, expects: [body, food, drink, place, vehicle, artefact, text]}}  # REVIEW (ADR 0186)
   gloss: {en: 'to open'}
   notes: {en: 'host. REVIEW (closed-first track).'}
   form: "och"
@@ -767,6 +833,7 @@ lexemes:
   - {spelled: {uz-Latn/standard: [och], uz-Cyrl/standard: [оч]}}  # its lexical form
 - id: lexeme:ogil
   pos: NOUN
+  semantic: [person]  # REVIEW
   classes: [vowel-drop]  # REVIEW: oʻgʻlimiz (Sjoberg p. 52)
   gloss: {en: son}
   notes: {en: 'The second i drops before a vowel: oʻgʻil + -i = oʻgʻli.'}
@@ -775,6 +842,7 @@ lexemes:
   - {spelled: {uz-Latn/standard: [oʻgʻl], uz-Cyrl/standard: [ўғл]}}  # its stem before a vowel: rule:uz-vowel-drop
 - id: lexeme:oila
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: family}
   form: "oila"
 - id: lexeme:oldin
@@ -784,10 +852,12 @@ lexemes:
   form: "oldin"
 - id: lexeme:olma
   pos: NOUN
+  semantic: [food]  # REVIEW
   gloss: {en: apple}
   form: "olma"
 - id: lexeme:olmoq
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], as: {Case: 'Nom,Acc'}, beside: {Case: Nom}, expects: [animal, food, drink, place, nature, vehicle, clothing, artefact, text, money, event]}}  # REVIEW (ADR 0186)
   gloss: {en: 'to take; to buy, get'}
   form: "ol"
   allomorphs:
@@ -810,6 +880,7 @@ lexemes:
   form: "oʻn"
 - id: lexeme:ona
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: mother}
   form: "ona"
 - id: lexeme:ong
@@ -821,6 +892,7 @@ lexemes:
   - {spelled: {uz-Latn/standard: [oʻng], uz-Cyrl/standard: [ўнг]}}  # its lexical form
 - id: lexeme:opa
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: older sister}
   form: "opa"
 - id: lexeme:opt-1pl
@@ -845,16 +917,19 @@ lexemes:
   form: "oq"
 - id: lexeme:oqimoq
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], as: {Case: 'Nom,Acc'}, beside: {Case: Nom}, expects: [text, saying]}}  # REVIEW (ADR 0186)
   gloss: {en: to read; to study}
   form: "oʻqi"
   allomorphs:
   - {spelled: {uz-Latn/standard: [oʻqi], uz-Cyrl/standard: [ўқи]}}  # its lexical form
 - id: lexeme:oqituvchi
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: teacher}
   form: "oʻqituvchi"
 - id: lexeme:osh
   pos: NOUN
+  semantic: [food]  # REVIEW
   gloss: {en: 'plov, pilaf; a meal'}
   notes: {en: 'Osh (also palov) is rice cooked with carrots, onions and meat.'}
   form: "osh"
@@ -866,10 +941,12 @@ lexemes:
   form: "oʻsha"
 - id: lexeme:oshxona
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: kitchen}
   form: "oshxona"
 - id: lexeme:ota
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: father}
   form: "ota"
 - id: lexeme:otgan
@@ -879,6 +956,7 @@ lexemes:
   form: "oʻtgan"
 - id: lexeme:otmoq
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person, animal, weather, time, vehicle, event]}}  # REVIEW (ADR 0186)
   gloss: {en: 'to pass, to go (of time or a trip)'}
   notes: {en: 'Sayohat qanday oʻtdi? How did the trip go?'}
   form: "oʻt"
@@ -897,6 +975,7 @@ lexemes:
   form: "oʻz"
 - id: lexeme:ozbekiston
   pos: PROPN
+  semantic: [place]  # REVIEW
   gloss: {en: Uzbekistan}
   form: "Oʻzbekiston"
 - id: lexeme:p3
@@ -914,6 +993,7 @@ lexemes:
   - {form: lar, spelled: {uz-Latn/standard: [lar], uz-Cyrl/standard: [лар]}}
 - id: lexeme:park
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: park}
   form: "park"
 - id: lexeme:past
@@ -954,6 +1034,7 @@ lexemes:
   - {form: ng, spelled: {uz-Latn/standard: [ng], uz-Cyrl/standard: [нг]}}
 - id: lexeme:payshanba
   pos: PROPN
+  semantic: [time]  # REVIEW
   gloss: {en: Thursday}
   form: "payshanba"
 - id: lexeme:pcp
@@ -965,6 +1046,7 @@ lexemes:
   - {form: gan, spelled: {uz-Latn/standard: [gan], uz-Cyrl/standard: [ган]}}
 - id: lexeme:pishirmoq
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], as: {Case: 'Nom,Acc'}, beside: {Case: Nom}, expects: [food, drink, event]}}  # REVIEW (ADR 0186)
   gloss: {en: to cook}
   form: "pishir"
   allomorphs:
@@ -975,6 +1057,7 @@ lexemes:
   form: "piyoda"
 - id: lexeme:piyoz
   pos: NOUN
+  semantic: [food]  # REVIEW
   gloss: {en: 'onion, onions'}
   form: "piyoz"
 - id: lexeme:pl
@@ -986,6 +1069,7 @@ lexemes:
   - {form: lar, spelled: {uz-Latn/standard: [lar], uz-Cyrl/standard: [лар]}}
 - id: lexeme:pomidor
   pos: NOUN
+  semantic: [food]  # REVIEW
   gloss: {en: 'tomato, tomatoes'}
   form: "pomidor"
 - id: lexeme:poss-1pl
@@ -1028,6 +1112,7 @@ lexemes:
   - {form: si, after: {endsIn: "{V}"}, spelled: {uz-Latn/standard: [si], uz-Cyrl/standard: [си]}}
 - id: lexeme:poyezd
   pos: NOUN
+  semantic: [vehicle]  # REVIEW
   gloss: {en: train}
   form: "poyezd"
 - id: lexeme:pres
@@ -1057,6 +1142,7 @@ lexemes:
   - {form: yap, spelled: {uz-Latn/standard: [yap], uz-Cyrl/standard: [яп]}}
 - id: lexeme:pul
   pos: NOUN
+  semantic: [money]  # REVIEW
   gloss: {en: money}
   form: "pul"
 - id: lexeme:q
@@ -1074,10 +1160,12 @@ lexemes:
   form: "qachon"
 - id: lexeme:qahva
   pos: NOUN
+  semantic: [drink]  # REVIEW
   gloss: {en: coffee}
   form: "qahva"
 - id: lexeme:qalam
   pos: NOUN
+  semantic: [artefact]  # REVIEW
   gloss: {en: 'pen'}
   notes: {en: 'host. REVIEW (closed-first track).'}
   form: "qalam"
@@ -1110,12 +1198,14 @@ lexemes:
   form: "qaysi"
 - id: lexeme:qaytmoq
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person, animal, vehicle]}, obl: {at: before, pos: [NOUN, PROPN], as: {Case: 'Dat,Abl'}, expects: [person, place, nature, event]}}  # REVIEW (ADR 0186)
   gloss: {en: 'to come back, to return'}
   form: "qayt"
   allomorphs:
   - {spelled: {uz-Latn/standard: [qayt], uz-Cyrl/standard: [қайт]}}  # its lexical form
 - id: lexeme:qilmoq
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], as: {Case: 'Nom,Acc'}, beside: {Case: Nom}, expects: [event]}}  # REVIEW (ADR 0186)
   gloss: {en: 'to do, to make'}
   notes: {en: 'Many verbs are a noun + qilmoq: nonushta qilmoq, telefon qilmoq.'}
   form: "qil"
@@ -1123,10 +1213,12 @@ lexemes:
   - {spelled: {uz-Latn/standard: [qil], uz-Cyrl/standard: [қил]}}  # its lexical form
 - id: lexeme:qimmat
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [animal, food, drink, place, nature, vehicle, clothing, artefact, text, money, event]}}  # REVIEW (ADR 0186)
   gloss: {en: expensive}
   form: "qimmat"
 - id: lexeme:qirgoq
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: shore; bank (of a river)}
   form: "qirgʻoq"
 - id: lexeme:qirq
@@ -1136,6 +1228,7 @@ lexemes:
   form: "qirq"
 - id: lexeme:qish
   pos: NOUN
+  semantic: [time]  # REVIEW
   gloss: {en: winter}
   form: "qish"
   citation: {Case: Loc}  # the course's lemma is this cell's form, not the bare word (for the owner)
@@ -1143,10 +1236,12 @@ lexemes:
   - {spelled: {uz-Latn/standard: [qish], uz-Cyrl/standard: [қиш]}}  # its lexical form
 - id: lexeme:qishloq
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: village}
   form: "qishloq"
 - id: lexeme:qiz
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: daughter; girl}
   form: "qiz"
 - id: lexeme:qolmoq
@@ -1158,18 +1253,22 @@ lexemes:
   - {spelled: {uz-Latn/standard: [qol], uz-Cyrl/standard: [қол]}}  # its lexical form
 - id: lexeme:qor
   pos: NOUN
+  semantic: [weather]  # REVIEW
   gloss: {en: snow}
   form: "qor"
 - id: lexeme:qoshiq
   pos: NOUN
+  semantic: [artefact]  # REVIEW
   gloss: {en: spoon}
   form: "qoshiq"
 - id: lexeme:qovun
   pos: NOUN
+  semantic: [food]  # REVIEW
   gloss: {en: melon}
   form: "qovun"
 - id: lexeme:quti
   pos: NOUN
+  semantic: [artefact]  # REVIEW
   gloss: {en: 'box'}
   notes: {en: 'host. REVIEW (closed-first track).'}
   form: "quti"
@@ -1179,11 +1278,13 @@ lexemes:
   form: "rahmat"
 - id: lexeme:rasm
   pos: NOUN
+  semantic: [artefact, text]  # REVIEW
   gloss: {en: 'picture, photo'}
   notes: {en: 'Rasm olmoq: to take a photo.'}
   form: "rasm"
 - id: lexeme:sabzi
   pos: NOUN
+  semantic: [food]  # REVIEW
   gloss: {en: 'carrot, carrots'}
   form: "sabzi"
 - id: lexeme:sakkiz
@@ -1203,10 +1304,12 @@ lexemes:
   form: "salom"
 - id: lexeme:samarqand
   pos: PROPN
+  semantic: [place]  # REVIEW
   gloss: {en: Samarkand}
   form: "Samarqand"
 - id: lexeme:samolyot
   pos: NOUN
+  semantic: [vehicle]  # REVIEW
   gloss: {en: 'plane, airplane, aeroplane'}
   form: "samolyot"
   citation: {Case: Loc}  # the course's lemma is this cell's form, not the bare word (for the owner)
@@ -1214,6 +1317,7 @@ lexemes:
   - {spelled: {uz-Latn/standard: [samolyot], uz-Cyrl/standard: [самолёт]}}  # its lexical form
 - id: lexeme:sayohat
   pos: NOUN
+  semantic: [event]  # REVIEW
   gloss: {en: 'journey, trip; travel'}
   notes: {en: 'Sayohat qilmoq: to travel.'}
   form: "sayohat"
@@ -1225,23 +1329,28 @@ lexemes:
   form: "sen"
 - id: lexeme:seshanba
   pos: PROPN
+  semantic: [time]  # REVIEW
   gloss: {en: Tuesday}
   form: "seshanba"
 - id: lexeme:shahar
   pos: NOUN
+  semantic: [place]  # REVIEW
   classes: [vowel-drop]  # REVIEW: shahrim (Sjoberg p. 52; HP p. 63)
   gloss: {en: 'city, town'}
   form: "shahar"
 - id: lexeme:shakar
   pos: NOUN
+  semantic: [food]  # REVIEW
   gloss: {en: sugar}
   form: "shakar"
 - id: lexeme:shanba
   pos: PROPN
+  semantic: [time]  # REVIEW
   gloss: {en: Saturday}
   form: "shanba"
 - id: lexeme:shirin
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [food, drink, event]}}  # REVIEW (ADR 0186)
   gloss: {en: sweet}
   form: "shirin"
 - id: lexeme:shu
@@ -1252,6 +1361,7 @@ lexemes:
   form: "shu"
 - id: lexeme:singil
   pos: NOUN
+  semantic: [person]  # REVIEW
   classes: [vowel-drop]  # REVIEW: singlim (Sjoberg p. 52)
   gloss: {en: younger sister}
   notes: {en: 'The second i drops before a vowel: singil + -im = singlim.'}
@@ -1268,49 +1378,60 @@ lexemes:
   form: "siz"
 - id: lexeme:soat
   pos: NOUN
+  semantic: [time, artefact]  # REVIEW
   gloss: {en: 'hour; o''clock; clock, watch'}
   notes: {en: 'Soat necha? What time is it? Soat yettida: at seven o''clock.'}
   form: "soat"
 - id: lexeme:som
   pos: NOUN
+  semantic: [money]  # REVIEW
   gloss: {en: soʻm (the Uzbek currency)}
   form: "soʻm"
 - id: lexeme:sotmoq
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], as: {Case: 'Nom,Acc'}, beside: {Case: Nom}, expects: [animal, food, drink, place, nature, vehicle, clothing, artefact, text, money]}}  # REVIEW (ADR 0186)
   gloss: {en: to sell}
   form: "sot"
   allomorphs:
   - {spelled: {uz-Latn/standard: [sot], uz-Cyrl/standard: [сот]}}  # its lexical form
 - id: lexeme:sotuvchi
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: 'seller, vendor'}
   form: "sotuvchi"
 - id: lexeme:sovuq
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person, animal, body, food, drink, place, nature, weather, time, vehicle, clothing, artefact]}}  # REVIEW (ADR 0186)
   gloss: {en: cold}
   form: "sovuq"
 - id: lexeme:stol
   pos: NOUN
+  semantic: [artefact]  # REVIEW
   gloss: {en: table}
   form: "stol"
 - id: lexeme:suv
   pos: NOUN
+  semantic: [drink, nature]  # REVIEW
   gloss: {en: water}
   form: "suv"
 - id: lexeme:talaba
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: student}
   form: "talaba"
 - id: lexeme:tarvuz
   pos: NOUN
+  semantic: [food]  # REVIEW
   gloss: {en: watermelon}
   form: "tarvuz"
 - id: lexeme:tayyor
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person, animal, body, food, drink, place, vehicle, clothing, artefact, text, money, saying, event]}}  # REVIEW (ADR 0186)
   gloss: {en: ready}
   form: "tayyor"
 - id: lexeme:telefon
   pos: NOUN
+  semantic: [artefact, event]  # REVIEW
   gloss: {en: 'phone, telephone'}
   form: "telefon"
 - id: lexeme:term
@@ -1344,10 +1465,12 @@ lexemes:
   form: "toʻrt"
 - id: lexeme:toshkent
   pos: PROPN
+  semantic: [place]  # REVIEW
   gloss: {en: Tashkent}
   form: "Toshkent"
 - id: lexeme:toymoq
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person, animal]}}  # REVIEW (ADR 0186)
   gloss: {en: to be full (after eating)}
   notes: {en: 'Toʻydim: I''m full.'}
   form: "toʻy"
@@ -1366,11 +1489,13 @@ lexemes:
   - {spelled: {uz-Latn/standard: [tur], uz-Cyrl/standard: [тур]}}  # its lexical form
 - id: lexeme:tushlik
   pos: NOUN
+  semantic: [event]  # REVIEW
   gloss: {en: lunch}
   notes: {en: 'Tushlik qilmoq: to have lunch.'}
   form: "tushlik"
 - id: lexeme:tushunmoq
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], as: {Case: 'Nom,Acc'}, beside: {Case: Nom}, expects: [person, text, saying, event]}}  # REVIEW (ADR 0186)
   gloss: {en: to understand}
   form: "tushun"
   allomorphs:
@@ -1396,6 +1521,7 @@ lexemes:
   form: "uchinchi"
 - id: lexeme:uchrashmoq
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person]}}  # REVIEW (ADR 0186)
   gloss: {en: to meet}
   notes: {en: 'Bobur bilan uchrashdim: I met Bobur.'}
   form: "uchrash"
@@ -1408,6 +1534,7 @@ lexemes:
   form: "uchun"
 - id: lexeme:uka
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: younger brother}
   form: "uka"
 - id: lexeme:ular
@@ -1423,20 +1550,24 @@ lexemes:
   form: "ust"
 - id: lexeme:uxlamoq
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person, animal]}}  # REVIEW (ADR 0186)
   gloss: {en: to sleep}
   form: "uxla"
   allomorphs:
   - {spelled: {uz-Latn/standard: [uxla], uz-Cyrl/standard: [ухла]}}  # its lexical form
 - id: lexeme:uy
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: 'house, home'}
   form: "uy"
 - id: lexeme:uzoq
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person, animal, body, food, drink, place, nature, time, vehicle, clothing, artefact, text, event]}}  # REVIEW (ADR 0186)
   gloss: {en: far; long}
   form: "uzoq"
 - id: lexeme:uzum
   pos: NOUN
+  semantic: [food]  # REVIEW
   gloss: {en: grapes}
   form: "uzum"
 - id: lexeme:va
@@ -1465,25 +1596,30 @@ lexemes:
   form: "xayr"
 - id: lexeme:xiva
   pos: PROPN
+  semantic: [place]  # REVIEW
   gloss: {en: Khiva}
   form: "Xiva"
 - id: lexeme:xohlamoq
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person]}}  # REVIEW (ADR 0186)
   gloss: {en: 'to want, to wish'}
   form: "xohla"
   allomorphs:
   - {spelled: {uz-Latn/standard: [xohla], uz-Cyrl/standard: [хоҳла]}}  # its lexical form
 - id: lexeme:xona
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: room}
   form: "xona"
 - id: lexeme:xursand
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person, animal]}}  # REVIEW (ADR 0186)
   gloss: {en: 'glad, happy'}
   notes: {en: 'REVIEW (closed-first host).'}
   form: "xursand"
 - id: lexeme:yakshanba
   pos: PROPN
+  semantic: [time]  # REVIEW
   gloss: {en: Sunday}
   form: "yakshanba"
 - id: lexeme:yana
@@ -1496,6 +1632,7 @@ lexemes:
   form: "yangi"
 - id: lexeme:yaqin
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person, animal, body, food, drink, place, nature, time, vehicle, clothing, artefact, text, event]}}  # REVIEW (ADR 0186)
   gloss: {en: 'near, close'}
   form: "yaqin"
 - id: lexeme:yarim
@@ -1510,12 +1647,14 @@ lexemes:
   form: "yaxshi"
 - id: lexeme:yemoq
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person, animal]}, obj: {at: before, pos: [NOUN, PROPN], as: {Case: 'Nom,Acc'}, beside: {Case: Nom}, expects: [food, event]}}  # REVIEW (ADR 0186)
   gloss: {en: to eat}
   form: "ye"
   allomorphs:
   - {spelled: {uz-Latn/standard: [ye], uz-Cyrl/standard: [е]}}  # its lexical form
 - id: lexeme:yer
   pos: NOUN
+  semantic: [place, nature]  # REVIEW
   gloss: {en: place}
   notes: {en: 'Bu yerda (or shu yerda): here. U yerda: there.'}
   form: "yer"
@@ -1536,10 +1675,12 @@ lexemes:
   form: "yigirma"
 - id: lexeme:yil
   pos: NOUN
+  semantic: [time]  # REVIEW
   gloss: {en: year}
   form: "yil"
 - id: lexeme:yogmoq
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [weather]}, obl: {at: before, pos: [NOUN, PROPN], as: {Case: Loc}, expects: [place, nature, time]}}  # REVIEW (ADR 0186)
   gloss: {en: to fall (of rain or snow)}
   notes: {en: 'Yomgʻir yogʻyapti: it is raining.'}
   form: "yogʻ"
@@ -1552,10 +1693,12 @@ lexemes:
   form: "yoki"
 - id: lexeme:yol
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: 'road, way'}
   form: "yoʻl"
 - id: lexeme:yomgir
   pos: NOUN
+  semantic: [weather]  # REVIEW
   gloss: {en: rain}
   form: "yomgʻir"
 - id: lexeme:yon
@@ -1570,6 +1713,7 @@ lexemes:
   form: "yoʻq"
 - id: lexeme:yoqmoq
   pos: VERB
+  frame: {iobj: {at: before, pos: [NOUN, PROPN], as: {Case: Dat}, expects: [person, animal]}}  # REVIEW (ADR 0186)
   gloss: {en: 'to please, to be liked'}
   notes: {en: 'Menga uzum yoqadi: I like grapes (grapes please me). The person who likes takes -ga.'}
   form: "yoq"
@@ -1577,11 +1721,13 @@ lexemes:
   - {spelled: {uz-Latn/standard: [yoq], uz-Cyrl/standard: [ёқ]}}  # its lexical form
 - id: lexeme:yosh
   pos: NOUN
+  semantic: [person, time]  # REVIEW
   gloss: {en: young; age}
   notes: {en: 'Necha yoshdasiz? How old are you? Yigirma yoshdaman: I am twenty.'}
   form: "yosh"
 - id: lexeme:yoz
   pos: NOUN
+  semantic: [time]  # REVIEW
   gloss: {en: summer}
   notes: {en: 'Yozda: in summer.'}
   form: "yoz"

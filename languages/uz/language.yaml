@@ -64,6 +64,26 @@ features:
   VerbForm: [Conv, Fin, Inf, Part, Vnoun]
 classes:
 - {id: vowel-drop, pos: NOUN, gloss: {en: 'a noun whose last vowel drops before an ending that begins with a vowel (singil, singlim; oʻgʻil, oʻgʻli)'}, notes: {en: 'REVIEW: Sjoberg (1963) 3.231 B, pp. 51-52: i, u, a in a final stressed syllable, after one or two consonants and before a sonant or a fricative (burun, burni; ogʻiz, ogʻzim; shahar, shahrim), not in every such word (kelin, kelini); Hancock-Parmer pp. 63-64 (fleeting vowels).'}}
+# Classes of meaning (ADR 0186): what a verb or an adjective expects of the words in its frame's slots. They mark a line
+# absurd and never refuse one (the owner: absurd is fine, ungrammatical is not); a noun of several may stand where any
+# of them may. Which noun is which, and which classes a slot expects, is REVIEW (katantra#8).
+semanticClasses:
+  person: {gloss: {en: 'people, by name, role or kin'}}
+  animal: {gloss: {en: 'animals'}}
+  body: {gloss: {en: 'parts of the body'}}
+  food: {gloss: {en: 'things eaten'}}
+  drink: {gloss: {en: 'things drunk'}}
+  place: {gloss: {en: 'places, buildings, rooms, towns, countries'}}
+  nature: {gloss: {en: 'the sun, stars, mountains, trees, flowers, fire'}}
+  weather: {gloss: {en: 'the weather, rain, snow'}}
+  time: {gloss: {en: 'days, seasons, hours, moments'}}
+  vehicle: {gloss: {en: 'vehicles one rides'}}
+  clothing: {gloss: {en: 'things worn'}}
+  artefact: {gloss: {en: 'made things: furniture, tools, phones, tickets'}}
+  text: {gloss: {en: 'things read or written: books, letters, newspapers'}}
+  money: {gloss: {en: 'money and prices'}}
+  saying: {gloss: {en: 'what is said or told: news, a name, a language'}}
+  event: {gloss: {en: 'what is done or happens: work, a journey, a meal'}}
 # What the paradigms call each form (the gloss dialog, the Data page): a label for each cell, named with
 # Hancock-Parmer's and Sjoberg's terms (notes/rules.md). REVIEW, every one.
 # Merging across words (notes/phrases.md, #93; every ruling REVIEW). A subject stands before its verb or
@@ -102,8 +122,12 @@ phrase:
         as: {Case: Gen}
         pos: [NOUN, PROPN, ADJ]
         marks: {Person: 'Person[psor]', Number: 'Number[psor]'}
+      - rel: nmod
+        as: {Case: Nom}
+        pos: [NOUN]
+        has: {'Person[psor]': '3'}
     realises: {Person: '3'}
-    notes: {en: 'A noun heads a third person''s phrase: as a subject it marks the third person on its verb (bolalar keldi(lar)); in the genitive, the third person on what it owns (akamning qizi).'}
+    notes: {en: 'A noun heads a third person''s phrase: as a subject it marks the third person on its verb (bolalar keldi(lar)); in the genitive, the third person on what it owns (akamning qizi). In the nominative right before a noun with the third person''s possessive it says what kind of thing that is (`nmod`: avtobus bekati, a bus stop), marking nothing. REVIEW.'}
   PROPN:
     'on':
       rel: nsubj
@@ -120,6 +144,12 @@ phrase:
         marks: {Person: 'Person[psor]', Number: 'Number[psor]'}
     realises: {Person: '3'}
     notes: {en: 'A name, as a noun: Malika keldi; Malikaning kitobi.'}
+  ADJ:
+    'on': {rel: amod, at: before, pos: [NOUN, PROPN]}
+    notes: {en: 'An adjective before a noun describes it, and is no predicate of what stands before it (Bobur yaxshi bola). REVIEW.'}
+  ADP:
+    'on': {rel: case, at: after, pos: [NOUN, PROPN, PRON]}
+    notes: {en: 'A postposition stands after its noun, which is then no subject or object of the verb (onam uchun olma oldim). REVIEW.'}
 # What a learner is shown for each rewrite (core gateNames), as chg's. Drafted 2026-12-16 (#92), every one REVIEW.
 rules:
 - id: 'rule:uz-vowel-drop'

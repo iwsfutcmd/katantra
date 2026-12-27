@@ -48,6 +48,36 @@ lexical:
 requires:
   VERB: [Voice]
 stemmed: [VERB]
+# Classes of meaning (ADR 0186): what a verb or an adjective expects of the words in its frame's slots. They mark a line
+# absurd and never refuse one (the owner: absurd is fine, ungrammatical is not); a noun of several may stand where any
+# of them may. Which noun is which, and which classes a slot expects, is REVIEW (katantra#8).
+semanticClasses:
+  person: {gloss: {en: 'people, by name, role or kin'}}
+  animal: {gloss: {en: 'animals'}}
+  body: {gloss: {en: 'parts of the body'}}
+  food: {gloss: {en: 'things eaten'}}
+  drink: {gloss: {en: 'things drunk'}}
+  place: {gloss: {en: 'places, buildings, rooms, towns, countries'}}
+  nature: {gloss: {en: 'the sun, stars, mountains, trees, flowers, fire'}}
+  weather: {gloss: {en: 'the weather, rain, snow'}}
+  time: {gloss: {en: 'days, seasons, hours, moments'}}
+  vehicle: {gloss: {en: 'vehicles one rides'}}
+  clothing: {gloss: {en: 'things worn'}}
+  artefact: {gloss: {en: 'made things: furniture, tools, phones, tickets'}}
+  text: {gloss: {en: 'things read or written: books, letters, newspapers'}}
+  money: {gloss: {en: 'money and prices'}}
+  saying: {gloss: {en: 'what is said or told: news, a name, a language'}}
+  event: {gloss: {en: 'what is done or happens: work, a journey, a meal'}}
+# A frame as its head is written (`alternations`; REVIEW). -i, -aké: the object is who or where it is done for, so what
+# the bare verb expects of its object is not asked. A passive's subject is what the active takes as its object (rotiné
+# dipangan ibu), who does it after it; a command (rotiné panganen!) and dak-, kok- name no one else who
+# does it, and the krama passive has them before it (bukunipun kula waos).
+alternations:
+- {with: ['lexeme:i', 'lexeme:ake', 'lexeme:aken'], drops: [obj]}
+- {has: {Voice: Pass, Mood: Imp}, drops: [nsubj]}
+- {has: {Voice: Pass, Person: '1,2'}, drops: [nsubj]}
+- {with: ['lexeme:pass.kr'], drops: [nsubj]}
+- {has: {Voice: Pass}, moves: {obj: {rel: 'nsubj:pass', at: before}, nsubj: {rel: 'obl:agent', at: after}}}
 # One merge across words (ADR 0158 carried to phrases): a subject pronoun stands before its verb or adjective and has
 # it mark its honour (ADR 0174, the owner's answer 6; ADR 0175): beside an honoured subject (Polite=Elev: panjenengan,
 # panjenengané) the head is its krama inggil (tindak, saré, gerah), beside another not (lunga, turu, lara). Its speech
@@ -64,6 +94,15 @@ phrase:
     notes:
       en: "A subject pronoun stands before its verb or adjective, which honours it: panjenengan tindak, dhèwèké lunga;
         panjenengané saré, dhèwèké turu (Robson & Wibisono 2002; Horne 1961, § 14.10)."
+  NOUN:
+    "on": {rel: 'nmod:poss', at: after, pos: [NOUN, PROPN]}
+    notes: {en: 'The owner stands after what is owned, marking nothing (omahe guru, bukune Budi): the owner is no argument of the verb. REVIEW.'}
+  PROPN:
+    "on": {rel: 'nmod:poss', at: after, pos: [NOUN, PROPN]}
+    notes: {en: 'A name, as a noun: bukune Budi; and after a title (Pak Budi). REVIEW.'}
+  ADP:
+    "on": {rel: case, at: before, pos: [NOUN, PROPN, PRON]}
+    notes: {en: 'A preposition stands before its noun, which is then no subject or object of the verb (tuku roti kanggo ibu). REVIEW.'}
 closed:
   pos: [ADP, AUX, CCONJ, DET, NUM, PART, PRON, SCONJ]
   also: ['lexeme:akeh', 'lexeme:ana', 'lexeme:banget', 'lexeme:banjur', 'lexeme:benjing', 'lexeme:dereng', 'lexeme:durung', 'lexeme:isih', 'lexeme:kana', 'lexeme:kapan', 'lexeme:kathah', 'lexeme:kene', 'lexeme:kono', 'lexeme:lagi', 'lexeme:lajeng', 'lexeme:mangke', 'lexeme:mengko', 'lexeme:mung', 'lexeme:namung', 'lexeme:ngendi', 'lexeme:ngrika', 'lexeme:ngriki', 'lexeme:ngriku', 'lexeme:piye', 'lexeme:pripun', 'lexeme:pundi', 'lexeme:saiki', 'lexeme:sampun', 'lexeme:sanget', 'lexeme:sapunika', 'lexeme:saweg', 'lexeme:sesuk', 'lexeme:taksih', 'lexeme:uga', 'lexeme:ugi', 'lexeme:wingi', 'lexeme:wis', 'lexeme:wonten']
