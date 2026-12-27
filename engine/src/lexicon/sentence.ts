@@ -13,7 +13,7 @@
 import type { Lexeme } from "../generated/schema.ts";
 import { err, ok, type Result } from "../result.ts";
 import { lowerCase } from "../text/case.ts";
-import { phraseVariants, putsAt, realisePhrase, swapsAt, type PhraseError, type PhraseRealisedWord, type PhraseSwap, type PhraseWord } from "./phrase.ts";
+import { phraseVariants, putsAt, realisePhrase, swapsAt, type Said, type PhraseError, type PhraseRealisedWord, type PhraseSwap, type PhraseWord } from "./phrase.ts";
 import { realiseToken, type CompiledLanguage, type WrittenLexeme } from "./realise.ts";
 import type { Spelled } from "./spell.ts";
 import { leaning, STOPS, type BesideWritten, type Writer } from "./write.ts";
@@ -121,8 +121,8 @@ export interface Swaps {
 export interface Body {
   /** The sentences made by putting other words in one's place; an error where the rules do not make the sentence itself. */
   readonly swap: (sentence: number, ask: SwapAsk) => Result<Swaps, PhraseError>;
-  /** The other ways a sentence may be said (`phraseVariants`); `open`: with each value its words leave open. */
-  readonly variants: (sentence: number, options?: { readonly open?: boolean }) => Result<readonly SentenceVariant[], PhraseError>;
+  /** The other ways a sentence may be said (`phraseVariants`); `open`: with each value its words leave open; `said`: what it was asked by. */
+  readonly variants: (sentence: number, options?: { readonly open?: boolean; readonly said?: Said }) => Result<readonly SentenceVariant[], PhraseError>;
 }
 
 /** Forms that pin a spelling only are passed over: a sentence is made of what the rules say. */
@@ -375,8 +375,8 @@ export const openBody = (scribe: Scribe, sentences: readonly Sentence[]): Body =
   };
 
   /** The other ways a phrase may be said, written: a word as the body writes the same lexemes, else as it is spelled. */
-  const variantsOf = (tokens: Sentence, words: readonly PhraseWord[], open: boolean): Result<readonly SentenceVariant[], PhraseError> => {
-    const found = phraseVariants(language, words, { ...OPTIONS, ...(open && { open: true }) });
+  const variantsOf = (tokens: Sentence, words: readonly PhraseWord[], open: boolean, said?: Said): Result<readonly SentenceVariant[], PhraseError> => {
+    const found = phraseVariants(language, words, { ...OPTIONS, ...(open && { open: true }), ...(said !== undefined && { said }) });
     if (!found.ok) return found;
     const whole = realisePhrase(language, words, {});
     if (!whole.ok) return whole;
@@ -621,7 +621,7 @@ export const openBody = (scribe: Scribe, sentences: readonly Sentence[]): Body =
     },
     variants: (i, options = {}) => {
       const s = sentenceAt(i);
-      return variantsOf(s.tokens, s.words, options.open === true);
+      return variantsOf(s.tokens, s.words, options.open === true, options.said);
     },
   };
 };

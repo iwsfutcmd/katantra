@@ -318,3 +318,7 @@ lessons never write with it). Each now has one, every choice REVIEW:
   or affricate only in some dialects, varying by region, so *gebeitet* is a dialect keeping it, not an exception. The
   course writes the fusing dialects throughout (kemmen, brocht, kaft), so the rule stands and *betn*'s participle is
   *betet*. Weiß (1998), the library's other Bavarian source, is a syntax and has nothing on ge-.
+
+## How far a demonstrative points (2026-12-27, Nabu #601)
+
+UD's `Deixis` says it: dert is far; do and des say no distance (do is here or there, des this or that), so they state none. REVIEW.

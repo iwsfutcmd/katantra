@@ -377,3 +377,8 @@ derived words: yaghachchi is one lexeme now).
 - Rounded stems with two consonants after the و take -up, -üp only where the course has one (-ünči: tört); -duŋ,
   -duŋlar, -l- after a vowel, the ezafe's -ye after a vowel: stated in notes, not written as allomorphs (no token).
 - A branch memory (stage 5): every chg rule has its branches and their names now (2026-12-24).
+
+## How far a demonstrative points (2026-12-27, Nabu #601)
+
+UD's `Deixis` says it: bu and ushbu are near, ul and shul far (two distances: Eckmann 1966, p. 113). shu, just mentioned, states none. shubu, shul and ushbu point with emphasis
+(PronType=Emp, UD's), so none is taken for bu or ul. shu is PRON here and bu and ul DET, so `phrase-variants` changes neither for the other. REVIEW.

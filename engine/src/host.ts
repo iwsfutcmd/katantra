@@ -6,7 +6,7 @@
 import { FORMAT, openGrammar, piecesOf, schemeAsOrthography, soundOf, spellerOf, type Grammar, type GrammarFile, type Overlay } from "./grammar.ts";
 import type { LanguageDeclaration, Lexicon, Notation, Orthography, ReadingScheme, UdFeatures } from "./generated/schema.ts";
 import type { WordForm } from "./form.ts";
-import { findHeads, phraseVariants, putsAt, realisePhrase, swapsAt, type PhraseWord } from "./lexicon/phrase.ts";
+import { findHeads, phraseVariants, putsAt, realisePhrase, swapsAt, type PhraseWord, type Said } from "./lexicon/phrase.ts";
 import { atomInventory, compileLanguage, paradigm, realise, realiseToken, registersOf, type CompiledLanguage, type RealiseOptions, type WrittenLexeme } from "./lexicon/realise.ts";
 import { frameRoles } from "./lexicon/roles.ts";
 import { compileRewrite, compileSchemeRewrite, type Rewrite, type RewriteTo } from "./lexicon/rewrite.ts";
@@ -175,7 +175,7 @@ export const createHost = (): Host => {
     "find-heads": (a) => findHeads(language(a), words(a), options(a)),
     "phrase-swaps": (a) => swapsAt(language(a), words(a), a["n"] as number, options(a)),
     "phrase-puts": (a) => putsAt(language(a), words(a), a["n"] as number, a["lexemes"] as string[], options(a), a["tries"] as number | undefined),
-    "phrase-variants": (a) => phraseVariants(language(a), words(a), { ...options(a), ...(a["open"] === true && { open: true }) }),
+    "phrase-variants": (a) => phraseVariants(language(a), words(a), { ...options(a), ...(a["open"] === true && { open: true }), ...(a["said"] !== undefined && { said: a["said"] as Said }) }),
     "frame-roles": (a) => {
       const l = language(a);
       const lexeme = l.lexemes.get(text(a, "lexeme"));
@@ -216,7 +216,8 @@ export const createHost = (): Host => {
     "sentence-variants": (a) => {
       const made = body(a);
       const of = (a["of"] ?? (a["sentences"] as readonly Sentence[]).map((_, i) => i)) as readonly number[];
-      return of.map((i) => made.variants(i, a["open"] === true ? { open: true } : {}));
+      const said = a["said"] as readonly (Said | null)[] | undefined;
+      return of.map((i, k) => made.variants(i, { ...(a["open"] === true && { open: true }), ...(said?.[k] != null && { said: said[k] }) }));
     },
     // Text
     graphemes: (a) => graphemes(text(a)),

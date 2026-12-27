@@ -156,7 +156,7 @@ lexemes:
   - {feats: {Tense: Pres}, form: آموز, status: listed, statement: {author: 'llm:claude@fa-gates-v1', status: draft}}
 - id: lexeme:an
   pos: DET
-  feats: {PronType: Dem}
+  feats: {Deixis: Remt, PronType: Dem}
   gloss: {en: "that; those (آن\u200cها: they)"}
   notes: {en: 'Spoken Tehrani: اون (un), اونا (unā).'}
   form: آن
@@ -167,7 +167,7 @@ lexemes:
   spelled: {fa-Arab/standard: []}  # never written alone
 - id: lexeme:anja
   pos: ADV
-  feats: {PronType: Dem}
+  feats: {Deixis: Remt, PronType: Dem}
   gloss: {en: there}
   notes: {en: 'آنجاست = آنجا + است. Spoken: اونجا (unjā).'}
   form: آنجا
@@ -1026,7 +1026,7 @@ lexemes:
   spelled: {fa-Arab/standard: []}  # never written alone
 - id: lexeme:in
   pos: DET
-  feats: {PronType: Dem}
+  feats: {Deixis: Prox, PronType: Dem}
   gloss: {en: this; these}
   form: این
 - id: lexeme:in.ord
@@ -1066,7 +1066,7 @@ lexemes:
   - form: ''
 - id: lexeme:inja
   pos: ADV
-  feats: {PronType: Dem}
+  feats: {Deixis: Prox, PronType: Dem}
   gloss: {en: here}
   notes: {en: 'اینجاست = اینجا + است. Spoken: اینجاس (injās).'}
   form: اینجا

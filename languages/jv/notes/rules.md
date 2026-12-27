@@ -183,3 +183,8 @@ lugu and ngoko alus keep that honour is REVIEW (the course keeps it).
   transforms read it: ˆAmérika, ˆInggris, maˆaf), which jv-Java/simplified writes as its swara (ꦄ ꦆ ꦈ ꦌ ꦎ, ꦄꦼ for a
   pepet) and jv-Latn/pujl leaves out; a Javanese word keeps ha. The course's are Amérika, Inggris, Indonésia, Éropah,
   Oktober and Umar (u15, and the alphabet track's last node), the words transliterasi-jawa's texts write so.
+
+## How far a demonstrative points (2026-12-27, Nabu #601)
+
+UD's `Deixis` says it: iki, kéné and ngriki are with the speaker (Deixis=Prox, DeixisRef=1), kuwi, kono and ngriku with the hearer (Prox, 2), kaé, kana and ngrika away from both
+(Remt): Robson 1992, p. 36. punika says no distance and states none. English that takes kuwi and kaé. REVIEW.

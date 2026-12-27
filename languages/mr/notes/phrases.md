@@ -201,3 +201,4 @@ Nabu's `nabu variants ../courses/mr --write` adds them to the accept sets. Every
 | <bdi lang="mr-Deva">हा राहुल आहे</bdi>: this one: the proximal stays | none |
 | <bdi lang="mr-Deva">त्याने पुस्तक वाचले</bdi>: the verb says the book, not who read it | none |
 | <bdi lang="mr-Deva">मुलगी आली</bdi>: a noun stays | none |
+| <bdi lang="mr-Deva">तो गेला</bdi>: asked by he: हा too, or left out | <bdi lang="mr-Deva">गेला</bdi><br><bdi lang="mr-Deva">हा गेला</bdi> |

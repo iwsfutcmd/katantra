@@ -482,7 +482,7 @@ lexemes:
   form: עֵלִי
 - id: lexeme:elleh
   pos: DET
-  feats: {PronType: Dem}
+  feats: {Deixis: Prox, PronType: Dem}
   gloss: {en: these}
   form: "אֵ\u05ABלֶּה"
   citation: {Number: Plur}
@@ -684,7 +684,7 @@ lexemes:
   - {feats: {VerbForm: Inf}, form: לֶכְתְּ, before: {startsIn: "ך\u05B8"}, status: listed, statement: {author: 'llm:claude@hbo-rules-1', status: draft}}
 - id: lexeme:halom
   pos: ADV
-  feats: {PronType: Dem}
+  feats: {Deixis: Prox, PronType: Dem}
   gloss: {en: 'here, to this place'}
   form: הֲלֹם
 - id: lexeme:hamishah
@@ -1549,7 +1549,7 @@ lexemes:
   - {form: '', after: {class: plural-only}}
 - id: lexeme:po
   pos: ADV
-  feats: {PronType: Dem}
+  feats: {Deixis: Prox, PronType: Dem}
   gloss: {en: here}
   notes: {en: 'Holladay. REVIEW (closed-first track).'}
   form: פֹה
@@ -1913,7 +1913,7 @@ lexemes:
   form: שָׁלוֹם
 - id: lexeme:sham
   pos: ADV
-  feats: {PronType: Dem}
+  feats: {Deixis: Remt, PronType: Dem}
   gloss: {en: there}
   form: שָׁם
 - id: lexeme:shama
@@ -2222,7 +2222,7 @@ lexemes:
   form: זָקֵן
 - id: lexeme:zeh
   pos: DET
-  feats: {PronType: Dem}
+  feats: {Deixis: Prox, PronType: Dem}
   gloss: {en: this (m.)}
   form: זֶה
 - id: lexeme:zeman
@@ -2231,7 +2231,7 @@ lexemes:
   form: זְמָן
 - id: lexeme:zot
   pos: DET
-  feats: {PronType: Dem}
+  feats: {Deixis: Prox, PronType: Dem}
   gloss: {en: this (f.); this thing}
   form: זֹאת
   citation: {Gender: Fem, Number: Sing}

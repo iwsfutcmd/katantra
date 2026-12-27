@@ -6416,6 +6416,82 @@
    "note": "*ho,masc,nom.pl>2:det *pais,masc,nom.pl>3:nsubj *lego,pres,3pl: a masculine plural: plural only."
   },
   {
+   "id": "phrase-variants/grc/this",
+   "op": "phrase-variants",
+   "args": {
+    "lang": "grc",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:houtos",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:masc"
+       },
+       {
+        "lexeme": "lexeme:nom.sg"
+       }
+      ],
+      "head": 2,
+      "rel": "nsubj"
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:lego",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:pres"
+       },
+       {
+        "lexeme": "lexeme:3sg"
+       }
+      ]
+     }
+    ],
+    "spellings": false,
+    "said": {
+     "lang": "en",
+     "text": "This one says it."
+    }
+   },
+   "expected": {
+    "ok": true,
+    "value": [
+     {
+      "dropped": [],
+      "left": [],
+      "alike": [
+       {
+        "n": 1,
+        "lexeme": "lexeme:hode"
+       }
+      ],
+      "words": [
+       {
+        "n": 1,
+        "realisation": {
+         "form": "ὅδε"
+        }
+       },
+       {
+        "n": 2,
+        "realisation": {
+         "form": "-λέγ+ει"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "note": "*houtos,masc,nom.sg>2:nsubj *lego,pres,3sg: asked by this: ὅδε too."
+  },
+  {
    "id": "phrase-swaps/grc/ego-sophos",
    "op": "phrase-swaps",
    "args": {

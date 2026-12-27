@@ -948,7 +948,7 @@ lexemes:
   pos: DET
   'on': {at: before}
   realises: {Definite: Def}
-  feats: {PronType: Dem}
+  feats: {Deixis: Prox, PronType: Dem}
   gloss: {en: this (joined to a noun)}
   notes: {en: 'Written joined in Arabic script: هالجمعة, this week.'}
   form: "هَا\u06dfل"  # ha- + the article (Kline p. 58: hal)
@@ -966,33 +966,33 @@ lexemes:
   form: هَوَا
 - id: lexeme:hayda
   pos: PRON
-  feats: {PronType: Dem}
+  feats: {Deixis: Prox, PronType: Dem}
   gloss: {en: this (masculine)}
   notes: {en: 'Feminine: هيدي, hayde.'}
   form: "هَيدَا"  # REVIEW: the course marks the glide bare (هَيدا, its reviewed clips), where it writes َيْ elsewhere
 - id: lexeme:hayde
   pos: PRON
-  feats: {PronType: Dem}
+  feats: {Deixis: Prox, PronType: Dem}
   gloss: {en: this (feminine)}
   form: "هَيدِي"  # REVIEW: the course marks the glide bare (هَيدي, its reviewed clips), where it writes َيْ elsewhere
   citation: {Gender: Fem, Number: Sing}  # its tokens' values: a word of its own, cited there
   spelled: {apc-Latn/arabizi: [hayde]}
 - id: lexeme:haydek
   pos: PRON
-  feats: {PronType: Dem}
+  feats: {Deixis: Remt, PronType: Dem}
   gloss: {en: that (masculine)}
   notes: {en: 'Feminine: هيديك, haydik (Kline p. 43).'}
   form: "هَيدٜاك"
 - id: lexeme:haydik
   pos: PRON
-  feats: {PronType: Dem}
+  feats: {Deixis: Remt, PronType: Dem}
   gloss: {en: that (feminine)}
   notes: {en: 'Also haydike (Kline p. 43).'}
   form: "هَيدِيك"
   citation: {Gender: Fem, Number: Sing}
 - id: lexeme:haydol
   pos: PRON
-  feats: {PronType: Dem}
+  feats: {Deixis: Prox, PronType: Dem}
   gloss: {en: these}
   notes: {en: 'Also haydole (Kline p. 43). One form for men, women and things.'}
   form: "هَيد\u065dول"
@@ -1022,19 +1022,19 @@ lexemes:
   spelled: {apc-Latn/arabizi: [hiyye]}
 - id: lexeme:holik
   pos: PRON
-  feats: {PronType: Dem}
+  feats: {Deixis: Remt, PronType: Dem}
   gloss: {en: those}
   notes: {en: 'Also hawdik (Kline p. 43).'}
   form: "ه\u065dولِيك"
   citation: {Number: Plur}
 - id: lexeme:hon
   pos: ADV
-  feats: {PronType: Dem}
+  feats: {Deixis: Prox, PronType: Dem}
   gloss: {en: here}
   form: "ه\u065dون"
 - id: lexeme:honik
   pos: ADV
-  feats: {PronType: Dem}
+  feats: {Deixis: Remt, PronType: Dem}
   gloss: {en: there; over there}
   form: "ه\u065dونِيك"
 - id: lexeme:huwwe

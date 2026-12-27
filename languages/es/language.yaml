@@ -57,6 +57,7 @@ requires:
 # singular): taught, where the compiler lists a paradigm's cells (notes/rules.md, stage 4).
 unmarked: {Mood: [Ind], VerbForm: [Fin], Number: [Sing]}
 features:
+  Deixis: [Prox, Med, Remt]
   Case: [Acc, Com, Dat, Nom]
   Gender: [Fem, Masc, Neut]
   Mood: [Cnd, Imp, Ind, Sub]

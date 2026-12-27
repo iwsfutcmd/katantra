@@ -62,6 +62,7 @@ requires:
 principalParts:
   VERB: [{Aspect: Perf, Mood: Ind, Tense: Past, Person: '1', Number: Sing, VerbForm: Fin}, {Mood: Ind, Tense: Fut, Person: '1', Number: Sing, VerbForm: Fin}]
 features:
+  Deixis: [Prox, Med]
   Aspect: [Imp, Perf]
   Case: [Acc, Dat, Gen, Nom, Voc]
   Degree: [Cmp]

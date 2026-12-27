@@ -377,7 +377,7 @@ lexemes:
   form: 呀aa4
 - id: lexeme:呢
   pos: DET
-  feats: {PronType: Dem}
+  feats: {Deixis: Prox, PronType: Dem}
   gloss: {en: this (before a classifier)}
   notes: {en: 'Before a classifier: 呢個 "this one". Pronounced ni1 here (also nei1, and li1 where n and l merge). At the end of a question the same character is the particle ne1 (你呢？).'}
   form: 呢ni1
@@ -389,7 +389,7 @@ lexemes:
   form: 呢ne1
 - id: lexeme:呢度
   pos: PRON
-  feats: {PronType: Dem}
+  feats: {Deixis: Prox, PronType: Dem}
   gloss: {en: here}
   notes: {en: Read ni1 dou6; some speakers say nei1 dou6.}
   form: 呢ni1度dou6
@@ -473,12 +473,12 @@ lexemes:
   form: 嗎maa3
 - id: lexeme:嗰
   pos: DET
-  feats: {PronType: Dem}
+  feats: {Deixis: Remt, PronType: Dem}
   gloss: {en: 'that (before a classifier: 嗰本 that one)'}
   form: 嗰go2
 - id: lexeme:嗰度
   pos: PRON
-  feats: {PronType: Dem}
+  feats: {Deixis: Remt, PronType: Dem}
   gloss: {en: there}
   form: 嗰go2度dou6
 - id: lexeme:嘅

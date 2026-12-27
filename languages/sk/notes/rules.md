@@ -365,3 +365,7 @@ Mistrík, *A Grammar of Contemporary Slovak* (1988), printed pages:
 | Negation | 106 |
 
 KSSJ is used only for principal parts.
+
+## How far a demonstrative points (2026-12-27, Nabu #601)
+
+UD's `Deixis` says it: tento, tu and sem are near, tam far; ten says no distance and states none, so English this takes ten and tento, that only ten (tamten is not in the lexicon). REVIEW.

@@ -750,6 +750,7 @@ lexemes:
   - {form: at}
 - id: lexeme:ithe
   pos: ADV
+  feats: {Deixis: Prox}
   gloss: {en: here}
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
   form: ithe
@@ -1892,13 +1893,14 @@ lexemes:
   form: tisrā
 - id: lexeme:tithe
   pos: ADV
+  feats: {Deixis: Remt}
   gloss: {en: there}
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
   form: tithe
 - id: lexeme:to
   pos: PRON
   feats: {Deixis: Remt, Person: '3', PronType: Dem}
-  gloss: {en: he; that; it}
+  gloss: {en: 'he, she, it; that'}
   notes: {en: 'तो, ती, ते (he, she, it); ते, त्या, ती (they: men, women, things). Before a noun: that (तो मुलगा). Oblique त्या-, ति-, त्यां-: त्याला, तिला, त्यांना. Deshpande & Salpekar (1991). REVIEW.'}
   form: to
   forms:

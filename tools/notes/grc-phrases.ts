@@ -443,10 +443,13 @@ const VARIANTS = [
     "*ho,masc,nom.pl>2:det *pais,masc,nom.pl>3:nsubj *lego,pres,3pl",
     "a masculine plural: plural only",
   ],
+  // What the sentence was asked by, last: a demonstrative of another distance it does not rule out.
+  ["this", "*houtos,masc,nom.sg>2:nsubj *lego,pres,3sg", "asked by this: ὅδε too", "This one says it."],
 ] as const;
-for (const [id, spec, why] of VARIANTS) {
+for (const [id, spec, why, asked] of VARIANTS as readonly (readonly [string, string, string, string?])[]) {
+  const said = asked === undefined ? {} : { said: { lang: "en", text: asked } };
   const words = parsePhrase(spec);
-  const r = phraseVariants(lang.value, words, { spellings: false });
+  const r = phraseVariants(lang.value, words, { spellings: false, ...said });
   const shown = r.ok
     ? r.value.map((x) => ({
         dropped: x.dropped,
@@ -461,7 +464,7 @@ for (const [id, spec, why] of VARIANTS) {
   vectors.push({
     id: `phrase-variants/grc/${id}`,
     op: "phrase-variants",
-    args: { lang: "grc", words, spellings: false },
+    args: { lang: "grc", words, spellings: false, ...said },
     expected: r.ok ? { ok: true, value: shown } : { ok: false, error: r.error },
     note: `${spec}: ${why}.`,
   });

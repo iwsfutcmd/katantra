@@ -122,3 +122,7 @@ line is REVIEW.
   the same 186 warnings and no error; the bundle is byte for byte what it was (3dd13e74…): no paradigm (no
   dimension), no zero, no feature value was a part before either. A wrong `on` is caught: with `pos: [NOUN]` every
   token of 哋 is `form.unaccounted` (attach).
+
+## How far a demonstrative points (2026-12-27, Nabu #601)
+
+UD's `Deixis` says it: 呢 and 呢度 are near, 嗰 and 嗰度 far. REVIEW.
