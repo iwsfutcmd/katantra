@@ -107,6 +107,8 @@ closed:
   pos: [ADP, AUX, CCONJ, DET, NUM, PART, PRON, SCONJ]
   also: ['lexeme:akeh', 'lexeme:ana', 'lexeme:banget', 'lexeme:banjur', 'lexeme:benjing', 'lexeme:dereng', 'lexeme:durung', 'lexeme:isih', 'lexeme:kana', 'lexeme:kapan', 'lexeme:kathah', 'lexeme:kene', 'lexeme:kono', 'lexeme:lagi', 'lexeme:lajeng', 'lexeme:mangke', 'lexeme:mengko', 'lexeme:mung', 'lexeme:namung', 'lexeme:ngendi', 'lexeme:ngrika', 'lexeme:ngriki', 'lexeme:ngriku', 'lexeme:piye', 'lexeme:pripun', 'lexeme:pundi', 'lexeme:saiki', 'lexeme:sampun', 'lexeme:sanget', 'lexeme:sapunika', 'lexeme:saweg', 'lexeme:sesuk', 'lexeme:taksih', 'lexeme:uga', 'lexeme:ugi', 'lexeme:wingi', 'lexeme:wis', 'lexeme:wonten']
 features:
+  Deixis: [Prox, Remt]
+  DeixisRef: ['1', '2']
   Definite: [Def]
   Person: ['1', '2', '3']
   Person[psor]: ['1', '2']

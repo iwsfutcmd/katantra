@@ -13,7 +13,7 @@
 import type { Lexeme } from "../generated/schema.ts";
 import { err, ok, type Result } from "../result.ts";
 import { lowerCase } from "../text/case.ts";
-import { phraseVariants, putsAt, realisePhrase, swapsAt, type PhraseError, type PhraseRealisedWord, type PhraseSwap, type PhraseWord } from "./phrase.ts";
+import { phraseVariants, putsAt, realisePhrase, swapsAt, type Said, type PhraseError, type PhraseRealisedWord, type PhraseSwap, type PhraseWord } from "./phrase.ts";
 import { realiseToken, type CompiledLanguage, type WrittenLexeme } from "./realise.ts";
 import type { Spelled } from "./spell.ts";
 import { leaning, STOPS, type BesideWritten, type Writer } from "./write.ts";
@@ -121,8 +121,8 @@ export interface Swaps {
 export interface Body {
   /** The sentences made by putting other words in one's place; an error where the rules do not make the sentence itself. */
   readonly swap: (sentence: number, ask: SwapAsk) => Result<Swaps, PhraseError>;
-  /** The other ways a sentence may be said (`phraseVariants`); `open`: with each value its words leave open. */
-  readonly variants: (sentence: number, options?: { readonly open?: boolean }) => Result<readonly SentenceVariant[], PhraseError>;
+  /** The other ways a sentence may be said (`phraseVariants`); `open`: with each value its words leave open; `said`: what it was asked by. */
+  readonly variants: (sentence: number, options?: { readonly open?: boolean; readonly said?: Said }) => Result<readonly SentenceVariant[], PhraseError>;
 }
 
 /** Forms that pin a spelling only are passed over: a sentence is made of what the rules say. */
@@ -326,11 +326,11 @@ export const openBody = (scribe: Scribe, sentences: readonly Sentence[]): Body =
   };
 
   /** Whether two words stand together, one of them new, that the orthography never writes so. */
-  const neverWritten = (s: Opened, put: ReadonlyMap<number, string>): boolean =>
-    s.stream.some((a, i) => {
-      const b = s.stream[i + 1];
+  const neverWritten = (stream: Opened["stream"], sites: Opened["sites"], put: ReadonlyMap<number, string | null>): boolean =>
+    stream.some((a, i) => {
+      const b = stream[i + 1];
       if (typeof a !== "number" || typeof b !== "number" || !(put.has(a) || put.has(b))) return false;
-      const text = (n: number): string => put.get(n) ?? (s.sites[n - 1] as SentenceToken).text;
+      const text = (n: number): string => put.get(n) ?? (sites[n - 1] as SentenceToken).text;
       return writer.never(text(a), text(b));
     });
 
@@ -375,8 +375,8 @@ export const openBody = (scribe: Scribe, sentences: readonly Sentence[]): Body =
   };
 
   /** The other ways a phrase may be said, written: a word as the body writes the same lexemes, else as it is spelled. */
-  const variantsOf = (tokens: Sentence, words: readonly PhraseWord[], open: boolean): Result<readonly SentenceVariant[], PhraseError> => {
-    const found = phraseVariants(language, words, { ...OPTIONS, ...(open && { open: true }) });
+  const variantsOf = (tokens: Sentence, words: readonly PhraseWord[], open: boolean, said?: Said): Result<readonly SentenceVariant[], PhraseError> => {
+    const found = phraseVariants(language, words, { ...OPTIONS, ...(open && { open: true }), ...(said !== undefined && { said }) });
     if (!found.ok) return found;
     const whole = realisePhrase(language, words, {});
     if (!whole.ok) return whole;
@@ -392,7 +392,12 @@ export const openBody = (scribe: Scribe, sentences: readonly Sentence[]): Body =
         const key = lexemesKey(w.lexemes);
         if (key === given.get(w.n)) return true;
         const ranked = byLexemes.get(key)?.ranked().map((x) => x.value) ?? [];
-        const known = ranked.find((x) => capital(x) === capital((sites[w.n - 1] as SentenceToken).text)) ?? ranked[0];
+        const old = (sites[w.n - 1] as SentenceToken).text;
+        // Where the body writes it only with a capital the old word lacks (or the other way), its spelling, if that is the word.
+        const spelt = inText?.(w.realisation.form).spelling;
+        const known =
+          ranked.find((x) => capital(x) === capital(old)) ??
+          (spelt !== undefined && capital(spelt) === capital(old) && ranked.some((x) => uncased(x) === uncased(spelt)) ? spelt : ranked[0]);
         if (known !== undefined) {
           put.set(w.n, known);
           return true;
@@ -428,7 +433,8 @@ export const openBody = (scribe: Scribe, sentences: readonly Sentence[]): Body =
           put.set(n, writer.capital(now));
         }
       }
-      const made = sure ? rewritten(tokens, put) : text;
+      const together = sure && !neverWritten(stream.filter((x) => typeof x !== "number" || put.get(x) !== null), sites, put);
+      const made = together ? rewritten(tokens, put) : text;
       if (made !== text && !out.some((v) => v.text === made)) out.push({ text: made, ...(uncapitalised.size > 0 && { uncapitalised: rewritten(tokens, new Map([...put, ...uncapitalised])) }), words: [...put].sort(([a], [b]) => a - b).map(([n, word]) => ({ n, text: word, ...(uncapitalised.has(n) && { uncapitalised: uncapitalised.get(n) as string }) })) });
     }
     return ok(out);
@@ -533,7 +539,7 @@ export const openBody = (scribe: Scribe, sentences: readonly Sentence[]): Body =
 
     const put = new Map([...chosen].map(([n, way]) => [n, way.text]));
     if (![...put.keys()].every((n) => standsBefore(s, put, n))) return err("before");
-    if (neverWritten(s, put)) return err("never");
+    if (neverWritten(s.stream, s.sites, put)) return err("never");
 
     const byNumber = new Map(swap.words.map((w) => [w.n, w]));
     let n = 0;
@@ -621,7 +627,7 @@ export const openBody = (scribe: Scribe, sentences: readonly Sentence[]): Body =
     },
     variants: (i, options = {}) => {
       const s = sentenceAt(i);
-      return variantsOf(s.tokens, s.words, options.open === true);
+      return variantsOf(s.tokens, s.words, options.open === true, options.said);
     },
   };
 };

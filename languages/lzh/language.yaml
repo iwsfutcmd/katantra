@@ -14,6 +14,7 @@ closed:
 # lzh is read as the languages that merge are (ADR 0159: lexemes the only parts). REVIEW.
 requires: {}
 features:
+  Deixis: [Prox, Remt]
   NounType: [Clf]
   NumType: [Card]
   PartType: [Mod]

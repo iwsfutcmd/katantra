@@ -3361,6 +3361,460 @@
     }
    ],
    "note": "The body writes הַבֹּקֶר and טוֹב together, so the dagesh of טוֹב is known."
+  },
+  {
+   "id": "sentence/lzh/variants-distance",
+   "op": "sentence-variants",
+   "args": {
+    "lang": "lzh",
+    "orthography": "lzh-Hant/standard",
+    "sentences": [
+     [
+      {
+       "text": "此",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:此"
+        }
+       ]
+      },
+      {
+       "text": "霜",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:霜"
+        }
+       ]
+      },
+      {
+       "text": "也",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:也"
+        }
+       ]
+      },
+      {
+       "text": "。"
+      }
+     ]
+    ],
+    "said": [
+     {
+      "lang": "en",
+      "text": "This is frost."
+     }
+    ]
+   },
+   "expected": [
+    {
+     "ok": true,
+     "value": [
+      {
+       "text": "斯霜也。",
+       "words": [
+        {
+         "n": 1,
+         "text": "斯"
+        }
+       ]
+      },
+      {
+       "text": "是霜也。",
+       "words": [
+        {
+         "n": 1,
+         "text": "是"
+        }
+       ]
+      },
+      {
+       "text": "茲霜也。",
+       "words": [
+        {
+         "n": 1,
+         "text": "茲"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "note": "Asked by “this”: 斯 and 茲 are as near as 此, and 是 states no distance."
+  },
+  {
+   "id": "sentence/lzh/variants-never",
+   "op": "sentence-variants",
+   "args": {
+    "lang": "lzh",
+    "orthography": "lzh-Hant/standard",
+    "sentences": [
+     [
+      {
+       "text": "此",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:此"
+        }
+       ]
+      },
+      {
+       "text": "是",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:是.cop"
+        }
+       ]
+      },
+      {
+       "text": "霜",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:霜"
+        }
+       ]
+      },
+      {
+       "text": "。"
+      }
+     ]
+    ],
+    "said": [
+     {
+      "lang": "en",
+      "text": "This is frost."
+     }
+    ]
+   },
+   "expected": [
+    {
+     "ok": true,
+     "value": [
+      {
+       "text": "斯是霜。",
+       "words": [
+        {
+         "n": 1,
+         "text": "斯"
+        }
+       ]
+      },
+      {
+       "text": "茲是霜。",
+       "words": [
+        {
+         "n": 1,
+         "text": "茲"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "note": "`writing.never`: 斯 and 茲 stand for 此, but the pronoun 是 is not set beside the copula 是."
+  },
+  {
+   "id": "sentence/jv/variants-distance",
+   "op": "sentence-variants",
+   "args": {
+    "lang": "jv",
+    "orthography": "jv-Latn/pujl",
+    "sentences": [
+     [
+      {
+       "text": "Kuwi",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:kuwi"
+        }
+       ]
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "tas",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:tas"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ],
+     [
+      {
+       "text": "Sapa",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:sapa"
+        }
+       ]
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "kaé",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:kae"
+        }
+       ]
+      },
+      {
+       "text": "?"
+      }
+     ]
+    ],
+    "of": [
+     0,
+     0,
+     0
+    ],
+    "said": [
+     {
+      "lang": "en",
+      "text": "(That's|That is) a bag."
+     },
+     {
+      "lang": "en",
+      "text": "That (near you) is a bag."
+     },
+     null
+    ]
+   },
+   "expected": [
+    {
+     "ok": true,
+     "value": [
+      {
+       "text": "Kaé tas.",
+       "words": [
+        {
+         "n": 1,
+         "text": "Kaé"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "ok": true,
+     "value": []
+    },
+    {
+     "ok": true,
+     "value": []
+    }
+   ],
+   "note": "English that does not say how far, “near you” does, and with nothing said no distance is known to be open."
+  },
+  {
+   "id": "sentence/apc/variants-same-distance",
+   "op": "sentence-variants",
+   "args": {
+    "lang": "apc",
+    "orthography": "apc-Arab/standard",
+    "sentences": [
+     [
+      {
+       "text": "هيدا",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:hayda"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ],
+     [
+      {
+       "text": "هيدي",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:hayde"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    ],
+    "of": [
+     0
+    ],
+    "said": [
+     {
+      "lang": "en",
+      "text": "This."
+     }
+    ]
+   },
+   "expected": [
+    {
+     "ok": true,
+     "value": []
+    }
+   ],
+   "note": "hayda and hayde are as near as each other, and what their glosses have in brackets (masculine, feminine) tells them apart."
+  },
+  {
+   "id": "sentence/sk/variants-no-distance",
+   "op": "sentence-variants",
+   "args": {
+    "lang": "sk",
+    "orthography": "sk-Latn/standard",
+    "sentences": [
+     [
+      {
+       "text": "Tak",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:tak"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ],
+     [
+      {
+       "text": "Preto",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:preto"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    ],
+    "of": [
+     0
+    ],
+    "said": [
+     {
+      "lang": "en",
+      "text": "So."
+     }
+    ]
+   },
+   "expected": [
+    {
+     "ok": true,
+     "value": []
+    }
+   ],
+   "note": "tak and preto are both glossed so, but neither says a distance: no other synonym is put in."
+  },
+  {
+   "id": "sentence/uz/variants-small",
+   "op": "sentence-variants",
+   "args": {
+    "lang": "uz",
+    "orthography": "uz-Latn/standard",
+    "sentences": [
+     [
+      {
+       "text": "Eshik",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:eshik",
+         "base": true
+        },
+        {
+         "lexeme": "lexeme:nom"
+        }
+       ]
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "bu",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:bu",
+         "base": true
+        },
+        {
+         "lexeme": "lexeme:nom"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ],
+     [
+      {
+       "text": "Shu",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:shu",
+         "base": true
+        },
+        {
+         "lexeme": "lexeme:nom"
+        }
+       ]
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "eshik",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:eshik",
+         "base": true
+        },
+        {
+         "lexeme": "lexeme:nom"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    ],
+    "of": [
+     0
+    ],
+    "said": [
+     {
+      "lang": "en",
+      "text": "The door is this one."
+     }
+    ]
+   },
+   "expected": [
+    {
+     "ok": true,
+     "value": [
+      {
+       "text": "Eshik shu.",
+       "words": [
+        {
+         "n": 2,
+         "text": "shu"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "note": "The body writes Shu only where it opens a sentence; inside one it is small."
   }
  ]
 }

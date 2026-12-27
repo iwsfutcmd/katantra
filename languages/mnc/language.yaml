@@ -36,6 +36,7 @@ closed:
   pos: [ADP, AUX, CCONJ, DET, NUM, PART, PRON, SCONJ]
   also: ['lexeme:absi', 'lexeme:adarame', 'lexeme:ainci', 'lexeme:ainu', 'lexeme:akū', 'lexeme:ambula', 'lexeme:atanggi', 'lexeme:bi.ex', 'lexeme:bimbi', 'lexeme:cimari', 'lexeme:damu', 'lexeme:dule', 'lexeme:enenggi', 'lexeme:gemu', 'lexeme:geli', 'lexeme:hono', 'lexeme:inu', 'lexeme:jakan', 'lexeme:kemuni', 'lexeme:mutembi', 'lexeme:ombi', 'lexeme:sembi', 'lexeme:sikse', 'lexeme:te', 'lexeme:teni', 'lexeme:tuttu', 'lexeme:umesi', 'lexeme:uthai', 'lexeme:uttu', 'lexeme:yooni']
 features:
+  Deixis: [Prox, Remt]
   Aspect: [Imp, Perf]
   Case: [Nom, Gen, Dat, Acc, Abl]
   Mood: [Cnd, Imp, Jus, Opt]

@@ -3776,6 +3776,117 @@
    "note": "*ota,gen>2:nmod:poss *kitob,poss-3,nom: a noun possessor: nothing left out."
   },
   {
+   "id": "phrase-variants/uz/this",
+   "op": "phrase-variants",
+   "args": {
+    "lang": "uz",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:bu",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:nom"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:kitob",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:nom"
+       }
+      ]
+     }
+    ],
+    "spellings": false,
+    "said": {
+     "lang": "en",
+     "text": "This is a book."
+    }
+   },
+   "expected": {
+    "ok": true,
+    "value": [
+     {
+      "dropped": [],
+      "left": [],
+      "alike": [
+       {
+        "n": 1,
+        "lexeme": "lexeme:shu"
+       }
+      ],
+      "words": [
+       {
+        "n": 1,
+        "realisation": {
+         "form": "shu"
+        }
+       },
+       {
+        "n": 2,
+        "realisation": {
+         "form": "kitob"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "note": "*bu,nom *kitob,nom: asked by this: shu too, this just mentioned."
+  },
+  {
+   "id": "phrase-variants/uz/that",
+   "op": "phrase-variants",
+   "args": {
+    "lang": "uz",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:bu",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:nom"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:kitob",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:nom"
+       }
+      ]
+     }
+    ],
+    "spellings": false,
+    "said": {
+     "lang": "en",
+     "text": "Here is a book."
+    }
+   },
+   "expected": {
+    "ok": true,
+    "value": []
+   },
+   "note": "*bu,nom *kitob,nom: asked by nothing its gloss says: bu alone."
+  },
+  {
    "id": "phrase-variants/uz/open-noun",
    "op": "phrase-variants",
    "args": {

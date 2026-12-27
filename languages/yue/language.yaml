@@ -51,6 +51,7 @@ phrase:
     'on': {rel: clf, at: before, pos: [NOUN], listed: classifiers}
     notes: {en: 'A classifier or measure word stands before the noun it counts or points at, and only a noun that takes it: 呢本書 this book, 一隻貓 a cat, 兩杯咖啡 two cups of coffee (M&Y 6.1.4).'}
 features:
+  Deixis: [Prox, Remt]
   NounType: [Clf]
   NumType: [Card]
   Number: [Plur]

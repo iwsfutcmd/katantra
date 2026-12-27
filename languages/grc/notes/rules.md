@@ -381,3 +381,8 @@ that does not write its atom, so its gates have a new host (paired); CGCG sectio
 The profile's `writing` (for the gate builder) keeps lines in lower case and writes ? as ;. The builder writes no
 grave: the lines were given their graves, the enclitic accents (ἑτοιμότερός ἐστι) and their Attic readings by hand.
 The class-chosen cells (134) are #102's patterns, left to the gate pool.
+
+## How far a demonstrative points (2026-12-27, Nabu #601)
+
+UD's `Deixis` says it: ὅδε is near, οὗτος in between (van Emde Boas et al. 2019, pp. 352-353); ἐκεῖνος, far, is not in the lexicon. English this takes both. ἐνταῦθα, here or there, states no
+distance, and neither does δεῦρο, to here: they differ in motion, and a distance stated on one would let each stand for the other. REVIEW.

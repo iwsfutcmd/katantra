@@ -103,3 +103,7 @@ allomorph of the one lexeme merged onto it.
 - Norman, J. (2013). *A Comprehensive Manchu-English Dictionary*. Cambridge, MA: Harvard University Asia Center.
 - von Möllendorff, P. G. (1892). *A Manchu Grammar, with Analysed Texts*. Shanghai.
 - Vovin, A., et al., eds. (2023). *The Tungusic Languages*. London: Routledge.
+
+## How far a demonstrative points (2026-12-27, Nabu #601)
+
+UD's `Deixis` says it: ere, ese and uba are near, tere, tese and tuba far (two distances: Gorelova 2002, p. 217). REVIEW.

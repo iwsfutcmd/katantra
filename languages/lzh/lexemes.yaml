@@ -626,6 +626,7 @@ lexemes:
 - id: lexeme:夫.fu
   pos: DET
   feats:
+    Deixis: Remt
     PronType: Dem
   gloss:
     en: that, those; now (opening a topic)
@@ -923,6 +924,7 @@ lexemes:
 - id: lexeme:彼
   pos: PRON
   feats:
+    Deixis: Remt
     PronType: Dem
   gloss:
     en: that, those; the other one, he
@@ -1193,6 +1195,7 @@ lexemes:
 - id: lexeme:斯
   pos: PRON
   feats:
+    Deixis: Prox
     PronType: Dem
   gloss:
     en: this, here
@@ -1407,7 +1410,7 @@ lexemes:
   form: "止"
 - id: lexeme:此
   pos: PRON
-  feats: {PronType: Dem}
+  feats: {Deixis: Prox, PronType: Dem}
   gloss: {en: 'this, here'}
   form: "此"
 - id: lexeme:步
@@ -1976,6 +1979,7 @@ lexemes:
 - id: lexeme:茲
   pos: PRON
   feats:
+    Deixis: Prox
     PronType: Dem
   gloss:
     en: this, here; now

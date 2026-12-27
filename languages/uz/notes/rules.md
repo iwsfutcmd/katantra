@@ -153,3 +153,8 @@ are the session's choices).
 
 Hancock-Parmer, *Uzbek Language Manual: An Introduction to Uzbek Grammar* (by printed page); Andrée F. Sjoberg,
 *Uzbek Structural Grammar* (1963; its scan: PDF page = printed page + 14). Facts only, no examples taken.
+
+## How far a demonstrative points (2026-12-27, Nabu #601)
+
+UD's `Deixis` says it: bu is near, shu in between (just mentioned), u, osha and ana far (Sjoberg 1997, pp. 90-92). English this takes bu and shu, that shu and osha; u is a personal pronoun
+(PronType=Prs) and changes places with none. REVIEW.

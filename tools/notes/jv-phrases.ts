@@ -193,12 +193,16 @@ The phrase states no \`drop\` and no \`unmarked\`, so core \`phraseVariants\` ma
 const VARIANTS = [
   ["honoured", "panjenengan>2:nsubj tindak", "an honoured subject stays: tindak alone could be about anyone honoured"],
   ["plain", "aku>2:nsubj lunga", "a plain subject stays: lunga marks nothing"],
+  // What the sentence was asked by, last: a demonstrative of another distance it does not rule out.
+  ["that", "kuwi tas", "asked by that: kaé too, over there", "That is a bag."],
+  ["that-near", "kuwi tas", "asked by that (near you): the distance is decided", "That (near you) is a bag."],
 ] as const;
-for (const [id, spec, why] of VARIANTS) {
+for (const [id, spec, why, asked] of VARIANTS as readonly (readonly [string, string, string, string?])[]) {
+  const said = asked === undefined ? {} : { said: { lang: "en", text: asked } };
   const words = parsePhrase(spec);
-  const r = phraseVariants(lang.value, words, { spellings: false });
+  const r = phraseVariants(lang.value, words, { spellings: false, ...said });
   const shown = r.ok ? r.value.map((x) => ({ dropped: x.dropped, left: x.left, alike: x.alike, words: x.words.map((w) => ({ n: w.n, realisation: { form: w.realisation.form } })) })) : [];
-  vectors.push({ id: `phrase-variants/jv/${id}`, op: "phrase-variants", args: { lang: "jv", words, spellings: false }, expected: r.ok ? { ok: true, value: shown } : { ok: false, error: r.error }, note: `${spec}: ${why}.` });
+  vectors.push({ id: `phrase-variants/jv/${id}`, op: "phrase-variants", args: { lang: "jv", words, spellings: false, ...said }, expected: r.ok ? { ok: true, value: shown } : { ok: false, error: r.error }, note: `${spec}: ${why}.` });
   const made = realisePhrase(lang.value, words, { spellings: false });
   const self = made.ok ? spelled(made.value) : "✗";
   const text = !r.ok ? `✗ ${r.error.kind}` : r.value.length === 0 ? "none" : r.value.map((x) => spelled(x.words)).join("<br>");

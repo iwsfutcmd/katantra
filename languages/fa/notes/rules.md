@@ -249,3 +249,7 @@ is not swapped (its ending is its antecedent's: خودم, خودش; Yousef 2018,
    (mi-ā'i, with ئ) and the ezafe as ZWNJ + ی after a silent -e (Yousef: both common) as free spellings.
 8. khordan's present stem is given by class `dan` (2026-12-08): Yousef calls the verb regular (p. 159) but states
    no rule that gives khor and not kardan's kon, so the verb opts in by its class.
+
+## How far a demonstrative points (2026-12-27, Nabu #601)
+
+UD's `Deixis` says it: این and اینجا are near, آن and آنجا far (two distances: Yousef 2018, p. 69). REVIEW.

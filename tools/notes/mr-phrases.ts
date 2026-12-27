@@ -288,12 +288,16 @@ const VARIANTS = [
   ["keep-ha", "*ha@Gender=Masc&Number=Sing,dir>3:nsubj *rahul,dir.sg *as,prs,3sg", "this one: the proximal stays"],
   ["keep-ergative", "*to@Gender=Masc&Number=Sing,obl,ne>3:nsubj *pustak,dir.sg>3:obj *vac,pst,n,3sg", "the verb says the book, not who read it"],
   ["keep-noun", "*mulgi,dir.sg>2:nsubj *ye,pst,f,3sg", "a noun stays"],
+  // What the sentence was asked by, last: a demonstrative of another distance it does not rule out.
+  ["he", "*to@Gender=Masc&Number=Sing,dir>2:nsubj *ja,pst,m,3sg", "asked by he: हा too, or left out", "He went."],
+  ["he-name", "*rahul,dir.sg>2:nsubj *ja,pst,m,3sg *to@Gender=Masc&Number=Sing,dir>4:nsubj *ja,pst,m,3sg", "asked by he after a name: तो may be Rahul, whom हा would not be", "Rahul went. He went."],
 ] as const;
-for (const [id, spec, why] of VARIANTS) {
+for (const [id, spec, why, asked] of VARIANTS as readonly (readonly [string, string, string, string?])[]) {
+  const said = asked === undefined ? {} : { said: { lang: "en", text: asked } };
   const words = parsePhrase(spec);
-  const r = phraseVariants(lang.value, words, { spellings: false });
+  const r = phraseVariants(lang.value, words, { spellings: false, ...said });
   const shown = r.ok ? r.value.map((x) => ({ dropped: x.dropped, left: x.left, alike: x.alike, words: x.words.map((w) => ({ n: w.n, realisation: { form: w.realisation.form } })) })) : [];
-  vectors.push({ id: `phrase-variants/mr/${id}`, op: "phrase-variants", args: { lang: "mr", words, spellings: false }, expected: r.ok ? { ok: true, value: shown } : { ok: false, error: r.error }, note: `${spec}: ${why}.` });
+  vectors.push({ id: `phrase-variants/mr/${id}`, op: "phrase-variants", args: { lang: "mr", words, spellings: false, ...said }, expected: r.ok ? { ok: true, value: shown } : { ok: false, error: r.error }, note: `${spec}: ${why}.` });
   const made = realisePhrase(lang.value, words, { spellings: false });
   const self = made.ok ? spelled(made.value) : "✗";
   const text = !r.ok ? `✗ ${r.error.kind}` : r.value.length === 0 ? "none" : r.value.map((x) => spelled(x.words)).join("<br>");

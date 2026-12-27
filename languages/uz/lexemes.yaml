@@ -35,7 +35,7 @@ lexemes:
   form: "ammo"
 - id: lexeme:ana
   pos: PRON
-  feats: {PronType: Dem}
+  feats: {Deixis: Remt, PronType: Dem}
   gloss: {en: 'there is, there (pointing far)'}
   notes: {en: 'HP 30; Sjoberg 92. REVIEW (closed-first track).'}
   form: "ana"
@@ -194,7 +194,7 @@ lexemes:
   form: "bozor"
 - id: lexeme:bu
   pos: PRON
-  feats: {PronType: Dem}
+  feats: {Deixis: Prox, PronType: Dem}
   gloss: {en: this}
   form: "bu"
   allomorphs:
@@ -716,7 +716,7 @@ lexemes:
   form: "Malika"
 - id: lexeme:mana
   pos: ADV
-  feats: {PronType: Dem}
+  feats: {Deixis: Prox, PronType: Dem}
   gloss: {en: here is}
   form: "mana"
 - id: lexeme:marhamat
@@ -935,7 +935,7 @@ lexemes:
   form: "osh"
 - id: lexeme:osha
   pos: PRON
-  feats: {PronType: Dem}
+  feats: {Deixis: Remt, PronType: Dem}
   gloss: {en: 'that (one known to both)'}
   notes: {en: 'Sjoberg 91-92. REVIEW (closed-first track).'}
   form: "oʻsha"
@@ -1355,7 +1355,7 @@ lexemes:
   form: "shirin"
 - id: lexeme:shu
   pos: PRON
-  feats: {PronType: Dem}
+  feats: {Deixis: Med, PronType: Dem}
   gloss: {en: 'this, that (just mentioned)'}
   notes: {en: 'Sjoberg 58, 91-92. REVIEW (closed-first track).'}
   form: "shu"
@@ -1502,7 +1502,7 @@ lexemes:
   - {spelled: {uz-Latn/standard: [tushun], uz-Cyrl/standard: [тушун]}}  # its lexical form
 - id: lexeme:u
   pos: PRON
-  feats: {Number: Sing, Person: '3', PronType: Prs}  # the person and number its verb's and predicate's endings mark (#93; REVIEW)
+  feats: {Deixis: Remt, Number: Sing, Person: '3', PronType: Prs}  # the person and number its verb's and predicate's endings mark (#93; REVIEW)
   gloss: {en: 'he, she, it; that'}
   notes: {en: 'Uzbek has one third-person pronoun for he, she and it.'}
   form: "u"

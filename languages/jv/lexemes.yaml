@@ -770,7 +770,7 @@ lexemes:
   form: ibu
 - id: lexeme:iki
   pos: DET
-  feats: {Polite: Infm}
+  feats: {Deixis: Prox, DeixisRef: '1', Polite: Infm}
   concept: concept:this
   gloss: {en: this}
   form: iki
@@ -943,7 +943,7 @@ lexemes:
   form: kabèh
 - id: lexeme:kae
   pos: DET
-  feats: {Polite: Infm}
+  feats: {Deixis: Remt, Polite: Infm}
   concept: concept:yon
   gloss: {en: that (over there)}
   form: kaé
@@ -975,9 +975,9 @@ lexemes:
   form: kamar
 - id: lexeme:kana
   pos: ADV
-  feats: {Polite: Infm}
+  feats: {Deixis: Remt, Polite: Infm}
   concept: concept:overthere
-  gloss: {en: over there}
+  gloss: {en: there (over there)}
   form: kana
 - id: lexeme:kanca
   pos: NOUN
@@ -1061,7 +1061,7 @@ lexemes:
   form: kembang
 - id: lexeme:kene
   pos: ADV
-  feats: {Polite: Infm}
+  feats: {Deixis: Prox, DeixisRef: '1', Polite: Infm}
   concept: concept:here
   gloss: {en: here}
   form: kéné
@@ -1140,7 +1140,7 @@ lexemes:
   form: kondur
 - id: lexeme:kono
   pos: ADV
-  feats: {Polite: Infm}
+  feats: {Deixis: Prox, DeixisRef: '2', Polite: Infm}
   concept: concept:there
   gloss: {en: there (near you)}
   form: kono
@@ -1224,7 +1224,7 @@ lexemes:
   form: kutha
 - id: lexeme:kuwi
   pos: DET
-  feats: {Polite: Infm}
+  feats: {Deixis: Prox, DeixisRef: '2', Polite: Infm}
   concept: concept:that
   gloss: {en: that (near you)}
   form: kuwi
@@ -1903,19 +1903,19 @@ lexemes:
   citation: {Voice: Act}
 - id: lexeme:ngrika
   pos: ADV
-  feats: {Polite: Form}
+  feats: {Deixis: Remt, Polite: Form}
   concept: concept:overthere
-  gloss: {en: over there}
+  gloss: {en: there (over there)}
   form: ngrika
 - id: lexeme:ngriki
   pos: ADV
-  feats: {Polite: Form}
+  feats: {Deixis: Prox, DeixisRef: '1', Polite: Form}
   concept: concept:here
   gloss: {en: here}
   form: ngriki
 - id: lexeme:ngriku
   pos: ADV
-  feats: {Polite: Form}
+  feats: {Deixis: Prox, DeixisRef: '2', Polite: Form}
   concept: concept:there
   gloss: {en: there (near you)}
   form: ngriku

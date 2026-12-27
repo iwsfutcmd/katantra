@@ -310,3 +310,5 @@ A noun subject is never left out. Nabu's `nabu variants ../courses/sk --write` a
 | <bdi lang="sk">brat robí</bdi>: a noun: stays | none |
 | <bdi lang="sk">vy ste brat</bdi>: a polite vy with a singular noun: left out, the noun kept (ADR 0187) | <bdi lang="sk">ste brat</bdi> |
 | <bdi lang="sk">vy ste bratia</bdi>: a plain vy with a plural noun: left out | <bdi lang="sk">ste bratia</bdi> |
+| <bdi lang="sk">ten dom</bdi>: asked by this: tento too | <bdi lang="sk">tento dom</bdi> |
+| <bdi lang="sk">ten dom</bdi>: asked by that: ten alone | none |

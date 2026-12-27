@@ -882,3 +882,7 @@ yod with shewa (מַה־יְדַבֵּר). The Codex doubles 212 of the 224 lett
 longer stores a stem doubled for it. Whether a begadkefat loses its dagesh after another word ending in a vowel depends on
 the accents (6,796 do, 10,301 do not), which the course does not write, so the composer still takes both from the course's
 own lines.
+
+## How far a demonstrative points (2026-12-27, Nabu #601)
+
+UD's `Deixis` says it: זה, זאת, אלה, פה and הלם are near, שם far; the far demonstrative of a thing is the pronoun הוא, which states none. REVIEW.

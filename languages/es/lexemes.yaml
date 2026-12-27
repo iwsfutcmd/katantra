@@ -229,7 +229,7 @@ lexemes:
   form: ahorrar
 - id: lexeme:ahí
   pos: ADV
-  feats: {PronType: Dem}
+  feats: {Deixis: Med, PronType: Dem}
   gloss: {en: there; over there}
   notes: {en: 'Two syllables, a-hí, with a silent h and an accent on the í. Not hay (there is) or ¡ay! (oh!), though texts often write all three as ai. Allí and allá also mean there.'}
   form: ahí
@@ -289,7 +289,7 @@ lexemes:
   - {form: algún, before: {pos: NOUN}, spelled: {es-Latn/standard: [algún]}}  # REVIEW (closed-first track): before a noun, as bueno's buen
 - id: lexeme:allá
   pos: ADV
-  feats: {PronType: Dem}
+  feats: {Deixis: Remt, PronType: Dem}
   gloss: {en: there; over there}
   notes: {en: 'Farther away than ahí. In a Cuban family in Miami, allá often just means Cuba: ¿Cómo está la cosa allá? With an accent, like aquí, ahí and acá.'}
   form: allá
@@ -378,7 +378,7 @@ lexemes:
   form: apóstol
 - id: lexeme:aquí
   pos: ADV
-  feats: {PronType: Dem}
+  feats: {Deixis: Prox, PronType: Dem}
   gloss: {en: here}
   notes: {en: Written with an accent on the í. Cubans say aquí far more than acá.}
   form: aquí
@@ -1759,7 +1759,7 @@ lexemes:
 - id: lexeme:ese
   pos: DET
   classes: [short-masculine]
-  feats: {PronType: Dem}
+  feats: {Deixis: Med, PronType: Dem}
   gloss: {en: that}
   notes: {en: 'Ese, esa, esos, esas: that, those (near you). Este, esta: this (near me).'}
   form: ese
@@ -1809,7 +1809,7 @@ lexemes:
 - id: lexeme:este
   pos: DET
   classes: [short-masculine]
-  feats: {PronType: Dem}
+  feats: {Deixis: Prox, PronType: Dem}
   gloss: {en: this}
   notes: {en: 'Este, esta, estos, estas: este es mi papi, esta es mi mami. Esta (this) has no accent; está, with one, means is (from estar).'}
   form: este

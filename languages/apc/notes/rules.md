@@ -151,3 +151,7 @@ predicate and verb, whatever the noun names (yomen mni7in, benten ra7o). The cou
 a feminine beside it, and none is made. REVIEW. And a noun with no plural is never put in a plural's place
 (phrases.md, "Another noun in a noun's place"): `pl.noun` is a zero that merges only onto a noun with a plural of its
 own (`on.stored`): listed (sene), given by its pattern (dafter), or the word itself (wlad).
+
+## How far a demonstrative points (2026-12-27, Nabu #601)
+
+UD's `Deixis` says it: هيدا, هيدي, هيدول, هالـ and هون are near, هيداك, هيديك, هوليك and هونيك far (two distances: Kline 2022, p. 43). REVIEW.

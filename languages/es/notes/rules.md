@@ -421,3 +421,7 @@ The standard paradigms and spelling rules of the RAE and ASALE (Nueva gramática
 Ortografía de la lengua española, 2010, chapter 3 for the accents and the plural). No Spanish grammar is in the
 reference library (`nabu refs find`: only Lloyd, 1987, a historical phonology), so no page is cited; the course's
 own forms where it writes them.
+
+## How far a demonstrative points (2026-12-27, Nabu #601)
+
+UD's `Deixis` says it: este and aquí are near, ese and ahí in between, allá far; aquel is not in the lexicon. English there takes ahí and allá, that only ese. REVIEW.

@@ -44,6 +44,7 @@ requires:
 # is a lemma the course cites in another cell (`citation` in lexemes.yaml: kuz, kuzda; bilmoq, bilmayman).
 stemmed: [VERB, NOUN, ADJ, PRON]
 features:
+  Deixis: [Prox, Med, Remt]
   Aspect: [Imp, Prog]
   Case: [Nom, Gen, Acc, Dat, Loc, Abl, Ter]
   Degree: [Cmp]
