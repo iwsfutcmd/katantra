@@ -6273,7 +6273,10 @@
        ]
       }
      ],
-     "unsettled": []
+     "unsettled": [],
+     "shared": [
+      1
+     ]
     }
    },
    "note": "s.u10.49: a subject two verbs could take: its own clause's (#472)."

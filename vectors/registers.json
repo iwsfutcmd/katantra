@@ -1,0 +1,73 @@
+{
+ "$comment": "Where lexemes are said (ADR 0175, `registers`): by their own scope, else by what the language's `scopes` give their values, and where several are said together (iwsfutcmd/katantra, spec/operations.md).",
+ "vectors": [
+  {
+   "id": "registers/jv/levels",
+   "op": "registers",
+   "args": {
+    "lang": "jv",
+    "of": [
+     [
+      "lexeme:aku"
+     ],
+     [
+      "lexeme:dhahar"
+     ],
+     [
+      "lexeme:panjenengan"
+     ],
+     [
+      "lexeme:panjenengan",
+      "lexeme:aku"
+     ],
+     [
+      "lexeme:panjenengan",
+      "lexeme:ageng"
+     ],
+     [
+      "lexeme:aku",
+      "lexeme:ageng"
+     ],
+     []
+    ]
+   },
+   "expected": [
+    [
+     "ngoko-lugu",
+     "ngoko-alus"
+    ],
+    null,
+    [
+     "ngoko-alus",
+     "krama-alus"
+    ],
+    [
+     "ngoko-alus"
+    ],
+    [
+     "krama-alus"
+    ],
+    [],
+    null
+   ],
+   "note": "aku (ngoko); dhahar, said of someone honoured in every level; panjenengan, by its own scope; then what lexemes together leave: ngoko alus, krama alus, no level (aku beside krama ageng), every one."
+  },
+  {
+   "id": "registers/es/none",
+   "op": "registers",
+   "args": {
+    "lang": "es",
+    "of": [
+     [
+      "lexeme:yo",
+      "lexeme:ser"
+     ]
+    ]
+   },
+   "expected": [
+    null
+   ],
+   "note": "A language that says of no word where it is said."
+  }
+ ]
+}

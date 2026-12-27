@@ -9893,6 +9893,109 @@
    "note": "s.u04.4: a subject before two verbs: unsettled."
   },
   {
+   "id": "find-heads/bar/s.u04.4-stated",
+   "op": "find-heads",
+   "args": {
+    "lang": "bar",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:mir",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:nom"
+       }
+      ],
+      "head": 2,
+      "rel": "nsubj"
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:essn",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:pres"
+       },
+       {
+        "lexeme": "lexeme:1pl"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:brot",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:sg"
+       },
+       {
+        "lexeme": "lexeme:acc"
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:und"
+       }
+      ]
+     },
+     {
+      "n": 5,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:trinkn",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:pres"
+       },
+       {
+        "lexeme": "lexeme:1pl"
+       }
+      ]
+     },
+     {
+      "n": 6,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:milch",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:sg"
+       },
+       {
+        "lexeme": "lexeme:acc"
+       }
+      ]
+     }
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "found": [],
+     "unsettled": [],
+     "shared": [
+      1
+     ]
+    }
+   },
+   "note": "s.u04.4-stated: stated under the first verb: shared with the second."
+  },
+  {
    "id": "find-heads/bar/s.u01.34",
    "op": "find-heads",
    "args": {

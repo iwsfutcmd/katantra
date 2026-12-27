@@ -1896,6 +1896,16 @@ const assess = (
 };
 
 /**
+ * The registers a text's lexemes are all said in (ADR 0175), as the language lists them; undefined where that is every one,
+ * none where they share none (jv kula, krama, beside a ngoko word).
+ */
+export const registersOf = (lang: CompiledLanguage, lexemes: readonly string[]): readonly string[] | undefined => {
+  const every = lexemes.flatMap((id) => { const said = lang.saidIn.get(lexemeId(id)); return said === undefined ? [] : [said]; });
+  if (every.length === 0) return undefined;
+  return (lang.declared.registers ?? []).filter((r) => every.every((said) => said.has(r)));
+};
+
+/**
  * Where a word's lexemes are said in no register in common (ADR 0175): those of them said in some registers only, which
  * share none. Undefined where the word is said in some register (each lexeme said everywhere, or one alone scoped).
  */

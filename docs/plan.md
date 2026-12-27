@@ -31,7 +31,5 @@ The test for a piece of data: is it true of the language whoever asks, or a choi
    does not show. The two agree on 1,386 of the 1,498 Javanese words in the table (2026-12-25). Most of the rest are words
    whose root the package cannot see: ꦲꦤꦏ꧀ꦏꦸ *anakku* begins with ha because *anak* is a native word.
 5. **glossword** can take the forms of a clue's word from the tables.
-6. **What still reads grammar outside the engine**: Nabu's Python passes over a word whose head is two verbs' to share before it asks
-   for heads, and works out a course's speech levels itself.
-7. **The debts in `tables.yaml`**, each mended in its grammar.
-8. **Releases**: a tag builds `dist/`, tests it and attaches it as one .zip, which `vendor.py --from` takes.
+6. **The debts in `tables.yaml`**, each mended in its grammar.
+7. **Releases**: a tag builds `dist/`, tests it and attaches it as one .zip, which `vendor.py --from` takes.

@@ -23,6 +23,7 @@ made is an answer, not a failure.
 | `paradigm` | `lexeme`, `cells` | Each cell with what `realise` answers |
 | `composites` | | The lexicon with its composite lexemes worked out |
 | `atoms` | | Each lexeme's allomorphs and each rule's branches, where there is more than one |
+| `registers` | `of`: lists of lexemes | For each list, the registers all of its lexemes are said in, as the language lists them; `null` where that is every one, `[]` where they share none |
 | `gloss-label` | `lang`, `realises`? or `feats`?, `label`? (an entry's own) | The Leipzig label |
 
 `words` gives what the rules allow, and a rule that is too loose allows too much. tables.md lists what is known of that.
@@ -38,7 +39,7 @@ state a spelling only), `word` (one word of a phrase, from 0), `next` and `nextT
 | `op` | Arguments | Answer |
 | --- | --- | --- |
 | `realise-phrase` † | `words` | Each word as it stands in the phrase: agreement, government, what is dropped |
-| `find-heads` † | `words` | The head and relation of each word that states none, and what could not be settled |
+| `find-heads` † | `words` | `{found, unsettled, shared?}`: the head and relation of each word that states none; what could not be settled; and the words, found or stated, that two heads share (one subject of two verbs) |
 | `phrase-variants` † | `words`, `open`? | Every order and choice of words that says the same |
 | `phrase-swaps` † | `words`, `n` | What may stand in place of word `n`, with all that changes with it |
 | `phrase-puts` † | `words`, `n`, `lexemes`, `tries`? | The same for lexemes given |

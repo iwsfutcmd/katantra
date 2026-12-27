@@ -7,7 +7,7 @@ import { FORMAT, openGrammar, piecesOf, schemeAsOrthography, soundOf, spellerOf,
 import type { LanguageDeclaration, Lexicon, Notation, Orthography, ReadingScheme, UdFeatures } from "./generated/schema.ts";
 import type { WordForm } from "./form.ts";
 import { findHeads, phraseVariants, putsAt, realisePhrase, swapsAt, type PhraseWord } from "./lexicon/phrase.ts";
-import { atomInventory, compileLanguage, paradigm, realise, realiseToken, type CompiledLanguage, type RealiseOptions, type WrittenLexeme } from "./lexicon/realise.ts";
+import { atomInventory, compileLanguage, paradigm, realise, realiseToken, registersOf, type CompiledLanguage, type RealiseOptions, type WrittenLexeme } from "./lexicon/realise.ts";
 import { frameRoles } from "./lexicon/roles.ts";
 import { compileRewrite, compileSchemeRewrite, type Rewrite, type RewriteTo } from "./lexicon/rewrite.ts";
 import { openBody, type Body, type Scribe, type Sentence, type SwapAsk } from "./lexicon/sentence.ts";
@@ -160,6 +160,10 @@ export const createHost = (): Host => {
       return { lexemes: [...l.lexemes.values()], composites: [...l.composites.values()] };
     },
     atoms: (a) => atomInventory(language(a)),
+    registers: (a) => {
+      const l = language(a);
+      return (a["of"] as readonly (readonly string[])[]).map((lexemes) => registersOf(l, lexemes) ?? null);
+    },
     "gloss-label": (a) => {
       const { file } = grammar(text(a, "lang"));
       const made = glossLabel(file.glossLabels, a as Labelled, (file.language?.glossLabels ?? {}) as Readonly<Record<string, { readonly label: string }>>);

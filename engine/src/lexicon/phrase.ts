@@ -759,6 +759,10 @@ export interface UnsettledHead {
 export interface HeadSearch {
   readonly found: readonly FoundHead[];
   readonly unsettled: readonly UnsettledHead[];
+  /** The words that say a head, or were found one, and could stand under another too that has no such word of its own: one
+   * subject of two verbs (bar Mir essn Brot und trinkn Milch). Another word in its place would change one of them and leave
+   * the other. Left out where there is none. */
+  readonly shared?: readonly number[];
 }
 
 /**
@@ -773,9 +777,31 @@ export interface HeadSearch {
  * Agreement proves nothing beside a head that could leave such a word out (pro-drop) unless the word brings its
  * governed case itself, nor where the two words could as well be joined the other way round. Words that state a head
  * or a relation keep it, and the found relations are checked once more with them, the phrase whole. Two nouns beside
- * a copula are told apart by the language's `predication` (ADR 0190).
+ * a copula are told apart by the language's `predication` (ADR 0190). A word two heads share is told (`shared`).
  */
 export const findHeads = (lang: CompiledLanguage, words: readonly PhraseWord[], options: Pick<RealiseOptions, "blocking" | "pinned" | "spellings"> = {}): Result<HeadSearch, PhraseError> => {
+  const made = searchHeads(lang, words, options);
+  if (!made.ok) return made;
+  const { found } = made.value;
+  type Placed = { readonly n: number; readonly head: number; readonly rel: string };
+  const stated = words.flatMap((w): Placed[] => (w.head === undefined || w.rel === undefined ? [] : [{ n: w.n, head: w.head, rel: w.rel }]));
+  const all = [...found, ...stated];
+  // A head it could stand under as well by the same relation, that has no word by it.
+  const free = (own: Placed, heads: readonly { readonly head: number; readonly rel: string }[]): boolean =>
+    heads.some((h) => h.rel === own.rel && h.head !== own.head && !all.some((r) => r.head === h.head && r.rel === own.rel));
+  const shared = new Set(found.filter((f) => free(f, f.across ?? [])).map((f) => f.n));
+  if (stated.length > 0) {
+    // What a word that states its head could stand under is what is found for it unsaid.
+    const without = searchHeads(lang, words.map(({ n, lexemes }) => ({ n, lexemes })), options);
+    if (without.ok) {
+      const could = new Map([...without.value.unsettled.map((u) => [u.n, u.heads] as const), ...without.value.found.map((f) => [f.n, [f, ...(f.across ?? [])]] as const)]);
+      for (const s of stated) if (free(s, could.get(s.n) ?? [])) shared.add(s.n);
+    }
+  }
+  return ok(shared.size === 0 ? made.value : { ...made.value, shared: [...shared].sort((a, b) => a - b) });
+};
+
+const searchHeads = (lang: CompiledLanguage, words: readonly PhraseWord[], options: Pick<RealiseOptions, "blocking" | "pinned" | "spellings"> = {}): Result<HeadSearch, PhraseError> => {
   const roles = lang.declared.phrase ?? {};
   const posOf = (w: PhraseWord): string | undefined => {
     const base = baseOf(w);

@@ -235,6 +235,7 @@ in both), else a noun with the definite article, else the first; beside hoaßn o
 | s.u02.2: the verb's ending marks its subject | <bdi lang="bar-Latn-IT">i bin va Bozn</bdi> | 1 → 2 nsubj |  |
 | s.u02.4: a subject after its verb, in a question | <bdi lang="bar-Latn-IT">bisch du va Brixn</bdi> | 2 → 1 nsubj |  |
 | s.u04.4: a subject before two verbs: unsettled | <bdi lang="bar-Latn-IT">mir essn Brot und trinkn Milch</bdi> | none | 1: 2 nsubj or 5 nsubj |
+| s.u04.4-stated: stated under the first verb: shared with the second | <bdi lang="bar-Latn-IT">mir essn Brot und trinkn Milch</bdi> | none |  |
 | s.u01.34: a pronoun and a name beside sein: the pronoun's person proves it | <bdi lang="bar-Latn-IT">sie isch Giulia</bdi> | 1 → 2 nsubj |  |
 | s.u03.4: a name and a noun beside sein: the name is described | <bdi lang="bar-Latn-IT">Hannes isch mei Bruader</bdi> | 1 → 2 nsubj, 4 → 2 xcomp |  |
 | name-after-sein: the name after the verb (Mei Bruader isch der Hannes): still the one described | <bdi lang="bar-Latn-IT">mei Bruader isch der Hannes</bdi> | 2 → 3 xcomp, 5 → 3 nsubj |  |

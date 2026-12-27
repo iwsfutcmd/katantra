@@ -11768,7 +11768,10 @@
        ]
       }
      ],
-     "unsettled": []
+     "unsettled": [],
+     "shared": [
+      1
+     ]
     }
    },
    "note": "s.cv08.64: lebo ends the first clause: Lucka is je's (#472)."

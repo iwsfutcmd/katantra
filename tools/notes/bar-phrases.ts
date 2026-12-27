@@ -217,6 +217,7 @@ const FOUND = [
   ["s.u02.2", "*i,nom *sein,pres,1sg va *bozn,sg,dat", "the verb's ending marks its subject"],
   ["s.u02.4", "*sein,pres,2sg *du,nom va *brixn,sg,dat", "a subject after its verb, in a question"],
   ["s.u04.4", "*mir,nom *essn,pres,1pl *brot,sg,acc und *trinkn,pres,1pl *milch,sg,acc", "a subject before two verbs: unsettled"],
+  ["s.u04.4-stated", "*mir,nom>2:nsubj *essn,pres,1pl *brot,sg,acc und *trinkn,pres,1pl *milch,sg,acc", "stated under the first verb: shared with the second"],
   ["s.u01.34", "*sie,nom *sein,pres,3sg *giulia,sg,nom", "a pronoun and a name beside sein: the pronoun's person proves it"],
   ["s.u03.4", "*hannes,sg,nom *sein,pres,3sg *mei,ms,nom *bruader,sg,nom", "a name and a noun beside sein: the name is described"],
   ["name-after-sein", "*mei,ms,nom *bruader,sg,nom *sein,pres,3sg *der,ms,nom *hannes,sg,nom", "the name after the verb (Mei Bruader isch der Hannes): still the one described"],
