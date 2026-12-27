@@ -73,7 +73,7 @@ rewrites:
           a: ɐ, ai: ɐi, au: ɐu, am: ɐm, an: ɐn, ang: ɐŋ, ap: ɐp, at: ɐt, ak: ɐk,
           e: ɛː, ei: ei, eu: ɛːu, em: ɛːm, eng: ɛːŋ, ep: ɛːp, ek: ɛːk,
           i: iː, iu: iːu, im: iːm, in: iːn, ing: ɪŋ, ip: iːp, it: iːt, ik: ɪk,
-          o: ɔː, oi: ɔːi, ou: ou, on: ɔːn, ong: ɔːŋ, ot: ɔːt, ok: ɔːk,
+          o: ɔː, oi: ɔːi, ou: ou, "on": ɔːn, ong: ɔːŋ, ot: ɔːt, ok: ɔːk,
           oe: œ, oeng: œŋ, oek: œk,
           eoi: ɵy, eon: ɵn, eot: ɵt,
           u: uː, ui: uːi, un: uːn, ung: ʊŋ, ut: uːt, uk: ʊk,

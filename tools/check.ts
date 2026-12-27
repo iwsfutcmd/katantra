@@ -3,7 +3,7 @@ import { execFileSync } from "node:child_process";
 import { readdirSync, readFileSync, statSync } from "node:fs";
 import { basename, dirname, join } from "node:path";
 import { Ajv2020 } from "ajv/dist/2020.js";
-import { parse } from "yaml";
+import { isScalar, parse, parseDocument, visit } from "yaml";
 import type { ReadingScheme, WordLists } from "../engine/src/generated/schema.ts";
 import { createHost } from "../engine/src/host.ts";
 import { compileSchemeRewrite, type RewriteTo } from "../engine/src/lexicon/rewrite.ts";
@@ -47,6 +47,16 @@ for (const { path, schema, data } of docs) {
     for (const { text } of [w, ...(w.also ?? [])]) if (text?.startsWith("*") !== proto && text !== undefined) problems.push(`${path}: ${n} is ${text}`);
   const whole = JSON.stringify(data);
   if (whole !== whole.normalize("NFC")) problems.push(`${path}: not in NFC`);
+}
+
+// Every value is what readers of YAML 1.1 (PyYAML) take it for too: to them an unquoted on, off, yes or no is a boolean.
+for (const { path } of docs) {
+  if (!path.endsWith(".yaml")) continue;
+  const text = readFileSync(join(ROOT, path), "utf8");
+  if (!/\b(?:on|off|yes|no)\b/iu.test(text)) continue;
+  visit(parseDocument(text), (_, node) => {
+    if (isScalar(node) && node.type === "PLAIN" && /^(?:on|off|yes|no)$/iu.test(node.source ?? "")) problems.push(`${path}: ${String(node.source)} needs quotes`);
+  });
 }
 
 // A scheme's rewrites compile, whether or not a vector asks for them.
