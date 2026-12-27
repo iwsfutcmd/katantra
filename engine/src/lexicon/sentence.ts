@@ -326,11 +326,11 @@ export const openBody = (scribe: Scribe, sentences: readonly Sentence[]): Body =
   };
 
   /** Whether two words stand together, one of them new, that the orthography never writes so. */
-  const neverWritten = (s: Opened, put: ReadonlyMap<number, string>): boolean =>
-    s.stream.some((a, i) => {
-      const b = s.stream[i + 1];
+  const neverWritten = (stream: Opened["stream"], sites: Opened["sites"], put: ReadonlyMap<number, string | null>): boolean =>
+    stream.some((a, i) => {
+      const b = stream[i + 1];
       if (typeof a !== "number" || typeof b !== "number" || !(put.has(a) || put.has(b))) return false;
-      const text = (n: number): string => put.get(n) ?? (s.sites[n - 1] as SentenceToken).text;
+      const text = (n: number): string => put.get(n) ?? (sites[n - 1] as SentenceToken).text;
       return writer.never(text(a), text(b));
     });
 
@@ -428,7 +428,8 @@ export const openBody = (scribe: Scribe, sentences: readonly Sentence[]): Body =
           put.set(n, writer.capital(now));
         }
       }
-      const made = sure ? rewritten(tokens, put) : text;
+      const together = sure && !neverWritten(stream.filter((x) => typeof x !== "number" || put.get(x) !== null), sites, put);
+      const made = together ? rewritten(tokens, put) : text;
       if (made !== text && !out.some((v) => v.text === made)) out.push({ text: made, ...(uncapitalised.size > 0 && { uncapitalised: rewritten(tokens, new Map([...put, ...uncapitalised])) }), words: [...put].sort(([a], [b]) => a - b).map(([n, word]) => ({ n, text: word, ...(uncapitalised.has(n) && { uncapitalised: uncapitalised.get(n) as string }) })) });
     }
     return ok(out);
@@ -533,7 +534,7 @@ export const openBody = (scribe: Scribe, sentences: readonly Sentence[]): Body =
 
     const put = new Map([...chosen].map(([n, way]) => [n, way.text]));
     if (![...put.keys()].every((n) => standsBefore(s, put, n))) return err("before");
-    if (neverWritten(s, put)) return err("never");
+    if (neverWritten(s.stream, s.sites, put)) return err("never");
 
     const byNumber = new Map(swap.words.map((w) => [w.n, w]));
     let n = 0;
