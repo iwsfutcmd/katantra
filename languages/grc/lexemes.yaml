@@ -1762,11 +1762,15 @@ lexemes:
   form: -τῑμᾰ́ω
 - id: lexeme:tis
   pos: PRON
+  classes: [third]
   feats: {Person: '3', PronType: Int}
   gloss: {en: 'who? what? which?; τί: why?'}
   notes: {en: 'τί is its neuter, what?, and why? as well (CGCG 7.24, 38.11).'}
   form: τῐ́ς
   forms:
+  - {feats: {Case: 'Acc,Dat,Gen', Number: Sing}, stem: τῐ́ν, status: listed, statement: {author: 'llm:claude@grc-tis-687', status: draft}}  # REVIEW: CGCG 7.24, τίνος
+  - {feats: {Number: Plur}, stem: τῐ́ν, status: listed, statement: {author: 'llm:claude@grc-tis-687', status: draft}}  # REVIEW: CGCG 7.24, τίνες
+  - {feats: {Case: 'Acc,Nom', Gender: Neut, Number: Plur}, form: τῐ́νᾰ, status: listed, statement: {author: 'llm:claude@grc-tis-687', status: draft}}  # REVIEW: CGCG 7.24, the neuter plural τίνα
   - {feats: {Case: 'Acc,Nom,Voc', Gender: Neut, Number: Sing}, form: τῐ́, status: listed, statement: {author: 'llm:claude@grc-rules-v1', status: draft}}  # CGCG 7.24: the neuter nominative and accusative, as the indefinite's τι
 - id: lexeme:tis.indef
   pos: PRON

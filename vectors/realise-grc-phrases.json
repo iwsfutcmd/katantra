@@ -1,5 +1,5 @@
 {
- "$comment": "Attic Greek subjects marking their person and number on their verb, the article, possessives and adjectives agreeing with their noun, prepositions governing its case, owners in the genitive (merging across words: `marks`, `agrees`, `as`), heads found by the merge (`find-heads`), and the first and second persons' pronouns left out and a neuter plural's verb left singular (`phrase-variants`, `drop`, `unmarked`); languages/grc/notes/phrases.md, written with these by tools/notes/grc-phrases.ts. Every form is REVIEW.",
+ "$comment": "Attic Greek subjects marking their person and number on their verb, the article, possessives and adjectives agreeing with their noun, prepositions governing its case, owners in the genitive (merging across words: `marks`, `agrees`, `as`), heads found by the merge (`find-heads`), and the first and second persons' pronouns left out and a neuter plural's verb left singular (`phrase-variants`, `drop`, `unmarked`), and what is said of the subject across the copula, whoever that is (`phrase-swaps`, `controller`); languages/grc/notes/phrases.md, written with these by tools/notes/grc-phrases.ts. Every form is REVIEW.",
  "vectors": [
   {
    "id": "realise/grc/phrase/eimi/ego-nom",
@@ -6414,6 +6414,1665 @@
     "value": []
    },
    "note": "*ho,masc,nom.pl>2:det *pais,masc,nom.pl>3:nsubj *lego,pres,3pl: a masculine plural: plural only."
+  },
+  {
+   "id": "phrase-swaps/grc/ego-sophos",
+   "op": "phrase-swaps",
+   "args": {
+    "lang": "grc",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ego",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:nom"
+       }
+      ],
+      "head": 3,
+      "rel": "nsubj"
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:sophos",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:masc"
+       },
+       {
+        "lexeme": "lexeme:nom.sg"
+       }
+      ],
+      "head": 3,
+      "rel": "xcomp"
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:eimi",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:pres"
+       },
+       {
+        "lexeme": "lexeme:1sg"
+       }
+      ]
+     }
+    ],
+    "n": 1,
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": [
+     {
+      "lexeme": "lexeme:hemeis",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "ἡμεῖς"
+        }
+       },
+       {
+        "n": 2,
+        "added": [
+         "lexeme:nom.pl"
+        ],
+        "removed": [
+         "lexeme:nom.sg"
+        ],
+        "realisation": {
+         "form": "σοφ+οί"
+        }
+       },
+       {
+        "n": 3,
+        "added": [
+         "lexeme:1pl"
+        ],
+        "removed": [
+         "lexeme:1sg"
+        ],
+        "realisation": {
+         "form": "ἐσμέν"
+        }
+       }
+      ]
+     },
+     {
+      "lexeme": "lexeme:hymeis",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "ῡ̔μεῖς"
+        }
+       },
+       {
+        "n": 2,
+        "added": [
+         "lexeme:nom.pl"
+        ],
+        "removed": [
+         "lexeme:nom.sg"
+        ],
+        "realisation": {
+         "form": "σοφ+οί"
+        }
+       },
+       {
+        "n": 3,
+        "added": [
+         "lexeme:2pl"
+        ],
+        "removed": [
+         "lexeme:1sg"
+        ],
+        "realisation": {
+         "form": "ἐστέ"
+        }
+       }
+      ]
+     },
+     {
+      "lexeme": "lexeme:sy",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "σῠ́"
+        }
+       },
+       {
+        "n": 2,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "σοφ+ός"
+        }
+       },
+       {
+        "n": 3,
+        "added": [
+         "lexeme:2sg"
+        ],
+        "removed": [
+         "lexeme:1sg"
+        ],
+        "realisation": {
+         "form": "εἶ"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "note": "*ego,nom>3:nsubj *sophos,masc,nom.sg>3:xcomp *eimi,pres,1sg: an adjective."
+  },
+  {
+   "id": "realise/grc/phrase/said/ego-sophos",
+   "op": "realise-phrase",
+   "args": {
+    "lang": "grc",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ego",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:nom"
+       }
+      ],
+      "head": 3,
+      "rel": "nsubj"
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:sophos",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:masc"
+       },
+       {
+        "lexeme": "lexeme:nom.sg"
+       }
+      ],
+      "head": 3,
+      "rel": "xcomp"
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:eimi",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:pres"
+       },
+       {
+        "lexeme": "lexeme:1sg"
+       }
+      ]
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": [
+     {
+      "n": 1,
+      "added": [],
+      "removed": [],
+      "realisation": {
+       "form": "ἐγώ"
+      }
+     },
+     {
+      "n": 2,
+      "added": [],
+      "removed": [],
+      "realisation": {
+       "form": "σοφ+ός"
+      }
+     },
+     {
+      "n": 3,
+      "added": [],
+      "removed": [],
+      "realisation": {
+       "form": "εἰμῐ́"
+      }
+     }
+    ]
+   },
+   "note": "*ego,nom>3:nsubj *sophos,masc,nom.sg>3:xcomp *eimi,pres,1sg."
+  },
+  {
+   "id": "phrase-swaps/grc/ego-sophotera",
+   "op": "phrase-swaps",
+   "args": {
+    "lang": "grc",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ego",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:nom"
+       }
+      ],
+      "head": 3,
+      "rel": "nsubj"
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:sophos",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:cmp"
+       },
+       {
+        "lexeme": "lexeme:fem"
+       },
+       {
+        "lexeme": "lexeme:nom.sg"
+       }
+      ],
+      "head": 3,
+      "rel": "xcomp"
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:eimi",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:pres"
+       },
+       {
+        "lexeme": "lexeme:1sg"
+       }
+      ]
+     }
+    ],
+    "n": 1,
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": [
+     {
+      "lexeme": "lexeme:hemeis",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "ἡμεῖς"
+        }
+       },
+       {
+        "n": 2,
+        "added": [
+         "lexeme:nom.pl"
+        ],
+        "removed": [
+         "lexeme:nom.sg"
+        ],
+        "realisation": {
+         "form": "σοφ+ώτερ+αι"
+        }
+       },
+       {
+        "n": 3,
+        "added": [
+         "lexeme:1pl"
+        ],
+        "removed": [
+         "lexeme:1sg"
+        ],
+        "realisation": {
+         "form": "ἐσμέν"
+        }
+       }
+      ]
+     },
+     {
+      "lexeme": "lexeme:hymeis",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "ῡ̔μεῖς"
+        }
+       },
+       {
+        "n": 2,
+        "added": [
+         "lexeme:nom.pl"
+        ],
+        "removed": [
+         "lexeme:nom.sg"
+        ],
+        "realisation": {
+         "form": "σοφ+ώτερ+αι"
+        }
+       },
+       {
+        "n": 3,
+        "added": [
+         "lexeme:2pl"
+        ],
+        "removed": [
+         "lexeme:1sg"
+        ],
+        "realisation": {
+         "form": "ἐστέ"
+        }
+       }
+      ]
+     },
+     {
+      "lexeme": "lexeme:sy",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "σῠ́"
+        }
+       },
+       {
+        "n": 2,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "σοφ+ωτέρ+ᾱ"
+        }
+       },
+       {
+        "n": 3,
+        "added": [
+         "lexeme:2sg"
+        ],
+        "removed": [
+         "lexeme:1sg"
+        ],
+        "realisation": {
+         "form": "εἶ"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "note": "*ego,nom>3:nsubj *sophos,cmp,fem,nom.sg>3:xcomp *eimi,pres,1sg: a woman speaking."
+  },
+  {
+   "id": "realise/grc/phrase/said/ego-sophotera",
+   "op": "realise-phrase",
+   "args": {
+    "lang": "grc",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ego",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:nom"
+       }
+      ],
+      "head": 3,
+      "rel": "nsubj"
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:sophos",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:cmp"
+       },
+       {
+        "lexeme": "lexeme:fem"
+       },
+       {
+        "lexeme": "lexeme:nom.sg"
+       }
+      ],
+      "head": 3,
+      "rel": "xcomp"
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:eimi",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:pres"
+       },
+       {
+        "lexeme": "lexeme:1sg"
+       }
+      ]
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": [
+     {
+      "n": 1,
+      "added": [],
+      "removed": [],
+      "realisation": {
+       "form": "ἐγώ"
+      }
+     },
+     {
+      "n": 2,
+      "added": [],
+      "removed": [],
+      "realisation": {
+       "form": "σοφ+ωτέρ+ᾱ"
+      }
+     },
+     {
+      "n": 3,
+      "added": [],
+      "removed": [],
+      "realisation": {
+       "form": "εἰμῐ́"
+      }
+     }
+    ]
+   },
+   "note": "*ego,nom>3:nsubj *sophos,cmp,fem,nom.sg>3:xcomp *eimi,pres,1sg."
+  },
+  {
+   "id": "phrase-swaps/grc/hemeis-sophoi",
+   "op": "phrase-swaps",
+   "args": {
+    "lang": "grc",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:hemeis",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:nom"
+       }
+      ],
+      "head": 3,
+      "rel": "nsubj"
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:sophos",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:masc"
+       },
+       {
+        "lexeme": "lexeme:nom.pl"
+       }
+      ],
+      "head": 3,
+      "rel": "xcomp"
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:eimi",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:pres"
+       },
+       {
+        "lexeme": "lexeme:1pl"
+       }
+      ]
+     }
+    ],
+    "n": 1,
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": [
+     {
+      "lexeme": "lexeme:ego",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "ἐγώ"
+        }
+       },
+       {
+        "n": 2,
+        "added": [
+         "lexeme:nom.sg"
+        ],
+        "removed": [
+         "lexeme:nom.pl"
+        ],
+        "realisation": {
+         "form": "σοφ+ός"
+        }
+       },
+       {
+        "n": 3,
+        "added": [
+         "lexeme:1sg"
+        ],
+        "removed": [
+         "lexeme:1pl"
+        ],
+        "realisation": {
+         "form": "εἰμῐ́"
+        }
+       }
+      ]
+     },
+     {
+      "lexeme": "lexeme:hymeis",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "ῡ̔μεῖς"
+        }
+       },
+       {
+        "n": 2,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "σοφ+οί"
+        }
+       },
+       {
+        "n": 3,
+        "added": [
+         "lexeme:2pl"
+        ],
+        "removed": [
+         "lexeme:1pl"
+        ],
+        "realisation": {
+         "form": "ἐστέ"
+        }
+       }
+      ]
+     },
+     {
+      "lexeme": "lexeme:sy",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "σῠ́"
+        }
+       },
+       {
+        "n": 2,
+        "added": [
+         "lexeme:nom.sg"
+        ],
+        "removed": [
+         "lexeme:nom.pl"
+        ],
+        "realisation": {
+         "form": "σοφ+ός"
+        }
+       },
+       {
+        "n": 3,
+        "added": [
+         "lexeme:2sg"
+        ],
+        "removed": [
+         "lexeme:1pl"
+        ],
+        "realisation": {
+         "form": "εἶ"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "note": "*hemeis,nom>3:nsubj *sophos,masc,nom.pl>3:xcomp *eimi,pres,1pl: from several to one: the plural's ending says Nom,Voc, the singular's Nom alone."
+  },
+  {
+   "id": "realise/grc/phrase/said/hemeis-sophoi",
+   "op": "realise-phrase",
+   "args": {
+    "lang": "grc",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:hemeis",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:nom"
+       }
+      ],
+      "head": 3,
+      "rel": "nsubj"
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:sophos",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:masc"
+       },
+       {
+        "lexeme": "lexeme:nom.pl"
+       }
+      ],
+      "head": 3,
+      "rel": "xcomp"
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:eimi",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:pres"
+       },
+       {
+        "lexeme": "lexeme:1pl"
+       }
+      ]
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": [
+     {
+      "n": 1,
+      "added": [],
+      "removed": [],
+      "realisation": {
+       "form": "ἡμεῖς"
+      }
+     },
+     {
+      "n": 2,
+      "added": [],
+      "removed": [],
+      "realisation": {
+       "form": "σοφ+οί"
+      }
+     },
+     {
+      "n": 3,
+      "added": [],
+      "removed": [],
+      "realisation": {
+       "form": "ἐσμέν"
+      }
+     }
+    ]
+   },
+   "note": "*hemeis,nom>3:nsubj *sophos,masc,nom.pl>3:xcomp *eimi,pres,1pl."
+  },
+  {
+   "id": "phrase-swaps/grc/hymeis-hellenes",
+   "op": "phrase-swaps",
+   "args": {
+    "lang": "grc",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:hymeis",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:nom"
+       }
+      ],
+      "head": 3,
+      "rel": "nsubj"
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:hellen",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:nom.pl"
+       }
+      ],
+      "head": 3,
+      "rel": "xcomp"
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:eimi",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:pres"
+       },
+       {
+        "lexeme": "lexeme:2pl"
+       }
+      ]
+     }
+    ],
+    "n": 1,
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": [
+     {
+      "lexeme": "lexeme:ego",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "ἐγώ"
+        }
+       },
+       {
+        "n": 2,
+        "added": [
+         "lexeme:nom.sg"
+        ],
+        "removed": [
+         "lexeme:nom.pl"
+        ],
+        "realisation": {
+         "form": "Ἕλλην"
+        }
+       },
+       {
+        "n": 3,
+        "added": [
+         "lexeme:1sg"
+        ],
+        "removed": [
+         "lexeme:2pl"
+        ],
+        "realisation": {
+         "form": "εἰμῐ́"
+        }
+       }
+      ]
+     },
+     {
+      "lexeme": "lexeme:hemeis",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "ἡμεῖς"
+        }
+       },
+       {
+        "n": 2,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "Ἕλλην+ες"
+        }
+       },
+       {
+        "n": 3,
+        "added": [
+         "lexeme:1pl"
+        ],
+        "removed": [
+         "lexeme:2pl"
+        ],
+        "realisation": {
+         "form": "ἐσμέν"
+        }
+       }
+      ]
+     },
+     {
+      "lexeme": "lexeme:sy",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "σῠ́"
+        }
+       },
+       {
+        "n": 2,
+        "added": [
+         "lexeme:nom.sg"
+        ],
+        "removed": [
+         "lexeme:nom.pl"
+        ],
+        "realisation": {
+         "form": "Ἕλλην"
+        }
+       },
+       {
+        "n": 3,
+        "added": [
+         "lexeme:2sg"
+        ],
+        "removed": [
+         "lexeme:2pl"
+        ],
+        "realisation": {
+         "form": "εἶ"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "note": "*hymeis,nom>3:nsubj *hellen,nom.pl>3:xcomp *eimi,pres,2pl: a noun."
+  },
+  {
+   "id": "realise/grc/phrase/said/hymeis-hellenes",
+   "op": "realise-phrase",
+   "args": {
+    "lang": "grc",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:hymeis",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:nom"
+       }
+      ],
+      "head": 3,
+      "rel": "nsubj"
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:hellen",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:nom.pl"
+       }
+      ],
+      "head": 3,
+      "rel": "xcomp"
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:eimi",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:pres"
+       },
+       {
+        "lexeme": "lexeme:2pl"
+       }
+      ]
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": [
+     {
+      "n": 1,
+      "added": [],
+      "removed": [],
+      "realisation": {
+       "form": "ῡ̔μεῖς"
+      }
+     },
+     {
+      "n": 2,
+      "added": [],
+      "removed": [],
+      "realisation": {
+       "form": "Ἕλλην+ες"
+      }
+     },
+     {
+      "n": 3,
+      "added": [],
+      "removed": [],
+      "realisation": {
+       "form": "ἐστέ"
+      }
+     }
+    ]
+   },
+   "note": "*hymeis,nom>3:nsubj *hellen,nom.pl>3:xcomp *eimi,pres,2pl."
+  },
+  {
+   "id": "phrase-swaps/grc/sy-tis",
+   "op": "phrase-swaps",
+   "args": {
+    "lang": "grc",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:sy",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:nom"
+       }
+      ],
+      "head": 3,
+      "rel": "nsubj"
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:tis",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:masc"
+       },
+       {
+        "lexeme": "lexeme:nom.sg"
+       }
+      ],
+      "head": 3,
+      "rel": "xcomp"
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:eimi",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:pres"
+       },
+       {
+        "lexeme": "lexeme:2sg"
+       }
+      ]
+     }
+    ],
+    "n": 1,
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": [
+     {
+      "lexeme": "lexeme:ego",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "ἐγώ"
+        }
+       },
+       {
+        "n": 2,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "τῐ́ς"
+        }
+       },
+       {
+        "n": 3,
+        "added": [
+         "lexeme:1sg"
+        ],
+        "removed": [
+         "lexeme:2sg"
+        ],
+        "realisation": {
+         "form": "εἰμῐ́"
+        }
+       }
+      ]
+     },
+     {
+      "lexeme": "lexeme:hemeis",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "ἡμεῖς"
+        }
+       },
+       {
+        "n": 2,
+        "added": [
+         "lexeme:nom.pl"
+        ],
+        "removed": [
+         "lexeme:nom.sg"
+        ],
+        "realisation": {
+         "form": "τῐ́ν+ες"
+        }
+       },
+       {
+        "n": 3,
+        "added": [
+         "lexeme:1pl"
+        ],
+        "removed": [
+         "lexeme:2sg"
+        ],
+        "realisation": {
+         "form": "ἐσμέν"
+        }
+       }
+      ]
+     },
+     {
+      "lexeme": "lexeme:hymeis",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "ῡ̔μεῖς"
+        }
+       },
+       {
+        "n": 2,
+        "added": [
+         "lexeme:nom.pl"
+        ],
+        "removed": [
+         "lexeme:nom.sg"
+        ],
+        "realisation": {
+         "form": "τῐ́ν+ες"
+        }
+       },
+       {
+        "n": 3,
+        "added": [
+         "lexeme:2pl"
+        ],
+        "removed": [
+         "lexeme:2sg"
+        ],
+        "realisation": {
+         "form": "ἐστέ"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "note": "*sy,nom>3:nsubj *tis,masc,nom.sg>3:xcomp *eimi,pres,2sg: a question word."
+  },
+  {
+   "id": "realise/grc/phrase/said/sy-tis",
+   "op": "realise-phrase",
+   "args": {
+    "lang": "grc",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:sy",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:nom"
+       }
+      ],
+      "head": 3,
+      "rel": "nsubj"
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:tis",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:masc"
+       },
+       {
+        "lexeme": "lexeme:nom.sg"
+       }
+      ],
+      "head": 3,
+      "rel": "xcomp"
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:eimi",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:pres"
+       },
+       {
+        "lexeme": "lexeme:2sg"
+       }
+      ]
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": [
+     {
+      "n": 1,
+      "added": [],
+      "removed": [],
+      "realisation": {
+       "form": "σῠ́"
+      }
+     },
+     {
+      "n": 2,
+      "added": [],
+      "removed": [],
+      "realisation": {
+       "form": "τῐ́ς"
+      }
+     },
+     {
+      "n": 3,
+      "added": [],
+      "removed": [],
+      "realisation": {
+       "form": "εἶ"
+      }
+     }
+    ]
+   },
+   "note": "*sy,nom>3:nsubj *tis,masc,nom.sg>3:xcomp *eimi,pres,2sg."
+  },
+  {
+   "id": "phrase-swaps/grc/sy-kriton",
+   "op": "phrase-swaps",
+   "args": {
+    "lang": "grc",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:sy",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:nom"
+       }
+      ],
+      "head": 3,
+      "rel": "nsubj"
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:kriton",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:nom.sg"
+       }
+      ],
+      "head": 3,
+      "rel": "xcomp"
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:eimi",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:pres"
+       },
+       {
+        "lexeme": "lexeme:2sg"
+       }
+      ]
+     }
+    ],
+    "n": 1,
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": [
+     {
+      "lexeme": "lexeme:ego",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "ἐγώ"
+        }
+       },
+       {
+        "n": 2,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "Κρῐ́των"
+        }
+       },
+       {
+        "n": 3,
+        "added": [
+         "lexeme:1sg"
+        ],
+        "removed": [
+         "lexeme:2sg"
+        ],
+        "realisation": {
+         "form": "εἰμῐ́"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "note": "*sy,nom>3:nsubj *kriton,nom.sg>3:xcomp *eimi,pres,2sg: a name: never ἡμεῖς or ὑμεῖς."
+  },
+  {
+   "id": "realise/grc/phrase/said/sy-kriton",
+   "op": "realise-phrase",
+   "args": {
+    "lang": "grc",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:sy",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:nom"
+       }
+      ],
+      "head": 3,
+      "rel": "nsubj"
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:kriton",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:nom.sg"
+       }
+      ],
+      "head": 3,
+      "rel": "xcomp"
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:eimi",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:pres"
+       },
+       {
+        "lexeme": "lexeme:2sg"
+       }
+      ]
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": [
+     {
+      "n": 1,
+      "added": [],
+      "removed": [],
+      "realisation": {
+       "form": "σῠ́"
+      }
+     },
+     {
+      "n": 2,
+      "added": [],
+      "removed": [],
+      "realisation": {
+       "form": "Κρῐ́των"
+      }
+     },
+     {
+      "n": 3,
+      "added": [],
+      "removed": [],
+      "realisation": {
+       "form": "εἶ"
+      }
+     }
+    ]
+   },
+   "note": "*sy,nom>3:nsubj *kriton,nom.sg>3:xcomp *eimi,pres,2sg."
+  },
+  {
+   "id": "realise/grc/phrase/refused/hemeis-sophos",
+   "op": "realise-phrase",
+   "args": {
+    "lang": "grc",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:hemeis",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:nom"
+       }
+      ],
+      "head": 3,
+      "rel": "nsubj"
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:sophos",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:masc"
+       },
+       {
+        "lexeme": "lexeme:nom.sg"
+       }
+      ],
+      "head": 3,
+      "rel": "xcomp"
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:eimi",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:pres"
+       },
+       {
+        "lexeme": "lexeme:1pl"
+       }
+      ]
+     }
+    ]
+   },
+   "expected": {
+    "ok": false,
+    "error": {
+     "kind": "word",
+     "n": 2,
+     "error": {
+      "kind": "twice",
+      "feature": "Number",
+      "lexemes": [
+       "lexeme:nom.sg",
+       "lexeme:eimi"
+      ]
+     }
+    }
+   },
+   "note": "*hemeis,nom>3:nsubj *sophos,masc,nom.sg>3:xcomp *eimi,pres,1pl: word."
+  },
+  {
+   "id": "realise/grc/phrase/refused/hemeis-tis",
+   "op": "realise-phrase",
+   "args": {
+    "lang": "grc",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:hemeis",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:nom"
+       }
+      ],
+      "head": 3,
+      "rel": "nsubj"
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:tis",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:masc"
+       },
+       {
+        "lexeme": "lexeme:nom.sg"
+       }
+      ],
+      "head": 3,
+      "rel": "xcomp"
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:eimi",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:pres"
+       },
+       {
+        "lexeme": "lexeme:1pl"
+       }
+      ]
+     }
+    ]
+   },
+   "expected": {
+    "ok": false,
+    "error": {
+     "kind": "word",
+     "n": 2,
+     "error": {
+      "kind": "twice",
+      "feature": "Number",
+      "lexemes": [
+       "lexeme:nom.sg",
+       "lexeme:eimi"
+      ]
+     }
+    }
+   },
+   "note": "*hemeis,nom>3:nsubj *tis,masc,nom.sg>3:xcomp *eimi,pres,1pl: word."
+  },
+  {
+   "id": "realise/grc/phrase/refused/hemeis-kriton",
+   "op": "realise-phrase",
+   "args": {
+    "lang": "grc",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:hemeis",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:nom"
+       }
+      ],
+      "head": 3,
+      "rel": "nsubj"
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:kriton",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:nom.sg"
+       }
+      ],
+      "head": 3,
+      "rel": "xcomp"
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:eimi",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:pres"
+       },
+       {
+        "lexeme": "lexeme:1pl"
+       }
+      ]
+     }
+    ]
+   },
+   "expected": {
+    "ok": false,
+    "error": {
+     "kind": "word",
+     "n": 2,
+     "error": {
+      "kind": "attach",
+      "lexeme": "lexeme:kriton",
+      "has": {
+       "Number": "Sing"
+      }
+     }
+    }
+   },
+   "note": "*hemeis,nom>3:nsubj *kriton,nom.sg>3:xcomp *eimi,pres,1pl: word."
   }
  ]
 }

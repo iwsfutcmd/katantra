@@ -65,5 +65,6 @@ A swap that the merge makes and nothing can write is in `refused`, with `why`:
 
 `sentence-variants` answers, for each sentence, every other order and choice of words that says the same (`phrase-variants`), written. A
 word is written as the body writes its lexemes, else as `spell` does, and then only where the word it replaces was written so.
+Beside a word left out or written otherwise, a word has a new neighbour and takes the spelling `writing.beside` calls for (Greek *τίνες ἐσμὲν ἡμεῖς*, *τίνες ἐσμέν*).
 No capital is moved, so a variant without its first word opens as its second is written. With `open`, words take each value that nothing in the sentence settles: *ana* "I" in Arabic, a man or a woman. A sentence
 put together by a swap has its variants with `open`.

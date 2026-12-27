@@ -1389,6 +1389,424 @@
    "note": "What changes beside the new word changes too: οὐχ is οὐ before a consonant, and ἐστίν leans on νύξ. Each has its Attic reading."
   },
   {
+   "id": "sentence/grc/said-of-we",
+   "op": "sentence-swaps",
+   "args": {
+    "lang": "grc",
+    "orthography": "grc-Grek/polytonic",
+    "schemes": [
+     "attic"
+    ],
+    "sentences": [
+     [
+      {
+       "text": "ἡμεῖς",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:hemeis",
+         "base": true
+        },
+        {
+         "lexeme": "lexeme:nom"
+        }
+       ],
+       "head": 3,
+       "rel": "nsubj"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "Ἀθηναῖοί",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:athenaios",
+         "base": true
+        },
+        {
+         "lexeme": "lexeme:masc"
+        },
+        {
+         "lexeme": "lexeme:nom.pl"
+        }
+       ],
+       "head": 3,
+       "rel": "xcomp"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "ἐσμεν",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:eimi",
+         "base": true
+        },
+        {
+         "lexeme": "lexeme:pres"
+        },
+        {
+         "lexeme": "lexeme:1pl"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ],
+     [
+      {
+       "text": "τίς",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:tis",
+         "base": true
+        },
+        {
+         "lexeme": "lexeme:masc"
+        },
+        {
+         "lexeme": "lexeme:nom.sg"
+        }
+       ],
+       "head": 2,
+       "rel": "xcomp"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "εἶ",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:eimi",
+         "base": true
+        },
+        {
+         "lexeme": "lexeme:pres"
+        },
+        {
+         "lexeme": "lexeme:2sg"
+        }
+       ]
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "σύ",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:sy",
+         "base": true
+        },
+        {
+         "lexeme": "lexeme:nom"
+        }
+       ],
+       "head": 2,
+       "rel": "nsubj"
+      },
+      {
+       "text": ";"
+      }
+     ]
+    ],
+    "swaps": [
+     {
+      "sentence": 0,
+      "n": 1,
+      "kind": "grammatical"
+     },
+     {
+      "sentence": 1,
+      "n": 3,
+      "kind": "grammatical"
+     }
+    ]
+   },
+   "expected": [
+    {
+     "ok": true,
+     "value": {
+      "made": [
+       {
+        "lexeme": "lexeme:ego",
+        "text": "ἐγὼ Ἀθηναῖός εἰμι.",
+        "words": [
+         {
+          "n": 1,
+          "text": "ἐγὼ",
+          "form": "ἐγώ",
+          "readings": {
+           "attic": "ἐγὼ"
+          }
+         },
+         {
+          "n": 2,
+          "text": "Ἀθηναῖός",
+          "form": "Ᾰ̓θηναῖ+ος",
+          "readings": {
+           "attic": "Ᾰ̓θηναῖός"
+          }
+         },
+         {
+          "n": 3,
+          "text": "εἰμι",
+          "form": "εἰμῐ́",
+          "readings": {
+           "attic": "εἰμῐ"
+          }
+         }
+        ],
+        "added": [
+         "lexeme:nom.sg",
+         "lexeme:1sg"
+        ],
+        "variants": [
+         {
+          "text": "Ἀθηναῖός εἰμι.",
+          "words": [
+           {
+            "n": 1,
+            "text": null
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "lexeme": "lexeme:hymeis",
+        "text": "ὑμεῖς Ἀθηναῖοί ἐστε.",
+        "words": [
+         {
+          "n": 1,
+          "text": "ὑμεῖς",
+          "form": "ῡ̔μεῖς",
+          "readings": {
+           "attic": "ῡ̔μεῖς"
+          }
+         },
+         {
+          "n": 3,
+          "text": "ἐστε",
+          "form": "ἐστέ",
+          "readings": {
+           "attic": "ἐστε"
+          }
+         }
+        ],
+        "added": [
+         "lexeme:2pl"
+        ],
+        "variants": [
+         {
+          "text": "Ἀθηναῖοί ἐστε.",
+          "words": [
+           {
+            "n": 1,
+            "text": null
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "lexeme": "lexeme:sy",
+        "text": "σὺ Ἀθηναῖος εἶ.",
+        "words": [
+         {
+          "n": 1,
+          "text": "σὺ",
+          "form": "σῠ́",
+          "readings": {
+           "attic": "σῠ̀"
+          }
+         },
+         {
+          "n": 2,
+          "text": "Ἀθηναῖος",
+          "form": "Ᾰ̓θηναῖ+ος",
+          "readings": {
+           "attic": "Ᾰ̓θηναῖος"
+          }
+         },
+         {
+          "n": 3,
+          "text": "εἶ",
+          "form": "εἶ",
+          "readings": {
+           "attic": "εἶ"
+          }
+         }
+        ],
+        "added": [
+         "lexeme:nom.sg",
+         "lexeme:2sg"
+        ],
+        "variants": [
+         {
+          "text": "Ἀθηναῖος εἶ.",
+          "words": [
+           {
+            "n": 1,
+            "text": null
+           }
+          ]
+         }
+        ]
+       }
+      ],
+      "refused": []
+     }
+    },
+    {
+     "ok": true,
+     "value": {
+      "made": [
+       {
+        "lexeme": "lexeme:ego",
+        "text": "τίς εἰμι ἐγώ;",
+        "words": [
+         {
+          "n": 2,
+          "text": "εἰμι",
+          "form": "εἰμῐ́",
+          "readings": {
+           "attic": "εἰμῐ"
+          }
+         },
+         {
+          "n": 3,
+          "text": "ἐγώ",
+          "form": "ἐγώ",
+          "readings": {
+           "attic": "ἐγώ"
+          }
+         }
+        ],
+        "added": [
+         "lexeme:1sg"
+        ],
+        "variants": [
+         {
+          "text": "τίς εἰμι;",
+          "words": [
+           {
+            "n": 3,
+            "text": null
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "lexeme": "lexeme:hemeis",
+        "text": "τίνες ἐσμὲν ἡμεῖς;",
+        "words": [
+         {
+          "n": 1,
+          "text": "τίνες",
+          "form": "τῐ́ν+ες",
+          "readings": {
+           "attic": "τῐ́νες"
+          }
+         },
+         {
+          "n": 2,
+          "text": "ἐσμὲν",
+          "form": "ἐσμέν",
+          "readings": {
+           "attic": "ἐσμὲν"
+          }
+         },
+         {
+          "n": 3,
+          "text": "ἡμεῖς",
+          "form": "ἡμεῖς",
+          "readings": {
+           "attic": "ἡμεῖς"
+          }
+         }
+        ],
+        "added": [
+         "lexeme:nom.pl",
+         "lexeme:1pl"
+        ],
+        "variants": [
+         {
+          "text": "τίνες ἐσμέν;",
+          "words": [
+           {
+            "n": 2,
+            "text": "ἐσμέν"
+           },
+           {
+            "n": 3,
+            "text": null
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "lexeme": "lexeme:hymeis",
+        "text": "τίνες ἐστὲ ὑμεῖς;",
+        "words": [
+         {
+          "n": 1,
+          "text": "τίνες",
+          "form": "τῐ́ν+ες",
+          "readings": {
+           "attic": "τῐ́νες"
+          }
+         },
+         {
+          "n": 2,
+          "text": "ἐστὲ",
+          "form": "ἐστέ",
+          "readings": {
+           "attic": "ἐστὲ"
+          }
+         },
+         {
+          "n": 3,
+          "text": "ὑμεῖς",
+          "form": "ῡ̔μεῖς",
+          "readings": {
+           "attic": "ῡ̔μεῖς"
+          }
+         }
+        ],
+        "added": [
+         "lexeme:nom.pl",
+         "lexeme:2pl"
+        ],
+        "variants": [
+         {
+          "text": "τίνες ἐστέ;",
+          "words": [
+           {
+            "n": 2,
+            "text": "ἐστέ"
+           },
+           {
+            "n": 3,
+            "text": null
+           }
+          ]
+         }
+        ]
+       }
+      ],
+      "refused": []
+     }
+    }
+   ],
+   "note": "What is said of the subject, or asked, takes its number (Ἀθηναῖος, τίνες), and a word beside one left out takes its accent back: τίνες ἐσμὲν ἡμεῖς, τίνες ἐσμέν."
+  },
+  {
    "id": "sentence/hbo/together-unseen",
    "op": "sentence-swaps",
    "args": {

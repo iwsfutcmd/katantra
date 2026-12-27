@@ -240,6 +240,12 @@ export const openBody = (scribe: Scribe, sentences: readonly Sentence[]): Body =
   const small = (word: string): boolean => !capital(word) && first(word) !== first(word).toUpperCase();
   const uncased = (word: string): string => lower(first(word)) + Array.from(word).slice(1).join("");
 
+  /** Words by number and marks as written, the spaces aside. */
+  const streamOf = (tokens: Sentence): readonly (number | string)[] => {
+    let n = 0;
+    return tokens.flatMap((t): (number | string)[] => (t.lexemes !== undefined ? [(n += 1)] : isSpace(t.text) ? [] : [t.text]));
+  };
+
   /** Each sentence as a phrase, with what each word is made as there. */
   const opened = sentences.map((tokens) => {
     const sites = tokens.filter((t) => t.lexemes !== undefined);
@@ -247,10 +253,7 @@ export const openBody = (scribe: Scribe, sentences: readonly Sentence[]): Body =
     const made = realisePhrase(language, words, {});
     const forms = new Map(made.ok ? made.value.map((w) => [w.n, w.realisation.form]) : []);
     const keys = sites.map((t, i) => wordKey(t.lexemes as readonly WrittenLexeme[], forms.get(i + 1) ?? t.form));
-    let n = 0;
-    /** Words by number and marks as written, the spaces aside. */
-    const stream: readonly (number | string)[] = tokens.flatMap((t): (number | string)[] => (t.lexemes !== undefined ? [(n += 1)] : isSpace(t.text) ? [] : [t.text]));
-    return { tokens, sites, words, forms, keys, stream };
+    return { tokens, sites, words, forms, keys, stream: streamOf(tokens) };
   });
   type Opened = (typeof opened)[number];
 
@@ -342,6 +345,21 @@ export const openBody = (scribe: Scribe, sentences: readonly Sentence[]): Body =
     return walk(0, new Map());
   };
 
+  /** Each word of a text (`stream`, its words in order) spelled as those beside it call for (`writing.beside`). */
+  const settle = (sites: readonly SentenceToken[], stream: readonly (number | string)[], words: readonly PhraseRealisedWord[]): ReadonlyMap<number, BesideWritten> => {
+    const byNumber = new Map(words.map((w) => [w.n, leaning(language, w.lexemes, w.realisation)]));
+    const numbers = stream.filter((x): x is number => typeof x === "number");
+    const joined = new Set(stream.flatMap((a, i) => (typeof a === "number" && typeof stream[i + 1] === "number" ? [a] : [])));
+    const written = writer.beside(
+      numbers.map((n) => {
+        const lean = byNumber.get(n);
+        return { spelled: lean === undefined ? null : inText!(lean.form), enclitic: lean?.enclitic === true, contexts: (sites[n - 1] as SentenceToken).contexts ?? [], joined: joined.has(n) };
+      }),
+      layer,
+    );
+    return new Map(numbers.flatMap((n, i) => (written[i] == null ? [] : [[n, written[i]] as const])));
+  };
+
   /** The other ways a phrase may be said, written: a word as the body writes the same lexemes, else as it is spelled. */
   const variantsOf = (tokens: Sentence, words: readonly PhraseWord[], open: boolean): Result<readonly SentenceVariant[], PhraseError> => {
     const found = phraseVariants(language, words, { ...OPTIONS, ...(open && { open: true }) });
@@ -350,6 +368,7 @@ export const openBody = (scribe: Scribe, sentences: readonly Sentence[]): Body =
     if (!whole.ok) return whole;
     const sites = tokens.filter((t) => t.lexemes !== undefined);
     const text = rewritten(tokens, new Map());
+    const stream = streamOf(tokens);
     const given = new Map(words.map((w) => [w.n, lexemesKey(w.lexemes)]));
     const forms = new Map(whole.value.map((w) => [w.n, w.realisation.form]));
     const out: SentenceVariant[] = [];
@@ -368,6 +387,18 @@ export const openBody = (scribe: Scribe, sentences: readonly Sentence[]): Body =
         // Only where the word it replaces is written as it is spelled: else what is written here is not known.
         return spellings(inText(forms.get(w.n) ?? "")).has((sites[w.n - 1] as SentenceToken).text);
       });
+      if (sure && varies && settled) {
+        // A word beside one left out or written otherwise has another neighbour now (grc τίνες ἐσμὲν ἡμεῖς, τίνες ἐσμέν).
+        const near = new Set(stream.flatMap((x, i) => (typeof x === "number" && put.get(x) !== null && [x, stream[i - 1], stream[i + 1]].some((y) => typeof y === "number" && put.has(y)) ? [x] : [])));
+        const written = settle(sites, stream.filter((x) => typeof x !== "number" || put.get(x) !== null), variant.words);
+        for (const w of variant.words) {
+          const picked = written.get(w.n);
+          const now = put.get(w.n) ?? (sites[w.n - 1] as SentenceToken).text;
+          // A word written as no spelling of its form is the sentence's own, and stays.
+          if (!near.has(w.n) || picked === undefined || picked.spelling === now || capital(picked.spelling) !== capital(now) || !spellings(inText!(leaning(language, w.lexemes, w.realisation).form)).has(now)) continue;
+          put.set(w.n, picked.spelling);
+        }
+      }
       const made = sure ? rewritten(tokens, put) : text;
       if (made !== text && !out.some((v) => v.text === made)) out.push({ text: made, words: [...put].sort(([a], [b]) => a - b).map(([n, word]) => ({ n, text: word })) });
     }
@@ -442,19 +473,9 @@ export const openBody = (scribe: Scribe, sentences: readonly Sentence[]): Body =
     /** The variations each word was found to take beside its neighbours. */
     const takes = new Map<number, readonly string[]>();
     if (varies && settled) {
-      const leans = swap.words.map((w) => leaning(language, w.lexemes, w.realisation));
-      const at2 = new Map(swap.words.map((w, i) => [w.n, i]));
-      const joined = new Set(s.stream.flatMap((a, i) => (typeof a === "number" && typeof s.stream[i + 1] === "number" ? [a] : [])));
-      const written = writer.beside(
-        s.sites.map((t, i) => {
-          const k = at2.get(i + 1);
-          const lean = k === undefined ? undefined : leans[k];
-          return { spelled: lean === undefined ? null : inText!(lean.form), enclitic: lean?.enclitic === true, contexts: t.contexts ?? [], joined: joined.has(i + 1) };
-        }),
-        layer,
-      );
+      const written = settle(s.sites, s.stream, swap.words);
       for (const n of [...ways.keys(), ...near.keys()]) {
-        const picked = written[n - 1];
+        const picked = written.get(n);
         const now = chosen.get(n)?.text ?? (s.sites[n - 1] as SentenceToken).text;
         if (picked === null || picked === undefined || picked.spelling === now || capital(picked.spelling) !== capital(now)) continue;
         const known = (ways.get(n) ?? near.get(n) ?? []).find((x) => x.text === picked.spelling);

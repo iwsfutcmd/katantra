@@ -2060,13 +2060,14 @@ export const mergeable = (lang: CompiledLanguage, base: string, feats: UdFeature
  * may bring a value of one of them too, where the cell has none (a head marking what its subject brings: chg sizlär's
  * -siz, which also says Polite=Form, beside -lär). `unsaid`: the first set whose lexemes are said in no register in
  * common, which the merge otherwise refuses (ADR 0175: what a learner mixing registers builds), and none where the base
- * alone gives the cell.
+ * alone gives the cell. `several`: a lexeme that brings a value of several fits where the cell asks for one of them (a
+ * syncretic ending: grc's nom.pl, Nom,Voc, where a nominative is asked).
  */
 export const mergeFor = (
   lang: CompiledLanguage,
   base: string,
   cell: UdFeatures,
-  options: Pick<RealiseOptions, "blocking" | "unsaid"> & { readonly open?: readonly string[] } = {},
+  options: Pick<RealiseOptions, "blocking" | "unsaid"> & { readonly open?: readonly string[]; readonly several?: boolean } = {},
 ): { readonly before: readonly string[]; readonly after: readonly string[] } | undefined => {
   const baseLexeme = lang.lexemes.get(lexemeId(base));
   if (baseLexeme === undefined) return undefined;
@@ -2075,7 +2076,8 @@ export const mergeFor = (
   const unsaid = options.unsaid === true;
   if (Object.keys(wanted).length === 0) return unsaid ? undefined : { before: [], after: [] };
   const open = new Set((options.open ?? []).filter((f) => cell[f] === undefined && own[f] === undefined));
-  const fits = (f: string, v: string): boolean => wanted[f] === v || (wanted[f] === undefined && open.has(f));
+  const several = options.several === true;
+  const fits = (f: string, v: string): boolean => wanted[f] === v || (several && wanted[f] !== undefined && v.split(",").includes(wanted[f])) || (wanted[f] === undefined && open.has(f));
   const affixes = [...lang.lexemes.values()]
     .filter((l) => l.on !== undefined && l.realises !== undefined && Object.entries(l.realises).every(([f, v]) => fits(f, v)))
     .sort((a, b) => (a.id < b.id ? -1 : a.id > b.id ? 1 : 0));

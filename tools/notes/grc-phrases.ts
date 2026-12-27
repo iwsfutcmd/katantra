@@ -21,6 +21,7 @@ import {
   phraseVariants,
   realisePhrase,
   spell,
+  swapsAt,
   type PhraseRealisedWord,
   type PhraseWord,
 } from "../../engine/src/index.ts";
@@ -164,7 +165,8 @@ merges onto its head's phrase as a lexeme merges onto its word, by its part of s
 - A first or second person's pronoun may be left out, since the ending says it (\`drop\`, where Person is 1 or 2: CGCG
   29.1); a third person's (αὐτός, οὗτος) says more than the ending, and stays.
 - In a copular sentence the subject depends on the copula (εἰμί), whose ending says its person, where UD would hang it
-  on the predicate: a departure, as fa's and bar's. The course hangs a predicate adjective on its subject (\`amod\`).
+  on the predicate: a departure, as fa's and bar's. The course hangs a predicate adjective on its subject (\`amod\`)
+  where that is a noun; said of a pronoun, or with no subject written, what is said is stated (\`xcomp\` of the copula).
 - The article (\`det\`), a possessive (ἐμός) and an adjective (\`amod\`) take their noun's gender, number and case
   (\`agrees\`, CGCG 26.1, 28.1); so does a demonstrative beside a noun (οὗτος ὁ ἀνήρ).
 - A preposition (\`case\`) governs its noun's case: its own \`Case\` (UD's convention), which its noun's phrase must have
@@ -473,10 +475,51 @@ for (const [id, spec, why] of VARIANTS) {
   out += `| ${self}: ${why} | ${text} |\n`;
 }
 
+out += `
+## Said of ἐγώ, σύ, ἡμεῖς, ὑμεῖς
+
+What is said of the subject across the copula (\`xcomp\` of εἰμί, stated on its token) is nominative and takes the subject's
+number, and its gender where the subject has one (\`controller: nsubj\`; CGCG 27.7): an adjective, a noun, τίς. ἐγώ, σύ,
+ἡμεῖς and ὑμεῖς have no gender, so the word keeps its own (ἐγὼ σοφωτέρα εἰμί). A name is said of one person alone.
+The second column puts each other pronoun in the first word's place (core \`swapsAt\`). REVIEW (nabu#687).
+
+| phrase | swapped |
+|---|---|
+`;
+const SAID = [
+  ["ego-sophos", "*ego,nom>3:nsubj *sophos,masc,nom.sg>3:xcomp *eimi,pres,1sg", "an adjective"],
+  ["ego-sophotera", "*ego,nom>3:nsubj *sophos,cmp,fem,nom.sg>3:xcomp *eimi,pres,1sg", "a woman speaking"],
+  ["hemeis-sophoi", "*hemeis,nom>3:nsubj *sophos,masc,nom.pl>3:xcomp *eimi,pres,1pl", "from several to one: the plural's ending says Nom,Voc, the singular's Nom alone"],
+  ["hymeis-hellenes", "*hymeis,nom>3:nsubj *hellen,nom.pl>3:xcomp *eimi,pres,2pl", "a noun"],
+  ["sy-tis", "*sy,nom>3:nsubj *tis,masc,nom.sg>3:xcomp *eimi,pres,2sg", "a question word"],
+  ["sy-kriton", "*sy,nom>3:nsubj *kriton,nom.sg>3:xcomp *eimi,pres,2sg", "a name: never ἡμεῖς or ὑμεῖς"],
+] as const;
+for (const [id, spec, why] of SAID) {
+  const words = parsePhrase(spec);
+  const r = swapsAt(lang.value, words, 1, { spellings: false });
+  vectors.push({
+    id: `phrase-swaps/grc/${id}`,
+    op: "phrase-swaps",
+    args: { lang: "grc", words, n: 1, spellings: false },
+    expected: r.ok
+      ? { ok: true, value: r.value.map((x) => ({ lexeme: x.lexeme, words: x.words.map((w) => ({ n: w.n, added: w.added, removed: w.removed, realisation: { form: w.realisation.form } })) })) }
+      : { ok: false, error: r.error },
+    note: `${spec}: ${why}.`,
+  });
+  const text = !r.ok ? `✗ ${r.error.kind}` : r.value.length === 0 ? "none" : r.value.map((x) => spelled(x.words)).join("<br>");
+  out += `| ${phrase(`said/${id}`, spec).text}: ${why} | ${text} |\n`;
+}
+for (const [id, spec, why] of [
+  ["hemeis-sophos", "*hemeis,nom>3:nsubj *sophos,masc,nom.sg>3:xcomp *eimi,pres,1pl", "one said of several"],
+  ["hemeis-tis", "*hemeis,nom>3:nsubj *tis,masc,nom.sg>3:xcomp *eimi,pres,1pl", "one asked of several"],
+  ["hemeis-kriton", "*hemeis,nom>3:nsubj *kriton,nom.sg>3:xcomp *eimi,pres,1pl", "one name said of several"],
+] as const)
+  out += `| refused: ${why} | ${phrase(`refused/${id}`, spec).text} |\n`;
+
 writeNote("grc", "phrases", out);
 writeVectors("realise-grc-phrases", {
       $comment:
-        "Attic Greek subjects marking their person and number on their verb, the article, possessives and adjectives agreeing with their noun, prepositions governing its case, owners in the genitive (merging across words: `marks`, `agrees`, `as`), heads found by the merge (`find-heads`), and the first and second persons' pronouns left out and a neuter plural's verb left singular (`phrase-variants`, `drop`, `unmarked`); languages/grc/notes/phrases.md, written with these by tools/notes/grc-phrases.ts. Every form is REVIEW.",
+        "Attic Greek subjects marking their person and number on their verb, the article, possessives and adjectives agreeing with their noun, prepositions governing its case, owners in the genitive (merging across words: `marks`, `agrees`, `as`), heads found by the merge (`find-heads`), and the first and second persons' pronouns left out and a neuter plural's verb left singular (`phrase-variants`, `drop`, `unmarked`), and what is said of the subject across the copula, whoever that is (`phrase-swaps`, `controller`); languages/grc/notes/phrases.md, written with these by tools/notes/grc-phrases.ts. Every form is REVIEW.",
       vectors,
     });
 console.log(`${String(vectors.length)} vectors`);

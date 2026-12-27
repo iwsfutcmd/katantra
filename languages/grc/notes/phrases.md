@@ -13,7 +13,8 @@ merges onto its head's phrase as a lexeme merges onto its word, by its part of s
 - A first or second person's pronoun may be left out, since the ending says it (`drop`, where Person is 1 or 2: CGCG
   29.1); a third person's (αὐτός, οὗτος) says more than the ending, and stays.
 - In a copular sentence the subject depends on the copula (εἰμί), whose ending says its person, where UD would hang it
-  on the predicate: a departure, as fa's and bar's. The course hangs a predicate adjective on its subject (`amod`).
+  on the predicate: a departure, as fa's and bar's. The course hangs a predicate adjective on its subject (`amod`)
+  where that is a noun; said of a pronoun, or with no subject written, what is said is stated (`xcomp` of the copula).
 - The article (`det`), a possessive (ἐμός) and an adjective (`amod`) take their noun's gender, number and case
   (`agrees`, CGCG 26.1, 28.1); so does a demonstrative beside a noun (οὗτος ὁ ἀνήρ).
 - A preposition (`case`) governs its noun's case: its own `Case` (UD's convention), which its noun's phrase must have
@@ -202,3 +203,22 @@ left out: the particle would stand first. Nabu's `nabu variants ../courses/grc -
 | <bdi lang="grc">πατήρ λέγει</bdi>: a noun: stays | none |
 | <bdi lang="grc">τά ὄρη εἰσίν</bdi>: a neuter plural: the singular verb too | <bdi lang="grc">τά ὄρη ἐστίν</bdi> |
 | <bdi lang="grc">οἱ παῖδες λέγουσιν</bdi>: a masculine plural: plural only | none |
+
+## Said of ἐγώ, σύ, ἡμεῖς, ὑμεῖς
+
+What is said of the subject across the copula (`xcomp` of εἰμί, stated on its token) is nominative and takes the subject's
+number, and its gender where the subject has one (`controller: nsubj`; CGCG 27.7): an adjective, a noun, τίς. ἐγώ, σύ,
+ἡμεῖς and ὑμεῖς have no gender, so the word keeps its own (ἐγὼ σοφωτέρα εἰμί). A name is said of one person alone.
+The second column puts each other pronoun in the first word's place (core `swapsAt`). REVIEW (nabu#687).
+
+| phrase | swapped |
+|---|---|
+| <bdi lang="grc">ἐγώ σοφός εἰμί</bdi>: an adjective | <bdi lang="grc">ἡμεῖς σοφοί ἐσμέν</bdi><br><bdi lang="grc">ὑμεῖς σοφοί ἐστέ</bdi><br><bdi lang="grc">σύ σοφός εἶ</bdi> |
+| <bdi lang="grc">ἐγώ σοφωτέρα εἰμί</bdi>: a woman speaking | <bdi lang="grc">ἡμεῖς σοφώτεραι ἐσμέν</bdi><br><bdi lang="grc">ὑμεῖς σοφώτεραι ἐστέ</bdi><br><bdi lang="grc">σύ σοφωτέρα εἶ</bdi> |
+| <bdi lang="grc">ἡμεῖς σοφοί ἐσμέν</bdi>: from several to one: the plural's ending says Nom,Voc, the singular's Nom alone | <bdi lang="grc">ἐγώ σοφός εἰμί</bdi><br><bdi lang="grc">ὑμεῖς σοφοί ἐστέ</bdi><br><bdi lang="grc">σύ σοφός εἶ</bdi> |
+| <bdi lang="grc">ὑμεῖς Ἕλληνες ἐστέ</bdi>: a noun | <bdi lang="grc">ἐγώ Ἕλλην εἰμί</bdi><br><bdi lang="grc">ἡμεῖς Ἕλληνες ἐσμέν</bdi><br><bdi lang="grc">σύ Ἕλλην εἶ</bdi> |
+| <bdi lang="grc">σύ τίς εἶ</bdi>: a question word | <bdi lang="grc">ἐγώ τίς εἰμί</bdi><br><bdi lang="grc">ἡμεῖς τίνες ἐσμέν</bdi><br><bdi lang="grc">ὑμεῖς τίνες ἐστέ</bdi> |
+| <bdi lang="grc">σύ Κρίτων εἶ</bdi>: a name: never ἡμεῖς or ὑμεῖς | <bdi lang="grc">ἐγώ Κρίτων εἰμί</bdi> |
+| refused: one said of several | ✗ twice Number (nom.sg, eimi) |
+| refused: one asked of several | ✗ twice Number (nom.sg, eimi) |
+| refused: one name said of several | ✗ attach kriton |

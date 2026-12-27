@@ -536,7 +536,13 @@ export const realisePhrase = (lang: CompiledLanguage, words: readonly PhraseWord
     // the past and the participle beside its gender and number: ona robila, never a word with no form).
     for (const w of removed) {
       const l = lang.lexemes.get(lexemeId(w.lexeme));
-      for (const [f, v] of Object.entries(l?.realises ?? {})) if (!targets.has(f) && given[f] === undefined) given[f] = { value: v, by: l?.id ?? w.lexeme };
+      for (const [f, v] of Object.entries(l?.realises ?? {})) {
+        if (targets.has(f) || given[f] !== undefined) continue;
+        // Of several it brings, the one its host asks for: the lexeme found again need not bring them all (grc's nom.pl,
+        // Nom,Voc, becomes nom.sg: ὑμεῖς Ἕλληνές ἐστε, σὺ Ἕλλην εἶ).
+        const asked = agrees.find((d) => d.feature === f)?.value;
+        given[f] = { value: asked !== undefined && v.split(",").includes(asked) ? asked : v, by: l?.id ?? w.lexeme };
+      }
     }
     const headId = word.head === undefined ? "" : (baseOf(byN.get(word.head) as PhraseWord)?.lexeme ?? "");
     // A value its base stores may be several (UD's multi-value: bar's in and af govern Acc,Dat): it fits any of them. So
@@ -634,7 +640,8 @@ export const realisePhrase = (lang: CompiledLanguage, words: readonly PhraseWord
     for (const w of removed) for (const [f, v] of Object.entries(lang.lexemes.get(lexemeId(w.lexeme))?.realises ?? {})) if (!targets.has(f) && cellOf[f] === undefined && own[f] === undefined) asked[f] = v;
     if (Object.keys(asked).length > 0) for (const a of [...attempts]) attempts.push({ ...a, cell: { ...asked, ...a.cell } });
     for (const { subset, cell, open: leaves } of attempts) {
-      const found = mergeFor(lang, baseEntry.id, cell, { ...options, open: leaves });
+      // An ending of several values fits as one listed does (`fitsGiven`), where none brings the value alone.
+      const found = mergeFor(lang, baseEntry.id, cell, { ...options, open: leaves }) ?? mergeFor(lang, baseEntry.id, cell, { ...options, open: leaves, several: true });
       if (found === undefined) {
         last = { kind: "no-merge", n, cell };
         continue;

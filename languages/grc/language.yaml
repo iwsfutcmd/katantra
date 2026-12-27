@@ -178,7 +178,10 @@ phrase:
       - {rel: det, pos: [NOUN, PROPN], agrees: [Gender, Number, Case]}
       # An object stated on its token, where its form is a nominative's too (οἴεταί τι εἰδέναι). REVIEW (#30).
       - {rel: obj, pos: [VERB], as: {Case: Acc}}
-    notes: {en: 'A subject pronoun is nominative and its verb takes its person and number: ἐγὼ λέγω, σὺ λέγεις, ἡμεῖς λέγομεν. The first and second persons are mostly left out, since the ending says who is meant (CGCG 29.1); a third person''s pronoun (οὗτος, αὐτός) says more than the ending and stays. A demonstrative beside a noun takes its gender, number and case (οὗτος ὁ ἀνήρ: CGCG 29.32).'}
+      # Said of the subject across the copula, stated on its token: σὺ δὲ τίς εἶ; ἡμεῖς δὲ τίνες ἐσμέν; REVIEW (nabu#687).
+      - {rel: xcomp, pos: [AUX], controller: nsubj, has: {Gender: 'Fem,Masc,Neut'}, as: {Case: Nom}, agrees: [Gender, Number]}
+      - {rel: xcomp, pos: [AUX], controller: nsubj, as: {Case: Nom}, agrees: [Number]}
+    notes: {en: 'A subject pronoun is nominative and its verb takes its person and number: ἐγὼ λέγω, σὺ λέγεις, ἡμεῖς λέγομεν. The first and second persons are mostly left out, since the ending says who is meant (CGCG 29.1); a third person''s pronoun (οὗτος, αὐτός) says more than the ending and stays. A demonstrative beside a noun takes its gender, number and case (οὗτος ὁ ἀνήρ: CGCG 29.32). One asking who the subject is agrees with it as an adjective does (CGCG 27.7).'}
   NOUN:
     'on':
       rel: nsubj
@@ -189,8 +192,10 @@ phrase:
       - {leave: [Number], where: {Gender: Neut, Number: Plur}, beside: true}
       or:
       - {rel: 'nmod:poss', pos: [NOUN, PROPN], as: {Case: Gen}}
+      # Said of the subject across the copula, stated on its token. REVIEW (nabu#687).
+      - {rel: xcomp, pos: [AUX], controller: nsubj, as: {Case: Nom}, agrees: [Number]}
     realises: {Person: '3'}
-    notes: {en: 'A noun heads a third person''s phrase: as a subject it is nominative and its verb takes the third person and its number (ὁ παῖς γράφει, οἱ στρατιῶται βοῶσιν). A neuter plural subject takes a singular verb (τὰ ζῷα τρέχει: CGCG 27.2); a plural verb is not wrong where the things are persons or many apart. An owner beside a noun is genitive (ἡ Κύρου μήτηρ: CGCG 30.28).'}
+    notes: {en: 'A noun heads a third person''s phrase: as a subject it is nominative and its verb takes the third person and its number (ὁ παῖς γράφει, οἱ στρατιῶται βοῶσιν). A neuter plural subject takes a singular verb (τὰ ζῷα τρέχει: CGCG 27.2); a plural verb is not wrong where the things are persons or many apart. An owner beside a noun is genitive (ἡ Κύρου μήτηρ: CGCG 30.28). One said of the subject across the copula is nominative and in its number (ὑμεῖς Ἕλληνές ἐστε, σὺ Ἕλλην εἶ).'}
   PROPN:
     'on':
       rel: nsubj
@@ -199,8 +204,10 @@ phrase:
       marks: {Person: Person, Number: Number}
       or:
       - {rel: 'nmod:poss', pos: [NOUN, PROPN], as: {Case: Gen}}
+      # Said across the copula of one person alone (σὺ Κρίτων εἶ), stated on its token. REVIEW (nabu#687).
+      - {rel: xcomp, pos: [AUX], controller: nsubj, has: {Number: Sing}, as: {Case: Nom}}
     realises: {Person: '3'}
-    notes: {en: 'A name, as a noun: Σωκράτης λέγει; ἡ Κύρου μήτηρ.'}
+    notes: {en: 'A name, as a noun: Σωκράτης λέγει; ἡ Κύρου μήτηρ. Said across the copula it names one person: ἐγὼ Σωκράτης εἰμί, never of ἡμεῖς.'}
   DET:
     'on':
       rel: det
@@ -212,7 +219,11 @@ phrase:
       rel: amod
       pos: [NOUN, PROPN, PRON]
       agrees: [Gender, Number, Case]
-    notes: {en: 'An adjective takes its noun''s gender, number and case, beside it (ὁ σοφὸς ἀνήρ) or as what is said of it (ὁ παῖς σοφώτερός ἐστι: CGCG 26.1, 26.8). The course hangs a predicate adjective on its subject (`amod`), where UD would make it the head.'}
+      or:
+      # Said of the subject across the copula, stated on its token: ἐγώ and σύ have no gender, so it keeps its own. REVIEW (nabu#687).
+      - {rel: xcomp, pos: [AUX], controller: nsubj, has: {Gender: 'Fem,Masc,Neut'}, as: {Case: Nom}, agrees: [Gender, Number]}
+      - {rel: xcomp, pos: [AUX], controller: nsubj, as: {Case: Nom}, agrees: [Number]}
+    notes: {en: 'An adjective takes its noun''s gender, number and case, beside it (ὁ σοφὸς ἀνήρ) or as what is said of it (ὁ παῖς σοφώτερός ἐστι: CGCG 26.1, 26.8, 27.7). Said of a noun, it is found on it (`amod`). Said of ἐγώ, σύ, ἡμεῖς or ὑμεῖς, or with no subject written, it is stated on its token (`xcomp` of the copula), in the subject''s number: ἐγὼ σοφός εἰμι, ἡμεῖς σοφοί ἐσμεν. UD would make it the head. A neuter said of an abstract noun (καλὸν ἡ σωφροσύνη: CGCG 27.8) is not made.'}
   ADP:
     'on':
       rel: case
