@@ -212,12 +212,19 @@ number is taken away and found again (#318), but a group noun's is its own.
 | refused: a plain vy with a singular noun | ✗ twice Number (nom.sg, byť) |
 | no subject: the noun reads byť's number | <bdi lang="sk">ste bratia</bdi> |
 | refused: no subject, byť's plural, a singular noun | ✗ twice Number (nom.sg, byť) |
+| a noun that names someone by sex (class `sexed`) | <bdi lang="sk">on je brat</bdi> |
+| refused: brat said of ona (nabu#561) | ✗ twice Gender (brat, byť) |
+| a person's name, of its own gender | <bdi lang="sk">on je Dominik</bdi> |
+| refused: Dominik said of ona | ✗ twice Gender (dominik, byť) |
+| refused: a name, one person's, said of several | ✗ incomplete Polite |
+| a polite vy; a name after its title (`flat`) | <bdi lang="sk">vy ste pán Baláž</bdi> |
 
 | sentence | the swaps |
 |---|---|
-| ja som brat: the noun takes the new subject's number | <bdi lang="sk">my sme bratia</bdi><br><bdi lang="sk">oni sú bratia</bdi> (Number=Plur)<br><bdi lang="sk">on je brat</bdi> (Number=Sing)<br><bdi lang="sk">ony sú bratia</bdi> (Number=Plur)<br><bdi lang="sk">ona je brat</bdi> (Number=Sing)<br><bdi lang="sk">ono je brat</bdi><br><bdi lang="sk">ty si brat</bdi><br><bdi lang="sk">vy ste bratia</bdi><br><bdi lang="sk">vy ste brat</bdi> (Polite=Form) |
+| ja som brat: the noun takes the new subject's number | <bdi lang="sk">my sme bratia</bdi><br><bdi lang="sk">oni sú bratia</bdi> (Number=Plur)<br><bdi lang="sk">on je brat</bdi> (Number=Sing)<br><bdi lang="sk">ty si brat</bdi><br><bdi lang="sk">vy ste bratia</bdi><br><bdi lang="sk">vy ste brat</bdi> (Polite=Form) |
 | ja som rodina: a group noun keeps its own | <bdi lang="sk">my sme rodina</bdi><br><bdi lang="sk">oni sú rodina</bdi> (Number=Plur)<br><bdi lang="sk">on je rodina</bdi> (Number=Sing)<br><bdi lang="sk">ony sú rodina</bdi> (Number=Plur)<br><bdi lang="sk">ona je rodina</bdi> (Number=Sing)<br><bdi lang="sk">ono je rodina</bdi><br><bdi lang="sk">ty si rodina</bdi><br><bdi lang="sk">vy ste rodina</bdi> |
-| ty si brat: vy remakes bratia, a polite vy keeps brat | <bdi lang="sk">ja som brat</bdi><br><bdi lang="sk">my sme bratia</bdi><br><bdi lang="sk">oni sú bratia</bdi> (Number=Plur)<br><bdi lang="sk">on je brat</bdi> (Number=Sing)<br><bdi lang="sk">ony sú bratia</bdi> (Number=Plur)<br><bdi lang="sk">ona je brat</bdi> (Number=Sing)<br><bdi lang="sk">ono je brat</bdi><br><bdi lang="sk">vy ste bratia</bdi><br><bdi lang="sk">vy ste brat</bdi> (Polite=Form) |
+| ty si brat: vy remakes bratia, a polite vy keeps brat | <bdi lang="sk">ja som brat</bdi><br><bdi lang="sk">my sme bratia</bdi><br><bdi lang="sk">oni sú bratia</bdi> (Number=Plur)<br><bdi lang="sk">on je brat</bdi> (Number=Sing)<br><bdi lang="sk">vy ste bratia</bdi><br><bdi lang="sk">vy ste brat</bdi> (Polite=Form) |
+| on je Dominik: ja, ty and a polite vy alone may be Dominik too | <bdi lang="sk">ja som Dominik</bdi><br><bdi lang="sk">ty si Dominik</bdi><br><bdi lang="sk">vy ste Dominik</bdi> (Polite=Form) |
 | on je: ja, ty, my and vy choose no number or animacy, so on's stay behind (#509) | <bdi lang="sk">ja som</bdi><br><bdi lang="sk">my sme</bdi><br><bdi lang="sk">ona je</bdi><br><bdi lang="sk">ono je</bdi><br><bdi lang="sk">ty si</bdi><br><bdi lang="sk">vy ste</bdi> |
 | oni sú: ona chooses its number too, so it is ony | <bdi lang="sk">ja som</bdi><br><bdi lang="sk">my sme</bdi><br><bdi lang="sk">ony sú</bdi><br><bdi lang="sk">ono je</bdi><br><bdi lang="sk">ty si</bdi><br><bdi lang="sk">vy ste</bdi> |
 | ty vidíš môjho brata: never ja, whose own brother would be svojho; my may, since my and our are two owners (#601) | <bdi lang="sk">my vidíme môjho brata</bdi><br><bdi lang="sk">oni vidia môjho brata</bdi> (Number=Plur)<br><bdi lang="sk">on vidí môjho brata</bdi> (Number=Sing)<br><bdi lang="sk">ony vidia môjho brata</bdi> (Number=Plur)<br><bdi lang="sk">ona vidí môjho brata</bdi> (Number=Sing)<br><bdi lang="sk">ono vidí môjho brata</bdi><br><bdi lang="sk">vy vidíte môjho brata</bdi> |

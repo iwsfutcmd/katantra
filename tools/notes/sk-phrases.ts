@@ -227,6 +227,12 @@ const PREDICATES = [
   ["refused/vy-brat", "*vy,nom>2:nsubj *byť,pres,2pl *brat,nom.sg>2:xcomp", "refused: a plain vy with a singular noun"],
   ["ste-bratia", "*byť,pres,2pl *brat,nom.pl>1:xcomp", "no subject: the noun reads byť's number"],
   ["refused/ste-brat", "*byť,pres,2pl *brat,nom.sg>1:xcomp", "refused: no subject, byť's plural, a singular noun"],
+  ["on-brat", "*on@Number=Sing,nom>2:nsubj *byť,pres,3sg *brat,nom.sg>2:xcomp", "a noun that names someone by sex (class `sexed`)"],
+  ["refused/ona-brat", "*ona@Number=Sing,nom>2:nsubj *byť,pres,3sg *brat,nom.sg>2:xcomp", "refused: brat said of ona (nabu#561)"],
+  ["on-dominik", "*on@Number=Sing,nom>2:nsubj *byť,pres,3sg *dominik,nom.sg>2:xcomp", "a person's name, of its own gender"],
+  ["refused/ona-dominik", "*ona@Number=Sing,nom>2:nsubj *byť,pres,3sg *dominik,nom.sg>2:xcomp", "refused: Dominik said of ona"],
+  ["refused/my-dominik", "*my,nom>2:nsubj *byť,pres,1pl *dominik,nom.sg>2:xcomp", "refused: a name, one person's, said of several"],
+  ["vy-polite-pán-baláž", "*vy@Polite=Form,nom>2:nsubj *byť,pres,2pl *pán,nom.sg>2:xcomp *baláž,nom.sg>3:flat", "a polite vy; a name after its title (`flat`)"],
 ] as const;
 for (const [key, spec, why] of PREDICATES) out += `| ${why} | ${phrase(`predicate/${key}`, spec).text} |\n`;
 out += `\n| sentence | the swaps |\n|---|---|\n`;
@@ -234,6 +240,7 @@ const SWAPPED = [
   ["ja-brat", "*ja,nom>2:nsubj *byť,pres,1sg *brat,nom.sg>2:xcomp", "ja som brat: the noun takes the new subject's number"],
   ["ja-rodina", "*ja,nom>2:nsubj *byť,pres,1sg *rodina,nom.sg>2:xcomp", "ja som rodina: a group noun keeps its own"],
   ["ty-brat", "*ty,nom>2:nsubj *byť,pres,2sg *brat,nom.sg>2:xcomp", "ty si brat: vy remakes bratia, a polite vy keeps brat"],
+  ["on-dominik", "*on@Number=Sing,nom>2:nsubj *byť,pres,3sg *dominik,nom.sg>2:xcomp", "on je Dominik: ja, ty and a polite vy alone may be Dominik too"],
   ["on-tu", "*on@Number=Sing;Animacy=Anim,nom>2:nsubj *byť,pres,3sg", "on je: ja, ty, my and vy choose no number or animacy, so on's stay behind (#509)"],
   ["oni-tu", "*on@Number=Plur;Animacy=Anim,nom>2:nsubj *byť,pres,3pl", "oni sú: ona chooses its number too, so it is ony"],
   ["ty-môj-brat", "*ty,nom>2:nsubj *vidieť,pres,2sg *môj,masc,anim,acc.sg>4:det *brat,acc.sg", "ty vidíš môjho brata: never ja, whose own brother would be svojho; my may, since my and our are two owners (#601)"],

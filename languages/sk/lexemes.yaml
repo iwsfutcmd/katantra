@@ -268,6 +268,7 @@ lexemes:
   form: anglicky
 - id: lexeme:angličan
   pos: NOUN
+  semantic: [sexed]  # REVIEW (nabu#561)
   feats: {Animacy: Anim}
   gloss: {en: 'Englishman, English (a man)'}
   form: Angličan
@@ -300,6 +301,7 @@ lexemes:
   form: autobus
 - id: lexeme:babka
   pos: NOUN
+  semantic: [sexed]  # REVIEW (nabu#561)
   gloss: {en: 'grandma, grandmother; old woman'}
   form: babk+a
 - id: lexeme:balkón
@@ -335,6 +337,7 @@ lexemes:
   - {feats: {Degree: 'Cmp,Sup'}, stem: bliž, status: listed, statement: {author: 'llm:claude@sk-rules-v1', status: draft}}
 - id: lexeme:brat
   pos: NOUN
+  semantic: [sexed]  # REVIEW (nabu#561)
   feats: {Animacy: Anim, Gender: Masc}
   classes: [pl-ia]
   gloss: {en: brother}
@@ -591,6 +594,7 @@ lexemes:
   form: dedin+a
 - id: lexeme:dedko
   pos: NOUN
+  semantic: [sexed]  # REVIEW (nabu#561)
   feats: {Animacy: Anim, Gender: Masc}
   gloss: {en: 'grandpa, grandfather'}
   form: dedk+o
@@ -1218,11 +1222,13 @@ lexemes:
   form: kam
 - id: lexeme:kamarát
   pos: NOUN
+  semantic: [sexed]  # REVIEW (nabu#561)
   feats: {Animacy: Anim, Gender: Masc}
   gloss: {en: friend (a man)}
   form: kamarát
 - id: lexeme:kamarátka
   pos: NOUN
+  semantic: [sexed]  # REVIEW (nabu#561)
   gloss: {en: friend (a woman)}
   form: kamarátk+a
 - id: lexeme:kapor
@@ -1391,11 +1397,13 @@ lexemes:
   form: lebo
 - id: lexeme:lekár
   pos: NOUN
+  semantic: [sexed]  # REVIEW (nabu#561)
   feats: {Animacy: Anim}
   gloss: {en: doctor (a man)}
   form: lekár
 - id: lexeme:lekárka
   pos: NOUN
+  semantic: [sexed]  # REVIEW (nabu#561)
   gloss: {en: doctor (a woman)}
   form: lekárk+a
 - id: lexeme:len
@@ -1530,6 +1538,7 @@ lexemes:
   - {feats: {Degree: 'Cmp,Sup'}, stem: men, status: listed, statement: {author: 'llm:claude@sk-rules-v1', status: draft}}
 - id: lexeme:mama
   pos: NOUN
+  semantic: [sexed]  # REVIEW (nabu#561)
   gloss: {en: 'mum, mom, mother'}
   form: mam+a
 - id: lexeme:marta
@@ -1555,6 +1564,7 @@ lexemes:
   form: mačk+a
 - id: lexeme:maďar
   pos: NOUN
+  semantic: [sexed]  # REVIEW (nabu#561)
   feats: {Animacy: Anim}
   gloss: {en: Hungarian (a man)}
   form: Maďar
@@ -2097,12 +2107,14 @@ lexemes:
   form: osem
 - id: lexeme:otec
   pos: NOUN
+  semantic: [sexed]  # REVIEW (nabu#561)
   feats: {Animacy: Anim}
   classes: [fleeting, pl-ovia]
   gloss: {en: 'father, dad'}
   form: otec
 - id: lexeme:pani
   pos: NOUN
+  semantic: [sexed]  # REVIEW (nabu#561)
   feats: {Gender: Fem}
   gloss: {en: 'Mrs, Ms; madam; lady'}
   notes: {en: 'Pani Tóthová: Mrs Tóthová. Before a name or a title; and a lady.'}
@@ -2325,6 +2337,7 @@ lexemes:
   - {feats: {Mood: Imp, Number: Plur, Person: '1', VerbForm: Fin}, form: poďme, status: listed, statement: {author: 'llm:claude@sk-rules-v1', status: draft}}
 - id: lexeme:poľka
   pos: NOUN
+  semantic: [sexed]  # REVIEW (nabu#561)
   gloss: {en: 'Pole, Polish (a woman)'}
   form: Poľk+a
 - id: lexeme:poľsko
@@ -2354,6 +2367,7 @@ lexemes:
   form: pred
 - id: lexeme:predavačka
   pos: NOUN
+  semantic: [sexed]  # REVIEW (nabu#561)
   gloss: {en: 'shop assistant, stallholder (a woman)'}
   form: predavačk+a
 - id: lexeme:prehrať
@@ -2497,6 +2511,7 @@ lexemes:
   - {form: li}  # REVIEW: rule:sk-past|pl (Mistrík p. 86-87)
 - id: lexeme:pán
   pos: NOUN
+  semantic: [sexed]  # REVIEW (nabu#561)
   feats: {Animacy: Anim}
   gloss: {en: Mr; sir; gentleman}
   notes: {en: 'Pán Baláž: Mr Baláž. Before a name or a title, as a polite address.'}
@@ -2682,6 +2697,7 @@ lexemes:
   form: september
 - id: lexeme:sestra
   pos: NOUN
+  semantic: [sexed]  # REVIEW (nabu#561)
   gloss: {en: sister; nurse}
   notes: {en: 'Zdravotná sestra: a nurse; moja sestra: my sister.'}
   form: sestr+a
@@ -2720,6 +2736,7 @@ lexemes:
   form: slnk+o
 - id: lexeme:slovenka
   pos: NOUN
+  semantic: [sexed]  # REVIEW (nabu#561)
   gloss: {en: Slovak (a woman)}
   notes: {en: 'Som Slovenka: I''m Slovak (a woman). Nationalities are capitalized; the adjective, slovenský, is not.'}
   form: Slovenk+a
@@ -2737,6 +2754,7 @@ lexemes:
   form: slovenčin+a
 - id: lexeme:slovák
   pos: NOUN
+  semantic: [sexed]  # REVIEW (nabu#561)
   feats: {Animacy: Anim}
   gloss: {en: Slovak (a man)}
   notes: {en: 'Som Slovák: I''m Slovak (a man). Plural Slováci; a Slovak woman is a Slovenka.'}
@@ -2813,6 +2831,7 @@ lexemes:
   form: stromček
 - id: lexeme:strýko
   pos: NOUN
+  semantic: [sexed]  # REVIEW (nabu#561)
   feats: {Animacy: Anim, Gender: Masc}
   gloss: {en: uncle}
   form: strýk+o  # REVIEW: the second masculine in -o for a person (strýkami beside dedkami; Mistrík p. 29, #232)
@@ -3090,11 +3109,13 @@ lexemes:
   form: uvar+i+ť
 - id: lexeme:učiteľ
   pos: NOUN
+  semantic: [sexed]  # REVIEW (nabu#561)
   feats: {Animacy: Anim}
   gloss: {en: teacher (a man)}
   form: učiteľ
 - id: lexeme:učiteľka
   pos: NOUN
+  semantic: [sexed]  # REVIEW (nabu#561)
   gloss: {en: teacher (a woman)}
   form: učiteľk+a
 - id: lexeme:učiť
@@ -3245,6 +3266,7 @@ lexemes:
   form: vlak
 - id: lexeme:vnučka
   pos: NOUN
+  semantic: [sexed]  # REVIEW (nabu#561)
   gloss: {en: granddaughter}
   form: vnučk+a
 - id: lexeme:voda
@@ -3483,6 +3505,7 @@ lexemes:
   form: áno
 - id: lexeme:ír
   pos: NOUN
+  semantic: [sexed]  # REVIEW (nabu#561)
   feats: {Animacy: Anim}
   gloss: {en: 'Irishman, Irish (a man)'}
   form: Ír
@@ -3527,11 +3550,13 @@ lexemes:
   form: čas
 - id: lexeme:čašník
   pos: NOUN
+  semantic: [sexed]  # REVIEW (nabu#561)
   feats: {Animacy: Anim}
   gloss: {en: waiter}
   form: čašník
 - id: lexeme:čašníčka
   pos: NOUN
+  semantic: [sexed]  # REVIEW (nabu#561)
   gloss: {en: waitress}
   form: čašníčk+a
 - id: lexeme:čerstvý
@@ -3645,11 +3670,13 @@ lexemes:
   spelled: {sk-Latn/standard: [Štedrý večer]}
 - id: lexeme:študent
   pos: NOUN
+  semantic: [sexed]  # REVIEW (nabu#561)
   feats: {Animacy: Anim, Gender: Masc}
   gloss: {en: student (a man)}
   form: študent
 - id: lexeme:študentka
   pos: NOUN
+  semantic: [sexed]  # REVIEW (nabu#561)
   gloss: {en: student (a woman)}
   form: študentk+a
 - id: lexeme:študovať
@@ -3689,6 +3716,7 @@ lexemes:
   form: že
 - id: lexeme:žiak
   pos: NOUN
+  semantic: [sexed]  # REVIEW (nabu#561)
   feats: {Animacy: Anim}
   gloss: {en: 'pupil, schoolboy'}
   notes: {en: 'Plural žiaci: k becomes c before -i (Mistrík p. 29: žiak, žiaci). A schoolgirl is a žiačka. REVIEW (#366).'}

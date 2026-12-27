@@ -9108,6 +9108,488 @@
    "note": "*byť,pres,2pl *brat,nom.sg>1:xcomp: word."
   },
   {
+   "id": "realise/sk/phrase/predicate/on-brat",
+   "op": "realise-phrase",
+   "args": {
+    "lang": "sk",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:on",
+        "base": true,
+        "feats": {
+         "Number": "Sing"
+        }
+       },
+       {
+        "lexeme": "lexeme:nom"
+       }
+      ],
+      "head": 2,
+      "rel": "nsubj"
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:byť",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:pres"
+       },
+       {
+        "lexeme": "lexeme:3sg"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:brat",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:nom.sg"
+       }
+      ],
+      "head": 2,
+      "rel": "xcomp"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": [
+     {
+      "n": 1,
+      "added": [],
+      "removed": [],
+      "realisation": {
+       "form": "on"
+      }
+     },
+     {
+      "n": 2,
+      "added": [],
+      "removed": [],
+      "realisation": {
+       "form": "je"
+      }
+     },
+     {
+      "n": 3,
+      "added": [],
+      "removed": [],
+      "realisation": {
+       "form": "brat"
+      }
+     }
+    ]
+   },
+   "note": "*on@Number=Sing,nom>2:nsubj *byť,pres,3sg *brat,nom.sg>2:xcomp."
+  },
+  {
+   "id": "realise/sk/phrase/predicate/refused/ona-brat",
+   "op": "realise-phrase",
+   "args": {
+    "lang": "sk",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ona",
+        "base": true,
+        "feats": {
+         "Number": "Sing"
+        }
+       },
+       {
+        "lexeme": "lexeme:nom"
+       }
+      ],
+      "head": 2,
+      "rel": "nsubj"
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:byť",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:pres"
+       },
+       {
+        "lexeme": "lexeme:3sg"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:brat",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:nom.sg"
+       }
+      ],
+      "head": 2,
+      "rel": "xcomp"
+     }
+    ]
+   },
+   "expected": {
+    "ok": false,
+    "error": {
+     "kind": "word",
+     "n": 3,
+     "error": {
+      "kind": "twice",
+      "feature": "Gender",
+      "lexemes": [
+       "lexeme:brat",
+       "lexeme:byť"
+      ]
+     }
+    }
+   },
+   "note": "*ona@Number=Sing,nom>2:nsubj *byť,pres,3sg *brat,nom.sg>2:xcomp: word."
+  },
+  {
+   "id": "realise/sk/phrase/predicate/on-dominik",
+   "op": "realise-phrase",
+   "args": {
+    "lang": "sk",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:on",
+        "base": true,
+        "feats": {
+         "Number": "Sing"
+        }
+       },
+       {
+        "lexeme": "lexeme:nom"
+       }
+      ],
+      "head": 2,
+      "rel": "nsubj"
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:byť",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:pres"
+       },
+       {
+        "lexeme": "lexeme:3sg"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:dominik",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:nom.sg"
+       }
+      ],
+      "head": 2,
+      "rel": "xcomp"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": [
+     {
+      "n": 1,
+      "added": [],
+      "removed": [],
+      "realisation": {
+       "form": "on"
+      }
+     },
+     {
+      "n": 2,
+      "added": [],
+      "removed": [],
+      "realisation": {
+       "form": "je"
+      }
+     },
+     {
+      "n": 3,
+      "added": [],
+      "removed": [],
+      "realisation": {
+       "form": "Dominik"
+      }
+     }
+    ]
+   },
+   "note": "*on@Number=Sing,nom>2:nsubj *byť,pres,3sg *dominik,nom.sg>2:xcomp."
+  },
+  {
+   "id": "realise/sk/phrase/predicate/refused/ona-dominik",
+   "op": "realise-phrase",
+   "args": {
+    "lang": "sk",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ona",
+        "base": true,
+        "feats": {
+         "Number": "Sing"
+        }
+       },
+       {
+        "lexeme": "lexeme:nom"
+       }
+      ],
+      "head": 2,
+      "rel": "nsubj"
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:byť",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:pres"
+       },
+       {
+        "lexeme": "lexeme:3sg"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:dominik",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:nom.sg"
+       }
+      ],
+      "head": 2,
+      "rel": "xcomp"
+     }
+    ]
+   },
+   "expected": {
+    "ok": false,
+    "error": {
+     "kind": "word",
+     "n": 3,
+     "error": {
+      "kind": "twice",
+      "feature": "Gender",
+      "lexemes": [
+       "lexeme:dominik",
+       "lexeme:byť"
+      ]
+     }
+    }
+   },
+   "note": "*ona@Number=Sing,nom>2:nsubj *byť,pres,3sg *dominik,nom.sg>2:xcomp: word."
+  },
+  {
+   "id": "realise/sk/phrase/predicate/refused/my-dominik",
+   "op": "realise-phrase",
+   "args": {
+    "lang": "sk",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:my",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:nom"
+       }
+      ],
+      "head": 2,
+      "rel": "nsubj"
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:byť",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:pres"
+       },
+       {
+        "lexeme": "lexeme:1pl"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:dominik",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:nom.sg"
+       }
+      ],
+      "head": 2,
+      "rel": "xcomp"
+     }
+    ]
+   },
+   "expected": {
+    "ok": false,
+    "error": {
+     "kind": "incomplete",
+     "n": 2,
+     "missing": [
+      "Polite"
+     ]
+    }
+   },
+   "note": "*my,nom>2:nsubj *byť,pres,1pl *dominik,nom.sg>2:xcomp: incomplete."
+  },
+  {
+   "id": "realise/sk/phrase/predicate/vy-polite-pán-baláž",
+   "op": "realise-phrase",
+   "args": {
+    "lang": "sk",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:vy",
+        "base": true,
+        "feats": {
+         "Polite": "Form"
+        }
+       },
+       {
+        "lexeme": "lexeme:nom"
+       }
+      ],
+      "head": 2,
+      "rel": "nsubj"
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:byť",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:pres"
+       },
+       {
+        "lexeme": "lexeme:2pl"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:pán",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:nom.sg"
+       }
+      ],
+      "head": 2,
+      "rel": "xcomp"
+     },
+     {
+      "n": 4,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:baláž",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:nom.sg"
+       }
+      ],
+      "head": 3,
+      "rel": "flat"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": [
+     {
+      "n": 1,
+      "added": [],
+      "removed": [],
+      "realisation": {
+       "form": "vy"
+      }
+     },
+     {
+      "n": 2,
+      "added": [],
+      "removed": [],
+      "realisation": {
+       "form": "ste"
+      }
+     },
+     {
+      "n": 3,
+      "added": [],
+      "removed": [],
+      "realisation": {
+       "form": "pán"
+      }
+     },
+     {
+      "n": 4,
+      "added": [],
+      "removed": [],
+      "realisation": {
+       "form": "Baláž"
+      }
+     }
+    ]
+   },
+   "note": "*vy@Polite=Form,nom>2:nsubj *byť,pres,2pl *pán,nom.sg>2:xcomp *baláž,nom.sg>3:flat."
+  },
+  {
    "id": "phrase-swaps/sk/ja-brat",
    "op": "phrase-swaps",
    "args": {
@@ -9252,115 +9734,6 @@
         "removed": [],
         "realisation": {
          "form": "on"
-        }
-       },
-       {
-        "n": 2,
-        "added": [
-         "lexeme:3sg"
-        ],
-        "removed": [
-         "lexeme:1sg"
-        ],
-        "realisation": {
-         "form": "je"
-        }
-       },
-       {
-        "n": 3,
-        "added": [],
-        "removed": [],
-        "realisation": {
-         "form": "brat"
-        }
-       }
-      ]
-     },
-     {
-      "lexeme": "lexeme:ona",
-      "chosen": {
-       "Number": "Plur"
-      },
-      "words": [
-       {
-        "n": 1,
-        "added": [],
-        "removed": [],
-        "realisation": {
-         "form": "ony"
-        }
-       },
-       {
-        "n": 2,
-        "added": [
-         "lexeme:3pl"
-        ],
-        "removed": [
-         "lexeme:1sg"
-        ],
-        "realisation": {
-         "form": "sú"
-        }
-       },
-       {
-        "n": 3,
-        "added": [
-         "lexeme:nom.pl"
-        ],
-        "removed": [
-         "lexeme:nom.sg"
-        ],
-        "realisation": {
-         "form": "brat+ia"
-        }
-       }
-      ]
-     },
-     {
-      "lexeme": "lexeme:ona",
-      "chosen": {
-       "Number": "Sing"
-      },
-      "words": [
-       {
-        "n": 1,
-        "added": [],
-        "removed": [],
-        "realisation": {
-         "form": "ona"
-        }
-       },
-       {
-        "n": 2,
-        "added": [
-         "lexeme:3sg"
-        ],
-        "removed": [
-         "lexeme:1sg"
-        ],
-        "realisation": {
-         "form": "je"
-        }
-       },
-       {
-        "n": 3,
-        "added": [],
-        "removed": [],
-        "realisation": {
-         "form": "brat"
-        }
-       }
-      ]
-     },
-     {
-      "lexeme": "lexeme:ono",
-      "words": [
-       {
-        "n": 1,
-        "added": [],
-        "removed": [],
-        "realisation": {
-         "form": "ono"
         }
        },
        {
@@ -10034,115 +10407,6 @@
       ]
      },
      {
-      "lexeme": "lexeme:ona",
-      "chosen": {
-       "Number": "Plur"
-      },
-      "words": [
-       {
-        "n": 1,
-        "added": [],
-        "removed": [],
-        "realisation": {
-         "form": "ony"
-        }
-       },
-       {
-        "n": 2,
-        "added": [
-         "lexeme:3pl"
-        ],
-        "removed": [
-         "lexeme:2sg"
-        ],
-        "realisation": {
-         "form": "sú"
-        }
-       },
-       {
-        "n": 3,
-        "added": [
-         "lexeme:nom.pl"
-        ],
-        "removed": [
-         "lexeme:nom.sg"
-        ],
-        "realisation": {
-         "form": "brat+ia"
-        }
-       }
-      ]
-     },
-     {
-      "lexeme": "lexeme:ona",
-      "chosen": {
-       "Number": "Sing"
-      },
-      "words": [
-       {
-        "n": 1,
-        "added": [],
-        "removed": [],
-        "realisation": {
-         "form": "ona"
-        }
-       },
-       {
-        "n": 2,
-        "added": [
-         "lexeme:3sg"
-        ],
-        "removed": [
-         "lexeme:2sg"
-        ],
-        "realisation": {
-         "form": "je"
-        }
-       },
-       {
-        "n": 3,
-        "added": [],
-        "removed": [],
-        "realisation": {
-         "form": "brat"
-        }
-       }
-      ]
-     },
-     {
-      "lexeme": "lexeme:ono",
-      "words": [
-       {
-        "n": 1,
-        "added": [],
-        "removed": [],
-        "realisation": {
-         "form": "ono"
-        }
-       },
-       {
-        "n": 2,
-        "added": [
-         "lexeme:3sg"
-        ],
-        "removed": [
-         "lexeme:2sg"
-        ],
-        "realisation": {
-         "form": "je"
-        }
-       },
-       {
-        "n": 3,
-        "added": [],
-        "removed": [],
-        "realisation": {
-         "form": "brat"
-        }
-       }
-      ]
-     },
-     {
       "lexeme": "lexeme:vy",
       "words": [
        {
@@ -10218,6 +10482,171 @@
     ]
    },
    "note": "*ty,nom>2:nsubj *byť,pres,2sg *brat,nom.sg>2:xcomp: ty si brat: vy remakes bratia, a polite vy keeps brat."
+  },
+  {
+   "id": "phrase-swaps/sk/on-dominik",
+   "op": "phrase-swaps",
+   "args": {
+    "lang": "sk",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:on",
+        "base": true,
+        "feats": {
+         "Number": "Sing"
+        }
+       },
+       {
+        "lexeme": "lexeme:nom"
+       }
+      ],
+      "head": 2,
+      "rel": "nsubj"
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:byť",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:pres"
+       },
+       {
+        "lexeme": "lexeme:3sg"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:dominik",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:nom.sg"
+       }
+      ],
+      "head": 2,
+      "rel": "xcomp"
+     }
+    ],
+    "n": 1,
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": [
+     {
+      "lexeme": "lexeme:ja",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "ja"
+        }
+       },
+       {
+        "n": 2,
+        "added": [
+         "lexeme:1sg"
+        ],
+        "removed": [
+         "lexeme:3sg"
+        ],
+        "realisation": {
+         "form": "som"
+        }
+       },
+       {
+        "n": 3,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "Dominik"
+        }
+       }
+      ]
+     },
+     {
+      "lexeme": "lexeme:ty",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "ty"
+        }
+       },
+       {
+        "n": 2,
+        "added": [
+         "lexeme:2sg"
+        ],
+        "removed": [
+         "lexeme:3sg"
+        ],
+        "realisation": {
+         "form": "si"
+        }
+       },
+       {
+        "n": 3,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "Dominik"
+        }
+       }
+      ]
+     },
+     {
+      "lexeme": "lexeme:vy",
+      "chosen": {
+       "Polite": "Form"
+      },
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "vy"
+        }
+       },
+       {
+        "n": 2,
+        "added": [
+         "lexeme:2pl"
+        ],
+        "removed": [
+         "lexeme:3sg"
+        ],
+        "realisation": {
+         "form": "ste"
+        }
+       },
+       {
+        "n": 3,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "Dominik"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "note": "*on@Number=Sing,nom>2:nsubj *byť,pres,3sg *dominik,nom.sg>2:xcomp: on je Dominik: ja, ty and a polite vy alone may be Dominik too."
   },
   {
    "id": "phrase-swaps/sk/on-tu",
