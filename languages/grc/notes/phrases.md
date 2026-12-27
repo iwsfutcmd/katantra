@@ -23,7 +23,7 @@ merges onto its head's phrase as a lexeme merges onto its word, by its part of s
 - A neuter's one form as subject and object (dir.sg, Acc,Nom,Voc) fits a subject's nominative: a value a lexeme brings
   may be several, as one a base stores (core's `fitsGiven`).
 
-To try one, open the phrase explorer in debug mode (the course's Data pages link it), or write the phrase in this page's
+To try one, open Nabu's phrase explorer in debug mode (the course's Data pages link it), or write the phrase in this page's
 shorthand into its address: `#/grc/grc-Grek/polytonic/phrases/w=*ego,nom>2:nsubj *lego,pres,1sg` (words apart by spaces,
 each its lexemes apart by commas, the base marked *, then `>head:rel`). Words are spelled alone, each with its own accent:
 a grave before the next word is the course's, not the rules' (#226).

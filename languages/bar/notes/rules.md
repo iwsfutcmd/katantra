@@ -121,7 +121,7 @@ from 69.6 to 53.2 KB.
 vectors/realise-bar.json (87): a vector per branch of every rule and rewrite, the listed and pinned forms, and the
 two-lexeme tokens, each from a form the course writes (the note names it), else Moser's or Claude's, said so.
 vectors/spell-bar.json (8): the identity, case and punctuation as the profile keys a word, å read as o, no
-alternatives. Both harnesses pass over every file of conformance/ (1,344 TS tests, 1,345 Python).
+alternatives. Both harnesses passed over every file of Nabu's conformance/ (1,344 TS tests, 1,345 Python).
 
 ## What the course disagrees with, for the owner
 

@@ -1,4 +1,4 @@
-# A language none of whose words inflects (docs/rules/tok.md, cut down): it merges lexemes (ADR 0158), and no
+# A language none of whose words inflects (languages/tok/notes/rules.md, cut down): it merges lexemes (ADR 0158), and no
 # category requires anything.
 id: tok
 license: CC-BY-SA-4.0

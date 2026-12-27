@@ -4,7 +4,7 @@
  * spellings can be compared by sound and a word's other spellings of its sound listed.
  *
  * A word is one grading unit, already through the profile's normalization. It is prepared once:
- * NFC, case folded as the profile folds (where `match.case` is not none), the marks of
+ * NFC, case folded as the profile folds (where its `case` is not none), the marks of
  * `sound.ignores` removed (and the signs of `sound.splits` read as units of their own), and, where `stress` is stated, the stress mark noted on its letter and
  * removed. Then it is read left to right: at each place, among every correspondence's non-empty
  * written forms that match there with their `when` holding, the longest wins, the earlier

@@ -114,7 +114,7 @@ merges onto its head's phrase as a lexeme merges onto its word, by its part of s
 - Fused forms (afn, mitn, geat's) are one token: the article's n is a lexeme of the preposition's word, so it agrees
   with nothing across words.
 
-To try one, open the phrase explorer in debug mode (the course's Data pages link it), or write the phrase in this page's
+To try one, open Nabu's phrase explorer in debug mode (the course's Data pages link it), or write the phrase in this page's
 shorthand into its address: \`#/bar/bar-Latn/moser/phrases/w=*i,nom>2:nsubj *sein,pres,1sg\` (words apart by spaces, each
 its lexemes apart by commas, the base marked *, then \`>head:rel\`).
 `;

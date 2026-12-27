@@ -1,5 +1,5 @@
 {
- "$comment": "Spelling for grc (languages/grc/notes/rules.md): spell/engine runs an invented profile over a decomposed `spell` statement; spell/grc runs grc-Grek/polytonic's own over the course's lexical forms (a realised form with its boundaries dropped), one vector or more per rule and alternative, `expected` the course's own spelling.",
+ "$comment": "Spelling for grc (languages/grc/notes/rules.md): spell/engine runs an invented profile over a decomposed `spell` statement; spell/grc runs grc-Grek/polytonic's own over the course's lexical forms (a realised form with its boundaries dropped), one vector or more per rule and alternative, each word one the course writes.",
  "vectors": [
   {
    "id": "spell/engine/decompose/mark-apart",

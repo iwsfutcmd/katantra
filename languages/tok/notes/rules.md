@@ -1,7 +1,7 @@
 # Rules in a lexicon: Toki Pona (tok), as built (2026-11-25)
 
 Toki Pona does not inflect (language.yaml `dimensions: {}`): no word changes its shape, and no token chooses a
-feature value. So tok gets stage 1 of spec/rules.md and the token check, and no realisation rules.
+feature value. So tok gets stage 1 of Nabu's docs/rules-design.md and the token check, and no realisation rules.
 
 - **Forms.** Every lexeme (126) has a `form`: the word as sitelen Lasina spells it, a name with its capital
   (`Kanata`, `Sonja`). The notation (languages/tok/language.yaml) has sets and no vowel signs: Toki Pona's vowels
@@ -14,7 +14,7 @@ feature value. So tok gets stage 1 of spec/rules.md and the token check, and no 
   profile's `logographs` normalization table a third time. The profile's normalization would let a `rules: []`
   statement compare equal (typed Latin becomes logographs), but that would claim the orthography writes Latin.
 - **The token check** now runs for a language with a notation and no rules (Nabu's pipeline/src/nabu/forms.py
-  `check_tokens`, compiler/build.py `_token_forms`): each token stands in its citation cell and is its lexeme's
+  `check_tokens`, Nabu's compiler/build.py `_token_forms`): each token stands in its citation cell and is its lexeme's
   form. 5,330 tokens (both orthographies), all given; the 2,665 in sitelen Lasina compared letter for letter, those
   in sitelen pona trivially (no statement). 126 forms checked against their lemmas (`form.projection`), none off.
   A wrong form is caught (`form.unaccounted` on every token of the lexeme): Nabu's pipeline/tests/test_courses.py

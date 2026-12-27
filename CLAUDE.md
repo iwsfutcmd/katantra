@@ -13,7 +13,7 @@ Grammars as data, one engine, and built files that other projects copy in. READM
   and their schemas. Nabu, number-compare, glossword and transliterasi-jawa edit them in place, in their submodules. A project that holds a copy edits that and brings the edits back
   (`vendor.py save --to` this checkout; then `npm test`, push, `vendor.py update --from` it there).
 - `languages/<lang>/notes/rules.md` says how its rules were settled; read it before changing them, and add what a change settles.
-  They were written while Nabu's courses were: "the course" is Nabu's, "ADR 0158" is in Nabu's docs/adr/, "the owner" is ours.
+  They were written while Nabu's courses were: "the course" is Nabu's, "ADR 0158" is in Nabu's docs/adr/, "the owner" is ours. Counts in them are of the day they were written.
 - Issues about a language or the engine are filed here, whichever project found them (the owner, 2026-12-26), labelled `lang:<code>`. One
   that also needs work in an app has an issue there too, linked. Those moved from Nabu on 2026-12-26 give Nabu's old paths.
 - `npm run notes [lang]` writes the other notes (phrases, verbs, nominals) and the vectors that pin them, by `tools/notes/<lang>-*.ts`.
@@ -53,6 +53,7 @@ catalogue grows.
 
 ## Commands
 - `npm test`: everything (about 80 s). Alone: `npm run typecheck | check | vectors | notes -- --check | build`.
+- `npm run codegen`: engine/src/generated from schemas/, after a change there. CI checks it; `npm test` does not.
 - `node tools/vectors.ts spell/uz`: the vectors whose id has that in it.
 - `npm run transforms -- <commit>`: transforms/ from cldr-rbt, where they are written (network).
 - `npm run characters`: the tables of Chinese characters from Unihan, OpenCC and CLDR, each pinned (network).

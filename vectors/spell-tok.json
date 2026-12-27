@@ -1,5 +1,5 @@
 {
- "$comment": "Spelling a Toki Pona lexical form (languages/tok/notes/rules.md): sitelen Lasina writes a form as it is (its `spell` has no rules; the notation names no vowel signs, its vowels being letters). A name keeps its capital; with `expected`, the course's spelling compared as the profile keys a word (the case policy folds a capital typed at a sentence's start). sitelen pona states no `spell`: a logograph is lexical.",
+ "$comment": "Spelling a Toki Pona lexical form (languages/tok/notes/rules.md): sitelen Lasina writes a form as it is (its `spell` has no rules; the notation names no vowel signs, its vowels being letters). A name keeps its capital. sitelen pona states no `spell`: a logograph is lexical.",
  "vectors": [
   {
    "id": "spell/tok-latn/word",

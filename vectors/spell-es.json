@@ -1,5 +1,5 @@
 {
- "$comment": "Spelling an es lexical form (languages/es/notes/rules.md): es-Latn/standard's `spell` statement is the identity, the form's boundaries dropped (Spanish's lexical form is its spelling), with the two clipped words the course writes beside their lemma as free spellings (REVIEW). `expected` is compared as the profile keys a typed word.",
+ "$comment": "Spelling an es lexical form (languages/es/notes/rules.md): es-Latn/standard's `spell` statement is the identity, the form's boundaries dropped (Spanish's lexical form is its spelling), with the two clipped words the course writes beside their lemma as free spellings (REVIEW).",
  "vectors": [
   {
    "id": "spell/es/identity/accents",

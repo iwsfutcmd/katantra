@@ -1116,7 +1116,7 @@ export interface LanguageDeclaration {
    */
   readonly stems?: readonly Stem[];
   /**
-   * A base's vowel where its lexeme writes none (ADR 0167: a default, the lexeme's own vowel an annotation where it differs): for its Form, the vowel of `slot` given by the vowel of `from` (apc: a Form I verb's past from its present, u or i giving a, a giving i). Read by @nabu/core (`realise`); never shipped.
+   * A base's vowel where its lexeme writes none (ADR 0167: a default, the lexeme's own vowel an annotation where it differs): for its Form, the vowel of `slot` given by the vowel of `from` (apc: a Form I verb's past from its present, u or i giving a, a giving i). Read by the engine (`realise`); never shipped.
    */
   readonly vowelDefaults?: readonly VowelDefault[];
   /**
@@ -1335,7 +1335,7 @@ export interface NamedRule {
   readonly was?: KcId2;
 }
 /**
- * How the language writes a lexical form (ADR 0145; Nabu's docs/lexical-forms/<lang>.md): the signs for its vowels, its long vowels and no vowel, the marks a letter carries in the order the notation names them, and the named sets a profile's `spell` refers to as {name}. Read by @nabu/core (`compileSpeller`); never shipped in a bundle.
+ * How the language writes a lexical form (ADR 0145; Nabu's docs/lexical-forms/<lang>.md): the signs for its vowels, its long vowels and no vowel, the marks a letter carries in the order the notation names them, and the named sets a profile's `spell` refers to as {name}. Read by the engine (`compileSpeller`); never shipped in a bundle.
  *
  * This interface was referenced by `SchemaIndex`'s JSON-Schema
  * via the `definition` "Notation".
@@ -2352,7 +2352,7 @@ export interface Orthography {
    */
   readonly letters?: readonly string[];
   /**
-   * What this orthography writes of the sound, and what it loses (ADR 0148): the lossy correspondences only. A letter no correspondence names is written as itself and says itself, so an orthography that loses nothing states []. Read by @nabu/core (`project`): grading, spelling-choice cards and the compiler's leftovers (Nabu's docs/migration-design.md, stages 5 and 6). It replaced `soundAlike` (ADR 0142).
+   * What this orthography writes of the sound, and what it loses (ADR 0148): the lossy correspondences only. A letter no correspondence names is written as itself and says itself, so an orthography that loses nothing states []. Read by the engine (`project`): grading, spelling-choice cards and the compiler's leftovers (Nabu's docs/migration-design.md, stages 5 and 6). It replaced Nabu's `soundAlike` (ADR 0142).
    */
   readonly correspondences?: readonly Correspondence[];
   readonly sound?: SoundSource;
@@ -2412,7 +2412,7 @@ export interface Orthography {
   readonly subjoins?: UnicodeSetPattern15;
 }
 /**
- * One correspondence between a sound and the ways an orthography writes it (ADR 0148: the projections are rules, and the profile states them). In a profile it is read forwards: at each place of a spelling the longest `written` whose `when` holds wins, the earlier correspondence on a tie (state a narrower context before a wider one). In a reading scheme with `of` it relates a piece of the reading to the spelling of that orthography. Whatever the stated correspondences do not give is per lexeme: a leftover to learn, or a pinned spelling to review. A correspondence may not say nothing and be written only as nothing (`says: ""` with `written: [""]`): @nabu/core refuses to compile it.
+ * One correspondence between a sound and the ways an orthography writes it (ADR 0148: the projections are rules, and the profile states them). In a profile it is read forwards: at each place of a spelling the longest `written` whose `when` holds wins, the earlier correspondence on a tie (state a narrower context before a wider one). In a reading scheme with `of` it relates a piece of the reading to the spelling of that orthography. Whatever the stated correspondences do not give is per lexeme: a leftover to learn, or a pinned spelling to review. A correspondence may not say nothing and be written only as nothing (`says: ""` with `written: [""]`): the engine refuses to compile it.
  *
  * This interface was referenced by `SchemaIndex`'s JSON-Schema
  * via the `definition` "Correspondence".
@@ -2532,7 +2532,7 @@ export interface Stress {
   readonly note?: NoteId1;
 }
 /**
- * How this orthography writes a lexical form (spec/rules.md): the other direction of its sound statement. `rules` rewrite the form, in order, into the spelling; a rule's `alternatives` are the free spellings, each named by the variation it is. Read by @nabu/core (`compileSpeller`, `spell`) in the compiler only: a bundle never carries it. Patterns are written in the language's notation (its `order` of marks); {name} is a set of the notation's `sets` or of this statement's.
+ * How this orthography writes a lexical form (spec/rules.md): the other direction of its sound statement. `rules` rewrite the form, in order, into the spelling; a rule's `alternatives` are the free spellings, each named by the variation it is. Read by the engine (`compileSpeller`, `spell`) in the compiler only: a bundle never carries it. Patterns are written in the language's notation (its `order` of marks); {name} is a set of the notation's `sets` or of this statement's.
  *
  * This interface was referenced by `SchemaIndex`'s JSON-Schema
  * via the `definition` "Spell".
@@ -2586,7 +2586,7 @@ export interface SpellRule {
    */
   readonly at?: "start" | "end";
   /**
-   * Free spellings: at each place the rule applies, one of these may stand in place of `to`. Each is named by its variation, so what a variation would accept can be counted (the owner's question 6, spec/rules.md).
+   * Free spellings: at each place the rule applies, one of these may stand in place of `to`. Each is named by its variation, so what a variation would accept can be counted (the owner's question 6, Nabu's docs/rules-design.md).
    *
    * @minItems 1
    */
@@ -2611,7 +2611,7 @@ export interface SpellAlternative {
   readonly beside?: boolean;
 }
 /**
- * How the orthography writes a sentence from its words, for a tool that writes new sentences from lexemes (`nabu gates build`): what each punctuation mark of a spec is written as, and what stands between two words beside the word mark or space. Words are joined by the profile's `wordMark`, else a space; a written mark is followed by a space. Read only by the pipeline: a bundle carries none of it. REVIEW.
+ * How the orthography writes a sentence from its words, for a tool that writes new sentences from lexemes (`nabu gates build`): what each punctuation mark of a spec is written as, and what stands between two words beside the word mark or space. Words are joined by the app's own mark between words, if it has one (Nabu's `wordMark`), else a space; a written mark is followed by a space. Read only by the pipeline: a bundle carries none of it. REVIEW.
  *
  * This interface was referenced by `SchemaIndex`'s JSON-Schema
  * via the `definition` "Writing".
@@ -2631,7 +2631,7 @@ export interface Writing {
     readonly next: string;
   }[];
   /**
-   * What stands between two words, and after a written mark, where the profile has no `wordMark`: the empty string for a script written without spaces (Han). Absent: a space.
+   * What stands between two words, and after a written mark, where the app has no mark of its own there (Nabu's `wordMark`): the empty string for a script written without spaces (Han). Absent: a space.
    */
   readonly space?: "" | " ";
   /**
@@ -2768,7 +2768,7 @@ export interface OrthographyLayer {
   readonly spell?: Spell1;
 }
 /**
- * How this orthography writes a lexical form (spec/rules.md): the other direction of its sound statement. `rules` rewrite the form, in order, into the spelling; a rule's `alternatives` are the free spellings, each named by the variation it is. Read by @nabu/core (`compileSpeller`, `spell`) in the compiler only: a bundle never carries it. Patterns are written in the language's notation (its `order` of marks); {name} is a set of the notation's `sets` or of this statement's.
+ * How this orthography writes a lexical form (spec/rules.md): the other direction of its sound statement. `rules` rewrite the form, in order, into the spelling; a rule's `alternatives` are the free spellings, each named by the variation it is. Read by the engine (`compileSpeller`, `spell`) in the compiler only: a bundle never carries it. Patterns are written in the language's notation (its `order` of marks); {name} is a set of the notation's `sets` or of this statement's.
  */
 export interface Spell1 {
   /**
@@ -3138,7 +3138,7 @@ export interface ReadingScheme {
    */
   readonly ignores?: string;
   /**
-   * What the orthography `of` writes of this scheme's readings, and what it loses (ADR 0148): `says` a piece of the reading, `written` how the orthography writes it ("": not written), `loses` the pieces a reading card may trade it for. Nothing is implied: a piece no correspondence names is not accounted for. Read by @nabu/core (`project`): reading cards' options, minimal ruby and the compiler's leftovers (Nabu's docs/migration-design.md, stages 5 and 6). It replaced `variants` (ADR 0131).
+   * What the orthography `of` writes of this scheme's readings, and what it loses (ADR 0148): `says` a piece of the reading, `written` how the orthography writes it ("": not written), `loses` the pieces a reading card may trade it for. Nothing is implied: a piece no correspondence names is not accounted for. Read by the engine (`project`): reading cards' options, minimal ruby and the compiler's leftovers (Nabu's docs/migration-design.md, stages 5 and 6). It replaced `variants` (ADR 0131).
    */
   readonly correspondences?: readonly Correspondence[];
 }
@@ -3171,7 +3171,7 @@ export interface Provenance3 {
   readonly reviewedAt?: string;
 }
 /**
- * How this orthography writes a lexical form (spec/rules.md): the other direction of its sound statement. `rules` rewrite the form, in order, into the spelling; a rule's `alternatives` are the free spellings, each named by the variation it is. Read by @nabu/core (`compileSpeller`, `spell`) in the compiler only: a bundle never carries it. Patterns are written in the language's notation (its `order` of marks); {name} is a set of the notation's `sets` or of this statement's.
+ * How this orthography writes a lexical form (spec/rules.md): the other direction of its sound statement. `rules` rewrite the form, in order, into the spelling; a rule's `alternatives` are the free spellings, each named by the variation it is. Read by the engine (`compileSpeller`, `spell`) in the compiler only: a bundle never carries it. Patterns are written in the language's notation (its `order` of marks); {name} is a set of the notation's `sets` or of this statement's.
  */
 export interface Spell2 {
   /**
@@ -3455,7 +3455,7 @@ export interface WordList {
    */
   readonly sources: readonly Citation[];
   /**
-   * What wrote it: run that again rather than edit the list.
+   * What wrote it: run that again rather than edit the list, unless its `sources` say it is also edited by hand.
    */
   readonly made?: string;
 }

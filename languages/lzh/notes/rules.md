@@ -1,10 +1,10 @@
 # Rules in a lexicon: Classical Chinese (lzh), as built (2026-11-25)
 
 Classical Chinese does not inflect (language.yaml `dimensions: {}`): a word never changes its characters, and no
-token chooses a feature value. So lzh gets stage 1 of spec/rules.md and the token check, and no realisation
+token chooses a feature value. So lzh gets stage 1 of Nabu's docs/rules-design.md and the token check, and no realisation
 rules, as tok does (languages/tok/notes/rules.md).
 
-- **Forms.** Every lexeme (227) has a `form`: the word in its characters, as lzh-Hant/standard spells it (學, 君子).
+- **Forms.** Every lexeme has a `form`: the word in its characters, as lzh-Hant/standard spells it (學, 君子).
   Lexemes spelled alike keep their suffixed ids (之, 之.de) and share a form. The notation has one set (H, the CJK
   Unified Ideographs and Extension A) and no vowel signs.
 - **Spelling.** lzh-Hant/standard states `spell: {from: lexical, rules: []}`: the form as it is.

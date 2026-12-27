@@ -2,10 +2,11 @@
 
 A request is an object with `op` and its arguments, and an answer is JSON. In the engine, `createHost()` gives `open`,
 `ask` and `call` (text in, text out: `{"ok": true, "result": …}` or `{"ok": false, "error": "…"}`). From TypeScript,
-`openGrammar(file, overlay?)` gives the same as typed functions, and is the simpler way.
+`openGrammar(file, overlay?)` gives words, spelling, sound and readings as typed functions, and is the simpler way; the rest are
+functions the engine exports, given the grammar's `language`.
 
-`lang` is the id of an open grammar. In its place, an operation on words takes `language` and `lexicon` whole, or `lang`
-and a `lexicon` to run its rules over.
+`lang` is the id of an open grammar. In its place, an operation on words (but `words` and `gloss-label`, which need an
+open grammar) takes `language` and `lexicon` whole, or `lang` and a `lexicon` to run its rules over.
 
 A *cell* is an object of UD values, `{"Case": "Dat"}`. A *lexeme of a word* is `{"lexeme": "lexeme:kitob", "base": true}`,
 with `feats` where it chooses a value. A *word of a phrase* is `{"n": 1, "lexemes": […], "head": 2, "rel": "amod"}`.
@@ -22,11 +23,12 @@ made is an answer, not a failure.
 | `paradigm` | `lexeme`, `cells` | Each cell with what `realise` answers |
 | `composites` | | The lexicon with its composite lexemes worked out |
 | `atoms` | | Each lexeme's allomorphs and each rule's branches, where there is more than one |
-| `gloss-label` | `lang`, `realises`? or `feats`? | The Leipzig label |
+| `gloss-label` | `lang`, `realises`? or `feats`?, `label`? (an entry's own) | The Leipzig label |
 
 `words` gives what the rules allow, and a rule that is too loose allows too much. tables.md lists what is known of that.
 
-Options of the first, third and phrase operations: `strict` (a cell no rule speaks of is refused, not given the bare
+Options of `realise-token`, `realise`, `paradigm`, `token-morphs`, `find-heads` and the `phrase-…` operations
+(`realise-phrase` takes `blocking` alone): `strict` (a cell no rule speaks of is refused, not given the bare
 stem), `blocking: false` (as if no form were listed: *goed*), `pinned: false`, `spellings: false` (pass over forms that
 state a spelling only), `word` (one word of a phrase, from 0), `next` and `nextText` (the word after it), `context`,
 `variant`, `unsaid`. `RealiseOptions` in the engine describes each.
@@ -48,11 +50,11 @@ state a spelling only), `word` (one word of a phrase, from 0), `next` and `nextT
 
 | `op` | Arguments | Answer |
 | --- | --- | --- |
-| `spell` | `orthography`, `form`, `layer`? | `{spelling, alternatives: [{spelling, by}], atoms?}`. With `scheme` for `orthography`, the reading. |
+| `spell` | `orthography`, `form`, `layer`?, `notation`? (in place of the language's) | `{spelling, alternatives: [{spelling, by}], atoms?}`. With `scheme` for `orthography`, the reading. |
 | `token-morphs` | `lang`, `orthography`, `lexemes`, `surface` | The letters each lexeme writes in a written word, or null |
-| `sound-read` | `orthography`, `text` | The places where the text's spelling leaves something open, and its stress |
-| `sound-compare` | `orthography`, `expected`, `typed` | `{same, free, differs}`: said alike, spelled freely, and where they differ |
-| `sound-spellings` | `orthography`, `text` | Other ways to write what it says |
+| `sound-read` | `orthography`, `text` | `{sites, syllables, stressed}`: the places where the text's spelling leaves something open, and its stress |
+| `sound-compare` | `orthography`, `expected`, `typed`, `forms`? (the forms the word stands in, for `freeIn`) | `{same, free, differs, sounds}`: said alike, spelled freely, where they differ, and what each says |
+| `sound-spellings` | `orthography`, `text`, `forms`? | Other ways to write what it says |
 | `reading-spells` | `scheme`, `reading`, `spelling` | Whether, and by which correspondences, the spelling writes the reading |
 | `reading-variants`, `reading-open` | `scheme`, `reading`, `spelling`? | Readings written the same, and the places the script leaves open |
 | `rewrite` | `scheme`, `to`, `text`, `take`? | A reading as its sounds (`to: ipa`), in Latin letters (`latin`), as its word is spelled (`spelling`) or cited (`citation`), or the reading of a written word (`reading`), where the scheme states it. `take`: ids of alternatives, `["waw"]`. With `statement` for `scheme` and `to`, by rules given whole. |

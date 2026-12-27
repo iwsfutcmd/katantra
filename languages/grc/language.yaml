@@ -269,7 +269,7 @@ rules:
 - id: 'rule:grc-third-neuter'
   name: {en: "a third-declension neuter's lemma"}
 # Rules in a lexicon (spec/rules.md; notes/rules.md): what grc's lexical forms are, and the rules that realise
-# them, read by @nabu/core (`realise`, `spell`), never shipped. Every branch is REVIEW until the owner signs it off.
+# them, read by the engine (`realise`, `spell`), never shipped. Every branch is REVIEW until the owner signs it off.
 # Sources: van Emde Boas et al., The Cambridge Grammar of Classical Greek (2019), by section (CGCG 4.3 is chapter 4,
 # section 3); the course where it writes a form the rules do not give (said so).
 classes:

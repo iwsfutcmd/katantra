@@ -1,6 +1,6 @@
 # Rules in a lexicon: uz (stages 1 to 4 as built, 2026-11-25)
 
-uz taken through the stages apc went through (spec/rules.md). Report only where it could be: no token,
+uz taken through the stages apc went through (Nabu's docs/rules-design.md). Report only where it could be: no token,
 spelling, lemma, accept set or clip changed; the bundle changed by its lexicon alone (`cells`, each lexeme's
 `paradigm` and `regularised`). Every rule and branch is REVIEW.
 
@@ -74,11 +74,11 @@ course has a voiced k or q; paradigms of nouns it does not inflect would.
   follows or stands before, as `realiseToken` chooses it, so the allomorphs are stated once. The schema asks
   `add` where there is no `lexeme` (`if`/`then`: the generated types change only by the optional key);
   compileLanguage refuses an exponent with both or neither, or naming no lexeme of the lexicon. A valid example,
-  schemas/examples/language/valid/affix-lexemes.yaml.
+  tests/schemas/language/valid/affix-lexemes.yaml.
 - **Compiler** (Nabu's pipeline/src/nabu/paradigms.py, forms.py): a paradigm's cells take, beside the base's chosen
   values, the `realises` of each affix lexeme the token lists that the category's rules write (`token_cell`,
   `written_affixes`), and a lexeme written so inflects; `nabu forms --paradigm` counts cells the same way. A
-  test in tests/test_paradigms.py.
+  test in Nabu's pipeline/tests/test_paradigms.py.
 - apc writes no affix lexeme by rule: its bundle builds byte for byte as committed, its vectors unchanged.
 
 ## Where the course and the rules part, and what waits for the owner

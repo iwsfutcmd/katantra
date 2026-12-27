@@ -1,6 +1,6 @@
 # Rules in a lexicon: Spanish (es), stages 1 to 4 as built (2026-11-25)
 
-es went through spec/rules.md's stages 1 to 4 as apc did, and its section 7 item 6 (6a and the listed
+es went through Nabu's docs/rules-design.md's stages 1 to 4 as apc did, and its section 7 item 6 (6a and the listed
 forms and pruning of 6b): lexical forms and their spelling, the verbs' and the nominals' rules, every token of
 the course accounted for, the pinned copies pruned, the bundle's paradigms. Not done: the label `regularised`
 (stage 6b) and the built-word card (stage 5). Every rule, class and listed form is REVIEW (`llm:` statements,

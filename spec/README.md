@@ -11,6 +11,11 @@ what the data means, so that an engine can be written in any language. The engin
 **The schemas** (`schemas/`, JSON Schema 2020-12) are the reference for every field: each has a description of what it
 does. **The vectors** (`vectors/`) are the contract: where this text and a vector disagree, the vector is right.
 
+Much of the schemas, comments and notes was written in Nabu, which this repository was part of. There, "ADR 0158", "gameplan"
+and "Nabu's docs/…" are in [its docs/](https://github.com/iwsfutcmd/nabu/tree/main/docs); "a profile" is an orthography, "core" or
+"@nabu/core" is this engine, and "core-cli" is Nabu's way to call it. The compiler, bundles, courses, cards, grading and the `nabu`
+command are Nabu's: what is said of them is what one app does with the data.
+
 ## A grammar file
 
 `grammar/<id>.json` is complete by itself: nothing in it is a path or an address to fetch.
@@ -45,7 +50,7 @@ Beside how it spells a form (`spell`) and what its letters say (`sound`), an ort
 
 `signs` and `subjoins` say which signs of an abugida stand for letters, and `shapes` which letters are one letter in two
 shapes. These are facts of the writing. What a program makes of them is its own: a search may pass over every variant,
-and a teacher may note some and refuse others. The engine reads `spell`, `sound` and `writing`; it does not compare texts by
+and a teacher may note some and refuse others. The engine reads `spell`, `sound`, `stress` and `correspondences`, with `case`; it does not compare texts by
 the keys above yet.
 
 ## Beside the grammars
@@ -82,7 +87,7 @@ with every grammar open, ask `op` with `args` (operations.md).
 
 ## Open
 
-- `writing.beside`, `writing.never`, `writing.opens` and `writing.space` (how words change beside each other: Greek's
+- `writing` (how a sentence is written from its words: its spaces, marks and capitals, and how words change beside each other: Greek's
   grave, *de el* → *del*; what a sentence opens with: *¿*) are carried in the data, and this engine does not run them. Nabu does, in its pipeline. Their patterns are
   regular expressions over the word in NFD, and two of them use a lookahead (`(?!…)`), so they are not yet in either
   pattern language of rules.md. They will move here with a vector file, and the lookaheads will go.

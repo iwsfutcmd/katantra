@@ -1,4 +1,4 @@
-# A language's notation (docs/rules-design.md, section 3): the signs a lexical form writes its vowels
+# A language's notation (Nabu's docs/rules-design.md, section 3): the signs a lexical form writes its vowels
 # with, the order a letter's marks are named in (a shadda first), and the sets a profile's `spell` names.
 id: apc
 license: CC-BY-SA-4.0

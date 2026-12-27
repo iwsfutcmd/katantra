@@ -26,7 +26,7 @@ An adjective in -ā, a possessive or a determiner before its noun takes its gend
 मोठ्या घरात, माझी बहीण). A noun or a name heads a third person's phrase. Dhongade & Wali (2009), pp. 91-93; Pandharipande
 (2007). Every form is REVIEW.
 
-To try one, open the phrase explorer in debug mode (the course's Data pages link it), or write the phrase in this page's
+To try one, open Nabu's phrase explorer in debug mode (the course's Data pages link it), or write the phrase in this page's
 shorthand into its address: `#/mr/mr-Deva/standard/phrases/w=*tumhi,dir>2:nsubj *ja,prs,m,1sg` (words apart by spaces,
 each its lexemes apart by commas, the base marked *, then `>head:rel`).
 

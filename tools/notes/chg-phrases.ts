@@ -104,7 +104,7 @@ marked there (\`marks\`): its head takes them, by \`mergeFor\`, in place of the 
 no lexeme of the head can bring is left unmarked (the third person singular: kätti), and a value the subject leaves open
 may be brought beside one it marks (sizlär's -siz, which says Polite=Form, beside -lär). A predicate that writes no copula
 is left as written (S 4.3.3, p. 23: män bay). A noun or a name heads a third person's phrase. Every form is REVIEW.
-To try one, open the phrase explorer in debug mode (the course's Data pages link it), or write the phrase in this page's
+To try one, open Nabu's phrase explorer in debug mode (the course's Data pages link it), or write the phrase in this page's
 shorthand into its address: \`#/chg/chg-Arab/standard/phrases/w=*sizlar,nom>2:nsubj *kat,past,pp1s\` (words apart by spaces,
 each its lexemes apart by commas, the base marked *, then \`>head:rel\`).
 

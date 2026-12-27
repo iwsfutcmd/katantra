@@ -1,4 +1,4 @@
-# Gloss labels: a draft for ADR 0164
+# Gloss labels (Nabu's ADR 0164)
 
 The table as the owner settled it on 2026-12-01 (Nabu's ADR 0164, Accepted).
 The data is [gloss-labels.yaml](gloss-labels.yaml) (schemas/gloss-labels.schema.json), with

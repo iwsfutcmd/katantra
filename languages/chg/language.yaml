@@ -325,7 +325,7 @@ labels:
 # harmony though it looks front. · (U+00B7) is a half-space (ZWNJ), shown in the Latin too. In a suffix A, U, D, G, K
 # are archiphonemes: a/ä, u/ü, d/t, ǧ/g/q/k, q/k by harmony and voicing in the Latin, one letter in the Arabic (ە at the
 # end, غ or ک by harmony); Ğ is the dative's G, غ whatever the harmony (S 3.3.3). NJ: the letters whose Arabic joins
-# nothing after it (the copula's half-space). Read by @nabu/core; never shipped. REVIEW, all of it.
+# nothing after it (the copula's half-space). Read by the engine; never shipped. REVIEW, all of it.
 notation:
   order: "[\u0334\u0338\u0335\u0331\u0329\u0326\u0324\u032F\u032E\u0359\u0364\u0363\u035B\u0306]"
   sets:

@@ -24,7 +24,7 @@
         "others": { "type": "string", "minLength": 1, "description": "What the columns after these hold, which the header names." },
         "license": { "type": "string", "minLength": 1, "description": "SPDX. LicenseRef-word-list: a bare list of the words a book has, which are facts; nobody grants a licence to it." },
         "sources": { "type": "array", "minItems": 1, "items": { "$ref": "numbers.schema.json#/$defs/Citation" } },
-        "made": { "type": "string", "minLength": 1, "description": "What wrote it: run that again rather than edit the list." }
+        "made": { "type": "string", "minLength": 1, "description": "What wrote it: run that again rather than edit the list, unless its `sources` say it is also edited by hand." }
       }
     }
   }
