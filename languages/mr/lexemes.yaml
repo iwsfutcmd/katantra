@@ -195,6 +195,12 @@ lexemes:
   gloss: {en: our (yours and mine); one's own}
   notes: {en: 'आपला देश: our country. Deshpande & Salpekar (1991). REVIEW.'}
   form: āplā
+- id: lexeme:apla.own
+  pos: DET
+  feats: {Poss: 'Yes', PronType: Prs, Reflex: 'Yes'}
+  gloss: {en: one's own (the subject's)}
+  notes: {en: 'The possessive of the subject''s own thing, whoever the subject is; preferred over माझा, तुझा and तिचा there (Dhongade & Wali 2009, pp. 265-266). The same form as आपला, our. REVIEW.'}
+  form: āplā
 - id: lexeme:are
   pos: INTJ
   gloss: {en: 'hey, oh (to a friend)'}

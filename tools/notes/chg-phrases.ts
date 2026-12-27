@@ -177,16 +177,17 @@ out += `
 A composed sentence (recombination, languages/chg/notes/rules.md) puts in a subject's place each lexeme that differs from it only in
 what a head marks for it (core \`swapsAt\`; chg's personal pronouns, never kim or öz), and the one merge makes the head
 again. A phrase with a reflexive (UD Reflex=Yes: öz) is not swapped: the reflexive agrees with its antecedent, which the
-merge does not join yet. Nor is a first person, in either number, put in where a first-person personal pronoun no head
-marks (an object, a postposition's complement) stands: we are I and others, so the subject would take in its referent,
-which needs a reflexive (ul män učun kälür never becomes biz män učun kälämiz, which would want özümiz). A second person
-may be another addressee, so it is put in (män sän učun kälämän becomes sän sän učun käläsän: you, for you over there;
-the same addressee's line is the authored özüŋ učun; ADR 0183, the owner's ruling of 2026-12-20). Only a pronoun of the subject's own
+merge does not join yet. Nor is a first or a second person, in either number, put in where a personal pronoun of that
+person no head marks (an object, a postposition's complement) stands: one person twice needs a reflexive (män sän učun
+kälämän never becomes sän sän učun käläsän, which would want özüŋ), and we beside me, or you all beside you, is doubtful
+(ul män učun kälür never becomes biz män učun kälämiz). A third person names anyone, so it always may (ADR 0183; the
+owner on #601, 2026-12-27, which takes back the ruling of 2026-12-20 for the second person). Only a pronoun of the subject's own
 clause counts (the PRON role's \`binding\`; core \`clausesOf\`): a conjunction joining clauses (\`clause\`: ammā, kim,
 -ke; not wa or taqi, which join words as well, so a clause they join is not split) ends one, so män munda, ammā ul
-anda·dur becomes män munda, ammā män anda·män. A wa or taqi whose token states its head (\`rel: cc\`, the conjunct after
+anda·dur becomes män munda, ammā biz anda·miz. It never takes the subject the other clause has (*män munda, ammā män
+anda·män* contradicts itself; #601). A wa or taqi whose token states its head (\`rel: cc\`, the conjunct after
 it, as UD attaches a cc; issue #442) joins clauses where that conjunct is a predicate (a verb, a word with a copula or
-a subject): män inimän wä ul siŋil·dur, its wä stated cc of siŋil·dur, is two clauses, and its ul may become män. One
+a subject): män inimän wä ul siŋil·dur, its wä stated cc of siŋil·dur, is two clauses, and its ul may become biz. One
 with no head stated never splits a clause (#118). Each row is a course sentence, its subject found by the merge, swapped
 at the word named.
 
@@ -198,12 +199,12 @@ const SWAPS = [
   ["s.cf05.1", "*man,nom>3:nsubj *pichaq,acc *ach,pres,p1s", "the Present-Future, an object between"],
   ["s.cf01.2", "*man,nom>2:nsubj *ini,nom,cop.1s", "a predicate's copula"],
   ["s.09.9", "*ul,nom>4:nsubj *oz,nom *kitab,poss3,acc *oqu,past,p3", "a reflexive: no swap"],
-  ["s.cf06.7", "*man,nom>4:nsubj *san,nom ucun *kal,pres,p1s", "a postposition's second person: sän too (another addressee, ADR 0183)"],
+  ["s.cf06.7", "*man,nom>4:nsubj *san,nom ucun *kal,pres,p1s", "a postposition's second person: never sän, siz or sizlär (ADR 0183)"],
   ["s.cf05.19", "*ular,nom>3:nsubj *biz,dat *kal,pres,p3.dur,p3pl", "a first-person object: never män, biz or bizlär (we are I and others, ADR 0183)"],
-  ["apart", "*ul,nom>4:nsubj *alma,nom *san,dat *bar.give,past,p3", "a second-person object not beside its subject: sän too (another addressee)"],
-  ["s.cf04.26", "*man,nom *bu,loc amma *ul,nom>5:nsubj *ul,loc,dur", "at 4, across clauses: män in the first clause is no concern of the second, so män is put in", 4],
+  ["apart", "*ul,nom>4:nsubj *alma,nom *san,dat *bar.give,past,p3", "a second-person object not beside its subject: never sän, siz or sizlär"],
+  ["s.cf04.26", "*man,nom *bu,loc amma *ul,nom>5:nsubj *ul,loc,dur", "at 4, across clauses: män in the first clause is no object of the second, so biz and bizlär are put in; never män, the first clause's subject (#601)", 4],
   ["clause", "*man,nom *bu,loc amma *ul,nom>7:nsubj *alma,nom *man,dat *bar.give,past,p3", "at 4, a first-person object in the subject's own clause after ammā: never män, biz or bizlär", 4],
-  ["wa-clause", "*man,nom *ini,nom,cop.1s wa>5:cc *ul,nom>5:nsubj *singil,nom,dur", "at 4, after s.cf01.27 with its män left unattached: wä stated cc of siŋil·dur, a predicate by its copula (issue #442), so two clauses and män is put in", 4],
+  ["wa-clause", "*man,nom *ini,nom,cop.1s wa>5:cc *ul,nom>5:nsubj *singil,nom,dur", "at 4, after s.cf01.27 with its män left unattached: wä stated cc of siŋil·dur, a predicate by its copula (issue #442), so two clauses and biz is put in; never män, the first's subject (#601)", 4],
   ["wa-no-head", "*man,nom *ini,nom,cop.1s wa *ul,nom>5:nsubj *singil,nom,dur", "at 4, the same with no head stated: one clause (#118), never män, biz or bizlär", 4],
   ["wa-word", "*man,nom *ini,nom,cop.1s wa>4:cc *ul,nom>5:nsubj *singil,nom,dur", "at 4, wä stated cc of ul, no predicate: it joins words, one clause (constructed)", 4],
   ["taqi-clause", "*ul,nom>3:nsubj *man,acc *kor,past,p3 taqi>6:cc *ul,nom>6:nsubj *kul,past,p3", "at 5, ul mäni kördi taqi ul küldi (constructed): taqi stated cc of küldi, a verb (issue #442), so the object mäni is in the other clause and män is put in", 5],

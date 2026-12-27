@@ -3593,130 +3593,6 @@
       ]
      },
      {
-      "lexeme": "lexeme:san",
-      "words": [
-       {
-        "n": 1,
-        "added": [],
-        "removed": [],
-        "realisation": {
-         "form": "sän"
-        }
-       },
-       {
-        "n": 2,
-        "added": [],
-        "removed": [],
-        "realisation": {
-         "form": "sän"
-        }
-       },
-       {
-        "n": 3,
-        "added": [],
-        "removed": [],
-        "realisation": {
-         "form": "učun"
-        }
-       },
-       {
-        "n": 4,
-        "added": [
-         "lexeme:p2s"
-        ],
-        "removed": [
-         "lexeme:p1s"
-        ],
-        "realisation": {
-         "form": "käl+A̩+sä̦n"
-        }
-       }
-      ]
-     },
-     {
-      "lexeme": "lexeme:siz",
-      "words": [
-       {
-        "n": 1,
-        "added": [],
-        "removed": [],
-        "realisation": {
-         "form": "si̩z"
-        }
-       },
-       {
-        "n": 2,
-        "added": [],
-        "removed": [],
-        "realisation": {
-         "form": "sän"
-        }
-       },
-       {
-        "n": 3,
-        "added": [],
-        "removed": [],
-        "realisation": {
-         "form": "učun"
-        }
-       },
-       {
-        "n": 4,
-        "added": [
-         "lexeme:p2"
-        ],
-        "removed": [
-         "lexeme:p1s"
-        ],
-        "realisation": {
-         "form": "käl+A̩+siz"
-        }
-       }
-      ]
-     },
-     {
-      "lexeme": "lexeme:sizlar",
-      "words": [
-       {
-        "n": 1,
-        "added": [],
-        "removed": [],
-        "realisation": {
-         "form": "si̩zlä̩r"
-        }
-       },
-       {
-        "n": 2,
-        "added": [],
-        "removed": [],
-        "realisation": {
-         "form": "sän"
-        }
-       },
-       {
-        "n": 3,
-        "added": [],
-        "removed": [],
-        "realisation": {
-         "form": "učun"
-        }
-       },
-       {
-        "n": 4,
-        "added": [
-         "lexeme:p2",
-         "lexeme:p3pl"
-        ],
-        "removed": [
-         "lexeme:p1s"
-        ],
-        "realisation": {
-         "form": "käl+A̩+siz+lär"
-        }
-       }
-      ]
-     },
-     {
       "lexeme": "lexeme:ul",
       "words": [
        {
@@ -3801,7 +3677,7 @@
      }
     ]
    },
-   "note": "s.cf06.7: a postposition's second person: sän too (another addressee, ADR 0183)."
+   "note": "s.cf06.7: a postposition's second person: never sän, siz or sizlär (ADR 0183)."
   },
   {
    "id": "phrase-swaps/chg/s.cf05.19",
@@ -4186,130 +4062,6 @@
       ]
      },
      {
-      "lexeme": "lexeme:san",
-      "words": [
-       {
-        "n": 1,
-        "added": [],
-        "removed": [],
-        "realisation": {
-         "form": "sän"
-        }
-       },
-       {
-        "n": 2,
-        "added": [],
-        "removed": [],
-        "realisation": {
-         "form": "alma"
-        }
-       },
-       {
-        "n": 3,
-        "added": [],
-        "removed": [],
-        "realisation": {
-         "form": "sa̦+ŋA̩"
-        }
-       },
-       {
-        "n": 4,
-        "added": [
-         "lexeme:pp2s"
-        ],
-        "removed": [
-         "lexeme:p3"
-        ],
-        "realisation": {
-         "form": "bä̯r+Di+ŋ"
-        }
-       }
-      ]
-     },
-     {
-      "lexeme": "lexeme:siz",
-      "words": [
-       {
-        "n": 1,
-        "added": [],
-        "removed": [],
-        "realisation": {
-         "form": "si̩z"
-        }
-       },
-       {
-        "n": 2,
-        "added": [],
-        "removed": [],
-        "realisation": {
-         "form": "alma"
-        }
-       },
-       {
-        "n": 3,
-        "added": [],
-        "removed": [],
-        "realisation": {
-         "form": "sa̦+ŋA̩"
-        }
-       },
-       {
-        "n": 4,
-        "added": [
-         "lexeme:pp2"
-        ],
-        "removed": [
-         "lexeme:p3"
-        ],
-        "realisation": {
-         "form": "bä̯r+Di+ŋiz"
-        }
-       }
-      ]
-     },
-     {
-      "lexeme": "lexeme:sizlar",
-      "words": [
-       {
-        "n": 1,
-        "added": [],
-        "removed": [],
-        "realisation": {
-         "form": "si̩zlä̩r"
-        }
-       },
-       {
-        "n": 2,
-        "added": [],
-        "removed": [],
-        "realisation": {
-         "form": "alma"
-        }
-       },
-       {
-        "n": 3,
-        "added": [],
-        "removed": [],
-        "realisation": {
-         "form": "sa̦+ŋA̩"
-        }
-       },
-       {
-        "n": 4,
-        "added": [
-         "lexeme:pp2s",
-         "lexeme:p3pl"
-        ],
-        "removed": [
-         "lexeme:p3"
-        ],
-        "realisation": {
-         "form": "bä̯r+Di+ŋ+lar"
-        }
-       }
-      ]
-     },
-     {
       "lexeme": "lexeme:ular",
       "words": [
        {
@@ -4350,7 +4102,7 @@
      }
     ]
    },
-   "note": "apart: a second-person object not beside its subject: sän too (another addressee)."
+   "note": "apart: a second-person object not beside its subject: never sän, siz or sizlär."
   },
   {
    "id": "phrase-swaps/chg/s.cf04.26",
@@ -4520,55 +4272,6 @@
         ],
         "realisation": {
          "form": "an+DA+miz"
-        }
-       }
-      ]
-     },
-     {
-      "lexeme": "lexeme:man",
-      "words": [
-       {
-        "n": 1,
-        "added": [],
-        "removed": [],
-        "realisation": {
-         "form": "män"
-        }
-       },
-       {
-        "n": 2,
-        "added": [],
-        "removed": [],
-        "realisation": {
-         "form": "mun+DA"
-        }
-       },
-       {
-        "n": 3,
-        "added": [],
-        "removed": [],
-        "realisation": {
-         "form": "ammā"
-        }
-       },
-       {
-        "n": 4,
-        "added": [],
-        "removed": [],
-        "realisation": {
-         "form": "män"
-        }
-       },
-       {
-        "n": 5,
-        "added": [
-         "lexeme:cop.1s"
-        ],
-        "removed": [
-         "lexeme:dur"
-        ],
-        "realisation": {
-         "form": "an+DA+mä̦n"
         }
        }
       ]
@@ -4770,7 +4473,7 @@
      }
     ]
    },
-   "note": "s.cf04.26: at 4, across clauses: män in the first clause is no concern of the second, so män is put in."
+   "note": "s.cf04.26: at 4, across clauses: män in the first clause is no object of the second, so biz and bizlär are put in; never män, the first clause's subject (#601)."
   },
   {
    "id": "phrase-swaps/chg/clause",
@@ -5311,55 +5014,6 @@
       ]
      },
      {
-      "lexeme": "lexeme:man",
-      "words": [
-       {
-        "n": 1,
-        "added": [],
-        "removed": [],
-        "realisation": {
-         "form": "män"
-        }
-       },
-       {
-        "n": 2,
-        "added": [],
-        "removed": [],
-        "realisation": {
-         "form": "ini+mä̦n"
-        }
-       },
-       {
-        "n": 3,
-        "added": [],
-        "removed": [],
-        "realisation": {
-         "form": "wä̦"
-        }
-       },
-       {
-        "n": 4,
-        "added": [],
-        "removed": [],
-        "realisation": {
-         "form": "män"
-        }
-       },
-       {
-        "n": 5,
-        "added": [
-         "lexeme:cop.1s"
-        ],
-        "removed": [
-         "lexeme:dur"
-        ],
-        "realisation": {
-         "form": "siŋil+mä̦n"
-        }
-       }
-      ]
-     },
-     {
       "lexeme": "lexeme:san",
       "words": [
        {
@@ -5556,7 +5210,7 @@
      }
     ]
    },
-   "note": "wa-clause: at 4, after s.cf01.27 with its män left unattached: wä stated cc of siŋil·dur, a predicate by its copula (issue #442), so two clauses and män is put in."
+   "note": "wa-clause: at 4, after s.cf01.27 with its män left unattached: wä stated cc of siŋil·dur, a predicate by its copula (issue #442), so two clauses and biz is put in; never män, the first's subject (#601)."
   },
   {
    "id": "phrase-swaps/chg/wa-no-head",

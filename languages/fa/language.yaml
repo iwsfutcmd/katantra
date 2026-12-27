@@ -57,6 +57,7 @@ features:
   Polarity: [Neg]
   Poss: ['Yes']
   PronType: [Dem, Int, Neg, Prs, Tot]
+  Reflex: ['Yes']
   Tense: [Past, Pres]
   # REVIEW: the copula's independent version (هست, hast: Yousef 2018 p. 183-185), which the three
   # existential هست tokens choose; its short version (است) is the unmarked one. Not UD's universal list: a

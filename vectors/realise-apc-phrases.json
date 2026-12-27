@@ -6618,6 +6618,901 @@
     ]
    },
    "note": "*tyeb,pl.noun,poss-2fs>2:nsubj *7elo,fs: the same with an owner's ending, which writes letters of its own."
+  },
+  {
+   "id": "phrase-swaps/apc/obj-1pl",
+   "op": "phrase-swaps",
+   "args": {
+    "lang": "apc",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:huwwe"
+       }
+      ],
+      "head": 2,
+      "rel": "nsubj"
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ind"
+       },
+       {
+        "lexeme": "lexeme:impf-3"
+       },
+       {
+        "lexeme": "lexeme:shal",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:ms.verb"
+       },
+       {
+        "lexeme": "lexeme:obj-1pl"
+       }
+      ]
+     }
+    ],
+    "n": 1,
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": [
+     {
+      "lexeme": "lexeme:enta",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "إِنْتَ"
+        }
+       },
+       {
+        "n": 2,
+        "added": [
+         "lexeme:impf-2"
+        ],
+        "removed": [
+         "lexeme:impf-3"
+        ],
+        "realisation": {
+         "form": "بْ+تْ+شِيلْ+نَا"
+        }
+       }
+      ]
+     },
+     {
+      "lexeme": "lexeme:enti",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "إِنْتِي"
+        }
+       },
+       {
+        "n": 2,
+        "added": [
+         "lexeme:impf-2",
+         "lexeme:fs.verb"
+        ],
+        "removed": [
+         "lexeme:impf-3",
+         "lexeme:ms.verb"
+        ],
+        "realisation": {
+         "form": "بْ+تْ+شِيلِ+ي+نَا"
+        }
+       }
+      ]
+     },
+     {
+      "lexeme": "lexeme:ento",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "إِنْتُو"
+        }
+       },
+       {
+        "n": 2,
+        "added": [
+         "lexeme:impf-2",
+         "lexeme:pl.verb"
+        ],
+        "removed": [
+         "lexeme:impf-3",
+         "lexeme:ms.verb"
+        ],
+        "realisation": {
+         "form": "بْ+تْ+شِيلُ+و+نَا"
+        }
+       }
+      ]
+     },
+     {
+      "lexeme": "lexeme:henne",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "هِنِّ"
+        }
+       },
+       {
+        "n": 2,
+        "added": [
+         "lexeme:pl.verb"
+        ],
+        "removed": [
+         "lexeme:ms.verb"
+        ],
+        "realisation": {
+         "form": "بْ+يْ+شِيلُ+و+نَا"
+        }
+       }
+      ]
+     },
+     {
+      "lexeme": "lexeme:hiyye",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "هِيِّ"
+        }
+       },
+       {
+        "n": 2,
+        "added": [
+         "lexeme:impf-3fs"
+        ],
+        "removed": [
+         "lexeme:impf-3",
+         "lexeme:ms.verb"
+        ],
+        "realisation": {
+         "form": "بْ+تْ+شِيلْ+نَا"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "note": "huwwe>2:nsubj ind,impf-3,*shal,ms.verb,obj-1pl: he carries us: never ana or nehna."
+  },
+  {
+   "id": "phrase-swaps/apc/obj-2ms",
+   "op": "phrase-swaps",
+   "args": {
+    "lang": "apc",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:huwwe"
+       }
+      ],
+      "head": 2,
+      "rel": "nsubj"
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ind"
+       },
+       {
+        "lexeme": "lexeme:impf-3"
+       },
+       {
+        "lexeme": "lexeme:shal",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:ms.verb"
+       },
+       {
+        "lexeme": "lexeme:obj-2ms"
+       }
+      ]
+     }
+    ],
+    "n": 1,
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": [
+     {
+      "lexeme": "lexeme:ana",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "أَنَا"
+        }
+       },
+       {
+        "n": 2,
+        "added": [
+         "lexeme:impf-1sg"
+        ],
+        "removed": [
+         "lexeme:impf-3",
+         "lexeme:ms.verb"
+        ],
+        "realisation": {
+         "form": "بْ+شِيلَ+ك"
+        }
+       }
+      ]
+     },
+     {
+      "lexeme": "lexeme:henne",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "هِنِّ"
+        }
+       },
+       {
+        "n": 2,
+        "added": [
+         "lexeme:pl.verb"
+        ],
+        "removed": [
+         "lexeme:ms.verb"
+        ],
+        "realisation": {
+         "form": "بْ+يْ+شِيلُ+واَ۟+ك"
+        }
+       }
+      ]
+     },
+     {
+      "lexeme": "lexeme:hiyye",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "هِيِّ"
+        }
+       },
+       {
+        "n": 2,
+        "added": [
+         "lexeme:impf-3fs"
+        ],
+        "removed": [
+         "lexeme:impf-3",
+         "lexeme:ms.verb"
+        ],
+        "realisation": {
+         "form": "بْ+تْ+شِيلَ+ك"
+        }
+       }
+      ]
+     },
+     {
+      "lexeme": "lexeme:nehna",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "نِحْنَا"
+        }
+       },
+       {
+        "n": 2,
+        "added": [
+         "lexeme:impf-1pl"
+        ],
+        "removed": [
+         "lexeme:impf-3",
+         "lexeme:ms.verb"
+        ],
+        "realisation": {
+         "form": "مْ+نْ+شِيلَ+ك"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "note": "huwwe>2:nsubj ind,impf-3,*shal,ms.verb,obj-2ms: he carries you: never enta, enti or ento."
+  },
+  {
+   "id": "phrase-swaps/apc/another-verb",
+   "op": "phrase-swaps",
+   "args": {
+    "lang": "apc",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:katab",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:perf-3fs"
+       },
+       {
+        "lexeme": "lexeme:la-1sg"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:enno"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:hiyye"
+       }
+      ],
+      "head": 4,
+      "rel": "nsubj"
+     },
+     {
+      "n": 4,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:fer7an",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:fs"
+       }
+      ]
+     }
+    ],
+    "n": 3,
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": [
+     {
+      "lexeme": "lexeme:ana",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "كَتْبِ+تْ+لِي"
+        }
+       },
+       {
+        "n": 2,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "إِنُّه۟"
+        }
+       },
+       {
+        "n": 3,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "أَنَا"
+        }
+       },
+       {
+        "n": 4,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "فِرْحَانٜ+ة"
+        }
+       }
+      ]
+     },
+     {
+      "lexeme": "lexeme:enta",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "كَتْبِ+تْ+لِي"
+        }
+       },
+       {
+        "n": 2,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "إِنُّه۟"
+        }
+       },
+       {
+        "n": 3,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "إِنْتَ"
+        }
+       },
+       {
+        "n": 4,
+        "added": [
+         "lexeme:ms"
+        ],
+        "removed": [
+         "lexeme:fs"
+        ],
+        "realisation": {
+         "form": "فِرْحَان"
+        }
+       }
+      ]
+     },
+     {
+      "lexeme": "lexeme:enti",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "كَتْبِ+تْ+لِي"
+        }
+       },
+       {
+        "n": 2,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "إِنُّه۟"
+        }
+       },
+       {
+        "n": 3,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "إِنْتِي"
+        }
+       },
+       {
+        "n": 4,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "فِرْحَانٜ+ة"
+        }
+       }
+      ]
+     },
+     {
+      "lexeme": "lexeme:ento",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "كَتْبِ+تْ+لِي"
+        }
+       },
+       {
+        "n": 2,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "إِنُّه۟"
+        }
+       },
+       {
+        "n": 3,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "إِنْتُو"
+        }
+       },
+       {
+        "n": 4,
+        "added": [
+         "lexeme:pl"
+        ],
+        "removed": [
+         "lexeme:fs"
+        ],
+        "realisation": {
+         "form": "فِرْحَانِ+ين"
+        }
+       }
+      ]
+     },
+     {
+      "lexeme": "lexeme:henne",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "كَتْبِ+تْ+لِي"
+        }
+       },
+       {
+        "n": 2,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "إِنُّه۟"
+        }
+       },
+       {
+        "n": 3,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "هِنِّ"
+        }
+       },
+       {
+        "n": 4,
+        "added": [
+         "lexeme:pl"
+        ],
+        "removed": [
+         "lexeme:fs"
+        ],
+        "realisation": {
+         "form": "فِرْحَانِ+ين"
+        }
+       }
+      ]
+     },
+     {
+      "lexeme": "lexeme:huwwe",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "كَتْبِ+تْ+لِي"
+        }
+       },
+       {
+        "n": 2,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "إِنُّه۟"
+        }
+       },
+       {
+        "n": 3,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "هُوِّ"
+        }
+       },
+       {
+        "n": 4,
+        "added": [
+         "lexeme:ms"
+        ],
+        "removed": [
+         "lexeme:fs"
+        ],
+        "realisation": {
+         "form": "فِرْحَان"
+        }
+       }
+      ]
+     },
+     {
+      "lexeme": "lexeme:nehna",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "كَتْبِ+تْ+لِي"
+        }
+       },
+       {
+        "n": 2,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "إِنُّه۟"
+        }
+       },
+       {
+        "n": 3,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "نِحْنَا"
+        }
+       },
+       {
+        "n": 4,
+        "added": [
+         "lexeme:pl"
+        ],
+        "removed": [
+         "lexeme:fs"
+        ],
+        "realisation": {
+         "form": "فِرْحَانِ+ين"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "note": "*katab,perf-3fs,la-1sg enno hiyye>4:nsubj *fer7an,fs: at 3, she wrote to me that she is happy: ana and nehna too, for me is another verb's."
+  },
+  {
+   "id": "phrase-swaps/apc/obj-3ms",
+   "op": "phrase-swaps",
+   "args": {
+    "lang": "apc",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ana"
+       }
+      ],
+      "head": 2,
+      "rel": "nsubj"
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ind"
+       },
+       {
+        "lexeme": "lexeme:impf-1sg"
+       },
+       {
+        "lexeme": "lexeme:shal",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:obj-3ms"
+       }
+      ]
+     }
+    ],
+    "n": 1,
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": [
+     {
+      "lexeme": "lexeme:enta",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "إِنْتَ"
+        }
+       },
+       {
+        "n": 2,
+        "added": [
+         "lexeme:impf-2",
+         "lexeme:ms.verb"
+        ],
+        "removed": [
+         "lexeme:impf-1sg"
+        ],
+        "realisation": {
+         "form": "بْ+تْ+شِيلُ+ه۟"
+        }
+       }
+      ]
+     },
+     {
+      "lexeme": "lexeme:enti",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "إِنْتِي"
+        }
+       },
+       {
+        "n": 2,
+        "added": [
+         "lexeme:impf-2",
+         "lexeme:fs.verb"
+        ],
+        "removed": [
+         "lexeme:impf-1sg"
+        ],
+        "realisation": {
+         "form": "بْ+تْ+شِيلِ+يُ+ه۟"
+        }
+       }
+      ]
+     },
+     {
+      "lexeme": "lexeme:ento",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "إِنْتُو"
+        }
+       },
+       {
+        "n": 2,
+        "added": [
+         "lexeme:impf-2",
+         "lexeme:pl.verb"
+        ],
+        "removed": [
+         "lexeme:impf-1sg"
+        ],
+        "realisation": {
+         "form": "بْ+تْ+شِيلُ+واُ۟+ه۟"
+        }
+       }
+      ]
+     },
+     {
+      "lexeme": "lexeme:henne",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "هِنِّ"
+        }
+       },
+       {
+        "n": 2,
+        "added": [
+         "lexeme:impf-3",
+         "lexeme:pl.verb"
+        ],
+        "removed": [
+         "lexeme:impf-1sg"
+        ],
+        "realisation": {
+         "form": "بْ+يْ+شِيلُ+واُ۟+ه۟"
+        }
+       }
+      ]
+     },
+     {
+      "lexeme": "lexeme:hiyye",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "هِيِّ"
+        }
+       },
+       {
+        "n": 2,
+        "added": [
+         "lexeme:impf-3fs"
+        ],
+        "removed": [
+         "lexeme:impf-1sg"
+        ],
+        "realisation": {
+         "form": "بْ+تْ+شِيلُ+ه۟"
+        }
+       }
+      ]
+     },
+     {
+      "lexeme": "lexeme:huwwe",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "هُوِّ"
+        }
+       },
+       {
+        "n": 2,
+        "added": [
+         "lexeme:impf-3",
+         "lexeme:ms.verb"
+        ],
+        "removed": [
+         "lexeme:impf-1sg"
+        ],
+        "realisation": {
+         "form": "بْ+يْ+شِيلُ+ه۟"
+        }
+       }
+      ]
+     },
+     {
+      "lexeme": "lexeme:nehna",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "نِحْنَا"
+        }
+       },
+       {
+        "n": 2,
+        "added": [
+         "lexeme:impf-1pl"
+        ],
+        "removed": [
+         "lexeme:impf-1sg"
+        ],
+        "realisation": {
+         "form": "مْ+نْ+شِيلُ+ه۟"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "note": "ana>2:nsubj ind,impf-1sg,*shal,obj-3ms: I carry him: huwwe too, another man."
   }
  ]
 }

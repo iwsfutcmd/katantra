@@ -10,7 +10,7 @@ import { readFileSync } from "node:fs";
 import { resolve } from "node:path";
 import type { LanguageDeclaration, Lexicon } from "../../engine/src/index.ts";
 import { parse } from "yaml";
-import { compileLanguage, compileSpeller, findHeads, phraseVariants, realisePhrase, spell, type PhraseRealisedWord, type PhraseWord } from "../../engine/src/index.ts";
+import { compileLanguage, compileSpeller, findHeads, phraseVariants, realisePhrase, spell, swapsAt, type PhraseRealisedWord, type PhraseWord } from "../../engine/src/index.ts";
 import { readOrthography, writeNote, writeVectors } from "../sources.ts";
 
 const ROOT = resolve(import.meta.dirname, "../..");
@@ -184,6 +184,28 @@ for (const [id, spec, why] of VARIANTS) {
   const self = made.ok ? spelled(made.value) : "✗";
   const text = !r.ok ? `✗ ${r.error.kind}` : r.value.length === 0 ? "none" : r.value.map((x) => spelled(x.words)).join("<br>");
   out += `| ${self}: ${why} | ${text} |\n`;
+}
+
+out += `
+## A subject swapped
+
+A subject put in another's place (core \`swapsAt\`, ADR 0171) is never the same person as an object of its clause, free or
+joined to its verb, nor the subject another clause has, nor a reflexive (ADR 0183, #601).
+
+| phrase | the swaps |
+|---|---|
+`;
+const SWAPS = [
+  ["contrast", "ma>3:nsubj mard *budan,pres,1pl shoma>6:nsubj zan *budan,pres,2pl", "we are men, you are women: never shoma, and never khod, a reflexive"],
+  ["object", "man>4:nsubj ba to *raftan,past,1sg", "I went with you: never to or shoma"],
+] as const;
+for (const [id, spec, why] of SWAPS) {
+  const words = parsePhrase(spec);
+  const r = swapsAt(lang.value, words, 1, { spellings: false });
+  const shown = r.ok ? r.value.map((x) => ({ lexeme: x.lexeme, words: x.words.map((w) => ({ n: w.n, added: w.added, removed: w.removed, realisation: { form: w.realisation.form } })) })) : [];
+  vectors.push({ id: `phrase-swaps/fa/${id}`, op: "phrase-swaps", args: { lang: "fa", words, n: 1, spellings: false }, expected: r.ok ? { ok: true, value: shown } : { ok: false, error: r.error }, note: `${spec}: ${why}.` });
+  const text = !r.ok ? `✗ ${r.error.kind}` : r.value.length === 0 ? "none" : r.value.map((x) => spelled(x.words)).join("<br>");
+  out += `| ${id}: ${why} | ${text} |\n`;
 }
 
 writeNote("fa", "phrases", out);

@@ -92,3 +92,13 @@ animate ones, inanimate by default). Nabu's `nabu variants ../courses/fa --write
 | <bdi lang="fa-Arab" dir="rtl">او است</bdi>: the copula says he or she | <bdi lang="fa-Arab" dir="rtl">است</bdi> |
 | <bdi lang="fa-Arab" dir="rtl">کتاب&#x200C;ها هستند</bdi>: the books: a singular verb too | <bdi lang="fa-Arab" dir="rtl">کتاب&#x200C;ها است</bdi> |
 | <bdi lang="fa-Arab" dir="rtl">بچه&#x200C;ها آمدند</bdi>: the children: the plural only | none |
+
+## A subject swapped
+
+A subject put in another's place (core `swapsAt`, ADR 0171) is never the same person as an object of its clause, free or
+joined to its verb, nor the subject another clause has, nor a reflexive (ADR 0183, #601).
+
+| phrase | the swaps |
+|---|---|
+| contrast: we are men, you are women: never shoma, and never khod, a reflexive | <bdi lang="fa-Arab" dir="rtl">ایشان مرد هستند شما زن هستید</bdi><br><bdi lang="fa-Arab" dir="rtl">من مرد هستم شما زن هستید</bdi><br><bdi lang="fa-Arab" dir="rtl">تو مرد هستی شما زن هستید</bdi><br><bdi lang="fa-Arab" dir="rtl">او مرد است شما زن هستید</bdi> |
+| object: I went with you: never to or shoma | <bdi lang="fa-Arab" dir="rtl">ایشان با تو رفتند</bdi><br><bdi lang="fa-Arab" dir="rtl">ما با تو رفتیم</bdi><br><bdi lang="fa-Arab" dir="rtl">او با تو رفت</bdi> |

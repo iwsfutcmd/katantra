@@ -194,3 +194,9 @@ verb that takes an object, a bare object is never one of them and an object in -
 पाहिली; never मी राहुल पाहिला, मी गाडीला पाहिले). मासा is left out: small creatures are the books' exception, and it is a
 food. The indefinite person some speakers leave bare (मी एक मुलगी पाहिली) is refused too. Only the past is held to it:
 in the present and future nothing on the verb proves which noun is the object. REVIEW.
+
+## The subject's own (2026-12-27, Nabu #601)
+
+आपला, one's own, is `apla.own` (Poss=Yes, Reflex=Yes), a lexeme beside आपला, our (yours and mine), written alike. It is preferred
+to माझा, तुझा or तिचा for what is the subject's, which are not wrong (Dhongade & Wali 2009, pp. 265-266). Because the lexicon
+has it, no swap makes a first or second person the owner of a thing in its clause. REVIEW.

@@ -2855,6 +2855,13 @@ lexemes:
   feats: {Aspect: Imp}
   gloss: {en: to shine}
   form: svieť+i+ť
+- id: lexeme:svoj
+  pos: DET
+  feats: {Poss: 'Yes', PronType: Prs, Reflex: 'Yes'}
+  classes: [pronominal-soft]
+  gloss: {en: one's own (the subject's)}
+  notes: {en: 'What belongs to the subject, whoever that is: my, your, his, her, our or their own. Declined as tvoj (Mistrík 1988, p. 58; Naughton 2011, p. 240). REVIEW.'}
+  form: svoj
 - id: lexeme:syr
   pos: NOUN
   feats: {Animacy: Inan}

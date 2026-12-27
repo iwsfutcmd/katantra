@@ -1285,6 +1285,7 @@ lexemes:
   pos: PRON
   feats:
     PronType: Prs
+    Reflex: 'Yes'
   gloss:
     en: self; own
   notes:

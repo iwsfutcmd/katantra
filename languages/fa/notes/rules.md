@@ -225,6 +225,11 @@ The floor (131 tokens) is the verbs whose present no rule gives: kardan kon, raf
 deh, gereftan gir, didan bin, shodan shav, zadan zan, pokhtan paz (the -khtan verbs take -z, but pokht → paz changes
 its vowel too: sukht → suz, dukht → duz keep theirs), and budan's نیست and هست.
 
+## خود is a reflexive (2026-12-27, #26)
+
+`khod` stores Reflex=Yes, as the other languages' reflexives do: no swap puts it in as a subject, and a sentence that has it
+is not swapped (its ending is its antecedent's: خودم, خودش; Yousef 2018, pp. 67-68).
+
 ## For the owner
 
 1. Verb tokens choosing Tense (Pres or Past), and the gap-fill pools that split by it.

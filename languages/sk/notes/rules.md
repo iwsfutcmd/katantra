@@ -344,6 +344,13 @@ real hosts are sa and si; on, ona, ono are listed by paradigm cells without a nu
 one chytať verb with a soft stem), stáť's stoja, hotel's locative -i, dedko's -ami and vajce's genitive plural
 (vajec). Main 34 → 16, closed-first 35 → 14; issue #232 lists them.
 
+## The subject's own (2026-12-27, Nabu #601)
+
+`svoj` (Poss=Yes, Reflex=Yes; declined as tvoj) says a thing is the subject's, whoever the subject is (Mistrík 1988, p. 58;
+Naughton 2011, p. 240). Because the lexicon has it, no swap makes ja, ty, my or vy the owner of a thing in its clause (*ja
+vidím môjho brata*); a third person's jeho, jej and ich may always be another's. How wrong môj is there neither book says;
+in Polish the choice is one of style in the first and second persons (Janic 2023, p. 313). REVIEW: for the native reviewer.
+
 ## Sources
 
 Mistrík, *A Grammar of Contemporary Slovak* (1988), printed pages:

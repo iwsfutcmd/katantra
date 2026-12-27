@@ -280,6 +280,14 @@ Vergelts `[vergelts-gott (surface Vergelt), es.it (surface s), acc]` (vergelt's,
 phrase's last word; realised whole it is vergelt's Gott. New verb vergeltn (to repay), its form unsaid as griaß's (REVIEW:
 Claude's; Moser gives the phrase).
 
+## Reflexives (2026-12-27, Nabu #601; the owner's analysis)
+
+The reflexive of the first and second persons is a lexeme of its own that happens to be written as the plain object
+pronoun is (mi, di, ins, enk); only the third person's (si) looks different (Weiß 1998, pp. 80, 107, on Bavarian, not on
+South Tyrolean). So bar needs no rule of its own: a swap never puts du beside the plain di, as in every language, and *du
+siachsch di* (you see yourself) is written with the reflexive. The reflexives are not in the lexicon yet, since nothing
+teaches them; when they are, each stores Reflex=Yes beside its person. REVIEW.
+
 ## Sources
 
 Moser, *Wörterbuch der Südtiroler Mundarten* (2015), by headword and appendix (Buchstaben und Lauten; Fachausdrücke:

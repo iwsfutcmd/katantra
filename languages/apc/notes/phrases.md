@@ -213,3 +213,15 @@ plural's place: the broken plural's zero would leave it as its singular is (Nabu
 |---|---|---|
 | <bdi lang="apc-Arab" dir="rtl">التياب رخيصة</bdi>, word 1: clothes: a plural the class gives (dafeter) or a word cited as one (wlad), never grandpa or Thursday | `jeddo`, `khamis`, `dafter`, `wlad` | <bdi lang="apc-Arab" dir="rtl">الدفاتر رخيصة</bdi><br><bdi lang="apc-Arab" dir="rtl">الولاد رخيصين</bdi> |
 | <bdi lang="apc-Arab" dir="rtl">تيابك حلوة</bdi>, word 1: the same with an owner's ending, which writes letters of its own | `jeddo`, `khamis`, `dafter` | <bdi lang="apc-Arab" dir="rtl">دفاترك حلوة</bdi> |
+
+## A subject swapped
+
+A subject put in another's place (core `swapsAt`, ADR 0171) is never the same person as an object of its clause, free or
+joined to its verb, nor the subject another clause has, nor a reflexive (ADR 0183, #601).
+
+| phrase | the swaps |
+|---|---|
+| obj-1pl: he carries us: never ana or nehna | <bdi lang="apc-Arab" dir="rtl">إنت بتشيلنا</bdi><br><bdi lang="apc-Arab" dir="rtl">إنتي بتشيلينا</bdi><br><bdi lang="apc-Arab" dir="rtl">إنتو بتشيلونا</bdi><br><bdi lang="apc-Arab" dir="rtl">هن بيشيلونا</bdi><br><bdi lang="apc-Arab" dir="rtl">هي بتشيلنا</bdi> |
+| obj-2ms: he carries you: never enta, enti or ento | <bdi lang="apc-Arab" dir="rtl">أنا بشيلك</bdi><br><bdi lang="apc-Arab" dir="rtl">هن بيشيلواك</bdi><br><bdi lang="apc-Arab" dir="rtl">هي بتشيلك</bdi><br><bdi lang="apc-Arab" dir="rtl">نحنا منشيلك</bdi> |
+| another-verb: at 3, she wrote to me that she is happy: ana and nehna too, for me is another verb's | <bdi lang="apc-Arab" dir="rtl">كتبتلي إنه أنا فرحانة</bdi><br><bdi lang="apc-Arab" dir="rtl">كتبتلي إنه إنت فرحان</bdi><br><bdi lang="apc-Arab" dir="rtl">كتبتلي إنه إنتي فرحانة</bdi><br><bdi lang="apc-Arab" dir="rtl">كتبتلي إنه إنتو فرحانين</bdi><br><bdi lang="apc-Arab" dir="rtl">كتبتلي إنه هن فرحانين</bdi><br><bdi lang="apc-Arab" dir="rtl">كتبتلي إنه هو فرحان</bdi><br><bdi lang="apc-Arab" dir="rtl">كتبتلي إنه نحنا فرحانين</bdi> |
+| obj-3ms: I carry him: huwwe too, another man | <bdi lang="apc-Arab" dir="rtl">إنت بتشيله</bdi><br><bdi lang="apc-Arab" dir="rtl">إنتي بتشيليه</bdi><br><bdi lang="apc-Arab" dir="rtl">إنتو بتشيلواه</bdi><br><bdi lang="apc-Arab" dir="rtl">هن بيشيلواه</bdi><br><bdi lang="apc-Arab" dir="rtl">هي بتشيله</bdi><br><bdi lang="apc-Arab" dir="rtl">هو بيشيله</bdi><br><bdi lang="apc-Arab" dir="rtl">نحنا منشيله</bdi> |

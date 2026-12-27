@@ -91,6 +91,7 @@ features:
   Polarity: [Neg]
   Poss: ['Yes']
   PronType: [Prs, Dem, Int, Ind, Tot, Neg]
+  Reflex: ['Yes']
   Subcat: [Tran]
   Tense: [Pres, Past, Fut]
   VerbForm: [Fin, Inf, Part, Conv, Sup]

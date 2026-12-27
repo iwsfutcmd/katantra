@@ -10,7 +10,7 @@ import { readFileSync } from "node:fs";
 import { resolve } from "node:path";
 import type { LanguageDeclaration, Lexicon } from "../../engine/src/index.ts";
 import { parse } from "yaml";
-import { compileLanguage, compileSpeller, findHeads, phraseVariants, putsAt, realisePhrase, spell, type PhraseRealisedWord, type PhraseWord } from "../../engine/src/index.ts";
+import { compileLanguage, compileSpeller, findHeads, phraseVariants, putsAt, realisePhrase, spell, swapsAt, type PhraseRealisedWord, type PhraseWord } from "../../engine/src/index.ts";
 import { readOrthography, writeNote, writeVectors } from "../sources.ts";
 
 const ROOT = resolve(import.meta.dirname, "../..");
@@ -294,6 +294,30 @@ for (const [id, spec, n, offered, why] of PUTS) {
   const text = !r.ok ? `✗ ${r.error.kind}` : r.value.length === 0 ? "none" : r.value.map((x) => spelled(x.words)).join("<br>");
   const made = realisePhrase(lang.value, words);
   out += `| ${made.ok ? spelled(made.value) : "✗"}, word ${String(n)}: ${why} | ${offered.map((o) => `\`${o}\``).join(", ")} | ${text} |\n`;
+}
+
+out += `
+## A subject swapped
+
+A subject put in another's place (core \`swapsAt\`, ADR 0171) is never the same person as an object of its clause, free or
+joined to its verb, nor the subject another clause has, nor a reflexive (ADR 0183, #601).
+
+| phrase | the swaps |
+|---|---|
+`;
+const SWAPS = [
+  ["obj-1pl", "huwwe>2:nsubj ind,impf-3,*shal,ms.verb,obj-1pl", "he carries us: never ana or nehna"],
+  ["obj-2ms", "huwwe>2:nsubj ind,impf-3,*shal,ms.verb,obj-2ms", "he carries you: never enta, enti or ento"],
+  ["another-verb", "*katab,perf-3fs,la-1sg enno hiyye>4:nsubj *fer7an,fs", "at 3, she wrote to me that she is happy: ana and nehna too, for me is another verb's", 3],
+  ["obj-3ms", "ana>2:nsubj ind,impf-1sg,*shal,obj-3ms", "I carry him: huwwe too, another man"],
+] as const;
+for (const [id, spec, why, at = 1] of SWAPS as readonly (readonly [string, string, string, number?])[]) {
+  const words = parsePhrase(spec);
+  const r = swapsAt(lang.value, words, at, { spellings: false });
+  const shown = r.ok ? r.value.map((x) => ({ lexeme: x.lexeme, words: x.words.map((w) => ({ n: w.n, added: w.added, removed: w.removed, realisation: { form: w.realisation.form } })) })) : [];
+  vectors.push({ id: `phrase-swaps/apc/${id}`, op: "phrase-swaps", args: { lang: "apc", words, n: at, spellings: false }, expected: r.ok ? { ok: true, value: shown } : { ok: false, error: r.error }, note: `${spec}: ${why}.` });
+  const text = !r.ok ? `✗ ${r.error.kind}` : r.value.length === 0 ? "none" : r.value.map((x) => spelled(x.words)).join("<br>");
+  out += `| ${id}: ${why} | ${text} |\n`;
 }
 
 writeNote("apc", "phrases", out);

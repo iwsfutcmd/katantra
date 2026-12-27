@@ -236,6 +236,10 @@ const SWAPPED = [
   ["ty-brat", "*ty,nom>2:nsubj *byť,pres,2sg *brat,nom.sg>2:xcomp", "ty si brat: vy remakes bratia, a polite vy keeps brat"],
   ["on-tu", "*on@Number=Sing;Animacy=Anim,nom>2:nsubj *byť,pres,3sg", "on je: ja, ty, my and vy choose no number or animacy, so on's stay behind (#509)"],
   ["oni-tu", "*on@Number=Plur;Animacy=Anim,nom>2:nsubj *byť,pres,3pl", "oni sú: ona chooses its number too, so it is ony"],
+  ["ty-môj-brat", "*ty,nom>2:nsubj *vidieť,pres,2sg *môj,masc,anim,acc.sg>4:det *brat,acc.sg", "ty vidíš môjho brata: never ja, whose own brother would be svojho; my may, since my and our are two owners (#601)"],
+  ["on-jej-brat", "*on@Number=Sing;Animacy=Anim,nom>2:nsubj *vidieť,pres,3sg jej.poss *brat,acc.sg", "on vidí jej brata: ona too, another woman's brother (#601)"],
+  ["ja-ty-object", "*ja,nom>2:nsubj *vidieť,pres,1sg *ty@Variant=Short,acc", "ja vidím ťa: never ty or vy, one person twice or perhaps (#601)"],
+  ["on-ale-ona", "*on@Number=Sing;Animacy=Anim,nom>2:nsubj *byť,pres,3sg tu ale *ona@Number=Sing,nom nie", "on je tu, ale ona nie: never ona, who is said not to be (#601)"],
 ] as const;
 const swaps = (id: string, spec: string, why: string): string => {
   const words = parsePhrase(spec);

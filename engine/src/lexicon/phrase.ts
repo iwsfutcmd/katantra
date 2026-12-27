@@ -1274,9 +1274,11 @@ const swapFindings = (lang: CompiledLanguage, before: readonly PhraseWord[], aft
  * Only a word that depends on a head marking something for it, in a phrase with no reflexive (a role's `binding`
  * `reflexive`, else UD Reflex=Yes: its antecedent, perhaps in a clause above, the merge does not join yet) but a verb's
  * own pronoun, made again with its subject (`among`: es tú te levantas, él se levanta); never a
- * first person, in either number, where a first-person personal pronoun is no head's dependent in its clause (an
- * object: we are I and others, so it would need a reflexive; `clausesOf`, where a role states `binding`, else the
- * whole phrase) and the base was not a first person already (ADR 0183: a second person may be another addressee), nor a
+ * first or a second person, in either number, where a personal pronoun of that person that is no subject stands in its
+ * clause (an object, free or joined to its host: we are I and others, so it would need a reflexive, or is doubtful;
+ * `clausesOf`, where a role states `binding`, else the whole phrase) and the base was not that person already (Nabu's
+ * ADR 0183); nor the owner of a thing in its clause, where the language has a possessive for the subject's own (sk
+ * svoj: Poss=Yes, Reflex=Yes); nor the subject another clause has already; nor a reflexive; nor a
  * first or second person said to be its own relation (es él es mi hermano, never yo soy mi hermano); never a clitic (a lexeme with `on`) for a free word or a free word for a clitic; a lexeme the
  * merge refuses there is left out. In the lexicon's order. The words are a phrase whole, with their relations (the course's, or those `findHeads` found).
  */
@@ -1357,29 +1359,47 @@ export const swapsAt = (lang: CompiledLanguage, words: readonly PhraseWord[], n:
       const sides = new Set([e, ...counterpartsOf(lang, e)].map((l) => { const v = valueOf(l, to); return v !== undefined && only.includes(v); }));
       return sides.size > 1;
     });
-  // Binding (issues #104, #118, #307; ADR 0183): the first person (UD Person 1) names the speaker, one referent in
-  // either number (we are I and others), so a first-person subject beside a first-person personal pronoun that is no
-  // head's dependent in its clause (an object, a postposition's complement: chg ul män učun kälür) would include that
-  // pronoun's referent, which needs a reflexive (özüm učun) the merge does not make: *we will tell me*, *I will tell
-  // us*. Such a lexeme is not put in. A second person may be another addressee (you, pointing, hit you, pointing at
-  // someone else: siz sän učun kälürsiz), and a third person names anyone (ular ular bilä kätädurlar): neither is
-  // refused. Where the language states `binding`, the domain is the swapped word's clause (`clausesOf`) and the
-  // pronouns those of a binding part of speech: män mundä, ammā män anda·män is made, its first män in another clause.
-  // Unstated, the phrase stands for the clause, every pronoun counted.
+  // Binding (issues #104, #118, #307, #601; ADR 0183): the first and second persons (UD Person 1, 2) are fixed by who
+  // speaks and who is spoken to, so a subject of either beside a personal pronoun of the same person that is no subject
+  // in its clause (an object, a postposition's complement: chg ul män učun kälür) is the same person twice, which needs
+  // a reflexive (özüm učun) the merge does not make, or overlaps with it (*we will tell me*, *I will tell us*), which
+  // speakers disagree about (Büring 2005, pp. 191-200): such a lexeme is not put in. A third person names anyone (ular
+  // ular bilä kätädurlar) and is never refused. Where the language states `binding`, the domain is the swapped word's
+  // clause (`clausesOf`) and the pronouns those of a binding part of speech: män mundä, ammā biz anda·miz is made, its
+  // män in another clause. Unstated, the phrase stands for the clause, every pronoun counted.
   const deictic = (l: Lexeme): string | undefined => {
     const feats = lang.own.get(l.id) ?? l.feats ?? {};
-    return feats["PronType"] === "Prs" && feats["Person"] === "1" ? "1" : undefined;
+    const person = feats["Person"];
+    return feats["PronType"] === "Prs" && (person === "1" || person === "2") ? person : undefined;
   };
+  const entryAt = (w: PhraseWord): Lexeme | undefined => lang.lexemes.get(lexemeId(baseOf(w)?.lexeme ?? ""));
   const clauses = binders.length === 0 ? undefined : clausesOf(lang, words);
   const domain = clauses === undefined ? words : words.filter((w) => clauses.get(w.n) === clauses.get(n));
+  const binds = (l: Lexeme | undefined): l is Lexeme => l !== undefined && (binders.length === 0 || binders.some((x) => x.pos === l.pos));
+  // An object said by a word of its own: one no head marks, or one stated as an object or an oblique.
+  const objectWord = (w: PhraseWord): boolean => !joinedPronoun(w) && (w.rel === undefined ? w.head === undefined : ["obj", "iobj", "obl"].includes(w.rel.split(":")[0] ?? ""));
+  // One joined to its host (apc nehna mnšīl·na): its own verb's object (Nour
+  // wrote to me that I am happy: another verb's), or an adposition's complement; on a noun it is an owner.
+  const joinedTo = (w: PhraseWord): readonly Lexeme[] => {
+    const host = entryAt(w)?.pos;
+    if (host !== "ADP" && !((host === "VERB" || host === "AUX") && w.n === word.head)) return [];
+    return w.lexemes.filter((l) => l !== baseOf(w)).flatMap((l) => lang.lexemes.get(lexemeId(l.lexeme)) ?? []).filter((l) => host === "ADP" || valueOf(l, "Poss") !== "Yes");
+  };
   const bound = new Set(
-    domain.filter((w) => w.n !== n && w.head === undefined && w.rel === undefined).flatMap((w) => {
-      const b = baseOf(w);
-      const e = b === undefined ? undefined : lang.lexemes.get(lexemeId(b.lexeme));
-      const d = e === undefined || (binders.length > 0 && !binders.some((x) => x.pos === e.pos)) ? undefined : deictic(e);
-      return d === undefined ? [] : [d];
-    }),
+    domain
+      .filter((w) => w.n !== n)
+      .flatMap((w) => [...(objectWord(w) ? [entryAt(w)] : []), ...joinedTo(w)])
+      .flatMap((e) => (binds(e) ? (deictic(e) ?? []) : [])),
   );
+  // A subject another clause has already (#601): a swap never makes two clauses' subjects one (*we are men, we are
+  // women*; *she is here but she isn't*). One lexeme, or one speaker or addressee in one number (jv aku, kula).
+  // A clause with its verb left out (sk on je tu, ale ona nie) has its subject in the subject's own case, no head's.
+  const casesOf = (w: PhraseWord): string => w.lexemes.filter((l) => l !== baseOf(w)).map((l) => lexemeId(l.lexeme)).sort().join("|");
+  const everyClause = clausesOf(lang, words);
+  const subjects = words
+    .filter((w) => w.n !== n && (w.rel !== undefined ? w.rel === word.rel && w.head !== word.head : w.head === undefined && everyClause.get(w.n) !== everyClause.get(n) && casesOf(w) !== "" && casesOf(w) === casesOf(word)))
+    .flatMap((w) => entryAt(w) ?? []);
+  const sameOne = (a: Lexeme, b: Lexeme): boolean => a.id === b.id || (deictic(a) !== undefined && deictic(a) === deictic(b) && valueOf(a, "Number") === valueOf(b, "Number"));
   // A possessor is held to it too (iwsfutcmd/katantra#17; es él es mi hermano, never yo soy mi hermano): what is said of the
   // subject, possessed by the person the subject names, says that one is one's own brother. The relations of what is
   // said of it are the language's: a role's `controller`, or a frame's slot `of` it. The possessor is read off the word
@@ -1412,6 +1432,12 @@ export const swapsAt = (lang: CompiledLanguage, words: readonly PhraseWord[], n:
     const feats = lang.own.get(l.id) ?? l.feats ?? {};
     return feats["PronType"] === "Prs" && possessors.some((p) => p.person === feats["Person"] && (p.person === "1" || (p.person === "2" && p.number === feats["Number"])));
   };
+  // Where the language has a possessive for the subject's own (UD Poss=Yes, Reflex=Yes: sk svoj, mr āplā), a swap never
+  // makes a speaker or an addressee the owner of a thing in its clause (#601: *ja vidím môjho brata*, for svojho). A
+  // third person's possessive may always be another's (ona vidí jej brata). The same number: my, our are two owners.
+  const ownPossessive = [...lang.lexemes.values()].some((l) => valueOf(l, "Poss") === "Yes" && valueOf(l, "Reflex") === "Yes");
+  const owners = !ownPossessive ? [] : domain.filter((w) => w.n !== n).flatMap((w) => w.lexemes.flatMap((l) => possessorOf(l) ?? []));
+  const owns = (l: Lexeme): boolean => deictic(l) !== undefined && owners.some((p) => p.person === deictic(l) && p.number === valueOf(l, "Number"));
   // Features a role's conditions read (`has`, `lacks`): a lexeme put in that chooses one (sk vy, Polite: a polite vy
   // takes a singular predicate, ADR 0187) is put in with each of its values too, as a token would choose it.
   const read = new Set(
@@ -1434,6 +1460,10 @@ export const swapsAt = (lang: CompiledLanguage, words: readonly PhraseWord[], n:
     const referent = deictic(other);
     if (referent !== undefined && bound.has(referent) && referent !== deictic(entry)) continue;
     if (possessors.length > 0 && ownPossessor(other) && !ownPossessor(entry)) continue;
+    if (owns(other) && !owns(entry)) continue;
+    if (subjects.some((x) => sameOne(x, other) && !sameOne(x, entry))) continue;
+    // A reflexive is no subject (fa khod, its own antecedent).
+    if (isReflexive(other)) continue;
     const crosses = honour.filter((h) => {
       const was = valueOf(entry, h.from);
       const now = valueOf(other, h.from);

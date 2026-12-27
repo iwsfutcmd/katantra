@@ -2163,6 +2163,498 @@
     "value": []
    },
    "note": "*bachche,pl>2:nsubj *amadan,past,3pl: the children: the plural only."
+  },
+  {
+   "id": "phrase-swaps/fa/contrast",
+   "op": "phrase-swaps",
+   "args": {
+    "lang": "fa",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ma"
+       }
+      ],
+      "head": 3,
+      "rel": "nsubj"
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:mard"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:budan",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:pres"
+       },
+       {
+        "lexeme": "lexeme:1pl"
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:shoma"
+       }
+      ],
+      "head": 6,
+      "rel": "nsubj"
+     },
+     {
+      "n": 5,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:zan"
+       }
+      ]
+     },
+     {
+      "n": 6,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:budan",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:pres"
+       },
+       {
+        "lexeme": "lexeme:2pl"
+       }
+      ]
+     }
+    ],
+    "n": 1,
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": [
+     {
+      "lexeme": "lexeme:ishan",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "ایشان"
+        }
+       },
+       {
+        "n": 2,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "مَرد"
+        }
+       },
+       {
+        "n": 3,
+        "added": [
+         "lexeme:3pl"
+        ],
+        "removed": [
+         "lexeme:1pl"
+        ],
+        "realisation": {
+         "form": "هَستَ+ند"
+        }
+       },
+       {
+        "n": 4,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "شُما"
+        }
+       },
+       {
+        "n": 5,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "زَن"
+        }
+       },
+       {
+        "n": 6,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "هَستْ+ید"
+        }
+       }
+      ]
+     },
+     {
+      "lexeme": "lexeme:man",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "مَن"
+        }
+       },
+       {
+        "n": 2,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "مَرد"
+        }
+       },
+       {
+        "n": 3,
+        "added": [
+         "lexeme:1sg"
+        ],
+        "removed": [
+         "lexeme:1pl"
+        ],
+        "realisation": {
+         "form": "هَستَ+م"
+        }
+       },
+       {
+        "n": 4,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "شُما"
+        }
+       },
+       {
+        "n": 5,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "زَن"
+        }
+       },
+       {
+        "n": 6,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "هَستْ+ید"
+        }
+       }
+      ]
+     },
+     {
+      "lexeme": "lexeme:to",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "تُو"
+        }
+       },
+       {
+        "n": 2,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "مَرد"
+        }
+       },
+       {
+        "n": 3,
+        "added": [
+         "lexeme:2sg"
+        ],
+        "removed": [
+         "lexeme:1pl"
+        ],
+        "realisation": {
+         "form": "هَستْ+ی"
+        }
+       },
+       {
+        "n": 4,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "شُما"
+        }
+       },
+       {
+        "n": 5,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "زَن"
+        }
+       },
+       {
+        "n": 6,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "هَستْ+ید"
+        }
+       }
+      ]
+     },
+     {
+      "lexeme": "lexeme:u",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "او"
+        }
+       },
+       {
+        "n": 2,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "مَرد"
+        }
+       },
+       {
+        "n": 3,
+        "added": [
+         "lexeme:3sg.zero"
+        ],
+        "removed": [
+         "lexeme:1pl"
+        ],
+        "realisation": {
+         "form": "اَست"
+        }
+       },
+       {
+        "n": 4,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "شُما"
+        }
+       },
+       {
+        "n": 5,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "زَن"
+        }
+       },
+       {
+        "n": 6,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "هَستْ+ید"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "note": "ma>3:nsubj mard *budan,pres,1pl shoma>6:nsubj zan *budan,pres,2pl: we are men, you are women: never shoma, and never khod, a reflexive."
+  },
+  {
+   "id": "phrase-swaps/fa/object",
+   "op": "phrase-swaps",
+   "args": {
+    "lang": "fa",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:man"
+       }
+      ],
+      "head": 4,
+      "rel": "nsubj"
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ba"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:to"
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:raftan",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:past"
+       },
+       {
+        "lexeme": "lexeme:1sg"
+       }
+      ]
+     }
+    ],
+    "n": 1,
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": [
+     {
+      "lexeme": "lexeme:ishan",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "ایشان"
+        }
+       },
+       {
+        "n": 2,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "با"
+        }
+       },
+       {
+        "n": 3,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "تُو"
+        }
+       },
+       {
+        "n": 4,
+        "added": [
+         "lexeme:3pl"
+        ],
+        "removed": [
+         "lexeme:1sg"
+        ],
+        "realisation": {
+         "form": "رَفتَ+ند"
+        }
+       }
+      ]
+     },
+     {
+      "lexeme": "lexeme:ma",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "ما"
+        }
+       },
+       {
+        "n": 2,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "با"
+        }
+       },
+       {
+        "n": 3,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "تُو"
+        }
+       },
+       {
+        "n": 4,
+        "added": [
+         "lexeme:1pl"
+        ],
+        "removed": [
+         "lexeme:1sg"
+        ],
+        "realisation": {
+         "form": "رَفتْ+یم"
+        }
+       }
+      ]
+     },
+     {
+      "lexeme": "lexeme:u",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "او"
+        }
+       },
+       {
+        "n": 2,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "با"
+        }
+       },
+       {
+        "n": 3,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "تُو"
+        }
+       },
+       {
+        "n": 4,
+        "added": [
+         "lexeme:3sg.zero"
+        ],
+        "removed": [
+         "lexeme:1sg"
+        ],
+        "realisation": {
+         "form": "رَفتْ"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "note": "man>4:nsubj ba to *raftan,past,1sg: I went with you: never to or shoma."
   }
  ]
 }
