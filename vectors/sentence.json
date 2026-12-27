@@ -966,17 +966,542 @@
     {
      "ok": true,
      "value": {
-      "made": [],
-      "refused": [
+      "made": [
        {
         "lexeme": "lexeme:agua",
-        "why": "case"
+        "text": "¿Un agua?",
+        "words": [
+         {
+          "n": 1,
+          "text": "Un",
+          "uncapitalised": "un",
+          "form": "un"
+         },
+         {
+          "n": 2,
+          "text": "agua",
+          "form": "agua"
+         }
+        ],
+        "variants": []
        }
-      ]
+      ],
+      "refused": []
      }
     }
    ],
-   "note": "The body writes un only small, and no capital is given."
+   "note": "The body writes un only small: opening the sentence, it takes the capital Una had."
+  },
+  {
+   "id": "sentence/sk/capital-and-neighbour",
+   "op": "sentence-swaps",
+   "args": {
+    "lang": "sk",
+    "orthography": "sk-Latn/standard",
+    "sentences": [
+     [
+      {
+       "text": "V",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:v"
+        }
+       ]
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "utorok",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:utorok",
+         "base": true
+        },
+        {
+         "lexeme": "lexeme:acc.sg"
+        }
+       ]
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "pracujem",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:pracovať",
+         "base": true
+        },
+        {
+         "lexeme": "lexeme:pres"
+        },
+        {
+         "lexeme": "lexeme:1sg"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    ],
+    "swaps": [
+     {
+      "sentence": 0,
+      "n": 2,
+      "kind": "lexical",
+      "lexemes": [
+       "lexeme:štvrtok"
+      ]
+     }
+    ]
+   },
+   "expected": [
+    {
+     "ok": true,
+     "value": {
+      "made": [
+       {
+        "lexeme": "lexeme:štvrtok",
+        "text": "Vo štvrtok pracujem.",
+        "words": [
+         {
+          "n": 1,
+          "text": "Vo",
+          "uncapitalised": "vo",
+          "form": "v"
+         },
+         {
+          "n": 2,
+          "text": "štvrtok",
+          "form": "štvrtok"
+         }
+        ],
+        "variants": []
+       }
+      ],
+      "refused": []
+     }
+    }
+   ],
+   "note": "The preposition that opens the sentence is written as the new word calls for, with its capital: V utorok, Vo štvrtok."
+  },
+  {
+   "id": "sentence/es/a-second-sentence",
+   "op": "sentence-swaps",
+   "args": {
+    "lang": "es",
+    "orthography": "es-Latn/standard",
+    "sentences": [
+     [
+      {
+       "text": "¡"
+      },
+      {
+       "text": "No",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:no"
+        }
+       ]
+      },
+      {
+       "text": ","
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "no",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:no"
+        }
+       ]
+      },
+      {
+       "text": "!"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "Yo",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:yo"
+        }
+       ],
+       "head": 4,
+       "rel": "nsubj"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "pago",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:pagar",
+         "base": true
+        },
+        {
+         "lexeme": "lexeme:pres"
+        },
+        {
+         "lexeme": "lexeme:1sg"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    ],
+    "swaps": [
+     {
+      "sentence": 0,
+      "n": 3,
+      "kind": "grammatical"
+     }
+    ]
+   },
+   "expected": [
+    {
+     "ok": true,
+     "value": {
+      "made": [
+       {
+        "lexeme": "lexeme:ella",
+        "text": "¡No, no! Ella paga.",
+        "words": [
+         {
+          "n": 3,
+          "text": "Ella",
+          "uncapitalised": "ella",
+          "form": "ella"
+         },
+         {
+          "n": 4,
+          "text": "paga",
+          "form": "pag+a"
+         }
+        ],
+        "added": [
+         "lexeme:3sg"
+        ],
+        "variants": [
+         {
+          "text": "¡No, no! Paga.",
+          "words": [
+           {
+            "n": 3,
+            "text": null
+           },
+           {
+            "n": 4,
+            "text": "Paga",
+            "uncapitalised": "paga"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "lexeme": "lexeme:ellas",
+        "text": "¡No, no! Ellas pagan.",
+        "words": [
+         {
+          "n": 3,
+          "text": "Ellas",
+          "uncapitalised": "ellas",
+          "form": "ellas"
+         },
+         {
+          "n": 4,
+          "text": "pagan",
+          "form": "pag+an"
+         }
+        ],
+        "added": [
+         "lexeme:3pl"
+        ],
+        "variants": [
+         {
+          "text": "¡No, no! Pagan.",
+          "words": [
+           {
+            "n": 3,
+            "text": null
+           },
+           {
+            "n": 4,
+            "text": "Pagan",
+            "uncapitalised": "pagan"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "lexeme": "lexeme:ellos",
+        "text": "¡No, no! Ellos pagan.",
+        "words": [
+         {
+          "n": 3,
+          "text": "Ellos",
+          "uncapitalised": "ellos",
+          "form": "ellos"
+         },
+         {
+          "n": 4,
+          "text": "pagan",
+          "form": "pag+an"
+         }
+        ],
+        "added": [
+         "lexeme:3pl"
+        ],
+        "variants": [
+         {
+          "text": "¡No, no! Pagan.",
+          "words": [
+           {
+            "n": 3,
+            "text": null
+           },
+           {
+            "n": 4,
+            "text": "Pagan",
+            "uncapitalised": "pagan"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "lexeme": "lexeme:nosotras",
+        "text": "¡No, no! Nosotras pagamos.",
+        "words": [
+         {
+          "n": 3,
+          "text": "Nosotras",
+          "uncapitalised": "nosotras",
+          "form": "nosotras"
+         },
+         {
+          "n": 4,
+          "text": "pagamos",
+          "form": "pag+amos"
+         }
+        ],
+        "added": [
+         "lexeme:1pl"
+        ],
+        "variants": [
+         {
+          "text": "¡No, no! Pagamos.",
+          "words": [
+           {
+            "n": 3,
+            "text": null
+           },
+           {
+            "n": 4,
+            "text": "Pagamos",
+            "uncapitalised": "pagamos"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "lexeme": "lexeme:nosotros",
+        "text": "¡No, no! Nosotros pagamos.",
+        "words": [
+         {
+          "n": 3,
+          "text": "Nosotros",
+          "uncapitalised": "nosotros",
+          "form": "nosotros"
+         },
+         {
+          "n": 4,
+          "text": "pagamos",
+          "form": "pag+amos"
+         }
+        ],
+        "added": [
+         "lexeme:1pl"
+        ],
+        "variants": [
+         {
+          "text": "¡No, no! Pagamos.",
+          "words": [
+           {
+            "n": 3,
+            "text": null
+           },
+           {
+            "n": 4,
+            "text": "Pagamos",
+            "uncapitalised": "pagamos"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "lexeme": "lexeme:tú",
+        "text": "¡No, no! Tú pagas.",
+        "words": [
+         {
+          "n": 3,
+          "text": "Tú",
+          "uncapitalised": "tú",
+          "form": "tú"
+         },
+         {
+          "n": 4,
+          "text": "pagas",
+          "form": "pag+as"
+         }
+        ],
+        "added": [
+         "lexeme:2sg"
+        ],
+        "variants": [
+         {
+          "text": "¡No, no! Pagas.",
+          "words": [
+           {
+            "n": 3,
+            "text": null
+           },
+           {
+            "n": 4,
+            "text": "Pagas",
+            "uncapitalised": "pagas"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "lexeme": "lexeme:usted",
+        "text": "¡No, no! Usted paga.",
+        "words": [
+         {
+          "n": 3,
+          "text": "Usted",
+          "uncapitalised": "usted",
+          "form": "usted"
+         },
+         {
+          "n": 4,
+          "text": "paga",
+          "form": "pag+a"
+         }
+        ],
+        "added": [
+         "lexeme:3sg"
+        ],
+        "variants": [
+         {
+          "text": "¡No, no! Paga.",
+          "words": [
+           {
+            "n": 3,
+            "text": null
+           },
+           {
+            "n": 4,
+            "text": "Paga",
+            "uncapitalised": "paga"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "lexeme": "lexeme:ustedes",
+        "text": "¡No, no! Ustedes pagan.",
+        "words": [
+         {
+          "n": 3,
+          "text": "Ustedes",
+          "uncapitalised": "ustedes",
+          "form": "ustedes"
+         },
+         {
+          "n": 4,
+          "text": "pagan",
+          "form": "pag+an"
+         }
+        ],
+        "added": [
+         "lexeme:3pl"
+        ],
+        "variants": [
+         {
+          "text": "¡No, no! Pagan.",
+          "words": [
+           {
+            "n": 3,
+            "text": null
+           },
+           {
+            "n": 4,
+            "text": "Pagan",
+            "uncapitalised": "pagan"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "lexeme": "lexeme:él",
+        "text": "¡No, no! Él paga.",
+        "words": [
+         {
+          "n": 3,
+          "text": "Él",
+          "uncapitalised": "él",
+          "form": "él"
+         },
+         {
+          "n": 4,
+          "text": "paga",
+          "form": "pag+a"
+         }
+        ],
+        "added": [
+         "lexeme:3sg"
+        ],
+        "variants": [
+         {
+          "text": "¡No, no! Paga.",
+          "words": [
+           {
+            "n": 3,
+            "text": null
+           },
+           {
+            "n": 4,
+            "text": "Paga",
+            "uncapitalised": "paga"
+           }
+          ]
+         }
+        ]
+       }
+      ],
+      "refused": []
+     }
+    }
+   ],
+   "note": "Each sentence of a text opens with a capital, whoever is put there; so does the verb where its subject is left out."
   },
   {
    "id": "sentence/sk/capital-of-its-own",

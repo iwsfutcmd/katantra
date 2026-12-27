@@ -16,7 +16,7 @@ import { lowerCase } from "../text/case.ts";
 import { phraseVariants, putsAt, realisePhrase, swapsAt, type PhraseError, type PhraseRealisedWord, type PhraseSwap, type PhraseWord } from "./phrase.ts";
 import { realiseToken, type CompiledLanguage, type WrittenLexeme } from "./realise.ts";
 import type { Spelled } from "./spell.ts";
-import { leaning, type BesideWritten, type Writer } from "./write.ts";
+import { leaning, STOPS, type BesideWritten, type Writer } from "./write.ts";
 
 /** What stands in a sentence: a word, where it has `lexemes`, or what is between words (a space, a mark). */
 export interface SentenceToken {
@@ -73,6 +73,8 @@ export interface SwapAsk {
 export interface ChangedWord {
   readonly n: number;
   readonly text: string;
+  /** The word without the capital it has for opening its sentence, where the engine gave it that. */
+  readonly uncapitalised?: string;
   readonly lexemes: readonly WrittenLexeme[];
   readonly form: string;
   readonly readings: Readonly<Record<string, string>>;
@@ -81,7 +83,7 @@ export interface ChangedWord {
 export interface SentenceVariant {
   readonly text: string;
   /** The words written otherwise than in the sentence; null: left out. */
-  readonly words: readonly { readonly n: number; readonly text: string | null }[];
+  readonly words: readonly { readonly n: number; readonly text: string | null; /** As `ChangedWord.uncapitalised`. */ readonly uncapitalised?: string }[];
 }
 
 export interface SwappedSentence {
@@ -101,8 +103,8 @@ export interface SwappedSentence {
 
 /**
  * Why a phrase the merge makes is not written. `context`: the rules do not make a word in the context it stands in.
- * `spelling`: the orthography states no `spell` and the body does not write the word. `case`: a word that opened with
- * a capital would open without. `beside`: a neighbour chooses a word's spelling, `writing.beside` does not say how, and
+ * `spelling`: the orthography states no `spell` and the body does not write the word. `case`: a word would be
+ * written small where the one it replaces has a capital that is neither its own nor its place's. `beside`: a neighbour chooses a word's spelling, `writing.beside` does not say how, and
  * the body writes no two such words together. `before`: the word before is written in more than one way, and the body
  * does not show which goes before this one. `never`: the orthography never writes two of its words side by side.
  */
@@ -246,6 +248,16 @@ export const openBody = (scribe: Scribe, sentences: readonly Sentence[]): Body =
     return tokens.flatMap((t): (number | string)[] => (t.lexemes !== undefined ? [(n += 1)] : isSpace(t.text) ? [] : [t.text]));
   };
 
+  /** Whether word `n` opens a sentence: nothing stands before it but marks, or a mark that ends one does. */
+  const opensAt = (stream: readonly (number | string)[], n: number): boolean => {
+    for (let i = stream.indexOf(n) - 1; i >= 0; i--) {
+      const x = stream[i] as number | string;
+      if (typeof x === "number") return false;
+      if (Array.from(x).some((mark) => STOPS.has(mark))) return true;
+    }
+    return true;
+  };
+
   /** Each sentence as a phrase, with what each word is made as there. */
   const opened = sentences.map((tokens) => {
     const sites = tokens.filter((t) => t.lexemes !== undefined);
@@ -377,7 +389,8 @@ export const openBody = (scribe: Scribe, sentences: readonly Sentence[]): Body =
       const sure = variant.words.every((w) => {
         const key = lexemesKey(w.lexemes);
         if (key === given.get(w.n)) return true;
-        const known = byLexemes.get(key)?.ranked()[0]?.value;
+        const ranked = byLexemes.get(key)?.ranked().map((x) => x.value) ?? [];
+        const known = ranked.find((x) => capital(x) === capital((sites[w.n - 1] as SentenceToken).text)) ?? ranked[0];
         if (known !== undefined) {
           put.set(w.n, known);
           return true;
@@ -394,13 +407,27 @@ export const openBody = (scribe: Scribe, sentences: readonly Sentence[]): Body =
         for (const w of variant.words) {
           const picked = written.get(w.n);
           const now = put.get(w.n) ?? (sites[w.n - 1] as SentenceToken).text;
+          const as = (x: string): string => (capital(now) && opensAt(stream, w.n) ? (writer.capital?.(x) ?? x) : x);
           // A word written as no spelling of its form is the sentence's own, and stays.
-          if (!near.has(w.n) || picked === undefined || picked.spelling === now || capital(picked.spelling) !== capital(now) || !spellings(inText!(leaning(language, w.lexemes, w.realisation).form)).has(now)) continue;
-          put.set(w.n, picked.spelling);
+          if (!near.has(w.n) || picked === undefined || as(picked.spelling) === now || capital(as(picked.spelling)) !== capital(now) || ![...spellings(inText!(leaning(language, w.lexemes, w.realisation).form))].some((x) => as(x) === now)) continue;
+          put.set(w.n, as(picked.spelling));
+        }
+      }
+      // The word that opens a sentence now takes the capital the one that opened it had.
+      const uncapitalised = new Map<number, string>();
+      if (sure && writer.capital !== undefined) {
+        const left = stream.filter((x) => typeof x !== "number" || put.get(x) !== null);
+        for (const n of left) {
+          if (typeof n !== "number" || !opensAt(left, n)) continue;
+          const now = put.get(n) ?? (sites[n - 1] as SentenceToken).text;
+          const opener = stream.slice(0, stream.indexOf(n) + 1).findLast((x): x is number => typeof x === "number" && opensAt(stream, x));
+          if (opener === undefined || !small(now) || !capital((sites[opener - 1] as SentenceToken).text)) continue;
+          uncapitalised.set(n, now);
+          put.set(n, writer.capital(now));
         }
       }
       const made = sure ? rewritten(tokens, put) : text;
-      if (made !== text && !out.some((v) => v.text === made)) out.push({ text: made, words: [...put].sort(([a], [b]) => a - b).map(([n, word]) => ({ n, text: word })) });
+      if (made !== text && !out.some((v) => v.text === made)) out.push({ text: made, words: [...put].sort(([a], [b]) => a - b).map(([n, word]) => ({ n, text: word, ...(uncapitalised.has(n) && { uncapitalised: uncapitalised.get(n) as string }) })) });
     }
     return ok(out);
   };
@@ -418,6 +445,15 @@ export const openBody = (scribe: Scribe, sentences: readonly Sentence[]): Body =
     const free = new Set<number>();
     const ways = new Map<number, readonly Way[]>();
     const moves = new Set<number>();
+    /** A word of a sentence whose capital is its place's: whatever stands there opens the sentence. */
+    const opens = new Set(swap.words.filter((w) => writer.capital !== undefined && opensAt(s.stream, w.n) && capital((s.sites[w.n - 1] as SentenceToken).text)).map((w) => w.n));
+    const placed = (n: number, text: string): string => (opens.has(n) ? (writer.capital?.(text) ?? text) : text);
+    /** What each word given its capital is without it. */
+    const uncapitalised = new Map<number, string>();
+    const place = (n: number, way: Way): Way => {
+      const text = placed(n, way.text);
+      return text === way.text ? way : { ...way, text };
+    };
     for (const w of changed) {
       const { form } = w.realisation;
       const site = s.sites[w.n - 1] as SentenceToken;
@@ -432,7 +468,7 @@ export const openBody = (scribe: Scribe, sentences: readonly Sentence[]): Body =
       let known = waysOf(w.lexemes, form);
       // A capital inside a sentence on a word the body never writes small is the word's own (a nationality), not its
       // place's: the new word is written as the body writes it inside a sentence, else as it is spelled.
-      if (w.n > 1 && capital(old) && (writes.get(s.keys[w.n - 1] as string)?.ranked() ?? []).every((x) => capital(x.value.text))) {
+      if (!opens.has(w.n) && capital(old) && (writes.get(s.keys[w.n - 1] as string)?.ranked() ?? []).every((x) => capital(x.value.text))) {
         free.add(w.n);
         const within = inside.get(wordKey(w.lexemes, form))?.ranked()[0]?.value;
         if (within !== undefined) known = [within];
@@ -450,11 +486,12 @@ export const openBody = (scribe: Scribe, sentences: readonly Sentence[]): Body =
         }
       }
       if (text === undefined) return err("spelling");
-      ways.set(w.n, unique([{ text, readings }, ...others]));
+      ways.set(w.n, unique([{ text, readings }, ...others].map((x) => place(w.n, x))));
+      if (placed(w.n, text) !== text) uncapitalised.set(w.n, text);
     }
 
-    // In place of a capital (a sentence's first word) a word the body writes only small would leave the sentence in the
-    // wrong case, and no case is changed here.
+    // In place of a capital that is neither the word's own nor given by the orthography, a word the body writes only
+    // small may be in the wrong case.
     if (changed.some((w) => !free.has(w.n) && capital((s.sites[w.n - 1] as SentenceToken).text) && small((ways.get(w.n) as readonly Way[])[0]!.text))) return err("case");
 
     const near = new Map(
@@ -477,11 +514,14 @@ export const openBody = (scribe: Scribe, sentences: readonly Sentence[]): Body =
       for (const n of [...ways.keys(), ...near.keys()]) {
         const picked = written.get(n);
         const now = chosen.get(n)?.text ?? (s.sites[n - 1] as SentenceToken).text;
-        if (picked === null || picked === undefined || picked.spelling === now || capital(picked.spelling) !== capital(now)) continue;
-        const known = (ways.get(n) ?? near.get(n) ?? []).find((x) => x.text === picked.spelling);
-        chosen.set(n, { text: picked.spelling, readings: { ...Object.fromEntries(apart.flatMap(([id]) => (chosen.get(n)?.readings[id] === undefined ? [] : [[id, chosen.get(n)!.readings[id]!]]))), ...known?.readings } });
+        if (picked === undefined) continue;
+        const spelling = placed(n, picked.spelling);
+        if (spelling === now || capital(spelling) !== capital(now)) continue;
+        const known = (ways.get(n) ?? near.get(n) ?? []).find((x) => x.text === spelling);
+        if (spelling !== picked.spelling) uncapitalised.set(n, picked.spelling);
+        chosen.set(n, { text: spelling, readings: { ...Object.fromEntries(apart.flatMap(([id]) => (chosen.get(n)?.readings[id] === undefined ? [] : [[id, chosen.get(n)!.readings[id]!]]))), ...known?.readings } });
         takes.set(n, picked.by);
-        if (picked.plain !== undefined) plain.set(n, picked.plain);
+        if (picked.plain !== undefined) plain.set(n, placed(n, picked.plain));
       }
     } else if (varies) {
       const found = together(s, new Map([...ways, ...near]), moves);
@@ -505,7 +545,7 @@ export const openBody = (scribe: Scribe, sentences: readonly Sentence[]): Body =
     const readingsOf = (n: number, way: Way): Readonly<Record<string, string>> => {
       const w = byNumber.get(n) as PhraseRealisedWord;
       const { form } = leaning(language, w.lexemes, w.realisation);
-      const by = takes.get(n) ?? inText?.(form).alternatives.find((a) => a.spelling === way.text)?.by ?? [];
+      const by = takes.get(n) ?? inText?.(form).alternatives.find((a) => a.spelling === (uncapitalised.get(n) ?? way.text))?.by ?? [];
       const made = schemes.map(([id, x]): [string, string] => [id, !x.beside || by.length === 0 ? inScheme(id, x.beside ? form : w.realisation.form).spelling : writer.choose(inScheme(id, form), by, layer).spelling]);
       return { ...Object.fromEntries(made), ...way.readings };
     };
@@ -520,7 +560,7 @@ export const openBody = (scribe: Scribe, sentences: readonly Sentence[]): Body =
       text,
       words: [...chosen].sort(([a], [b]) => a - b).map(([k, way]) => {
         const w = byNumber.get(k) as PhraseRealisedWord;
-        return { n: k, text: way.text, lexemes: w.lexemes, form: w.realisation.form, readings: readingsOf(k, way) };
+        return { n: k, text: way.text, ...(uncapitalised.has(k) && placed(k, uncapitalised.get(k) as string) === way.text && { uncapitalised: uncapitalised.get(k) as string }), lexemes: w.lexemes, form: w.realisation.form, readings: readingsOf(k, way) };
       }),
       added: [...new Set(changed.flatMap((w) => w.added))],
       ...(swap.absurd === true && { absurd: true as const }),

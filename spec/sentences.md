@@ -35,6 +35,9 @@ each word that changed is written:
    then the commonest, in the case (capital or small) of the word it replaces. A word standing in one of its `contexts` is never copied from.
 2. **As `spell` writes it**, where the body does not.
 3. **A capital that is a word's own** (Slovak *Slovenka*, inside a sentence and never written small) is not given to the word put in its place.
+   A capital the old word had for opening its sentence is: whatever stands there takes it, in the locale of the orthography's `case`
+   (*Una jaba*, *Un agua*), and a word left out passes it to the next. An orthography that gives sentences no capital
+   (`capitalise: false`) has only words' own.
 4. **As its neighbours call for**, where the orthography has variations marked `beside`. If `writing.beside` says where each stands, by it, the
    words on either side too; if not, only as the body writes the two together.
 
@@ -44,11 +47,11 @@ Each answer has:
 | --- | --- |
 | `lexeme` | what was put in |
 | `text` | the sentence |
-| `words` | the words not written as before: `n`, `text`, `lexemes`, `form`, and `readings` in each of the schemes asked for |
+| `words` | the words not written as before: `n`, `text`, `uncapitalised` (its text without the capital its place gave it, where it gave one), `lexemes`, `form`, and `readings` in each of the schemes asked for |
 | `added` | lexemes the merge brought to other words |
 | `absurd` | true where a verb's frame says that it makes little sense: grammatical all the same |
 | `differs` | words the body writes as `spell` does not |
-| `variants` | the other ways to say it: `text`, and `words` written otherwise, `null` for one left out |
+| `variants` | the other ways to say it: `text`, and `words` written otherwise (`n`, `text`, `uncapitalised`), `null` for one left out |
 
 A swap that the merge makes and nothing can write is in `refused`, with `why`:
 
@@ -56,7 +59,7 @@ A swap that the merge makes and nothing can write is in `refused`, with `why`:
 | --- | --- |
 | `context` | the rules do not make the word in the context it stands in |
 | `spelling` | the orthography has no `spell`, and the body does not write the word |
-| `case` | the sentence would open with a small letter where it opened with a capital. No case is changed. |
+| `case` | the word replaced has a capital that is neither its own nor its place's, and the body writes the new one only small |
 | `beside` | a neighbour chooses a spelling, `writing.beside` does not say how, and the body never writes two such words together |
 | `before` | the word before is written in several ways (Slovak *v*, *vo*), and the body does not show which goes before this one |
 | `never` | the orthography never writes two of its words side by side (Spanish *de el*) |
@@ -66,5 +69,5 @@ A swap that the merge makes and nothing can write is in `refused`, with `why`:
 `sentence-variants` answers, for each sentence, every other order and choice of words that says the same (`phrase-variants`), written. A
 word is written as the body writes its lexemes, else as `spell` does, and then only where the word it replaces was written so.
 Beside a word left out or written otherwise, a word has a new neighbour and takes the spelling `writing.beside` calls for (Greek *τίνες ἐσμὲν ἡμεῖς*, *τίνες ἐσμέν*).
-No capital is moved, so a variant without its first word opens as its second is written. With `open`, words take each value that nothing in the sentence settles: *ana* "I" in Arabic, a man or a woman. A sentence
+A variant without its first word opens with a capital where the sentence did (*Yo bebí agua*, *Bebí agua*). With `open`, words take each value that nothing in the sentence settles: *ana* "I" in Arabic, a man or a woman. A sentence
 put together by a swap has its variants with `open`.

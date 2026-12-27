@@ -17,7 +17,7 @@ type Beside = NonNullable<Writing["beside"]>[number];
 type Neighbour = NonNullable<Beside["next"]>;
 
 /** The marks that end a sentence, as an asker writes them: the next word opens another. */
-const STOPS = new Set([".", "?", "!"]);
+export const STOPS: ReadonlySet<string> = new Set([".", "?", "!"]);
 
 /** A word as its sentence has it. */
 export interface BesideWord {
@@ -71,6 +71,8 @@ export interface Writer {
   /** `wordMark`: what the asker writes between words where the orthography writes nothing it can see (a U+200B). */
   readonly sentence: (words: readonly SentenceWord[], wordMark?: string) => WrittenSentence;
   readonly never: (word: string, next: string) => boolean;
+  /** A word as it opens a sentence, with a capital in the orthography's locale; absent where the orthography gives none. */
+  readonly capital?: (word: string) => string;
 }
 
 /** The ids of the spelling's alternatives a sentence chooses (`beside: true`): the orthography's own and, in a layer, the layer's. */
@@ -250,6 +252,7 @@ export const compileWriting = (orthography: Orthography): Result<Writer, readonl
     choose: (spelled, takes, layer) => chooseSpelling(spelled, takes, besideIds(orthography, layer)),
     beside,
     sentence,
+    ...(locale !== undefined && { capital }),
     never: (word, next) => nevers.some((n) => n.word?.(word) === true && n.next?.(next) === true),
   });
 };

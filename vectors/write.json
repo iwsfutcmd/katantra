@@ -721,6 +721,41 @@
    "note": "Each sentence opens by the mark that closes it."
   },
   {
+   "id": "write/sentence/tr",
+   "op": "write-sentence",
+   "args": {
+    "orthography": "tr-Latn/standard",
+    "words": [
+     {
+      "text": "iyi",
+      "closing": "."
+     },
+     {
+      "text": "ılık",
+      "closing": "."
+     }
+    ]
+   },
+   "expected": {
+    "text": "İyi. Ilık.",
+    "words": [
+     {
+      "text": "İyi",
+      "capitalised": true,
+      "tail": "",
+      "binds": ""
+     },
+     {
+      "text": "Ilık",
+      "capitalised": true,
+      "tail": "",
+      "binds": ""
+     }
+    ]
+   },
+   "note": "A capital in the orthography's own locale: Turkish i is İ, ı is I."
+  },
+  {
    "id": "write/sentence/chg",
    "op": "write-sentence",
    "args": {
