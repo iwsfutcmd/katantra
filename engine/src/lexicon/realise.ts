@@ -1179,6 +1179,12 @@ export const realise = (lang: CompiledLanguage, lexeme: string, cell: UdFeatures
       const missing = lang.lexemes.get(lexemeId(got.error.lexeme));
       if (missing !== undefined && missing.id !== base.id && !(missing.allomorphs ?? []).some((m) => m.none === true)) return err({ kind: "no-rule", cell });
     }
+    // A form no lexeme has on this base, where another would have given the cell but that the base stores none (`on.stored`:
+    // apc bet, of neither class of the sound plural and with no broken one given): that is why there is no word.
+    if (found !== undefined && !got.ok && got.error.kind === "form" && lexemeId(got.error.lexeme) !== base.id) {
+      const why = unstored(lang, base, cell, options.blocking !== false);
+      if (why !== undefined) return err(why);
+    }
     // Listed strict, a cell its lexemes say nothing of (none writes a letter or chooses the stem, no rewrite runs,
     // no stored form stands there) is no-rule, unless it is the citation cell: a noun's plural is never its singular.
     if (options.strict === true && found !== undefined && got.ok && got.value.inflected !== true && got.value.steps.length === 0 && got.value.status === "given") {
@@ -1765,6 +1771,24 @@ const hostOf = (base: Lexeme, lexeme: Lexeme, others: UdFeatures, word: UdFeatur
 
 const verdictOf = (base: Lexeme, lexeme: Lexeme, others: UdFeatures, word: UdFeatures, required: ReadonlySet<string>, blocking: boolean, stems: CompiledLanguage["stems"], ids: ReadonlySet<string>): Verdict =>
   hostOf(base, lexeme, others, word, required, blocking, stems, ids)?.verdict ?? TAKES;
+
+/**
+ * The refusal of a lexeme that merges only onto a base with a form of its own for what it brings (`on.stored`), where this
+ * base stores none for a cell: the first such lexeme, in id order, that brings values of the cell alone. Undefined where
+ * none is refused so.
+ */
+const unstored = (lang: CompiledLanguage, base: Lexeme, cell: UdFeatures, blocking: boolean): RealiseError | undefined => {
+  const own = lang.own.get(base.id) ?? base.feats ?? {};
+  const brings = (l: Lexeme): boolean => {
+    const values = Object.entries(l.realises ?? {});
+    return l.on !== undefined && values.length > 0 && values.every(([f, v]) => cell[f] === v && own[f] !== v);
+  };
+  for (const lexeme of [...lang.lexemes.values()].filter(brings).sort((a, b) => (a.id < b.id ? -1 : a.id > b.id ? 1 : 0))) {
+    const verdict = verdictOf(base, lexeme, othersOf(cell, {}, lexeme), cell, new Set(), blocking, lang.stems, new Set([base.id]));
+    if (verdict.kind === "refuses" && verdict.error.kind === "attach" && verdict.error.stored === true) return verdict.error;
+  }
+  return undefined;
+};
 
 /** The values of a word but those one of its lexemes brings: what that lexeme's `on` is read against. */
 const othersOf = (cell: UdFeatures, by: Readonly<Record<string, string>>, lexeme: Lexeme): UdFeatures =>

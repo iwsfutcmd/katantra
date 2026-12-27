@@ -1127,6 +1127,62 @@
     }
    },
    "note": "Form VII's present (Kline p. 90: yenkeser). REVIEW."
+  },
+  {
+   "id": "realise/apc/bet/plural-not-given",
+   "op": "realise",
+   "args": {
+    "lang": "apc",
+    "lexeme": "lexeme:bet",
+    "cell": {
+     "Number": "Plur"
+    }
+   },
+   "expected": {
+    "ok": false,
+    "error": {
+     "kind": "attach",
+     "lexeme": "lexeme:pl.noun",
+     "stored": true
+    }
+   },
+   "note": "No plural of bet is given: the sound plural has no form on it and the broken one needs one stored, which is the reason named. The cell has no word, never the singular in its place."
+  },
+  {
+   "id": "realise/apc/bet/singular",
+   "op": "realise",
+   "args": {
+    "lang": "apc",
+    "lexeme": "lexeme:bet",
+    "cell": {
+     "Number": "Sing"
+    }
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "بٜيت"
+    }
+   },
+   "note": "Its singular is there all the same."
+  },
+  {
+   "id": "realise/apc/marra/plural",
+   "op": "realise",
+   "args": {
+    "lang": "apc",
+    "lexeme": "lexeme:marra",
+    "cell": {
+     "Number": "Plur"
+    }
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "مَرَّ+ات"
+    }
+   },
+   "note": "The sound plural of a noun of its class: the broken plural's refusal does not stand in its way."
   }
  ]
 }
