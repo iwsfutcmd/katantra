@@ -4,11 +4,12 @@
  * The operations are listed in spec/operations.md.
  */
 import { FORMAT, openGrammar, piecesOf, schemeAsOrthography, soundOf, spellerOf, type Grammar, type GrammarFile, type Overlay } from "./grammar.ts";
-import type { LanguageDeclaration, Lexicon, Notation, Orthography, UdFeatures } from "./generated/schema.ts";
+import type { LanguageDeclaration, Lexicon, Notation, Orthography, ReadingScheme, UdFeatures } from "./generated/schema.ts";
 import type { WordForm } from "./form.ts";
 import { findHeads, phraseVariants, putsAt, realisePhrase, swapsAt, type PhraseWord } from "./lexicon/phrase.ts";
 import { atomInventory, compileLanguage, paradigm, realise, realiseToken, type CompiledLanguage, type RealiseOptions, type WrittenLexeme } from "./lexicon/realise.ts";
 import { frameRoles } from "./lexicon/roles.ts";
+import { compileRewrite, compileSchemeRewrite, type Rewrite, type RewriteTo } from "./lexicon/rewrite.ts";
 import { spell, type Speller } from "./lexicon/spell.ts";
 import { glossLabel, type Labelled } from "./lexicon/gloss-label.ts";
 import type { ReadingProjection } from "./project/reading.ts";
@@ -98,6 +99,12 @@ export const createHost = (): Host => {
     return typeof source === "string" ? withOrthography(source).sound(source) : once(["sound", source], () => soundOf(source as Orthography));
   };
   const scheme = (a: Request): ReadingProjection => withScheme(text(a, "scheme")).scheme(text(a, "scheme"));
+  /** A scheme's own statement (`scheme`, `to`), or one given whole (`statement`). */
+  const rewriter = (a: Request): ReturnType<typeof compileRewrite> => {
+    if (a["statement"] !== undefined) return once(["rewrite", a["statement"]], () => compileRewrite(a["statement"] as Rewrite, "the statement"));
+    const id = text(a, "scheme");
+    return once(["rewrite", id, text(a, "to")], () => compileSchemeRewrite(withScheme(id).file.schemes[id] as ReadingScheme, text(a, "to") as RewriteTo));
+  };
   const words = (a: Request): PhraseWord[] => {
     if (!Array.isArray(a["words"])) throw new Error('"words" must be an array of { n, lexemes, head?, rel? }');
     return a["words"] as PhraseWord[];
@@ -146,6 +153,13 @@ export const createHost = (): Host => {
     "reading-spells": (a) => scheme(a).spells(text(a, "reading"), text(a, "spelling")) ?? null,
     "reading-variants": (a) => scheme(a).variants(text(a, "reading"), optional(a, "spelling")),
     "reading-open": (a) => scheme(a).open(text(a, "reading"), optional(a, "spelling")),
+    rewrite: (a) => {
+      const made = rewriter(a);
+      if (!made.ok) throw new Error(made.error.join("; "));
+      const done = made.value.rewrite(text(a), a["take"] as readonly string[] | undefined);
+      if (!done.ok) throw new Error(done.error);
+      return done.value;
+    },
     // Text
     graphemes: (a) => graphemes(text(a)),
     "case-fold": (a) => caseFold(text(a), text(a, "locale")),

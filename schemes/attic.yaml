@@ -1,6 +1,6 @@
 # Attic Greek as spelled, with each α, ι, υ outside a diphthong marked long (ᾱ) or short (ᾰ) unless a
 # circumflex or a subscript settles it (ADR 0087). Every word token of grc pins it; voices say it
-# as reconstructed (nabu/audio/attic.py), never as Modern Greek. A word card cites the word with an
+# as reconstructed (`rewrites.ipa`), never as Modern Greek. A word card cites the word with an
 # acute where a sentence has its grave.
 id: attic
 names:
@@ -8,7 +8,7 @@ names:
     scheme: Attic (vowel lengths marked)
 language: grc
 lang: grc-Grek
-# A learner still learning the alphabet reads it in Latin letters (ADR 0133): nabu.greek_translit, the lengths kept
+# A learner still learning the alphabet reads it in Latin letters (ADR 0133): `rewrites.latin`, the lengths kept
 # (χώρᾱ chōrā, ᾰ̓γορᾱ́ agorā).
 latin: grc-Latn/romanized
 # REVIEW: how a reading is written from a lexical form (the notation is the Attic reading: languages/grc/notes/rules.md), read by
@@ -82,3 +82,101 @@ correspondences:
   - { says: "ῡ\u0314\u0301", written: ["ὕ"], kind: fixed, loses: ["ῠ\u0314\u0301"] }
   - { says: "ῡ\u0313\u0300", written: ["ὒ"], kind: fixed, loses: ["ῠ\u0313\u0300"] }
   - { says: "ῡ\u0314\u0300", written: ["ὓ"], kind: fixed, loses: ["ῠ\u0314\u0300"] }
+# How a reading is said, written in Latin letters, turned back to its spelling, and cited. REVIEW
+rewrites:
+  # Classical Attic as reconstructed (van Emde Boas et al., The Cambridge Grammar of Classical Greek, 2019, §§ 1.14-33):
+  # φ θ χ are aspirated stops, never fricatives; ζ [zd]; γ [ŋ] before a velar; the rough breathing [h]; ει and ου long
+  # vowels; a doubled letter long. The accent was one of pitch (§ 24.1-2), marked on its vowel: the acute a high pitch, the
+  # circumflex one that falls, the grave a lower one.
+  ipa:
+    fold: grc
+    decompose: true
+    takes:
+      # Syllables, each with a vowel whose length is settled, or a word elided to its consonant (δ’).
+      pieces: "(({C}{M}?)*({P}{U}{X}*|{Q}{I}{X}*|[εηοω]{M}*|[αιυ]{X}*{L}{M}*|[αιυ]\u0308{X}*{L}{M}*)({C}{M}?|{A})*|{C}{C}*{A})"
+      else: a Greek word, with a macron or a breve on each α, ι and υ whose length no diphthong, circumflex or iota subscript settles
+    sets:
+      C: "[βγδζθκλμνξπρσςτφχψ]"
+      V: "[αεηιουω]"
+      LETTER: "[αβγδεζηθικλμνξοπρσςτυφχψω]"
+      A: "[’ʼ᾽᾿'\\-]"
+      # What a diphthong in υ, and one in ι, may begin with.
+      P: "[αεηο]"
+      Q: "[αεου]"
+      U: "[υ]"
+      I: "[ι]"
+      E: "[ηω]"
+      # Every mark; those the second vowel of a diphthong may have (no diaeresis); those that settle a length.
+      M: "[\u0300\u0301\u0304\u0306\u0308\u0313\u0314\u0342\u0345]"
+      X: "[\u0300\u0301\u0304\u0306\u0313\u0314\u0342]"
+      L: "[\u0304\u0306\u0342\u0345]"
+      Y: "[\u0300\u0301\u0302\u0308\u0313\u0314\u0342]"
+    rules:
+      - {find: "{A}", to: ""}
+      # A diphthong's marks stand on its second vowel: they go to the first, and the second is a glide.
+      - {find: "{P}{U}{X}?{X}?{X}?", before: "({LETTER}|$)", to: "{P}{X}{X}{X}u\u032F"}
+      - {find: "{Q}{I}{X}?{X}?{X}?", before: "({LETTER}|$)", to: "{Q}{X}{X}{X}i\u032F"}
+      - {find: "[\u0304\u0306]", before: "{X}*[iu]\u032F", to: ""}
+      - {find: "\u0342", before: "{X}*[iu]\u032F", to: "\u0302"}
+      # Elsewhere a macron, a circumflex or an iota subscript is length, and η and ω are always long.
+      - {find: "\u0306", to: ""}
+      - {find: "\u0304{Y}?{Y}?", to: "{Y}{Y}ː"}
+      - {find: "\u0342{Y}?", to: "\u0302{Y}ː"}
+      - {find: "\u0345", to: "ːi\u032F"}
+      - {find: "{E}{Y}?{Y}?{Y}?", to: "{E}{Y}{Y}{Y}ː"}
+      - {find: "ːːː?", to: "ː"}
+      # Breathings (ρ's says nothing more), and the diaeresis, which has done its work.
+      - {find: "ρ\u0314", to: "ρ"}
+      - {find: "{V}{Y}?\u0314", to: "h{V}{Y}"}
+      - {find: "[\u0308\u0313]", to: ""}
+      - {find: "ε{Y}?i\u032F", to: "ε{Y}ː"}
+      - {find: "ο{Y}?u\u032F", to: "ο{Y}ː"}
+      - {find: "γ", before: "[γκχξ]", to: "ŋ"}
+      - find: "{LETTER}"
+        map: {α: a, β: b, γ: ɡ, δ: d, ε: e, ζ: zd, η: ɛ, θ: tʰ, ι: i, κ: k, λ: l, μ: m, ν: n, ξ: ks, ο: o, π: p, ρ: r, σ: s, ς: s, τ: t, υ: y, φ: pʰ, χ: kʰ, ψ: ps, ω: ɔ}
+  # As ALA-LC and most textbooks romanize Greek, with the lengths a reading marks: η ē, ω ō, long α ι υ ā ī ȳ; υ is y, and u
+  # in a diphthong; γ is n before a velar; the rough breathing h, a diphthong's before it (οἱ hoi) and ρ's after (rh); the
+  # iota subscript written out; accents left out. A capital stays one.
+  latin:
+    decompose: true
+    sets:
+      LETTER: "[αβγδεζηθικλμνξοπρσςτυφχψωΑΒΓΔΕΖΗΘΙΚΛΜΝΞΟΠΡΣΤΥΦΧΨΩ]"
+      V: "[αεηιουωΑΕΗΙΟΥΩ]"
+      P: "[αεηοΑΕΗΟ]"
+      U: "[υ]"
+      I: "[ι]"
+      X: "[\u0300\u0301\u0304\u0306\u0313\u0314\u0342]"
+      R: "[ρΡ]"
+      E: "[εηοωΕΗΟΩ]"
+    rules:
+      - {find: "[ʼ᾽᾿']", to: "’"}
+      - {find: "{P}{U}{X}?{X}?{X}?", before: "({LETTER}|’|$)", to: "{P}{X}{X}{X}u"}
+      - {find: "{V}{I}{X}?{X}?{X}?", before: "({LETTER}|’|$)", to: "{V}{X}{X}{X}i"}
+      - {find: "υ", before: "{X}*i", to: u}
+      - {find: "Υ", before: "{X}*i", to: U}
+      - {find: "[\u0304\u0306\u0342]", before: "{X}*[iu]", to: ""}
+      - {find: "{R}\u0314", to: "{R}h"}
+      - {find: "[υu]{X}?\u0314", before: "i", to: "hu"}
+      - {find: "{V}{X}?{X}?\u0314", to: "h{V}{X}{X}"}
+      - {find: "[\u0300\u0301\u0306\u0308\u0313]", to: ""}
+      - {find: "[\u0304\u0342]", after: "{E}", to: ""}
+      - {find: "\u0345", after: "{E}", to: i}
+      - {find: "[\u0304\u0342]?\u0345", to: "\u0304i"}
+      - {find: "\u0342", to: "\u0304"}
+      - {find: "γ", before: "[γκχξ]", to: n}
+      - {find: "Γ", before: "[γκχξ]", to: N}
+      - find: "{LETTER}"
+        map: {α: a, β: b, γ: g, δ: d, ε: e, ζ: z, η: ē, θ: th, ι: i, κ: k, λ: l, μ: m, ν: n, ξ: x, ο: o, π: p, ρ: r, σ: s, ς: s, τ: t, υ: y, φ: ph, χ: ch, ψ: ps, ω: ō,
+              Α: A, Β: B, Γ: G, Δ: D, Ε: E, Ζ: Z, Η: Ē, Θ: Th, Ι: I, Κ: K, Λ: L, Μ: M, Ν: N, Ξ: X, Ο: O, Π: P, Ρ: R, Σ: S, Τ: T, Υ: Y, Φ: Ph, Χ: Ch, Ψ: Ps, Ω: Ō}
+      # A capital's breathing: the h is the capital (Ἡρόδοτος Hērodotos).
+      - {find: "h[AEIOUYĒŌ]", map: {hA: Ha, hE: He, hI: Hi, hO: Ho, hU: Hu, hY: Hy, hĒ: Hē, hŌ: Hō}}
+  # The reading without its macrons and breves.
+  spelling:
+    decompose: true
+    rules:
+      - {find: "[\u0304\u0306]", to: ""}
+  # A grave stands only before another word (CGCG § 24.2): a dictionary has the acute it replaces.
+  citation:
+    decompose: true
+    rules:
+      - {find: "\u0300", to: "\u0301"}

@@ -1,0 +1,1437 @@
+{
+ "$comment": "A reading said in IPA, written in Latin letters, turned back to its spelling or cited, and a pointed word read, by a scheme's `rewrites` (op `rewrite`; spec/rules.md): Tiberian Hebrew (Khan 2020), classical Attic, Jyutping, sitelen Lasina; then the statement itself, on statements of the vector's own.",
+ "vectors": [
+  {
+   "id": "rewrite/tiberian/ipa/1",
+   "op": "rewrite",
+   "args": {
+    "scheme": "tiberian",
+    "to": "ipa",
+    "text": "bərēʾšîṯ"
+   },
+   "expected": "băʀ̟eːˈʃiːiθ",
+   "note": "Genesis 1:1 (Khan 2020, p. 615): vocal shewa is [a], a quiescent alef is silent, resh is uvular, a long vowel in a closed syllable ends in an echo of itself."
+  },
+  {
+   "id": "rewrite/tiberian/ipa/2",
+   "op": "rewrite",
+   "args": {
+    "scheme": "tiberian",
+    "to": "ipa",
+    "text": "haššāmáyim"
+   },
+   "expected": "haʃʃɔːˈmaːjim",
+   "note": "Non-final stress where the acute marks it; a doubled letter is long."
+  },
+  {
+   "id": "rewrite/tiberian/ipa/3",
+   "op": "rewrite",
+   "args": {
+    "scheme": "tiberian",
+    "to": "ipa",
+    "text": "wayyṓʾmer"
+   },
+   "expected": "vaɟˈɟoːmɛʀ̟",
+   "note": "A doubled yod is [ɟɟ]."
+  },
+  {
+   "id": "rewrite/tiberian/ipa/4",
+   "op": "rewrite",
+   "args": {
+    "scheme": "tiberian",
+    "to": "ipa",
+    "text": "wayyṓʾmer",
+    "take": [
+     "waw"
+    ]
+   },
+   "expected": "waɟˈɟoːmɛʀ̟",
+   "note": "Vav as [w], the alternative reading of the letter."
+  },
+  {
+   "id": "rewrite/tiberian/ipa/5",
+   "op": "rewrite",
+   "args": {
+    "scheme": "tiberian",
+    "to": "ipa",
+    "text": "ʾéreṣ"
+   },
+   "expected": "ˈʔɛːʀ̟ɛsˤ"
+  },
+  {
+   "id": "rewrite/tiberian/ipa/6",
+   "op": "rewrite",
+   "args": {
+    "scheme": "tiberian",
+    "to": "ipa",
+    "text": "yəhî"
+   },
+   "expected": "jĭˈhiː",
+   "note": "Shewa is [i] before y, and takes the vowel after a guttural."
+  },
+  {
+   "id": "rewrite/tiberian/ipa/7",
+   "op": "rewrite",
+   "args": {
+    "scheme": "tiberian",
+    "to": "ipa",
+    "text": "bəyôm"
+   },
+   "expected": "bĭˈjoːom"
+  },
+  {
+   "id": "rewrite/tiberian/ipa/8",
+   "op": "rewrite",
+   "args": {
+    "scheme": "tiberian",
+    "to": "ipa",
+    "text": "rûaḥ"
+   },
+   "expected": "ˈʀ̟uːwaħ",
+   "note": "A furtive pataḥ is short and unstressed, with a glide from the vowel before it."
+  },
+  {
+   "id": "rewrite/tiberian/ipa/9",
+   "op": "rewrite",
+   "args": {
+    "scheme": "tiberian",
+    "to": "ipa",
+    "text": "rāqîaʿ"
+   },
+   "expected": "ʀ̟ɔːˈqiːjaʕ"
+  },
+  {
+   "id": "rewrite/tiberian/ipa/10",
+   "op": "rewrite",
+   "args": {
+    "scheme": "tiberian",
+    "to": "ipa",
+    "text": "śāḏeh"
+   },
+   "expected": "sɔːˈðɛː",
+   "note": "A final he that is a mater is silent; so is the y of -āyw."
+  },
+  {
+   "id": "rewrite/tiberian/ipa/11",
+   "op": "rewrite",
+   "args": {
+    "scheme": "tiberian",
+    "to": "ipa",
+    "text": "sûsāyw"
+   },
+   "expected": "suːˈsɔːɔv"
+  },
+  {
+   "id": "rewrite/tiberian/ipa/12",
+   "op": "rewrite",
+   "args": {
+    "scheme": "tiberian",
+    "to": "ipa",
+    "text": "ḥoḵmâ"
+   },
+   "expected": "ħɔχˈmɔː",
+   "note": "Qamets qatan is [ɔ], short in its closed syllable."
+  },
+  {
+   "id": "rewrite/tiberian/ipa/13",
+   "op": "rewrite",
+   "args": {
+    "scheme": "tiberian",
+    "to": "ipa",
+    "text": "kol-"
+   },
+   "expected": "kʰɔl",
+   "note": "A word bound by maqaf has no stress; k p t with dagesh are aspirated."
+  },
+  {
+   "id": "rewrite/tiberian/ipa/14",
+   "op": "rewrite",
+   "args": {
+    "scheme": "tiberian",
+    "to": "ipa",
+    "text": "bêṯ-"
+   },
+   "expected": "beːeθ",
+   "note": "Its long vowel stays long."
+  },
+  {
+   "id": "rewrite/tiberian/ipa/15",
+   "op": "rewrite",
+   "args": {
+    "scheme": "tiberian",
+    "to": "ipa",
+    "text": "mittáḥaṯ"
+   },
+   "expected": "mitˈtʰaːħaθ"
+  },
+  {
+   "id": "rewrite/tiberian/ipa/16",
+   "op": "rewrite",
+   "args": {
+    "scheme": "tiberian",
+    "to": "ipa",
+    "text": "ʾăḏōnāy"
+   },
+   "expected": "ʔăðoːˈnɔːɔj"
+  },
+  {
+   "id": "rewrite/tiberian/ipa/17",
+   "op": "rewrite",
+   "args": {
+    "scheme": "tiberian",
+    "to": "ipa",
+    "text": "šāmərû"
+   },
+   "expected": "ʃɔːɔmˈʀ̟uː",
+   "note": "Shewa is silent after a long vowel (p. 347),"
+  },
+  {
+   "id": "rewrite/tiberian/ipa/18",
+   "op": "rewrite",
+   "args": {
+    "scheme": "tiberian",
+    "to": "ipa",
+    "text": "yāḏəḵā"
+   },
+   "expected": "jɔːɔðˈχɔː"
+  },
+  {
+   "id": "rewrite/tiberian/ipa/19",
+   "op": "rewrite",
+   "args": {
+    "scheme": "tiberian",
+    "to": "ipa",
+    "text": "hāyəṯâ"
+   },
+   "expected": "hɔːɔjˈθɔː"
+  },
+  {
+   "id": "rewrite/tiberian/ipa/20",
+   "op": "rewrite",
+   "args": {
+    "scheme": "tiberian",
+    "to": "ipa",
+    "text": "sāḇəḇû"
+   },
+   "expected": "sɔːvăˈvuː",
+   "note": "unless the same letter follows,"
+  },
+  {
+   "id": "rewrite/tiberian/ipa/21",
+   "op": "rewrite",
+   "args": {
+    "scheme": "tiberian",
+    "to": "ipa",
+    "text": "hinənî"
+   },
+   "expected": "hinˈniː",
+   "note": "and silent under the first of two like letters after a short vowel (p. 352)."
+  },
+  {
+   "id": "rewrite/tiberian/ipa/22",
+   "op": "rewrite",
+   "args": {
+    "scheme": "tiberian",
+    "to": "ipa",
+    "text": "ûḇên"
+   },
+   "expected": "wuˈveːen",
+   "note": "The conjunction û- is a short [wu], and the shewa after it is silent (pp. 176-178)."
+  },
+  {
+   "id": "rewrite/tiberian/ipa/23",
+   "op": "rewrite",
+   "args": {
+    "scheme": "tiberian",
+    "to": "ipa",
+    "text": "ûḇəmôšaḇ"
+   },
+   "expected": "wuvmoːˈʃaːav"
+  },
+  {
+   "id": "rewrite/tiberian/ipa/24",
+   "op": "rewrite",
+   "args": {
+    "scheme": "tiberian",
+    "to": "ipa",
+    "text": "yiśrāʾēl"
+   },
+   "expected": "jisrˤɔːˈʔeːel",
+   "note": "Resh is [rˤ] after an alveolar, or before l or n (§ I.1.20)."
+  },
+  {
+   "id": "rewrite/tiberian/ipa/25",
+   "op": "rewrite",
+   "args": {
+    "scheme": "tiberian",
+    "to": "ipa",
+    "text": "mazrîaʿ"
+   },
+   "expected": "mazˈrˤiːjaʕ"
+  },
+  {
+   "id": "rewrite/tiberian/ipa/26",
+   "op": "rewrite",
+   "args": {
+    "scheme": "tiberian",
+    "to": "ipa",
+    "text": "ʾatt"
+   },
+   "expected": "ˈʔaːatʰ",
+   "note": "No doubling at the end of a word (p. 415)."
+  },
+  {
+   "id": "rewrite/tiberian/ipa/27",
+   "op": "rewrite",
+   "args": {
+    "scheme": "tiberian",
+    "to": "ipa",
+    "text": "hāʾôr"
+   },
+   "expected": "hɔːˈʔoːoʀ̟",
+   "note": "Genesis 1:3 (p. 615)."
+  },
+  {
+   "id": "rewrite/tiberian/ipa/28",
+   "op": "rewrite",
+   "args": {
+    "scheme": "tiberian",
+    "to": "ipa",
+    "text": "chalom"
+   },
+   "error": "from \"chalom\"",
+   "note": "No letter of the scheme."
+  },
+  {
+   "id": "rewrite/tiberian/reading/1",
+   "op": "rewrite",
+   "args": {
+    "scheme": "tiberian",
+    "to": "reading",
+    "text": "וַיֹּ֥אמֶר"
+   },
+   "expected": "wayyṓʾmer",
+   "note": "The accent says where the stress is."
+  },
+  {
+   "id": "rewrite/tiberian/reading/2",
+   "op": "rewrite",
+   "args": {
+    "scheme": "tiberian",
+    "to": "reading",
+    "text": "הַשָּׁמַ֖יִם"
+   },
+   "expected": "haššāmáyim"
+  },
+  {
+   "id": "rewrite/tiberian/reading/3",
+   "op": "rewrite",
+   "args": {
+    "scheme": "tiberian",
+    "to": "reading",
+    "text": "בְּרֵאשִׁ֖ית"
+   },
+   "expected": "bərēʾšîṯ"
+  },
+  {
+   "id": "rewrite/tiberian/reading/4",
+   "op": "rewrite",
+   "args": {
+    "scheme": "tiberian",
+    "to": "reading",
+    "text": "קָ֣רָא"
+   },
+   "expected": "qā́rāʾ",
+   "note": "A stress drawn back is kept from the text (Genesis 1:5)."
+  },
+  {
+   "id": "rewrite/tiberian/reading/5",
+   "op": "rewrite",
+   "args": {
+    "scheme": "tiberian",
+    "to": "reading",
+    "text": "לָ֑יְלָה"
+   },
+   "expected": "lā́ylâ",
+   "note": "A qamets with the accent is long, and its syllable may close."
+  },
+  {
+   "id": "rewrite/tiberian/reading/6",
+   "op": "rewrite",
+   "args": {
+    "scheme": "tiberian",
+    "to": "reading",
+    "text": "שָֽׁמְרוּ"
+   },
+   "expected": "šāmərû",
+   "note": "Meteg keeps a qamets long;"
+  },
+  {
+   "id": "rewrite/tiberian/reading/7",
+   "op": "rewrite",
+   "args": {
+    "scheme": "tiberian",
+    "to": "reading",
+    "text": "חָכְמָה"
+   },
+   "expected": "ḥoḵmâ",
+   "note": "without it, before a silent shewa, it is qamets qatan."
+  },
+  {
+   "id": "rewrite/tiberian/reading/8",
+   "op": "rewrite",
+   "args": {
+    "scheme": "tiberian",
+    "to": "reading",
+    "text": "וָלָֽיְלָה׃"
+   },
+   "expected": "wālā́yəlâ",
+   "note": "At a verse's end the last meteg is silluq, its accent (Khan p. 455)."
+  },
+  {
+   "id": "rewrite/tiberian/reading/9",
+   "op": "rewrite",
+   "args": {
+    "scheme": "tiberian",
+    "to": "reading",
+    "text": "שֵׁנִֽי׃"
+   },
+   "expected": "šēnî"
+  },
+  {
+   "id": "rewrite/tiberian/reading/10",
+   "op": "rewrite",
+   "args": {
+    "scheme": "tiberian",
+    "to": "reading",
+    "text": "לָ֚מָּה"
+   },
+   "expected": "lā́mmâ",
+   "note": "Yetiv marks its own syllable (p. 327)."
+  },
+  {
+   "id": "rewrite/tiberian/reading/11",
+   "op": "rewrite",
+   "args": {
+    "scheme": "tiberian",
+    "to": "reading",
+    "text": "כָּל־"
+   },
+   "expected": "kol-",
+   "note": "Bound by a maqaf: no stress, and qamets qatan."
+  },
+  {
+   "id": "rewrite/tiberian/reading/12",
+   "op": "rewrite",
+   "args": {
+    "scheme": "tiberian",
+    "to": "reading",
+    "text": "אֶת־"
+   },
+   "expected": "ʾeṯ-"
+  },
+  {
+   "id": "rewrite/tiberian/reading/13",
+   "op": "rewrite",
+   "args": {
+    "scheme": "tiberian",
+    "to": "reading",
+    "text": "רוּחַ"
+   },
+   "expected": "rûaḥ",
+   "note": "Matres, furtive pataḥ, mappiq, a dagesh that doubles."
+  },
+  {
+   "id": "rewrite/tiberian/reading/14",
+   "op": "rewrite",
+   "args": {
+    "scheme": "tiberian",
+    "to": "reading",
+    "text": "לָהּ"
+   },
+   "expected": "lāh"
+  },
+  {
+   "id": "rewrite/tiberian/reading/15",
+   "op": "rewrite",
+   "args": {
+    "scheme": "tiberian",
+    "to": "reading",
+    "text": "אִשָּׁה"
+   },
+   "expected": "ʾiššâ"
+  },
+  {
+   "id": "rewrite/tiberian/reading/16",
+   "op": "rewrite",
+   "args": {
+    "scheme": "tiberian",
+    "to": "reading",
+    "text": "דִּבְרֵיהֶם"
+   },
+   "expected": "diḇrêhem",
+   "note": "Stress by rule where no accent says: the heavy suffixes and -tem last,"
+  },
+  {
+   "id": "rewrite/tiberian/reading/17",
+   "op": "rewrite",
+   "args": {
+    "scheme": "tiberian",
+    "to": "reading",
+    "text": "וּשְׁמַרְתֶּם"
+   },
+   "expected": "ûšəmartem"
+  },
+  {
+   "id": "rewrite/tiberian/reading/18",
+   "op": "rewrite",
+   "args": {
+    "scheme": "tiberian",
+    "to": "reading",
+    "text": "וְשָׁמַרְתִּי"
+   },
+   "expected": "wəšāmartî",
+   "note": "the weqatal's -tî last,"
+  },
+  {
+   "id": "rewrite/tiberian/reading/19",
+   "op": "rewrite",
+   "args": {
+    "scheme": "tiberian",
+    "to": "reading",
+    "text": "שָׁמַרְתִּי"
+   },
+   "expected": "šāmártî",
+   "note": "the perfect's not;"
+  },
+  {
+   "id": "rewrite/tiberian/reading/20",
+   "op": "rewrite",
+   "args": {
+    "scheme": "tiberian",
+    "to": "reading",
+    "text": "קוּמוּ"
+   },
+   "expected": "qû́mû",
+   "note": "a hollow verb's -û and the -nâ after -ê- not."
+  },
+  {
+   "id": "rewrite/tiberian/reading/21",
+   "op": "rewrite",
+   "args": {
+    "scheme": "tiberian",
+    "to": "reading",
+    "text": "יָבֹאוּ"
+   },
+   "expected": "yāḇṓʾû"
+  },
+  {
+   "id": "rewrite/tiberian/reading/22",
+   "op": "rewrite",
+   "args": {
+    "scheme": "tiberian",
+    "to": "reading",
+    "text": "תְּשׁוּבֶינָה"
+   },
+   "expected": "təšûḇếnâ"
+  },
+  {
+   "id": "rewrite/tiberian/reading/23",
+   "op": "rewrite",
+   "args": {
+    "scheme": "tiberian",
+    "to": "reading",
+    "text": "מֶלֶךְ"
+   },
+   "expected": "méleḵ",
+   "note": "A segolate."
+  },
+  {
+   "id": "rewrite/tiberian/reading/24",
+   "op": "rewrite",
+   "args": {
+    "scheme": "tiberian",
+    "to": "reading",
+    "text": "גַּנֵּי"
+   },
+   "expected": "gannê",
+   "note": "A plural's -ê is stressed, though n stands before it as in the suffix -nî."
+  },
+  {
+   "id": "rewrite/tiberian/reading/25",
+   "op": "rewrite",
+   "args": {
+    "scheme": "tiberian",
+    "to": "reading",
+    "text": "מֶלֶךְ0"
+   },
+   "expected": "meleḵ",
+   "note": "A digit says the stress, in full vowels from the end: 0 the last (unmarked),"
+  },
+  {
+   "id": "rewrite/tiberian/reading/26",
+   "op": "rewrite",
+   "args": {
+    "scheme": "tiberian",
+    "to": "reading",
+    "text": "מֶלֶךְ1"
+   },
+   "expected": "méleḵ",
+   "note": "1 the one before it."
+  },
+  {
+   "id": "rewrite/tiberian/reading/27",
+   "op": "rewrite",
+   "args": {
+    "scheme": "tiberian",
+    "to": "reading",
+    "text": "יְהוָה"
+   },
+   "expected": "ʾăḏōnāy",
+   "note": "Read otherwise than written: the divine name,"
+  },
+  {
+   "id": "rewrite/tiberian/reading/28",
+   "op": "rewrite",
+   "args": {
+    "scheme": "tiberian",
+    "to": "reading",
+    "text": "לַיהוָה"
+   },
+   "expected": "laʾḏōnāy",
+   "note": "after a prefix,"
+  },
+  {
+   "id": "rewrite/tiberian/reading/29",
+   "op": "rewrite",
+   "args": {
+    "scheme": "tiberian",
+    "to": "reading",
+    "text": "הִוא"
+   },
+   "expected": "hîʾ",
+   "note": "and the Pentateuch's הוא."
+  },
+  {
+   "id": "rewrite/tiberian/reading/30",
+   "op": "rewrite",
+   "args": {
+    "scheme": "tiberian",
+    "to": "reading",
+    "text": "shalom"
+   },
+   "error": "from \"shalom\""
+  },
+  {
+   "id": "rewrite/attic/ipa/1",
+   "op": "rewrite",
+   "args": {
+    "scheme": "attic",
+    "to": "ipa",
+    "text": "φῐ́λος"
+   },
+   "expected": "pʰílos",
+   "note": "Aspirated stops, never fricatives."
+  },
+  {
+   "id": "rewrite/attic/ipa/2",
+   "op": "rewrite",
+   "args": {
+    "scheme": "attic",
+    "to": "ipa",
+    "text": "θεός"
+   },
+   "expected": "tʰeós"
+  },
+  {
+   "id": "rewrite/attic/ipa/3",
+   "op": "rewrite",
+   "args": {
+    "scheme": "attic",
+    "to": "ipa",
+    "text": "χώρᾱ"
+   },
+   "expected": "kʰɔ́ːraː",
+   "note": "η and ω open and long."
+  },
+  {
+   "id": "rewrite/attic/ipa/4",
+   "op": "rewrite",
+   "args": {
+    "scheme": "attic",
+    "to": "ipa",
+    "text": "ὁδός"
+   },
+   "expected": "hodós",
+   "note": "The rough breathing is [h]."
+  },
+  {
+   "id": "rewrite/attic/ipa/5",
+   "op": "rewrite",
+   "args": {
+    "scheme": "attic",
+    "to": "ipa",
+    "text": "εἰμῐ́"
+   },
+   "expected": "eːmí",
+   "note": "ει and ου are long vowels."
+  },
+  {
+   "id": "rewrite/attic/ipa/6",
+   "op": "rewrite",
+   "args": {
+    "scheme": "attic",
+    "to": "ipa",
+    "text": "οὐκ"
+   },
+   "expected": "oːk"
+  },
+  {
+   "id": "rewrite/attic/ipa/7",
+   "op": "rewrite",
+   "args": {
+    "scheme": "attic",
+    "to": "ipa",
+    "text": "οἰκῐ́ᾱ"
+   },
+   "expected": "oi̯kíaː",
+   "note": "A diphthong's second part is a glide; its breathing and accent stand on the second letter."
+  },
+  {
+   "id": "rewrite/attic/ipa/8",
+   "op": "rewrite",
+   "args": {
+    "scheme": "attic",
+    "to": "ipa",
+    "text": "αὐτός"
+   },
+   "expected": "au̯tós"
+  },
+  {
+   "id": "rewrite/attic/ipa/9",
+   "op": "rewrite",
+   "args": {
+    "scheme": "attic",
+    "to": "ipa",
+    "text": "εὑρῐ́σκω"
+   },
+   "expected": "heu̯rískɔː"
+  },
+  {
+   "id": "rewrite/attic/ipa/10",
+   "op": "rewrite",
+   "args": {
+    "scheme": "attic",
+    "to": "ipa",
+    "text": "παῖς"
+   },
+   "expected": "pâi̯s"
+  },
+  {
+   "id": "rewrite/attic/ipa/11",
+   "op": "rewrite",
+   "args": {
+    "scheme": "attic",
+    "to": "ipa",
+    "text": "πᾰῐ̈́ς"
+   },
+   "expected": "país",
+   "note": "Two vowels, by the diaeresis."
+  },
+  {
+   "id": "rewrite/attic/ipa/12",
+   "op": "rewrite",
+   "args": {
+    "scheme": "attic",
+    "to": "ipa",
+    "text": "τῷ"
+   },
+   "expected": "tɔ̂ːi̯",
+   "note": "An iota subscript is a glide after a long vowel."
+  },
+  {
+   "id": "rewrite/attic/ipa/13",
+   "op": "rewrite",
+   "args": {
+    "scheme": "attic",
+    "to": "ipa",
+    "text": "ᾄδω"
+   },
+   "expected": "áːi̯dɔː"
+  },
+  {
+   "id": "rewrite/attic/ipa/14",
+   "op": "rewrite",
+   "args": {
+    "scheme": "attic",
+    "to": "ipa",
+    "text": "ζῷον"
+   },
+   "expected": "zdɔ̂ːi̯on"
+  },
+  {
+   "id": "rewrite/attic/ipa/15",
+   "op": "rewrite",
+   "args": {
+    "scheme": "attic",
+    "to": "ipa",
+    "text": "ᾰ̓γγελος"
+   },
+   "expected": "aŋɡelos",
+   "note": "γ before a velar is [ŋ]."
+  },
+  {
+   "id": "rewrite/attic/ipa/16",
+   "op": "rewrite",
+   "args": {
+    "scheme": "attic",
+    "to": "ipa",
+    "text": "θᾰ́λᾰττᾰ"
+   },
+   "expected": "tʰálatta"
+  },
+  {
+   "id": "rewrite/attic/ipa/17",
+   "op": "rewrite",
+   "args": {
+    "scheme": "attic",
+    "to": "ipa",
+    "text": "τὸν"
+   },
+   "expected": "tòn",
+   "note": "A grave."
+  },
+  {
+   "id": "rewrite/attic/ipa/18",
+   "op": "rewrite",
+   "args": {
+    "scheme": "attic",
+    "to": "ipa",
+    "text": "ᾰ̓́νθρωπός"
+   },
+   "expected": "ántʰrɔːpós",
+   "note": "An enclitic's second acute."
+  },
+  {
+   "id": "rewrite/attic/ipa/19",
+   "op": "rewrite",
+   "args": {
+    "scheme": "attic",
+    "to": "ipa",
+    "text": "ᾰ̓λλ’"
+   },
+   "expected": "all",
+   "note": "Elided."
+  },
+  {
+   "id": "rewrite/attic/ipa/20",
+   "op": "rewrite",
+   "args": {
+    "scheme": "attic",
+    "to": "ipa",
+    "text": "δ’"
+   },
+   "expected": "d",
+   "note": "An elided monosyllable is its consonant,"
+  },
+  {
+   "id": "rewrite/attic/ipa/21",
+   "op": "rewrite",
+   "args": {
+    "scheme": "attic",
+    "to": "ipa",
+    "text": "δ"
+   },
+   "error": "from \"δ\"",
+   "note": "which needs the mark."
+  },
+  {
+   "id": "rewrite/attic/ipa/22",
+   "op": "rewrite",
+   "args": {
+    "scheme": "attic",
+    "to": "ipa",
+    "text": "φίλος"
+   },
+   "error": "from \"φίλοσ\"",
+   "note": "The length of ι is not marked."
+  },
+  {
+   "id": "rewrite/attic/ipa/23",
+   "op": "rewrite",
+   "args": {
+    "scheme": "attic",
+    "to": "ipa",
+    "text": "πρᾶγμᾰ"
+   },
+   "expected": "prâːɡma",
+   "note": "A circumflex or a subscript settles a length."
+  },
+  {
+   "id": "rewrite/attic/ipa/24",
+   "op": "rewrite",
+   "args": {
+    "scheme": "attic",
+    "to": "ipa",
+    "text": "χώρᾳ"
+   },
+   "expected": "kʰɔ́ːraːi̯"
+  },
+  {
+   "id": "rewrite/attic/latin/1",
+   "op": "rewrite",
+   "args": {
+    "scheme": "attic",
+    "to": "latin",
+    "text": "ἄνθρωπος"
+   },
+   "expected": "anthrōpos"
+  },
+  {
+   "id": "rewrite/attic/latin/2",
+   "op": "rewrite",
+   "args": {
+    "scheme": "attic",
+    "to": "latin",
+    "text": "ψυχή"
+   },
+   "expected": "psychē",
+   "note": "υ alone is y,"
+  },
+  {
+   "id": "rewrite/attic/latin/3",
+   "op": "rewrite",
+   "args": {
+    "scheme": "attic",
+    "to": "latin",
+    "text": "οὐκ"
+   },
+   "expected": "ouk",
+   "note": "and u in a diphthong."
+  },
+  {
+   "id": "rewrite/attic/latin/4",
+   "op": "rewrite",
+   "args": {
+    "scheme": "attic",
+    "to": "latin",
+    "text": "ηὗρον"
+   },
+   "expected": "hēuron"
+  },
+  {
+   "id": "rewrite/attic/latin/5",
+   "op": "rewrite",
+   "args": {
+    "scheme": "attic",
+    "to": "latin",
+    "text": "οἱ"
+   },
+   "expected": "hoi",
+   "note": "A diphthong's rough breathing comes first."
+  },
+  {
+   "id": "rewrite/attic/latin/6",
+   "op": "rewrite",
+   "args": {
+    "scheme": "attic",
+    "to": "latin",
+    "text": "υἱός"
+   },
+   "expected": "huios"
+  },
+  {
+   "id": "rewrite/attic/latin/7",
+   "op": "rewrite",
+   "args": {
+    "scheme": "attic",
+    "to": "latin",
+    "text": "ὑμεῖς"
+   },
+   "expected": "hymeis"
+  },
+  {
+   "id": "rewrite/attic/latin/8",
+   "op": "rewrite",
+   "args": {
+    "scheme": "attic",
+    "to": "latin",
+    "text": "ῥῆμα"
+   },
+   "expected": "rhēma"
+  },
+  {
+   "id": "rewrite/attic/latin/9",
+   "op": "rewrite",
+   "args": {
+    "scheme": "attic",
+    "to": "latin",
+    "text": "Ῥόδος"
+   },
+   "expected": "Rhodos"
+  },
+  {
+   "id": "rewrite/attic/latin/10",
+   "op": "rewrite",
+   "args": {
+    "scheme": "attic",
+    "to": "latin",
+    "text": "Αἱ"
+   },
+   "expected": "Hai"
+  },
+  {
+   "id": "rewrite/attic/latin/11",
+   "op": "rewrite",
+   "args": {
+    "scheme": "attic",
+    "to": "latin",
+    "text": "τῷ"
+   },
+   "expected": "tōi",
+   "note": "The iota subscript is written out."
+  },
+  {
+   "id": "rewrite/attic/latin/12",
+   "op": "rewrite",
+   "args": {
+    "scheme": "attic",
+    "to": "latin",
+    "text": "χώρᾳ"
+   },
+   "expected": "chōrāi"
+  },
+  {
+   "id": "rewrite/attic/latin/13",
+   "op": "rewrite",
+   "args": {
+    "scheme": "attic",
+    "to": "latin",
+    "text": "ἄγγελος"
+   },
+   "expected": "angelos",
+   "note": "γ before a velar is n."
+  },
+  {
+   "id": "rewrite/attic/latin/14",
+   "op": "rewrite",
+   "args": {
+    "scheme": "attic",
+    "to": "latin",
+    "text": "ἀλλ’"
+   },
+   "expected": "all’"
+  },
+  {
+   "id": "rewrite/attic/latin/15",
+   "op": "rewrite",
+   "args": {
+    "scheme": "attic",
+    "to": "latin",
+    "text": "ἀΐω"
+   },
+   "expected": "aiō",
+   "note": "A diaeresis: two vowels."
+  },
+  {
+   "id": "rewrite/attic/latin/16",
+   "op": "rewrite",
+   "args": {
+    "scheme": "attic",
+    "to": "latin",
+    "text": "χώρᾱ"
+   },
+   "expected": "chōrā",
+   "note": "A reading's long α ι υ are ā ī ȳ,"
+  },
+  {
+   "id": "rewrite/attic/latin/17",
+   "op": "rewrite",
+   "args": {
+    "scheme": "attic",
+    "to": "latin",
+    "text": "ᾰ̓γορᾱ́"
+   },
+   "expected": "agorā",
+   "note": "its short ones plain."
+  },
+  {
+   "id": "rewrite/attic/latin/18",
+   "op": "rewrite",
+   "args": {
+    "scheme": "attic",
+    "to": "latin",
+    "text": "ῡ̔μεῖς"
+   },
+   "expected": "hȳmeis",
+   "note": "A diphthong's length is its own."
+  },
+  {
+   "id": "rewrite/attic/latin/19",
+   "op": "rewrite",
+   "args": {
+    "scheme": "attic",
+    "to": "latin",
+    "text": "ἀγορᾶς"
+   },
+   "expected": "agorās"
+  },
+  {
+   "id": "rewrite/attic/latin/20",
+   "op": "rewrite",
+   "args": {
+    "scheme": "attic",
+    "to": "latin",
+    "text": "Κῡ́ρου"
+   },
+   "expected": "Kȳrou"
+  },
+  {
+   "id": "rewrite/attic/spelling/1",
+   "op": "rewrite",
+   "args": {
+    "scheme": "attic",
+    "to": "spelling",
+    "text": "θᾰ́λᾰττᾰ"
+   },
+   "expected": "θάλαττα"
+  },
+  {
+   "id": "rewrite/attic/spelling/2",
+   "op": "rewrite",
+   "args": {
+    "scheme": "attic",
+    "to": "spelling",
+    "text": "Σωκρᾰ́της"
+   },
+   "expected": "Σωκράτης"
+  },
+  {
+   "id": "rewrite/attic/spelling/3",
+   "op": "rewrite",
+   "args": {
+    "scheme": "attic",
+    "to": "spelling",
+    "text": "χώρᾱ"
+   },
+   "expected": "χώρα"
+  },
+  {
+   "id": "rewrite/attic/citation/1",
+   "op": "rewrite",
+   "args": {
+    "scheme": "attic",
+    "to": "citation",
+    "text": "καὶ"
+   },
+   "expected": "καί"
+  },
+  {
+   "id": "rewrite/attic/citation/2",
+   "op": "rewrite",
+   "args": {
+    "scheme": "attic",
+    "to": "citation",
+    "text": "ᾰ̓γορᾱ̀"
+   },
+   "expected": "ᾰ̓γορᾱ́"
+  },
+  {
+   "id": "rewrite/jyutping/ipa/1",
+   "op": "rewrite",
+   "args": {
+    "scheme": "jyutping",
+    "to": "ipa",
+    "text": "ngan4 hong4"
+   },
+   "expected": "ŋɐn˨˩.hɔːŋ˨˩",
+   "note": "Syllables a dot apart, each with its tone's contour."
+  },
+  {
+   "id": "rewrite/jyutping/ipa/2",
+   "op": "rewrite",
+   "args": {
+    "scheme": "jyutping",
+    "to": "ipa",
+    "text": "gwong2 zau1"
+   },
+   "expected": "kʷɔːŋ˧˥.tsɐu˥˥"
+  },
+  {
+   "id": "rewrite/jyutping/ipa/3",
+   "op": "rewrite",
+   "args": {
+    "scheme": "jyutping",
+    "to": "ipa",
+    "text": "m4 goi1"
+   },
+   "expected": "m̩˨˩.kɔːi˥˥",
+   "note": "A nasal with no vowel is syllabic."
+  },
+  {
+   "id": "rewrite/jyutping/ipa/4",
+   "op": "rewrite",
+   "args": {
+    "scheme": "jyutping",
+    "to": "ipa",
+    "text": "ng5"
+   },
+   "expected": "ŋ̍˨˧"
+  },
+  {
+   "id": "rewrite/jyutping/ipa/5",
+   "op": "rewrite",
+   "args": {
+    "scheme": "jyutping",
+    "to": "ipa",
+    "text": "hng6"
+   },
+   "expected": "hŋ̍˨˨"
+  },
+  {
+   "id": "rewrite/jyutping/ipa/6",
+   "op": "rewrite",
+   "args": {
+    "scheme": "jyutping",
+    "to": "ipa",
+    "text": "sik6 zyu1"
+   },
+   "expected": "sɪk˨.tsyː˥˥",
+   "note": "A checked syllable has its tone's shorter contour."
+  },
+  {
+   "id": "rewrite/jyutping/ipa/7",
+   "op": "rewrite",
+   "args": {
+    "scheme": "jyutping",
+    "to": "ipa",
+    "text": "jat1"
+   },
+   "expected": "jɐt˥"
+  },
+  {
+   "id": "rewrite/jyutping/ipa/8",
+   "op": "rewrite",
+   "args": {
+    "scheme": "jyutping",
+    "to": "ipa",
+    "text": "hong"
+   },
+   "error": "from \"hong\"",
+   "note": "No tone."
+  },
+  {
+   "id": "rewrite/jyutping/ipa/9",
+   "op": "rewrite",
+   "args": {
+    "scheme": "jyutping",
+    "to": "ipa",
+    "text": "hor3"
+   },
+   "error": "from \"hor3\"",
+   "note": "No such final."
+  },
+  {
+   "id": "rewrite/lasina/ipa/1",
+   "op": "rewrite",
+   "args": {
+    "scheme": "lasina",
+    "to": "ipa",
+    "text": "toki"
+   },
+   "expected": "ˈtoki"
+  },
+  {
+   "id": "rewrite/lasina/ipa/2",
+   "op": "rewrite",
+   "args": {
+    "scheme": "lasina",
+    "to": "ipa",
+    "text": "akesi"
+   },
+   "expected": "ˈakesi"
+  },
+  {
+   "id": "rewrite/lasina/ipa/3",
+   "op": "rewrite",
+   "args": {
+    "scheme": "lasina",
+    "to": "ipa",
+    "text": "linja"
+   },
+   "expected": "ˈlinja"
+  },
+  {
+   "id": "rewrite/lasina/ipa/4",
+   "op": "rewrite",
+   "args": {
+    "scheme": "lasina",
+    "to": "ipa",
+    "text": "n"
+   },
+   "expected": "ˈn"
+  },
+  {
+   "id": "rewrite/lasina/ipa/5",
+   "op": "rewrite",
+   "args": {
+    "scheme": "lasina",
+    "to": "ipa",
+    "text": "Sonja"
+   },
+   "expected": "ˈsonja",
+   "note": "A name."
+  },
+  {
+   "id": "rewrite/lasina/ipa/6",
+   "op": "rewrite",
+   "args": {
+    "scheme": "lasina",
+    "to": "ipa",
+    "text": "toky"
+   },
+   "error": "from \"ky\""
+  },
+  {
+   "id": "rewrite/lasina/ipa/7",
+   "op": "rewrite",
+   "args": {
+    "scheme": "lasina",
+    "to": "ipa",
+    "text": "pona!"
+   },
+   "error": "from \"!\""
+  },
+  {
+   "id": "rewrite/own/same",
+   "op": "rewrite",
+   "args": {
+    "statement": {
+     "sets": {
+      "C": "[bdgt]"
+     },
+     "rules": [
+      {
+       "find": "{C}{=C}",
+       "to": "{C}ː"
+      }
+     ]
+    },
+    "text": "addabt"
+   },
+   "expected": "adːabt",
+   "note": "{=C} is what the last {C} took: the same letter again."
+  },
+  {
+   "id": "rewrite/own/signs",
+   "op": "rewrite",
+   "args": {
+    "statement": {
+     "rules": [
+      {
+       "find": "a",
+       "to": "b"
+      }
+     ]
+    },
+    "text": "a+a=a"
+   },
+   "expected": "b+b=b",
+   "note": "+ and = are signs like any other here."
+  },
+  {
+   "id": "rewrite/own/fold",
+   "op": "rewrite",
+   "args": {
+    "statement": {
+     "fold": "tr",
+     "rules": [
+      {
+       "find": "ı",
+       "to": "i"
+      }
+     ]
+    },
+    "text": "IĞDIR"
+   },
+   "expected": "iğdir",
+   "note": "Folded in its locale first."
+  },
+  {
+   "id": "rewrite/own/take",
+   "op": "rewrite",
+   "args": {
+    "statement": {
+     "rules": [
+      {
+       "find": "v",
+       "to": "v",
+       "alternatives": [
+        {
+         "id": "w",
+         "to": "w"
+        },
+        {
+         "id": "b",
+         "to": "b"
+        }
+       ]
+      }
+     ]
+    },
+    "text": "ava",
+    "take": [
+     "b"
+    ]
+   },
+   "expected": "aba",
+   "note": "An alternative taken by its id."
+  },
+  {
+   "id": "rewrite/own/takes",
+   "op": "rewrite",
+   "args": {
+    "statement": {
+     "takes": {
+      "pieces": "[ab]",
+      "else": "a and b"
+     },
+     "rules": []
+    },
+    "text": "abcab"
+   },
+   "error": "does not take \"abcab\" from \"cab\": a and b",
+   "note": "Where a text stops being one the statement takes."
+  },
+  {
+   "id": "rewrite/own/no-name",
+   "op": "rewrite",
+   "args": {
+    "statement": {
+     "sets": {
+      "C": "[ab]"
+     },
+     "rules": [
+      {
+       "find": "{=C}",
+       "to": "a"
+      }
+     ]
+    },
+    "text": "a"
+   },
+   "error": "{=C}",
+   "note": "Nothing took a {C} before it."
+  },
+  {
+   "id": "rewrite/none",
+   "op": "rewrite",
+   "args": {
+    "scheme": "pinyin",
+    "to": "ipa",
+    "text": "hǎo"
+   },
+   "error": "pinyin states no rewrite to ipa"
+  }
+ ]
+}

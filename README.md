@@ -53,7 +53,7 @@ model from reference grammars, and REVIEW in the data marks what waits for a dec
 
 ## How it is laid out
 
-- `languages/`, `schemes/`: the grammars, in YAML. `keyboards/`: where keys are. `characters/`: tables of Chinese characters. `numbers/`: number words, 0 to 100. `words/`: lists of words, with counts, spellings and translations. `transforms/`: script to script, in CLDR's format. `schemas/`: what they may say. `vectors/`: what they must give. `languages/<lang>/notes/`: how the rules were settled (`rules.md`), and what they give, laid out for a reviewer.
+- `languages/`: the grammars, in YAML. `schemes/`: ways to write a reading, and how it is said. `keyboards/`: where keys are. `characters/`: tables of Chinese characters, and each script's full stop. `numbers/`: number words, 0 to 100. `words/`: lists of words, with counts, spellings and translations. `transforms/`: script to script, in CLDR's format. `schemas/`: what they may say. `vectors/`: what they must give. `languages/<lang>/notes/`: how the rules were settled (`rules.md`), and what they give, laid out for a reviewer.
 - `engine/`: the TypeScript engine. `python/`: the reader. `tables.yaml`: words the tables leave out.
 - `spec/`: what the data means, enough to write an engine in another language. `docs/plan.md`: what comes next.
 
@@ -87,7 +87,7 @@ Say too if you changed it. Data made by others keeps its own licence, in folders
 
 | | Licence |
 | --- | --- |
-| `characters/` | Unicode-3.0 (from Unihan), Apache-2.0 (from OpenCC) |
+| `characters/` | Unicode-3.0 (from Unihan), Apache-2.0 (from OpenCC); `full-stops.json` CC BY 4.0 |
 | `numbers/` | CC BY-SA 4.0, much of it from Wiktionary; some from CLDR (Unicode-3.0) |
 | `words/` | as each list says: CC BY-SA 4.0, CC BY 4.0 |
 | `transforms/` | Unicode-3.0 |

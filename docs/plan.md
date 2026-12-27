@@ -15,8 +15,15 @@ The test for a piece of data: is it true of the language whoever asks, or a choi
 | number words, names, word lists with counts | clips, voices, speech models, pictures, fonts |
 | what the rules rest on: sources, notes, rulings | courses' review state |
 
-1. **All of it is here** (2026-12-26). Nabu's docs/rules/*-closed.md stay there: they say in what order its courses teach the
-   closed classes.
+1. **Nearly all of the data is here** (2026-12-26), and how a reading is said (2026-12-27: `rewrites` in `schemes/`, for the four
+   schemes something says aloud). Still in Nabu:
+   - how words change beside each other is stated here and run there (6);
+   - its sentence composer (`pipeline/src/nabu/compiler/compose.py`), part of which is grammar: what may stand in place of what,
+     and what changes with it. The engine answers some of that already (`phrase-swaps`, `phrase-puts`). Where the line falls is
+     the owner's to say.
+   - Not stated anywhere yet: how the other schemes' readings are said (Pinyin, Baxter, Möllendorff, Schluessel, PUJL, the
+     Persian and Marathi transcriptions).
+   - Nabu's docs/rules/*-closed.md stay there: they say in what order its courses teach the closed classes.
 2. **It is written here** (2026-12-26). Nabu has this repository as a submodule and edits it in place. One script is
    still there: the one that makes Chagatai's vectors of the words its course writes.
 3. **The other projects' data is here** (2026-12-26): number-compare's number words (`numbers/`), transliterasi-jawa's word lists

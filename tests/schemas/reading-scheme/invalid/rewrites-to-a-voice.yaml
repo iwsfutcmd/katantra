@@ -1,0 +1,8 @@
+# A voice's own symbols are its owner's, not the scheme's.
+id: lasina
+names: { en: { scheme: sitelen Lasina } }
+language: tok
+correspondences: []
+rewrites:
+  espeak:
+    rules: [{ find: "a", to: "a" }]

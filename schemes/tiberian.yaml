@@ -1,6 +1,6 @@
 # The Tiberian reading of Biblical Hebrew (ADR 0082), in SBL transliteration: an acute on a
 # non-final stress, a final hyphen on a word bound by maqaf (šāmáyim, kol-). Every word token of hbo
-# pins it, from the Westminster Leningrad Codex; voices say it as phonemes (nabu/audio/tiberian.py),
+# pins it, from the Westminster Leningrad Codex; voices say it by `rewrites.ipa`,
 # never as Modern Hebrew text.
 id: tiberian
 names:
@@ -143,3 +143,245 @@ correspondences:
   # REVIEW: the acute (non-final stress) is part of its vowel's piece above; the hyphen of a maqaf-bound word is
   # said (the word loses its stress) and the maqaf is not part of the word's spelling.
   - { says: "-", written: [""], kind: fixed }
+# How a reading is said, and a pointed word's reading. REVIEW
+rewrites:
+  # The Tiberian Masoretes' pronunciation, after Geoffrey Khan, The Tiberian Pronunciation Tradition of Biblical Hebrew, vol. I
+  # (2020). SBL's transliteration keeps to the letters; these rules say what was heard. A breve marks a reduced vowel (shewa and
+  # the ḥaṭefs), which Khan writes plain. Not stated: gaʿya and its effects (§ I.2.5.8), half-long vowels, deḥiq and secondary
+  # stress, segol-yod [ɛː] (SBL writes it ê, as ṣere-yod), the backed pataḥ [ɑ] beside ṭ ṣ r, a syllable-final alef.
+  ipa:
+    fold: hbo
+    decompose: true
+    takes:
+      pieces: "({L}{K}?|{V}{W}?\u0301?{W}?|-$)"
+      else: a word in SBL's transliteration, with the spirants ḇ ḡ ḏ ḵ p̄ ṯ and the shewa ə, a hyphen after it where a maqaf binds it
+    sets:
+      # The letters as they come, with their marks; then each sound as one sign, which the last rule spells out.
+      L: "[ʾbgdhwzḥṭyklmnsʿpqrt{h\u0323}{t\u0323}{s\u0323}{s\u0301}{s\u030C}]"
+      K: "[\u0304\u0323\u0331\u0301\u030C]"
+      V: "[aeiouə]"
+      W: "[\u0302\u0304\u0306]"
+      # Consonants: β ḇ, ʁ ḡ, ð ḏ, χ ḵ, f p̄, θ ṯ, ħ ḥ, ʕ ʿ, ʔ ʾ, ʃ š; Ṭ, Ṣ and Ś as T, S and X.
+      C: "[bβgʁdðhwzħTjkχlmnsʕpfSqrRXʃtθʔKPDɟ]"
+      DOUBLE: "[ˑ]"
+      G: "[ʔhħʕ]"
+      # Beside these resh is alveolar.
+      ALV: "[dðzStθTsXln]"
+      Q: "[aɔeɛiou]"
+      F: "[{ɔː}{eː}{iː}{oː}{uː}aɔɛiu]"
+      # A vowel's first sign: full, shewa, furtive pataḥ (A), the u of the conjunction (U).
+      VV: "[aɔeɛiouəAU]"
+      B: "[\u0306]"
+      S: "[\u0301]"
+    rules:
+      - {find: "\u0301\u0304", to: "\u0304\u0301"}
+      # Letters not said: h after a final e ē o ō (śāḏeh), the y of -āyw, an alef no vowel follows.
+      - {find: "h", after: "[eo]\u0304?\u0301?", before: "-?$", to: ""}
+      - {find: "y", after: "a\u0304\u0301?", before: "w-?$", to: ""}
+      - {find: "ʾ", before: "([bgdhwzyklmnsʿpqrtʾ-]|$)", to: ""}
+      - find: "[ʾbgdhwzyklmnsʿpqrt]{K}?"
+        map: {ʾ: ʔ, ḇ: β, ḡ: ʁ, ḏ: ð, ḥ: ħ, ṭ: T, y: j, ḵ: χ, ʿ: ʕ, p̄: f, ṣ: S, ś: X, š: ʃ, ṯ: θ}
+      # The seven qualities (§ I.2.1). Qamets gadol, ṣere, ḥolem and a vowel with a mater are long everywhere (p. 277).
+      - find: "{V}{W}?"
+        map: {ā: ɔː, â: ɔː, e: ɛ, ē: eː, ê: eː, î: iː, o: ɔ, ō: oː, ô: oː, û: uː, ĕ: "ɛ\u0306", ŏ: "ɔ\u0306"}
+      # Shewa is silent after a long or stressed vowel (§ I.2.5.6, p. 347) unless the letter after it is the one before it
+      # (§ I.2.5.7.3); and between two like letters after a short vowel (p. 352).
+      - {find: "{C}ə{=C}", after: "[ː\u0301]", to: "{C}Ə{C}"}
+      - {find: "{C}ə{=C}", after: "[aɔɛiuə\u0306]", to: "{C}{C}"}
+      - {find: "ə", after: "[ː\u0301]{C}", to: ""}
+      - {find: "Ə", to: "ə"}
+      # A letter written twice is long, but not at the end of a word (p. 415).
+      - {find: "{C}{=C}", to: "{C}ˑ"}
+      - {find: "ˑ", before: "-?$", to: ""}
+      # The conjunction û- is a short [wu] (pp. 176-178).
+      - {find: "uː", at: start, before: "{C}", to: "WU"}
+      # A furtive pataḥ is short, with a glide from the vowel before it (pp. 298-299).
+      - {find: "a", after: "[ouː]", before: "{C}-?$", to: "A"}
+      - {find: "a", after: "[ieɛ]", before: "{C}-?$", to: "A"}
+      # Stress: where the acute is, else on the last full vowel; none on a word bound to the next.
+      - {find: "\u0301", before: "({C}|{DOUBLE}|{VV}|{B}|ː|W)*-$", to: ""}
+      - {find: "{F}", after: "^({C}|{DOUBLE}|{VV}|{B}|ː|W)*", before: "({C}|{DOUBLE}|ə|A|{Q}{B})*$", to: "{F}\u0301"}
+      - {find: "-", to: ""}
+      # Resh is uvular, and alveolar after an alveolar letter (a shewa between them, or at the end of the syllable that letter
+      # begins) and before l and n (§ I.1.20, pp. 223-231).
+      - {find: "r", after: "{ALV}{DOUBLE}?ə?", to: R}
+      - {find: "r", after: "{ALV}{DOUBLE}?{VV}[ː\u0306]?\u0301?", before: "({C}|{DOUBLE}|$)", to: R}
+      - {find: "r", before: "ə?[ln]", to: R}
+      # Shewa is [a], but the next vowel before a guttural, and [i] before y (§ I.2.5).
+      - {find: "ə", before: "{G}ɔ", to: "ɔ\u0306"}
+      - {find: "ə", before: "{G}e", to: "e\u0306"}
+      - {find: "ə", before: "{G}ɛ", to: "ɛ\u0306"}
+      - {find: "ə", before: "({G}i|j)", to: "i\u0306"}
+      - {find: "ə", before: "{G}o", to: "o\u0306"}
+      - {find: "ə", before: "{G}u", to: "u\u0306"}
+      - {find: "ə", to: "a\u0306"}
+      # A vowel is long when stressed or in an open syllable; a long one in a closed syllable ends in a short echo of itself
+      # (§ I.2.4, pp. 288-291).
+      - {find: "[aɔɛiu]\u0301", map: {á: "aː\u0301", "ɔ\u0301": "ɔː\u0301", "ɛ\u0301": "ɛː\u0301", í: "iː\u0301", ú: "uː\u0301"}}
+      - {find: "{Q}", before: "({C}?{VV}|$)", to: "{Q}ː"}
+      - {find: "{Q}ː{S}?", before: "{C}({C}|{DOUBLE}|$)", to: "{Q}ː{S}{Q}"}
+      # The glide before a furtive pataḥ.
+      - {find: "A", after: "[uo]ː\u0301?", to: "WA"}
+      - {find: "A", after: "[ieɛ]ː\u0301?", to: "jA"}
+      # Dagesh: a doubled yod is a stop (§ I.1.10, p. 201); k p t with dagesh are aspirated (pp. 204, 213, 237), and of a
+      # doubled one the second half.
+      - {find: "jˑ", to: "ɟɟ"}
+      - {find: "[kpt]ˑ", map: {kˑ: Kk, pˑ: Pp, tˑ: Dt}}
+      - {find: "{C}ˑ", to: "{C}{C}"}
+      # The stress mark goes before the consonant the syllable begins with.
+      - {find: "{C}{Q}ː\u0301", to: "\u02C8{C}{Q}ː"}
+      - {find: "{Q}ː\u0301", to: "\u02C8{Q}ː"}
+      - {find: "w", to: v, alternatives: [{id: waw, to: w}]}
+      - find: "[βgTkptKPDSrRXWUA]"
+        map: {β: v, g: ɡ, T: tˤ, S: sˤ, X: s, k: kʰ, p: pʰ, t: tʰ, K: k, P: p, D: t, r: "ʀ\u031F", R: rˤ, W: w, U: u, A: a}
+  # A pointed word's reading in SBL's transliteration, as a draft for a reader to check. The word may have the Codex's accents,
+  # which say where the stress is, and its metegs, which keep a qamets long; a maqaf (bound to the next word) or a sof pasuq
+  # may end it. A digit after the word says the stress where no accent does: 0 the last full vowel, 1 the one before it.
+  # Without either the stress is by rule (Joüon & Muraoka, A Grammar of Biblical Hebrew). The rules work on the pointed
+  # letters, with these signs put in: X sin; u, o shureq and ḥolem vav; Y, H a yod and a he that are maters; ˑ a dagesh that
+  # doubles, · a mappiq; ə, ø a shewa that is said, and one that is not; f a furtive pataḥ; q, A a qamets sure to be short,
+  # and one sure to be long; ! an accent on the stressed syllable, p a pashta; ´ the stress.
+  reading:
+    decompose: true
+    takes:
+      pieces: "({L}{MARK}*|[0-9]?[\u05BE\u05C3]?$)"
+      else: one pointed Hebrew word
+    sets:
+      L: "[א-תX]"
+      # Letters but vav.
+      LX: "[א-הז-תX]"
+      MARK: "[\u0591-\u05BD\u05BF\u05C1\u05C2\u05C4\u05C5\u05C7]"
+      BGDKPT: "[בגדכךפףת]"
+      PREFIX: "[לבכומהש]"
+      # Points; every sign for a vowel; the full ones; the others.
+      POINT: "[\u05B0-\u05BB\u05C7]"
+      SIGN: "[\u05B0-\u05BB\u05C7əøfqAS]"
+      FULL: "[\u05B4-\u05BB\u05C7uoA]"
+      LESS: "[\u05B1-\u05B3əøf]"
+      AA: "[\u05B8A]"
+      D: "[\u05BCˑ·]"
+      G: "[\u05BD]"
+      P: "[p!s]"
+      T: "[´]"
+      # All signs but an accent; but an accent and a meteg; but a stress; but a stress and a full vowel.
+      NOT-MAIN: "[א-תX\u05B0-\u05BD\u05C7əøfqASuoYHˑ·p0-9]"
+      NOT-METEG: "[א-תX\u05B0-\u05BC\u05C7əøfqASuoYHˑ·p]"
+      ANY: "[א-תX\u05B0-\u05BD\u05C7əøfqASuoYHˑ·p!s0-9]"
+      NOT-PASHTA: "[א-תX\u05B0-\u05BD\u05C7əøfqASuoYHˑ·0-9]"
+      M: "[\u05B0-\u05BD\u05C7əøfqASˑ·p!s]"
+      NOT-FULL: "[א-תX\u05B0-\u05B3\u05BC\u05BDəøfYHˑ·p]"
+    rules:
+      - {find: "[\u05BF\u05C1\u05C4\u05C5]", to: ""}
+      - {find: "ש{POINT}?{D}?{G}?\u05C2", to: "X{POINT}{D}{G}"}
+      # Of two vowels on a letter (a word written one way and read another) the last is the word's.
+      - {find: "[\u05B4-\u05B8]", before: "\u05BB", to: ""}
+      # Segolta, telisha qetana and zarqa stand on the last letter and telisha gedola and deḥi on the first, wherever the stress
+      # is; yetiv only where the first is stressed (Khan vol. I, p. 327).
+      - {find: "[\u0592\u05A0\u05A9\u05AD\u05AE]", to: ""}
+      - {find: "\u0599", to: p}
+      - {find: "[\u0591\u0593-\u0598\u059A-\u059F\u05A1-\u05A8\u05AA-\u05AC\u05AF]", to: "!"}
+      # At a verse's end the last meteg is silluq (s), its accent (p. 455); a shewa after its syllable is said (wālā́yəlâ).
+      - {find: "\u05BD", after: "^{NOT-MAIN}*", before: "{NOT-METEG}*\u05C3$", to: "\u05BDs"}
+      - {find: "\u05C3", to: ""}
+      # Read otherwise than written: the divine name with its qere, the Pentateuch's הִוא, Jerusalem.
+      - {find: "י\u05B1{M}*ה{M}*ו\u05B4{M}*ה{M}*[0-9]?", after: "^({PREFIX}{M}*)?", before: "\u05BE?$", to: "E"}
+      - {find: "י{M}*ה{M}*ו{M}*ה{M}*[0-9]?", after: "^({PREFIX}{M}*)?", before: "\u05BE?$", to: "N"}
+      - {find: "^{PREFIX}\u05B5{M}*[NE]", to: "{PREFIX}ēʾăḏōnāy"}
+      - {find: "^ו\u05BC{M}*[NE]", to: "ûʾăḏōnāy"}
+      - {find: "^{PREFIX}{M}*N", to: "{PREFIX}aʾḏōnāy"}
+      - {find: "^{PREFIX}{M}*E", to: "{PREFIX}ēʾlōhîm"}
+      - {find: "{PREFIX}", at: start, before: "[aē]", map: {ל: l, ב: b, כ: k, ו: w, מ: m, ה: h, ש: š}}
+      - {find: "N", to: "ʾăḏōnāy"}
+      - {find: "E", to: "ʾĕlōhîm"}
+      - {find: "^(ה\u05B4{M}*ו{M}*|ה{M}*ו\u05B4{M}*)א{M}*[0-9]?", before: "\u05BE?$", to: "hîʾ"}
+      - {find: "^י{M}*ר{M}*ו{M}*ש{M}*ל{M}*ם{M}*[0-9]?", before: "\u05BE?$", to: "yərûšāláyim"}
+      # Vowel letters.
+      - {find: "י", after: "{L}[\u05B4-\u05B6]{D}?{G}?{P}*", before: "({G}|{P}|{L}|[uo0-9\u05BE]|$)", to: Y}
+      - {find: "ו\u05BC", after: "(^|{LX}{D}?{G}?{P}*|ו{G}?{P}*|{L}{POINT}{D}?{G}?{P}*Y?{G}?{P}*ו\u05BC{G}?{P}*)", to: u}
+      - {find: "ו\u05B9{D}?", after: "({LX}{D}?{G}?{P}*|ו{G}?{P}*)", to: o}
+      - {find: "ה", after: "({L}{POINT}{D}?{G}?{P}*|o{G}?{P}*)", before: "{G}?{P}*[0-9]?\u05BE?$", to: H}
+      # Dagesh: a mappiq in a final he; after a vowel it doubles; elsewhere it makes a stop.
+      - {find: "ה{POINT}?\u05BC", before: "{G}?{P}*[0-9]?\u05BE?$", to: "ה{POINT}·"}
+      - {find: "{L}{POINT}?\u05BC", after: "([uoYH]|א\u05BC?|{L}[\u05B1-\u05BB\u05C7]{D}?){G}?{P}*", to: "{L}{POINT}ˑ"}
+      # Qamets before a letter with shewa is short unless an accent or a meteg marks it, or a noun's -ḵā or -ḵem follows
+      # (ləḇāḇəḵā); and before ḥaṭef qamets.
+      - {find: "{L}\u05B0", after: "\u05B8{D}?p*", before: "{D}?{G}?{P}*[ךכ]{M}*([םן]{M}*)?[0-9]?\u05BE?$", to: "{L}ə"}
+      - {find: "\u05B8", before: "{D}?p*{L}\u05B0{M}*[א-תXuoYH]", to: q}
+      - {find: "\u05B8", before: "{D}?p*{L}\u05B3", to: "\u05C7"}
+      # Shewa is silent at a word's end (both of two there); said at its start, under a doubled letter, after a silent one, and
+      # under the first of two like letters; silent before a stop and after a stressed syllable; else said after a long vowel.
+      - {find: "\u05B0", before: "({M}*{L}\u05B0)?{M}*[0-9]?\u05BE?$", to: ø}
+      - {find: "\u05B0", after: "^(u{G}?{P}*)?{L}", to: ə}
+      - {find: "\u05B0", before: "ˑ", to: ə}
+      - {find: "\u05B0", after: "\u05B0{M}*{L}", to: S}
+      - {find: "{L}\u05B0{D}?{G}?{P}?{P}?{=L}", before: "{SIGN}?({G}|{P}|{L}|[uoYH0-9\u05BE]|$)", to: "{L}ə{D}{G}{P}{P}{L}"}
+      - {find: "\u05B0", before: "{M}*{BGDKPT}{SIGN}?\u05BC", to: ø}
+      - {find: "\u05B0", after: "({L}{SIGN}{D}?|[uo]){G}?p*!p*({L}ø?{D}?{G}?{P}*|[YH]{G}?{P}*)*{L}", to: ø}
+      - {find: "\u05B0", after: "([\u05B5\u05B8\u05B9\u05BA]{D}?{G}?{P}*|[uo]{G}?{P}*|[\u05B4-\u05B6]{D}?{G}?{P}*Y{G}?{P}*|^)(א{D}?{G}?{P}*)*{L}", to: ə}
+      - {find: "\u05B0", to: ø}
+      - {find: "S", after: "ø{M}*{L}", to: ə}
+      - {find: "{L}S{G}?{P}?{P}?{=L}", before: "{SIGN}?({G}|{P}|{L}|[uoYH0-9\u05BE]|$)", to: "{L}ə{G}{P}{P}{L}"}
+      - {find: "S", to: ø}
+      - {find: "q", to: "\u05C7"}
+      - {find: "s", to: "!"}
+      # A furtive pataḥ, after a vowel.
+      - {find: "\u05B7", after: "({SIGN}{D}?|[uoY]){G}?{P}*[חע]", before: "{G}?{P}*[0-9]?\u05BE?$", to: f}
+      - {find: "\u05B7", after: "({SIGN}{D}?|[uoY]){G}?{P}*ה", before: "·", to: f}
+      # The stress. A word bound by maqaf has none.
+      - {find: "[p!0-9]", before: "({ANY}*)\u05BE$", to: ""}
+      # On the syllable with the last accent, or the first of two pashtas; with one pashta, the last.
+      - {find: "{FULL}", before: "{D}?{G}?p*!{NOT-MAIN}*$", to: "{FULL}´"}
+      - {find: "{FULL}", after: "({L}{LESS}?{D}?|[YH]){G}?p*!{NOT-FULL}*", before: "{NOT-MAIN}*$", to: "{FULL}´"}
+      - {find: "{FULL}", after: "^{ANY}*", before: "{NOT-FULL}*!{NOT-FULL}*[0-9]?$", to: "{FULL}´"}
+      - {find: "!", to: ""}
+      - {find: "{FULL}", after: "^{NOT-PASHTA}*", before: "{D}?{G}?p{ANY}*p{NOT-PASHTA}*$", to: "{FULL}´"}
+      - {find: "{FULL}", after: "^{NOT-PASHTA}*({L}{LESS}?{D}?|[YH]){G}?p({NOT-FULL}*)", before: "{ANY}*p{NOT-PASHTA}*$", to: "{FULL}´"}
+      # By the digit.
+      - {find: "{FULL}", after: "^{ANY}*", before: "{NOT-FULL}*{FULL}{NOT-FULL}*{FULL}{NOT-FULL}*2$", to: "{FULL}´"}
+      - {find: "{FULL}", after: "^{ANY}*", before: "{NOT-FULL}*{FULL}{NOT-FULL}*[12]$", to: "{FULL}´"}
+      - {find: "{FULL}", after: "^{ANY}*", before: "{NOT-FULL}*0$", to: "{FULL}´"}
+      - {find: "{FULL}", after: "^{ANY}*", before: "({NOT-FULL}*p{NOT-FULL}*|{NOT-FULL}*[1-9])$", to: "{FULL}´"}
+      - {find: "[p0-9]", to: ""}
+      - {find: "\u05B8{D}?\u05BD", to: "A{D}"}
+      - {find: "\u05BD", to: ""}
+      # By rule. The heavy suffixes on the plural noun and the perfect's -tem are stressed (diḇrêhem, šəmartem; JM § 94);
+      - {find: "\u05B6", after: "^{ANY}*([\u05B5\u05B6]{D}?Y|ø{D}?){L}", before: "{D}?({L}{LESS}?{D}?)({L}{LESS}?{D}?)*$", to: "\u05B6´"}
+      # segolates, and the narrative past with segol, before the last (méleḵ, wayyṓʾmer); báyiṯ, -áyim; náʿar, zéraʿ;
+      - {find: "{FULL}", after: "^{ANY}*", before: "{NOT-FULL}*\u05B6{D}?({L}{LESS}?{D}?)({L}{LESS}?{D}?)*$", to: "{FULL}´"}
+      - {find: "[\u05B7\u05B8A]", after: "^{ANY}*", before: "{D}?({L}{LESS}?{D}?)*י\u05B4{D}?({L}{LESS}?{D}?)({L}{LESS}?{D}?)*$", map: {"\u05B7": "\u05B7´", "\u05B8": "\u05B8´", A: "A´"}}
+      - {find: "[\u05B7\u05B6]", after: "^{ANY}*", before: "{D}?({L}{LESS}?{D}?)*([אהחע]\u05B7{D}?({L}{LESS}?{D}?)({L}{LESS}?{D}?)*|{L}\u05B7{D}?({L}{LESS}?{D}?)*[אהחע]{LESS}?{D}?)$", map: {"\u05B7": "\u05B7´", "\u05B6": "\u05B6´"}}
+      # a hollow verb's -û and the -nâ after -ê- (qû́mû, təšûḇénâ; JM § 80);
+      - {find: "[uo\u05B9\u05BA]", after: "^{ANY}*", before: "{D}?{L}{D}?u$", map: {u: u´, o: o´, "\u05B9": "\u05B9´", "\u05BA": "\u05BA´"}}
+      - {find: "[\u05B5\u05B6]", after: "^{ANY}*", before: "{D}?Yנ{AA}{D}?H$", map: {"\u05B5": "\u05B5´", "\u05B6": "\u05B6´"}}
+      # the suffixes -ḵā, -hā, -nî after a full vowel, and -nû, -hû;
+      - {find: "{FULL}", after: "^{ANY}*", before: "{D}?[ךה]{AA}{D}?$", to: "{FULL}´"}
+      - {find: "{FULL}", after: "^{ANY}*", before: "{NOT-FULL}*[נה]{D}?u$", to: "{FULL}´"}
+      - {find: "[\u05B5-\u05B8A]", after: "^{ANY}*", before: "{D}?נ\u05B4{D}?Y$", map: {"\u05B5": "\u05B5´", "\u05B6": "\u05B6´", "\u05B7": "\u05B7´", "\u05B8": "\u05B8´", A: "A´"}}
+      # the perfect's -tî and -tā, but not after the weqatal's vav (JM § 43).
+      - {find: "\u05B4", after: "^(וə|u){ANY}*(ø{D}?|[YH])ת", before: "{D}?Y$", to: "\u05B4´"}
+      - {find: "{AA}", after: "^(וə|u){ANY}*(ø{D}?|[YH])ת", before: "{D}?$", to: "{AA}´"}
+      - {find: "{FULL}", after: "^{ANY}*", before: "{NOT-FULL}*(ø{D}?|[YH])ת(\u05B4{D}?Y|{AA}{D}?)$", to: "{FULL}´"}
+      - {find: "{FULL}", after: "^{ANY}*", before: "{NOT-FULL}*$", to: "{FULL}´"}
+      # Qamets in an unstressed closed syllable is short (kol-, wayyā́qom).
+      - {find: "\u05B8", before: "{D}?(א{D}?)*[ב-תX]({SIGN}?{T}?ˑ|ø|{D}?\u05BE?$)", to: "\u05C7"}
+      # Written out. The last syllable's stress goes unmarked.
+      - {find: "´", before: "{NOT-FULL}*$", to: ""}
+      - {find: "{SIGN}{T}?{D}", to: "{D}{SIGN}{T}"}
+      - {find: "{L}{D}?f", to: "a{L}{D}"}
+      - {find: "{L}ˑ", to: "{L}\u05BC{L}\u05BC"}
+      - find: "{BGDKPT}\u05BC?"
+        map: {ב: ḇ, בּ: b, ג: ḡ, גּ: g, ד: ḏ, דּ: d, כ: ḵ, כּ: k, ך: ḵ, ךּ: k, פ: p̄, פּ: p, ף: p̄, ףּ: p, ת: ṯ, תּ: t}
+      - find: "[א-תX]"
+        map: {א: ʾ, ה: h, ו: w, ז: z, ח: ḥ, ט: ṭ, י: y, ל: l, מ: m, ם: m, נ: n, ן: n, ס: s, ע: ʿ, צ: ṣ, ץ: ṣ, ק: q, ר: r, ש: š, X: ś}
+      - {find: "[\u05BC·ø]", to: ""}
+      - {find: "\u05B4{T}?Y", to: "î{T}"}
+      - {find: "[\u05B5\u05B6]{T}?Y", to: "ê{T}"}
+      - {find: "{AA}{T}?H", to: "â{T}"}
+      - {find: "o{T}?H", to: "o{T}"}
+      - {find: "u", to: û}
+      - {find: "o", to: ô}
+      - find: "[\u05B1-\u05BB\u05C7A]"
+        map: {"\u05B1": ĕ, "\u05B2": ă, "\u05B3": ŏ, "\u05B4": i, "\u05B5": ē, "\u05B6": e, "\u05B7": a, "\u05B8": ā, "\u05B9": ō, "\u05BA": ō, "\u05BB": u, "\u05C7": o, A: ā}
+      - {find: "H", to: h}
+      - {find: "´", to: "\u0301"}
+      - {find: "\u05BE", to: "-"}

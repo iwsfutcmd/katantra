@@ -23,7 +23,7 @@ does. **The vectors** (`vectors/`) are the contract: where this text and a vecto
 | `language` | How words are built: categories, features, stems, allomorphs' conditions, sound changes, phrases (`language.schema.json`). Absent where only the spelling is described. |
 | `lexicon` | Its lexemes, affixes and clitics among them (`lexicon.schema.json`). Absent with `language`. |
 | `orthographies` | By id (`uz-Cyrl/standard`), how each writes a form, what its letters say, and which spellings are the same word (below; `orthography.schema.json`) |
-| `schemes` | By id, ways to write a reading: Jyutping, Tiberian (`reading-scheme.schema.json`) |
+| `schemes` | By id, ways to write a reading, and how one is said: Jyutping, Tiberian (`reading-scheme.schema.json`) |
 | `glossLabels` | The Leipzig abbreviations of feature values |
 
 - Text is NFC. Categories, features and relations are Universal Dependencies'. Language tags are BCP 47 and always name
@@ -51,7 +51,7 @@ the keys above yet.
 ## Beside the grammars
 
 `keyboards/<id>.yaml` says where a layout's keys are. `characters/<id>.json` holds tables of characters made from Unihan and
-OpenCC: readings, variant forms, characters only Simplified Chinese uses. Each names its source and its licence, which is not
+OpenCC: readings, variant forms, characters only Simplified Chinese uses; and `full-stops.json`, the mark that ends a sentence in each script. Each names its source and its licence, which is not
 the grammars' (`characters/README.md`).
 
 `numbers/<id>.json` holds a language's number words from 0 to 100, for many languages with no grammar here: each `text` in the script

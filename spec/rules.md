@@ -63,11 +63,12 @@ left of them is taken out at the end. The result is NFC.
 | --- | --- |
 | a character | itself; `\` before a sign of this table makes it a character |
 | `{name}`, `[…]` | one member of a set, the longest first. The statement's own sets come before the notation's. |
+| `{=name}` | what the last `{name}` before it in the pattern took, again (in a `find`): `{C}{=C}` is a doubled consonant |
 | `( … \| … )` | one of the alternatives, the first that leads to a match |
 | `?`, `*` | the piece before it once or not at all; any number of times. As much as can be is taken. |
 | `^`, `$` | a word's start, its end: nothing stands there but a space or the form's edge |
 
-There are no lookaheads, no classes such as `\w`, and no back references. `after` and `before` hold where the text beside
+There are no lookaheads, no classes such as `\w`, and no back references but `{=name}`. `after` and `before` hold where the text beside
 the match can be matched, up to it, in any way; with `at: start` the `after` begins at a word's start, and with
 `at: end` the `before` ends at a word's end. Without them `at` ties the match itself.
 
@@ -78,6 +79,22 @@ it was before the rule. In `to`, the *k*th `{name}` is what the *k*th `{name}` o
 **Free spellings.** Where a rule has `alternatives`, any place may take one of them for `to`. The spelling is the one that
 takes every `to`. The others are listed with the ids they took: where two ways lead to one text, the one with the fewest.
 No more than 4,096 are followed. `beside: true` marks a choice the words around make, not the writer.
+
+## A text rewritten: `rewrites`
+
+A scheme's `rewrites` are the same rules over a text that is no lexical form: a reading made into its sounds in IPA, its Latin
+letters, its word's spelling or its citation form, and a pointed word made into its reading. `+` and `=` are signs like any
+other there, and the sets are the statement's own. In order:
+
+1. `fold`: the text is case-folded in that locale. It is then in NFC, or in NFD with `decompose`.
+2. `takes`: the whole text must be `pieces`, one after another. If not it is refused, with the place where it stops being
+   that, and `else`. So a letter the scheme does not have, or a vowel whose length no one marked, is an error, never a guess.
+3. `rules`, each as in `spell`. Where one has `alternatives`, its `to` is written, unless the asker takes one by its id.
+4. In `ipa` alone, a tone the rules leave as the scheme writes it (`tones.marks`) becomes its contour in tone letters, from
+   `tones.values`; after a sound of `checkedAfter`, its `checked` contour.
+
+The result is NFC. A voice's own symbols (an eSpeak table, a model's phones) are not here: they are made from the IPA by
+whoever has the voice.
 
 ## Sound and readings
 

@@ -1,0 +1,10 @@
+# A scheme that says how its readings are said. Not the real lasina.
+id: lasina
+names: { en: { scheme: sitelen Lasina } }
+language: tok
+correspondences: []
+rewrites:
+  ipa:
+    fold: tok
+    takes: { pieces: "[a-z]", else: letters }
+    rules: [{ find: "[a-z]", at: start, to: "\u02C8" }]

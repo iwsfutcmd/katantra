@@ -55,6 +55,7 @@ state a spelling only), `word` (one word of a phrase, from 0), `next` and `nextT
 | `sound-spellings` | `orthography`, `text` | Other ways to write what it says |
 | `reading-spells` | `scheme`, `reading`, `spelling` | Whether, and by which correspondences, the spelling writes the reading |
 | `reading-variants`, `reading-open` | `scheme`, `reading`, `spelling`? | Readings written the same, and the places the script leaves open |
+| `rewrite` | `scheme`, `to`, `text`, `take`? | A reading as its sounds (`to: ipa`), in Latin letters (`latin`), as its word is spelled (`spelling`) or cited (`citation`), or the reading of a written word (`reading`), where the scheme states it. `take`: ids of alternatives, `["waw"]`. With `statement` for `scheme` and `to`, by rules given whole. |
 
 ## Text
 

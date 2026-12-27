@@ -528,6 +528,10 @@ export type ScriptedLangTag2 = LangTag;
  */
 export type OrthographyId1 = string & {readonly __brand: "OrthographyId"};
 /**
+ * A well-formed BCP 47 language tag in canonical case (language lowercase, Script titlecase, REGION uppercase). Extlangs and grandfathered tags are not accepted; use their canonical replacements.
+ */
+export type LangTag2 = string & {readonly __brand: "LangTag"};
+/**
  * Identifies an orthography profile: a ScriptedLangTag, a slash, and a lowercase slug.
  */
 export type OrthographyId2 = string & {readonly __brand: "OrthographyId"};
@@ -640,6 +644,7 @@ export interface SchemaIndex {
   readonly JoinedWord: JoinedWord;
   readonly ContrastSet: ContrastSet;
   readonly ReadingScheme: ReadingScheme;
+  readonly TextRewrite: TextRewrite5;
   readonly SchemeNames: SchemeNames;
   readonly Tone: Tone;
   readonly Vocalization: Vocalization;
@@ -647,14 +652,14 @@ export interface SchemaIndex {
   readonly WordList: WordList;
 }
 /**
- * A table about characters, generated from a published source whose licence it keeps (characters/<id>.json): variant forms, readings, or the characters one script variety alone uses.
+ * A table about characters (characters/<id>.json): variant forms, readings, the characters one script variety alone uses, or the mark that ends a sentence in each script. One generated from a published source keeps its licence.
  *
  * This interface was referenced by `SchemaIndex`'s JSON-Schema
  * via the `definition` "DataTable".
  */
 export interface DataTable {
   readonly id: string;
-  readonly kind: "variants" | "readings" | "charset";
+  readonly kind: "variants" | "readings" | "charset" | "full-stops";
   /**
    * Where the data came from, with version or commit.
    */
@@ -675,6 +680,18 @@ export interface DataTable {
      * @minItems 1
      */
     readonly [k: string]: readonly string[];
+  };
+  /**
+   * full-stops: script (ISO 15924) → the mark that ends its sentences; null where nothing does.
+   */
+  readonly scripts?: {
+    readonly [k: string]: string | null;
+  };
+  /**
+   * full-stops: language subtag → its mark, where it is not its script's.
+   */
+  readonly languages?: {
+    readonly [k: string]: string;
   };
   /**
    * charset: the characters, concatenated.
@@ -3052,6 +3069,16 @@ export interface ReadingScheme {
   readonly lang?: ScriptedLangTag2;
   readonly answer?: OrthographyId1;
   readonly spell?: Spell2;
+  /**
+   * How a reading is turned into something else, or got from the written word, as rules over its letters (spec/rules.md; the operation `rewrite`). Read by the engine.
+   */
+  readonly rewrites?: {
+    readonly ipa?: TextRewrite;
+    readonly latin?: TextRewrite1;
+    readonly spelling?: TextRewrite2;
+    readonly citation?: TextRewrite3;
+    readonly reading?: TextRewrite4;
+  };
   readonly latin?: OrthographyId2;
   /**
    * How a reading marks a word bound to the next, where the text binds it with a mark of its own (the Tiberian reading's final hyphen where a maqaf follows, ADR 0135): a reading ends with `mark` exactly where the next token holds `before` (`reading.bound`). A bound word is compared and filled in apart from a free one: it can read otherwise (unstressed: saʿar- before a maqaf, sáʿar free).
@@ -3094,6 +3121,10 @@ export interface ReadingScheme {
      * A character class of what marks a tone in a syllable: [0-9]. A syllable's tone is its marks; a typed answer with none has no tones.
      */
     readonly marks: string;
+    /**
+     * The sounds (IPA) that end a checked syllable, whose tone takes its `checked` contour, as a UnicodeSet: [ptk].
+     */
+    readonly checkedAfter?: string;
     /**
      * Each tone, keyed by its marks, in the order a learner meets them.
      */
@@ -3167,6 +3198,126 @@ export interface Spell2 {
   readonly rules: readonly SpellRule[];
 }
 /**
+ * A reading → its sounds in IPA. A tone mark the rules leave (Jyutping's 4) is then written as its tone's contour, from `tones`. An alternative is another way it is said, which the asker may take by its id.
+ */
+export interface TextRewrite {
+  readonly fold?: LangTag2;
+  /**
+   * true: the rules read the text decomposed (NFD).
+   */
+  readonly decompose?: boolean;
+  /**
+   * The texts the rules are for: pieces of the pattern `pieces`, one after another and nothing else (after `fold` and `decompose`). Another text is refused, with where it stops being one and `else`, which says what is asked of a text.
+   */
+  readonly takes?: {
+    readonly pieces: string;
+    readonly else: string;
+  };
+  /**
+   * Named sets of this statement.
+   */
+  readonly sets?: {
+    readonly [k: string]: UnicodeSetPattern2;
+  };
+  readonly rules: readonly SpellRule[];
+}
+/**
+ * A reading → Latin letters in the orthography `latin`, where the scheme's own text is not Latin: χώρᾱ → chōrā.
+ */
+export interface TextRewrite1 {
+  readonly fold?: LangTag2;
+  /**
+   * true: the rules read the text decomposed (NFD).
+   */
+  readonly decompose?: boolean;
+  /**
+   * The texts the rules are for: pieces of the pattern `pieces`, one after another and nothing else (after `fold` and `decompose`). Another text is refused, with where it stops being one and `else`, which says what is asked of a text.
+   */
+  readonly takes?: {
+    readonly pieces: string;
+    readonly else: string;
+  };
+  /**
+   * Named sets of this statement.
+   */
+  readonly sets?: {
+    readonly [k: string]: UnicodeSetPattern2;
+  };
+  readonly rules: readonly SpellRule[];
+}
+/**
+ * A reading → its word as written, where a reading is the spelling with something more: χώρᾱ → χώρα.
+ */
+export interface TextRewrite2 {
+  readonly fold?: LangTag2;
+  /**
+   * true: the rules read the text decomposed (NFD).
+   */
+  readonly decompose?: boolean;
+  /**
+   * The texts the rules are for: pieces of the pattern `pieces`, one after another and nothing else (after `fold` and `decompose`). Another text is refused, with where it stops being one and `else`, which says what is asked of a text.
+   */
+  readonly takes?: {
+    readonly pieces: string;
+    readonly else: string;
+  };
+  /**
+   * Named sets of this statement.
+   */
+  readonly sets?: {
+    readonly [k: string]: UnicodeSetPattern2;
+  };
+  readonly rules: readonly SpellRule[];
+}
+/**
+ * A reading or a word as a sentence has it → as a dictionary cites it: καὶ → καί.
+ */
+export interface TextRewrite3 {
+  readonly fold?: LangTag2;
+  /**
+   * true: the rules read the text decomposed (NFD).
+   */
+  readonly decompose?: boolean;
+  /**
+   * The texts the rules are for: pieces of the pattern `pieces`, one after another and nothing else (after `fold` and `decompose`). Another text is refused, with where it stops being one and `else`, which says what is asked of a text.
+   */
+  readonly takes?: {
+    readonly pieces: string;
+    readonly else: string;
+  };
+  /**
+   * Named sets of this statement.
+   */
+  readonly sets?: {
+    readonly [k: string]: UnicodeSetPattern2;
+  };
+  readonly rules: readonly SpellRule[];
+}
+/**
+ * The written word → its reading, where the spelling (nearly) settles it: בְּרֵאשִׁית → bərēʾšîṯ. What it gives is a draft for a reader to check.
+ */
+export interface TextRewrite4 {
+  readonly fold?: LangTag2;
+  /**
+   * true: the rules read the text decomposed (NFD).
+   */
+  readonly decompose?: boolean;
+  /**
+   * The texts the rules are for: pieces of the pattern `pieces`, one after another and nothing else (after `fold` and `decompose`). Another text is refused, with where it stops being one and `else`, which says what is asked of a text.
+   */
+  readonly takes?: {
+    readonly pieces: string;
+    readonly else: string;
+  };
+  /**
+   * Named sets of this statement.
+   */
+  readonly sets?: {
+    readonly [k: string]: UnicodeSetPattern2;
+  };
+  readonly rules: readonly SpellRule[];
+}
+/**
  * This interface was referenced by `SchemaIndex`'s JSON-Schema
  * via the `definition` "Tone".
  */
@@ -3190,6 +3341,33 @@ export interface Tone {
    * @maxItems 3
    */
   readonly template: readonly number[];
+}
+/**
+ * Rules run in order over a text, as an orthography's `spell` runs over a form (spec/rules.md), but over a text as it is: `+` and `=` are signs like any other. The result is NFC.
+ *
+ * This interface was referenced by `SchemaIndex`'s JSON-Schema
+ * via the `definition` "TextRewrite".
+ */
+export interface TextRewrite5 {
+  readonly fold?: LangTag2;
+  /**
+   * true: the rules read the text decomposed (NFD).
+   */
+  readonly decompose?: boolean;
+  /**
+   * The texts the rules are for: pieces of the pattern `pieces`, one after another and nothing else (after `fold` and `decompose`). Another text is refused, with where it stops being one and `else`, which says what is asked of a text.
+   */
+  readonly takes?: {
+    readonly pieces: string;
+    readonly else: string;
+  };
+  /**
+   * Named sets of this statement.
+   */
+  readonly sets?: {
+    readonly [k: string]: UnicodeSetPattern2;
+  };
+  readonly rules: readonly SpellRule[];
 }
 /**
  * Words of an orthography that leaves marks out (the vowel signs of Arabic script), with their marks: each word's spelling as it is usually written, then in full. A spelling that several words share is `ambiguous`.

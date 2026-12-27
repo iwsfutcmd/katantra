@@ -4,8 +4,9 @@ import { readdirSync, readFileSync, statSync } from "node:fs";
 import { basename, dirname, join } from "node:path";
 import { Ajv2020 } from "ajv/dist/2020.js";
 import { parse } from "yaml";
-import type { WordLists } from "../engine/src/generated/schema.ts";
+import type { ReadingScheme, WordLists } from "../engine/src/generated/schema.ts";
 import { createHost } from "../engine/src/host.ts";
+import { compileSchemeRewrite, type RewriteTo } from "../engine/src/lexicon/rewrite.ts";
 import { documents, grammarOf, languages, readSchema, ROOT, SCHEMAS } from "./sources.ts";
 
 const problems: string[] = [];
@@ -46,6 +47,16 @@ for (const { path, schema, data } of docs) {
     for (const { text } of [w, ...(w.also ?? [])]) if (text?.startsWith("*") !== proto && text !== undefined) problems.push(`${path}: ${n} is ${text}`);
   const whole = JSON.stringify(data);
   if (whole !== whole.normalize("NFC")) problems.push(`${path}: not in NFC`);
+}
+
+// A scheme's rewrites compile, whether or not a vector asks for them.
+for (const { path, schema, data } of docs) {
+  if (schema !== "reading-scheme") continue;
+  const scheme = data as ReadingScheme;
+  for (const to of Object.keys(scheme.rewrites ?? {}) as RewriteTo[]) {
+    const made = compileSchemeRewrite(scheme, to);
+    if (!made.ok) problems.push(...made.error.map((e) => `${path}: ${e}`));
+  }
 }
 
 const walk = (dir: string): readonly string[] => readdirSync(join(ROOT, dir)).filter((f) => f !== "__pycache__").flatMap((f) => (statSync(join(ROOT, dir, f)).isDirectory() ? walk(`${dir}/${f}`) : [`${dir}/${f}`]));

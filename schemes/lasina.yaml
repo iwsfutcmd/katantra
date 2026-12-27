@@ -1,6 +1,6 @@
 # sitelen Lasina: a Toki Pona word in Latin letters, the reading of its sitelen pona logograph
 # (ADR 0086), one word per logograph. Every word token of tok pins it, in both orthographies: it is
-# what tok's voices say, as eSpeak NG phonemes (nabu/audio/toki_pona.py).
+# what tok's voices say (`rewrites.ipa`).
 id: lasina
 # What the UI calls the scheme and its tones, by language (ADR 0109). The translations are an
 # LLM's drafts, made for the draft UI catalogs (ADR 0070), and await review as those do.
@@ -29,3 +29,12 @@ answer: tok-Latn/standard
 # profile's `logographs` table), never a rule of the script, and no two readings are written alike: there is no set a
 # reading card could trade within.
 correspondences: []
+# How it is said: each letter is its own IPA sign, and the first syllable of a word is stressed (Toki Pona: The Language of
+# Good, 2014). A syllable is (C)V(n); the word n is a syllable by itself. REVIEW
+rewrites:
+  ipa:
+    fold: tok
+    takes: { pieces: "({C}?{V}|n)", else: "a Toki Pona word: syllables of a consonant, a vowel and an n, the first and the last of them optional" }
+    sets: { L: "[a-z]", C: "[ptksmnljw]", V: "[aeiou]" }
+    rules:
+      - { find: "{L}", at: start, to: "\u02C8{L}" }

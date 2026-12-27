@@ -2,7 +2,7 @@
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://katantra.invalid/schemas/v1/character-table.schema.json",
   "title": "DataTable",
-  "description": "A table about characters, generated from a published source whose licence it keeps (characters/<id>.json): variant forms, readings, or the characters one script variety alone uses.",
+  "description": "A table about characters (characters/<id>.json): variant forms, readings, the characters one script variety alone uses, or the mark that ends a sentence in each script. One generated from a published source keeps its licence.",
   "type": "object",
   "required": [
     "id",
@@ -21,7 +21,8 @@
       "enum": [
         "variants",
         "readings",
-        "charset"
+        "charset",
+        "full-stops"
       ]
     },
     "source": {
@@ -56,6 +57,31 @@
           "type": "string",
           "minLength": 1
         }
+      }
+    },
+    "scripts": {
+      "description": "full-stops: script (ISO 15924) → the mark that ends its sentences; null where nothing does.",
+      "type": "object",
+      "propertyNames": {
+        "pattern": "^[A-Z][a-z]{3}$"
+      },
+      "additionalProperties": {
+        "type": [
+          "string",
+          "null"
+        ],
+        "minLength": 1
+      }
+    },
+    "languages": {
+      "description": "full-stops: language subtag → its mark, where it is not its script's.",
+      "type": "object",
+      "propertyNames": {
+        "pattern": "^[a-z]{2,3}$"
+      },
+      "additionalProperties": {
+        "type": "string",
+        "minLength": 1
       }
     },
     "chars": {
