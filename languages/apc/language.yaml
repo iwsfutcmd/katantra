@@ -107,12 +107,14 @@ phrase:
       marks: {Person: Person, Gender: Gender, Number: Number}
       unmarked:
       - {leave: [Gender, Number], as: {Gender: Fem, Number: Sing}, where: {Number: Plur}, notSemantic: person}  # deflected agreement (#474)
+      - {leave: [Gender, Number], as: {Number: Plur}, where: {Number: Dual}}  # a dual takes the plural (Kline 2022, p. 11; #16)
       or:
       - rel: nsubj
         pos: [ADJ]
         marks: {Gender: Gender, Number: Number}
         unmarked:
         - {leave: [Gender, Number], as: {Gender: Fem, Number: Sing}, where: {Number: Plur}, notSemantic: person}  # deflected agreement (#474)
+        - {leave: [Gender, Number], as: {Number: Plur}, where: {Number: Dual}}  # a dual takes the plural (Kline 2022, p. 11; #16)
       - rel: nsubj
         pos: [NOUN, PROPN, PRON, ADV, ADP, NUM, DET]
       - rel: nmod:poss
@@ -149,6 +151,11 @@ phrase:
       unmarked:
       - {leave: [Gender, Number], as: {Gender: Fem, Number: Sing}, where: {Number: Plur}, notSemantic: person}  # deflected agreement (#474)
       or:
+      - rel: amod
+        pos: [NOUN]
+        has: {Number: Dual}
+        agrees: [Definite]
+        as: {Number: Plur}  # a dual takes the plural (Kline 2022, p. 11; #16)
       - rel: amod
         pos: [NOUN]
         agrees: [Gender, Number, Definite]

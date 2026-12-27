@@ -119,6 +119,8 @@ verb, its predicate and its adjective (el siyyarat ghalyin, el siyyarat ghalye).
 non-human plural's verb feminine singular; Kline (2022), pp. 11-12, has the plural as the usual adjective for things as for
 people, and the feminine singular as possible. So the course may write either (\`unmarked\`'s \`as\`), and the accept sets
 take both. A noun names a person where its entry says \`semantic: [person]\` (ADR 0186): its plural takes the plural alone.
+A dual takes the plural (#16; Kline 2022, p. 11; REVIEW): yomen mni7in, benten ra7o. Its verb and predicate leave its
+number for the plural (\`unmarked\`), and its adjective is plural (\`as\`); never the singular.
 Not stated: the feminine plural in -at (Kline p. 12, for a few nouns; Al-Masri p. 24), which the course does not teach.
 
 To try one, open Nabu's phrase explorer in debug mode (the course's Data pages link it), or write the phrase in this page's
@@ -245,6 +247,15 @@ const VARIANTS = [
   ["people", "*wlad,pl.noun>2:nsubj *ra7,perf-3pl", "a plural that names people: the plural alone"],
   ["people-adjective", "*wlad,pl.noun *mni7,pl>1:amod", "its adjective too"],
   ["thing", "*siyyara,sg>2:nsubj *ra7,perf-3fs", "one thing: its own gender"],
+  // A dual takes the plural (#16; Kline 2022, p. 11).
+  ["dual-adjective", "*yom,dual *mni7,pl>1:amod", "a dual: its adjective is plural"],
+  ["dual-adjective-definite", "el,*yom,dual el,*mni7,pl>1:amod", "with the article"],
+  ["dual-predicate", "el,*yom,dual>2:nsubj *mni7,pl", "a dual's predicate"],
+  ["dual-past", "*bent,dual>2:nsubj *ra7,perf-3pl", "a dual's verb"],
+  ["dual-present", "*bent,dual>2:nsubj ind,impf-3,*ra7,pl.verb", "the present"],
+  ["dual-participle", "*bent,dual>2:nsubj *ra7,ptcp,pl", "a participle"],
+  ["dual-singular", "*yom,dual *mni7,ms>1:amod", "never the singular"],
+  ["dual-verb-singular", "*bent,dual>2:nsubj *ra7,perf-3fs", "nor on its verb"],
   // A composed sentence (ADR 0171) has no persons tag: ana leaves the speaker's gender open, so its predicate takes both.
   ["open-predicate", "ana>2:nsubj *fer7an,fs", "composed (open): ana says no gender, so the predicate takes either", true],
   ["open-past", "ana>2:nsubj *ra7,perf-1sg", "composed (open): the past's I says no gender, so nothing more", true],

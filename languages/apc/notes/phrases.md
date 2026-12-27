@@ -22,6 +22,8 @@ verb, its predicate and its adjective (el siyyarat ghalyin, el siyyarat ghalye).
 non-human plural's verb feminine singular; Kline (2022), pp. 11-12, has the plural as the usual adjective for things as for
 people, and the feminine singular as possible. So the course may write either (`unmarked`'s `as`), and the accept sets
 take both. A noun names a person where its entry says `semantic: [person]` (ADR 0186): its plural takes the plural alone.
+A dual takes the plural (#16; Kline 2022, p. 11; REVIEW): yomen mni7in, benten ra7o. Its verb and predicate leave its
+number for the plural (`unmarked`), and its adjective is plural (`as`); never the singular.
 Not stated: the feminine plural in -at (Kline p. 12, for a few nouns; Al-Masri p. 24), which the course does not teach.
 
 To try one, open Nabu's phrase explorer in debug mode (the course's Data pages link it), or write the phrase in this page's
@@ -190,6 +192,14 @@ subject never is. A plural that names no person has its verb, predicate or adjec
 | <bdi lang="apc-Arab" dir="rtl">ولاد راحوا</bdi>: a plural that names people: the plural alone | none |
 | <bdi lang="apc-Arab" dir="rtl">ولاد منيحين</bdi>: its adjective too | none |
 | <bdi lang="apc-Arab" dir="rtl">سيارة راحت</bdi>: one thing: its own gender | none |
+| <bdi lang="apc-Arab" dir="rtl">يومين منيحين</bdi>: a dual: its adjective is plural | none |
+| <bdi lang="apc-Arab" dir="rtl">اليومين المنيحين</bdi>: with the article | none |
+| <bdi lang="apc-Arab" dir="rtl">اليومين منيحين</bdi>: a dual's predicate | none |
+| <bdi lang="apc-Arab" dir="rtl">بنتين راحوا</bdi>: a dual's verb | none |
+| <bdi lang="apc-Arab" dir="rtl">بنتين بيروحوا</bdi>: the present | none |
+| <bdi lang="apc-Arab" dir="rtl">بنتين رايحين</bdi>: a participle | none |
+| ✗: never the singular | ✗ word |
+| ✗: nor on its verb | ✗ no-merge |
 | <bdi lang="apc-Arab" dir="rtl">أنا فرحانة</bdi>: composed (open): ana says no gender, so the predicate takes either | <bdi lang="apc-Arab" dir="rtl">أنا فرحان</bdi> |
 | <bdi lang="apc-Arab" dir="rtl">أنا رحت</bdi>: composed (open): the past's I says no gender, so nothing more | <bdi lang="apc-Arab" dir="rtl">رحت</bdi> |
 | <bdi lang="apc-Arab" dir="rtl">هي لبنانية</bdi>: composed (open): hiyye says her gender, so nothing more | none |
