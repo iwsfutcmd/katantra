@@ -184,6 +184,27 @@ labels:
 - {feats: {Degree: Cmp}, gloss: {en: 'comparative: -ší, -ejší (lepší, krajší)'}, notes: {en: 'Väčší (bigger), krajší (more beautiful), lepší (better): dobrý, lepší.'}}
 - {feats: {Degree: Sup}, gloss: {en: 'superlative: naj- (najlepší)'}, notes: {en: 'Naj- before the comparative: najväčší, najkrajší, najlepší.'}}
 - {feats: {Voice: Pass}, gloss: {en: 'passive participle: -ný, -tý (postavený)'}, notes: {en: 'Dom bol postavený v roku 1907: the house was built in 1907.'}}
+# What a lexeme has of its own, as its glossary entry says it. REVIEW.
+ownLabels:
+- {feats: {Gender: Masc}, pos: NOUN, gloss: {en: masculine}}
+- {feats: {Gender: Fem}, pos: NOUN, gloss: {en: feminine}}
+- {feats: {Gender: Neut}, pos: NOUN, gloss: {en: neuter}}
+- {feats: {Gender: Masc}, pos: PROPN, gloss: {en: masculine}}
+- {feats: {Gender: Fem}, pos: PROPN, gloss: {en: feminine}}
+- {feats: {Gender: Neut}, pos: PROPN, gloss: {en: neuter}}
+- {feats: {Animacy: Anim, Gender: Masc}, pos: NOUN, gloss: {en: masculine animate}}
+- {feats: {Animacy: Inan, Gender: Masc}, pos: NOUN, gloss: {en: masculine inanimate}}
+- {feats: {Animacy: Anim, Gender: Masc}, pos: PROPN, gloss: {en: masculine animate}}
+- {feats: {Animacy: Inan, Gender: Masc}, pos: PROPN, gloss: {en: masculine inanimate}}
+- {feats: {Aspect: Imp}, pos: VERB, gloss: {en: imperfective}}
+- {feats: {Aspect: Perf}, pos: VERB, gloss: {en: perfective}}
+- {feats: {Case: Gen}, pos: ADP, gloss: {en: takes the genitive}}
+- {feats: {Case: Dat}, pos: ADP, gloss: {en: takes the dative}}
+- {feats: {Case: Acc}, pos: ADP, gloss: {en: takes the accusative}}
+- {feats: {Case: Loc}, pos: ADP, gloss: {en: takes the locative}}
+- {feats: {Case: Ins}, pos: ADP, gloss: {en: takes the instrumental}}
+- {feats: {Case: 'Acc,Loc'}, pos: ADP, gloss: {en: takes the accusative or the locative}}
+- {feats: {Case: 'Acc,Ins'}, pos: ADP, gloss: {en: takes the accusative or the instrumental}}
 # REVIEW (the owner on #453, 2026-12-20; ADR 0186): a class of meaning, read by the phrase alone (`notSemantic` on the
 # predicate noun's host). Marked: rodina, tím. Each noun marked is REVIEW.
 semanticClasses:

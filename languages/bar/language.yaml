@@ -102,6 +102,17 @@ labels:
 - {feats: {Gender: Fem}, gloss: {en: 'feminine: di, a … -e'}, notes: {en: 'Di Mamme, a guate Suppe.'}}
 - {feats: {Gender: Neut}, gloss: {en: 'neuter: ''s, a … -s'}, notes: {en: '''s Haus, a schians Madl. Girls (Madl) and children (Kind) are neuter, as in German.'}}
 - {feats: {Number: Plur}, gloss: {en: 'plural'}, notes: {en: 'Kinder, Buabm, Heiser, Epfl: more than one. The article is di for every gender.'}}
+# What a lexeme has of its own, as its glossary entry says it. REVIEW.
+ownLabels:
+- {feats: {Gender: Masc}, pos: NOUN, gloss: {en: masculine}}
+- {feats: {Gender: Fem}, pos: NOUN, gloss: {en: feminine}}
+- {feats: {Gender: Neut}, pos: NOUN, gloss: {en: neuter}}
+- {feats: {Gender: Masc}, pos: PROPN, gloss: {en: masculine}}
+- {feats: {Gender: Fem}, pos: PROPN, gloss: {en: feminine}}
+- {feats: {Gender: Neut}, pos: PROPN, gloss: {en: neuter}}
+- {feats: {Case: Dat}, pos: ADP, gloss: {en: takes the dative}}
+- {feats: {Case: Acc}, pos: ADP, gloss: {en: takes the accusative}}
+- {feats: {Case: 'Acc,Dat'}, pos: ADP, gloss: {en: takes the accusative or the dative}}
 # The role each slot of a frame plays (ADR 0190), the first rule that fits; a slot's own `role` overrides it. REVIEW.
 roles:
 - {rel: nsubj, with: [obj], role: agent}

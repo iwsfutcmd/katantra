@@ -110,6 +110,12 @@ labels:
 - {feats: {Aspect: Perf, Gender: Fem, Mood: Ind, Number: Plur, Person: '3', Tense: Past, VerbForm: Fin}, gloss: {en: 'and they (f.) did: the narrative past, they (women)'}, was: 'form:wayyiqtol-3fp'}
 - {feats: {Gender: Fem, Number: Sing, VerbForm: Part, Voice: Pass}, gloss: {en: 'passive participle, feminine singular: done, -ed, of a woman (בְּרוּכָה ''blessed'')'}, was: 'form:ptc-pass-fs'}
 - {feats: {Definite: Cons}, gloss: {en: 'construct state: ''X of …'', the noun bound to the next (בְּתוֹךְ הַגָּן ''in the middle of the garden''; דְּבַר יְהוָה ''the word of the LORD'')'}, was: 'form:cstr'}
+# What a lexeme has of its own, as its glossary entry says it. REVIEW.
+ownLabels:
+- {feats: {Gender: Masc}, pos: NOUN, gloss: {en: masculine}}
+- {feats: {Gender: Fem}, pos: NOUN, gloss: {en: feminine}}
+- {feats: {Gender: Masc}, pos: PROPN, gloss: {en: masculine}}
+- {feats: {Gender: Fem}, pos: PROPN, gloss: {en: feminine}}
 # Merging across words (ADR 0158; notes/phrases.md; issue #64). Every role and note is REVIEW, drafted
 # 2026-12-18 from JM §§ 148-154 (the subject and the verb's agreement), 148a (adjectives), 129 (the construct).
 phrase:

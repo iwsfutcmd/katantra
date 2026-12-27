@@ -1086,6 +1086,12 @@ export interface LanguageDeclaration {
    */
   readonly labels?: readonly FeatureLabel[];
   /**
+   * What a learner is shown for a value a lexeme has of its own, in its glossary entry: a noun's gender, a verb's aspect, the case a preposition takes. `labels` name a form, often by its endings (feminine: la, una, cubana), which says nothing of a noun. Every label whose values the lexeme has names it, but one that another says more than (masculine animate, not masculine too); a value no label here names is not shown.
+   *
+   * @minItems 1
+   */
+  readonly ownLabels?: readonly FeatureLabel[];
+  /**
    * The rules the language names and has not written yet (Nabu's docs/migration-design.md: rules come after the switch, one at a time, each a file of its own with its vectors). A rule named here is its name and what a learner is shown for it: what a `construction:` KC was. A sentence names the ones it is an example of (`uses`), and a node the ones it introduces.
    */
   readonly rules?: readonly NamedRule[];

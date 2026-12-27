@@ -142,6 +142,18 @@ labels:
 - {feats: {Case: Gen, Number: Sing}, gloss: {en: 'the genitive: of, ''s (τοῦ παιδός, of the child)'}}
 - {feats: {Case: Gen, Number: Plur}, gloss: {en: 'the genitive plural: of (the) … (τῶν ἀδελφῶν, of the brothers, or of the sisters)'}}
 - {feats: {Mood: Ind, Number: Sing, Person: '1', Tense: Fut, VerbForm: Fin}, gloss: {en: 'the future, I: I will do (ἀκούσομαι, I will hear)'}}
+# What a lexeme has of its own, as its glossary entry says it. REVIEW.
+ownLabels:
+- {feats: {Gender: Masc}, pos: NOUN, gloss: {en: masculine}}
+- {feats: {Gender: Fem}, pos: NOUN, gloss: {en: feminine}}
+- {feats: {Gender: Neut}, pos: NOUN, gloss: {en: neuter}}
+- {feats: {Gender: Masc}, pos: PROPN, gloss: {en: masculine}}
+- {feats: {Gender: Fem}, pos: PROPN, gloss: {en: feminine}}
+- {feats: {Gender: Neut}, pos: PROPN, gloss: {en: neuter}}
+- {feats: {Case: Gen}, pos: ADP, gloss: {en: takes the genitive}}
+- {feats: {Case: Dat}, pos: ADP, gloss: {en: takes the dative}}
+- {feats: {Case: Acc}, pos: ADP, gloss: {en: takes the accusative}}
+- {feats: {Case: 'Acc,Gen'}, pos: ADP, gloss: {en: takes the accusative or the genitive}}
 # The role each slot of a frame plays (ADR 0190), the first rule that fits; a slot's own `role` overrides it. REVIEW.
 roles:
 - {rel: nsubj, with: [obj], role: agent}

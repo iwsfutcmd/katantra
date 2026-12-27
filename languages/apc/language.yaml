@@ -204,6 +204,12 @@ labels:
 - {feats: {Aspect: Imp, Gender: Fem, Mood: Sub, Number: Sing, Person: '2'}, gloss: {en: 't-…-i: you (to a woman, after ra7, baddik…)'}, notes: {en: 'ra7 tru7i: you''ll go. Arabic script: ت before the verb and ي after it (تروحي).'}, was: 'form:subj-2fs'}
 - {feats: {Aspect: Imp, Mood: Sub, Number: Plur, Person: '2'}, gloss: {en: 't-…-o: you (to several people, after ra7, badkon…)'}, notes: {en: 'ra7 ta3mlo: you''ll do. Arabic script: ت before the verb and وا after it (تعملوا).'}, was: 'form:subj-2pl'}
 - {feats: {Aspect: Imp, Mood: Sub, Number: Plur, Person: '3'}, gloss: {en: 'y-…-o: they (after ra7, baddon…)'}, notes: {en: 'ra7 ysefro: they''ll travel. Arabic script: ي before the verb and وا after it (يسافروا).'}, was: 'form:subj-3pl'}
+# What a lexeme has of its own, as its glossary entry says it. REVIEW.
+ownLabels:
+- {feats: {Gender: Masc}, pos: NOUN, gloss: {en: masculine}}
+- {feats: {Gender: Fem}, pos: NOUN, gloss: {en: feminine}}
+- {feats: {Gender: Masc}, pos: PROPN, gloss: {en: masculine}}
+- {feats: {Gender: Fem}, pos: PROPN, gloss: {en: feminine}}
 classes:
 - {id: nisba, pos: ADJ, gloss: {en: '-i adjectives: -iyye, -iyyin (lebnene, lebneniyye)'}, notes: {en: 'REVIEW: Kline p. 10-11 (the nisba).'}}
 - {id: plural-at, pos: NOUN, gloss: {en: 'nouns whose plural is -at/-et (siyyarat, marrat)'}, notes: {en: 'REVIEW (ADR 0167): Kline p. 18-19, a feminine noun in ة takes -at, its vowel the singular''s last one (bseineh: bseinet; siyyara: siyyarat). Marked only where a plural is attested, until the feminines that take a broken plural are listed.'}}

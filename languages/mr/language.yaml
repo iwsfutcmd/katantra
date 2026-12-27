@@ -319,6 +319,15 @@ labels:
 - {feats: {Number: Plur, Person: '1', VerbForm: Fin}, gloss: {en: 'we (आम्ही, आपण)'}, notes: {en: '-ओ (आम्ही बोलतो, बोललो), -ऊ in the future (बोलू).'}}
 - {feats: {Number: Plur, Person: '2', VerbForm: Fin}, gloss: {en: 'you all, or you politely (तुम्ही)'}, notes: {en: '-आ in the present (बोलता), -आत in the past (बोललात), -आल in the future (बोलाल).'}}
 - {feats: {Number: Plur, Person: '3', VerbForm: Fin}, gloss: {en: 'they (ते, त्या, ती)'}, notes: {en: '-आत in the present (बोलतात); in the past -ए, -या, -ई by gender (बोलले, बोलल्या, बोलली); -तील in the future.'}}
+# What a lexeme has of its own, as its glossary entry says it. REVIEW.
+ownLabels:
+- {feats: {Gender: Masc}, pos: NOUN, gloss: {en: masculine}}
+- {feats: {Gender: Fem}, pos: NOUN, gloss: {en: feminine}}
+- {feats: {Gender: Neut}, pos: NOUN, gloss: {en: neuter}}
+- {feats: {Gender: Masc}, pos: PROPN, gloss: {en: masculine}}
+- {feats: {Gender: Fem}, pos: PROPN, gloss: {en: feminine}}
+- {feats: {Gender: Neut}, pos: PROPN, gloss: {en: neuter}}
+- {feats: {Subcat: Tran}, pos: VERB, gloss: {en: transitive}}
 # Every finite cell by its tense, person and, where the verb says it, gender (the gloss dialog's forms name a cell
 # by the one label that covers it: labelOf).
 - {feats: {Gender: Masc, Number: Sing, Person: '1', Tense: Pres, VerbForm: Fin}, gloss: {en: 'present: I, a man (मी)'}}
