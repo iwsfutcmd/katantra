@@ -3815,6 +3815,75 @@
     }
    ],
    "note": "The body writes Shu only where it opens a sentence; inside one it is small."
+  },
+  {
+   "id": "sentence/jv/variants-set-apart",
+   "op": "sentence-variants",
+   "args": {
+    "lang": "jv",
+    "orthography": "jv-Latn/pujl",
+    "sentences": [
+     [
+      {
+       "text": "Kuwi",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:kuwi"
+        }
+       ]
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "tas",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:tas"
+        }
+       ]
+      },
+      {
+       "text": ", "
+      },
+      {
+       "text": "kaé",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:kae"
+        }
+       ]
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "tas",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:tas"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    ],
+    "said": [
+     {
+      "lang": "en",
+      "text": "That is a bag, and that is a bag."
+     }
+    ]
+   },
+   "expected": [
+    {
+     "ok": true,
+     "value": []
+    }
+   ],
+   "note": "The sentence writes kuwi and kaé, so it sets them apart: neither is put for the other."
   }
  ]
 }

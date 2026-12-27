@@ -885,4 +885,5 @@ own lines.
 
 ## How far a demonstrative points (2026-12-27, Nabu #601)
 
-UD's `Deixis` says it: זה, זאת, אלה, פה and הלם are near, שם far; the far demonstrative of a thing is the pronoun הוא, which states none. REVIEW.
+UD's `Deixis` says it: זה, זאת, אלה, פה and הלם are near, שם far; the far demonstrative of a thing is the pronoun הוא, which states none.
+הלם is to this place and כה first of all thus (AdvType=Man), so neither is taken for פה. REVIEW.

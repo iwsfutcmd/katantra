@@ -250,7 +250,7 @@ lexemes:
 - id: lexeme:dert
   pos: ADV
   feats: {Deixis: Remt}
-  gloss: {en: there (over there)}
+  gloss: {en: over there}
   form: dert
 - id: lexeme:des
   pos: PRON
