@@ -1,0 +1,902 @@
+{
+ "$comment": "Sentences written from their words by an orthography's `writing` (ops `write-beside`, `write-sentence`, `write-never`, `write-varies`, `write-choose`, `enclitic`; spec/rules.md): which of its spellings a word takes beside its neighbours, marks, joins and capitals.",
+ "vectors": [
+  {
+   "id": "write/grc/two-syllable-enclitic",
+   "op": "write-beside",
+   "args": {
+    "orthography": "grc-Grek/polytonic",
+    "words": [
+     {
+      "form": "λόγ+ου",
+      "joined": true
+     },
+     {
+      "form": "τῐν+ὸς",
+      "enclitic": true
+     }
+    ]
+   },
+   "expected": [
+    {
+     "spelling": "λόγου",
+     "by": []
+    },
+    {
+     "spelling": "τινός",
+     "by": [
+      "accented"
+     ]
+    }
+   ],
+   "note": "After a paroxytone a two-syllable enclitic keeps its accent (CGCG 24.38)."
+  },
+  {
+   "id": "write/grc/one-syllable-enclitic",
+   "op": "write-beside",
+   "args": {
+    "orthography": "grc-Grek/polytonic",
+    "words": [
+     {
+      "form": "ἄλλ+ος",
+      "joined": true
+     },
+     {
+      "form": "τῐ̀ς",
+      "enclitic": true
+     }
+    ]
+   },
+   "expected": [
+    {
+     "spelling": "ἄλλος",
+     "by": []
+    },
+    {
+     "spelling": "τις",
+     "by": []
+    }
+   ],
+   "note": "A one-syllable enclitic has none."
+  },
+  {
+   "id": "write/grc/elision",
+   "op": "write-beside",
+   "args": {
+    "orthography": "grc-Grek/polytonic",
+    "words": [
+     {
+      "form": "νῠ́ξ",
+      "joined": true
+     },
+     {
+      "form": "δέ",
+      "joined": true
+     },
+     {
+      "form": "ἐγώ"
+     }
+    ]
+   },
+   "expected": [
+    {
+     "spelling": "νὺξ",
+     "by": [
+      "grave"
+     ]
+    },
+    {
+     "spelling": "δ’",
+     "by": [
+      "elision"
+     ],
+     "plain": "δὲ"
+    },
+    {
+     "spelling": "ἐγώ",
+     "by": []
+    }
+   ],
+   "note": "The grave before another word; δέ elides before a smooth breathing, and the full form is right too."
+  },
+  {
+   "id": "write/grc/pause",
+   "op": "write-beside",
+   "args": {
+    "orthography": "grc-Grek/polytonic",
+    "words": [
+     {
+      "form": "νῠ́ξ"
+     },
+     {
+      "form": "δέ"
+     }
+    ]
+   },
+   "expected": [
+    {
+     "spelling": "νύξ",
+     "by": []
+    },
+    {
+     "spelling": "δέ",
+     "by": []
+    }
+   ],
+   "note": "No grave before a mark."
+  },
+  {
+   "id": "write/es/e",
+   "op": "write-beside",
+   "args": {
+    "orthography": "es-Latn/standard",
+    "words": [
+     {
+      "form": "español",
+      "joined": true
+     },
+     {
+      "form": "y",
+      "joined": true
+     },
+     {
+      "form": "inglés"
+     }
+    ]
+   },
+   "expected": [
+    {
+     "spelling": "español",
+     "by": []
+    },
+    {
+     "spelling": "e",
+     "by": [
+      "e"
+     ]
+    },
+    {
+     "spelling": "inglés",
+     "by": []
+    }
+   ],
+   "note": "y is e before its own sound."
+  },
+  {
+   "id": "write/es/hielo",
+   "op": "write-beside",
+   "args": {
+    "orthography": "es-Latn/standard",
+    "words": [
+     {
+      "form": "agua",
+      "joined": true
+     },
+     {
+      "form": "y",
+      "joined": true
+     },
+     {
+      "form": "hielo"
+     }
+    ]
+   },
+   "expected": [
+    {
+     "spelling": "agua",
+     "by": []
+    },
+    {
+     "spelling": "y",
+     "by": []
+    },
+    {
+     "spelling": "hielo",
+     "by": []
+    }
+   ],
+   "note": "Not before the diphthong of hielo (`except`)."
+  },
+  {
+   "id": "write/es/opening",
+   "op": "write-beside",
+   "args": {
+    "orthography": "es-Latn/standard",
+    "words": [
+     {
+      "form": "y",
+      "joined": true
+     },
+     {
+      "form": "Inés"
+     }
+    ]
+   },
+   "expected": [
+    {
+     "spelling": "y",
+     "by": []
+    },
+    {
+     "spelling": "Inés",
+     "by": []
+    }
+   ],
+   "note": "Nor where it opens its sentence."
+  },
+  {
+   "id": "write/es/u",
+   "op": "write-beside",
+   "args": {
+    "orthography": "es-Latn/standard",
+    "words": [
+     {
+      "form": "ayer",
+      "joined": true
+     },
+     {
+      "form": "o",
+      "joined": true
+     },
+     {
+      "form": "hoy"
+     }
+    ]
+   },
+   "expected": [
+    {
+     "spelling": "ayer",
+     "by": []
+    },
+    {
+     "spelling": "u",
+     "by": [
+      "u"
+     ]
+    },
+    {
+     "spelling": "hoy",
+     "by": []
+    }
+   ],
+   "note": "o is u before its own sound, h unsaid."
+  },
+  {
+   "id": "write/hbo/conjunctive-dagesh",
+   "op": "write-beside",
+   "args": {
+    "orthography": "hbo-Hebr/tiberian",
+    "layer": "vocalized",
+    "words": [
+     {
+      "form": "מ\u05B7ה",
+      "joined": true
+     },
+     {
+      "form": "ז\u05B9את"
+     }
+    ]
+   },
+   "expected": [
+    {
+     "spelling": "מ\u05B7ה",
+     "by": []
+    },
+    {
+     "spelling": "ז\u05B9\u05BCאת",
+     "by": [
+      "dagesh-conjunctive"
+     ]
+    }
+   ],
+   "note": "The letter after the interrogative is doubled (JM § 18i, 37c)."
+  },
+  {
+   "id": "write/hbo/yod-with-shewa",
+   "op": "write-beside",
+   "args": {
+    "orthography": "hbo-Hebr/tiberian",
+    "layer": "vocalized",
+    "words": [
+     {
+      "form": "מ\u05B7ה",
+      "joined": true
+     },
+     {
+      "form": "י\u05B0הו\u05B9ש\u05B4\u05C1יע\u05B7"
+     }
+    ]
+   },
+   "expected": [
+    {
+     "spelling": "מ\u05B7ה",
+     "by": []
+    },
+    {
+     "spelling": "י\u05B0הו\u05B9ש\u05B4\u05C1יע\u05B7",
+     "by": []
+    }
+   ],
+   "note": "Not a yod with shewa (JM § 18m)."
+  },
+  {
+   "id": "write/varies/grc",
+   "op": "write-varies",
+   "args": {
+    "orthography": "grc-Grek/polytonic"
+   },
+   "expected": {
+    "ids": [
+     "ouk",
+     "oukh",
+     "ek",
+     "esti",
+     "accented",
+     "elision",
+     "nu",
+     "enclitic",
+     "grave"
+    ],
+    "settled": true
+   }
+  },
+  {
+   "id": "write/varies/hbo",
+   "op": "write-varies",
+   "args": {
+    "orthography": "hbo-Hebr/tiberian",
+    "layer": "vocalized"
+   },
+   "expected": {
+    "ids": [
+     "spirant",
+     "dagesh-conjunctive"
+    ],
+    "settled": false
+   },
+   "note": "Whether a first begadkefat is a spirant depends on accents the text does not write: not settled."
+  },
+  {
+   "id": "write/choose/none",
+   "op": "write-choose",
+   "args": {
+    "orthography": "grc-Grek/polytonic",
+    "spelled": {
+     "spelling": "ἐστιν",
+     "alternatives": [
+      {
+       "spelling": "ἐστι",
+       "by": [
+        "nu"
+       ]
+      },
+      {
+       "spelling": "ἐστὶ",
+       "by": [
+        "accented",
+        "grave",
+        "nu"
+       ]
+      },
+      {
+       "spelling": "ἔστι",
+       "by": [
+        "esti",
+        "nu"
+       ]
+      },
+      {
+       "spelling": "ἐστίν’",
+       "by": [
+        "accented",
+        "elision"
+       ]
+      }
+     ]
+    },
+    "takes": []
+   },
+   "expected": {
+    "spelling": "ἐστιν",
+    "by": []
+   }
+  },
+  {
+   "id": "write/choose/earlier-first",
+   "op": "write-choose",
+   "args": {
+    "orthography": "grc-Grek/polytonic",
+    "spelled": {
+     "spelling": "ἐστιν",
+     "alternatives": [
+      {
+       "spelling": "ἐστι",
+       "by": [
+        "nu"
+       ]
+      },
+      {
+       "spelling": "ἐστὶ",
+       "by": [
+        "accented",
+        "grave",
+        "nu"
+       ]
+      },
+      {
+       "spelling": "ἔστι",
+       "by": [
+        "esti",
+        "nu"
+       ]
+      },
+      {
+       "spelling": "ἐστίν’",
+       "by": [
+        "accented",
+        "elision"
+       ]
+      }
+     ]
+    },
+    "takes": [
+     "esti",
+     "grave",
+     "accented",
+     "nu"
+    ]
+   },
+   "expected": {
+    "spelling": "ἔστι",
+    "by": [
+     "esti",
+     "nu"
+    ]
+   },
+   "note": "ἔστι's entry comes first: it outweighs the accent and grave the later entries ask for."
+  },
+  {
+   "id": "write/choose/together",
+   "op": "write-choose",
+   "args": {
+    "orthography": "grc-Grek/polytonic",
+    "spelled": {
+     "spelling": "ἐστιν",
+     "alternatives": [
+      {
+       "spelling": "ἐστι",
+       "by": [
+        "nu"
+       ]
+      },
+      {
+       "spelling": "ἐστὶ",
+       "by": [
+        "accented",
+        "grave",
+        "nu"
+       ]
+      },
+      {
+       "spelling": "ἔστι",
+       "by": [
+        "esti",
+        "nu"
+       ]
+      },
+      {
+       "spelling": "ἐστίν’",
+       "by": [
+        "accented",
+        "elision"
+       ]
+      }
+     ]
+    },
+    "takes": [
+     "grave",
+     "accented",
+     "nu"
+    ]
+   },
+   "expected": {
+    "spelling": "ἐστὶ",
+    "by": [
+     "accented",
+     "grave",
+     "nu"
+    ]
+   }
+  },
+  {
+   "id": "write/choose/not-asked",
+   "op": "write-choose",
+   "args": {
+    "orthography": "grc-Grek/polytonic",
+    "spelled": {
+     "spelling": "ἐστιν",
+     "alternatives": [
+      {
+       "spelling": "ἐστι",
+       "by": [
+        "nu"
+       ]
+      },
+      {
+       "spelling": "ἐστὶ",
+       "by": [
+        "accented",
+        "grave",
+        "nu"
+       ]
+      },
+      {
+       "spelling": "ἔστι",
+       "by": [
+        "esti",
+        "nu"
+       ]
+      },
+      {
+       "spelling": "ἐστίν’",
+       "by": [
+        "accented",
+        "elision"
+       ]
+      }
+     ]
+    },
+    "takes": [
+     "accented"
+    ]
+   },
+   "expected": {
+    "spelling": "ἐστιν",
+    "by": []
+   },
+   "note": "A variation not asked for (elision) is never taken."
+  },
+  {
+   "id": "write/sk/vocalized",
+   "op": "write-beside",
+   "args": {
+    "orthography": "sk-Latn/standard",
+    "words": [
+     {
+      "form": "v",
+      "joined": true
+     },
+     {
+      "form": "vod+a"
+     }
+    ]
+   },
+   "expected": [
+    {
+     "spelling": "vo",
+     "by": [
+      "vo"
+     ]
+    },
+    {
+     "spelling": "voda",
+     "by": []
+    }
+   ],
+   "note": "v is vo before v or f."
+  },
+  {
+   "id": "write/enclitic/grc",
+   "op": "enclitic",
+   "args": {
+    "lang": "grc",
+    "lexemes": [
+     {
+      "lexeme": "lexeme:ego",
+      "base": true
+     }
+    ],
+    "form": "μοι"
+   },
+   "expected": {
+    "enclitic": true,
+    "form": "μοι"
+   },
+   "note": "By the stored form it takes: μοι, not ἐγώ."
+  },
+  {
+   "id": "write/enclitic/grc-not",
+   "op": "enclitic",
+   "args": {
+    "lang": "grc",
+    "lexemes": [
+     {
+      "lexeme": "lexeme:ego",
+      "base": true
+     }
+    ],
+    "form": "ἐγώ"
+   },
+   "expected": {
+    "enclitic": false,
+    "form": "ἐγώ"
+   }
+  },
+  {
+   "id": "write/sentence/es",
+   "op": "write-sentence",
+   "args": {
+    "orthography": "es-Latn/standard",
+    "words": [
+     {
+      "text": "mami",
+      "closing": ","
+     },
+     {
+      "text": "qué",
+      "opening": "¿"
+     },
+     {
+      "text": "quieres",
+      "closing": "?"
+     }
+    ]
+   },
+   "expected": {
+    "text": "Mami, ¿qué quieres?",
+    "words": [
+     {
+      "text": "Mami",
+      "capitalised": true,
+      "tail": "",
+      "binds": ""
+     },
+     {
+      "text": "qué",
+      "capitalised": false,
+      "tail": "",
+      "binds": ""
+     },
+     {
+      "text": "quieres",
+      "capitalised": false,
+      "tail": "",
+      "binds": ""
+     }
+    ]
+   },
+   "note": "The asker opens the question itself: no second mark."
+  },
+  {
+   "id": "write/sentence/es-opens",
+   "op": "write-sentence",
+   "args": {
+    "orthography": "es-Latn/standard",
+    "words": [
+     {
+      "text": "yo"
+     },
+     {
+      "text": "bien",
+      "closing": "."
+     },
+     {
+      "text": "y"
+     },
+     {
+      "text": "tú",
+      "closing": "?"
+     }
+    ]
+   },
+   "expected": {
+    "text": "Yo bien. ¿Y tú?",
+    "words": [
+     {
+      "text": "Yo",
+      "capitalised": true,
+      "tail": "",
+      "binds": ""
+     },
+     {
+      "text": "bien",
+      "capitalised": false,
+      "tail": "",
+      "binds": ""
+     },
+     {
+      "text": "Y",
+      "capitalised": true,
+      "tail": "",
+      "binds": ""
+     },
+     {
+      "text": "tú",
+      "capitalised": false,
+      "tail": "",
+      "binds": ""
+     }
+    ]
+   },
+   "note": "Each sentence opens by the mark that closes it."
+  },
+  {
+   "id": "write/sentence/chg",
+   "op": "write-sentence",
+   "args": {
+    "orthography": "chg-Arab/standard",
+    "words": [
+     {
+      "text": "سیز"
+     },
+     {
+      "text": "کیم",
+      "closing": "?"
+     }
+    ]
+   },
+   "expected": {
+    "text": "سیز کیم؟",
+    "words": [
+     {
+      "text": "سیز",
+      "capitalised": false,
+      "tail": "",
+      "binds": ""
+     },
+     {
+      "text": "کیم",
+      "capitalised": false,
+      "tail": "",
+      "binds": ""
+     }
+    ]
+   },
+   "note": "The script's own question mark."
+  },
+  {
+   "id": "write/sentence/lzh",
+   "op": "write-sentence",
+   "args": {
+    "orthography": "lzh-Hant/standard",
+    "words": [
+     {
+      "text": "子"
+     },
+     {
+      "text": "曰",
+      "closing": ","
+     },
+     {
+      "text": "吾"
+     },
+     {
+      "text": "知",
+      "closing": "?"
+     }
+    ]
+   },
+   "expected": {
+    "text": "子曰，吾知？",
+    "words": [
+     {
+      "text": "子",
+      "capitalised": false,
+      "tail": "",
+      "binds": ""
+     },
+     {
+      "text": "曰",
+      "capitalised": false,
+      "tail": "",
+      "binds": ""
+     },
+     {
+      "text": "吾",
+      "capitalised": false,
+      "tail": "",
+      "binds": ""
+     },
+     {
+      "text": "知",
+      "capitalised": false,
+      "tail": "",
+      "binds": ""
+     }
+    ]
+   },
+   "note": "No spaces, full-width marks."
+  },
+  {
+   "id": "write/sentence/hbo-maqaf",
+   "op": "write-sentence",
+   "args": {
+    "orthography": "hbo-Hebr/tiberian",
+    "words": [
+     {
+      "text": "א\u05B6ת"
+     },
+     {
+      "text": "קו\u05B9ל",
+      "closing": "."
+     }
+    ]
+   },
+   "expected": {
+    "text": "א\u05B6ת\u05BEקו\u05B9ל\u05C3",
+    "words": [
+     {
+      "text": "א\u05B6ת",
+      "capitalised": false,
+      "tail": "",
+      "binds": "\u05BE"
+     },
+     {
+      "text": "קו\u05B9ל",
+      "capitalised": false,
+      "tail": "",
+      "binds": ""
+     }
+    ]
+   },
+   "note": "A maqaf binds the object marker to its noun, part of neither word."
+  },
+  {
+   "id": "write/sentence/jv-pangkon",
+   "op": "write-sentence",
+   "args": {
+    "orthography": "jv-Java/simplified",
+    "wordMark": "\u200B",
+    "words": [
+     {
+      "text": "ꦧꦼꦤꦶꦏ꧀"
+     },
+     {
+      "text": "ꦩ꧀ꦧꦏ꧀",
+      "closing": "."
+     }
+    ]
+   },
+   "expected": {
+    "text": "ꦧꦼꦤꦶꦏ꧀\u200C\u200Bꦩ꧀ꦧꦏ꧀꧈",
+    "words": [
+     {
+      "text": "ꦧꦼꦤꦶꦏ꧀\u200C",
+      "capitalised": false,
+      "tail": "\u200C",
+      "binds": ""
+     },
+     {
+      "text": "ꦩ꧀ꦧꦏ꧀",
+      "capitalised": false,
+      "tail": "",
+      "binds": ""
+     }
+    ]
+   },
+   "note": "A ZWNJ keeps a pangkon from joining what would be read as its pasangan."
+  },
+  {
+   "id": "write/never/es-de-el",
+   "op": "write-never",
+   "args": {
+    "orthography": "es-Latn/standard",
+    "word": "de",
+    "next": "el"
+   },
+   "expected": true,
+   "note": "del."
+  },
+  {
+   "id": "write/never/es-de-el-pronoun",
+   "op": "write-never",
+   "args": {
+    "orthography": "es-Latn/standard",
+    "word": "de",
+    "next": "él"
+   },
+   "expected": false,
+   "note": "él is another word."
+  }
+ ]
+}

@@ -97,7 +97,7 @@ writing:
     - { marks: "?", write: "\u00BF" }
     - { marks: "!", write: "\u00A1" }
   beside:
-    - { take: e, previous: { word: true }, next: { matches: "^[hH]?[iI]($|[^aeou])" } }
+    - { take: e, previous: { word: true }, next: { matches: "^[hH]?[iI]", except: "^[hH]?[iI][aeou]" } }
     - { take: u, next: { matches: "^[hH]?[oO]" } }
   never:
     - { word: "^([dD]e|[aA])$", next: "^el$" }

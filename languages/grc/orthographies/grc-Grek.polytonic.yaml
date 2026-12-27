@@ -65,23 +65,27 @@ writing:
   #    smooth breathing; before a rough one only those whose consonant takes no aspirate (ἀφ’, καθ’ are not spelled).
   #    `optional`: a builder's reverse set takes the full form too (the owner, 2026-12-20, #339). A two-syllable
   #    enclitic after an elided word keeps its acute (24.41: δ’ ἐσμέν).
+  sets:
+    V: "[αεηιουωΑΕΗΙΟΥΩ]"
+    C: "[βγδζθκλμνξπρσςτφχψΒΓΔΖΘΚΛΜΝΞΠΡΣΤΦΧΨ]"
+    M: "[\u0300\u0301\u0304\u0306\u0308\u0313\u0314\u0342\u0345]"
   beside:
     - { take: esti, orthotone: true, context: existential }
     - { take: esti, orthotone: true, previous: { word: false } }
     - { take: esti, orthotone: true, previous: { matches: "^(ου\u0313|μη\u0301|και\u0301|α\u0313λλα\u0301|ει\u0313|ω\u0314ς|του\u0342το)$" } }
-    - { take: ouk, next: { matches: "^[αεηιουωΑΕΗΙΟΥΩ]{1,2}\u0313" } }
-    - { take: oukh, next: { matches: "^[αεηιουωΑΕΗΙΟΥΩ]{1,2}\u0314" } }
-    - { take: ek, next: { matches: "^[αεηιουωΑΕΗΙΟΥΩ]" } }
-    - { take: elision, optional: true, matches: "^(α\u0313λλα\u0301|δε\u0301|γε|τε|ου\u0313δε\u0301|μηδε\u0301|ου\u0313\u0301τε|μη\u0301τε|α\u0313πο\u0301|ε\u0313πι\u0301|κατα\u0301|μετα\u0301|παρα\u0301|δια\u0301|υ\u0314πο\u0301|α\u0313ντι\u0301|α\u0313μφι\u0301)$", next: { word: true, matches: "^[αεηιουωΑΕΗΙΟΥΩ]{1,2}\u0313" } }
-    - { take: elision, optional: true, matches: "^(α\u0313λλα\u0301|δε\u0301|γε|ου\u0313δε\u0301|μηδε\u0301|παρα\u0301|δια\u0301)$", next: { word: true, matches: "^[αεηιουωΑΕΗΙΟΥΩ]{1,2}\u0314" } }
-    - { take: grave, next: { word: true, enclitic: false }, matches: "^(?!τι\u0301ς?$)" }
+    - { take: ouk, next: { matches: "^{V}{V}?\u0313" } }
+    - { take: oukh, next: { matches: "^{V}{V}?\u0314" } }
+    - { take: ek, next: { matches: "^{V}" } }
+    - { take: elision, optional: true, matches: "^(α\u0313λλα\u0301|δε\u0301|γε|τε|ου\u0313δε\u0301|μηδε\u0301|ου\u0313\u0301τε|μη\u0301τε|α\u0313πο\u0301|ε\u0313πι\u0301|κατα\u0301|μετα\u0301|παρα\u0301|δια\u0301|υ\u0314πο\u0301|α\u0313ντι\u0301|α\u0313μφι\u0301)$", next: { word: true, matches: "^{V}{V}?\u0313" } }
+    - { take: elision, optional: true, matches: "^(α\u0313λλα\u0301|δε\u0301|γε|ου\u0313δε\u0301|μηδε\u0301|παρα\u0301|δια\u0301)$", next: { word: true, matches: "^{V}{V}?\u0314" } }
+    - { take: grave, next: { word: true, enclitic: false }, except: "^τι\u0301ς?$" }
     - { take: enclitic, next: { enclitic: true } }
     - { take: accented, next: { enclitic: true } }
     - { take: accented, enclitic: true, previous: { word: false } }
-    - { take: accented, enclitic: true, matches: "[αεηιουω][\u0300-\u036f]*[βγδζθκλμνξπρσςτφχψ]+[αεηιουω]", previous: { matches: "\u0301[^αεηιουω]*[αεηιουω][\u0300-\u036f]*([ιυ][\u0300-\u036f]*)?[^αεηιουω\u0300-\u036f]*$" } }
-    - { take: accented, enclitic: true, matches: "^[αεηιουωΑΕΗΙΟΥΩ]{1,2}\u0313", previous: { matches: "^(α\u0313λλα\u0301|δε\u0301|γε|τε|ου\u0313δε\u0301|μηδε\u0301|ου\u0313\u0301τε|μη\u0301τε|α\u0313πο\u0301|ε\u0313πι\u0301|κατα\u0301|μετα\u0301|παρα\u0301|δια\u0301|υ\u0314πο\u0301|α\u0313ντι\u0301|α\u0313μφι\u0301)$" } }
+    - { take: accented, enclitic: true, matches: "{V}{M}*{C}{C}*{V}", previous: { matches: "\u0301({C}|{M})*{V}{M}*([ιυ]{M}*)?{C}*$" } }
+    - { take: accented, enclitic: true, matches: "^{V}{V}?\u0313", previous: { matches: "^(α\u0313λλα\u0301|δε\u0301|γε|τε|ου\u0313δε\u0301|μηδε\u0301|ου\u0313\u0301τε|μη\u0301τε|α\u0313πο\u0301|ε\u0313πι\u0301|κατα\u0301|μετα\u0301|παρα\u0301|δια\u0301|υ\u0314πο\u0301|α\u0313ντι\u0301|α\u0313μφι\u0301)$" } }
     - { take: accented, enclitic: false, next: { word: false } }
-    - { take: nu, optional: true, next: { word: true, matches: "^[βγδζθκλμνξπρσςτφχψΒΓΔΖΘΚΛΜΝΞΠΡΣΤΦΧΨ]" } }
+    - { take: nu, optional: true, next: { word: true, matches: "^{C}" } }
 # REVIEW (ADR 0148): Attic as editions spell it writes its sounds, letter by letter (η and ε, ω and ο, the rough
 # breathing for h, the accents for pitch) but for the length of α, ι and υ, which it never writes: that is the reading
 # side's loss, stated in the attic scheme (ᾱ beside ᾰ). Nothing is stated as lost here, so a wrong letter is another

@@ -9,6 +9,7 @@ export * from "./lexicon/rewrite.ts";
 export * from "./lexicon/roles.ts";
 export * from "./lexicon/segment.ts";
 export * from "./lexicon/spell.ts";
+export * from "./lexicon/write.ts";
 export * from "./project/reading.ts";
 export { compileProjection, type Projection, type ReadingSoundProjection, type SoundComparison, type SoundPlace, type SoundReading, type SoundSite, type SpellingProjection } from "./project/sound.ts";
 export { inForm, type WordForm } from "./form.ts";

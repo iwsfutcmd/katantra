@@ -156,10 +156,18 @@
   "$defs": {
     "Writing": {
       "title": "Writing",
-      "description": "How the orthography writes a sentence from its words, for a tool that writes new sentences from lexemes (`nabu gates build`): what each punctuation mark of a spec is written as, and what stands between two words beside the word mark or space. Words are joined by the app's own mark between words, if it has one (Nabu's `wordMark`), else a space; a written mark is followed by a space. Read only by the pipeline: a bundle carries none of it. REVIEW.",
+      "description": "How the orthography writes a sentence from its words, for a tool that writes new sentences from lexemes (the engine's `write-beside` and `write-sentence`): what each punctuation mark is written as, what stands between two words beside the word mark or space, and which of its spellings a word takes there. Words are joined by the app's own mark between words, if it has one (Nabu's `wordMark`), else a space; a written mark is followed by a space. Its patterns are spec/rules.md's over spelling, found anywhere in the word, both decomposed (NFD): a mark stands apart from its letter. REVIEW.",
       "type": "object",
       "additionalProperties": false,
       "properties": {
+        "sets": {
+          "description": "Named sets of its patterns ({name}), each a UnicodeSet.",
+          "type": "object",
+          "minProperties": 1,
+          "additionalProperties": {
+            "$ref": "#/$defs/UnicodeSetPattern"
+          }
+        },
         "capitalise": {
           "description": "Whether a sentence's first word (and each after `. ? !`) is written with a capital where the profile states a case locale: false for an orthography that writes its sentences in lower case (sitelen Lasina). Absent: true.",
           "type": "boolean"
@@ -269,7 +277,12 @@
           "const": true
         },
         "matches": {
-          "description": "A regular expression the word's own spelling matches (searched; the word and the pattern both decomposed, NFD: a mark stands apart from its letter).",
+          "description": "A pattern found in the word's own spelling.",
+          "type": "string",
+          "minLength": 1
+        },
+        "except": {
+          "description": "A pattern not found in it (every word but τίς, τί).",
           "type": "string",
           "minLength": 1
         },
@@ -302,7 +315,12 @@
           "type": "boolean"
         },
         "matches": {
-          "description": "A regular expression that word's spelling (its own, before the sentence chooses its variations) matches: searched, both decomposed (NFD).",
+          "description": "A pattern found in that word's spelling: its own, before the sentence chooses its variations, and of a word written as several, the one that stands beside.",
+          "type": "string",
+          "minLength": 1
+        },
+        "except": {
+          "description": "A pattern not found in it (es y before i, but not before the diphthong of hielo).",
           "type": "string",
           "minLength": 1
         }
@@ -343,18 +361,17 @@
       "type": "object",
       "required": [
         "before",
-        "after",
         "insert"
       ],
       "additionalProperties": false,
       "properties": {
         "before": {
-          "description": "A regular expression the word before must match (searched: anchor it with $).",
+          "description": "A pattern found in the word before (tie it with $).",
           "type": "string",
           "minLength": 1
         },
         "after": {
-          "description": "A regular expression the next word must match (searched: anchor it with ^).",
+          "description": "A pattern found in the next word (tie it with ^). Absent: any word.",
           "type": "string",
           "minLength": 1
         },

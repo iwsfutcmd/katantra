@@ -59,6 +59,17 @@ state a spelling only), `word` (one word of a phrase, from 0), `next` and `nextT
 | `reading-variants`, `reading-open` | `scheme`, `reading`, `spelling`? | Readings written the same, and the places the script leaves open |
 | `rewrite` | `scheme`, `to`, `text`, `take`? | A reading as its sounds (`to: ipa`), in Latin letters (`latin`), as its word is spelled (`spelling`) or cited (`citation`), or the reading of a written word (`reading`), where the scheme states it. `take`: ids of alternatives, `["waw"]`. With `statement` for `scheme` and `to`, by rules given whole. |
 
+## A sentence written
+
+| `op` | Arguments | Answer |
+| --- | --- | --- |
+| `enclitic` | `lang`, `lexemes`, `form`, `free`? | Whether a realised word is enclitic, and the form it is written from: `{enclitic, form}` |
+| `write-beside` | `orthography`, `layer`?, `words`: `[{form or spelled, enclitic?, contexts?, joined?}]` | Each word as its neighbours call for: `{spelling, by, plain?}`, or null for one with `spelled: null`. `spelled` is `spell`'s answer; `joined`: the next word follows with no mark between. `by`: the variations taken; `plain`: the spelling without the optional ones |
+| `write-varies` | `orthography`, `layer`? | `{ids, settled}`: the variations a sentence chooses, and whether `writing.beside` says where each of them stands |
+| `write-choose` | `orthography`, `layer`?, `spelled`, `takes` | Of `spelled`'s spellings the one that takes the variations `takes` asks for, the earlier first, and no other: `{spelling, by}` |
+| `write-sentence` | `orthography`, `words`: `[{text, opening?, closing?, bound?}]`, `wordMark`? | `{text, words: [{text, capitalised, tail, binds}]}`: the words with the orthography's marks, spaces, joins and capitals. `opening`, `closing`: plain marks (`. , ? ! :`), written as the orthography writes them |
+| `write-never` | `orthography`, `word`, `next` | Whether the orthography never writes the two side by side |
+
 ## Text
 
 | `op` | Arguments | Answer |

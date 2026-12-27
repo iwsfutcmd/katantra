@@ -96,6 +96,24 @@ other there, and the sets are the statement's own. In order:
 The result is NFC. A voice's own symbols (an eSpeak table, a model's phones) are not here: they are made from the IPA by
 whoever has the voice.
 
+## A sentence written: `writing`
+
+An orthography's `writing` says how words become a sentence. Its patterns are those of `spell` (with its own `sets`), found anywhere in the
+word unless tied by `^` and `$`; the word and the pattern are both decomposed (NFD), so a mark stands apart from its letter. Where a pattern
+says what must be there (`matches`), `except` beside it says what must not.
+
+**Which spelling (`beside`).** A `spell` alternative marked `beside: true` is chosen by the words around it. Each entry names one (`take`) and
+when it is taken: what the word is (`matches`, `except`, `enclitic`, `context`) and what stands beside it (`previous`, `next`: `word`,
+`enclitic`, `matches`, `except`). Neighbours are read as they are spelled alone; of a neighbour written as several words, the one that stands
+beside. Of the word's spellings the one is written whose variations are all asked for, an earlier entry outweighing every later one. An
+enclitic that takes an `orthotone` variation counts as a word of its own, to itself and to its neighbours. An `optional` variation is
+written, and the spelling without it is right too (`plain`).
+
+**The sentence.** Words stand with `space` between them (or the asker's own mark), but where a `join` is written: at the first word's end, or,
+`bound`, in place of the space. `punctuation` says what each mark is written as, `opens` what a sentence opens with by the mark that closes
+it. A sentence's first letter is a capital in the locale of the orthography's `case`, unless `capitalise` is false. `never` lists pairs that
+are not written side by side: something else is said there.
+
 ## Sound and readings
 
 An orthography's `sound` with its `correspondences` says what each spelling may say and what the script leaves out, so that

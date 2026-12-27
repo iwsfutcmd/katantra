@@ -10,7 +10,8 @@ import { findHeads, phraseVariants, putsAt, realisePhrase, swapsAt, type PhraseW
 import { atomInventory, compileLanguage, paradigm, realise, realiseToken, type CompiledLanguage, type RealiseOptions, type WrittenLexeme } from "./lexicon/realise.ts";
 import { frameRoles } from "./lexicon/roles.ts";
 import { compileRewrite, compileSchemeRewrite, type Rewrite, type RewriteTo } from "./lexicon/rewrite.ts";
-import { spell, type Speller } from "./lexicon/spell.ts";
+import { spell, type Spelled, type Speller } from "./lexicon/spell.ts";
+import { compileWriting, leaning, type BesideWord, type SentenceWord, type Writer } from "./lexicon/write.ts";
 import { glossLabel, type Labelled } from "./lexicon/gloss-label.ts";
 import type { ReadingProjection } from "./project/reading.ts";
 import type { SpellingProjection } from "./project/sound.ts";
@@ -105,6 +106,13 @@ export const createHost = (): Host => {
     const id = text(a, "scheme");
     return once(["rewrite", id, text(a, "to")], () => compileSchemeRewrite(withScheme(id).file.schemes[id] as ReadingScheme, text(a, "to") as RewriteTo));
   };
+  /** An orthography's `writing`, by its id or given whole. */
+  const writer = (a: Request): Writer => {
+    const source = a["orthography"];
+    const made = once(["writing", source], () => compileWriting(typeof source === "string" ? (withOrthography(source).file.orthographies[source] as Orthography) : (source as Orthography)));
+    if (!made.ok) throw new Error(made.error.join("; "));
+    return made.value;
+  };
   const words = (a: Request): PhraseWord[] => {
     if (!Array.isArray(a["words"])) throw new Error('"words" must be an array of { n, lexemes, head?, rel? }');
     return a["words"] as PhraseWord[];
@@ -160,6 +168,16 @@ export const createHost = (): Host => {
       if (!done.ok) throw new Error(done.error);
       return done.value;
     },
+    // A sentence written from its words
+    enclitic: (a) => leaning(language(a), lexemes(a), { form: text(a, "form"), ...(Array.isArray(a["free"]) && { free: a["free"] as string[] }) }),
+    "write-beside": (a) => {
+      const given = a["words"] as readonly (BesideWord & { readonly form?: string })[];
+      return writer(a).beside(given.map((w) => (w.form === undefined ? w : { ...w, spelled: spell(speller(a), w.form) })), optional(a, "layer"));
+    },
+    "write-varies": (a) => writer(a).varies(optional(a, "layer")),
+    "write-choose": (a) => writer(a).choose(a["spelled"] as Spelled, a["takes"] as readonly string[], optional(a, "layer")),
+    "write-sentence": (a) => writer(a).sentence(a["words"] as readonly SentenceWord[], optional(a, "wordMark")),
+    "write-never": (a) => writer(a).never(text(a, "word"), text(a, "next")),
     // Text
     graphemes: (a) => graphemes(text(a)),
     "case-fold": (a) => caseFold(text(a), text(a, "locale")),

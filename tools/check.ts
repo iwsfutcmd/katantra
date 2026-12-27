@@ -4,9 +4,10 @@ import { readdirSync, readFileSync, statSync } from "node:fs";
 import { basename, dirname, join } from "node:path";
 import { Ajv2020 } from "ajv/dist/2020.js";
 import { isScalar, parse, parseDocument, visit } from "yaml";
-import type { ReadingScheme, WordLists } from "../engine/src/generated/schema.ts";
+import type { Orthography, ReadingScheme, WordLists } from "../engine/src/generated/schema.ts";
 import { createHost } from "../engine/src/host.ts";
 import { compileSchemeRewrite, type RewriteTo } from "../engine/src/lexicon/rewrite.ts";
+import { besideIds, compileWriting } from "../engine/src/lexicon/write.ts";
 import { documents, grammarOf, languages, readSchema, ROOT, SCHEMAS } from "./sources.ts";
 
 const problems: string[] = [];
@@ -57,6 +58,16 @@ for (const { path } of docs) {
   visit(parseDocument(text), (_, node) => {
     if (isScalar(node) && node.type === "PLAIN" && /^(?:on|off|yes|no)$/iu.test(node.source ?? "")) problems.push(`${path}: ${String(node.source)} needs quotes`);
   });
+}
+
+// An orthography's `writing` compiles, and takes only variations its spelling has.
+for (const { path, schema, data } of docs) {
+  if (schema !== "orthography") continue;
+  const orthography = data as unknown as Orthography;
+  const made = compileWriting(orthography);
+  if (!made.ok) problems.push(...made.error.map((e) => `${path}: ${e}`));
+  const ids = new Set([undefined, ...(orthography.layers ?? []).map((l) => l.id)].flatMap((l) => [...besideIds(orthography, l)]));
+  for (const { take } of orthography.writing?.beside ?? []) if (!ids.has(take)) problems.push(`${path}: writing.beside takes ${take}, no spelling alternative marked beside`);
 }
 
 // A scheme's rewrites compile, whether or not a vector asks for them.
