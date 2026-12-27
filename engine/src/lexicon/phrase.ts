@@ -1444,8 +1444,16 @@ export const swapsAt = (lang: CompiledLanguage, words: readonly PhraseWord[], n:
       undefined,
       ...(other.chooses ?? []).filter((f) => read.has(f) && base.feats?.[f] === undefined).flatMap((f) => (lang.declared.features?.[f] ?? []).map((v) => ({ [f]: v }))),
     ];
-    for (const chosen of choices) {
-      const kept = putIn(lang, base, entry, other);
+    const kept = putIn(lang, base, entry, other);
+    // A value its head marks that the lexeme put in chooses, and the word it replaces did not decide, is decided here,
+    // each way: sk my sme → on je, oni sú, never on beside a plural verb.
+    const decided = (other.chooses ?? [])
+      .filter((f) => marked.has(f) && kept.feats?.[f] === undefined && valueOf(other, f) === undefined)
+      .reduce<readonly Readonly<Record<string, string>>[]>((all, f) => {
+        const values = lang.declared.features?.[f] ?? [];
+        return values.length === 0 ? all : all.flatMap((x) => values.map((v) => ({ ...x, [f]: v })));
+      }, [{}]);
+    for (const chosen of decided.flatMap((d) => choices.map((c) => (Object.keys(d).length === 0 ? c : { ...d, ...c })))) {
       const put = chosen === undefined ? kept : { ...kept, feats: { ...kept.feats, ...chosen } };
       const swapped = words.map((w) => (w.n === n ? { ...w, lexemes: w.lexemes.map((l) => (l === base ? put : l)) } : w));
       const r = realisePhrase(lang, swapped, options, new Map(), true);

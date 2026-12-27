@@ -215,9 +215,9 @@ number is taken away and found again (#318), but a group noun's is its own.
 
 | sentence | the swaps |
 |---|---|
-| ja som brat: the noun takes the new subject's number | <bdi lang="sk">my sme bratia</bdi><br><bdi lang="sk">on je brat</bdi><br><bdi lang="sk">ona je brat</bdi><br><bdi lang="sk">ono je brat</bdi><br><bdi lang="sk">ty si brat</bdi><br><bdi lang="sk">vy ste bratia</bdi><br><bdi lang="sk">vy ste brat</bdi> (Polite=Form) |
-| ja som rodina: a group noun keeps its own | <bdi lang="sk">my sme rodina</bdi><br><bdi lang="sk">on je rodina</bdi><br><bdi lang="sk">ona je rodina</bdi><br><bdi lang="sk">ono je rodina</bdi><br><bdi lang="sk">ty si rodina</bdi><br><bdi lang="sk">vy ste rodina</bdi> |
-| ty si brat: vy remakes bratia, a polite vy keeps brat | <bdi lang="sk">ja som brat</bdi><br><bdi lang="sk">my sme bratia</bdi><br><bdi lang="sk">on je brat</bdi><br><bdi lang="sk">ona je brat</bdi><br><bdi lang="sk">ono je brat</bdi><br><bdi lang="sk">vy ste bratia</bdi><br><bdi lang="sk">vy ste brat</bdi> (Polite=Form) |
+| ja som brat: the noun takes the new subject's number | <bdi lang="sk">my sme bratia</bdi><br><bdi lang="sk">oni sú bratia</bdi> (Number=Plur)<br><bdi lang="sk">on je brat</bdi> (Number=Sing)<br><bdi lang="sk">ony sú bratia</bdi> (Number=Plur)<br><bdi lang="sk">ona je brat</bdi> (Number=Sing)<br><bdi lang="sk">ono je brat</bdi><br><bdi lang="sk">ty si brat</bdi><br><bdi lang="sk">vy ste bratia</bdi><br><bdi lang="sk">vy ste brat</bdi> (Polite=Form) |
+| ja som rodina: a group noun keeps its own | <bdi lang="sk">my sme rodina</bdi><br><bdi lang="sk">oni sú rodina</bdi> (Number=Plur)<br><bdi lang="sk">on je rodina</bdi> (Number=Sing)<br><bdi lang="sk">ony sú rodina</bdi> (Number=Plur)<br><bdi lang="sk">ona je rodina</bdi> (Number=Sing)<br><bdi lang="sk">ono je rodina</bdi><br><bdi lang="sk">ty si rodina</bdi><br><bdi lang="sk">vy ste rodina</bdi> |
+| ty si brat: vy remakes bratia, a polite vy keeps brat | <bdi lang="sk">ja som brat</bdi><br><bdi lang="sk">my sme bratia</bdi><br><bdi lang="sk">oni sú bratia</bdi> (Number=Plur)<br><bdi lang="sk">on je brat</bdi> (Number=Sing)<br><bdi lang="sk">ony sú bratia</bdi> (Number=Plur)<br><bdi lang="sk">ona je brat</bdi> (Number=Sing)<br><bdi lang="sk">ono je brat</bdi><br><bdi lang="sk">vy ste bratia</bdi><br><bdi lang="sk">vy ste brat</bdi> (Polite=Form) |
 | on je: ja, ty, my and vy choose no number or animacy, so on's stay behind (#509) | <bdi lang="sk">ja som</bdi><br><bdi lang="sk">my sme</bdi><br><bdi lang="sk">ona je</bdi><br><bdi lang="sk">ono je</bdi><br><bdi lang="sk">ty si</bdi><br><bdi lang="sk">vy ste</bdi> |
 | oni sú: ona chooses its number too, so it is ony | <bdi lang="sk">ja som</bdi><br><bdi lang="sk">my sme</bdi><br><bdi lang="sk">ony sú</bdi><br><bdi lang="sk">ono je</bdi><br><bdi lang="sk">ty si</bdi><br><bdi lang="sk">vy ste</bdi> |
 
@@ -241,7 +241,7 @@ the auxiliary's role reads its verb's tense and the subject's person (`controlle
 | sentence | the swaps |
 |---|---|
 | ja som bola: the auxiliary is the new subject's; never a third person's | <bdi lang="sk">my sme boli</bdi><br><bdi lang="sk">ty si bola</bdi><br><bdi lang="sk">vy ste boli</bdi> |
-| ona bola: only a third person, which has none | <bdi lang="sk">on bol</bdi><br><bdi lang="sk">ono bolo</bdi> |
+| ona bola: only a third person, which has none | <bdi lang="sk">oni boli</bdi> (Number=Plur)<br><bdi lang="sk">on bol</bdi> (Number=Sing)<br><bdi lang="sk">ono bolo</bdi> |
 
 ## Heads found by the merge
 

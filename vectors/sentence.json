@@ -993,6 +993,378 @@
    "note": "The body writes un only small: opening the sentence, it takes the capital Una had."
   },
   {
+   "id": "sentence/sk/a-number-chosen",
+   "op": "sentence-swaps",
+   "args": {
+    "lang": "sk",
+    "orthography": "sk-Latn/standard",
+    "sentences": [
+     [
+      {
+       "text": "My",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:my",
+         "base": true
+        },
+        {
+         "lexeme": "lexeme:nom"
+        }
+       ],
+       "head": 2,
+       "rel": "nsubj"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "sme",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:byť",
+         "base": true
+        },
+        {
+         "lexeme": "lexeme:pres"
+        },
+        {
+         "lexeme": "lexeme:1pl"
+        }
+       ]
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "tu",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:tu"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    ],
+    "swaps": [
+     {
+      "sentence": 0,
+      "n": 1,
+      "kind": "grammatical"
+     }
+    ]
+   },
+   "expected": [
+    {
+     "ok": true,
+     "value": {
+      "made": [
+       {
+        "lexeme": "lexeme:ja",
+        "text": "Ja som tu.",
+        "words": [
+         {
+          "n": 1,
+          "text": "Ja",
+          "uncapitalised": "ja",
+          "form": "ja"
+         },
+         {
+          "n": 2,
+          "text": "som",
+          "form": "som"
+         }
+        ],
+        "added": [
+         "lexeme:1sg"
+        ],
+        "variants": [
+         {
+          "text": "Som tu.",
+          "uncapitalised": "som tu.",
+          "words": [
+           {
+            "n": 1,
+            "text": null
+           },
+           {
+            "n": 2,
+            "text": "Som",
+            "uncapitalised": "som"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "lexeme": "lexeme:on",
+        "text": "Oni sú tu.",
+        "words": [
+         {
+          "n": 1,
+          "text": "Oni",
+          "uncapitalised": "oni",
+          "form": "oni"
+         },
+         {
+          "n": 2,
+          "text": "sú",
+          "form": "sú"
+         }
+        ],
+        "added": [
+         "lexeme:3pl"
+        ],
+        "variants": [
+         {
+          "text": "Sú tu.",
+          "uncapitalised": "sú tu.",
+          "words": [
+           {
+            "n": 1,
+            "text": null
+           },
+           {
+            "n": 2,
+            "text": "Sú",
+            "uncapitalised": "sú"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "lexeme": "lexeme:on",
+        "text": "On je tu.",
+        "words": [
+         {
+          "n": 1,
+          "text": "On",
+          "uncapitalised": "on",
+          "form": "on"
+         },
+         {
+          "n": 2,
+          "text": "je",
+          "form": "je"
+         }
+        ],
+        "added": [
+         "lexeme:3sg"
+        ],
+        "variants": [
+         {
+          "text": "Je tu.",
+          "uncapitalised": "je tu.",
+          "words": [
+           {
+            "n": 1,
+            "text": null
+           },
+           {
+            "n": 2,
+            "text": "Je",
+            "uncapitalised": "je"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "lexeme": "lexeme:ona",
+        "text": "Ony sú tu.",
+        "words": [
+         {
+          "n": 1,
+          "text": "Ony",
+          "uncapitalised": "ony",
+          "form": "ony"
+         },
+         {
+          "n": 2,
+          "text": "sú",
+          "form": "sú"
+         }
+        ],
+        "added": [
+         "lexeme:3pl"
+        ],
+        "variants": [
+         {
+          "text": "Sú tu.",
+          "uncapitalised": "sú tu.",
+          "words": [
+           {
+            "n": 1,
+            "text": null
+           },
+           {
+            "n": 2,
+            "text": "Sú",
+            "uncapitalised": "sú"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "lexeme": "lexeme:ona",
+        "text": "Ona je tu.",
+        "words": [
+         {
+          "n": 1,
+          "text": "Ona",
+          "uncapitalised": "ona",
+          "form": "ona"
+         },
+         {
+          "n": 2,
+          "text": "je",
+          "form": "je"
+         }
+        ],
+        "added": [
+         "lexeme:3sg"
+        ],
+        "variants": [
+         {
+          "text": "Je tu.",
+          "uncapitalised": "je tu.",
+          "words": [
+           {
+            "n": 1,
+            "text": null
+           },
+           {
+            "n": 2,
+            "text": "Je",
+            "uncapitalised": "je"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "lexeme": "lexeme:ono",
+        "text": "Ono je tu.",
+        "words": [
+         {
+          "n": 1,
+          "text": "Ono",
+          "uncapitalised": "ono",
+          "form": "ono"
+         },
+         {
+          "n": 2,
+          "text": "je",
+          "form": "je"
+         }
+        ],
+        "added": [
+         "lexeme:3sg"
+        ],
+        "variants": [
+         {
+          "text": "Je tu.",
+          "uncapitalised": "je tu.",
+          "words": [
+           {
+            "n": 1,
+            "text": null
+           },
+           {
+            "n": 2,
+            "text": "Je",
+            "uncapitalised": "je"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "lexeme": "lexeme:ty",
+        "text": "Ty si tu.",
+        "words": [
+         {
+          "n": 1,
+          "text": "Ty",
+          "uncapitalised": "ty",
+          "form": "ty"
+         },
+         {
+          "n": 2,
+          "text": "si",
+          "form": "si"
+         }
+        ],
+        "added": [
+         "lexeme:2sg"
+        ],
+        "variants": [
+         {
+          "text": "Si tu.",
+          "uncapitalised": "si tu.",
+          "words": [
+           {
+            "n": 1,
+            "text": null
+           },
+           {
+            "n": 2,
+            "text": "Si",
+            "uncapitalised": "si"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "lexeme": "lexeme:vy",
+        "text": "Vy ste tu.",
+        "words": [
+         {
+          "n": 1,
+          "text": "Vy",
+          "uncapitalised": "vy",
+          "form": "vy"
+         },
+         {
+          "n": 2,
+          "text": "ste",
+          "form": "ste"
+         }
+        ],
+        "added": [
+         "lexeme:2pl"
+        ],
+        "variants": [
+         {
+          "text": "Ste tu.",
+          "uncapitalised": "ste tu.",
+          "words": [
+           {
+            "n": 1,
+            "text": null
+           },
+           {
+            "n": 2,
+            "text": "Ste",
+            "uncapitalised": "ste"
+           }
+          ]
+         }
+        ]
+       }
+      ],
+      "refused": []
+     }
+    }
+   ],
+   "note": "on and ona are one lexeme in both numbers: put in for we, each stands in either, its verb with it; never on beside a plural verb."
+  },
+  {
    "id": "sentence/sk/capital-and-neighbour",
    "op": "sentence-swaps",
    "args": {

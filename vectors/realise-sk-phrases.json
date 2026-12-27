@@ -9202,6 +9202,49 @@
      },
      {
       "lexeme": "lexeme:on",
+      "chosen": {
+       "Number": "Plur"
+      },
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "oni"
+        }
+       },
+       {
+        "n": 2,
+        "added": [
+         "lexeme:3pl"
+        ],
+        "removed": [
+         "lexeme:1sg"
+        ],
+        "realisation": {
+         "form": "sú"
+        }
+       },
+       {
+        "n": 3,
+        "added": [
+         "lexeme:nom.pl"
+        ],
+        "removed": [
+         "lexeme:nom.sg"
+        ],
+        "realisation": {
+         "form": "brat+ia"
+        }
+       }
+      ]
+     },
+     {
+      "lexeme": "lexeme:on",
+      "chosen": {
+       "Number": "Sing"
+      },
       "words": [
        {
         "n": 1,
@@ -9235,6 +9278,49 @@
      },
      {
       "lexeme": "lexeme:ona",
+      "chosen": {
+       "Number": "Plur"
+      },
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "ony"
+        }
+       },
+       {
+        "n": 2,
+        "added": [
+         "lexeme:3pl"
+        ],
+        "removed": [
+         "lexeme:1sg"
+        ],
+        "realisation": {
+         "form": "sú"
+        }
+       },
+       {
+        "n": 3,
+        "added": [
+         "lexeme:nom.pl"
+        ],
+        "removed": [
+         "lexeme:nom.sg"
+        ],
+        "realisation": {
+         "form": "brat+ia"
+        }
+       }
+      ]
+     },
+     {
+      "lexeme": "lexeme:ona",
+      "chosen": {
+       "Number": "Sing"
+      },
       "words": [
        {
         "n": 1,
@@ -9500,6 +9586,45 @@
      },
      {
       "lexeme": "lexeme:on",
+      "chosen": {
+       "Number": "Plur"
+      },
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "oni"
+        }
+       },
+       {
+        "n": 2,
+        "added": [
+         "lexeme:3pl"
+        ],
+        "removed": [
+         "lexeme:1sg"
+        ],
+        "realisation": {
+         "form": "sú"
+        }
+       },
+       {
+        "n": 3,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "rodin+a"
+        }
+       }
+      ]
+     },
+     {
+      "lexeme": "lexeme:on",
+      "chosen": {
+       "Number": "Sing"
+      },
       "words": [
        {
         "n": 1,
@@ -9533,6 +9658,45 @@
      },
      {
       "lexeme": "lexeme:ona",
+      "chosen": {
+       "Number": "Plur"
+      },
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "ony"
+        }
+       },
+       {
+        "n": 2,
+        "added": [
+         "lexeme:3pl"
+        ],
+        "removed": [
+         "lexeme:1sg"
+        ],
+        "realisation": {
+         "form": "sú"
+        }
+       },
+       {
+        "n": 3,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "rodin+a"
+        }
+       }
+      ]
+     },
+     {
+      "lexeme": "lexeme:ona",
+      "chosen": {
+       "Number": "Sing"
+      },
       "words": [
        {
         "n": 1,
@@ -9795,6 +9959,49 @@
      },
      {
       "lexeme": "lexeme:on",
+      "chosen": {
+       "Number": "Plur"
+      },
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "oni"
+        }
+       },
+       {
+        "n": 2,
+        "added": [
+         "lexeme:3pl"
+        ],
+        "removed": [
+         "lexeme:2sg"
+        ],
+        "realisation": {
+         "form": "sú"
+        }
+       },
+       {
+        "n": 3,
+        "added": [
+         "lexeme:nom.pl"
+        ],
+        "removed": [
+         "lexeme:nom.sg"
+        ],
+        "realisation": {
+         "form": "brat+ia"
+        }
+       }
+      ]
+     },
+     {
+      "lexeme": "lexeme:on",
+      "chosen": {
+       "Number": "Sing"
+      },
       "words": [
        {
         "n": 1,
@@ -9828,6 +10035,49 @@
      },
      {
       "lexeme": "lexeme:ona",
+      "chosen": {
+       "Number": "Plur"
+      },
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "ony"
+        }
+       },
+       {
+        "n": 2,
+        "added": [
+         "lexeme:3pl"
+        ],
+        "removed": [
+         "lexeme:2sg"
+        ],
+        "realisation": {
+         "form": "sú"
+        }
+       },
+       {
+        "n": 3,
+        "added": [
+         "lexeme:nom.pl"
+        ],
+        "removed": [
+         "lexeme:nom.sg"
+        ],
+        "realisation": {
+         "form": "brat+ia"
+        }
+       }
+      ]
+     },
+     {
+      "lexeme": "lexeme:ona",
+      "chosen": {
+       "Number": "Sing"
+      },
       "words": [
        {
         "n": 1,
@@ -11083,6 +11333,37 @@
     "value": [
      {
       "lexeme": "lexeme:on",
+      "chosen": {
+       "Number": "Plur"
+      },
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "oni"
+        }
+       },
+       {
+        "n": 2,
+        "added": [
+         "lexeme:pst.pl"
+        ],
+        "removed": [
+         "lexeme:pst.f"
+        ],
+        "realisation": {
+         "form": "bo+li"
+        }
+       }
+      ]
+     },
+     {
+      "lexeme": "lexeme:on",
+      "chosen": {
+       "Number": "Sing"
+      },
       "words": [
        {
         "n": 1,
