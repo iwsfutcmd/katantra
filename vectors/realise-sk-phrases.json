@@ -14192,6 +14192,133 @@
     ]
    },
    "note": "*vy,nom>2:nsubj *byť,pres,2pl *brat,nom.pl>2:xcomp: a plain vy with a plural noun: left out."
+  },
+  {
+   "id": "phrase-variants/sk/this-new",
+   "op": "phrase-variants",
+   "args": {
+    "lang": "sk",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ten",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:masc"
+       },
+       {
+        "lexeme": "lexeme:inan"
+       },
+       {
+        "lexeme": "lexeme:nom.sg"
+       }
+      ],
+      "head": 2,
+      "rel": "det"
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:dom",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:nom.sg"
+       }
+      ]
+     }
+    ],
+    "spellings": false,
+    "said": {
+     "lang": "en",
+     "text": "this house"
+    }
+   },
+   "expected": {
+    "ok": true,
+    "value": [
+     {
+      "dropped": [],
+      "left": [],
+      "alike": [
+       {
+        "n": 1,
+        "lexeme": "lexeme:tento"
+       }
+      ],
+      "words": [
+       {
+        "n": 1,
+        "realisation": {
+         "form": "tento"
+        }
+       },
+       {
+        "n": 2,
+        "realisation": {
+         "form": "dom"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "note": "*ten,masc,inan,nom.sg>2:det *dom,nom.sg: asked by this: tento too."
+  },
+  {
+   "id": "phrase-variants/sk/that",
+   "op": "phrase-variants",
+   "args": {
+    "lang": "sk",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ten",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:masc"
+       },
+       {
+        "lexeme": "lexeme:inan"
+       },
+       {
+        "lexeme": "lexeme:nom.sg"
+       }
+      ],
+      "head": 2,
+      "rel": "det"
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:dom",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:nom.sg"
+       }
+      ]
+     }
+    ],
+    "spellings": false,
+    "said": {
+     "lang": "en",
+     "text": "that house"
+    }
+   },
+   "expected": {
+    "ok": true,
+    "value": []
+   },
+   "note": "*ten,masc,inan,nom.sg>2:det *dom,nom.sg: asked by that: ten alone."
   }
  ]
 }

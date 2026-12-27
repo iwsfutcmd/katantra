@@ -130,3 +130,5 @@ The phrase states no `drop` and no `unmarked`, so core `phraseVariants` makes no
 |---|---|
 | panjenengan tindak <bdi lang="jv-Java">ꦥꦤ꧀ꦗꦼꦤꦼꦔꦤ꧀ꦠꦶꦤ꧀ꦢꦏ꧀</bdi>: an honoured subject stays: tindak alone could be about anyone honoured | none |
 | aku lunga <bdi lang="jv-Java">ꦲꦏꦸꦭꦸꦔ</bdi>: a plain subject stays: lunga marks nothing | none |
+| kuwi tas <bdi lang="jv-Java">ꦏꦸꦮꦶꦠꦱ꧀</bdi>: asked by that: kaé too, over there | kaé tas <bdi lang="jv-Java">ꦏꦲꦺꦠꦱ꧀</bdi> |
+| kuwi tas <bdi lang="jv-Java">ꦏꦸꦮꦶꦠꦱ꧀</bdi>: asked by that (near you): the distance is decided | none |

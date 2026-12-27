@@ -566,7 +566,7 @@ lexemes:
   form: -δέχομαι
 - id: lexeme:deuro
   pos: ADV
-  feats: {PronType: Dem}
+  feats: {PronType: Dem}  # no Deixis: it differs from ἐνταῦθα in motion, not in distance
   gloss: {en: 'here, over here (to this place)'}
   form: δεῦρο
 - id: lexeme:deuteros
@@ -962,8 +962,8 @@ lexemes:
   - {feats: {Case: 'Acc,Nom,Voc', Gender: Neut}, stem: τ, status: listed, statement: {author: 'llm:claude@grc-rules-v1', status: draft}}
 - id: lexeme:hode
   pos: PRON
-  feats: {Person: '3', PronType: Dem}
-  gloss: {en: this (one) here}
+  feats: {Deixis: Prox, Person: '3', PronType: Dem}
+  gloss: {en: 'this, this one (here)'}
   notes: {en: 'ὅδε, ἥδε, τόδε point at what is right in front of you: ἥδε ἐξέρχεται, "here she comes out".'}
   form: ὅδε
   forms:
@@ -999,7 +999,7 @@ lexemes:
   form: ὥσπερ
 - id: lexeme:houtos
   pos: PRON
-  feats: {Person: '3', PronType: Dem}
+  feats: {Deixis: Med, Person: '3', PronType: Dem}
   classes: [pronominal]
   gloss: {en: 'this, this one; he (here)'}
   notes: {en: 'οὗτος points: "this man here". Called out, it is "there he is!". Its feminine is αὕτη.'}

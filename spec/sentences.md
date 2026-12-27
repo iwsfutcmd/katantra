@@ -70,4 +70,6 @@ A swap that the merge makes and nothing can write is in `refused`, with `why`:
 word is written as the body writes its lexemes, else as `spell` does, and then only where the word it replaces was written so.
 Beside a word left out or written otherwise, a word has a new neighbour and takes the spelling `writing.beside` calls for (Greek *τίνες ἐσμὲν ἡμεῖς*, *τίνες ἐσμέν*).
 A variant without its first word opens with a capital where the sentence did (*Yo bebí agua*, *Bebí agua*). With `open`, words take each value that nothing in the sentence settles: *ana* "I" in Arabic, a man or a woman. A sentence
-put together by a swap has its variants with `open`.
+put together by a swap has its variants with `open`. `said` gives, for each sentence asked for, what it was asked by, `{lang, text}` or `null`: a demonstrative then
+also changes places with one of another distance (UD `Deixis`, `DeixisRef`), where the two glosses in that language share a sense the text writes and the text
+does not say what the first gloss has in brackets (Javanese *kuwi* and *kaé* for "that", not for "that (near you)").

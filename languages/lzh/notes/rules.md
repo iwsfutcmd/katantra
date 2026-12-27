@@ -20,3 +20,7 @@ rules, as tok does (languages/tok/notes/rules.md).
   is read as the languages that merge are (lexemes the only parts; a node introduces no feature value). No lexeme
   says what it merges onto (`on`): no token of the course writes more than one lexeme. The token check gives the same
   1,954 tokens, and the bundle is byte for byte what it was (eec6b4a4…). REVIEW.
+
+## How far a demonstrative points (2026-12-27, Nabu #601)
+
+UD's `Deixis` says it: 此, 斯 and 茲 are near, 彼 and 夫 far; 是 says no distance and states none (Pulleyblank 1995, p. 85). REVIEW.

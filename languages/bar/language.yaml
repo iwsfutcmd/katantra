@@ -67,6 +67,7 @@ closed:
   # bissl stands only inside the phrase a bissl (lexeme:a-bissl), which the track teaches: never written alone.
   except: ['lexeme:bissl']
 features:
+  Deixis: [Remt]
   Case: [Acc, Dat, Nom]
   Definite: [Def, Ind]
   Gender: [Fem, Masc, Neut]

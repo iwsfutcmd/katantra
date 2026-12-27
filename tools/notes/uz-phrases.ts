@@ -192,12 +192,16 @@ const VARIANTS = [
   ["copula-1sg", "*men,nom>2:nsubj *talaba,nom,cop-1sg", "a copula: the pronoun left out"],
   ["possessor", "*men,gen>2:nmod:poss *kitob,poss-1sg,nom", "a possessor pronoun left out"],
   ["noun-possessor", "*ota,gen>2:nmod:poss *kitob,poss-3,nom", "a noun possessor: nothing left out"],
+  // What the sentence was asked by, last: a demonstrative of another distance it does not rule out.
+  ["this", "*bu,nom *kitob,nom", "asked by this: shu too, this just mentioned", "This is a book."],
+  ["that", "*bu,nom *kitob,nom", "asked by nothing its gloss says: bu alone", "Here is a book."],
 ] as const;
-for (const [id, spec, why] of VARIANTS) {
+for (const [id, spec, why, asked] of VARIANTS as readonly (readonly [string, string, string, string?])[]) {
+  const said = asked === undefined ? {} : { said: { lang: "en", text: asked } };
   const words = parsePhrase(spec);
-  const r = phraseVariants(lang.value, words, { spellings: false });
+  const r = phraseVariants(lang.value, words, { spellings: false, ...said });
   const shown = r.ok ? r.value.map((x) => ({ dropped: x.dropped, left: x.left, alike: x.alike, words: x.words.map((w) => ({ n: w.n, realisation: { form: w.realisation.form } })) })) : [];
-  vectors.push({ id: `phrase-variants/uz/${id}`, op: "phrase-variants", args: { lang: "uz", words, spellings: false }, expected: r.ok ? { ok: true, value: shown } : { ok: false, error: r.error }, note: `${spec}: ${why}.` });
+  vectors.push({ id: `phrase-variants/uz/${id}`, op: "phrase-variants", args: { lang: "uz", words, spellings: false, ...said }, expected: r.ok ? { ok: true, value: shown } : { ok: false, error: r.error }, note: `${spec}: ${why}.` });
   const made = realisePhrase(lang.value, words, { spellings: false });
   const self = made.ok ? spelled(made.value) : "✗";
   const text = !r.ok ? `✗ ${r.error.kind}` : r.value.length === 0 ? "none" : r.value.map((x) => spelled(x.words)).join("<br>");

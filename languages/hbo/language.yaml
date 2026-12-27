@@ -44,6 +44,7 @@ requires:
   NOUN: [Number]
   ADJ: [Gender, Number]
 features:
+  Deixis: [Prox, Remt]
   Aspect: [Imp, Perf]
   Case: [Lat]
   Definite: [Cons]

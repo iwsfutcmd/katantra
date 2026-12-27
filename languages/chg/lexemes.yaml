@@ -619,7 +619,7 @@ lexemes:
   readings: {schluessel: boyun}
 - id: lexeme:bu
   pos: DET
-  feats: {PronType: Dem}
+  feats: {Deixis: Prox, PronType: Dem}
   gloss: {en: this}
   form: "bu"
   readings: {schluessel: bu}
@@ -2717,7 +2717,7 @@ lexemes:
   readings: {schluessel: šu}
 - id: lexeme:shubu
   pos: DET
-  feats: {PronType: Dem}
+  feats: {Deixis: Prox, PronType: Emp}
   gloss: {en: this (very)}
   form: "šu\u0326bu"
   readings: {schluessel: šubu}
@@ -2733,7 +2733,7 @@ lexemes:
   lexemes: [lexeme:shukr, lexeme:qil]  # a phrase (ADR 0170): a light verb, its forms qïl-'s
 - id: lexeme:shul
   pos: DET
-  feats: {PronType: Dem}
+  feats: {Deixis: Remt, PronType: Emp}
   gloss: {en: that (very)}
   notes: {en: šul sāʿatdä "at that very hour".}
   form: "šul"
@@ -3047,7 +3047,7 @@ lexemes:
   - {form: "a\u1e49", before: {startsIn: "{L}*"}}  # REVIEW (ADR 0167): the oblique stem, its n fleeting (rule:chg-fleeting-n): ani, aniŋ, aŋa, anda, andin, anča (S 10.13)
 - id: lexeme:ul.that
   pos: DET
-  feats: {PronType: Dem}
+  feats: {Deixis: Remt, PronType: Dem}
   gloss: {en: that}
   notes: {en: 'ul "that" before a noun, which it does not decline with: ul šahardä "in that city", ul ḥujra "that room" (S 4.3); the pronoun ul "he, she, it" is lexeme:ul.'}
   form: "ul"
@@ -3091,7 +3091,7 @@ lexemes:
   lexemes: [lexeme:urush, lexeme:qil]  # a phrase (ADR 0170): a light verb, its forms qïl-'s
 - id: lexeme:ushbu
   pos: DET
-  feats: {PronType: Dem}
+  feats: {Deixis: Prox, PronType: Emp}
   gloss: {en: 'this (here)'}
   notes: {en: 'Schluessel p. 7-8 (Gl. 194). REVIEW (closed-first track).'}
   form: "ušbu"

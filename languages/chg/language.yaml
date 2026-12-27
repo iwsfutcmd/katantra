@@ -39,6 +39,7 @@ requires:
   VERB: [VerbForm]
   AUX: [VerbForm]
 features:
+  Deixis: [Prox, Remt]
   Aspect: [Hab, Imp, Perf]
   Case: [Nom, Gen, Acc, Dat, Loc, Abl, Equ]
   Degree: [Cmp]
@@ -55,7 +56,7 @@ features:
   Person[subj]: ['1', '2', '3']  # the subject's person on a predicate's copula (ADR 0166)
   Polarity: [Neg]
   Polite: [Form]
-  PronType: [Dem, Ind, Int, Neg, Prs, Tot]
+  PronType: [Dem, Emp, Ind, Int, Neg, Prs, Tot]
   Reflex: ['Yes']
   Tense: [Fut, Past, Pres]
   VerbForm: [Fin, Conv, Part]

@@ -200,3 +200,7 @@ in the present and future nothing on the verb proves which noun is the object. R
 आपला, one's own, is `apla.own` (Poss=Yes, Reflex=Yes), a lexeme beside आपला, our (yours and mine), written alike. It is preferred
 to माझा, तुझा or तिचा for what is the subject's, which are not wrong (Dhongade & Wali 2009, pp. 265-266). Because the lexicon
 has it, no swap makes a first or second person the owner of a thing in its clause. REVIEW.
+
+## How far a demonstrative points (2026-12-27, Nabu #601)
+
+UD's `Deixis` says it: हा and इथे are near, तो and तिथे far; both हा and तो also say he, she and it (Berntsen & Nimbkar 1975, pp. 44-46), so English he takes both. REVIEW.

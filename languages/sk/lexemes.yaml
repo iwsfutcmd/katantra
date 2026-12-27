@@ -2671,6 +2671,7 @@ lexemes:
   form: seď+ie+ť
 - id: lexeme:sem
   pos: ADV
+  feats: {Deixis: Prox}
   gloss: {en: here (where to)}
   notes: {en: 'Poď sem: come here. Here (where) is tu.'}
   form: sem
@@ -2876,6 +2877,7 @@ lexemes:
   form: tak
 - id: lexeme:tam
   pos: ADV
+  feats: {Deixis: Remt}
   gloss: {en: there}
   form: tam
 - id: lexeme:tatry
@@ -2913,7 +2915,7 @@ lexemes:
   form: tenk+ý
 - id: lexeme:tento
   pos: DET
-  feats: {PronType: Dem}
+  feats: {Deixis: Prox, PronType: Dem}
   gloss: {en: this}
   notes: {en: 'Tento byt, táto izba, toto mesto: this flat, this room, this town. Ten … is that, or this.'}
   form: tento
@@ -2986,6 +2988,7 @@ lexemes:
   form: trolejbus
 - id: lexeme:tu
   pos: ADV
+  feats: {Deixis: Prox}
   gloss: {en: here}
   form: tu
 - id: lexeme:tunel

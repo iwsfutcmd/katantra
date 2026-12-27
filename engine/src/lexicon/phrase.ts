@@ -1687,6 +1687,12 @@ export interface PhraseVariant {
   readonly opened?: readonly { readonly n: number; readonly features: readonly string[] }[];
 }
 
+/** What a sentence was asked by: a text in a language the lexicon is glossed in (an accept set's way of writing alternatives is let through). */
+export interface Said {
+  readonly lang: string;
+  readonly text: string;
+}
+
 interface VariantChoice {
   readonly drop: boolean;
   readonly leave?: readonly string[];
@@ -1715,12 +1721,13 @@ const isRelation = (b: DropBefore): b is { readonly rel: string } => typeof (b a
  * has (language.yaml `dimensions` or `lexical`: apc ana, the speaker's gender) is given each of the feature's values,
  * its host marking each (ana fer7an, ana fer7ane); an authored sentence says the speaker with its `persons` tag. Their
  * combinations, the fewest changes first; the phrase itself and repeats left out. The words are a phrase whole, with
- * their relations.
+ * their relations. With `said`, what the sentence was asked by, a demonstrative also changes places with those of other
+ * distances the prompt does not tell it from (`otherDistances`: jv kuwi, kaé, both English that).
  */
-export const phraseVariants = (lang: CompiledLanguage, words: readonly PhraseWord[], given: Pick<RealiseOptions, "blocking" | "pinned" | "spellings"> & { readonly open?: boolean } = {}): Result<readonly PhraseVariant[], PhraseError> => {
+export const phraseVariants = (lang: CompiledLanguage, words: readonly PhraseWord[], given: Pick<RealiseOptions, "blocking" | "pinned" | "spellings"> & { readonly open?: boolean; readonly said?: Said } = {}): Result<readonly PhraseVariant[], PhraseError> => {
   const plain = variantsWith(lang, words, given, new Map());
   if (!plain.ok) return plain;
-  const { open: _, ...options } = given;
+  const { open: _, said: __, ...options } = given;
   const made = realisePhrase(lang, words, options);
   if (!made.ok) return made;
   const openings = openingsOf(lang, words, made.value);
@@ -1756,9 +1763,52 @@ const openingsOf = (lang: CompiledLanguage, words: readonly PhraseWord[], made: 
   return [...out];
 };
 
+/** The senses a gloss lists (`,` and `;` part them), what stands in brackets left off: "that (near you)" says that. */
+const sensesOf = (gloss: string): readonly string[] =>
+  gloss
+    .replace(/\([^()]*\)/gu, " ")
+    .split(/[,;]/u)
+    .map((s) => s.trim().replace(/\s+/gu, " "))
+    .filter((s) => s !== "");
+/** What a gloss says in brackets. */
+const besidesOf = (gloss: string): readonly string[] => [...gloss.matchAll(/\(([^()]*)\)/gu)].map((m) => (m[1] ?? "").trim()).filter((s) => s !== "");
+/** Whether a text writes some words as words, in any case (a text that lists its alternatives, `(this|that) one`, writes each). */
+const writes = (text: string, words: string): boolean => new RegExp(`(?<![\\p{L}\\p{M}\\p{N}])${words.replace(/[\\^$.*+?()[\]{}|]/gu, "\\$&")}(?![\\p{L}\\p{M}\\p{N}])`, "iu").test(text);
+
+/**
+ * The lexemes that say what `entry` does but for how far (UD `Deixis`, `DeixisRef`), where what the sentence was asked by
+ * leaves that open: another of its part of speech with its other values, of another distance or of none stated, whose
+ * gloss has a sense of its own gloss that the prompt writes (jv kuwi, kaé: that; uz bu, shu: this; mr हा, तो: he). None where the
+ * prompt writes what its gloss says in brackets (that (over there)): the distance is decided.
+ */
+const otherDistances = (lang: CompiledLanguage, entry: Lexeme, said: Said): readonly string[] => {
+  const DISTANCE = ["Deixis", "DeixisRef"];
+  const own = (l: Lexeme): UdFeatures => lang.own.get(l.id) ?? l.feats ?? {};
+  const split = (l: Lexeme): readonly [string, string] => {
+    const all = Object.entries(own(l)).sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0));
+    return [JSON.stringify(all.filter(([f]) => DISTANCE.includes(f))), JSON.stringify(all.filter(([f]) => !DISTANCE.includes(f)))];
+  };
+  const glossOf = (l: Lexeme): string => {
+    const g = (l.gloss as Readonly<Record<string, unknown>> | undefined)?.[said.lang];
+    return typeof g === "string" ? g : "";
+  };
+  const [far, rest] = split(entry);
+  const gloss = glossOf(entry);
+  if (besidesOf(gloss).some((b) => writes(said.text, b))) return [];
+  const senses = sensesOf(gloss).filter((s) => writes(said.text, s));
+  if (senses.length === 0) return [];
+  return [...lang.lexemes.values()]
+    .filter((l) => {
+      if (l.id === entry.id || l.pos !== entry.pos) return false;
+      const [d, r] = split(l);
+      return d !== far && r === rest && sensesOf(glossOf(l)).some((s) => senses.includes(s));
+    })
+    .map((l) => l.id);
+};
+
 /** `phraseVariants` of the phrase with the values `opened` on its words; that phrase itself first, where any are. */
-const variantsWith = (lang: CompiledLanguage, words: readonly PhraseWord[], given: Pick<RealiseOptions, "blocking" | "pinned" | "spellings"> & { readonly open?: boolean }, opened: ReadonlyMap<number, Opened>): Result<readonly PhraseVariant[], PhraseError> => {
-  const { open, ...options } = given;
+const variantsWith = (lang: CompiledLanguage, words: readonly PhraseWord[], given: Pick<RealiseOptions, "blocking" | "pinned" | "spellings"> & { readonly open?: boolean; readonly said?: Said }, opened: ReadonlyMap<number, Opened>): Result<readonly PhraseVariant[], PhraseError> => {
+  const { open, said, ...options } = given;
   const made = realisePhrase(lang, words, options, new Map(), false, opened);
   if (!made.ok) return made;
   const roles = lang.declared.phrase ?? {};
@@ -1770,6 +1820,13 @@ const variantsWith = (lang: CompiledLanguage, words: readonly PhraseWord[], give
   const featsOf = (l: Lexeme): string => JSON.stringify(Object.entries(lang.own.get(l.id) ?? l.feats ?? {}).sort());
   // Each word a host marks something for, with what may be done to it.
   const axes: { readonly n: number; readonly head: number; readonly marks?: Readonly<Record<string, string>>; readonly gives: boolean; readonly choices: readonly VariantChoice[] }[] = [];
+  if (said !== undefined) {
+    for (const word of words) {
+      const entry = lang.lexemes.get(lexemeId(baseOf(word)?.lexeme ?? ""));
+      const others = entry === undefined ? [] : otherDistances(lang, entry, said);
+      if (others.length > 0) axes.push({ n: word.n, head: word.n, gives: false, choices: [{ drop: false }, ...others.map((alike) => ({ drop: false, alike }))] });
+    }
+  }
   for (const r of made.value) {
     const word = words.find((w) => w.n === r.n);
     const base = word === undefined ? undefined : baseOf(word);

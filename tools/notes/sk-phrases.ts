@@ -355,12 +355,16 @@ const VARIANTS = [
   ["noun", "*brat,nom.sg>2:nsubj *robiť,pres,3sg", "a noun: stays"],
   ["vy-polite-brat", "*vy@Polite=Form,nom>2:nsubj *byť,pres,2pl *brat,nom.sg>2:xcomp", "a polite vy with a singular noun: left out, the noun kept (ADR 0187)"],
   ["vy-bratia", "*vy,nom>2:nsubj *byť,pres,2pl *brat,nom.pl>2:xcomp", "a plain vy with a plural noun: left out"],
+  // What the sentence was asked by, last: a demonstrative of another distance it does not rule out.
+  ["this-new", "*ten,masc,inan,nom.sg>2:det *dom,nom.sg", "asked by this: tento too", "this house"],
+  ["that", "*ten,masc,inan,nom.sg>2:det *dom,nom.sg", "asked by that: ten alone", "that house"],
 ] as const;
-for (const [id, spec, why] of VARIANTS) {
+for (const [id, spec, why, asked] of VARIANTS as readonly (readonly [string, string, string, string?])[]) {
+  const said = asked === undefined ? {} : { said: { lang: "en", text: asked } };
   const words = parsePhrase(spec);
-  const r = phraseVariants(lang.value, words, { spellings: false });
+  const r = phraseVariants(lang.value, words, { spellings: false, ...said });
   const shown = r.ok ? r.value.map((x) => ({ dropped: x.dropped, left: x.left, alike: x.alike, words: x.words.map((w) => ({ n: w.n, realisation: { form: w.realisation.form } })) })) : [];
-  vectors.push({ id: `phrase-variants/sk/${id}`, op: "phrase-variants", args: { lang: "sk", words, spellings: false }, expected: r.ok ? { ok: true, value: shown } : { ok: false, error: r.error }, note: `${spec}: ${why}.` });
+  vectors.push({ id: `phrase-variants/sk/${id}`, op: "phrase-variants", args: { lang: "sk", words, spellings: false, ...said }, expected: r.ok ? { ok: true, value: shown } : { ok: false, error: r.error }, note: `${spec}: ${why}.` });
   const made = realisePhrase(lang.value, words, { spellings: false });
   const self = made.ok ? spelled(made.value) : "✗";
   const text = !r.ok ? `✗ ${r.error.kind}` : r.value.length === 0 ? "none" : r.value.map((x) => spelled(x.words)).join("<br>");

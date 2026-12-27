@@ -203,6 +203,7 @@ left out: the particle would stand first. Nabu's `nabu variants ../courses/grc -
 | <bdi lang="grc">πατήρ λέγει</bdi>: a noun: stays | none |
 | <bdi lang="grc">τά ὄρη εἰσίν</bdi>: a neuter plural: the singular verb too | <bdi lang="grc">τά ὄρη ἐστίν</bdi> |
 | <bdi lang="grc">οἱ παῖδες λέγουσιν</bdi>: a masculine plural: plural only | none |
+| <bdi lang="grc">οὗτος λέγει</bdi>: asked by this: ὅδε too | <bdi lang="grc">ὅδε λέγει</bdi> |
 
 ## Said of ἐγώ, σύ, ἡμεῖς, ὑμεῖς
 

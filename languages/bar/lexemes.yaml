@@ -249,6 +249,7 @@ lexemes:
   form: derf
 - id: lexeme:dert
   pos: ADV
+  feats: {Deixis: Remt}
   gloss: {en: there (over there)}
   form: dert
 - id: lexeme:des

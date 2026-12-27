@@ -72,6 +72,7 @@ requires:
 # cells (Nabu's docs/rules-design.md, stage 4), so the present, the masculine and the inanimate are listed too. REVIEW.
 unmarked: {Animacy: [Inan], Case: [Nom], Gender: [Masc], Mood: [Ind], Number: [Sing], Tense: [Pres]}
 features:
+  Deixis: [Prox, Remt]
   Animacy: [Anim, Inan]
   Aspect: [Imp, Perf]
   Case: [Acc, Dat, Gen, Ins, Loc, Nom]
