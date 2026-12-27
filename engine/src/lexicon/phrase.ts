@@ -1058,18 +1058,46 @@ const searchHeads = (lang: CompiledLanguage, words: readonly PhraseWord[], optio
     // A frame proves by lexeme, as a list does: no marked value to rank it by.
     argued.push({ n: w.n, heads });
   }
-  for (const { n, heads } of argued) takes.set(n, heads.map((x) => ({ ...x, evidence: new Set<string>(), given: new Set<string>() })));
+  // Of readings a frame leaves open, sense decides, then place (ADR 0186): a word makes sense in a slot unless the slot
+  // expects classes of which it has none, and where one of its heads makes sense and another none, the other is no head of
+  // its; so of two words for one slot (jv nulis layang saben dina, a letter and a day), but for words a conjunction joins.
+  // Then the nearest of the heads on one side of it takes it (jv Budi mangan banjur turu; uz qutini ochib berdi), and those
+  // that would by the same relation are told (`across`). A sentence with one reading only is judged by neither.
+  const indexOf = new Map(words.map((w, i) => [w.n, i] as const));
+  const sensible = (n: number, x: { readonly head: number; readonly rel: string }): boolean => {
+    const base = baseOf(words[indexOf.get(n) as number] as PhraseWord);
+    const classes = base === undefined ? undefined : lang.lexemes.get(lexemeId(base.lexeme))?.semantic;
+    const expects = frameAs(lang, words[indexOf.get(x.head) as number] as PhraseWord)?.[x.rel]?.expects;
+    return classes === undefined || expects === undefined || classes.some((c) => expects.includes(c));
+  };
+  const across = new Map<number, readonly { readonly head: number; readonly rel: string }[]>();
+  const conjoined = (a: number, b: number): boolean => {
+    const [i, j] = [indexOf.get(a) as number, indexOf.get(b) as number].sort((x, y) => x - y) as [number, number];
+    return words.slice(i + 1, j).some((w) => posOf(w) === "CCONJ") && !words.slice(i + 1, j).some((w) => frameAs(lang, w) !== undefined);
+  };
+  const open = new Map(argued.map(({ n, heads }) => [n, heads.some((x) => sensible(n, x)) ? heads.filter((x) => sensible(n, x)) : heads] as const));
+  const sense = new Map([...open].map(([n, heads]) => [n, heads.filter((x) => sensible(n, x) || ![...open].some(([m, others]) => m !== n && !conjoined(n, m) && others.some((y) => y.head === x.head && y.rel === x.rel && sensible(m, y))))] as const));
+  for (const [n, heads] of sense) {
+    if (heads.length === 0) continue;
+    const at = indexOf.get(n) as number;
+    const far = (x: { readonly head: number }): number => (indexOf.get(x.head) as number) - at;
+    const oneSide = heads.every((x) => far(x) > 0) || heads.every((x) => far(x) < 0);
+    const least = Math.min(...heads.map((x) => Math.abs(far(x))));
+    const own = oneSide ? heads.filter((x) => Math.abs(far(x)) === least) : heads;
+    takes.set(n, own.map((x) => ({ ...x, evidence: new Set<string>(), given: new Set<string>() })));
+    const others = heads.filter((x) => !own.includes(x) && own.some((o) => o.rel === x.rel));
+    if (others.length > 0) across.set(n, others);
+  }
   // Clauses (#472): where a word could stand under heads in several clauses, those of its own clause are its heads and the
   // others are not (sk Lucka je doma, lebo prší: je's, never prší's). One whose every head is in another clause keeps
   // them. A language that states no `clause` has one clause.
   // What was set aside is told (`across`): es yo era pobre pero soy rico has one yo for both verbs.
   const clauses = clausesOf(lang, words);
-  const across = new Map<number, readonly { readonly head: number; readonly rel: string }[]>();
   for (const [n, heads] of takes) {
     const within = heads.filter((h) => clauses.get(h.head) === clauses.get(n));
     if (within.length === 0 || within.length === heads.length) continue;
     takes.set(n, within);
-    across.set(n, heads.filter((h) => !within.includes(h)).map(({ head, rel }) => ({ head, rel })));
+    across.set(n, [...(across.get(n) ?? []), ...heads.filter((h) => !within.includes(h)).map(({ head, rel }) => ({ head, rel }))]);
   }
   const unsettled: UnsettledHead[] = [];
   const single: FoundHead[] = [];

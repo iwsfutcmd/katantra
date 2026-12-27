@@ -158,6 +158,9 @@ const FOUND = [
   ["frame-owner", "*anak,e guru av,*maca buku", "the owner after what is owned is no argument"],
   ["frame-passive", "*roti,e di,*mangan ibu", "a passive: what is eaten its subject, who eats after it"],
   ["frame-command", "*teh,e *ngombe,imp.pass", "a command about the thing done"],
+  ["frame-sense", "ibu av,*nulis *layang saben *dina", "two nouns for one slot: the one the verb expects, a letter, and the day none"],
+  ["frame-nearest", "*budi av,*mangan banjur *turu", "one subject before two verbs: the nearer one's, the other told as `across`"],
+  ["frame-and", "aku av,*ngombe kopi lan *teh", "two objects a conjunction joins: one place, two words, unsettled"],
   ["frame-for", "ibu av,*nggoreng,ake adhi iwak", "-aké: the object is who it is done for, and the verb's frame says nothing of it"],
 ] as const;
 for (const [id, spec, why] of FOUND) {

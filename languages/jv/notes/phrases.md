@@ -125,6 +125,9 @@ though UD would make it the root (REVIEW). Each row is a course sentence's token
 | frame-owner: the owner after what is owned is no argument | anaké guru maca buku <bdi lang="jv-Java">ꦲꦤꦏ꧀ꦏꦺꦒꦸꦫꦸꦩꦕꦧꦸꦏꦸ</bdi> | 1 → 3 nsubj, 4 → 3 obj |  |
 | frame-passive: a passive: what is eaten its subject, who eats after it | rotiné dipangan ibu <bdi lang="jv-Java">ꦫꦺꦴꦠꦶꦤꦺꦢꦶꦥꦔꦤ꧀ꦲꦶꦧꦸ</bdi> | 1 → 2 nsubj:pass, 3 → 2 obl:agent |  |
 | frame-command: a command about the thing done | tèhé ombénen <bdi lang="jv-Java">ꦠꦺꦃꦲꦺꦲꦺꦴꦩ꧀ꦧꦺꦤꦼꦤ꧀</bdi> | 1 → 2 nsubj:pass |  |
+| frame-sense: two nouns for one slot: the one the verb expects, a letter, and the day none | ibu nulis layang saben dina <bdi lang="jv-Java">ꦲꦶꦧꦸꦤꦸꦭꦶꦱ꧀ꦭꦪꦁꦱꦧꦼꦤ꧀ꦢꦶꦤ</bdi> | 1 → 2 nsubj, 3 → 2 obj |  |
+| frame-nearest: one subject before two verbs: the nearer one's, the other told as `across` | Budi mangan banjur turu <bdi lang="jv-Java">ꦧꦸꦢꦶꦩꦔꦤ꧀ꦧꦤ꧀ꦗꦸꦂꦠꦸꦫꦸ</bdi> | 1 → 2 nsubj |  |
+| frame-and: two objects a conjunction joins: one place, two words, unsettled | aku ngombé kopi lan tèh <bdi lang="jv-Java">ꦲꦏꦸꦔꦺꦴꦩ꧀ꦧꦺꦏꦺꦴꦥꦶꦭꦤ꧀ꦠꦺꦃ</bdi> | 1 → 2 nsubj | 3: 2 obj; 5: 2 obj |
 | frame-for: -aké: the object is who it is done for, and the verb's frame says nothing of it | ibu nggorengaké adhi iwak <bdi lang="jv-Java">ꦲꦶꦧꦸꦲꦁꦒꦺꦴꦉꦁꦔꦏꦺꦲꦝꦶꦲꦶꦮꦏ꧀</bdi> | 1 → 2 nsubj |  |
 
 ## Left out

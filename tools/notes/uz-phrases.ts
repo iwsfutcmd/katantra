@@ -157,6 +157,7 @@ const FOUND = [
   ["frame-either", "*olma,nom *olmoq,past,p3", "the subject or the object: unsettled, so nothing is found"],
   ["frame-beside", "*ota,poss-1sg,nom *choy,nom *ichmoq,pres,pres-3sg", "an object with no ending stands right before its verb, so the first is the subject"],
   ["frame-joined", "*men,nom *quti,nom va *divan,nom *olmoq,past,past-1sg", "two objects a conjunction joins: one place, two words, unsettled"],
+  ["frame-nearest", "*u,nom *quti,acc *ochmoq,cvb-b *bermoq,past,p3", "one object before two verbs: the nearer one's, the other told as `across`"],
   ["frame-nsubj", "*olma,nom juda qimmat", "a noun subject the predicate shows nothing of, by its frame (`alone`)"],
   ["frame-amod", "*bobur,nom yaxshi *bola,nom", "an adjective before a noun is no predicate"],
   ["frame-izofa", "*avtobus,nom *bekat,poss-3,nom yaqin", "the subject is the stop: the noun before it says what kind of stop"],

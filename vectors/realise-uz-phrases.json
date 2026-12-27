@@ -3065,6 +3065,95 @@
    "note": "frame-joined: two objects a conjunction joins: one place, two words, unsettled."
   },
   {
+   "id": "find-heads/uz/frame-nearest",
+   "op": "find-heads",
+   "args": {
+    "lang": "uz",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:u",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:nom"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:quti",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:acc"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ochmoq",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:cvb-b"
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:bermoq",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:past"
+       },
+       {
+        "lexeme": "lexeme:p3"
+       }
+      ]
+     }
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "found": [
+      {
+       "n": 1,
+       "head": 4,
+       "rel": "nsubj"
+      },
+      {
+       "n": 2,
+       "head": 3,
+       "rel": "obj",
+       "across": [
+        {
+         "head": 4,
+         "rel": "obj"
+        }
+       ]
+      }
+     ],
+     "unsettled": [],
+     "shared": [
+      2
+     ]
+    }
+   },
+   "note": "frame-nearest: one object before two verbs: the nearer one's, the other told as `across`."
+  },
+  {
    "id": "find-heads/uz/frame-nsubj",
    "op": "find-heads",
    "args": {

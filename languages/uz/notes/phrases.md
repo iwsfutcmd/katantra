@@ -100,6 +100,7 @@ unsettled (9 in the course, 2026-12-16); each is a right reading either way. Eac
 | frame-either: the subject or the object: unsettled, so nothing is found | olma oldi <bdi lang="uz-Cyrl">олма олди</bdi> | none |  |
 | frame-beside: an object with no ending stands right before its verb, so the first is the subject | otam choy ichadi <bdi lang="uz-Cyrl">отам чой ичади</bdi> | 1 → 3 nsubj, 2 → 3 obj |  |
 | frame-joined: two objects a conjunction joins: one place, two words, unsettled | men quti va divan oldim <bdi lang="uz-Cyrl">мен қути ва диван олдим</bdi> | 1 → 5 nsubj | 2: 5 obj; 4: 5 obj |
+| frame-nearest: one object before two verbs: the nearer one's, the other told as `across` | u qutini ochib berdi <bdi lang="uz-Cyrl">у қутини очиб берди</bdi> | 1 → 4 nsubj, 2 → 3 obj |  |
 | frame-nsubj: a noun subject the predicate shows nothing of, by its frame (`alone`) | olma juda qimmat <bdi lang="uz-Cyrl">олма жуда қиммат</bdi> | 1 → 3 nsubj |  |
 | frame-amod: an adjective before a noun is no predicate | Bobur yaxshi bola <bdi lang="uz-Cyrl">Бобур яхши бола</bdi> | none |  |
 | frame-izofa: the subject is the stop: the noun before it says what kind of stop | avtobus bekati yaqin <bdi lang="uz-Cyrl">автобус бекати яқин</bdi> | 2 → 3 nsubj |  |

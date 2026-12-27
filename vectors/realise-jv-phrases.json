@@ -3047,6 +3047,237 @@
    "note": "frame-command: a command about the thing done."
   },
   {
+   "id": "find-heads/jv/frame-sense",
+   "op": "find-heads",
+   "args": {
+    "lang": "jv",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ibu"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:av"
+       },
+       {
+        "lexeme": "lexeme:nulis",
+        "base": true
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:layang"
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:saben"
+       }
+      ]
+     },
+     {
+      "n": 5,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:dina"
+       }
+      ]
+     }
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "found": [
+      {
+       "n": 1,
+       "head": 2,
+       "rel": "nsubj"
+      },
+      {
+       "n": 3,
+       "head": 2,
+       "rel": "obj"
+      }
+     ],
+     "unsettled": []
+    }
+   },
+   "note": "frame-sense: two nouns for one slot: the one the verb expects, a letter, and the day none."
+  },
+  {
+   "id": "find-heads/jv/frame-nearest",
+   "op": "find-heads",
+   "args": {
+    "lang": "jv",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:budi"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:av"
+       },
+       {
+        "lexeme": "lexeme:mangan",
+        "base": true
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:banjur"
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:turu"
+       }
+      ]
+     }
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "found": [
+      {
+       "n": 1,
+       "head": 2,
+       "rel": "nsubj",
+       "across": [
+        {
+         "head": 4,
+         "rel": "nsubj"
+        }
+       ]
+      }
+     ],
+     "unsettled": [],
+     "shared": [
+      1
+     ]
+    }
+   },
+   "note": "frame-nearest: one subject before two verbs: the nearer one's, the other told as `across`."
+  },
+  {
+   "id": "find-heads/jv/frame-and",
+   "op": "find-heads",
+   "args": {
+    "lang": "jv",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:aku"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:av"
+       },
+       {
+        "lexeme": "lexeme:ngombe",
+        "base": true
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:kopi"
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:lan"
+       }
+      ]
+     },
+     {
+      "n": 5,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:teh"
+       }
+      ]
+     }
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "found": [
+      {
+       "n": 1,
+       "head": 2,
+       "rel": "nsubj"
+      }
+     ],
+     "unsettled": [
+      {
+       "n": 3,
+       "heads": [
+        {
+         "head": 2,
+         "rel": "obj"
+        }
+       ],
+       "joined": true
+      },
+      {
+       "n": 5,
+       "heads": [
+        {
+         "head": 2,
+         "rel": "obj"
+        }
+       ],
+       "joined": true
+      }
+     ]
+    }
+   },
+   "note": "frame-and: two objects a conjunction joins: one place, two words, unsettled."
+  },
+  {
    "id": "find-heads/jv/frame-for",
    "op": "find-heads",
    "args": {
