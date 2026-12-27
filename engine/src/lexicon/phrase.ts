@@ -1054,7 +1054,7 @@ const searchHeads = (lang: CompiledLanguage, words: readonly PhraseWord[], optio
     if (heads.length === 0) continue;
     // A word an adposition beside it takes, or that merges onto the word beside it by its own part of speech (jv the
     // owner after what is owned: bukuné bapak), is no argument.
-    if ([i - 1, i + 1].some((j) => ownOnto(j, i, (rel) => rel === "case") || ownOnto(i, j, (rel) => !heads.some((x) => x.rel === rel)))) continue;
+    if ([i - 1, i + 1].some((j) => ownOnto(j, i, (rel) => rel === "case") || (!heads.some((x) => x.head === words[j]?.n) && ownOnto(i, j, (rel) => !heads.some((x) => x.rel === rel))))) continue;
     // A frame proves by lexeme, as a list does: no marked value to rank it by.
     argued.push({ n: w.n, heads });
   }

@@ -98,7 +98,7 @@ unsettled (9 in the course, 2026-12-16); each is a right reading either way. Eac
 | s.cv07.10: a third person: the verb's zero marks it | u qaytdi <bdi lang="uz-Cyrl">у қайтди</bdi> | 1 → 2 nsubj |  |
 | frame-obj: an indefinite object, in the nominative, by the verb's frame (ADR 0186) | men olma oldim <bdi lang="uz-Cyrl">мен олма олдим</bdi> | 1 → 3 nsubj, 2 → 3 obj |  |
 | frame-either: the subject or the object: unsettled, so nothing is found | olma oldi <bdi lang="uz-Cyrl">олма олди</bdi> | none |  |
-| frame-beside: an object with no ending stands right before its verb, so the first is the subject | otam choy ichadi <bdi lang="uz-Cyrl">отам чой ичади</bdi> | 1 → 3 nsubj |  |
+| frame-beside: an object with no ending stands right before its verb, so the first is the subject | otam choy ichadi <bdi lang="uz-Cyrl">отам чой ичади</bdi> | 1 → 3 nsubj, 2 → 3 obj |  |
 | frame-joined: two objects a conjunction joins: one place, two words, unsettled | men quti va divan oldim <bdi lang="uz-Cyrl">мен қути ва диван олдим</bdi> | 1 → 5 nsubj | 2: 5 obj; 4: 5 obj |
 | frame-nsubj: a noun subject the predicate shows nothing of, by its frame (`alone`) | olma juda qimmat <bdi lang="uz-Cyrl">олма жуда қиммат</bdi> | 1 → 3 nsubj |  |
 | frame-amod: an adjective before a noun is no predicate | Bobur yaxshi bola <bdi lang="uz-Cyrl">Бобур яхши бола</bdi> | none |  |

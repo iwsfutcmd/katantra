@@ -2948,6 +2948,11 @@
        "n": 1,
        "head": 3,
        "rel": "nsubj"
+      },
+      {
+       "n": 2,
+       "head": 3,
+       "rel": "obj"
       }
      ],
      "unsettled": []
