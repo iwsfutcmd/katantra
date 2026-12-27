@@ -149,4 +149,5 @@ forms (nasayna) are still the a-verb's. Both REVIEW against Kline's defective ta
 A dual takes plural agreement (Kline 2022, p. 11; #16): `Number=Dual` on the noun is `Number=Plur` on its adjective,
 predicate and verb, whatever the noun names (yomen mni7in, benten ra7o). The course writes no dual with a singular or
 a feminine beside it, and none is made. REVIEW. And a noun with no plural is never put in a plural's place
-(phrases.md, "Another noun in a noun's place"): `pl.noun` is a zero, so the engine asks whether anything answers it.
+(phrases.md, "Another noun in a noun's place"): `pl.noun` is a zero that merges only onto a noun with a plural of its
+own (`on.stored`): listed (sene), given by its pattern (dafter), or the word itself (wlad).

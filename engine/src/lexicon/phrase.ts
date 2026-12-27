@@ -15,7 +15,7 @@
  */
 import type { DropBefore, Lexeme, MergeOn, UdFeatures, Unmarked } from "../generated/schema.ts";
 import { err, ok, type Result } from "../result.ts";
-import { baseRequires, hasValues, hostVerdict, mergeFor, realise, realiseToken, type CompiledLanguage, type MergeConditions, type Realisation, type RealiseError, type RealiseOptions, type WrittenLexeme } from "./realise.ts";
+import { baseRequires, hasValues, hostVerdict, mergeFor, realiseToken, type CompiledLanguage, type MergeConditions, type Realisation, type RealiseError, type RealiseOptions, type WrittenLexeme } from "./realise.ts";
 
 /** One word of a phrase: its lexemes as a token lists them (the base marked where there are several), and its relation. */
 export interface PhraseWord {
@@ -327,7 +327,7 @@ export const realisePhrase = (lang: CompiledLanguage, words: readonly PhraseWord
           if (!w.ok) return w;
           if (w.value.value !== undefined) others[f] = w.value.value;
         }
-        const verdict = hostVerdict(headBase.value, base.value, host.conditions, others, others, new Set(), blocking, new Set(head.lexemes.map((l) => lexemeId(l.lexeme))));
+        const verdict = hostVerdict(headBase.value, base.value, host.conditions, others, others, new Set(), blocking, lang.stems, new Set(head.lexemes.map((l) => lexemeId(l.lexeme))));
         judged.push({ host, kind: verdict.kind, ...(verdict.kind === "refuses" && { error: verdict.error }), ...(verdict.kind === "waits" && { waits: verdict.features }) });
       }
       // Of the hosts that take it, the first whose government (`as`) the word's own values agree with: mr's object with
@@ -1517,29 +1517,13 @@ const defaulted = (lang: CompiledLanguage, lexemes: readonly WrittenLexeme[], fr
 };
 
 /**
- * Whether a lexeme brings a base a value nothing of the base answers: no letter written, no rule run, no form stored, and
- * the base left as it is cited, with another value (apc's broken plural, a zero, on jeddo: no plural of it is given). A
- * class that gives the form answers it (dafter: dafeter), and so does a base cited there (tyeb, clothes).
- */
-const unanswered = (lang: CompiledLanguage, base: Lexeme, brought: PhraseWord["lexemes"][number], options: Pick<RealiseOptions, "blocking" | "pinned" | "spellings">): boolean => {
-  const values = Object.entries(lang.lexemes.get(lexemeId(brought.lexeme))?.realises ?? {});
-  const cited = base.citation ?? (base.pos === undefined ? undefined : lang.declared.citation?.[base.pos]) ?? {};
-  if (!values.some(([k, v]) => cited[k] !== undefined && cited[k] !== v)) return false;
-  const made = realiseToken(lang, [{ lexeme: base.id, base: true }, { lexeme: brought.lexeme }], options);
-  if (!made.ok || made.value.inflected === true || made.value.steps.length > 0 || made.value.status !== "given") return false;
-  const alone = realise(lang, base.id, cited, options);
-  return alone.ok && alone.value.form === made.value.form;
-};
-
-/**
  * The phrases made by putting each of `lexemes` in word `n`'s place (ADR 0171 amendment: a lexical swap, man kitābni
  * oqudum → man atni oqudum): another lexeme of the base's part of speech with the same values of its own (a noun with
  * none beside a noun with none; never a classifier for a noun, NounType=Clf) and another meaning (a lexeme with the
  * base's glosses is the same sentence: `phraseVariants` takes it). The word keeps its other lexemes (its case, its
  * owner's person, its plural), and the one merge makes the word and the phrase again, remaking what agrees with it
  * (`remake`); a lexeme the merge refuses there
- * is left out, and so is one with no form for a value the word has (`unanswered`) and a lexeme another word of the phrase
- * writes (the sentence would repeat itself). A phrase's word (ADR 0170: chg šukr qïl-, a light verb; dargāh-i ḥaqq) takes none, and no phrase is put
+ * is left out, and so is a lexeme another word of the phrase writes (the sentence would repeat itself). A phrase's word (ADR 0170: chg šukr qïl-, a light verb; dargāh-i ḥaqq) takes none, and no phrase is put
  * in: its meaning is the phrase's, not its word's. Which lexemes to try is the caller's (what the sentence's place has
  * taught); of those that may stand there at all (its part of speech, or the class a bare word is of: `bareAt`), only the
  * first `tries` are tried, where stated. In the order given. The words are a phrase whole, with their relations.
@@ -1577,8 +1561,6 @@ export const putsAt = (lang: CompiledLanguage, words: readonly PhraseWord[], n: 
     const found = swapFindings(lang, words, swapped);
     if (found.ungrammatical) continue;
     const absurd = found.absurd ? { absurd: true as const } : {};
-    // A noun with no plural is not put in a plural's place (apc jeddo for tyeb), whatever else the word has.
-    if (lexemesOf.some((l) => l !== put && unanswered(lang, other, l, options))) continue;
     const r = realisePhrase(lang, swapped, options, new Map(), true);
     if (r.ok) {
       out.push({ lexeme: id, words: r.value, ...absurd });

@@ -1173,6 +1173,12 @@ export const realise = (lang: CompiledLanguage, lexeme: string, cell: UdFeatures
         : [...found.before.map((l) => ({ lexeme: l })), { lexeme, base: true }, ...found.after.map((l) => ({ lexeme: l }))];
     const realised = realiseToken(lang, written, options);
     const got = realised.ok && found !== undefined ? ok({ ...realised.value, merged: { before: found.before, after: found.after } }) : realised;
+    // Nor does a rule give a cell whose lexeme has no form on this base (apc's sound plural on a noun of neither of its
+    // classes), but where the lexeme states the gap (`none`: sk's comparative), which the error then names.
+    if (options.strict === true && found !== undefined && !got.ok && got.error.kind === "form") {
+      const missing = lang.lexemes.get(lexemeId(got.error.lexeme));
+      if (missing !== undefined && missing.id !== base.id && !(missing.allomorphs ?? []).some((m) => m.none === true)) return err({ kind: "no-rule", cell });
+    }
     // Listed strict, a cell its lexemes say nothing of (none writes a letter or chooses the stem, no rewrite runs,
     // no stored form stands there) is no-rule, unless it is the citation cell: a noun's plural is never its singular.
     if (options.strict === true && found !== undefined && got.ok && got.value.inflected !== true && got.value.steps.length === 0 && got.value.status === "given") {
@@ -1671,21 +1677,22 @@ export interface MergeConditions {
 }
 
 /**
- * Whether a base stores a form for a word that covers what a lexeme brings (ADR 0145's blocking, read by a merge's
+ * Whether a base has a form of its own for a word that covers what a lexeme brings (ADR 0145's blocking, read by a merge's
  * `on.stored`): a listed or pinned form or stem of it, for no particular next letters (`before`), whose values the word
  * has and which names every feature the lexeme brings (kitāb's plural kutub for every plural cell; never akbar's
- * feminine kubrā for its plural, kubrayāt). A listed one counts only with blocking on.
+ * feminine kubrā for its plural, kubrayāt); a stem its pattern gives for such values (apc dafter: dafeter, the plural of
+ * its CaCCaC); or its own form, where it is cited with them (apc wlad, children). A listed one counts only with blocking on.
  */
-const storesFor = (base: Lexeme, lexeme: Lexeme, word: UdFeatures, blocking: boolean): boolean =>
-  (base.forms ?? []).some(
-    (f) =>
-      (f.form !== undefined || f.stem !== undefined) &&
-      f.before === undefined &&
-      f.feats !== undefined &&
-      Object.keys(lexeme.realises ?? {}).every((k) => f.feats?.[k] !== undefined) &&
-      (blocking || f.status === "pinned") &&
-      hasValues(word, f.feats),
+const storesFor = (base: Lexeme, lexeme: Lexeme, word: UdFeatures, blocking: boolean, stems: CompiledLanguage["stems"]): boolean => {
+  const brought = Object.entries(lexeme.realises ?? {});
+  const covers = (feats: UdFeatures | undefined): boolean => feats !== undefined && brought.every(([k]) => feats[k] !== undefined) && hasValues(word, feats);
+  const radicals = typeof base.form === "object" && "radicals" in base.form ? base.form : undefined;
+  return (
+    (base.forms ?? []).some((f) => (f.form !== undefined || f.stem !== undefined) && f.before === undefined && (blocking || f.status === "pinned") && covers(f.feats)) ||
+    (radicals !== undefined && stems.some((s) => s.source.form === radicals.form && s.source.template !== undefined && covers(s.source.feats))) ||
+    (brought.length > 0 && brought.every(([k, v]) => base.citation?.[k] === v))
   );
+};
 
 /**
  * Whether a base has a cell (a defective paradigm, the owner on #368): every cell where it states none (`cells`), else
@@ -1730,9 +1737,9 @@ export type Verdict =
 const TAKES: Verdict = { kind: "takes" };
 
 /** What one host's conditions say of the finished word (`verdictOf`); a phrase's word reads its host's phrase so (core `realisePhrase`). */
-export const hostVerdict = (base: Lexeme, lexeme: Lexeme, c: MergeConditions, others: UdFeatures, word: UdFeatures, required: ReadonlySet<string>, blocking: boolean, ids: ReadonlySet<string> = new Set()): Verdict => {
+export const hostVerdict = (base: Lexeme, lexeme: Lexeme, c: MergeConditions, others: UdFeatures, word: UdFeatures, required: ReadonlySet<string>, blocking: boolean, stems: CompiledLanguage["stems"], ids: ReadonlySet<string> = new Set()): Verdict => {
   if (c.pos !== undefined && (base.pos === undefined || !c.pos.includes(base.pos))) return { kind: "refuses", error: { kind: "attach", lexeme: lexeme.id, pos: c.pos } };
-  if (c.stored !== undefined && storesFor(base, lexeme, word, blocking) !== c.stored) return { kind: "refuses", error: { kind: "attach", lexeme: lexeme.id, stored: c.stored } };
+  if (c.stored !== undefined && storesFor(base, lexeme, word, blocking, stems) !== c.stored) return { kind: "refuses", error: { kind: "attach", lexeme: lexeme.id, stored: c.stored } };
   // Government by lexeme (#97): the host's base lists the word's base (yue 書 lists 本 under `classifiers`).
   if (c.listed !== undefined && !(base[c.listed] ?? []).some((id) => lexemeId(id) === lexemeId(lexeme.id))) return { kind: "refuses", error: { kind: "attach", lexeme: lexeme.id, listed: c.listed } };
   // A `lacks` names a feature another lexeme brings, or a lexeme the word has (`ids`: chg -dur never with -mu).
@@ -1749,15 +1756,15 @@ export const hostVerdict = (base: Lexeme, lexeme: Lexeme, c: MergeConditions, ot
 };
 
 /** The host a lexeme merges by in a word: the first of its `on` and `or` that takes it, else the first that waits, else its `on`. */
-const hostOf = (base: Lexeme, lexeme: Lexeme, others: UdFeatures, word: UdFeatures, required: ReadonlySet<string>, blocking = true, ids: ReadonlySet<string> = new Set()): { readonly host: MergeConditions; readonly verdict: Verdict } | undefined => {
+const hostOf = (base: Lexeme, lexeme: Lexeme, others: UdFeatures, word: UdFeatures, required: ReadonlySet<string>, blocking: boolean, stems: CompiledLanguage["stems"], ids: ReadonlySet<string> = new Set()): { readonly host: MergeConditions; readonly verdict: Verdict } | undefined => {
   const on = lexeme.on;
   if (on === undefined) return undefined;
-  const all = [on, ...(on.or ?? [])].map((host) => ({ host, verdict: hostVerdict(base, lexeme, host, others, word, required, blocking, ids) }));
+  const all = [on, ...(on.or ?? [])].map((host) => ({ host, verdict: hostVerdict(base, lexeme, host, others, word, required, blocking, stems, ids) }));
   return all.find((h) => h.verdict.kind === "takes") ?? all.find((h) => h.verdict.kind === "waits") ?? all[0];
 };
 
-const verdictOf = (base: Lexeme, lexeme: Lexeme, others: UdFeatures, word: UdFeatures, required: ReadonlySet<string>, blocking: boolean, ids: ReadonlySet<string>): Verdict =>
-  hostOf(base, lexeme, others, word, required, blocking, ids)?.verdict ?? TAKES;
+const verdictOf = (base: Lexeme, lexeme: Lexeme, others: UdFeatures, word: UdFeatures, required: ReadonlySet<string>, blocking: boolean, stems: CompiledLanguage["stems"], ids: ReadonlySet<string>): Verdict =>
+  hostOf(base, lexeme, others, word, required, blocking, stems, ids)?.verdict ?? TAKES;
 
 /** The values of a word but those one of its lexemes brings: what that lexeme's `on` is read against. */
 const othersOf = (cell: UdFeatures, by: Readonly<Record<string, string>>, lexeme: Lexeme): UdFeatures =>
@@ -1846,7 +1853,7 @@ const assess = (
   let waiting = false;
   for (const lexeme of checked) {
     const ids = new Set([base.id, ...lexemes.filter((l) => l !== lexeme).map((l) => l.id)]);
-    const verdict = verdictOf(base, lexeme, othersOf(cell, by, lexeme), cell, required, blocking, ids);
+    const verdict = verdictOf(base, lexeme, othersOf(cell, by, lexeme), cell, required, blocking, lang.stems, ids);
     if (verdict.kind === "refuses") return err(verdict.error);
     const inner = Object.keys(own).filter((f) => writtenOutside(lang, base, lexeme, f));
     if (inner.length > 0) return err({ kind: "attach", lexeme: lexeme.id, lacks: inner });
@@ -1898,7 +1905,7 @@ const mentionsIn = (lang: CompiledLanguage, base: Lexeme, chosen: UdFeatures, le
   return (lexeme) => {
     let out = known.get(lexeme.id);
     if (out === undefined) {
-      const host = hostOf(base, lexeme, othersOf(cell, by, lexeme), cell, required)?.host;
+      const host = hostOf(base, lexeme, othersOf(cell, by, lexeme), cell, required, true, lang.stems)?.host;
       const named = new Set<string>([...Object.keys(host?.has ?? {}), ...(host?.needs ?? []), ...(host?.complete === true ? required : [])]);
       out = named;
       known.set(lexeme.id, out);

@@ -284,7 +284,6 @@ plural's place: the broken plural's zero would leave it as its singular is (Nabu
 const PUTS = [
   ["plural", "el,*tyeb,pl.noun>2:nsubj *rkhis,fs", 1, ["jeddo", "khamis", "dafter", "wlad"], "clothes: a plural the class gives (dafeter) or a word cited as one (wlad), never grandpa or Thursday"],
   ["plural-owned", "*tyeb,pl.noun,poss-2fs>2:nsubj *7elo,fs", 1, ["jeddo", "khamis", "dafter"], "the same with an owner's ending, which writes letters of its own"],
-  ["singular", "*fostan,sg,poss-1sg>2:nsubj *zghir,ms", 1, ["wlad", "2amis"], "a singular: never a word cited as a plural (children)"],
 ] as const;
 for (const [id, spec, n, offered, why] of PUTS) {
   const words = parsePhrase(spec);

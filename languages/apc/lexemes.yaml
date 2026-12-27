@@ -1964,7 +1964,7 @@ lexemes:
   - {form: "ـِين"}
 - id: lexeme:pl.noun
   realises: {Number: Plur}
-  'on': {at: after, pos: [NOUN]}
+  'on': {at: after, pos: [NOUN], stored: true}  # never on a noun with no plural of its own (jeddo)
   gloss: {en: 'several (a noun): its plural is its own form (wlad) or a stored one, a zero'}
   allomorphs:
   - {form: ''}

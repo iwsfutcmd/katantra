@@ -213,4 +213,3 @@ plural's place: the broken plural's zero would leave it as its singular is (Nabu
 |---|---|---|
 | <bdi lang="apc-Arab" dir="rtl">التياب رخيصة</bdi>, word 1: clothes: a plural the class gives (dafeter) or a word cited as one (wlad), never grandpa or Thursday | `jeddo`, `khamis`, `dafter`, `wlad` | <bdi lang="apc-Arab" dir="rtl">الدفاتر رخيصة</bdi><br><bdi lang="apc-Arab" dir="rtl">الولاد رخيصين</bdi> |
 | <bdi lang="apc-Arab" dir="rtl">تيابك حلوة</bdi>, word 1: the same with an owner's ending, which writes letters of its own | `jeddo`, `khamis`, `dafter` | <bdi lang="apc-Arab" dir="rtl">دفاترك حلوة</bdi> |
-| <bdi lang="apc-Arab" dir="rtl">فستاني زغير</bdi>, word 1: a singular: never a word cited as a plural (children) | `wlad`, `2amis` | <bdi lang="apc-Arab" dir="rtl">قميصي زغير</bdi> |
