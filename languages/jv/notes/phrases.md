@@ -119,8 +119,13 @@ though UD would make it the root (REVIEW). Each row is a course sentence's token
 |---|---|---|---|
 | s.u03.11: an honorific verb marks its honoured subject | panjenengan dhahar <bdi lang="jv-Java">ꦥꦤ꧀ꦗꦼꦤꦼꦔꦤ꧀ꦝꦲꦂ</bdi> | 1 → 2 nsubj |  |
 | s.u03.1: a plain subject and its plain verb: the head agrees in honour | aku mangan <bdi lang="jv-Java">ꦲꦏꦸꦩꦔꦤ꧀</bdi> | 1 → 2 nsubj |  |
-| s.u07.25: a subject two verbs would take: unsettled until stated | aku ngajak kancaku dolan <bdi lang="jv-Java">ꦲꦏꦸꦔꦗꦏ꧀ꦏꦤ꧀ꦕꦏꦸꦢꦺꦴꦭꦤ꧀</bdi> | none | 1: 2 nsubj or 4 nsubj |
+| s.u07.25: a subject two verbs would take: unsettled until stated | aku ngajak kancaku dolan <bdi lang="jv-Java">ꦲꦏꦸꦔꦗꦏ꧀ꦏꦤ꧀ꦕꦏꦸꦢꦺꦴꦭꦤ꧀</bdi> | 3 → 4 nsubj | 1: 2 nsubj or 4 nsubj |
 | s.u09.72: an honoured subject and its verb | panjenengan saré <bdi lang="jv-Java">ꦥꦤ꧀ꦗꦼꦤꦼꦔꦤ꧀ꦱꦫꦺ</bdi> | 1 → 2 nsubj |  |
+| frame-obj: a noun's place in the verb's frame (ADR 0186); a preposition's noun has none | ibu tuku roti kanggo bapak <bdi lang="jv-Java">ꦲꦶꦧꦸꦠꦸꦏꦸꦫꦺꦴꦠꦶꦏꦁꦒꦺꦴꦧꦥꦏ꧀</bdi> | 1 → 2 nsubj, 3 → 2 obj |  |
+| frame-owner: the owner after what is owned is no argument | anaké guru maca buku <bdi lang="jv-Java">ꦲꦤꦏ꧀ꦏꦺꦒꦸꦫꦸꦩꦕꦧꦸꦏꦸ</bdi> | 1 → 3 nsubj, 4 → 3 obj |  |
+| frame-passive: a passive: what is eaten its subject, who eats after it | rotiné dipangan ibu <bdi lang="jv-Java">ꦫꦺꦴꦠꦶꦤꦺꦢꦶꦥꦔꦤ꧀ꦲꦶꦧꦸ</bdi> | 1 → 2 nsubj:pass, 3 → 2 obl:agent |  |
+| frame-command: a command about the thing done | tèhé ombénen <bdi lang="jv-Java">ꦠꦺꦃꦲꦺꦲꦺꦴꦩ꧀ꦧꦺꦤꦼꦤ꧀</bdi> | 1 → 2 nsubj:pass |  |
+| frame-for: -aké: the object is who it is done for, and the verb's frame says nothing of it | ibu nggorengaké adhi iwak <bdi lang="jv-Java">ꦲꦶꦧꦸꦲꦁꦒꦺꦴꦉꦁꦔꦏꦺꦲꦝꦶꦲꦶꦮꦏ꧀</bdi> | 1 → 2 nsubj |  |
 
 ## Left out
 
@@ -130,3 +135,17 @@ The phrase states no `drop` and no `unmarked`, so core `phraseVariants` makes no
 |---|---|
 | panjenengan tindak <bdi lang="jv-Java">ꦥꦤ꧀ꦗꦼꦤꦼꦔꦤ꧀ꦠꦶꦤ꧀ꦢꦏ꧀</bdi>: an honoured subject stays: tindak alone could be about anyone honoured | none |
 | aku lunga <bdi lang="jv-Java">ꦲꦏꦸꦭꦸꦔ</bdi>: a plain subject stays: lunga marks nothing | none |
+
+## A noun put in another's place
+
+A composed sentence may put another noun in a noun's place (engine `putsAt`). A head's `frame` (ADR 0186, REVIEW)
+names the classes of meaning (`semanticClasses`) each of its slots expects: a noun that has classes and none of these is
+marked absurd, never refused (the owner: absurd is fine, ungrammatical is not). A passive has its slots moved (`alternations`): its subject is what the active takes as its object.
+
+| phrase | offered | the puts |
+|---|---|---|
+| eat: mangan's object expects food | `gedhang`, `kursi` | aku mangan kursi <bdi lang="jv-Java">ꦲꦏꦸꦩꦔꦤ꧀ꦏꦸꦂꦱꦶ</bdi> (absurd) |
+| sleep: turu's subject expects a person or an animal | `bocah`, `kursi` | kursiné turu <bdi lang="jv-Java">ꦏꦸꦂꦱꦶꦤꦺꦠꦸꦫꦸ</bdi> (absurd) |
+| passive: a passive's subject is the eaten | `gedhang`, `guru` | guruné dipangan ibu <bdi lang="jv-Java">ꦒꦸꦫꦸꦤꦺꦢꦶꦥꦔꦤ꧀ꦲꦶꦧꦸ</bdi> (absurd) |
+| passive-agent: and the eater stands after it | `kucing`, `kursi` | rotiné dipangan kucing <bdi lang="jv-Java">ꦫꦺꦴꦠꦶꦤꦺꦢꦶꦥꦔꦤ꧀ꦏꦸꦕꦶꦁ</bdi><br>rotiné dipangan kursi <bdi lang="jv-Java">ꦫꦺꦴꦠꦶꦤꦺꦢꦶꦥꦔꦤ꧀ꦏꦸꦂꦱꦶ</bdi> (absurd) |
+| command: a command about the thing done | `kopi`, `kabar` | kopiné ombénen <bdi lang="jv-Java">ꦏꦺꦴꦥꦶꦤꦺꦲꦺꦴꦩ꧀ꦧꦺꦤꦼꦤ꧀</bdi><br>kabaré ombénen <bdi lang="jv-Java">ꦏꦧꦂꦫꦺꦲꦺꦴꦩ꧀ꦧꦺꦤꦼꦤ꧀</bdi> (absurd) |

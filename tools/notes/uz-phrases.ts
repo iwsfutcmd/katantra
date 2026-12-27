@@ -11,7 +11,7 @@ import { readFileSync } from "node:fs";
 import { resolve } from "node:path";
 import type { LanguageDeclaration, Lexicon } from "../../engine/src/index.ts";
 import { parse } from "yaml";
-import { compileLanguage, compileSpeller, findHeads, phraseVariants, realisePhrase, spell, type PhraseRealisedWord, type PhraseWord } from "../../engine/src/index.ts";
+import { compileLanguage, compileSpeller, findHeads, phraseVariants, putsAt, realisePhrase, spell, type PhraseRealisedWord, type PhraseWord } from "../../engine/src/index.ts";
 import { readOrthography, writeNote, writeVectors } from "../sources.ts";
 
 const ROOT = resolve(import.meta.dirname, "../..");
@@ -151,8 +151,16 @@ const FOUND = [
   ["s.15", "*men,nom *aziz,nom,cop-1sg", "the predicate's copula marks its subject"],
   ["s.cv07.1", "*men,nom *uchrashmoq,past,past-1sg", "the verb's ending marks its subject"],
   ["possessor", "*men,gen *kitob,poss-1sg,nom", "the possessive marks its possessor"],
-  ["s.cf04.15", "*ular,nom *quti,pl,acc *ochmoq,pres,pres-3sg,p3pl", "a plural object takes -lar too: unsettled"],
+  ["s.cf04.15", "*ular,nom *quti,pl,acc *ochmoq,pres,pres-3sg,p3pl", "a plural object takes -lar too: the subject is unsettled"],
   ["s.cv07.10", "*u,nom *qaytmoq,past,p3", "a third person: the verb's zero marks it"],
+  ["frame-obj", "*men,nom *olma,nom *olmoq,past,past-1sg", "an indefinite object, in the nominative, by the verb's frame (ADR 0186)"],
+  ["frame-either", "*olma,nom *olmoq,past,p3", "the subject or the object: unsettled, so nothing is found"],
+  ["frame-beside", "*ota,poss-1sg,nom *choy,nom *ichmoq,pres,pres-3sg", "an object with no ending stands right before its verb, so the first is the subject"],
+  ["frame-joined", "*men,nom *quti,nom va *divan,nom *olmoq,past,past-1sg", "two objects a conjunction joins: one place, two words, unsettled"],
+  ["frame-nsubj", "*olma,nom juda qimmat", "a noun subject the predicate shows nothing of, by its frame (`alone`)"],
+  ["frame-amod", "*bobur,nom yaxshi *bola,nom", "an adjective before a noun is no predicate"],
+  ["frame-izofa", "*avtobus,nom *bekat,poss-3,nom yaqin", "the subject is the stop: the noun before it says what kind of stop"],
+  ["frame-case", "*ona,nom uchun *olma,nom *olmoq,past,past-1sg", "a postposition's noun is no object"],
 ] as const;
 for (const [id, spec, why] of FOUND) {
   const words = parsePhrase(spec);
@@ -202,6 +210,36 @@ for (const [id, spec, why] of VARIANTS) {
   const self = made.ok ? spelled(made.value) : "✗";
   const text = !r.ok ? `✗ ${r.error.kind}` : r.value.length === 0 ? "none" : r.value.map((x) => spelled(x.words)).join("<br>");
   out += `| ${self}: ${why} | ${text} |\n`;
+}
+
+out += `
+## A noun put in another's place
+
+A composed sentence may put another noun in a noun's place (engine \`putsAt\`). A head's \`frame\` (ADR 0186, REVIEW)
+names the classes of meaning (\`semanticClasses\`) each of its slots expects: a noun that has classes and none of these is
+marked absurd, never refused (the owner: absurd is fine, ungrammatical is not). An object may stand in the nominative, so a noun alone before a third person verb (olma oldi) is left to the reader.
+
+| phrase | offered | the puts |
+|---|---|---|
+`;
+const PUTS = [
+  ["drink", "*choy,nom *ichmoq,imp", 1, ["lexeme:suv", "lexeme:som"], "ichmoq's object expects a drink"],
+  ["dear", "*olma,nom qimmat", 1, ["lexeme:mashina", "lexeme:singil"], "a predicate adjective expects something with a price"],
+  ["rain", "*qish,loc *yomgir,nom *yogmoq,pres,pres-3sg", 1, ["lexeme:bahor", "lexeme:divan"], "what falls, and when or where"],
+  ["give", "*men,nom *dost,dat *kitob,acc *bermoq,past,past-1sg", 2, ["lexeme:ona", "lexeme:stol"], "the one given to, in the dative (`iobj`)"],
+] as const;
+for (const [id, spec, n, offered, why] of PUTS) {
+  const given = parsePhrase(spec);
+  const heads = findHeads(lang.value, given, { spellings: false });
+  const words = given.map((w) => {
+    const f = heads.ok ? heads.value.found.find((x) => x.n === w.n) : undefined;
+    return f === undefined ? w : { ...w, head: f.head, rel: f.rel };
+  });
+  const r = putsAt(lang.value, words, n, offered, { spellings: false });
+  const shown = r.ok ? r.value.map((x) => ({ lexeme: x.lexeme, ...(x.absurd === true && { absurd: true }), words: x.words.map((w) => ({ n: w.n, added: w.added, removed: w.removed, realisation: { form: w.realisation.form } })) })) : [];
+  vectors.push({ id: `phrase-puts/uz/${id}`, op: "phrase-puts", args: { lang: "uz", words, n, lexemes: offered, spellings: false }, expected: r.ok ? { ok: true, value: shown } : { ok: false, error: r.error }, note: `${id}: ${why}.` });
+  const text = !r.ok ? `✗ ${r.error.kind}` : r.value.length === 0 ? "none" : r.value.map((x) => `${spelled(x.words)}${x.absurd === true ? " (absurd)" : ""}`).join("<br>");
+  out += `| ${id}: ${why} | ${offered.map((o) => `\`${short(o)}\``).join(", ")} | ${text} |\n`;
 }
 
 writeNote("uz", "phrases", out);

@@ -201,6 +201,14 @@
         }
       }
     },
+    "alternations": {
+      "description": "How a head's frame (ADR 0186) changes with what is merged onto it (engine `frameAs`): every rule the head's word meets, in order. jv's passive: what the active takes as its object stands before it, its subject (rotiné dipangan ibu). REVIEW.",
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/Alternation"
+      }
+    },
     "roles": {
       "description": "The role each slot of a frame plays unless the slot states its own (ADR 0190; core `frameRoles`): the first rule that fits gives it. REVIEW.",
       "type": "array",
@@ -384,6 +392,62 @@
     }
   },
   "$defs": {
+    "Alternation": {
+      "title": "Alternation",
+      "description": "One rule of a language's `alternations`: where the head's lexemes bring every value of `has` and one of them is in `with`, the slots of its frame named in `drops` are gone and those in `moves` stand by another relation, in another place.",
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "has": {
+          "description": "Values the lexemes merged onto the head bring (Voice Pass).",
+          "$ref": "common.schema.json#/$defs/UdFeatures"
+        },
+        "with": {
+          "description": "Lexemes merged onto the head, any one of them (jv -aké, -i: who it is done for is the object).",
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "common.schema.json#/$defs/LexemeId"
+          }
+        },
+        "drops": {
+          "description": "Slots the head no longer has, by relation.",
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "common.schema.json#/$defs/UdRelation"
+          }
+        },
+        "moves": {
+          "description": "Slots that stand by another relation (`rel`) and in another place (`at`; absent, either), keeping what they expect.",
+          "type": "object",
+          "minProperties": 1,
+          "propertyNames": {
+            "$ref": "common.schema.json#/$defs/UdRelation"
+          },
+          "additionalProperties": {
+            "type": "object",
+            "required": [
+              "rel"
+            ],
+            "additionalProperties": false,
+            "properties": {
+              "rel": {
+                "$ref": "common.schema.json#/$defs/UdRelation"
+              },
+              "at": {
+                "enum": [
+                  "before",
+                  "after"
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
     "RoleRule": {
       "title": "RoleRule",
       "description": "One rule of a language's `roles` (ADR 0190): a slot by `rel` that meets every condition plays `role`.",

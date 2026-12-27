@@ -2729,7 +2729,13 @@
    "expected": {
     "ok": true,
     "value": {
-     "found": [],
+     "found": [
+      {
+       "n": 3,
+       "head": 4,
+       "rel": "nsubj"
+      }
+     ],
      "unsettled": [
       {
        "n": 1,
@@ -2788,6 +2794,320 @@
     }
    },
    "note": "s.u09.72: an honoured subject and its verb."
+  },
+  {
+   "id": "find-heads/jv/frame-obj",
+   "op": "find-heads",
+   "args": {
+    "lang": "jv",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ibu"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:av"
+       },
+       {
+        "lexeme": "lexeme:tuku",
+        "base": true
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:roti"
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:kanggo"
+       }
+      ]
+     },
+     {
+      "n": 5,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:bapak"
+       }
+      ]
+     }
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "found": [
+      {
+       "n": 1,
+       "head": 2,
+       "rel": "nsubj"
+      },
+      {
+       "n": 3,
+       "head": 2,
+       "rel": "obj"
+      }
+     ],
+     "unsettled": []
+    }
+   },
+   "note": "frame-obj: a noun's place in the verb's frame (ADR 0186); a preposition's noun has none."
+  },
+  {
+   "id": "find-heads/jv/frame-owner",
+   "op": "find-heads",
+   "args": {
+    "lang": "jv",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:anak",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:e"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:guru"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:av"
+       },
+       {
+        "lexeme": "lexeme:maca",
+        "base": true
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:buku"
+       }
+      ]
+     }
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "found": [
+      {
+       "n": 1,
+       "head": 3,
+       "rel": "nsubj"
+      },
+      {
+       "n": 4,
+       "head": 3,
+       "rel": "obj"
+      }
+     ],
+     "unsettled": []
+    }
+   },
+   "note": "frame-owner: the owner after what is owned is no argument."
+  },
+  {
+   "id": "find-heads/jv/frame-passive",
+   "op": "find-heads",
+   "args": {
+    "lang": "jv",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:roti",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:e"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:di"
+       },
+       {
+        "lexeme": "lexeme:mangan",
+        "base": true
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ibu"
+       }
+      ]
+     }
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "found": [
+      {
+       "n": 1,
+       "head": 2,
+       "rel": "nsubj:pass"
+      },
+      {
+       "n": 3,
+       "head": 2,
+       "rel": "obl:agent"
+      }
+     ],
+     "unsettled": []
+    }
+   },
+   "note": "frame-passive: a passive: what is eaten its subject, who eats after it."
+  },
+  {
+   "id": "find-heads/jv/frame-command",
+   "op": "find-heads",
+   "args": {
+    "lang": "jv",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:teh",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:e"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ngombe",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:imp.pass"
+       }
+      ]
+     }
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "found": [
+      {
+       "n": 1,
+       "head": 2,
+       "rel": "nsubj:pass"
+      }
+     ],
+     "unsettled": []
+    }
+   },
+   "note": "frame-command: a command about the thing done."
+  },
+  {
+   "id": "find-heads/jv/frame-for",
+   "op": "find-heads",
+   "args": {
+    "lang": "jv",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ibu"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:av"
+       },
+       {
+        "lexeme": "lexeme:nggoreng",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:ake"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:adhi"
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:iwak"
+       }
+      ]
+     }
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "found": [
+      {
+       "n": 1,
+       "head": 2,
+       "rel": "nsubj"
+      }
+     ],
+     "unsettled": []
+    }
+   },
+   "note": "frame-for: -aké: the object is who it is done for, and the verb's frame says nothing of it."
   },
   {
    "id": "phrase-variants/jv/honoured",
@@ -2854,6 +3174,447 @@
     "value": []
    },
    "note": "aku>2:nsubj lunga: a plain subject stays: lunga marks nothing."
+  },
+  {
+   "id": "phrase-puts/jv/eat",
+   "op": "phrase-puts",
+   "args": {
+    "lang": "jv",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:aku"
+       }
+      ],
+      "head": 2,
+      "rel": "nsubj"
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:av"
+       },
+       {
+        "lexeme": "lexeme:mangan",
+        "base": true
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:roti"
+       }
+      ],
+      "head": 2,
+      "rel": "obj"
+     }
+    ],
+    "n": 3,
+    "lexemes": [
+     "lexeme:gedhang",
+     "lexeme:kursi"
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": [
+     {
+      "lexeme": "lexeme:kursi",
+      "absurd": true,
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "aku"
+        }
+       },
+       {
+        "n": 2,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "mangan"
+        }
+       },
+       {
+        "n": 3,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "kursi"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "note": "eat: mangan's object expects food."
+  },
+  {
+   "id": "phrase-puts/jv/sleep",
+   "op": "phrase-puts",
+   "args": {
+    "lang": "jv",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:kucing",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:e"
+       }
+      ],
+      "head": 2,
+      "rel": "nsubj"
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:turu"
+       }
+      ]
+     }
+    ],
+    "n": 1,
+    "lexemes": [
+     "lexeme:bocah",
+     "lexeme:kursi"
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": [
+     {
+      "lexeme": "lexeme:kursi",
+      "absurd": true,
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "kursi+né"
+        }
+       },
+       {
+        "n": 2,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "turu"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "note": "sleep: turu's subject expects a person or an animal."
+  },
+  {
+   "id": "phrase-puts/jv/passive",
+   "op": "phrase-puts",
+   "args": {
+    "lang": "jv",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:roti",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:e"
+       }
+      ],
+      "head": 2,
+      "rel": "nsubj:pass"
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:di"
+       },
+       {
+        "lexeme": "lexeme:mangan",
+        "base": true
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ibu"
+       }
+      ],
+      "head": 2,
+      "rel": "obl:agent"
+     }
+    ],
+    "n": 1,
+    "lexemes": [
+     "lexeme:gedhang",
+     "lexeme:guru"
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": [
+     {
+      "lexeme": "lexeme:guru",
+      "absurd": true,
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "guru+né"
+        }
+       },
+       {
+        "n": 2,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "di+pangan"
+        }
+       },
+       {
+        "n": 3,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "ibu"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "note": "passive: a passive's subject is the eaten."
+  },
+  {
+   "id": "phrase-puts/jv/passive-agent",
+   "op": "phrase-puts",
+   "args": {
+    "lang": "jv",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:roti",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:e"
+       }
+      ],
+      "head": 2,
+      "rel": "nsubj:pass"
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:di"
+       },
+       {
+        "lexeme": "lexeme:mangan",
+        "base": true
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ibu"
+       }
+      ],
+      "head": 2,
+      "rel": "obl:agent"
+     }
+    ],
+    "n": 3,
+    "lexemes": [
+     "lexeme:kucing",
+     "lexeme:kursi"
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": [
+     {
+      "lexeme": "lexeme:kucing",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "roti+né"
+        }
+       },
+       {
+        "n": 2,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "di+pangan"
+        }
+       },
+       {
+        "n": 3,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "kucing"
+        }
+       }
+      ]
+     },
+     {
+      "lexeme": "lexeme:kursi",
+      "absurd": true,
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "roti+né"
+        }
+       },
+       {
+        "n": 2,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "di+pangan"
+        }
+       },
+       {
+        "n": 3,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "kursi"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "note": "passive-agent: and the eater stands after it."
+  },
+  {
+   "id": "phrase-puts/jv/command",
+   "op": "phrase-puts",
+   "args": {
+    "lang": "jv",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:teh",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:e"
+       }
+      ],
+      "head": 2,
+      "rel": "nsubj:pass"
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ngombe",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:imp.pass"
+       }
+      ]
+     }
+    ],
+    "n": 1,
+    "lexemes": [
+     "lexeme:kopi",
+     "lexeme:kabar"
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": [
+     {
+      "lexeme": "lexeme:kopi",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "kopi+né"
+        }
+       },
+       {
+        "n": 2,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "ombé+nen"
+        }
+       }
+      ]
+     },
+     {
+      "lexeme": "lexeme:kabar",
+      "absurd": true,
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "kabar+é"
+        }
+       },
+       {
+        "n": 2,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "ombé+nen"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "note": "command: a command about the thing done."
   }
  ]
 }
