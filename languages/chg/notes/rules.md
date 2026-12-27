@@ -205,7 +205,7 @@ from Schluessel's terms: REVIEW, every one. The lexicon bundle grew from 426 to 
 A subject merges onto its verb or predicate in the one merge across words, and the head marks its person and number
 (language.yaml `phrase`, `marks`): Schluessel's person endings (S 6.3.1, p. 36; S 5.2.1, pp. 27-28; S 4.3.2,
 pp. 22-23), with the copula's person under UD's [subj] layer. Every table and refusal is in
-[chg-phrases.md](phrases.md) (written by tools/notes/chg-phrases.ts with its vectors,
+[phrases.md](phrases.md) (written by tools/notes/chg-phrases.ts with its vectors,
 vectors/realise-chg-phrases.json); the rules explorer opens it at `#/chg/chg-Arab/standard/phrases`.
 
 chg is pro-drop (the owner, 2026-12-08; S 4.3.3, p. 23: the pronoun, or the predicate's person ending beside it, may
@@ -216,7 +216,7 @@ are both "we" (S 4.3, pp. 21-22): a sentence whose subject is one takes the othe
 pronoun. All REVIEW.
 
 The course's tokens state no head: core `findHeads` finds each subject by the same merge (`nabu heads ../courses/chg`
-lists them; chg-phrases.md's last table pins examples). A word attaches where the two words, merged, are what the
+lists them; phrases.md's last table pins examples). A word attaches where the two words, merged, are what the
 sentence writes and the head marks a value the word decides: a pronoun's person and number, never a noun's third
 person, which its part of speech gives (so a bare object is no subject, and a noun subject is not found yet: word order
 or valency would be needed). Two verbs that each mark a third person (ul bazārǧa barur erdi) leave the subject
@@ -324,7 +324,7 @@ Since the forms became the reading (2026-11-28; the counts of 2026-11-25 are in 
 
 ## Engine changes (each its own commit, additive; apc's realisations, vectors and bundle unchanged)
 
-- **`spell` may keep boundaries** (`Spell.boundaries`, orthography-profile.schema.json; spell.ts): a realised
+- **`spell` may keep boundaries** (`Spell.boundaries`, orthography.schema.json; spell.ts): a realised
   form's `+` stays for the statement's rules and is dropped after them. An orthography that writes where a suffix
   joins states it as spelling. Without the key, boundaries are dropped first, as before.
 - **Free allomorphs** (`Allomorph.free`, lexicon.schema.json; realise.ts `Realisation.alternatives`): never chosen;

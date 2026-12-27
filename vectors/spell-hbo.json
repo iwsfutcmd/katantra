@@ -1,5 +1,5 @@
 {
- "$comment": "Spelling hbo's lexical forms (languages/hbo/notes/rules.md): hbo-Hebr/tiberian's `spell` statements, the orthography's (its letters, as grading keys a typed answer) and its vocalized layer's (the pointed text the course writes), over a form in hbo's notation (lexicons/hbo/language.yaml). One vector or more per rule, each with the course's word as `expected` (the spelling, or one of its free alternatives); a few constructed where the course has none.",
+ "$comment": "Spelling hbo's lexical forms (languages/hbo/notes/rules.md): hbo-Hebr/tiberian's `spell` statements, the orthography's (its letters, as grading keys a typed answer) and its vocalized layer's (the pointed text the course writes), over a form in hbo's notation (languages/hbo/language.yaml). One vector or more per rule, each a word the course writes (the spelling, or one of its free alternatives); a few constructed where the course has none.",
  "vectors": [
   {
    "id": "spell/hbo/consonants/points",

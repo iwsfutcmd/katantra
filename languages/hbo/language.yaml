@@ -281,8 +281,8 @@ rules:
   name: {en: "the narrative past wayyiqtol"}
   branches: {double: {en: "after its wa-"}, alef: {en: "before the prefix for 'I'"}}
 # Rules in a lexicon (notes/rules.md; spec/rules.md): hbo's notation, root classes, stem templates,
-# realisation rules and rewrites, read by @nabu/core (`compileLanguage`, `realise`; core-cli realise, realise-token,
-# paradigm; conformance/realise-hbo.json); never shipped. Every rule and branch is REVIEW: drafted from Joüon and
+# realisation rules and rewrites, read by the engine (`compileLanguage`, `realise`;
+# vectors/realise-hbo.json); never shipped. Every rule and branch is REVIEW: drafted from Joüon and
 # Muraoka (2011, the second edition's sections: JM § n, page) and the course's own words (the Westminster Leningrad
 # Codex), awaiting Ben's sign-off.
 #

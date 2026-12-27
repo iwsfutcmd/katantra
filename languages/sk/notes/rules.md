@@ -1,6 +1,6 @@
 # Slovak: rules in a lexicon, as built (2026-11-25)
 
-Stages 1 to 4 of spec/rules.md for Nabu's courses/sk, as apc had them. Every rule, branch, class, listed form and the
+Stages 1 to 4 of Nabu's docs/rules-design.md for Nabu's courses/sk, as apc had them. Every rule, branch, class, listed form and the
 profile's `spell` is REVIEW: drafted, not signed off. The sources are cited by page in languages/sk/language.yaml.
 
 ## Counts
@@ -111,8 +111,8 @@ lexeme of its category.
 
 ## Engine, schema and compiler changes
 
-- **268819f feat(rules)** (schemas/language.schema.json, generated schema.ts and models.py, Nabu's packages/core/src/
-  lexicon/realise.ts, Nabu's pipeline/src/nabu/paradigms.py, forms.py):
+- **268819f feat(rules)** (schemas/language.schema.json, generated schema.ts and models.py, 
+  engine/src/lexicon/realise.ts, Nabu's pipeline/src/nabu/paradigms.py, forms.py):
   - `Condition.own`: a lexeme's own values, stored in its entry or given by its language's defaults. Slovak picks a
     noun's paradigm by its gender and animacy, which no cell carries; `pos` and `class` could not say it.
   - `Realisation.free`: the other free forms of a cell, where blocking took one of several (ADR 0145; the

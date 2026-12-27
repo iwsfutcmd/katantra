@@ -108,7 +108,7 @@
 
 ## Provisional to zero (2026-12-04)
 
-- A free form alone in its cell stands beside the rules' form (rules-design.md, Blocking), so the pinned copies of
+- A free form alone in its cell stands beside the rules' form (Nabu's docs/rules-design.md, Blocking), so the pinned copies of
   the rules' own form beside one variant went (`nabu forms prune`, 28 forms); the divine name's second pointing
   יְהֹוָה is listed beside יְהוָה (the Codex has both).
 - **The light prepositions** (class `light-prep`: בְּ, לְ) take the suffixes of the singular noun on their bare
@@ -248,7 +248,7 @@ its aspect, it is now named so that the wayyiqtol stays out:
   `with`), where it was Aspect=Perf;
 - the profile's contrast sets keep their reach by a form condition's new `lacks` (a feature the form has no value
   for): the perfect's person endings on Aspect=Perf with no tense, or Tense=Fut; the imperfect's endings on Aspect=Imp
-  with no tense, Tense=Past or Mood=Imp. conformance/grade.json pins both (ויאמרת for ויאמר, והשמיעי for והשמיע: still
+  with no tense, Tense=Past or Mood=Imp. Nabu's conformance/grade.json pins both (ויאמרת for ויאמר, והשמיעי for והשמיע: still
   typos);
 - the wayyiqtol's and weqatal's form names, their stored forms and two story distractors name the aspect too (each
   name is then more specific than the qatal's or yiqtol's, and wins: every verb cell the bundle ships has its own).
@@ -311,7 +311,7 @@ Codex (WLC 4.20, 2026-12-04, the owner's ask): the rules were right and the read
 raḥămḗhā (twice: 1 Kgs 3:26's pashta is postpositive). The six אָתָּה tokens are pausal, each ending its sentence (Gen
 3:11, Jon 1:8 have atnah and silluq there), and now carry `context: pause`. The rules were wrong in יָדַ֫עַתְּ (Ruth
 2:11): the helping patah took the stress; the rewrite that writes it now writes the mahapakh with it (a rewrite keeps a
-stress mark its `to` names, rules-design.md). What remains are the pausal and nesiga tokens the rules do not read yet
+stress mark its `to` names, Nabu's docs/rules-design.md). What remains are the pausal and nesiga tokens the rules do not read yet
 (אָתָּה, אָנֹכִי, קָרָא), and tokens whose pinned spelling is not their lexeme's form (בֵּית, יַחְדָּו, הֵמָּה): no stress
 to compare.
 

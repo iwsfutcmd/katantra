@@ -1,4 +1,4 @@
-# Rules in a lexicon (docs/rules-design.md): a notation, root classes, stem templates, a realisation
+# Rules in a lexicon (Nabu's docs/rules-design.md): a notation, root classes, stem templates, a realisation
 # rule with its branches, and rewrite rules (worked example 1 and 2 of the design, cut down).
 id: apc
 license: CC-BY-SA-4.0

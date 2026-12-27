@@ -15,7 +15,7 @@
 #    the other as its pasangan. A word that begins with a nasal before a stop takes ha (ndadi ꦲꦤ꧀ꦢꦢꦶ, mbuwang ꦲꦩ꧀ꦧꦸꦮꦁ).
 #  - Simplified shows where a derived word's root ends (KAJ pp. 39-51): the root's last consonant is written twice
 #    before a suffix that begins with a vowel (omahé ꦲꦺꦴꦩꦃꦲꦺ, tulisan ꦠꦸꦭꦶꦱ꧀ꦱꦤ꧀), and -a after a takes ha (after i, é, u or o ya or wa: tukua ꦠꦸꦏꦸꦮ).
-#  - Words are written without spaces. The course's source marks them with U+200B between words (`wordMark`): the
+#  - Words are written without spaces. The course's source marks them with U+200B between words (Nabu's `wordMark`): the
 #    compiler checks and drops the marks, since a mark between words would keep the font from joining them (a pasangan
 #    after a pangkon). Where a word's last pangkon stands before a word whose first letter carries a pasangan of its own,
 #    a ZWNJ after it keeps a third tier from the stack (benik klambi ꦧꦼꦤꦶꦏ꧀\u200Cꦏ꧀ꦭꦩ꧀ꦧꦶ: KAJ's rule, as the transliterator
@@ -80,7 +80,7 @@ writing:
 correspondences: []
 # How Simplified writes a lexical form (languages/jv/language.yaml, `notation`; notes/rules.md): PUJL's letters, with
 # + where a prefix or suffix joins and = where a clitic does, as aksara. REVIEW, every rule: checked against the
-# transliterator on the course's words (conformance/spell-jv.json).
+# transliterator on the course's words (vectors/spell-jv.json).
 spell:
   from: lexical
   boundaries: true

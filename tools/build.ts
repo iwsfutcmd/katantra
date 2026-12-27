@@ -49,7 +49,7 @@ const lines: Record<string, unknown> = SOURCE ? Object.fromEntries(languages().m
 
 for (const f of readdirSync(join(ROOT, "schemas"))) cpSync(join(ROOT, "schemas", f), join(DIST, "schemas", f));
 cpSync(join(ROOT, "spec"), join(DIST, "spec"), { recursive: true });
-// The languages as they are written (spec/README.md, "Sources").
+// The languages as they are written (README.md, "How it is laid out").
 for (const d of ["languages", "schemes", "keyboards", "characters", "numbers", "transforms", "words", "vectors"]) cpSync(join(ROOT, d), join(DIST, d), { recursive: true });
 // The engine as it is written, for a TypeScript project that builds its own (it takes only what it uses of it).
 cpSync(join(ROOT, "engine/src"), join(DIST, "engine/src"), { recursive: true });

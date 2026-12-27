@@ -32,7 +32,7 @@ rules:
 # spells it, its fourteen letters one sound each, a name with its capital (jan Sonja). Toki Pona does not inflect,
 # so there are no realisation rules: every token stands in its citation cell, its lexeme's form (the compiler's
 # token check runs for a language with a notation and no rules). Sets: L a letter, V a vowel, C a consonant, and
-# K a name's capitals. Read by @nabu/core `compileSpeller` for each profile's `spell`; never shipped.
+# K a name's capitals. Read by the engine's `compileSpeller` for each profile's `spell`; never shipped.
 notation:
   sets:
     L: "[aeijklmnopstuw]"

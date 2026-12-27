@@ -108,7 +108,7 @@ as the rules spell them), and a base that writes the whole token has none either
 {surface: بيشربوا, lexemes: [{lexeme: ind}, {lexeme: impf-3}, {lexeme: shereb, base: true}, {lexeme: pl.verb}]}
 ```
 
-The compiler folds such a token into the shape every other step reads (`_fold_merged` in compiler/build.py): its
+The compiler folds such a token into the shape every other step reads (`_fold_merged` in Nabu's pipeline/src/nabu/compiler/build.py): its
 base's values are what those lexemes bring (`realises`, read from the lexicon), so bundles are as they were; the
 token check realises the lexemes themselves (`Site.merged`). A paradigm's cell is realised through the lexemes
 that bring it (core `mergeFor`); a cell no lexeme inflects (none writes a letter, chooses the stem or stands in a

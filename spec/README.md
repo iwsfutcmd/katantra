@@ -11,6 +11,11 @@ what the data means, so that an engine can be written in any language. The engin
 **The schemas** (`schemas/`, JSON Schema 2020-12) are the reference for every field: each has a description of what it
 does. **The vectors** (`vectors/`) are the contract: where this text and a vector disagree, the vector is right.
 
+Much of the schemas, comments and notes was written in Nabu, which this repository was part of. There, "ADR 0158", "gameplan"
+and "Nabu's docs/…" are in [its docs/](https://github.com/iwsfutcmd/nabu/tree/main/docs); "a profile" is an orthography, "core" or
+"@nabu/core" is this engine, and "core-cli" is Nabu's way to call it. The compiler, bundles, courses, cards, grading and the `nabu`
+command are Nabu's: what is said of them is what one app does with the data.
+
 ## A grammar file
 
 `grammar/<id>.json` is complete by itself: nothing in it is a path or an address to fetch.
@@ -23,7 +28,7 @@ does. **The vectors** (`vectors/`) are the contract: where this text and a vecto
 | `language` | How words are built: categories, features, stems, allomorphs' conditions, sound changes, phrases (`language.schema.json`). Absent where only the spelling is described. |
 | `lexicon` | Its lexemes, affixes and clitics among them (`lexicon.schema.json`). Absent with `language`. |
 | `orthographies` | By id (`uz-Cyrl/standard`), how each writes a form, what its letters say, and which spellings are the same word (below; `orthography.schema.json`) |
-| `schemes` | By id, ways to write a reading: Jyutping, Tiberian (`reading-scheme.schema.json`) |
+| `schemes` | By id, ways to write a reading, and how one is said: Jyutping, Tiberian (`reading-scheme.schema.json`) |
 | `glossLabels` | The Leipzig abbreviations of feature values |
 
 - Text is NFC. Categories, features and relations are Universal Dependencies'. Language tags are BCP 47 and always name
@@ -45,13 +50,13 @@ Beside how it spells a form (`spell`) and what its letters say (`sound`), an ort
 
 `signs` and `subjoins` say which signs of an abugida stand for letters, and `shapes` which letters are one letter in two
 shapes. These are facts of the writing. What a program makes of them is its own: a search may pass over every variant,
-and a teacher may note some and refuse others. The engine reads `spell`, `sound` and `writing`; it does not compare texts by
+and a teacher may note some and refuse others. The engine reads `spell`, `sound`, `stress` and `correspondences`, with `case`; it does not compare texts by
 the keys above yet.
 
 ## Beside the grammars
 
 `keyboards/<id>.yaml` says where a layout's keys are. `characters/<id>.json` holds tables of characters made from Unihan and
-OpenCC: readings, variant forms, characters only Simplified Chinese uses. Each names its source and its licence, which is not
+OpenCC: readings, variant forms, characters only Simplified Chinese uses; and `full-stops.json`, the mark that ends a sentence in each script. Each names its source and its licence, which is not
 the grammars' (`characters/README.md`).
 
 `numbers/<id>.json` holds a language's number words from 0 to 100, for many languages with no grammar here: each `text` in the script
@@ -82,7 +87,7 @@ with every grammar open, ask `op` with `args` (operations.md).
 
 ## Open
 
-- `writing.beside`, `writing.never`, `writing.opens` and `writing.space` (how words change beside each other: Greek's
+- `writing` (how a sentence is written from its words: its spaces, marks and capitals, and how words change beside each other: Greek's
   grave, *de el* → *del*; what a sentence opens with: *¿*) are carried in the data, and this engine does not run them. Nabu does, in its pipeline. Their patterns are
   regular expressions over the word in NFD, and two of them use a lookahead (`(?!…)`), so they are not yet in either
   pattern language of rules.md. They will move here with a vector file, and the lookaheads will go.

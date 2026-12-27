@@ -1,6 +1,6 @@
 # Rules in a lexicon: grc, as built (2026-11-25)
 
-Attic Greek taken through stages 1 to 4 of spec/rules.md, as apc was: every lexeme has a lexical form,
+Attic Greek taken through stages 1 to 4 of Nabu's docs/rules-design.md, as apc was: every lexeme has a lexical form,
 `grc-Grek/polytonic` spells it, rules realise every cell the course writes, every token is accounted for, and the
 bundle carries each lexeme's paradigm. Everything here is REVIEW (drafted, `llm:` provenance, status draft) until the
 owner signs it off. Sources: van Emde Boas, Rijksbaron, Huitink and de Bakker, *The Cambridge Grammar of Classical
@@ -115,7 +115,7 @@ count short, CGCG 24.7-24.10), then `realisation` and `phonology`.
 before; apc's bundle is unchanged), with vectors on zz, an invented language:
 
 1. `feat(core): accent rules, a rule's strip, a decomposed spell statement` (`engine/src/lexicon/accent.ts`,
-   `realise.ts`, `spell.ts`; `schemas/language.schema.json`, `schemas/orthography-profile.schema.json`):
+   `realise.ts`, `spell.ts`; `schemas/language.schema.json`, `schemas/orthography.schema.json`):
    - a phonology entry may be an **accent rule** (`accent` in place of `find`), placing the accent by counting
      syllables as the notation's new optional **`prosody`** says what a syllable's nucleus is and what is long.
      Data cannot say "the third syllable from the end, or the second where the last is long": a rewrite matches

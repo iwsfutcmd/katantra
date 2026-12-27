@@ -18,7 +18,7 @@ merges onto its head's phrase as a lexeme merges onto its word, by its part of s
 - A determiner (`det`, before its noun) and an adjective (`amod`, either side) take the noun's gender and number
   (`agrees`). A predicative adjective (la casa es blanca) takes the subject's (below).
 
-To try one, open the phrase explorer in debug mode (the course's Data pages link it), or write the phrase in this page's
+To try one, open Nabu's phrase explorer in debug mode (the course's Data pages link it), or write the phrase in this page's
 shorthand into its address: `#/es/es-Latn/standard/phrases/w=yo>2:nsubj *hablar,pres,1sg` (words apart by spaces, each
 its lexemes apart by commas, the base marked *, then `>head:rel`).
 

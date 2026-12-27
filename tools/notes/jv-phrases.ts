@@ -106,7 +106,7 @@ its \`concept\` that says Polite=Elev (lunga, kesah → tindak), and an honorifi
 other lexeme where the subject is not honoured (kula tindak → kula kesah: the counterpart of its own level the head has
 not, the one the merge finds first). A head that honours no one is left as it was given, in the sentence's level
 (krama lugu's kesah, ngoko's lunga); a head with no honorific counterpart is left as it is. Every form is REVIEW.
-To try one, open the phrase explorer in debug mode (the course's Data pages link it), or write the phrase in this page's
+To try one, open Nabu's phrase explorer in debug mode (the course's Data pages link it), or write the phrase in this page's
 shorthand into its address: \`#/jv/jv-Latn/pujl/phrases/w=panjenengan>2:nsubj lunga\` (words apart by spaces, each its
 lexemes apart by commas, the base marked *, then \`>head:rel\`).
 

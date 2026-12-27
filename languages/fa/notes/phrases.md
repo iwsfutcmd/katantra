@@ -10,7 +10,7 @@ The ezafe (ADR 0166) links a noun to what follows it within one word: a clitic t
 across words. Persian possessors stand after the noun with the ezafe (کتابِ من) or as a clitic on it (کتابم); neither
 marks anything on another word, so neither is a phrase relation here. Which of the two a sentence takes is its accept set's.
 
-To try one, open the phrase explorer in debug mode (the course's Data pages link it), or write the phrase in this page's
+To try one, open Nabu's phrase explorer in debug mode (the course's Data pages link it), or write the phrase in this page's
 shorthand into its address: `#/fa/fa-Arab/standard/phrases/w=man>2:nsubj *raftan,past,1sg` (words apart by spaces, each
 its lexemes apart by commas, the base marked *, then `>head:rel`).
 

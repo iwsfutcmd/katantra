@@ -62,7 +62,7 @@ correspondences:                   # the lossy part only
 - `sound: { from: reading, scheme }` says a word's sound is its token's pinned reading in that scheme; core
   compiles it as such, and the writing side's operations refuse it. Grading takes the readings the course's
   tokens pin on the expected spelling (`Spellings.readings`), and a typed spelling says the same where the
-  scheme's statement relates it to one of them (`compareByReading`, core `project/by-reading.ts`); a word with
+  scheme's statement relates it to one of them (Nabu's `compareByReading`, core `project/by-reading.ts`); a word with
   no pinned reading is not asked the sound question. chg-Arab (Schluessel's reading) and hbo-Hebr (the Tiberian
   reading) state it.
 
@@ -72,9 +72,10 @@ final devoicing and voicing in clusters (not for ď and ť); v and the u of -ou 
 es (`es-Latn.standard.yaml`) states Cuban Spanish as the course teaches it: seseo, yeísmo, b and v, silent h
 (ch apart), g before e or i and j, gu and gü, qu and c with k as their rare spelling, the trill, y as the vowel
 at a word's end after a vowel, x. fa (`fa-Arab.standard.yaml`) states ADR 0142's sets, its vowel marks ignored.
-apc-Latn states e or i as free (ADR 0148's own example). The other profiles that read the sound off the spelling
-state nothing as lost, each with what was considered and why not; en, characters and logographs state no
-`sound`.
+apc-Latn states e or i as free (ADR 0148's own example). bar-Latn, uz-Cyrl, mr-Deva and jv-Latn state a few, said in
+their files. The other orthographies that read the sound off the spelling state nothing as lost, each with what was
+considered and why not. en, arb, the characters and logographs, jv-Java, mnc-Mong and the transcriptions grc-Latn,
+ltc-Latn and zh-Latn state no `sound`.
 
 ## The reading side: a scheme
 

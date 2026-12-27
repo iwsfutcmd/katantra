@@ -1,6 +1,6 @@
 /**
  * A bound lexeme's gloss label (ADR 0164): what the Leipzig line writes under it. Its values' labels from the shared
- * table (lexicons/gloss-labels.yaml), a language's overrides first, joined by "." in the table's order, person and
+ * table (languages/gloss-labels.yaml), a language's overrides first, joined by "." in the table's order, person and
  * number run together (3SG), a layer's values followed by the layer's label (1SG.POSS); the table's unmarked values
  * left out beside another (es pres: PRS). A lexeme that brings no value is labelled by its own features the table
  * names (apc -li: DAT.1SG; a question particle: Q). A label of its own stands first (chg's copula: COP.1SG), then a

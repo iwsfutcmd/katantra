@@ -269,7 +269,7 @@ rules:
   name: {en: "a stem's silent alef after a prefix"}
   branches: {prefix: {en: "after a person prefix (stanna, yestanna)"}}
 # How apc writes a lexical form (Nabu's docs/lexical-forms/apc.md, "The notation"; spec/rules.md),
-# read by @nabu/core `compileSpeller` for each profile's `spell`; never shipped. U+065C is e, U+065D o, U+06DF a
+# read by the engine's `compileSpeller` for each profile's `spell`; never shipped. U+065C is e, U+065D o, U+06DF a
 # letter written and not said (the owner, 2026-11-20). `order`: a letter's marks as the notation names them,
 # shadda first (spaced, so the set itself stays NFC). Sets: L a letter, C a consonant (not a length letter's alef or alef maqsura, not ta marbuta), N a
 # consonant that is no glide, V a short vowel's sign, H a hamza.
@@ -294,10 +294,10 @@ notation:
     T: "[ت]"
     AYN: "[ع]"
     # REVIEW: the radicals before which a pattern's long a stays a (said back), read off Kline's words and the
-    # course's (authored.yaml's `back`; ruling 3 keeps the rule for templates, which have no word to store it on).
+    # course's (Nabu's docs/prototypes/apc-lexical-forms/authored.yaml's `back`; ruling 3 keeps the rule for templates, which have no word to store it on).
     BACK: "[رقعحخغصضطظو]"
     # REVIEW: the letters the feminine ending is -a after: Kline p. 16 lists ر ع ق ص ض ط ظ; his own words add
-    # ح غ ء (apc.md, 'A pattern's template').
+    # ح غ ء (Nabu's docs/lexical-forms/apc.md, 'A pattern's template').
     FEMA: "[رعقصضطظحغء]"
     # Stage 3: the sun letters an article's lam goes into (Kline p. 8, img; ج is one there; his table puts ن among the
     # moon letters, a slip: REVIEW), a short a with a shadda or not, a glide.
@@ -305,14 +305,14 @@ notation:
     A: "[\u064E {\u064E\u0651}]"
     GL: "[وي]"
     FEMI: "[رص]"
-# Rules in a lexicon, stage 2 (spec/rules.md): apc's root classes, stem
-# templates, its verbs' realisation rules and its rewrite rules. Nothing reads them in the compiler yet: core's
-# `realise` does (core-cli realise, conformance/realise.json). Every branch is REVIEW until the owner signs it off.
+# Rules in a lexicon, stage 2 (Nabu's docs/rules-design.md): apc's root classes, stem
+# templates, its verbs' realisation rules and its rewrite rules. Read by the engine's
+# `realise` (vectors/realise.json). Every branch is REVIEW until the owner signs it off.
 # Sources: Kline (2022), by page; the course where Kline is silent (said so); the owner's rulings in
 # Nabu's docs/lexical-forms/apc.md. A verb's radicals, Form and vowels are its lexeme's (stage 1 stores them).
 vowelDefaults:  # ADR 0167: a Form I verb's past vowel where it writes none, from its present (u or i: a; a: i). REVIEW: the lexicon's 42 Form I verbs with both vowels, 29 by default; the rest write theirs (a-a 2ata3 b3at fata7 mana3 dall, lebes, 3emel 3eref, the hollow verbs in e)
 - {form: I, slot: past, from: present, map: {u: a, i: a, a: i}}
-rootClasses:  # the first that holds; never stored (apc.md, 'A verb's form')
+rootClasses:  # the first that holds; never stored (Nabu's docs/lexical-forms/apc.md, 'A verb's form')
 - {id: hamzated, radical: 1, in: "[ء]"}
 - {id: w-initial, radical: 1, in: "[و]"}
 - {id: hollow, radical: 2, in: "[وي]"}

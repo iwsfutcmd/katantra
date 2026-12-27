@@ -38,15 +38,15 @@ export interface Spelled {
 }
 
 /** One piece of a replacement: text as itself, or what a {name} of the find matched. */
-type Piece = { readonly text: string } | { readonly group: number };
+export type Piece = { readonly text: string } | { readonly group: number };
 
-interface Choice {
+export interface Choice {
   readonly pieces: readonly Piece[];
   /** The variation this choice is; absent for the rule's own `to`. */
   readonly id?: string;
 }
 
-interface CompiledRule {
+export interface CompiledRule {
   readonly regex: RegExp;
   readonly choices: readonly Choice[];
   readonly map?: ReadonlyMap<string, string>;
@@ -116,14 +116,14 @@ const closing = (cps: readonly string[], start: number): number => {
 const WORD_START = "(?<![^ ])";
 const WORD_END = "(?![^ ])";
 
-interface Pattern {
+export interface Pattern {
   readonly source: string;
   /** The set each capturing group stands for, in order. */
   readonly groups: readonly string[];
 }
 
-/** A pattern as a regex source; its {name} pieces capture where `capture` is set (a rule's `find`). */
-const compilePattern = (pattern: string, sets: ReadonlyMap<string, readonly string[]>, capture: boolean): Result<Pattern, string> => {
+/** A pattern as a regex source; its {name} pieces capture where `capture` is set (a rule's `find`), and {=name} is what the last {name} before it took. */
+export const compilePattern = (pattern: string, sets: ReadonlyMap<string, readonly string[]>, capture: boolean): Result<Pattern, string> => {
   const cps = Array.from(pattern);
   const groups: string[] = [];
   let source = "";
@@ -140,6 +140,14 @@ const compilePattern = (pattern: string, sets: ReadonlyMap<string, readonly stri
       const close = cps.indexOf("}", i);
       if (close < 0) return err(`${pattern}: an unclosed {name}`);
       const name = cps.slice(i + 1, close).join("");
+      if (name.startsWith("=")) {
+        const same = groups.lastIndexOf(name.slice(1));
+        if (same < 0) return err(`${pattern}: {${name}} with no {${name.slice(1)}} before it in a find`);
+        source += `(?:\\${same + 1})`;
+        i = close;
+        piece = true;
+        continue;
+      }
       const members = sets.get(name);
       if (members === undefined) return err(`${pattern}: no set named ${name}`);
       source += capture ? `(${alternation(members)})` : `(?:${alternation(members)})`;
@@ -220,7 +228,7 @@ const compileReplacement = (to: string, groups: readonly string[]): Result<reado
   return ok(pieces);
 };
 
-const compileRule = (rule: SpellRule, index: number, sets: ReadonlyMap<string, readonly string[]>, errors: string[]): CompiledRule | undefined => {
+export const compileRule = (rule: SpellRule, index: number, sets: ReadonlyMap<string, readonly string[]>, errors: string[]): CompiledRule | undefined => {
   const where = `rules[${index}]`;
   const find = compilePattern(rule.find, sets, true);
   const after = rule.after === undefined ? undefined : compilePattern(rule.after, sets, false);
@@ -267,7 +275,7 @@ const compileRule = (rule: SpellRule, index: number, sets: ReadonlyMap<string, r
   return choices.length === 1 + (rule.alternatives?.length ?? 0) ? { regex, choices, bare, name } : undefined;
 };
 
-const setsOf = (named: Readonly<Record<string, string>> | undefined, into: Map<string, readonly string[]>, what: string, errors: string[]): void => {
+export const setsOf = (named: Readonly<Record<string, string>> | undefined, into: Map<string, readonly string[]>, what: string, errors: string[]): void => {
   for (const [name, pattern] of Object.entries(named ?? {})) {
     try {
       into.set(name, parseExemplarSet(pattern));
@@ -339,7 +347,7 @@ interface Branch {
   readonly by: ReadonlySet<string>;
 }
 
-const written = (choice: Choice, match: RegExpExecArray): string =>
+export const written = (choice: Choice, match: RegExpExecArray): string =>
   choice.pieces.map((p) => ("text" in p ? p.text : (match[p.group] ?? ""))).join("");
 
 /** One rule over one branch: every place it applies, each with every choice; the rule's own `to` first. */

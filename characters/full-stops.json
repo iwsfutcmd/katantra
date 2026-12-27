@@ -1,0 +1,37 @@
+{
+  "id": "full-stops",
+  "kind": "full-stops",
+  "source": "The Unicode Standard 16.0, the chapters on each script; Urdu's from chapter 9",
+  "license": "CC-BY-4.0",
+  "scripts": {
+    "Latn": ".",
+    "Cyrl": ".",
+    "Grek": ".",
+    "Arab": ".",
+    "Hebr": ".",
+    "Geor": ".",
+    "Hang": ".",
+    "Kore": ".",
+    "Hani": "。",
+    "Hans": "。",
+    "Hant": "。",
+    "Jpan": "。",
+    "Hira": "。",
+    "Kana": "。",
+    "Bopo": "。",
+    "Deva": "।",
+    "Beng": "।",
+    "Guru": "।",
+    "Orya": "।",
+    "Armn": "։",
+    "Ethi": "።",
+    "Mymr": "။",
+    "Khmr": "។",
+    "Tibt": "།",
+    "Thai": null,
+    "Laoo": null
+  },
+  "languages": {
+    "ur": "۔"
+  }
+}

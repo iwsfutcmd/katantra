@@ -1,4 +1,4 @@
-# Rules that write affix lexemes (docs/rules/uz.md, cut down): an exponent names the lexeme it writes in
+# Rules that write affix lexemes (languages/uz/notes/rules.md, cut down): an exponent names the lexeme it writes in
 # place of text, chosen in its allomorph as a token's would be.
 id: uz
 license: CC-BY-SA-4.0

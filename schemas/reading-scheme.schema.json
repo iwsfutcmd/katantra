@@ -41,8 +41,36 @@
       "description": "How a reading is written from a lexical form, where the scheme writes the form with what the orthography leaves out (attic: the spelling with its vowel lengths): its `rules` run over the form as a profile's `spell` does (core-cli `spell` with `scheme`). Its `beside` alternatives are chosen as the orthography's are (`writing.beside`). Read by the pipeline, which pins a token's reading in it (`nabu gates build`).",
       "$ref": "orthography.schema.json#/$defs/Spell"
     },
+    "rewrites": {
+      "description": "How a reading is turned into something else, or got from the written word, as rules over its letters (spec/rules.md; the operation `rewrite`). Read by the engine.",
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": false,
+      "properties": {
+        "ipa": {
+          "description": "A reading → its sounds in IPA. A tone mark the rules leave (Jyutping's 4) is then written as its tone's contour, from `tones`. An alternative is another way it is said, which the asker may take by its id.",
+          "$ref": "#/$defs/TextRewrite"
+        },
+        "latin": {
+          "description": "A reading → Latin letters in the orthography `latin`, where the scheme's own text is not Latin: χώρᾱ → chōrā.",
+          "$ref": "#/$defs/TextRewrite"
+        },
+        "spelling": {
+          "description": "A reading → its word as written, where a reading is the spelling with something more: χώρᾱ → χώρα.",
+          "$ref": "#/$defs/TextRewrite"
+        },
+        "citation": {
+          "description": "A reading or a word as a sentence has it → as a dictionary cites it: καὶ → καί.",
+          "$ref": "#/$defs/TextRewrite"
+        },
+        "reading": {
+          "description": "The written word → its reading, where the spelling (nearly) settles it: בְּרֵאשִׁית → bərēʾšîṯ. What it gives is a draft for a reader to check.",
+          "$ref": "#/$defs/TextRewrite"
+        }
+      }
+    },
     "latin": {
-      "description": "The orthography its readings are written in for a learner who cannot read the script yet (ADR 0133): an alphabet track's letters and words (a profile's `scriptTrack`) are tagged with it, and its profile grades them and ships in the bundle beside the course's own. A scheme whose own text is not Latin has a plug-in that writes a reading in it (nabu.schemes `latin`: Attic's χώρᾱ is chōrā); otherwise a reading is its own Latin (Schluessel).",
+      "description": "The orthography its readings are written in for a learner who cannot read the script yet (ADR 0133): an alphabet track's letters and words (a profile's `scriptTrack`) are tagged with it, and its profile grades them and ships in the bundle beside the course's own. A scheme whose own text is not Latin states how a reading is written in it (`rewrites.latin`: Attic's χώρᾱ is chōrā); otherwise a reading is its own Latin (Schluessel).",
       "$ref": "common.schema.json#/$defs/OrthographyId"
     },
     "bound": {
@@ -121,6 +149,11 @@
           "type": "string",
           "minLength": 1
         },
+        "checkedAfter": {
+          "description": "The sounds (IPA) that end a checked syllable, whose tone takes its `checked` contour, as a UnicodeSet: [ptk].",
+          "type": "string",
+          "minLength": 1
+        },
         "values": {
           "description": "Each tone, keyed by its marks, in the order a learner meets them.",
           "type": "object",
@@ -141,7 +174,7 @@
       "minLength": 1
     },
     "correspondences": {
-      "description": "What the orthography `of` writes of this scheme's readings, and what it loses (ADR 0148): `says` a piece of the reading, `written` how the orthography writes it (\"\": not written), `loses` the pieces a reading card may trade it for. Nothing is implied: a piece no correspondence names is not accounted for. Read by @nabu/core (`project`): reading cards' options, minimal ruby and the compiler's leftovers (Nabu's docs/migration-design.md, stages 5 and 6). It replaced `variants` (ADR 0131).",
+      "description": "What the orthography `of` writes of this scheme's readings, and what it loses (ADR 0148): `says` a piece of the reading, `written` how the orthography writes it (\"\": not written), `loses` the pieces a reading card may trade it for. Nothing is implied: a piece no correspondence names is not accounted for. Read by the engine (`project`): reading cards' options, minimal ruby and the compiler's leftovers (Nabu's docs/migration-design.md, stages 5 and 6). It replaced `variants` (ADR 0131).",
       "type": "array",
       "items": {
         "$ref": "orthography.schema.json#/$defs/Correspondence"
@@ -149,6 +182,61 @@
     }
   },
   "$defs": {
+    "TextRewrite": {
+      "title": "TextRewrite",
+      "description": "Rules run in order over a text, as an orthography's `spell` runs over a form (spec/rules.md), but over a text as it is: `+` and `=` are signs like any other. The result is NFC.",
+      "type": "object",
+      "required": [
+        "rules"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "fold": {
+          "description": "The locale in which the text is case-folded first.",
+          "$ref": "common.schema.json#/$defs/LangTag"
+        },
+        "decompose": {
+          "description": "true: the rules read the text decomposed (NFD).",
+          "type": "boolean"
+        },
+        "takes": {
+          "description": "The texts the rules are for: pieces of the pattern `pieces`, one after another and nothing else (after `fold` and `decompose`). Another text is refused, with where it stops being one and `else`, which says what is asked of a text.",
+          "type": "object",
+          "required": [
+            "pieces",
+            "else"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "pieces": {
+              "type": "string",
+              "minLength": 1
+            },
+            "else": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "sets": {
+          "description": "Named sets of this statement.",
+          "type": "object",
+          "minProperties": 1,
+          "propertyNames": {
+            "pattern": "^[A-Za-z][A-Za-z0-9-]*$"
+          },
+          "additionalProperties": {
+            "$ref": "orthography.schema.json#/$defs/UnicodeSetPattern"
+          }
+        },
+        "rules": {
+          "type": "array",
+          "items": {
+            "$ref": "orthography.schema.json#/$defs/SpellRule"
+          }
+        }
+      }
+    },
     "SchemeNames": {
       "title": "SchemeNames",
       "description": "A reading scheme's names in one language.",

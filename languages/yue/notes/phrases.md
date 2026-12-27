@@ -8,7 +8,7 @@ lists it under `classifiers` in lexemes.yaml (`listed: classifiers`: government 
 (呢本, 嗰隻, 邊個, 幾位) is one token whose base is the classifier. A classifier with no noun after it (呢個係…, 三點,
 十蚊) heads its own phrase. Every noun's list is REVIEW: the first is its usual one, the others those the course writes or
 Cantonese commonly uses.
-To try one, open the phrase explorer in debug mode (the course's Data pages link it), or write the phrase in this page's
+To try one, open Nabu's phrase explorer in debug mode (the course's Data pages link it), or write the phrase in this page's
 shorthand into its address: `#/yue/yue-Hant-HK/standard/phrases/w=呢,*本>2:clf 書` (words apart by spaces, each its
 lexemes apart by commas, the base marked *, then `>head:rel`).
 

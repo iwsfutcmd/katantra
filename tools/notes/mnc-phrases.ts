@@ -89,7 +89,7 @@ which a zero \`nom\` brings onto them alone), so a subject governs no case and a
 in the accusative. The pronoun writes its case as one word with it (mini, mimbe); a noun takes its case word apart
 (bithe be), a word of its own that no rule here governs. Nothing may be left out: no head says anything of its pronoun,
 so the phrase states no \`drop\`. Every form is REVIEW.
-To try one, open the phrase explorer in debug mode (the course's Data pages link it), or write the phrase in this page's
+To try one, open Nabu's phrase explorer in debug mode (the course's Data pages link it), or write the phrase in this page's
 shorthand into its address: \`#/mnc/mnc-Latn/mollendorff/phrases/w=*bi,nom>2:nsubj *genembi,impf\`.
 `;
 const TABLES = [

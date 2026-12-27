@@ -56,7 +56,7 @@ clip; the bundle is byte for byte what it was (07a650ec…).
   carries it: no listed form, no `context`. A word said both ways in the course (中文 zung1 man4 in 中文大學, as
   the lexicon's note says) would need a `context` on its tokens or a lexeme of its own; there is none.
 - **Reduplication:** the kinship words (爸爸 baa4 baa1, 哥哥 go4 go1, M&Y p. 33) and 拜拜 are lexemes of their
-  own; no token reduplicates one. Deriving them is a computed derivative (rules-design.md section 8: not in it).
+  own; no token reduplicates one. Deriving them is a computed derivative (Nabu's docs/rules-design.md, section 8: not in it).
 - **A-not-A** (`rule:a-not-a`): a one-syllable word repeats as tokens of its own (係 唔 係, three tokens); a
   two-syllable one is one token whose first part is the word's first syllable (M&Y 17.1.2 pp. 360-361): 可以's
   allomorph 可 and 得閒's 得. Each now says where it stands, `before: {startsIn: 唔}` (the rest of its token);
@@ -75,12 +75,12 @@ clip; the bundle is byte for byte what it was (07a650ec…).
    realised as a word of its own in its own cell (`realise`: blocking, its rule, the rewrite rules), joined in
    order at a boundary; no allomorph is chosen and no rule runs over the join; the status is pinned if a part's
    is, else listed if one is, else given; a part that fails, or is a phrase, fails the token. The compiler's
-   check (`Nabu's pipeline/src/nabu/forms.py` `check_tokens`) no longer sets such a token aside as "no base lexeme".
+   check (Nabu's `pipeline/src/nabu/forms.py` `check_tokens`) no longer sets such a token aside as "no base lexeme".
    Counted over every course's units, only yue has such tokens. Vectors `realise/equals/*`.
 3. **`feat(pipeline)`, Nabu's pipeline/src/nabu/jyutping.py:** `rewrite_lexicon(..., forms=True)` for a lexicon whose
    language.yaml declares a notation writes each entry's and allomorph's `form` before its `spelled` (mends one
    that says otherwise; leaves pinned `forms` alone); `nabu jyutping --check` fails on a stale form. Test in
-   tests/test_jyutping.py.
+   Nabu's pipeline/tests/test_jyutping.py.
 
 No schema change of mine (the shared one, optional `vowels` and `rules: []`, is the coordinator's fe8f0dd).
 

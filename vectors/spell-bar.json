@@ -1,5 +1,5 @@
 {
- "$comment": "South Tyrolean's `spell` statement (profiles/bar-Latn.moser.yaml): the lexical form is the spelling, its boundaries (+) dropped, with no rules and no alternatives (the free spellings are the profile's correspondences, read by grading). With `expected`, whether that is the spelling, compared as the profile keys a word.",
+ "$comment": "South Tyrolean's `spell` statement (languages/bar/orthographies/bar-Latn.moser.yaml): the lexical form is the spelling, its boundaries (+) dropped, with no rules and no alternatives (the free spellings are the profile's correspondences, read by grading).",
  "vectors": [
   {
    "id": "spell/bar/identity",
@@ -89,7 +89,7 @@
     "spelling": "geat's",
     "alternatives": []
    },
-   "note": "The profile strips punctuation, so geats and geat's compare alike (profiles/bar-Latn.moser.yaml)."
+   "note": "The profile strips punctuation, so geats and geat's compare alike (languages/bar/orthographies/bar-Latn.moser.yaml)."
   },
   {
    "id": "spell/bar/phrase",

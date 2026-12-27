@@ -352,7 +352,7 @@
       }
     },
     "vowelDefaults": {
-      "description": "A base's vowel where its lexeme writes none (ADR 0167: a default, the lexeme's own vowel an annotation where it differs): for its Form, the vowel of `slot` given by the vowel of `from` (apc: a Form I verb's past from its present, u or i giving a, a giving i). Read by @nabu/core (`realise`); never shipped.",
+      "description": "A base's vowel where its lexeme writes none (ADR 0167: a default, the lexeme's own vowel an annotation where it differs): for its Form, the vowel of `slot` given by the vowel of `from` (apc: a Form I verb's past from its present, u or i giving a, a giving i). Read by the engine (`realise`); never shipped.",
       "type": "array",
       "items": {
         "$ref": "#/$defs/VowelDefault"
@@ -488,7 +488,7 @@
     },
     "Notation": {
       "title": "Notation",
-      "description": "How the language writes a lexical form (ADR 0145; Nabu's docs/lexical-forms/<lang>.md): the signs for its vowels, its long vowels and no vowel, the marks a letter carries in the order the notation names them, and the named sets a profile's `spell` refers to as {name}. Read by @nabu/core (`compileSpeller`); never shipped in a bundle.",
+      "description": "How the language writes a lexical form (ADR 0145; Nabu's docs/lexical-forms/<lang>.md): the signs for its vowels, its long vowels and no vowel, the marks a letter carries in the order the notation names them, and the named sets a profile's `spell` refers to as {name}. Read by the engine (`compileSpeller`); never shipped in a bundle.",
       "type": "object",
       "required": [
         "sets"

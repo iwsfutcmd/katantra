@@ -24,7 +24,7 @@ people, and the feminine singular as possible. So the course may write either (`
 take both. A noun names a person where its entry says `semantic: [person]` (ADR 0186): its plural takes the plural alone.
 Not stated: the feminine plural in -at (Kline p. 12, for a few nouns; Al-Masri p. 24), which the course does not teach.
 
-To try one, open the phrase explorer in debug mode (the course's Data pages link it), or write the phrase in this page's
+To try one, open Nabu's phrase explorer in debug mode (the course's Data pages link it), or write the phrase in this page's
 shorthand into its address: `#/apc/apc-Arab/standard/phrases/w=ana>2:nsubj *ra7,perf-3ms` (words apart by spaces, each
 its lexemes apart by commas, the base marked *, then `>head:rel`).
 

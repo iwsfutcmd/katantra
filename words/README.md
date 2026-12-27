@@ -12,4 +12,5 @@ them and **each one's licence**, which is often not the grammars':
 - `jv/rw.txt`, a bare list of the words a dictionary has: facts, with no licence granted and none claimed. Never add anything
   else of the book.
 
-A list with `made` is written by a tool in the project it names: run that, never edit the list. The others are edited by hand.
+A list with `made` is written by a tool in the project it names: run that, never edit the list. `en/translations.tsv` is
+the exception: the tool only adds to it, and its cells are checked and corrected by hand. The others are edited by hand.

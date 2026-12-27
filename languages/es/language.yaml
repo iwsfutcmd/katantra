@@ -83,9 +83,8 @@ defaults:
 - {id: gender-umbre, when: {pos: NOUN, ends: umbre}, gives: {Gender: Fem}}
 - {id: gender-aje, when: {pos: NOUN, ends: aje}, gives: {Gender: Masc}}
 - {id: gender-or, when: {pos: NOUN, ends: or}, gives: {Gender: Masc}}
-# What a learner is shown for each rewrite (core gateNames), as chg's. Drafted 2026-12-18 (#47), every one REVIEW.
 # Merging across words (ADR 0158): a word merges onto its head's phrase by its part of speech's `on`, as chg's
-# (notes/phrases.md, written by packages/core/scripts/es-phrases.ts). Drafted 2026-12-18 (#48), every ruling REVIEW.
+# (notes/phrases.md, written by tools/notes/es-phrases.ts). Drafted 2026-12-18 (#48), every ruling REVIEW.
 phrase:
   PRON:
     'on':

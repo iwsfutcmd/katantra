@@ -1,5 +1,5 @@
 {
- "$comment": "Realisation (spec/rules.md; ADR 0145, 0146): a lexeme in a cell made into its lexical form by blocking, stem templates, affix blocks, allomorphs and ordered rewrite rules, each step with its rule and branch. realise/blocking, realise/rewrite, realise/token, realise/paradigm and realise/error run on zz, an invented fixture language given whole; realise/apc runs apc's own rules and lexicon (lexicons/apc/language.yaml, lexemes.yaml), with `spellings: false` (forms that pin spellings only passed over, as the compiler's check of the tokens does), each a form the course writes but where a vector says otherwise.",
+ "$comment": "Realisation (spec/rules.md; ADR 0145, 0146): a lexeme in a cell made into its lexical form by blocking, stem templates, affix blocks, allomorphs and ordered rewrite rules, each step with its rule and branch. realise/blocking, realise/rewrite, realise/token, realise/paradigm and realise/error run on zz, an invented fixture language given whole; realise/apc runs apc's own rules and lexicon (languages/apc/language.yaml, lexemes.yaml), with `spellings: false` (forms that pin spellings only passed over, as the compiler's check of the tokens does), each a form the course writes but where a vector says otherwise.",
  "vectors": [
   {
    "id": "realise/blocking/given",

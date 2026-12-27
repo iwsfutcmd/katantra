@@ -1,5 +1,5 @@
 {
- "$comment": "Spelling a lexical form (Nabu's docs/rules-design.md, stage 1): a profile's `spell` statement (and its vocalization layer's) run by @nabu/core over a lexeme's form in its language's notation (lexicons/apc/language.yaml). `spelling` is every rule's `to`; `alternatives` the free spellings, each with the variations (`by`) it took. With `expected`, whether that is the spelling, an alternative or neither (null), as the profile keys a word (a layer exactly). One vector or more per rule of apc's three statements, from the course's lexemes or, where no lemma has it, a word of the course as the prototype drafts it (Nabu's docs/lexical-forms/apc.yaml); a few constructed forms where the course has no word for a rule (said in the note); a realised form, whose boundaries (+) are dropped first (stage 2); a statement and notation of a vector's own for the pattern language; and the errors.",
+ "$comment": "Spelling a lexical form (Nabu's docs/rules-design.md, stage 1): a profile's `spell` statement (and its vocalization layer's) run by the engine over a lexeme's form in its language's notation (languages/apc/language.yaml). `spelling` is every rule's `to`; `alternatives` the free spellings, each with the variations (`by`) it took. One vector or more per rule of apc's three statements, from the course's lexemes or, where no lemma has it, a word of the course as the prototype drafts it (Nabu's docs/lexical-forms/apc.yaml); a few constructed forms where the course has no word for a rule (said in the note); a realised form, whose boundaries (+) are dropped first (stage 2); a statement and notation of a vector's own for the pattern language; and the errors.",
  "vectors": [
   {
    "id": "spell/apc-arab/rule-01/ma2khud",
@@ -1766,7 +1766,7 @@
    "note": "`map` replaces a match by its entry; a match with none stays."
   },
   {
-   "id": "spell/fixture/expected-alternative",
+   "id": "spell/fixture/alternative",
    "op": "spell",
    "args": {
     "orthography": {
@@ -1803,51 +1803,17 @@
     "form": "bet"
    },
    "expected": {
-    "spelling": "bet"
-   },
-   "note": "With `expected`: an alternative."
-  },
-  {
-   "id": "spell/fixture/expected-neither",
-   "op": "spell",
-   "args": {
-    "orthography": {
-     "id": "und-Latn/fixture",
-     "lang": "und-Latn",
-     "spell": {
-      "from": "lexical",
-      "rules": [
-       {
-        "find": "e",
-        "to": "e",
-        "alternatives": [
-         {
-          "id": "e-i",
-          "to": "i"
-         }
-        ]
-       }
+    "spelling": "bet",
+    "alternatives": [
+     {
+      "spelling": "bit",
+      "by": [
+       "e-i"
       ]
      }
-    },
-    "notation": {
-     "vowels": {
-      "a": "a",
-      "e": "e",
-      "o": "o"
-     },
-     "order": "[́ ̣]",
-     "sets": {
-      "C": "[bcdfgklmnpqrstw]",
-      "V": "[aeiou]"
-     }
-    },
-    "form": "bet"
+    ]
    },
-   "expected": {
-    "spelling": "bet"
-   },
-   "note": "With `expected`: neither the spelling nor an alternative."
+   "note": "An alternative is listed beside the spelling, with the variation it took."
   },
   {
    "id": "spell/error/no-notation",

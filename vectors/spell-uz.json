@@ -1,5 +1,5 @@
 {
- "$comment": "Spelling uz's lexical forms (languages/uz/notes/rules.md; Nabu's docs/rules-design.md, stage 1): uz-Latn/standard writes a form as it is (boundaries dropped); uz-Cyrl/standard's statement letter by letter, one vector or more per rule, from the course's words or, where none has the case, a word constructed for it (said so). With `expected`, whether the course's spelling is the spelling.",
+ "$comment": "Spelling uz's lexical forms (languages/uz/notes/rules.md; Nabu's docs/rules-design.md, stage 1): uz-Latn/standard writes a form as it is (boundaries dropped); uz-Cyrl/standard's statement letter by letter, one vector or more per rule, from the course's words or, where none has the case, a word constructed for it (said so).",
  "vectors": [
   {
    "id": "spell/uz-latn/identity",

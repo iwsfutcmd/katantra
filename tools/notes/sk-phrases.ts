@@ -124,7 +124,7 @@ merges onto its head's phrase as a lexeme merges onto its word, by its part of s
   fits any value its base stores.
 - A focus particle (aj, ani, i: \`advmod\`) stands before the word it is about. It marks nothing, so its tokens state it.
 
-To try one, open the phrase explorer in debug mode (the course's Data pages link it), or write the phrase in this page's
+To try one, open Nabu's phrase explorer in debug mode (the course's Data pages link it), or write the phrase in this page's
 shorthand into its address: \`#/sk/sk-Latn/standard/phrases/w=*ja,nom>2:nsubj *robiť,pres,1sg\` (words apart by spaces, each
 its lexemes apart by commas, the base marked *, then \`>head:rel\`).
 `;

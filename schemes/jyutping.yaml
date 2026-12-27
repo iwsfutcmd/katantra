@@ -48,3 +48,35 @@ tones:
     "4": { letters: "21", shape: falling, template: [2.2, 1.6, 1] }
     "5": { letters: "23", shape: rising, template: [2, 2.3, 3] }
     "6": { letters: "22", checked: "2", shape: level, template: [2, 2, 2] }
+  checkedAfter: "[ptk]"
+# How it is said (Linguistic Society of Hong Kong): each final with its vowel's length, k and p t at a syllable's end
+# unreleased and written plainly, a nasal with no vowel syllabic (唔 m4, 五 ng5). Syllables stand a dot apart; the tone,
+# left as its number, is written as its contour. REVIEW
+rewrites:
+  ipa:
+    fold: yue
+    takes:
+      pieces: "({I}?({F}|m|{NG})[1-6]( |$))"
+      else: syllables of Jyutping, each with its tone number, a space apart
+    sets:
+      I: "[bpmfdtnlgkhwzcsj{ng}{gw}{kw}]"
+      F: "[{aa}{aai}{aau}{aam}{aan}{aang}{aap}{aat}{aak}a{ai}{au}{am}{an}{ang}{ap}{at}{ak}e{ei}{eu}{em}{eng}{ep}{ek}i{iu}{im}{in}{ing}{ip}{it}{ik}o{oi}{ou}{on}{ong}{ot}{ok}{oe}{oeng}{oek}{eoi}{eon}{eot}u{ui}{un}{ung}{ut}{uk}{yu}{yun}{yut}]"
+      NG: "[{ng}]"
+      T: "[1-6]"
+    rules:
+      - {find: "(m|{NG})", after: "^{I}?", before: "{T}", map: {m: "m\u0329", ng: "ŋ\u030D"}}
+      - find: "{F}"
+        after: "^{I}?"
+        before: "{T}"
+        map:
+          {aa: aː, aai: aːi, aau: aːu, aam: aːm, aan: aːn, aang: aːŋ, aap: aːp, aat: aːt, aak: aːk,
+          a: ɐ, ai: ɐi, au: ɐu, am: ɐm, an: ɐn, ang: ɐŋ, ap: ɐp, at: ɐt, ak: ɐk,
+          e: ɛː, ei: ei, eu: ɛːu, em: ɛːm, eng: ɛːŋ, ep: ɛːp, ek: ɛːk,
+          i: iː, iu: iːu, im: iːm, in: iːn, ing: ɪŋ, ip: iːp, it: iːt, ik: ɪk,
+          o: ɔː, oi: ɔːi, ou: ou, "on": ɔːn, ong: ɔːŋ, ot: ɔːt, ok: ɔːk,
+          oe: œ, oeng: œŋ, oek: œk,
+          eoi: ɵy, eon: ɵn, eot: ɵt,
+          u: uː, ui: uːi, un: uːn, ung: ʊŋ, ut: uːt, uk: ʊk,
+          yu: yː, yun: yːn, yut: yːt}
+      - {find: "{I}", at: start, map: {p: pʰ, t: tʰ, k: kʰ, b: p, d: t, g: k, ng: ŋ, gw: kʷ, kw: kʷʰ, z: ts, c: tsʰ}}
+      - {find: " ", to: "."}

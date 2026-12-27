@@ -8,7 +8,7 @@ possessive's layered values (`Person[psor]`, `Number[psor]`, `Polite[psor]`: UD'
 lexeme of the head can bring is left unmarked (the third person singular: keldi), and a value the subject leaves open
 may be brought beside one it marks (sizlar's -ngiz, which says Polite=Form, beside -lar). A noun or a name heads a third
 person's phrase (`realises: {Person: '3'}`). Every form is REVIEW.
-To try one, open the phrase explorer in debug mode (the course's Data pages link it), or write the phrase in this page's
+To try one, open Nabu's phrase explorer in debug mode (the course's Data pages link it), or write the phrase in this page's
 shorthand into its address: `#/uz/uz-Latn/standard/phrases/w=*men,nom>2:nsubj *kelmoq,past,p3` (words apart by spaces,
 each its lexemes apart by commas, the base marked *, then `>head:rel`).
 

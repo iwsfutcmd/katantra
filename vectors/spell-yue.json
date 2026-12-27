@@ -1,5 +1,5 @@
 {
- "$comment": "Spelling a lexical form (spec/rules.md; languages/yue/notes/rules.md). spell/ranges: a set's members matched as ranges of code points, on an invented statement. spell/yue-hant and spell/yue-latn: yue's two orthographies spelled from one form in its notation (lexicons/yue/language.yaml: each character followed by its Jyutping), each statement's rules over the course's own words and tokens (one constructed, said in its note); with `expected`, whether the course's spelling is the spelling or neither, as the profile keys a word.",
+ "$comment": "Spelling a lexical form (spec/rules.md; languages/yue/notes/rules.md). spell/ranges: a set's members matched as ranges of code points, on an invented statement. spell/yue-hant and spell/yue-latn: yue's two orthographies spelled from one form in its notation (languages/yue/language.yaml: each character followed by its Jyutping), each statement's rules over the course's own words and tokens (one constructed, said in its note).",
  "vectors": [
   {
    "id": "spell/ranges/set",
@@ -430,42 +430,6 @@
     "alternatives": []
    },
    "note": "Rule 1 (a space after a tone before a character), rule 2 (each character left out): constructed (the course has no character beyond the BMP): 𨋢 lip1 'lift', in plane 2, is a character of the notation's set H."
-  },
-  {
-   "id": "spell/yue-latn/expected-joined",
-   "op": "spell",
-   "args": {
-    "orthography": "yue-Latn/jyutping",
-    "form": "學hok6生saang1"
-   },
-   "expected": {
-    "spelling": "hok6 saang1"
-   },
-   "note": "With `expected`: the syllables written together are the same word, as the profile keys a typed answer (split after each tone number)."
-  },
-  {
-   "id": "spell/yue-latn/expected-other-tone",
-   "op": "spell",
-   "args": {
-    "orthography": "yue-Latn/jyutping",
-    "form": "中zung1文man2"
-   },
-   "expected": {
-    "spelling": "zung1 man2"
-   },
-   "note": "With `expected`: zung1 man4, the careful reading the lexicon's note gives, is not the form's spelling (the course writes man2, and a tone is never free)."
-  },
-  {
-   "id": "spell/yue-hant/expected-spaced",
-   "op": "spell",
-   "args": {
-    "orthography": "yue-Hant-HK/standard",
-    "form": "學hok6生saang1"
-   },
-   "expected": {
-    "spelling": "學生"
-   },
-   "note": "With `expected`: a space between characters carries nothing, as the profile keys a typed answer (whitespace removed)."
   }
  ]
 }

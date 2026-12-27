@@ -180,7 +180,7 @@ merges onto its head's phrase as a lexeme merges onto its word, by its part of s
 - The construct (government of the next noun, JM § 129) is not stated as a phrase yet: the construct is a lexeme of its
   word (\`cons\`), and the noun after it agrees with nothing. ADR 0084's word-order variants stay listed by hand.
 
-To try one, open the phrase explorer in debug mode (the course's Data pages link it), or write the phrase in this page's
+To try one, open Nabu's phrase explorer in debug mode (the course's Data pages link it), or write the phrase in this page's
 shorthand into its address: \`#/hbo/hbo-Hebr/tiberian/phrases/w=hu>2:nsubj *shamar,qatal,perf-3ms\` (words apart by
 spaces, each its lexemes apart by commas, the base marked *, then \`>head:rel\`).
 `;

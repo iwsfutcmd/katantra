@@ -340,7 +340,7 @@ const lettersOf = (text: string, locale: string): { readonly leading: ReadonlySe
 };
 
 /**
- * Whether a spelling ends so, as a default reads it (the pipeline's nabu.lexicon `ends`): an ending
+ * Whether a spelling ends so, as a default reads it (Nabu's nabu.lexicon `ends`): an ending
  * written with marks needs them where it has them, whatever other marks the letters carry; one
  * written without is compared on the letters alone.
  */
@@ -2282,7 +2282,7 @@ const ontoWordsOf = (lang: CompiledLanguage, given: readonly WrittenLexeme[], ba
 
 /**
  * Where each lexeme of a token merges (`ontoWordsOf`): for each place, the place of the word of its own it merges onto,
- * or undefined where it is the base's (or a word itself). What the compiler folds a token by (core-cli `token-hosts`).
+ * or undefined where it is the base's (or a word itself). What Nabu's compiler folds a token by (core-cli `token-hosts`).
  */
 export const tokenHosts = (lang: CompiledLanguage, given: readonly WrittenLexeme[], options: RealiseOptions = {}): readonly (number | undefined)[] => {
   const baseAt = given.findIndex((w) => w.base === true);

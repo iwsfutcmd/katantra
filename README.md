@@ -26,6 +26,10 @@ python3 tools/vendor.py add --from dist --to ../my-project/vendor/katantra --lan
 python3 ../my-project/vendor/katantra/vendor.py check     # the script goes along; `update --from` takes a newer build
 ```
 
+`--parts` takes any of `tables`, `grammar`, `engine`, `engine-src`, `engine-iife`, `python`, `schemas`, `spec`, and the sources: `lexicons`
+(language.yaml, lexemes.yaml, vocalizations), `notes`, `orthographies`, `schemes`, `keyboards`, `characters`, `numbers`, `transforms`, `words`,
+`vectors`.
+
 Two projects, or two parts of one, can hold different releases side by side: nothing is global.
 
 ```python
@@ -53,9 +57,12 @@ model from reference grammars, and REVIEW in the data marks what waits for a dec
 
 ## How it is laid out
 
-- `languages/`, `schemes/`: the grammars, in YAML. `keyboards/`: where keys are. `characters/`: tables of Chinese characters. `numbers/`: number words, 0 to 100. `words/`: lists of words, with counts, spellings and translations. `transforms/`: script to script, in CLDR's format. `schemas/`: what they may say. `vectors/`: what they must give. `languages/<lang>/notes/`: how the rules were settled (`rules.md`), and what they give, laid out for a reviewer.
+- `languages/`: the grammars, in YAML (`vocalizations/`, where a language has it, gives its words' vowel marks as Nabu's course writes them; the built grammar files do not carry it). `schemes/`: ways to write a reading, and how it is said. `keyboards/`: where keys are. `characters/`: tables of Chinese characters, and each script's full stop. `numbers/`: number words, 0 to 100. `words/`: lists of words, with counts, spellings and translations. `transforms/`: script to script, in CLDR's format. `schemas/`: what they may say. `vectors/`: what they must give. `languages/<lang>/notes/`: how the rules were settled (`rules.md`), and what they give, laid out for a reviewer.
 - `engine/`: the TypeScript engine. `python/`: the reader. `tables.yaml`: words the tables leave out.
+- `tools/`: what builds, checks and copies. `tests/schemas/`: what each schema must take and refuse.
 - `spec/`: what the data means, enough to write an engine in another language. `docs/plan.md`: what comes next.
+
+Comments speak of Nabu, where this began: spec/README.md says what its words mean here.
 
 ## Taking it, and giving back
 
@@ -74,7 +81,7 @@ python3 katantra/vendor.py save katantra --to ../katantra       # in the project
 python3 katantra/vendor.py update katantra --from ../katantra   # in the project: its copy is of that commit
 ```
 
-After a change to a language's rules, `npm run notes <lang>` writes its tables and vectors again.
+After a change to a language's rules, `npm run notes <lang>` writes its tables and vectors again (lzh and tok, which do not inflect, have none).
 
 ## Licences
 
@@ -87,7 +94,7 @@ Say too if you changed it. Data made by others keeps its own licence, in folders
 
 | | Licence |
 | --- | --- |
-| `characters/` | Unicode-3.0 (from Unihan), Apache-2.0 (from OpenCC) |
+| `characters/` | Unicode-3.0 (from Unihan), Apache-2.0 (from OpenCC); `full-stops.json` CC BY 4.0 |
 | `numbers/` | CC BY-SA 4.0, much of it from Wiktionary; some from CLDR (Unicode-3.0) |
 | `words/` | as each list says: CC BY-SA 4.0, CC BY 4.0 |
 | `transforms/` | Unicode-3.0 |
