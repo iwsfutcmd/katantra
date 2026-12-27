@@ -1,0 +1,69 @@
+# Sentences made from sentences
+
+*The house is big* says how to write *the water is cold*, once the words are changed: in Spanish *el agua*, not *la agua*. An
+engine takes a body of sentences and a word to put in another's place, and answers the whole new sentence, or why there is
+none. It never guesses: where the rules leave something open, it is written as the body writes it, and where the body does
+not show it either, the sentence is refused.
+
+Which words to try, which of the sentences to keep and what they are for are the asker's. An engine knows nothing of what a
+learner has been taught.
+
+## The body
+
+`sentences` is a list, each a list of what stands in it, in order:
+
+- a **word**: `{"text": "agua", "lexemes": […], "head": 3, "rel": "nsubj"}`. `lexemes`, `head` and `rel` are a phrase's
+  (operations.md). The words are numbered from 1, whatever stands between them.
+  Beside them: `form`, its lexical form, for a sentence the rules do not make as a phrase; `contexts`, what it stands in that no word shows (`pause`);
+  `readings`, by scheme.
+- **what is between words**: `{"text": " "}`, `{"text": "?"}`. A run of spaces is one, and so is a run of marks.
+
+The whole body is given at once, since each sentence is written with what the others show. A body of one sentence is one too: then only
+what the rules settle can be written.
+
+## A swap
+
+`{"sentence": 0, "n": 1, "kind": "grammatical"}` puts in word 1's place each word that says the same but for what its head
+marks: a pronoun for a pronoun. Both are of a closed class: they bring a value or make a category, or the language's `closed` names them.
+`"kind": "lexical"` puts each of `lexemes`, words of other meanings. `tries` says how many of them, of those that could stand
+there, the merge is asked for, and `most` how many of the sentences it makes are written.
+
+What agrees with the word, is governed by it or stands before it is made again (`phrase-swaps`, `phrase-puts`). Then
+each word that changed is written:
+
+1. **As the body writes it**, where it does: the same lexemes with the same form. Of several ways, first one spelled as `spell` has it,
+   then the commonest, in the case (capital or small) of the word it replaces. A word standing in one of its `contexts` is never copied from.
+2. **As `spell` writes it**, where the body does not.
+3. **A capital that is a word's own** (Slovak *Slovenka*, inside a sentence and never written small) is not given to the word put in its place.
+4. **As its neighbours call for**, where the orthography has variations marked `beside`. If `writing.beside` says where each stands, by it, the
+   words on either side too; if not, only as the body writes the two together.
+
+Each answer has:
+
+| Key | |
+| --- | --- |
+| `lexeme` | what was put in |
+| `text` | the sentence |
+| `words` | the words not written as before: `n`, `text`, `lexemes`, `form`, and `readings` in each of the schemes asked for |
+| `added` | lexemes the merge brought to other words |
+| `absurd` | true where a verb's frame says that it makes little sense: grammatical all the same |
+| `differs` | words the body writes as `spell` does not |
+| `variants` | the other ways to say it: `text`, and `words` written otherwise, `null` for one left out |
+
+A swap that the merge makes and nothing can write is in `refused`, with `why`:
+
+| `why` | |
+| --- | --- |
+| `context` | the rules do not make the word in the context it stands in |
+| `spelling` | the orthography has no `spell`, and the body does not write the word |
+| `case` | the sentence would open with a small letter where it opened with a capital. No case is changed. |
+| `beside` | a neighbour chooses a spelling, `writing.beside` does not say how, and the body never writes two such words together |
+| `before` | the word before is written in several ways (Slovak *v*, *vo*), and the body does not show which goes before this one |
+| `never` | the orthography never writes two of its words side by side (Spanish *de el*) |
+
+## Variants
+
+`sentence-variants` answers, for each sentence, every other order and choice of words that says the same (`phrase-variants`), written. A
+word is written as the body writes its lexemes, else as `spell` does, and then only where the word it replaces was written so.
+No capital is moved, so a variant without its first word opens as its second is written. With `open`, words take each value that nothing in the sentence settles: *ana* "I" in Arabic, a man or a woman. A sentence
+put together by a swap has its variants with `open`.

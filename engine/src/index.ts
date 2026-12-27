@@ -8,6 +8,7 @@ export * from "./lexicon/realise.ts";
 export * from "./lexicon/rewrite.ts";
 export * from "./lexicon/roles.ts";
 export * from "./lexicon/segment.ts";
+export * from "./lexicon/sentence.ts";
 export * from "./lexicon/spell.ts";
 export * from "./lexicon/write.ts";
 export * from "./project/reading.ts";

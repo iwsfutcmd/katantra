@@ -16,11 +16,8 @@ The test for a piece of data: is it true of the language whoever asks, or a choi
 | what the rules rest on: sources, notes, rulings | courses' review state |
 
 1. **Nearly all of the data is here** (2026-12-26), and how a reading is said (2026-12-27: `rewrites` in `schemes/`, for the four
-   schemes something says aloud). Still in Nabu:
-   - how words change beside each other is stated here and run there (6);
-   - its sentence composer (`pipeline/src/nabu/compiler/compose.py`), part of which is grammar: what may stand in place of what,
-     and what changes with it. The engine answers some of that already (`phrase-swaps`, `phrase-puts`). Where the line falls is
-     the owner's to say.
+   schemes something says aloud), how words change beside each other, and how a sentence is made from another (spec/sentences.md).
+   Which words to try and which sentences to teach stay Nabu's.
    - Not stated anywhere yet: how the other schemes' readings are said (Pinyin, Baxter, Möllendorff, Schluessel, PUJL, the
      Persian and Marathi transcriptions).
    - Nabu's docs/rules/*-closed.md stay there: they say in what order its courses teach the closed classes.
@@ -34,6 +31,7 @@ The test for a piece of data: is it true of the language whoever asks, or a choi
    does not show. The two agree on 1,386 of the 1,498 Javanese words in the table (2026-12-25). Most of the rest are words
    whose root the package cannot see: ꦲꦤꦏ꧀ꦏꦸ *anakku* begins with ha because *anak* is a native word.
 5. **glossword** can take the forms of a clue's word from the tables.
-6. **Sandhi** (`writing`): from Nabu's Python into the engine, with vectors and without lookaheads (spec/README.md, Open).
+6. **What still reads grammar outside the engine**: Nabu's Python passes over a word whose head is two verbs' to share before it asks
+   for heads, and works out a course's speech levels itself.
 7. **The debts in `tables.yaml`**, each mended in its grammar.
 8. **Releases**: a tag builds `dist/`, tests it and attaches it as one .zip, which `vendor.py --from` takes.

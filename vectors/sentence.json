@@ -1,0 +1,2042 @@
+{
+ "$comment": "Sentences made from sentences (ops `sentence-swaps`, `sentence-variants`; spec/sentences.md): a word put in another's place, what agrees with it made again, and each changed word written as the body writes it, as it is spelled and as its neighbours call for; what cannot be written, with why; and the other ways to say a sentence.",
+ "vectors": [
+  {
+   "id": "sentence/es/un-agua",
+   "op": "sentence-swaps",
+   "args": {
+    "lang": "es",
+    "orthography": "es-Latn/standard",
+    "sentences": [
+     [
+      {
+       "text": "Esto",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:este",
+         "base": true
+        },
+        {
+         "lexeme": "lexeme:neut"
+        },
+        {
+         "lexeme": "lexeme:sg"
+        }
+       ]
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "es",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:ser",
+         "base": true
+        },
+        {
+         "lexeme": "lexeme:pres"
+        },
+        {
+         "lexeme": "lexeme:3sg"
+        }
+       ]
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "una",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:un",
+         "base": true
+        },
+        {
+         "lexeme": "lexeme:fem"
+        },
+        {
+         "lexeme": "lexeme:sg"
+        }
+       ]
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "casa",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:casa",
+         "base": true
+        },
+        {
+         "lexeme": "lexeme:sg"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    ],
+    "swaps": [
+     {
+      "sentence": 0,
+      "n": 4,
+      "kind": "lexical",
+      "lexemes": [
+       "lexeme:agua"
+      ]
+     }
+    ]
+   },
+   "expected": [
+    {
+     "ok": true,
+     "value": {
+      "made": [
+       {
+        "lexeme": "lexeme:agua",
+        "text": "Esto es un agua.",
+        "words": [
+         {
+          "n": 3,
+          "text": "un",
+          "form": "un"
+         },
+         {
+          "n": 4,
+          "text": "agua",
+          "form": "agua"
+         }
+        ],
+        "variants": []
+       }
+      ],
+      "refused": []
+     }
+    }
+   ],
+   "note": "The article is made again: agua takes un, as the rules say, though the body never writes un."
+  },
+  {
+   "id": "sentence/es/pronouns",
+   "op": "sentence-swaps",
+   "args": {
+    "lang": "es",
+    "orthography": "es-Latn/standard",
+    "sentences": [
+     [
+      {
+       "text": "Ayer",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:ayer"
+        }
+       ]
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "yo",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:yo"
+        }
+       ],
+       "head": 3,
+       "rel": "nsubj"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "bebí",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:beber",
+         "base": true
+        },
+        {
+         "lexeme": "lexeme:pret"
+        },
+        {
+         "lexeme": "lexeme:1sg"
+        }
+       ]
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "agua",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:agua",
+         "base": true
+        },
+        {
+         "lexeme": "lexeme:sg"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    ],
+    "swaps": [
+     {
+      "sentence": 0,
+      "n": 2,
+      "kind": "grammatical"
+     }
+    ]
+   },
+   "expected": [
+    {
+     "ok": true,
+     "value": {
+      "made": [
+       {
+        "lexeme": "lexeme:ella",
+        "text": "Ayer ella bebió agua.",
+        "words": [
+         {
+          "n": 2,
+          "text": "ella",
+          "form": "ella"
+         },
+         {
+          "n": 3,
+          "text": "bebió",
+          "form": "beb+ió"
+         }
+        ],
+        "added": [
+         "lexeme:3sg"
+        ],
+        "variants": [
+         {
+          "text": "Ayer bebió agua.",
+          "words": [
+           {
+            "n": 2,
+            "text": null
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "lexeme": "lexeme:ellas",
+        "text": "Ayer ellas bebieron agua.",
+        "words": [
+         {
+          "n": 2,
+          "text": "ellas",
+          "form": "ellas"
+         },
+         {
+          "n": 3,
+          "text": "bebieron",
+          "form": "beb+ieron"
+         }
+        ],
+        "added": [
+         "lexeme:3pl"
+        ],
+        "variants": [
+         {
+          "text": "Ayer bebieron agua.",
+          "words": [
+           {
+            "n": 2,
+            "text": null
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "lexeme": "lexeme:ellos",
+        "text": "Ayer ellos bebieron agua.",
+        "words": [
+         {
+          "n": 2,
+          "text": "ellos",
+          "form": "ellos"
+         },
+         {
+          "n": 3,
+          "text": "bebieron",
+          "form": "beb+ieron"
+         }
+        ],
+        "added": [
+         "lexeme:3pl"
+        ],
+        "variants": [
+         {
+          "text": "Ayer bebieron agua.",
+          "words": [
+           {
+            "n": 2,
+            "text": null
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "lexeme": "lexeme:nosotras",
+        "text": "Ayer nosotras bebimos agua.",
+        "words": [
+         {
+          "n": 2,
+          "text": "nosotras",
+          "form": "nosotras"
+         },
+         {
+          "n": 3,
+          "text": "bebimos",
+          "form": "beb+imos"
+         }
+        ],
+        "added": [
+         "lexeme:1pl"
+        ],
+        "variants": [
+         {
+          "text": "Ayer bebimos agua.",
+          "words": [
+           {
+            "n": 2,
+            "text": null
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "lexeme": "lexeme:nosotros",
+        "text": "Ayer nosotros bebimos agua.",
+        "words": [
+         {
+          "n": 2,
+          "text": "nosotros",
+          "form": "nosotros"
+         },
+         {
+          "n": 3,
+          "text": "bebimos",
+          "form": "beb+imos"
+         }
+        ],
+        "added": [
+         "lexeme:1pl"
+        ],
+        "variants": [
+         {
+          "text": "Ayer bebimos agua.",
+          "words": [
+           {
+            "n": 2,
+            "text": null
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "lexeme": "lexeme:tú",
+        "text": "Ayer tú bebiste agua.",
+        "words": [
+         {
+          "n": 2,
+          "text": "tú",
+          "form": "tú"
+         },
+         {
+          "n": 3,
+          "text": "bebiste",
+          "form": "beb+iste"
+         }
+        ],
+        "added": [
+         "lexeme:2sg"
+        ],
+        "variants": [
+         {
+          "text": "Ayer bebiste agua.",
+          "words": [
+           {
+            "n": 2,
+            "text": null
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "lexeme": "lexeme:usted",
+        "text": "Ayer usted bebió agua.",
+        "words": [
+         {
+          "n": 2,
+          "text": "usted",
+          "form": "usted"
+         },
+         {
+          "n": 3,
+          "text": "bebió",
+          "form": "beb+ió"
+         }
+        ],
+        "added": [
+         "lexeme:3sg"
+        ],
+        "variants": [
+         {
+          "text": "Ayer bebió agua.",
+          "words": [
+           {
+            "n": 2,
+            "text": null
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "lexeme": "lexeme:ustedes",
+        "text": "Ayer ustedes bebieron agua.",
+        "words": [
+         {
+          "n": 2,
+          "text": "ustedes",
+          "form": "ustedes"
+         },
+         {
+          "n": 3,
+          "text": "bebieron",
+          "form": "beb+ieron"
+         }
+        ],
+        "added": [
+         "lexeme:3pl"
+        ],
+        "variants": [
+         {
+          "text": "Ayer bebieron agua.",
+          "words": [
+           {
+            "n": 2,
+            "text": null
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "lexeme": "lexeme:él",
+        "text": "Ayer él bebió agua.",
+        "words": [
+         {
+          "n": 2,
+          "text": "él",
+          "form": "él"
+         },
+         {
+          "n": 3,
+          "text": "bebió",
+          "form": "beb+ió"
+         }
+        ],
+        "added": [
+         "lexeme:3sg"
+        ],
+        "variants": [
+         {
+          "text": "Ayer bebió agua.",
+          "words": [
+           {
+            "n": 2,
+            "text": null
+           }
+          ]
+         }
+        ]
+       }
+      ],
+      "refused": []
+     }
+    }
+   ],
+   "note": "A pronoun for a pronoun: the verb follows, and the subject may be left out of each."
+  },
+  {
+   "id": "sentence/es/a-noun-is-no-closed-class",
+   "op": "sentence-swaps",
+   "args": {
+    "lang": "es",
+    "orthography": "es-Latn/standard",
+    "sentences": [
+     [
+      {
+       "text": "Ayer",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:ayer"
+        }
+       ]
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "yo",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:yo"
+        }
+       ],
+       "head": 3,
+       "rel": "nsubj"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "bebí",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:beber",
+         "base": true
+        },
+        {
+         "lexeme": "lexeme:pret"
+        },
+        {
+         "lexeme": "lexeme:1sg"
+        }
+       ]
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "agua",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:agua",
+         "base": true
+        },
+        {
+         "lexeme": "lexeme:sg"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    ],
+    "swaps": [
+     {
+      "sentence": 0,
+      "n": 4,
+      "kind": "grammatical"
+     }
+    ]
+   },
+   "expected": [
+    {
+     "ok": true,
+     "value": {
+      "made": [],
+      "refused": []
+     }
+    }
+   ],
+   "note": "Only a closed-class word is swapped for its grammar."
+  },
+  {
+   "id": "sentence/es/most",
+   "op": "sentence-swaps",
+   "args": {
+    "lang": "es",
+    "orthography": "es-Latn/standard",
+    "sentences": [
+     [
+      {
+       "text": "Esto",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:este",
+         "base": true
+        },
+        {
+         "lexeme": "lexeme:neut"
+        },
+        {
+         "lexeme": "lexeme:sg"
+        }
+       ]
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "es",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:ser",
+         "base": true
+        },
+        {
+         "lexeme": "lexeme:pres"
+        },
+        {
+         "lexeme": "lexeme:3sg"
+        }
+       ]
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "una",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:un",
+         "base": true
+        },
+        {
+         "lexeme": "lexeme:fem"
+        },
+        {
+         "lexeme": "lexeme:sg"
+        }
+       ]
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "casa",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:casa",
+         "base": true
+        },
+        {
+         "lexeme": "lexeme:sg"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    ],
+    "swaps": [
+     {
+      "sentence": 0,
+      "n": 4,
+      "kind": "lexical",
+      "lexemes": [
+       "lexeme:agua",
+       "lexeme:cuarto",
+       "lexeme:jaba"
+      ],
+      "tries": 3,
+      "most": 1
+     }
+    ]
+   },
+   "expected": [
+    {
+     "ok": true,
+     "value": {
+      "made": [
+       {
+        "lexeme": "lexeme:agua",
+        "text": "Esto es un agua.",
+        "words": [
+         {
+          "n": 3,
+          "text": "un",
+          "form": "un"
+         },
+         {
+          "n": 4,
+          "text": "agua",
+          "form": "agua"
+         }
+        ],
+        "variants": []
+       }
+      ],
+      "refused": []
+     }
+    }
+   ],
+   "note": "Three may be tried, one is written."
+  },
+  {
+   "id": "sentence/es/never",
+   "op": "sentence-swaps",
+   "args": {
+    "lang": "es",
+    "orthography": "es-Latn/standard",
+    "sentences": [
+     [
+      {
+       "text": "Vamos",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:ir",
+         "base": true
+        },
+        {
+         "lexeme": "lexeme:pres"
+        },
+        {
+         "lexeme": "lexeme:1pl"
+        }
+       ]
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "a",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:a"
+        }
+       ],
+       "head": 4,
+       "rel": "case"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "la",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:el",
+         "base": true
+        },
+        {
+         "lexeme": "lexeme:fem"
+        },
+        {
+         "lexeme": "lexeme:sg"
+        }
+       ],
+       "head": 4,
+       "rel": "det"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "parada",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:parada",
+         "base": true
+        },
+        {
+         "lexeme": "lexeme:sg"
+        }
+       ]
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "de",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:de"
+        }
+       ],
+       "head": 7,
+       "rel": "case"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "la",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:el",
+         "base": true
+        },
+        {
+         "lexeme": "lexeme:fem"
+        },
+        {
+         "lexeme": "lexeme:sg"
+        }
+       ],
+       "head": 7,
+       "rel": "det"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "guagua",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:guagua",
+         "base": true
+        },
+        {
+         "lexeme": "lexeme:sg"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    ],
+    "swaps": [
+     {
+      "sentence": 0,
+      "n": 4,
+      "kind": "lexical",
+      "lexemes": [
+       "lexeme:agua"
+      ]
+     }
+    ]
+   },
+   "expected": [
+    {
+     "ok": true,
+     "value": {
+      "made": [],
+      "refused": [
+       {
+        "lexeme": "lexeme:agua",
+        "why": "never"
+       }
+      ]
+     }
+    }
+   ],
+   "note": "Spanish never writes de el: el agua cannot follow de here, and del is another word."
+  },
+  {
+   "id": "sentence/es/case",
+   "op": "sentence-swaps",
+   "args": {
+    "lang": "es",
+    "orthography": "es-Latn/standard",
+    "sentences": [
+     [
+      {
+       "text": "¿"
+      },
+      {
+       "text": "Una",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:un",
+         "base": true
+        },
+        {
+         "lexeme": "lexeme:fem"
+        },
+        {
+         "lexeme": "lexeme:sg"
+        }
+       ],
+       "head": 2,
+       "rel": "det"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "jaba",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:jaba",
+         "base": true
+        },
+        {
+         "lexeme": "lexeme:sg"
+        }
+       ]
+      },
+      {
+       "text": "?"
+      }
+     ],
+     [
+      {
+       "text": "Ellos",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:ellos"
+        }
+       ],
+       "head": 2,
+       "rel": "nsubj"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "construyen",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:construir",
+         "base": true
+        },
+        {
+         "lexeme": "lexeme:pres"
+        },
+        {
+         "lexeme": "lexeme:3pl"
+        }
+       ]
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "una",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:un",
+         "base": true
+        },
+        {
+         "lexeme": "lexeme:fem"
+        },
+        {
+         "lexeme": "lexeme:sg"
+        }
+       ]
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "casa",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:casa",
+         "base": true
+        },
+        {
+         "lexeme": "lexeme:sg"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    ],
+    "swaps": [
+     {
+      "sentence": 0,
+      "n": 2,
+      "kind": "lexical",
+      "lexemes": [
+       "lexeme:agua"
+      ]
+     }
+    ]
+   },
+   "expected": [
+    {
+     "ok": true,
+     "value": {
+      "made": [],
+      "refused": [
+       {
+        "lexeme": "lexeme:agua",
+        "why": "case"
+       }
+      ]
+     }
+    }
+   ],
+   "note": "The body writes un only small, and no capital is given."
+  },
+  {
+   "id": "sentence/sk/capital-of-its-own",
+   "op": "sentence-swaps",
+   "args": {
+    "lang": "sk",
+    "orthography": "sk-Latn/standard",
+    "sentences": [
+     [
+      {
+       "text": "Tereza",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:tereza",
+         "base": true
+        },
+        {
+         "lexeme": "lexeme:nom.sg"
+        }
+       ],
+       "head": 2,
+       "rel": "nsubj"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "je",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:byť",
+         "base": true
+        },
+        {
+         "lexeme": "lexeme:pres"
+        },
+        {
+         "lexeme": "lexeme:3sg"
+        }
+       ]
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "tiež",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:tiež"
+        }
+       ]
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "Slovenka",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:slovenka",
+         "base": true
+        },
+        {
+         "lexeme": "lexeme:nom.sg"
+        }
+       ],
+       "head": 2,
+       "rel": "xcomp"
+      },
+      {
+       "text": "."
+      }
+     ]
+    ],
+    "swaps": [
+     {
+      "sentence": 0,
+      "n": 4,
+      "kind": "lexical",
+      "lexemes": [
+       "lexeme:pani"
+      ]
+     }
+    ]
+   },
+   "expected": [
+    {
+     "ok": true,
+     "value": {
+      "made": [
+       {
+        "lexeme": "lexeme:pani",
+        "text": "Tereza je tiež pani.",
+        "words": [
+         {
+          "n": 4,
+          "text": "pani",
+          "form": "pani"
+         }
+        ],
+        "variants": []
+       }
+      ],
+      "refused": []
+     }
+    }
+   ],
+   "note": "Slovenka is capitalised wherever it stands: pani does not take its capital."
+  },
+  {
+   "id": "sentence/sk/before-unseen",
+   "op": "sentence-swaps",
+   "args": {
+    "lang": "sk",
+    "orthography": "sk-Latn/standard",
+    "sentences": [
+     [
+      {
+       "text": "Lucka",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:lucka",
+         "base": true
+        },
+        {
+         "lexeme": "lexeme:nom.sg"
+        }
+       ],
+       "head": 2,
+       "rel": "nsubj"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "bola",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:byť",
+         "base": true
+        },
+        {
+         "lexeme": "lexeme:pst.f"
+        }
+       ]
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "v",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:v"
+        }
+       ]
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "práci",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:práca",
+         "base": true
+        },
+        {
+         "lexeme": "lexeme:loc.sg"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ],
+     [
+      {
+       "text": "V",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:v"
+        }
+       ]
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "stredu",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:streda",
+         "base": true
+        },
+        {
+         "lexeme": "lexeme:acc.sg"
+        }
+       ]
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "a",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:a"
+        }
+       ]
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "vo",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:v"
+        }
+       ]
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "štvrtok",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:štvrtok",
+         "base": true
+        },
+        {
+         "lexeme": "lexeme:acc.sg"
+        }
+       ]
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "som",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:byť",
+         "base": true
+        },
+        {
+         "lexeme": "lexeme:pres"
+        },
+        {
+         "lexeme": "lexeme:1sg"
+        }
+       ]
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "doma",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:doma"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    ],
+    "swaps": [
+     {
+      "sentence": 0,
+      "n": 4,
+      "kind": "lexical",
+      "lexemes": [
+       "lexeme:čašníčka"
+      ]
+     }
+    ]
+   },
+   "expected": [
+    {
+     "ok": true,
+     "value": {
+      "made": [],
+      "refused": [
+       {
+        "lexeme": "lexeme:čašníčka",
+        "why": "before"
+       }
+      ]
+     }
+    }
+   ],
+   "note": "Before č the body writes neither v nor vo."
+  },
+  {
+   "id": "sentence/grc/neighbours",
+   "op": "sentence-swaps",
+   "args": {
+    "lang": "grc",
+    "orthography": "grc-Grek/polytonic",
+    "schemes": [
+     "attic"
+    ],
+    "sentences": [
+     [
+      {
+       "text": "οὐχ",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:ou"
+        }
+       ]
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "ἡμέρα",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:hemera",
+         "base": true
+        },
+        {
+         "lexeme": "lexeme:nom.sg"
+        }
+       ],
+       "head": 3,
+       "rel": "nsubj"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "ἐστίν",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:eimi",
+         "base": true
+        },
+        {
+         "lexeme": "lexeme:pres"
+        },
+        {
+         "lexeme": "lexeme:3sg"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    ],
+    "swaps": [
+     {
+      "sentence": 0,
+      "n": 2,
+      "kind": "lexical",
+      "lexemes": [
+       "lexeme:nyx"
+      ]
+     }
+    ]
+   },
+   "expected": [
+    {
+     "ok": true,
+     "value": {
+      "made": [
+       {
+        "lexeme": "lexeme:nyx",
+        "text": "οὐ νύξ ἐστιν.",
+        "words": [
+         {
+          "n": 1,
+          "text": "οὐ",
+          "form": "οὒ",
+          "readings": {
+           "attic": "οὐ"
+          }
+         },
+         {
+          "n": 2,
+          "text": "νύξ",
+          "form": "νῠ́ξ",
+          "readings": {
+           "attic": "νῠ́ξ"
+          }
+         },
+         {
+          "n": 3,
+          "text": "ἐστιν",
+          "form": "ἐστῐ́(ν)",
+          "readings": {
+           "attic": "ἐστῐν"
+          }
+         }
+        ],
+        "variants": []
+       }
+      ],
+      "refused": []
+     }
+    }
+   ],
+   "note": "What changes beside the new word changes too: οὐχ is οὐ before a consonant, and ἐστίν leans on νύξ. Each has its Attic reading."
+  },
+  {
+   "id": "sentence/hbo/together-unseen",
+   "op": "sentence-swaps",
+   "args": {
+    "lang": "hbo",
+    "orthography": "hbo-Hebr/tiberian",
+    "layer": "vocalized",
+    "sentences": [
+     [
+      {
+       "text": "לַיְלָה",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:layla",
+         "base": true
+        },
+        {
+         "lexeme": "lexeme:sg"
+        }
+       ]
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "וָיוֹם",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:we"
+        },
+        {
+         "lexeme": "lexeme:yom",
+         "base": true
+        },
+        {
+         "lexeme": "lexeme:sg"
+        }
+       ]
+      }
+     ]
+    ],
+    "swaps": [
+     {
+      "sentence": 0,
+      "n": 2,
+      "kind": "lexical",
+      "lexemes": [
+       "lexeme:or"
+      ]
+     },
+     {
+      "sentence": 0,
+      "n": 1,
+      "kind": "lexical",
+      "lexemes": [
+       "lexeme:or"
+      ]
+     }
+    ]
+   },
+   "expected": [
+    {
+     "ok": true,
+     "value": {
+      "made": [],
+      "refused": [
+       {
+        "lexeme": "lexeme:or",
+        "why": "beside"
+       }
+      ]
+     }
+    },
+    {
+     "ok": true,
+     "value": {
+      "made": [
+       {
+        "lexeme": "lexeme:or",
+        "text": "אוֹר וָיוֹם",
+        "words": [
+         {
+          "n": 1,
+          "text": "אוֹר",
+          "form": "אוֹ֫ר"
+         }
+        ],
+        "variants": []
+       }
+      ],
+      "refused": []
+     }
+    }
+   ],
+   "note": "A dagesh that the word before chooses, which writing.beside does not state: the body does not write the two together."
+  },
+  {
+   "id": "sentence/es/variants",
+   "op": "sentence-variants",
+   "args": {
+    "lang": "es",
+    "orthography": "es-Latn/standard",
+    "sentences": [
+     [
+      {
+       "text": "Ayer",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:ayer"
+        }
+       ]
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "yo",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:yo"
+        }
+       ],
+       "head": 3,
+       "rel": "nsubj"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "bebí",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:beber",
+         "base": true
+        },
+        {
+         "lexeme": "lexeme:pret"
+        },
+        {
+         "lexeme": "lexeme:1sg"
+        }
+       ]
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "agua",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:agua",
+         "base": true
+        },
+        {
+         "lexeme": "lexeme:sg"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    ]
+   },
+   "expected": [
+    {
+     "ok": true,
+     "value": [
+      {
+       "text": "Ayer bebí agua.",
+       "words": [
+        {
+         "n": 2,
+         "text": null
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "note": "The subject may be left out, and the space after it goes too."
+  },
+  {
+   "id": "sentence/es/variants-of",
+   "op": "sentence-variants",
+   "args": {
+    "lang": "es",
+    "orthography": "es-Latn/standard",
+    "sentences": [
+     [
+      {
+       "text": "Esto",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:este",
+         "base": true
+        },
+        {
+         "lexeme": "lexeme:neut"
+        },
+        {
+         "lexeme": "lexeme:sg"
+        }
+       ]
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "es",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:ser",
+         "base": true
+        },
+        {
+         "lexeme": "lexeme:pres"
+        },
+        {
+         "lexeme": "lexeme:3sg"
+        }
+       ]
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "una",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:un",
+         "base": true
+        },
+        {
+         "lexeme": "lexeme:fem"
+        },
+        {
+         "lexeme": "lexeme:sg"
+        }
+       ]
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "casa",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:casa",
+         "base": true
+        },
+        {
+         "lexeme": "lexeme:sg"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ],
+     [
+      {
+       "text": "Ayer",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:ayer"
+        }
+       ]
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "yo",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:yo"
+        }
+       ],
+       "head": 3,
+       "rel": "nsubj"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "bebí",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:beber",
+         "base": true
+        },
+        {
+         "lexeme": "lexeme:pret"
+        },
+        {
+         "lexeme": "lexeme:1sg"
+        }
+       ]
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "agua",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:agua",
+         "base": true
+        },
+        {
+         "lexeme": "lexeme:sg"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    ],
+    "of": [
+     1
+    ]
+   },
+   "expected": [
+    {
+     "ok": true,
+     "value": [
+      {
+       "text": "Ayer bebí agua.",
+       "words": [
+        {
+         "n": 2,
+         "text": null
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "note": "Only the second is asked about."
+  },
+  {
+   "id": "sentence/es/variants-last-word",
+   "op": "sentence-variants",
+   "args": {
+    "lang": "es",
+    "orthography": "es-Latn/standard",
+    "sentences": [
+     [
+      {
+       "text": "Ayer",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:ayer"
+        }
+       ]
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "bebí",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:beber",
+         "base": true
+        },
+        {
+         "lexeme": "lexeme:pret"
+        },
+        {
+         "lexeme": "lexeme:1sg"
+        }
+       ]
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "agua",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:agua",
+         "base": true
+        },
+        {
+         "lexeme": "lexeme:sg"
+        }
+       ]
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "yo",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:yo"
+        }
+       ],
+       "head": 2,
+       "rel": "nsubj"
+      },
+      {
+       "text": "."
+      }
+     ]
+    ]
+   },
+   "expected": [
+    {
+     "ok": true,
+     "value": [
+      {
+       "text": "Ayer bebí agua.",
+       "words": [
+        {
+         "n": 4,
+         "text": null
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "note": "A last word left out takes the space before it."
+  },
+  {
+   "id": "sentence/chg/variants",
+   "op": "sentence-variants",
+   "args": {
+    "lang": "chg",
+    "orthography": "chg-Arab/standard",
+    "sentences": [
+     [
+      {
+       "text": "اولار",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:ular",
+         "base": true
+        },
+        {
+         "lexeme": "lexeme:nom"
+        }
+       ],
+       "head": 3,
+       "rel": "nsubj"
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "شهردین",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:shahar",
+         "base": true
+        },
+        {
+         "lexeme": "lexeme:abl"
+        }
+       ]
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "چیقتیلار",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:chiq",
+         "base": true
+        },
+        {
+         "lexeme": "lexeme:past"
+        },
+        {
+         "lexeme": "lexeme:p3"
+        },
+        {
+         "lexeme": "lexeme:p3pl"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    ]
+   },
+   "expected": [
+    {
+     "ok": true,
+     "value": [
+      {
+       "text": "اولار شهردین چیقتی.",
+       "words": [
+        {
+         "n": 3,
+         "text": "چیقتی"
+        }
+       ]
+      },
+      {
+       "text": "شهردین چیقتیلار.",
+       "words": [
+        {
+         "n": 1,
+         "text": null
+        }
+       ]
+      },
+      {
+       "text": "شهردین چیقتی.",
+       "words": [
+        {
+         "n": 1,
+         "text": null
+        },
+        {
+         "n": 3,
+         "text": "چیقتی"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "note": "The subject left out and the verb without its plural, written right to left as any."
+  },
+  {
+   "id": "sentence/hbo/together-shown",
+   "op": "sentence-swaps",
+   "args": {
+    "lang": "hbo",
+    "orthography": "hbo-Hebr/tiberian",
+    "layer": "vocalized",
+    "sentences": [
+     [
+      {
+       "text": "הָאוֹר",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:ha"
+        },
+        {
+         "lexeme": "lexeme:or",
+         "base": true
+        },
+        {
+         "lexeme": "lexeme:sg"
+        }
+       ]
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "טוֹב",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:tov",
+         "base": true
+        },
+        {
+         "lexeme": "lexeme:ms"
+        }
+       ],
+       "head": 1,
+       "rel": "amod"
+      },
+      {
+       "text": "׃"
+      }
+     ],
+     [
+      {
+       "text": "הַבֹּקֶר",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:ha"
+        },
+        {
+         "lexeme": "lexeme:boqer",
+         "base": true
+        },
+        {
+         "lexeme": "lexeme:sg"
+        }
+       ]
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "טוֹב",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:tov",
+         "base": true
+        },
+        {
+         "lexeme": "lexeme:ms"
+        }
+       ],
+       "head": 1,
+       "rel": "amod"
+      },
+      {
+       "text": "׃"
+      }
+     ]
+    ],
+    "swaps": [
+     {
+      "sentence": 0,
+      "n": 1,
+      "kind": "lexical",
+      "lexemes": [
+       "lexeme:boqer"
+      ]
+     }
+    ]
+   },
+   "expected": [
+    {
+     "ok": true,
+     "value": {
+      "made": [
+       {
+        "lexeme": "lexeme:boqer",
+        "text": "הַבֹּקֶר טוֹב׃",
+        "words": [
+         {
+          "n": 1,
+          "text": "הַבֹּקֶר",
+          "form": "הַ+בֹּ֫קֶר"
+         }
+        ],
+        "variants": []
+       }
+      ],
+      "refused": []
+     }
+    }
+   ],
+   "note": "The body writes הַבֹּקֶר and טוֹב together, so the dagesh of טוֹב is known."
+  }
+ ]
+}

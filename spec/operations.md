@@ -44,6 +44,15 @@ state a spelling only), `word` (one word of a phrase, from 0), `next` and `nextT
 | `phrase-puts` † | `words`, `n`, `lexemes`, `tries`? | The same for lexemes given |
 | `frame-roles` | `lang`, `lexeme`, `written`? | The role each slot of a verb's frame plays |
 
+## Sentences
+
+[sentences.md](sentences.md) says what each part means.
+
+| `op` | Arguments | Answer |
+| --- | --- | --- |
+| `sentence-swaps` | `lang`, `orthography`, `layer`?, `schemes`?, `sentences`, `swaps`: `[{sentence, n, kind, lexemes?, tries?, most?}]` | For each swap †, `{made, refused}`: the new sentences, written whole, and those that cannot be written, with why |
+| `sentence-variants` | `lang`, `orthography`, `layer`?, `sentences`, `of`? (the sentences asked about, from 0), `open`? | For each sentence †, the other ways to say it: `[{text, words: [{n, text}]}]` |
+
 ## Spelling, sound, readings
 
 `orthography` is an id, found in any open grammar, or an orthography given whole.

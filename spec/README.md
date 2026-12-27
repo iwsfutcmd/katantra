@@ -5,6 +5,7 @@ what the data means, so that an engine can be written in any language. The engin
 
 - [rules.md](rules.md): lexical forms, the two pattern languages, and the order rules run in
 - [operations.md](operations.md): what an engine answers
+- [sentences.md](sentences.md): sentences made from sentences, written whole
 - [sound.md](sound.md): what an orthography writes of the sound, and what it loses
 - [tables.md](tables.md): the tables, for programs with no engine
 

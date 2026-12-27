@@ -10,6 +10,7 @@ import { findHeads, phraseVariants, putsAt, realisePhrase, swapsAt, type PhraseW
 import { atomInventory, compileLanguage, paradigm, realise, realiseToken, type CompiledLanguage, type RealiseOptions, type WrittenLexeme } from "./lexicon/realise.ts";
 import { frameRoles } from "./lexicon/roles.ts";
 import { compileRewrite, compileSchemeRewrite, type Rewrite, type RewriteTo } from "./lexicon/rewrite.ts";
+import { openBody, type Body, type Scribe, type Sentence, type SwapAsk } from "./lexicon/sentence.ts";
 import { spell, type Spelled, type Speller } from "./lexicon/spell.ts";
 import { compileWriting, leaning, type BesideWord, type SentenceWord, type Writer } from "./lexicon/write.ts";
 import { glossLabel, type Labelled } from "./lexicon/gloss-label.ts";
@@ -113,6 +114,31 @@ export const createHost = (): Host => {
     if (!made.ok) throw new Error(made.error.join("; "));
     return made.value;
   };
+  /** Sentences in an orthography, opened: a new word is given its reading in each of `schemes`. */
+  const body = (a: Request): Body => {
+    const id = text(a, "orthography");
+    const orthography = withOrthography(id).file.orthographies[id] as Orthography;
+    const layer = optional(a, "layer");
+    const readings: NonNullable<Scribe["readings"]> = Object.fromEntries(
+      ((a["schemes"] ?? []) as readonly string[]).map((s) => {
+        const source = withScheme(s).file.schemes[s] as ReadingScheme;
+        const by = speller(source.spell !== undefined ? { op: "spell", scheme: s } : { op: "spell", orthography: source.latin });
+        return [s, { spell: (form: string) => spell(by, form), beside: source.spell !== undefined }];
+      }),
+    );
+    const by = orthography.spell === undefined ? undefined : speller({ op: "spell", orthography: id, ...(layer !== undefined && { layer }) });
+    return openBody(
+      {
+        language: language(a),
+        writer: writer({ op: "write-varies", orthography: id }),
+        ...(by !== undefined && { spell: (form: string) => spell(by, form) }),
+        ...(layer !== undefined && { layer }),
+        ...(typeof orthography.case === "object" && { locale: orthography.case.locale }),
+        readings,
+      },
+      a["sentences"] as readonly Sentence[],
+    );
+  };
   const words = (a: Request): PhraseWord[] => {
     if (!Array.isArray(a["words"])) throw new Error('"words" must be an array of { n, lexemes, head?, rel? }');
     return a["words"] as PhraseWord[];
@@ -178,6 +204,16 @@ export const createHost = (): Host => {
     "write-choose": (a) => writer(a).choose(a["spelled"] as Spelled, a["takes"] as readonly string[], optional(a, "layer")),
     "write-sentence": (a) => writer(a).sentence(a["words"] as readonly SentenceWord[], optional(a, "wordMark")),
     "write-never": (a) => writer(a).never(text(a, "word"), text(a, "next")),
+    // Sentences made from sentences
+    "sentence-swaps": (a) => {
+      const made = body(a);
+      return (a["swaps"] as readonly (SwapAsk & { readonly sentence: number })[]).map((s) => made.swap(s.sentence, s));
+    },
+    "sentence-variants": (a) => {
+      const made = body(a);
+      const of = (a["of"] ?? (a["sentences"] as readonly Sentence[]).map((_, i) => i)) as readonly number[];
+      return of.map((i) => made.variants(i, a["open"] === true ? { open: true } : {}));
+    },
     // Text
     graphemes: (a) => graphemes(text(a)),
     "case-fold": (a) => caseFold(text(a), text(a, "locale")),
