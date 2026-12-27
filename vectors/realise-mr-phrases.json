@@ -7043,6 +7043,93 @@
     ]
    },
    "note": "*to@Gender=Masc&Number=Sing,dir>2:nsubj *ja,pst,m,3sg: asked by he: हा too, or left out."
+  },
+  {
+   "id": "phrase-variants/mr/he-name",
+   "op": "phrase-variants",
+   "args": {
+    "lang": "mr",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:rahul",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:dir.sg"
+       }
+      ],
+      "head": 2,
+      "rel": "nsubj"
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ja",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:pst"
+       },
+       {
+        "lexeme": "lexeme:m"
+       },
+       {
+        "lexeme": "lexeme:3sg"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:to",
+        "base": true,
+        "feats": {
+         "Gender": "Masc",
+         "Number": "Sing"
+        }
+       },
+       {
+        "lexeme": "lexeme:dir"
+       }
+      ],
+      "head": 4,
+      "rel": "nsubj"
+     },
+     {
+      "n": 4,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ja",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:pst"
+       },
+       {
+        "lexeme": "lexeme:m"
+       },
+       {
+        "lexeme": "lexeme:3sg"
+       }
+      ]
+     }
+    ],
+    "spellings": false,
+    "said": {
+     "lang": "en",
+     "text": "Rahul went. He went."
+    }
+   },
+   "expected": {
+    "ok": true,
+    "value": []
+   },
+   "note": "*rahul,dir.sg>2:nsubj *ja,pst,m,3sg *to@Gender=Masc&Number=Sing,dir>4:nsubj *ja,pst,m,3sg: asked by he after a name: तो may be Rahul, whom हा would not be."
   }
  ]
 }

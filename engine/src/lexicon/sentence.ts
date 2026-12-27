@@ -392,7 +392,12 @@ export const openBody = (scribe: Scribe, sentences: readonly Sentence[]): Body =
         const key = lexemesKey(w.lexemes);
         if (key === given.get(w.n)) return true;
         const ranked = byLexemes.get(key)?.ranked().map((x) => x.value) ?? [];
-        const known = ranked.find((x) => capital(x) === capital((sites[w.n - 1] as SentenceToken).text)) ?? ranked[0];
+        const old = (sites[w.n - 1] as SentenceToken).text;
+        // Where the body writes it only with a capital the old word lacks (or the other way), its spelling, if that is the word.
+        const spelt = inText?.(w.realisation.form).spelling;
+        const known =
+          ranked.find((x) => capital(x) === capital(old)) ??
+          (spelt !== undefined && capital(spelt) === capital(old) && ranked.some((x) => uncased(x) === uncased(spelt)) ? spelt : ranked[0]);
         if (known !== undefined) {
           put.set(w.n, known);
           return true;

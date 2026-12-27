@@ -1807,6 +1807,18 @@ const otherDistances = (lang: CompiledLanguage, entry: Lexeme, said: Said): read
     .map((l) => l.id);
 };
 
+/**
+ * Whether a word that says who (a demonstrative with a `Person` of its own: mr हा, तो, he) may be one the sentence speaks of
+ * elsewhere: the same lexeme stands twice, or a noun or a name stands before it. Another distance would then make it someone
+ * else (जर हा आजारी असेल तर तो घरी असेल: if this one is ill, that one will be at home).
+ */
+const spokenOf = (lang: CompiledLanguage, words: readonly PhraseWord[], word: PhraseWord, entry: Lexeme): boolean => {
+  if ((lang.own.get(entry.id) ?? entry.feats)?.["Person"] === undefined) return false;
+  const entryOf = (w: PhraseWord): Lexeme | undefined => lang.lexemes.get(lexemeId(baseOf(w)?.lexeme ?? ""));
+  const at = words.indexOf(word);
+  return words.some((w, i) => i !== at && (entryOf(w)?.id === entry.id || (i < at && ["NOUN", "PROPN"].includes(entryOf(w)?.pos ?? ""))));
+};
+
 /** `phraseVariants` of the phrase with the values `opened` on its words; that phrase itself first, where any are. */
 const variantsWith = (lang: CompiledLanguage, words: readonly PhraseWord[], given: Pick<RealiseOptions, "blocking" | "pinned" | "spellings"> & { readonly open?: boolean; readonly said?: Said }, opened: ReadonlyMap<number, Opened>): Result<readonly PhraseVariant[], PhraseError> => {
   const { open, said, ...options } = given;
@@ -1824,7 +1836,7 @@ const variantsWith = (lang: CompiledLanguage, words: readonly PhraseWord[], give
   if (said !== undefined) {
     for (const word of words) {
       const entry = lang.lexemes.get(lexemeId(baseOf(word)?.lexeme ?? ""));
-      const others = entry === undefined ? [] : otherDistances(lang, entry, said);
+      const others = entry === undefined || spokenOf(lang, words, word, entry) ? [] : otherDistances(lang, entry, said);
       if (others.length > 0) axes.push({ n: word.n, head: word.n, gives: false, choices: [{ drop: false }, ...others.map((alike) => ({ drop: false, alike }))] });
     }
   }

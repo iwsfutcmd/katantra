@@ -3715,6 +3715,106 @@
     }
    ],
    "note": "tak and preto are both glossed so, but neither says a distance: no other synonym is put in."
+  },
+  {
+   "id": "sentence/uz/variants-small",
+   "op": "sentence-variants",
+   "args": {
+    "lang": "uz",
+    "orthography": "uz-Latn/standard",
+    "sentences": [
+     [
+      {
+       "text": "Eshik",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:eshik",
+         "base": true
+        },
+        {
+         "lexeme": "lexeme:nom"
+        }
+       ]
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "bu",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:bu",
+         "base": true
+        },
+        {
+         "lexeme": "lexeme:nom"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ],
+     [
+      {
+       "text": "Shu",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:shu",
+         "base": true
+        },
+        {
+         "lexeme": "lexeme:nom"
+        }
+       ]
+      },
+      {
+       "text": " "
+      },
+      {
+       "text": "eshik",
+       "lexemes": [
+        {
+         "lexeme": "lexeme:eshik",
+         "base": true
+        },
+        {
+         "lexeme": "lexeme:nom"
+        }
+       ]
+      },
+      {
+       "text": "."
+      }
+     ]
+    ],
+    "of": [
+     0
+    ],
+    "said": [
+     {
+      "lang": "en",
+      "text": "The door is this one."
+     }
+    ]
+   },
+   "expected": [
+    {
+     "ok": true,
+     "value": [
+      {
+       "text": "Eshik shu.",
+       "words": [
+        {
+         "n": 2,
+         "text": "shu"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "note": "The body writes Shu only where it opens a sentence; inside one it is small."
   }
  ]
 }

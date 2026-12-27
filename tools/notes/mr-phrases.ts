@@ -290,6 +290,7 @@ const VARIANTS = [
   ["keep-noun", "*mulgi,dir.sg>2:nsubj *ye,pst,f,3sg", "a noun stays"],
   // What the sentence was asked by, last: a demonstrative of another distance it does not rule out.
   ["he", "*to@Gender=Masc&Number=Sing,dir>2:nsubj *ja,pst,m,3sg", "asked by he: हा too, or left out", "He went."],
+  ["he-name", "*rahul,dir.sg>2:nsubj *ja,pst,m,3sg *to@Gender=Masc&Number=Sing,dir>4:nsubj *ja,pst,m,3sg", "asked by he after a name: तो may be Rahul, whom हा would not be", "Rahul went. He went."],
 ] as const;
 for (const [id, spec, why, asked] of VARIANTS as readonly (readonly [string, string, string, string?])[]) {
   const said = asked === undefined ? {} : { said: { lang: "en", text: asked } };
