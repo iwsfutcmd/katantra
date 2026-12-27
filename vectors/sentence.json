@@ -1194,6 +1194,7 @@
         "variants": [
          {
           "text": "¡No, no! Paga.",
+          "uncapitalised": "¡No, no! paga.",
           "words": [
            {
             "n": 3,
@@ -1230,6 +1231,7 @@
         "variants": [
          {
           "text": "¡No, no! Pagan.",
+          "uncapitalised": "¡No, no! pagan.",
           "words": [
            {
             "n": 3,
@@ -1266,6 +1268,7 @@
         "variants": [
          {
           "text": "¡No, no! Pagan.",
+          "uncapitalised": "¡No, no! pagan.",
           "words": [
            {
             "n": 3,
@@ -1302,6 +1305,7 @@
         "variants": [
          {
           "text": "¡No, no! Pagamos.",
+          "uncapitalised": "¡No, no! pagamos.",
           "words": [
            {
             "n": 3,
@@ -1338,6 +1342,7 @@
         "variants": [
          {
           "text": "¡No, no! Pagamos.",
+          "uncapitalised": "¡No, no! pagamos.",
           "words": [
            {
             "n": 3,
@@ -1374,6 +1379,7 @@
         "variants": [
          {
           "text": "¡No, no! Pagas.",
+          "uncapitalised": "¡No, no! pagas.",
           "words": [
            {
             "n": 3,
@@ -1410,6 +1416,7 @@
         "variants": [
          {
           "text": "¡No, no! Paga.",
+          "uncapitalised": "¡No, no! paga.",
           "words": [
            {
             "n": 3,
@@ -1446,6 +1453,7 @@
         "variants": [
          {
           "text": "¡No, no! Pagan.",
+          "uncapitalised": "¡No, no! pagan.",
           "words": [
            {
             "n": 3,
@@ -1482,6 +1490,7 @@
         "variants": [
          {
           "text": "¡No, no! Paga.",
+          "uncapitalised": "¡No, no! paga.",
           "words": [
            {
             "n": 3,

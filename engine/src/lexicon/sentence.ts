@@ -82,6 +82,8 @@ export interface ChangedWord {
 
 export interface SentenceVariant {
   readonly text: string;
+  /** The text without the capitals the engine gave the words that open a sentence, where it gave any. */
+  readonly uncapitalised?: string;
   /** The words written otherwise than in the sentence; null: left out. */
   readonly words: readonly { readonly n: number; readonly text: string | null; /** As `ChangedWord.uncapitalised`. */ readonly uncapitalised?: string }[];
 }
@@ -427,7 +429,7 @@ export const openBody = (scribe: Scribe, sentences: readonly Sentence[]): Body =
         }
       }
       const made = sure ? rewritten(tokens, put) : text;
-      if (made !== text && !out.some((v) => v.text === made)) out.push({ text: made, words: [...put].sort(([a], [b]) => a - b).map(([n, word]) => ({ n, text: word, ...(uncapitalised.has(n) && { uncapitalised: uncapitalised.get(n) as string }) })) });
+      if (made !== text && !out.some((v) => v.text === made)) out.push({ text: made, ...(uncapitalised.size > 0 && { uncapitalised: rewritten(tokens, new Map([...put, ...uncapitalised])) }), words: [...put].sort(([a], [b]) => a - b).map(([n, word]) => ({ n, text: word, ...(uncapitalised.has(n) && { uncapitalised: uncapitalised.get(n) as string }) })) });
     }
     return ok(out);
   };
