@@ -10,7 +10,7 @@ import { readFileSync } from "node:fs";
 import { resolve } from "node:path";
 import type { LanguageDeclaration, Lexicon } from "../../engine/src/index.ts";
 import { parse } from "yaml";
-import { compileLanguage, compileSpeller, findHeads, phraseVariants, realisePhrase, spell, type PhraseRealisedWord, type PhraseWord } from "../../engine/src/index.ts";
+import { compileLanguage, compileSpeller, findHeads, phraseVariants, putsAt, realisePhrase, spell, type PhraseRealisedWord, type PhraseWord } from "../../engine/src/index.ts";
 import { readOrthography, writeNote, writeVectors } from "../sources.ts";
 
 const ROOT = resolve(import.meta.dirname, "../..");
@@ -270,6 +270,31 @@ for (const [id, spec, why, open] of VARIANTS.map((v) => [v[0], v[1], v[2], v[3] 
   const self = made.ok ? spelled(made.value) : "✗";
   const text = !r.ok ? `✗ ${r.error.kind}` : r.value.length === 0 ? "none" : r.value.map((x) => spelled(x.words)).join("<br>");
   out += `| ${self}: ${why} | ${text} |\n`;
+}
+
+out += `
+## Another noun in a noun's place
+
+A lexical swap (\`putsAt\`, ADR 0171): what agrees is made again. A noun the lexicon gives no plural is not put in a
+plural's place: the broken plural's zero would leave it as its singular is (Nabu #579).
+
+| in | offered | made |
+|---|---|---|
+`;
+const PUTS = [
+  ["plural", "el,*tyeb,pl.noun>2:nsubj *rkhis,fs", 1, ["jeddo", "khamis", "dafter", "wlad"], "clothes: a plural the class gives (dafeter) or a word cited as one (wlad), never grandpa or Thursday"],
+  ["plural-owned", "*tyeb,pl.noun,poss-2fs>2:nsubj *7elo,fs", 1, ["jeddo", "khamis", "dafter"], "the same with an owner's ending, which writes letters of its own"],
+  ["singular", "*fostan,sg,poss-1sg>2:nsubj *zghir,ms", 1, ["wlad", "2amis"], "a singular: never a word cited as a plural (children)"],
+] as const;
+for (const [id, spec, n, offered, why] of PUTS) {
+  const words = parsePhrase(spec);
+  const lexemes = offered.map((o) => `lexeme:${o}`);
+  const r = putsAt(lang.value, words, n, lexemes, { spellings: false });
+  const shown = r.ok ? r.value.map((x) => ({ lexeme: x.lexeme, words: x.words.map((w) => ({ n: w.n, lexemes: w.lexemes, added: w.added, removed: w.removed, realisation: { form: w.realisation.form } })) })) : [];
+  vectors.push({ id: `phrase-puts/apc/${id}`, op: "phrase-puts", args: { lang: "apc", words, n, lexemes, spellings: false }, expected: r.ok ? { ok: true, value: shown } : { ok: false, error: r.error }, note: `${spec}: ${why}.` });
+  const text = !r.ok ? `✗ ${r.error.kind}` : r.value.length === 0 ? "none" : r.value.map((x) => spelled(x.words)).join("<br>");
+  const made = realisePhrase(lang.value, words);
+  out += `| ${made.ok ? spelled(made.value) : "✗"}, word ${String(n)}: ${why} | ${offered.map((o) => `\`${o}\``).join(", ")} | ${text} |\n`;
 }
 
 writeNote("apc", "phrases", out);

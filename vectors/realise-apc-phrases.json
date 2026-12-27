@@ -6385,6 +6385,331 @@
     "value": []
    },
    "note": "hiyye>2:nsubj *lebnene,fs: composed (open): hiyye says her gender, so nothing more."
+  },
+  {
+   "id": "phrase-puts/apc/plural",
+   "op": "phrase-puts",
+   "args": {
+    "lang": "apc",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:el"
+       },
+       {
+        "lexeme": "lexeme:tyeb",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:pl.noun"
+       }
+      ],
+      "head": 2,
+      "rel": "nsubj"
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:rkhis",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:fs"
+       }
+      ]
+     }
+    ],
+    "n": 1,
+    "lexemes": [
+     "lexeme:jeddo",
+     "lexeme:khamis",
+     "lexeme:dafter",
+     "lexeme:wlad"
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": [
+     {
+      "lexeme": "lexeme:dafter",
+      "words": [
+       {
+        "n": 1,
+        "lexemes": [
+         {
+          "lexeme": "lexeme:el"
+         },
+         {
+          "lexeme": "lexeme:dafter",
+          "base": true
+         },
+         {
+          "lexeme": "lexeme:pl.noun"
+         }
+        ],
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "ا۟ل۟+دَّفٜاتِر"
+        }
+       },
+       {
+        "n": 2,
+        "lexemes": [
+         {
+          "lexeme": "lexeme:rkhis",
+          "base": true
+         },
+         {
+          "lexeme": "lexeme:fs"
+         }
+        ],
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "رْخِيصِ+ة"
+        }
+       }
+      ]
+     },
+     {
+      "lexeme": "lexeme:wlad",
+      "words": [
+       {
+        "n": 1,
+        "lexemes": [
+         {
+          "lexeme": "lexeme:el"
+         },
+         {
+          "lexeme": "lexeme:wlad",
+          "base": true
+         },
+         {
+          "lexeme": "lexeme:pl.noun"
+         }
+        ],
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "ا۟ل+وْلَاد"
+        }
+       },
+       {
+        "n": 2,
+        "lexemes": [
+         {
+          "lexeme": "lexeme:rkhis",
+          "base": true
+         },
+         {
+          "lexeme": "lexeme:pl"
+         }
+        ],
+        "added": [
+         "lexeme:pl"
+        ],
+        "removed": [
+         "lexeme:fs"
+        ],
+        "realisation": {
+         "form": "رْخِيصِ+ين"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "note": "el,*tyeb,pl.noun>2:nsubj *rkhis,fs: clothes: a plural the class gives (dafeter) or a word cited as one (wlad), never grandpa or Thursday."
+  },
+  {
+   "id": "phrase-puts/apc/plural-owned",
+   "op": "phrase-puts",
+   "args": {
+    "lang": "apc",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:tyeb",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:pl.noun"
+       },
+       {
+        "lexeme": "lexeme:poss-2fs"
+       }
+      ],
+      "head": 2,
+      "rel": "nsubj"
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:7elo",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:fs"
+       }
+      ]
+     }
+    ],
+    "n": 1,
+    "lexemes": [
+     "lexeme:jeddo",
+     "lexeme:khamis",
+     "lexeme:dafter"
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": [
+     {
+      "lexeme": "lexeme:dafter",
+      "words": [
+       {
+        "n": 1,
+        "lexemes": [
+         {
+          "lexeme": "lexeme:dafter",
+          "base": true
+         },
+         {
+          "lexeme": "lexeme:pl.noun"
+         },
+         {
+          "lexeme": "lexeme:poss-2fs"
+         }
+        ],
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "دَفٜاتْرِ+ك"
+        }
+       },
+       {
+        "n": 2,
+        "lexemes": [
+         {
+          "lexeme": "lexeme:7elo",
+          "base": true
+         },
+         {
+          "lexeme": "lexeme:fs"
+         }
+        ],
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "حِلْوٜ+ة"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "note": "*tyeb,pl.noun,poss-2fs>2:nsubj *7elo,fs: the same with an owner's ending, which writes letters of its own."
+  },
+  {
+   "id": "phrase-puts/apc/singular",
+   "op": "phrase-puts",
+   "args": {
+    "lang": "apc",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:fostan",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:sg"
+       },
+       {
+        "lexeme": "lexeme:poss-1sg"
+       }
+      ],
+      "head": 2,
+      "rel": "nsubj"
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:zghir",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:ms"
+       }
+      ]
+     }
+    ],
+    "n": 1,
+    "lexemes": [
+     "lexeme:wlad",
+     "lexeme:2amis"
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": [
+     {
+      "lexeme": "lexeme:2amis",
+      "words": [
+       {
+        "n": 1,
+        "lexemes": [
+         {
+          "lexeme": "lexeme:2amis",
+          "base": true
+         },
+         {
+          "lexeme": "lexeme:sg"
+         },
+         {
+          "lexeme": "lexeme:poss-1sg"
+         }
+        ],
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "قَمِيصِ+ي"
+        }
+       },
+       {
+        "n": 2,
+        "lexemes": [
+         {
+          "lexeme": "lexeme:zghir",
+          "base": true
+         },
+         {
+          "lexeme": "lexeme:ms"
+         }
+        ],
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "زْغِير"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "note": "*fostan,sg,poss-1sg>2:nsubj *zghir,ms: a singular: never a word cited as a plural (children)."
   }
  ]
 }

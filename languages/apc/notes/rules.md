@@ -145,3 +145,8 @@ Form I defective verb whose past is i (the default from a present in a) takes `1
 defective" (p. 78), writes its past a and keeps `1َ2َا`. Vectors `realise/apc/nisi/*`, `realise/apc/2ara/*`. Only
 nisi's paradigm changed: she and they forgot are now from the i-stem (neset, neso; they were naset, naso), and its -ay
 forms (nasayna) are still the a-verb's. Both REVIEW against Kline's defective tables (p. 98).
+
+A dual takes plural agreement (Kline 2022, p. 11; #16): `Number=Dual` on the noun is `Number=Plur` on its adjective,
+predicate and verb, whatever the noun names (yomen mni7in, benten ra7o). The course writes no dual with a singular or
+a feminine beside it, and none is made. REVIEW. And a noun with no plural is never put in a plural's place
+(phrases.md, "Another noun in a noun's place"): `pl.noun` is a zero, so the engine asks whether anything answers it.
