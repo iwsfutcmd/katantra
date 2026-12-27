@@ -685,7 +685,7 @@ lexemes:
 - id: lexeme:halom
   pos: ADV
   feats: {Deixis: Prox, PronType: Dem}
-  gloss: {en: 'here, to this place'}
+  gloss: {en: here (to this place)}
   form: הֲלֹם
 - id: lexeme:hamishah
   pos: NUM
@@ -1042,7 +1042,7 @@ lexemes:
   classes: [construct-same]
 - id: lexeme:koh
   pos: ADV
-  feats: {PronType: Dem}
+  feats: {AdvType: Man, PronType: Dem}
   gloss: {en: 'thus, so; here'}
   form: כֹה
 - id: lexeme:kol

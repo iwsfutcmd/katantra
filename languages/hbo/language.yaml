@@ -55,6 +55,7 @@ features:
   PartType: [Int, Mod]
   Person: ['1', '2', '3']
   Polarity: [Neg]
+  AdvType: [Man]
   PronType: [Dem, Ind, Int, Prs, Tot]
   Tense: [Fut, Past]
   # The lengthened imperative's -â (JM § 48d: לְכָה, הַגִּידָה), as UD's Variant is elsewhere (fa هست).

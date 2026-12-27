@@ -321,4 +321,5 @@ lessons never write with it). Each now has one, every choice REVIEW:
 
 ## How far a demonstrative points (2026-12-27, Nabu #601)
 
-UD's `Deixis` says it: dert is far; do and des say no distance (do is here or there, des this or that), so they state none. REVIEW.
+UD's `Deixis` says it: dert is far, over there; do and des say no distance (do is here or there, des this or that), so they state none. English there alone is do,
+so neither changes places with the other. REVIEW.

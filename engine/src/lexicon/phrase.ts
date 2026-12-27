@@ -1940,7 +1940,8 @@ const variantsWith = (lang: CompiledLanguage, words: readonly PhraseWord[], give
   if (said !== undefined) {
     for (const word of words) {
       const entry = lang.lexemes.get(lexemeId(baseOf(word)?.lexeme ?? ""));
-      const others = entry === undefined || spokenOf(lang, words, word, entry) ? [] : otherDistances(lang, entry, said);
+      // Never one the sentence writes too: it sets the two apart (here or there).
+      const others = entry === undefined || spokenOf(lang, words, word, entry) ? [] : otherDistances(lang, entry, said).filter((id) => !words.some((w) => lexemeId(baseOf(w)?.lexeme ?? "") === id));
       if (others.length > 0) axes.push({ n: word.n, head: word.n, gives: false, choices: [{ drop: false }, ...others.map((alike) => ({ drop: false, alike }))] });
     }
   }

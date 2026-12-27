@@ -72,6 +72,7 @@ Beside a word left out or written otherwise, a word has a new neighbour and take
 A variant without its first word opens with a capital where the sentence did (*Yo bebí agua*, *Bebí agua*). With `open`, words take each value that nothing in the sentence settles: *ana* "I" in Arabic, a man or a woman. A sentence
 put together by a swap has its variants with `open`. `said` gives, for each sentence asked for, what it was asked by, `{lang, text}` or `null`: a demonstrative then
 also changes places with one of another distance (UD `Deixis`, `DeixisRef`), or of its own where both glosses have the same in brackets, where the two glosses in that language share a sense the text writes and the text
-does not say what the first gloss has in brackets (Javanese *kuwi* and *kaé* for "that", not for "that (near you)"). A demonstrative
+does not say what the first gloss has in brackets (Javanese *kuwi* and *kaé* for "that", not for "that (near you)"). One the sentence
+already writes is never put in: it sets the two apart. A demonstrative
 with a `Person` of its own stays where the sentence may speak of the same one elsewhere: it stands twice, or a noun or a name stands before it. A variant that would set two
 words side by side that `writing.never` keeps apart is left out.
