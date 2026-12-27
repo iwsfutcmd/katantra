@@ -124,6 +124,8 @@ principalParts:
 # 261, Pandharipande 2007 p. 775 (#458). So तू merges only onto a verb with it and may be left out before one, no other
 # subject onto such a verb, and मी, आम्ही, आपण, तुम्ही stand as they are; any other pronoun takes -ने. An adjective, a possessive or a demonstrative before its noun takes its gender, number and
 # case (मोठा घोडा, मोठ्या घरात, माझी बहीण). REVIEW, every one.
+semanticClasses:
+  animate: {gloss: {en: 'people, by kin, work or name, and animals that take -ला as an object (मुलगा, राहुल, कुत्रा); never a small one or a food (मासा)'}}
 phrase:
   PRON:
     'on':
@@ -210,10 +212,12 @@ phrase:
         has: {Tense: Past, Subcat: Tran}
         as: {Case: Nom}
         marks: {Person: Person, Number: Number, Gender: Gender}
+        notSemantic: animate  # an animate object takes -ला (Dhongade & Wali 2009, p. 191; Nabu #603). REVIEW
       - rel: obj
         pos: [VERB]
         has: {Tense: Past, Subcat: Tran, Gender: Neut, Number: Sing, Person: '3'}
         as: {Case: Obl}
+        semantic: animate
     realises: {Person: '3'}
     notes: {en: 'A noun heads a third person''s phrase: as a subject in the direct case it marks the third person, its number and its gender on its verb (मुलगा आला, मुलगी आली, मुले आली); as the object of a past verb that takes one, the same (मी आंबा खाल्ला, मी पोळी खाल्ली); with -ला, in the oblique, it marks nothing and the verb is neutral (त्याने मुलाला पाहिले).'}
   PROPN:
@@ -244,10 +248,12 @@ phrase:
         has: {Tense: Past, Subcat: Tran}
         as: {Case: Nom}
         marks: {Person: Person, Number: Number, Gender: Gender}
+        notSemantic: animate  # an animate object takes -ला (Dhongade & Wali 2009, p. 191; Nabu #603). REVIEW
       - rel: obj
         pos: [VERB]
         has: {Tense: Past, Subcat: Tran, Gender: Neut, Number: Sing, Person: '3'}
         as: {Case: Obl}
+        semantic: animate
     realises: {Person: '3'}
     notes: {en: 'A name, as a noun: राहुल आला, सीमा आली.'}
   ADJ:

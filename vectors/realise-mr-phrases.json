@@ -5073,6 +5073,216 @@
    "note": "*motha,m,dir.sg>2:amod *ghar,dir.sg: word."
   },
   {
+   "id": "realise/mr/phrase/refused/object-person-bare",
+   "op": "realise-phrase",
+   "args": {
+    "lang": "mr",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:mi",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:dir"
+       }
+      ],
+      "head": 3,
+      "rel": "nsubj"
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:mulga",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:dir.sg"
+       }
+      ],
+      "head": 3,
+      "rel": "obj"
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:pah",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:pst"
+       },
+       {
+        "lexeme": "lexeme:m"
+       },
+       {
+        "lexeme": "lexeme:3sg"
+       }
+      ]
+     }
+    ]
+   },
+   "expected": {
+    "ok": false,
+    "error": {
+     "kind": "word",
+     "n": 2,
+     "error": {
+      "kind": "attach",
+      "lexeme": "lexeme:mulga",
+      "notSemantic": "animate"
+     }
+    }
+   },
+   "note": "*mi,dir>3:nsubj *mulga,dir.sg>3:obj *pah,pst,m,3sg: word."
+  },
+  {
+   "id": "realise/mr/phrase/refused/object-name-bare",
+   "op": "realise-phrase",
+   "args": {
+    "lang": "mr",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:mi",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:dir"
+       }
+      ],
+      "head": 3,
+      "rel": "nsubj"
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:sima",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:dir.sg"
+       }
+      ],
+      "head": 3,
+      "rel": "obj"
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:pah",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:pst"
+       },
+       {
+        "lexeme": "lexeme:f"
+       },
+       {
+        "lexeme": "lexeme:3sg"
+       }
+      ]
+     }
+    ]
+   },
+   "expected": {
+    "ok": false,
+    "error": {
+     "kind": "word",
+     "n": 2,
+     "error": {
+      "kind": "attach",
+      "lexeme": "lexeme:sima",
+      "notSemantic": "animate"
+     }
+    }
+   },
+   "note": "*mi,dir>3:nsubj *sima,dir.sg>3:obj *pah,pst,f,3sg: word."
+  },
+  {
+   "id": "realise/mr/phrase/refused/object-thing-la",
+   "op": "realise-phrase",
+   "args": {
+    "lang": "mr",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:mi",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:dir"
+       }
+      ],
+      "head": 3,
+      "rel": "nsubj"
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:caha",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:obl.sg"
+       },
+       {
+        "lexeme": "lexeme:la"
+       }
+      ],
+      "head": 3,
+      "rel": "obj"
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:pah",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:pst"
+       },
+       {
+        "lexeme": "lexeme:n"
+       },
+       {
+        "lexeme": "lexeme:3sg"
+       }
+      ]
+     }
+    ]
+   },
+   "expected": {
+    "ok": false,
+    "error": {
+     "kind": "word",
+     "n": 2,
+     "error": {
+      "kind": "twice",
+      "feature": "Case",
+      "lexemes": [
+       "lexeme:obl.sg",
+       "lexeme:pah"
+      ]
+     }
+    }
+   },
+   "note": "*mi,dir>3:nsubj *caha,obl.sg,la>3:obj *pah,pst,n,3sg: word."
+  },
+  {
    "id": "realise/mr/phrase/refused/object-la-agrees",
    "op": "realise-phrase",
    "args": {
@@ -5135,12 +5345,9 @@
      "kind": "word",
      "n": 2,
      "error": {
-      "kind": "twice",
-      "feature": "Case",
-      "lexemes": [
-       "lexeme:obl.sg",
-       "lexeme:pah"
-      ]
+      "kind": "attach",
+      "lexeme": "lexeme:mulga",
+      "notSemantic": "animate"
      }
     }
    },

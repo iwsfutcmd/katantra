@@ -150,7 +150,10 @@ each its lexemes apart by commas, the base marked *, then `>head:rel`).
 | ✗ twice Case (obl, ja) | A subject in the oblique (मला): a subject is in the direct case (`as`). |
 | ✗ twice Person (1, 2) | Two subjects marking two persons on one verb. |
 | ✗ twice Gender (m, ghar) | An adjective in another gender than its noun's (मोठा घर). |
-| ✗ twice Case (obl.sg, pah) | A past verb agreeing with an object that takes -ला (मी मुलाला पाहिला): the verb is neutral. |
+| ✗ attach mulga | A person as object without -ला (मी मुलगा पाहिला): Dhongade & Wali 2009, p. 191. |
+| ✗ attach sima | The same with a name (मी सीमा पाहिली). |
+| ✗ twice Case (obl.sg, pah) | A thing as object with -ला (मी चहाला पाहिले). |
+| ✗ attach mulga | A past verb agreeing with an object that takes -ला (मी मुलाला पाहिला): the verb is neutral. |
 | ✗ twice Case (dir, kha) | तू with a past verb written without its -स (तू आंबा खाल्ला): a course line writes it; only an answer may leave it out (Left out, below). |
 | ✗ twice Case (dir, pah) | The same where the verb is neutral (तू मुलाला पाहिले). |
 | ✗ twice Person (mi, kha) | -स with another subject (मी आंबा खाल्लास). |

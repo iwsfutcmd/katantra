@@ -87,6 +87,7 @@ lexemes:
   feats: {Gender: Fem}
   classes: [invariable]
   gloss: {en: mother}
+  semantic: [animate]
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
   form: āī
 - id: lexeme:aik
@@ -116,6 +117,7 @@ lexemes:
   pos: NOUN
   feats: {Gender: Fem}
   gloss: {en: grandmother}
+  semantic: [animate]
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
   form: ājī
 - id: lexeme:ajoba
@@ -123,6 +125,7 @@ lexemes:
   feats: {Gender: Masc}
   classes: [invariable]
   gloss: {en: grandfather}
+  semantic: [animate]
   notes: {en: 'Spoken of with respect, in the plural: आजोबा येतात, आजोबांना. Deshpande & Salpekar (1991). REVIEW.'}
   form: ājobā
 - id: lexeme:ajun
@@ -154,6 +157,7 @@ lexemes:
   pos: PROPN
   feats: {Gender: Masc}
   gloss: {en: Amit (a man's name)}
+  semantic: [animate]
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
   form: amit
 - id: lexeme:an
@@ -244,6 +248,7 @@ lexemes:
   feats: {Gender: Masc}
   classes: [invariable]
   gloss: {en: father}
+  semantic: [animate]
   notes: {en: 'Spoken of with respect, in the plural: बाबा आले (father came), बाबांना. Deshpande & Salpekar (1991). REVIEW.'}
   form: bābā
 - id: lexeme:bag
@@ -257,6 +262,7 @@ lexemes:
   feats: {Gender: Fem}
   classes: [i-plural, shortens]
   gloss: {en: sister}
+  semantic: [animate]
   notes: {en: Plural बहिणी; बहिणीला. Deshpande & Salpekar (1991). REVIEW.}
   form: bahīṇ
 - id: lexeme:bajar
@@ -319,6 +325,7 @@ lexemes:
   pos: NOUN
   feats: {Gender: Masc}
   gloss: {en: brother}
+  semantic: [animate]
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
   form: bhāū
 - id: lexeme:bhet
@@ -424,6 +431,7 @@ lexemes:
   feats: {Gender: Masc}
   classes: [invariable]
   gloss: {en: doctor}
+  semantic: [animate]
   notes: {en: 'तो डॉक्टर आहे: he is a doctor. From English, so invariable before a postposition (डॉक्टरला, डॉक्टरांना with respect), as ऑफिस. Added 2026-12-18 (#79) as a second word with ॉ after a consonant (beside कॉफी). REVIEW.'}
   form: ḍôk_ṭar
 - id: lexeme:dar
@@ -621,6 +629,7 @@ lexemes:
   pos: NOUN
   feats: {Gender: Masc}
   gloss: {en: 'singer (of classical music)'}
+  semantic: [animate]
   notes: {en: 'गवय्याचे गाणे: the glide of -या is not written twice after its y, as in रुपया (रुपयांना). Added 2026-12-19 (#228) as a second word for that rule. REVIEW.'}
   form: gavay_yā
 - id: lexeme:ghar
@@ -834,6 +843,7 @@ lexemes:
   feats: {Gender: Masc}
   classes: [invariable]
   gloss: {en: uncle (father's brother)}
+  semantic: [animate]
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
   form: kākā
 - id: lexeme:kal
@@ -977,6 +987,7 @@ lexemes:
   pos: NOUN
   feats: {Gender: Masc}
   gloss: {en: dog}
+  semantic: [animate]
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
   form: kut_rā
 - id: lexeme:kutumb
@@ -1058,6 +1069,7 @@ lexemes:
   pos: NOUN
   feats: {Gender: Masc}
   gloss: {en: people (plural)}
+  semantic: [animate]
   notes: {en: 'लोक is plural: खूप लोक आले. Deshpande & Salpekar (1991). REVIEW.'}
   form: lok
 - id: lexeme:loni
@@ -1121,12 +1133,14 @@ lexemes:
   feats: {Gender: Fem}
   classes: [i-plural, shortens]
   gloss: {en: friend (a woman or girl)}
+  semantic: [animate]
   notes: {en: 'Plural मैत्रिणी: the ī before the last letter is short once an ending follows. Deshpande & Salpekar (1991). REVIEW.'}
   form: mait_rīṇ
 - id: lexeme:mali
   pos: NOUN
   feats: {Gender: Masc}
   gloss: {en: gardener}
+  semantic: [animate]
   notes: {en: 'माळी, plural माळी: a masculine in a consonant and -ī, as विद्यार्थी, शेतकरी. Added 2026-12-19 (#82) for the gates: taught in the singular, asked in the plural. REVIEW.'}
   form: māḷī
 - id: lexeme:mandir
@@ -1140,6 +1154,7 @@ lexemes:
   feats: {Gender: Fem}
   classes: [i-plural]
   gloss: {en: cat}
+  semantic: [animate]
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
   form: māṁjar
 - id: lexeme:marathi
@@ -1191,6 +1206,7 @@ lexemes:
   pos: NOUN
   feats: {Gender: Masc}
   gloss: {en: friend (a man or boy)}
+  semantic: [animate]
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
   form: mit_ra
 - id: lexeme:modak
@@ -1209,12 +1225,14 @@ lexemes:
   classes: [shortens]
   feats: {Gender: Neut}
   gloss: {en: child}
+  semantic: [animate]
   notes: {en: 'मुले (children), मुलाला, मुलांना. Deshpande & Salpekar (1991). REVIEW.'}
   form: mūl
 - id: lexeme:mulga
   pos: NOUN
   feats: {Gender: Masc}
   gloss: {en: boy; son}
+  semantic: [animate]
   notes: {en: 'मुलाला (to the boy), मुलगे (boys). Deshpande & Salpekar (1991). REVIEW.'}
   form: mulgā
   forms:
@@ -1225,6 +1243,7 @@ lexemes:
   pos: NOUN
   feats: {Gender: Fem}
   gloss: {en: girl; daughter}
+  semantic: [animate]
   notes: {en: 'मुली (girls), मुलीला. Deshpande & Salpekar (1991). REVIEW.'}
   form: mulgī
   forms:
@@ -1318,6 +1337,7 @@ lexemes:
   pos: PROPN
   feats: {Gender: Fem}
   gloss: {en: Neha (a woman's name)}
+  semantic: [animate]
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
   form: nehā
 - id: lexeme:nehmi
@@ -1541,6 +1561,7 @@ lexemes:
   pos: PROPN
   feats: {Gender: Fem}
   gloss: {en: Priya (a woman's name)}
+  semantic: [animate]
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
   form: p_riyā
 - id: lexeme:prs
@@ -1597,6 +1618,7 @@ lexemes:
   pos: PROPN
   feats: {Gender: Masc}
   gloss: {en: Rahul (a man's name)}
+  semantic: [animate]
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
   form: rāhul
 - id: lexeme:rang
@@ -1717,6 +1739,7 @@ lexemes:
   pos: NOUN
   feats: {Gender: Masc}
   gloss: {en: farmer}
+  semantic: [animate]
   notes: {en: 'शेतकरी, plural शेतकरी, oblique शेतकऱ्या-: a masculine in a consonant and -ī, as विद्यार्थी. Added 2026-12-19 (#228) as a second word for that plural. REVIEW.'}
   form: śetkarī
 - id: lexeme:shik
@@ -1734,18 +1757,21 @@ lexemes:
   pos: NOUN
   feats: {Gender: Masc}
   gloss: {en: teacher (a man)}
+  semantic: [animate]
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
   form: śik_ṣak
 - id: lexeme:shikshika
   pos: NOUN
   feats: {Gender: Fem}
   gloss: {en: teacher (a woman)}
+  semantic: [animate]
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
   form: śik_ṣikā
 - id: lexeme:sima
   pos: PROPN
   feats: {Gender: Fem}
   gloss: {en: Seema (a woman's name)}
+  semantic: [animate]
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
   form: sīmā
 - id: lexeme:station
@@ -1770,6 +1796,7 @@ lexemes:
   pos: PROPN
   feats: {Gender: Masc}
   gloss: {en: Sunil (a man's name)}
+  semantic: [animate]
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
   form: sunīl
 - id: lexeme:sup
@@ -1970,6 +1997,7 @@ lexemes:
   pos: NOUN
   feats: {Gender: Masc}
   gloss: {en: student (a man or boy)}
+  semantic: [animate]
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
   form: vid_yār_thī
 - id: lexeme:vidyarthini
@@ -1977,6 +2005,7 @@ lexemes:
   feats: {Gender: Fem}
   classes: [invariable]
   gloss: {en: student (a woman or girl)}
+  semantic: [animate]
   notes: {en: 'Plural विद्यार्थिनी: a word from Sanskrit in -इनी keeps its ending. Deshpande & Salpekar (1991). REVIEW.'}
   form: vid_yār_thinī
 - id: lexeme:vik
