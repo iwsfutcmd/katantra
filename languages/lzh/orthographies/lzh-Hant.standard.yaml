@@ -20,6 +20,8 @@ writing:
     - { marks: "!", write: "\uFF01" }
     - { marks: ":", write: "\uFF1A" }
     - { marks: ";", write: "\uFF1B" }
+  never:
+    - { word: "^是$", next: "^是$" }  # REVIEW: the pronoun 是 as subject of the later copula 是 (此是霜, never 是是霜)
 # REVIEW (ADR 0148): no `sound`. A written language whose sound the course never asks (ADR 0071): each character's
 # readings are listed per character in three traditions (the pinyin, jyutping and baxter schemes, which state what
 # the characters leave out of them), never a rule of the script. Character variants stay the matching policy above.

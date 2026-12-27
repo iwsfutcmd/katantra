@@ -1777,8 +1777,9 @@ const writes = (text: string, words: string): boolean => new RegExp(`(?<![\\p{L}
 
 /**
  * The lexemes that say what `entry` does but for how far (UD `Deixis`, `DeixisRef`), where what the sentence was asked by
- * leaves that open: another of its part of speech with its other values, of another distance or of none stated, whose
- * gloss has a sense of its own gloss that the prompt writes (jv kuwi, kaé: that; uz bu, shu: this; mr हा, तो: he). None where the
+ * leaves that open: another of its part of speech with its other values, whose gloss has a sense of its own gloss that the
+ * prompt writes (jv kuwi, kaé: that; uz bu, shu: this; mr हा, तो: he). One of the same stated distance too, where the
+ * glosses say the same in brackets (lzh 此, 斯: this; never apc hayda, hayde, this (masculine), this (feminine)). None where the
  * prompt writes what its gloss says in brackets (that (over there)): the distance is decided.
  */
 const otherDistances = (lang: CompiledLanguage, entry: Lexeme, said: Said): readonly string[] => {
@@ -1801,7 +1802,7 @@ const otherDistances = (lang: CompiledLanguage, entry: Lexeme, said: Said): read
     .filter((l) => {
       if (l.id === entry.id || l.pos !== entry.pos) return false;
       const [d, r] = split(l);
-      return d !== far && r === rest && sensesOf(glossOf(l)).some((s) => senses.includes(s));
+      return r === rest && (d !== far || (far !== "[]" && besidesOf(glossOf(l)).join() === besidesOf(gloss).join())) && sensesOf(glossOf(l)).some((s) => senses.includes(s));
     })
     .map((l) => l.id);
 };
