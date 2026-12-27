@@ -122,6 +122,7 @@ the accept sets. Every row is REVIEW.
 | men talabaman <bdi lang="uz-Cyrl">мен талабаман</bdi>: a copula: the pronoun left out | talabaman <bdi lang="uz-Cyrl">талабаман</bdi> |
 | mening kitobim <bdi lang="uz-Cyrl">менинг китобим</bdi>: a possessor pronoun left out | kitobim <bdi lang="uz-Cyrl">китобим</bdi> |
 | otaning kitobi <bdi lang="uz-Cyrl">отанинг китоби</bdi>: a noun possessor: nothing left out | none |
+| singlim ketdi <bdi lang="uz-Cyrl">синглим кетди</bdi>: composed (open): a noun without -lar is no plural, so its verb takes none | none |
 
 ## A noun put in another's place
 

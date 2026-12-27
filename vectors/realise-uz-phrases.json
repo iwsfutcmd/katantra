@@ -3776,6 +3776,54 @@
    "note": "*ota,gen>2:nmod:poss *kitob,poss-3,nom: a noun possessor: nothing left out."
   },
   {
+   "id": "phrase-variants/uz/open-noun",
+   "op": "phrase-variants",
+   "args": {
+    "lang": "uz",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:singil",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:poss-1sg"
+       },
+       {
+        "lexeme": "lexeme:nom"
+       }
+      ],
+      "head": 2,
+      "rel": "nsubj"
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ketmoq",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:past"
+       },
+       {
+        "lexeme": "lexeme:p3"
+       }
+      ]
+     }
+    ],
+    "spellings": false,
+    "open": true
+   },
+   "expected": {
+    "ok": true,
+    "value": []
+   },
+   "note": "*singil,poss-1sg,nom>2:nsubj *ketmoq,past,p3: composed (open): a noun without -lar is no plural, so its verb takes none."
+  },
+  {
    "id": "phrase-puts/uz/drink",
    "op": "phrase-puts",
    "args": {

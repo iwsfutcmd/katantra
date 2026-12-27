@@ -1810,7 +1810,7 @@ const isRelation = (b: DropBefore): b is { readonly rel: string } => typeof (b a
  * values and glosses put in its base's place (chg biz, bizlär: what the prompt cannot decide). With `open` (a phrase no
  * tag of its own decides: a composed sentence, ADR 0171), a word that leaves open a value its host marks and its category
  * has (language.yaml `dimensions` or `lexical`: apc ana, the speaker's gender) is given each of the feature's values,
- * its host marking each (ana fer7an, ana fer7ane); an authored sentence says the speaker with its `persons` tag. Their
+ * its host marking each (ana fer7an, ana fer7ane), but one a bound lexeme would bring it (uz -lar: `broughtOnto`); an authored sentence says the speaker with its `persons` tag. Their
  * combinations, the fewest changes first; the phrase itself and repeats left out. The words are a phrase whole, with
  * their relations.
  */
@@ -1852,6 +1852,13 @@ const openingsOf = (lang: CompiledLanguage, words: readonly PhraseWord[], made: 
   }
   return [...out];
 };
+
+/**
+ * Whether a bound lexeme brings a value onto words of a part of speech (uz -lar, a noun's plural): a word written without
+ * it does not leave the value open, but has it not (uz bola keldi, never bola keldilar).
+ */
+const broughtOnto = (lang: CompiledLanguage, pos: NonNullable<Lexeme["pos"]>, feature: string, value: string): boolean =>
+  [...lang.lexemes.values()].some((l) => l.on !== undefined && l.realises?.[feature] === value && [l.on, ...(l.on.or ?? [])].some((c) => c.pos?.includes(pos) === true));
 
 /** `phraseVariants` of the phrase with the values `opened` on its words; that phrase itself first, where any are. */
 const variantsWith = (lang: CompiledLanguage, words: readonly PhraseWord[], given: Pick<RealiseOptions, "blocking" | "pinned" | "spellings"> & { readonly open?: boolean }, opened: ReadonlyMap<number, Opened>): Result<readonly PhraseVariant[], PhraseError> => {
@@ -1907,7 +1914,7 @@ const variantsWith = (lang: CompiledLanguage, words: readonly PhraseWord[], give
       const has = new Set([...(lang.declared.dimensions?.[entry.pos] ?? []), ...(lang.declared.lexical?.[entry.pos] ?? [])]);
       for (const from of Object.keys(c.marks)) {
         if (values[from] !== undefined || !has.has(from)) continue;
-        for (const v of lang.declared.features?.[from] ?? []) choices.push({ drop: false, give: { [from]: v } });
+        for (const v of lang.declared.features?.[from] ?? []) if (!broughtOnto(lang, entry.pos, from, v)) choices.push({ drop: false, give: { [from]: v } });
       }
     }
     // Left out anywhere, or only where the word has the values of `where` and stands on the side `at` of its host (bar:
