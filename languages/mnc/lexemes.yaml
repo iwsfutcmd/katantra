@@ -360,7 +360,7 @@ lexemes:
   form: bujan
 - id: lexeme:bukūri
   pos: PROPN
-  semantic: [person]  # REVIEW
+  semantic: [person, place]  # REVIEW
   gloss: {en: Bukūri (a mountain east of Changbaishan)}
   form: Bukūri
 - id: lexeme:bulhūri

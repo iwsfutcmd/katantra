@@ -1151,6 +1151,489 @@
    "note": "*ce,be.acc>2:obj *tuwambi,impf."
   },
   {
+   "id": "realise/mnc/phrase/stated/predicate",
+   "op": "realise-phrase",
+   "args": {
+    "lang": "mnc",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ahūn"
+       }
+      ],
+      "head": 4,
+      "rel": "nsubj"
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:mergen"
+       }
+      ],
+      "head": 3,
+      "rel": "amod"
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:niyalma"
+       }
+      ],
+      "head": 4,
+      "rel": "xcomp"
+     },
+     {
+      "n": 4,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ombi",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:impf"
+       }
+      ]
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": [
+     {
+      "n": 1,
+      "added": [],
+      "removed": [],
+      "realisation": {
+       "form": "ahūn"
+      }
+     },
+     {
+      "n": 2,
+      "added": [],
+      "removed": [],
+      "realisation": {
+       "form": "mergen"
+      }
+     },
+     {
+      "n": 3,
+      "added": [],
+      "removed": [],
+      "realisation": {
+       "form": "niyalma"
+      }
+     },
+     {
+      "n": 4,
+      "added": [],
+      "removed": [],
+      "realisation": {
+       "form": "o+mbi"
+      }
+     }
+    ]
+   },
+   "note": "ahūn>4:nsubj mergen>3:amod niyalma>4:xcomp *ombi,impf."
+  },
+  {
+   "id": "realise/mnc/phrase/stated/age",
+   "op": "realise-phrase",
+   "args": {
+    "lang": "mnc",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:bi",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:nom"
+       }
+      ],
+      "head": 4,
+      "rel": "nsubj"
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:orin"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:se"
+       }
+      ],
+      "head": 4,
+      "rel": "compound:lvc"
+     },
+     {
+      "n": 4,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ombi",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:prf"
+       }
+      ]
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": [
+     {
+      "n": 1,
+      "added": [],
+      "removed": [],
+      "realisation": {
+       "form": "bi"
+      }
+     },
+     {
+      "n": 2,
+      "added": [],
+      "removed": [],
+      "realisation": {
+       "form": "orin"
+      }
+     },
+     {
+      "n": 3,
+      "added": [],
+      "removed": [],
+      "realisation": {
+       "form": "se"
+      }
+     },
+     {
+      "n": 4,
+      "added": [],
+      "removed": [],
+      "realisation": {
+       "form": "o+ho"
+      }
+     }
+    ]
+   },
+   "note": "*bi,nom>4:nsubj orin se>4:compound:lvc *ombi,prf."
+  },
+  {
+   "id": "realise/mnc/phrase/stated/predicate-thing",
+   "op": "realise-phrase",
+   "args": {
+    "lang": "mnc",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ama"
+       }
+      ],
+      "head": 3,
+      "rel": "nsubj"
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:boo"
+       }
+      ],
+      "head": 3,
+      "rel": "xcomp"
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ombi",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:impf"
+       }
+      ]
+     }
+    ]
+   },
+   "expected": {
+    "ok": false,
+    "error": {
+     "kind": "word",
+     "n": 2,
+     "error": {
+      "kind": "attach",
+      "lexeme": "lexeme:boo",
+      "semantic": "person"
+     }
+    }
+   },
+   "note": "ama>3:nsubj boo>3:xcomp *ombi,impf: word."
+  },
+  {
+   "id": "realise/mnc/phrase/stated/addressed",
+   "op": "realise-phrase",
+   "args": {
+    "lang": "mnc",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:mafa"
+       }
+      ],
+      "head": 4,
+      "rel": "vocative"
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:si"
+       }
+      ],
+      "head": 4,
+      "rel": "nsubj"
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:se"
+       }
+      ],
+      "head": 4,
+      "rel": "compound:lvc"
+     },
+     {
+      "n": 4,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ombi",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:prf"
+       }
+      ]
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": [
+     {
+      "n": 1,
+      "added": [],
+      "removed": [],
+      "realisation": {
+       "form": "mafa"
+      }
+     },
+     {
+      "n": 2,
+      "added": [],
+      "removed": [],
+      "realisation": {
+       "form": "si"
+      }
+     },
+     {
+      "n": 3,
+      "added": [],
+      "removed": [],
+      "realisation": {
+       "form": "se"
+      }
+     },
+     {
+      "n": 4,
+      "added": [],
+      "removed": [],
+      "realisation": {
+       "form": "o+ho"
+      }
+     }
+    ]
+   },
+   "note": "mafa>4:vocative si>4:nsubj se>4:compound:lvc *ombi,prf."
+  },
+  {
+   "id": "realise/mnc/phrase/stated/which",
+   "op": "realise-phrase",
+   "args": {
+    "lang": "mnc",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:manju"
+       }
+      ],
+      "head": 2,
+      "rel": "nmod"
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:gisun"
+       }
+      ]
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": [
+     {
+      "n": 1,
+      "added": [],
+      "removed": [],
+      "realisation": {
+       "form": "Manju"
+      }
+     },
+     {
+      "n": 2,
+      "added": [],
+      "removed": [],
+      "realisation": {
+       "form": "gisun"
+      }
+     }
+    ]
+   },
+   "note": "manju>2:nmod gisun."
+  },
+  {
+   "id": "realise/mnc/phrase/stated/demonstrative",
+   "op": "realise-phrase",
+   "args": {
+    "lang": "mnc",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ere"
+       }
+      ],
+      "head": 2,
+      "rel": "det"
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:etuku"
+       }
+      ],
+      "head": 3,
+      "rel": "nsubj"
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:sain"
+       }
+      ]
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": [
+     {
+      "n": 1,
+      "added": [],
+      "removed": [],
+      "realisation": {
+       "form": "ere"
+      }
+     },
+     {
+      "n": 2,
+      "added": [],
+      "removed": [],
+      "realisation": {
+       "form": "etuku"
+      }
+     },
+     {
+      "n": 3,
+      "added": [],
+      "removed": [],
+      "realisation": {
+       "form": "sain"
+      }
+     }
+    ]
+   },
+   "note": "ere>2:det etuku>3:nsubj sain."
+  },
+  {
+   "id": "realise/mnc/phrase/stated/demonstrative-pronoun",
+   "op": "realise-phrase",
+   "args": {
+    "lang": "mnc",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:bi",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:nom"
+       }
+      ],
+      "head": 2,
+      "rel": "det"
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:etuku"
+       }
+      ]
+     }
+    ]
+   },
+   "expected": {
+    "ok": false,
+    "error": {
+     "kind": "word",
+     "n": 1,
+     "error": {
+      "kind": "attach",
+      "lexeme": "lexeme:bi",
+      "rel": "det"
+     }
+    }
+   },
+   "note": "*bi,nom>2:det etuku: word."
+  },
+  {
    "id": "realise/mnc/phrase/refused/after",
    "op": "realise-phrase",
    "args": {
@@ -1621,6 +2104,127 @@
     }
    },
    "note": "frame-where: where, by de: nothing marked, no head found."
+  },
+  {
+   "id": "find-heads/mnc/demonstrative",
+   "op": "find-heads",
+   "args": {
+    "lang": "mnc",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ere"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:boo"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:amba"
+       }
+      ]
+     }
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "found": [
+      {
+       "n": 2,
+       "head": 3,
+       "rel": "nsubj"
+      }
+     ],
+     "unsettled": []
+    }
+   },
+   "note": "demonstrative: a demonstrative before its noun is no subject: nothing marked, no head found."
+  },
+  {
+   "id": "find-heads/mnc/two-subjects",
+   "op": "find-heads",
+   "args": {
+    "lang": "mnc",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ama"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:susai"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:se"
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ombi",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:prf"
+       }
+      ]
+     }
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "found": [],
+     "unsettled": [
+      {
+       "n": 1,
+       "heads": [
+        {
+         "head": 4,
+         "rel": "nsubj"
+        }
+       ]
+      },
+      {
+       "n": 3,
+       "heads": [
+        {
+         "head": 4,
+         "rel": "nsubj"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "note": "two-subjects: two nouns for ombi's one slot: stated on the tokens: nothing marked, no head found."
   }
  ]
 }

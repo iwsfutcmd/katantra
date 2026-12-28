@@ -97,7 +97,33 @@ phrase:
       - rel: obj
         as: {Case: Acc}
         pos: [VERB]
+      # A demonstrative before its noun (ere etuku, these clothes), stated on the token: alone before a predicate it is the
+      # subject (ere sain). REVIEW (nabu#715).
+      - rel: det
+        at: before
+        among: ['lexeme:ere', 'lexeme:tere']
+        pos: [NOUN]
     notes: {en: 'A pronoun before its verb or predicate is its subject, as it stands: the nominative is unmarked, and only bi and be have a form of their own for it (bi genembi beside min-; si genembi), so a subject governs no case here; before a noun in the genitive, its owner (mini boo); in the accusative, the object of its verb (mimbe tuwambi). The case is written as one word with the pronoun (Gorelova pp. 216-219). Nothing is marked on the head.'}
+  # What a bare noun is besides a subject or an object, which its verb's frame finds: stated on the token. REVIEW (nabu#715).
+  NOUN:
+    'on':
+      rel: xcomp
+      at: before
+      pos: [VERB]
+      semantic: person
+      or:
+      # How old someone is: se says it and ombi is light, UD's `compound:lvc`; se alone, so no other noun is put for it.
+      - rel: 'compound:lvc'
+        at: before
+        pos: [VERB]
+        among: ['lexeme:se']
+      - rel: vocative
+        pos: [VERB]
+        semantic: person
+    notes: {en: 'What someone becomes, or how old they are, stands bare before ombi (niyalma ombi; bi orin se oho); someone addressed stands first (mafa, si udu se oho?).'}
+  PROPN:
+    'on': {rel: nmod, at: before, pos: [NOUN]}
+    notes: {en: 'A name before a noun says which (Manju gisun, Bukūri alin).'}
   # What stands with a noun, which tells its place in the clause (katantra#8). REVIEW.
   ADP:
     'on': {rel: case, at: after, pos: [NOUN, PROPN, PRON]}

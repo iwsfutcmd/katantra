@@ -101,6 +101,17 @@ for (const [key, title, make] of TABLES) {
   out += `\n## ${title}\n\n| pronoun | | the phrase |\n|---|---|---|\n`;
   for (const [p, k, gloss] of PRONOUNS) out += `| ${p} | ${gloss} | ${phrase(`${key}/${p}`, make(p, k))} |\n`;
 }
+out += `\n## Relations stated on the token\n\nA bare noun's place that no frame tells (nabu#715). REVIEW.\n\n| | |\n|---|---|\n`;
+const STATED = [
+  ["predicate", "ahūn>4:nsubj mergen>3:amod niyalma>4:xcomp *ombi,impf", "What someone becomes: `xcomp` of ombi."],
+  ["age", "*bi,nom>4:nsubj orin se>4:compound:lvc *ombi,prf", "How old someone is: `compound:lvc`, se alone."],
+  ["predicate-thing", "ama>3:nsubj boo>3:xcomp *ombi,impf", "Of a person, never a thing."],
+  ["addressed", "mafa>4:vocative si>4:nsubj se>4:compound:lvc *ombi,prf", "Someone addressed."],
+  ["which", "manju>2:nmod gisun", "A name before a noun says which."],
+  ["demonstrative", "ere>2:det etuku>3:nsubj sain", "A demonstrative before its noun."],
+  ["demonstrative-pronoun", "*bi,nom>2:det etuku", "No other pronoun stands so."],
+] as const;
+for (const [key, spec, why] of STATED) out += `| ${phrase(`stated/${key}`, spec)} | ${why} |\n`;
 out += `\n## What the rules refuse\n\n| | |\n|---|---|\n`;
 const refused = [
   ["after", "*genembi,impf *bi,nom>1:nsubj", "A subject after its verb: a subject stands before its head (`at: before`)."],
@@ -126,6 +137,8 @@ const FOUND = [
   ["frame-be", "ama bithe be.acc *hūlambi,impf", "an object with be"],
   ["frame-pronoun", "i honin *sabumbi,prf", "a pronoun with no case is the subject, so the noun is the object"],
   ["frame-where", "ama boo de bi.ex", "where, by de"],
+  ["demonstrative", "ere boo amba", "a demonstrative before its noun is no subject"],
+  ["two-subjects", "ama susai se *ombi,prf", "two nouns for ombi's one slot: stated on the tokens"],
 ] as const;
 for (const [id, spec, why] of FOUND) {
   const words = parsePhrase(spec);

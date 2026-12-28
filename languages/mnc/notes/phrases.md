@@ -48,6 +48,20 @@ shorthand into its address: `#/mnc/mnc-Latn/mollendorff/phrases/w=*bi,nom>2:nsub
 | suwe | you (several) | suwembe tuwambi <bdi lang="mnc-Mong">ᠰᡠᠸᡝᠮᠪᡝ ᡨᡠᠸᠠᠮᠪᡳ</bdi> |
 | ce | they | cembe tuwambi <bdi lang="mnc-Mong">ᠴᡝᠮᠪᡝ ᡨᡠᠸᠠᠮᠪᡳ</bdi> |
 
+## Relations stated on the token
+
+A bare noun's place that no frame tells (nabu#715). REVIEW.
+
+| | |
+|---|---|
+| ahūn mergen niyalma ombi <bdi lang="mnc-Mong">ᠠᡥᡡᠨ ᠮᡝᡵᡤᡝᠨ ᠨᡳᠶᠠᠯᠮᠠ ᠣᠮᠪᡳ</bdi> | What someone becomes: `xcomp` of ombi. |
+| bi orin se oho <bdi lang="mnc-Mong">ᠪᡳ ᠣᡵᡳᠨ ᠰᡝ ᠣᡥᠣ</bdi> | How old someone is: `compound:lvc`, se alone. |
+| ✗ attach boo | Of a person, never a thing. |
+| mafa si se oho <bdi lang="mnc-Mong">ᠮᠠᡶᠠ ᠰᡳ ᠰᡝ ᠣᡥᠣ</bdi> | Someone addressed. |
+| Manju gisun <bdi lang="mnc-Mong">ᠮᠠᠨᠵᡠ ᡤᡳᠰᡠᠨ</bdi> | A name before a noun says which. |
+| ere etuku sain <bdi lang="mnc-Mong">ᡝᡵᡝ ᡝᡨᡠᡴᡠ ᠰᠠᡳᠨ</bdi> | A demonstrative before its noun. |
+| ✗ attach bi | No other pronoun stands so. |
+
 ## What the rules refuse
 
 | | |
@@ -70,3 +84,5 @@ object stands next to its verb or has be, the subject before it (REVIEW, #8).
 | an object with be | `ama bithe be.acc *hūlambi,impf` | 1 → 4 nsubj, 2 → 4 obj | none |
 | a pronoun with no case is the subject, so the noun is the object | `i honin *sabumbi,prf` | 1 → 3 nsubj, 2 → 3 obj | none |
 | where, by de | `ama boo de bi.ex` | 1 → 4 nsubj, 2 → 4 obl | none |
+| a demonstrative before its noun is no subject | `ere boo amba` | 2 → 3 nsubj | none |
+| two nouns for ombi's one slot: stated on the tokens | `ama susai se *ombi,prf` | none | 1, 3 |
