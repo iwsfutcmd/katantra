@@ -19113,6 +19113,63 @@
     }
    },
    "note": "rule:chg-fleeting-y (y), in سودور sudur (s.cv02.8)."
+  },
+  {
+   "id": "realise/chg/ezafe/takes",
+   "op": "realise-token",
+   "args": {
+    "lang": "chg",
+    "lexemes": [
+     {
+      "lexeme": "lexeme:sultan",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:nom"
+     },
+     {
+      "lexeme": "lexeme:ezafe"
+     }
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "su̦lṭān+-i̦",
+     "status": "given",
+     "steps": []
+    }
+   },
+   "note": "sulṭān-i ʿālam (Eckmann 1966 § 51, p. 103): a word marked as taking the ezafe (class ezafe)."
+  },
+  {
+   "id": "realise/chg/ezafe/refuses",
+   "op": "realise-token",
+   "args": {
+    "lang": "chg",
+    "lexemes": [
+     {
+      "lexeme": "lexeme:pichaq",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:nom"
+     },
+     {
+      "lexeme": "lexeme:ezafe"
+     }
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": false,
+    "error": {
+     "kind": "form",
+     "lexeme": "lexeme:ezafe"
+    }
+   },
+   "note": "never pičaq-i: a word not marked has no ezafe (Nabu's ADR 0176; #7)."
   }
  ]
 }

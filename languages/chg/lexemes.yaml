@@ -296,6 +296,7 @@ lexemes:
   readings: {schluessel: aš}
 - id: lexeme:ashab
   pos: NOUN
+  classes: [ezafe]
   semantic: [person]  # REVIEW
   gloss: {en: companions}
   form: "aṣḥāb"
@@ -364,6 +365,7 @@ lexemes:
   readings: {schluessel: aw}
 - id: lexeme:awaz
   pos: NOUN
+  classes: [ezafe]
   semantic: [saying]  # REVIEW
   gloss: {en: 'sound, voice'}
   notes: {en: āwāz-i ḫoš "a pleasant voice".}
@@ -915,6 +917,7 @@ lexemes:
   readings: {schluessel: Daqyānūs}
 - id: lexeme:dargah
   pos: NOUN
+  classes: [ezafe]
   semantic: [place]  # REVIEW
   gloss: {en: court; presence (of a king or of God)}
   notes: {en: dargāh-i ḥaqq "the presence of God".}
@@ -1057,9 +1060,11 @@ lexemes:
   gloss: {en: 'ezafe: the -i that links a noun to what describes or owns it'}
   notes: {en: 'The link of a Persian-style noun phrase: ḥażrat-i Ādam "the great Adam", āwāz-i ḫoš "a pleasant voice", dargāh-i ḥaqq "the presence of God". The script does not write it after a consonant; after a final ه it is a hamza on the ه (شجرهٔ šajarah-i); after a vowel it is -ye.'}
   allomorphs:
+  - {none: true, after: {notClass: ezafe}}  # none on a word not marked as taking it (language.yaml `classes`): never aṭ-i. REVIEW (#7)
   - {form: "-i\u0326"}  # REVIEW: S 10.4 (p. 77): unwritten (after a final he, its hamza is the stem's: šajarahʾ, شجرهٔ)
 - id: lexeme:faqir
   pos: NOUN
+  classes: [ezafe]
   semantic: [person]  # REVIEW
   gloss: {en: poor man; the humble one}
   form: "faqīr"
@@ -1229,6 +1234,7 @@ lexemes:
   readings: {schluessel: ḥayrān}
 - id: lexeme:hazrat
   pos: NOUN
+  classes: [ezafe]
   semantic: [person]  # REVIEW
   gloss: {en: 'His Holiness, the great (before the name of a prophet or saint)'}
   notes: {en: 'With the ezafe: ḥażrat-i Ādam "the great Adam". Translations usually leave it out.'}
@@ -1249,6 +1255,7 @@ lexemes:
   readings: {schluessel: ḥujra}
 - id: lexeme:ibn
   pos: NOUN
+  classes: [ezafe]
   semantic: [person]  # REVIEW
   gloss: {en: 'son (of), in names'}
   notes: {en: 'ʿĀj ibn-i ʿAnūq "ʿĀj, son of ʿAnūq".'}
@@ -1668,6 +1675,7 @@ lexemes:
   - {form: "ki\u0329ši", free: true, spelled: {chg-Arab/standard: ["کیشی"]}}  # REVIEW: a scribe's other spelling, or the course's other reading of it
 - id: lexeme:kitab
   pos: NOUN
+  classes: [ezafe]
   semantic: [text]  # REVIEW
   gloss: {en: book}
   form: "kitāb"
@@ -1833,6 +1841,7 @@ lexemes:
   readings: {schluessel: mājarā}
 - id: lexeme:malik
   pos: NOUN
+  classes: [ezafe]
   semantic: [person]  # REVIEW
   gloss: {en: king}
   form: "malik"
@@ -2267,6 +2276,7 @@ lexemes:
   - {form: "\u00B7lAr", free: true}  # REVIEW: after a half-space, as the course writes it
 - id: lexeme:padishah
   pos: NOUN
+  classes: [ezafe]
   semantic: [person]  # REVIEW
   gloss: {en: 'king, ruler, emperor'}
   notes: {en: 'The scribes write p as پ, ب or ف: پادشاه, بادشاه, فادشاه are one word. Schluessel writes the ف one ṗādišāh.'}
@@ -2528,6 +2538,7 @@ lexemes:
   readings: {schluessel: qara}
 - id: lexeme:qasaba
   pos: NOUN
+  classes: [ezafe]
   semantic: [place]  # REVIEW
   gloss: {en: town; fortress town}
   form: "qaṣaba"
@@ -2753,6 +2764,7 @@ lexemes:
   readings: {schluessel: rū-ba-rū}
 - id: lexeme:ruy
   pos: NOUN
+  classes: [ezafe]
   semantic: [body]  # REVIEW
   gloss: {en: face (Persian)}
   notes: {en: rūy-i ʿālam "the face of the world".}
@@ -2782,6 +2794,7 @@ lexemes:
   readings: {schluessel: safar}
 - id: lexeme:sajdat
   pos: NOUN
+  classes: [ezafe]
   semantic: [event]  # REVIEW
   gloss: {en: prostrations (in prayer)}
   form: "sajdāt"
@@ -2915,6 +2928,7 @@ lexemes:
   readings: {schluessel: šaharī}
 - id: lexeme:shajara
   pos: NOUN
+  classes: [ezafe]
   semantic: [nature, text]  # REVIEW
   gloss: {en: 'tree; family tree, genealogy'}
   form: "šajara"
@@ -3059,6 +3073,7 @@ lexemes:
   - {form: "sü\u035B\u1E8F", free: true}  # REVIEW: the same written with its damma (سُوی)
 - id: lexeme:sultan
   pos: NOUN
+  classes: [ezafe]
   semantic: [person]  # REVIEW
   gloss: {en: sultan}
   form: "su\u0326lṭān"
@@ -3138,6 +3153,7 @@ lexemes:
   readings: {schluessel: ṭaraf}
 - id: lexeme:tarikh
   pos: NOUN
+  classes: [ezafe]
   semantic: [time, text]  # REVIEW
   gloss: {en: 'date, year (of an era); history'}
   notes: {en: 'tārīḫ-i 899 "the year 899", with the ezafe. Dates count the years of the Hijra (899 is 1494 CE).'}
