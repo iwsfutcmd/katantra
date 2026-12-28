@@ -30,6 +30,7 @@ its lexemes apart by commas, the base marked *, then `>head:rel`).
 | mucho gusto, a formula (#13) | <bdi lang="es-Latn-CU">mucho gusto</bdi> |
 | a name that is plural (#13) | <bdi lang="es-Latn-CU">los Industriales</bdi> |
 | como before what is compared, as a preposition (#13) | <bdi lang="es-Latn-CU">canta como él</bdi> |
+| someone addressed by what someone dear is called (#13) | <bdi lang="es-Latn-CU">cantas mi vida</bdi> |
 | a reflexive pronoun of another person is no reflexive (#13) | ✗ twice Person (te, levantarse) |
 
 ## hablo, hablas, habla: a regular verb (hablar, to speak)
@@ -156,6 +157,7 @@ and another noun may stand in the preposition's place for it. The source states 
 | al, a word of its own, holds the article | <bdi lang="es-Latn-CU">al parque</bdi> |
 | refused: al before a feminine noun (`fits`) | ✗ twice Gender (al, casa) |
 | refused: after its noun | ✗ attach en (at before) |
+| refused: a street is not addressed (`vocative`, nabu#586) | ✗ attach calle |
 
 ## What the rules refuse
 

@@ -141,9 +141,14 @@ phrase:
       # person and it would be taken for the subject (pero tenía un patio grande: the house had it). REVIEW (#472).
       - rel: obj
         pos: [VERB]
-      # Someone addressed (¿Quieres café, primo?), stated on the token: it marks nothing. REVIEW (#30).
+      # Someone addressed (¿Quieres café, primo?), stated on the token: it marks nothing. A person, or what someone dear is
+      # called (mi vida), so no other noun is put there (never mi calle). REVIEW (#30, nabu#586).
       - rel: vocative
         pos: [VERB, AUX]
+        semantic: person
+      - rel: vocative
+        pos: [VERB, AUX]
+        among: ['lexeme:amor', 'lexeme:corazón', 'lexeme:vida']
       # A complement with a word of its own before it (en otro país; tan bien como Abuela), stated on the token. REVIEW (#30).
       - rel: obl
         pos: [VERB, AUX]

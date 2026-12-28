@@ -246,6 +246,91 @@
    "note": "*cantar,pres,3sg como.like>3:case él>1:obl."
   },
   {
+   "id": "realise/es/phrase/mi-vida",
+   "op": "realise-phrase",
+   "args": {
+    "lang": "es",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:cantar",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:pres"
+       },
+       {
+        "lexeme": "lexeme:2sg"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:mi",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:fem"
+       },
+       {
+        "lexeme": "lexeme:sg"
+       }
+      ],
+      "head": 3,
+      "rel": "det"
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:vida",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:sg"
+       }
+      ],
+      "head": 1,
+      "rel": "vocative"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": [
+     {
+      "n": 1,
+      "added": [],
+      "removed": [],
+      "realisation": {
+       "form": "cant+as"
+      }
+     },
+     {
+      "n": 2,
+      "added": [],
+      "removed": [],
+      "realisation": {
+       "form": "mi"
+      }
+     },
+     {
+      "n": 3,
+      "added": [],
+      "removed": [],
+      "realisation": {
+       "form": "vida"
+      }
+     }
+    ]
+   },
+   "note": "*cantar,pres,2sg *mi,fem,sg>3:det *vida,sg>1:vocative."
+  },
+  {
    "id": "realise/es/phrase/yo-te-levanto",
    "op": "realise-phrase",
    "args": {
@@ -5721,6 +5806,74 @@
     }
    },
    "note": "*casa,sg en>1:case: word."
+  },
+  {
+   "id": "realise/es/phrase/preposition/refused/mi-calle",
+   "op": "realise-phrase",
+   "args": {
+    "lang": "es",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:cantar",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:pres"
+       },
+       {
+        "lexeme": "lexeme:2sg"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:mi",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:fem"
+       },
+       {
+        "lexeme": "lexeme:sg"
+       }
+      ],
+      "head": 3,
+      "rel": "det"
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:calle",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:sg"
+       }
+      ],
+      "head": 1,
+      "rel": "vocative"
+     }
+    ]
+   },
+   "expected": {
+    "ok": false,
+    "error": {
+     "kind": "word",
+     "n": 3,
+     "error": {
+      "kind": "attach",
+      "lexeme": "lexeme:calle",
+      "semantic": "person"
+     }
+    }
+   },
+   "note": "*cantar,pres,2sg *mi,fem,sg>3:det *calle,sg>1:vocative: word."
   },
   {
    "id": "realise/es/phrase/refused/gender",
