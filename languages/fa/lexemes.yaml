@@ -402,9 +402,7 @@ lexemes:
   # REVIEW: the copula's infinitive is its form (its allomorphs are its present's: است, هست, ست)
   - {feats: {VerbForm: Inf}, form: بودَن, status: listed, statement: {author: 'llm:claude@rules-fa', status: draft}}
   allomorphs:
-  - {form: هَست, before: {feats: {Person: '1'}}, spelled: {fa-Arab/standard: [هست]}}  # REVIEW: Yousef p. 183: هستم, هستیم before an ending
-  - {form: هَست, before: {feats: {Person: '2'}}, spelled: {fa-Arab/standard: [هست]}}  # هستی, هستید
-  - {form: هَست, before: {feats: {Number: Plur, Person: '3'}}, spelled: {fa-Arab/standard: [هست]}}  # هستند; the 3sg is است
+  - {form: هَست, before: {startsIn: '.*'}, spelled: {fa-Arab/standard: [هست]}}  # REVIEW: Yousef p. 183: هستم, هستی, هستند before an ending that is heard; the 3sg has none, and is است (ADR 0167)
   - {form: ست, after: {endsIn: '.[اوی]'}, spelled: {fa-Arab/standard: [ست]}}
   - {form: اَست, spelled: {fa-Arab/standard: [است]}}
 - id: lexeme:chahar

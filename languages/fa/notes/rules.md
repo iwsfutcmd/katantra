@@ -102,8 +102,9 @@ brought by lexemes, and the cells no ending writes are zeros. Every line is REVI
   no mood of its own: a paradigm's 2sg subjunctive cell shows ببینی, and the one imperative token keeps its own form.
 - **The copula**: its negative نیست is `neg` + budan, which the listed form covers (as a broken plural covers its
   lexemes); هست, its independent version, is budan + `long` (Variant=Long; the course's existential-hast is still a
-  lexeme the sentences `use`, written by no token: question 2 below). Its present stem هست is chosen by the person
-  (`before: {feats: …}`: هستم, هستی, هستند; است in the 3sg) instead of "something follows", which a zero would satisfy.
+  lexeme the sentences `use`, written by no token: question 2 below). Its present stem is هست before an ending
+  that is heard (هستم, هستی, هستند) and است where none is, the 3sg's being a zero: `before: {startsIn: '.*'}`, a sound's
+  condition and no longer the person's (ADR 0167, #9, 2026-12-28).
   Its infinitive is listed (بودن), since its allomorphs are its present's.
 - **داشتن stores `Aspect: Imp`**: with the merge every verb has every cell its category lists, and داشتن took mi- and be-
   (nemi-dāram, be-dāram: not Persian). Yousef: "to have (no mi- in pres. and progressive tenses)" (p. 210; p. 224; p. 232, its
