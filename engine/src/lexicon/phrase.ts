@@ -1957,6 +1957,10 @@ const variantsWith = (lang: CompiledLanguage, words: readonly PhraseWord[], give
       if (others.length > 0) axes.push({ n: word.n, head: word.n, gives: false, choices: [{ drop: false }, ...others.map((alike) => ({ drop: false, alike }))] });
     }
   }
+  // Nor two the sentence sets apart made one (chg bu šahr ul šahrdin kičikräk: this town is smaller than that, never šu
+  // on both sides, #28).
+  const pointers = axes.map((x) => lexemeId(baseOf(words.find((w) => w.n === x.n) as PhraseWord)?.lexeme ?? ""));
+  const merged = (combo: readonly VariantChoice[]): boolean => new Set(pointers.map((id, i) => combo[i]?.alike ?? id)).size < new Set(pointers).size;
   for (const r of made.value) {
     const word = words.find((w) => w.n === r.n);
     const base = word === undefined ? undefined : baseOf(word);
@@ -2044,6 +2048,7 @@ const variantsWith = (lang: CompiledLanguage, words: readonly PhraseWord[], give
     // With no change, the phrase itself; but where a word may take other values (`gives`), the course may have written
     // them, and no change is then the phrase in full.
     if (combo.every((c) => changes(c) === 0) && !axes.some((a) => a.gives)) continue;
+    if (merged(combo)) continue;
     const leave = new Map<number, Record<string, string | undefined>>();
     let put = words;
     combo.forEach((c, i) => {
