@@ -732,7 +732,7 @@ lexemes:
   form: huast
 - id: lexeme:huckn
   pos: VERB
-  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal]}}  # REVIEW (katantra#8)
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal]}, obl: {pos: [NOUN, PROPN], case: ['lexeme:in', 'lexeme:af'], expects: [place, nature, vehicle, artefact]}}  # REVIEW (katantra#8)
   gloss: {en: to sit}
   notes: {en: Huckn is to sit. Huck di her! Sit down (here)!}
   form: huck
