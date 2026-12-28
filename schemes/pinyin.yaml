@@ -37,3 +37,50 @@ correspondences:
   - { says: ō, written: [""], kind: fixed, loses: [ó, ǒ, ò] }
   - { says: ū, written: [""], kind: fixed, loses: [ú, ǔ, ù] }
   - { says: ǖ, written: [""], kind: fixed, loses: [ǘ, ǚ, ǜ] }
+# How it is said in Beijing: Wiedenhof 2015, the consonants pp. 35-38, the finals pp. 39-46, er p. 48, the tones pp. 15-16 as
+# they are said alone (the third 214). His palatals are written here as tɕ tɕʰ ɕ, where he has c͡ç c͡çʰ ç, and affricates with
+# no tie. The -i of zi and zhi is a syllabic z and ʐ. A syllable with no mark has the neutral tone, whose pitch the one before
+# it decides: no contour is written, and its e is ə. What a tone does beside another (nǐ hǎo) and the suffix -r are not here.
+# REVIEW
+rewrites:
+  ipa:
+    fold: cmn-Latn
+    decompose: true
+    takes:
+      pieces: "((e{T}?r|{R}?(a{T}?(i|o|n|ng)?|e{T}?(i|n|ng)?|o{T}?(u|ng)?)|({R}|[jqx])i({T}?(n|ng)?|a{T}?(i|o|n|ng)?|e{T}?|u{T}?|o{T}?ng)|{R}u({T}?n?|i{T}?|a{T}?(i|n|ng)?|o{T}?)|([nl]u\u0308|[jqxy]u)({T}?n?|e{T}?|a{T}?n)|y(i{T}?(n|ng)?|a{T}?(i|o|n|ng)?|e{T}?|o{T}?(u|ng)?)|w(u{T}?|o{T}?|a{T}?(i|n|ng)?|e{T}?(i|n|ng)))( |$))"
+      else: syllables of Pinyin, each with its tone's mark or none, a space apart
+    sets:
+      R: "[bpmfdtnlgkh{zh}{ch}{sh}rzcs]"
+      I: "[bpmfdtnlgkhjqx{zh}{ch}{sh}rzcsyw]"
+      T: "[\u0304\u0301\u030C\u0300]"
+      E: "[ionur{ng}]"
+      F: "[a{ai}{ao}{an}{ang}e{ei}{en}{eng}{er}o{ou}{ong}i{in}{ing}{ia}{iao}{ian}{iang}{iai}{ie}{iou}{iu}{io}{iong}u{un}{ui}{uei}{uen}{ueng}{ua}{uai}{uan}{uang}{uo}ü{ün}{üe}{üan}]"
+    rules:
+      # The mark is said of the whole syllable: it goes to the end.
+      - { find: "{T}{E}", to: "{E}{T}", before: "( |$)" }
+      # y and w, and the u after j q x y, as the finals they stand for.
+      - { find: "yu", at: start, to: ü }
+      - { find: "yi", at: start, to: i }
+      - { find: "wu", at: start, to: u }
+      - { find: "[yw]", at: start, map: { y: i, w: u } }
+      - { find: "u\u0308", to: ü }
+      - { find: "u", after: "^[jqx]", to: ü }
+      - { find: "o", after: "^[bpmf]", before: "{T}?( |$)", to: uo }
+      - { find: "e", after: "^{I}?", before: "( |$)", to: ə }
+      - { find: "i", after: "^[zcs]", before: "{T}?( |$)", to: "z\u0329" }
+      - { find: "i", after: "^(zh|ch|sh)", before: "{T}?( |$)", to: "ʐ\u0329" }
+      - { find: "ri", at: start, before: "{T}?( |$)", to: "ʐ\u0329" }
+      - find: "{I}"
+        at: start
+        map: { b: p, p: pʰ, d: t, t: tʰ, g: k, k: kʰ, h: χ, j: tɕ, q: tɕʰ, x: ɕ, zh: ʈʂ, ch: ʈʂʰ, sh: ʂ, r: ʐ, z: ts, c: tsʰ }
+      - find: "{F}"
+        before: "{T}?( |$)"
+        map:
+          { a: ɐ, ai: aɪ, ao: ɑɔ, an: an, ang: ɑŋ,
+            e: ɤʌ, ei: eɪ, en: ən, eng: ʌŋ, er: əɻ,
+            o: ɔ, ou: oʊ, ong: ʊŋ,
+            i: i, in: in, ing: ɪŋ, ia: jɐ, iao: jɑɔ, ian: jɛn, iang: jɐŋ, iai: jaɪ, ie: jɛ, iou: joʊ, iu: joʊ, io: jɔ, iong: ɥʊŋ,
+            u: u, un: wən, uen: wən, ueng: wʌŋ, ui: weɪ, uei: weɪ, ua: wɐ, uai: waɪ, uan: wɐn, uang: wɑŋ, uo: wɔ,
+            ü: y, ün: yn, üe: yɛ, üan: yɛn }
+      - { find: "{T}", map: { "\u0304": ˥˥, "\u0301": ˧˥, "\u030C": ˨˩˦, "\u0300": ˥˩ } }
+      - { find: " ", to: "." }
