@@ -1358,6 +1358,43 @@
           ]
          }
         ]
+       },
+       {
+        "lexeme": "lexeme:vy.formal",
+        "text": "Vy ste tu.",
+        "words": [
+         {
+          "n": 1,
+          "text": "Vy",
+          "uncapitalised": "vy",
+          "form": "vy"
+         },
+         {
+          "n": 2,
+          "text": "ste",
+          "form": "ste"
+         }
+        ],
+        "added": [
+         "lexeme:2pl"
+        ],
+        "variants": [
+         {
+          "text": "Ste tu.",
+          "uncapitalised": "ste tu.",
+          "words": [
+           {
+            "n": 1,
+            "text": null
+           },
+           {
+            "n": 2,
+            "text": "Ste",
+            "uncapitalised": "ste"
+           }
+          ]
+         }
+        ]
        }
       ],
       "refused": []

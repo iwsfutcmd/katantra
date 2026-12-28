@@ -1305,7 +1305,7 @@ const predicateAt = (lang: CompiledLanguage, words: readonly PhraseWord[], n: nu
 export interface PhraseSwap {
   readonly lexeme: string;
   readonly words: readonly PhraseRealisedWord[];
-  /** The values the lexeme put in chooses there (ADR 0187: sk vy, Polite=Form), where it chooses any. */
+  /** The values the lexeme put in chooses there (sk on, its number and animacy), where it chooses any. */
   readonly chosen?: Readonly<Record<string, string>>;
   readonly absurd?: true;
 }
@@ -1423,12 +1423,13 @@ export const swapsAt = (lang: CompiledLanguage, words: readonly PhraseWord[], n:
   // What is said of it agrees in more than its head marks (es: ella es cubana, a gender no Spanish verb writes): a role
   // read off a `controller` by this word's relation. A lexeme differing there may stand in its place too, but one that
   // differs in nothing its head marks only where another word is written otherwise for it (él es cubano, ella es
-  // cubana; never él habla, ella habla).
+  // cubana; never él habla, ella habla). So with what such a role's conditions read (`has`, `lacks`: sk vy.formal, whose
+  // predicate is singular: ty si brat, vy ste brat beside the plain vy's vy ste bratia; #10).
   const said = new Set(
     Object.values(roles).flatMap((role) => {
       if (role.on === undefined) return [];
       const { or: alternatives, ...head } = role.on;
-      return [head, ...(alternatives ?? [])].flatMap((c) => (c.controller !== undefined && c.controller === word.rel ? (c.agrees ?? []) : []));
+      return [head, ...(alternatives ?? [])].flatMap((c) => (c.controller !== undefined && c.controller === word.rel ? [...(c.agrees ?? []), ...Object.keys(c.has ?? {}), ...(c.lacks ?? []).filter((f) => !f.startsWith("lexeme:"))] : []));
     }).filter((f) => !marked.has(f)),
   );
   const own = (feats: Readonly<Record<string, string>> | undefined, keep: boolean): string =>
@@ -1535,15 +1536,6 @@ export const swapsAt = (lang: CompiledLanguage, words: readonly PhraseWord[], n:
   const ownPossessive = [...lang.lexemes.values()].some((l) => valueOf(l, "Poss") === "Yes" && valueOf(l, "Reflex") === "Yes");
   const owners = !ownPossessive ? [] : domain.filter((w) => w.n !== n).flatMap((w) => w.lexemes.flatMap((l) => possessorOf(l) ?? []));
   const owns = (l: Lexeme): boolean => deictic(l) !== undefined && owners.some((p) => p.person === deictic(l) && p.number === valueOf(l, "Number"));
-  // Features a role's conditions read (`has`, `lacks`): a lexeme put in that chooses one (sk vy, Polite: a polite vy
-  // takes a singular predicate, ADR 0187) is put in with each of its values too, as a token would choose it.
-  const read = new Set(
-    Object.values(roles).flatMap((role) => {
-      if (role.on === undefined) return [];
-      const { or: alternatives, ...head } = role.on;
-      return [head, ...(alternatives ?? [])].flatMap((c) => [...Object.keys(c.has ?? {}), ...(c.lacks ?? []).filter((f) => !f.startsWith("lexeme:"))]);
-    }),
-  );
   // A noun never bare in these values (its role's `bare.never`, katantra#18: es yo soy hermana) that a swap would leave so.
   const bereft = (ws: readonly PhraseWord[]): readonly number[] =>
     ws.filter((w) => {
@@ -1575,10 +1567,6 @@ export const swapsAt = (lang: CompiledLanguage, words: readonly PhraseWord[], n:
       return (was !== undefined && h.only.includes(was)) !== (now !== undefined && h.only.includes(now));
     });
     if (crosses.some((h) => variable(h.to, h.only))) continue;
-    const choices: readonly (Readonly<Record<string, string>> | undefined)[] = [
-      undefined,
-      ...(other.chooses ?? []).filter((f) => read.has(f) && base.feats?.[f] === undefined).flatMap((f) => (lang.declared.features?.[f] ?? []).map((v) => ({ [f]: v }))),
-    ];
     const kept = putIn(lang, base, entry, other);
     // A value its head marks that the lexeme put in chooses, and the word it replaces did not decide, is decided here,
     // each way: sk my sme → on je, oni sú, never on beside a plural verb.
@@ -1588,7 +1576,8 @@ export const swapsAt = (lang: CompiledLanguage, words: readonly PhraseWord[], n:
         const values = lang.declared.features?.[f] ?? [];
         return values.length === 0 ? all : all.flatMap((x) => values.map((v) => ({ ...x, [f]: v })));
       }, [{}]);
-    for (const chosen of decided.flatMap((d) => choices.map((c) => (Object.keys(d).length === 0 ? c : { ...d, ...c })))) {
+    for (const d of decided) {
+      const chosen = Object.keys(d).length === 0 ? undefined : d;
       const put = chosen === undefined ? kept : { ...kept, feats: { ...kept.feats, ...chosen } };
       const swapped = words.map((w) => (w.n === n ? { ...w, lexemes: w.lexemes.map((l) => (l === base ? put : l)) } : w));
       const r = realisePhrase(lang, swapped, options, new Map(), true);
@@ -1601,9 +1590,7 @@ export const swapsAt = (lang: CompiledLanguage, words: readonly PhraseWord[], n:
       // Grammatical valency (ADR 0186): a swap that breaks a frame is not made; one that only makes little sense is marked.
       const found = swapFindings(lang, words, swapped);
       if (found.ungrammatical) continue;
-      // A value chosen that changes nothing the phrase writes is the plain lexeme's phrase again (sk vy ste rodina).
       const forms = (ws: readonly PhraseRealisedWord[]): string => JSON.stringify(ws.map((x) => x.realisation.form));
-      if (chosen !== undefined && out.some((o) => o.lexeme === id && forms(o.words) === forms(r.value))) continue;
       const besides = (ws: readonly PhraseRealisedWord[]): string => forms(ws.filter((x) => x.n !== n));
       if (alike && besides(r.value) === besides(made.value)) continue;
       out.push({ lexeme: id, words: r.value, ...(chosen !== undefined && { chosen }), ...(found.absurd && { absurd: true as const }) });

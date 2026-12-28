@@ -369,3 +369,10 @@ KSSJ is used only for principal parts.
 ## How far a demonstrative points (2026-12-27, Nabu #601)
 
 UD's `Deixis` says it: tento, tu and sem are near, tam far; ten says no distance and states none, so English this takes ten and tento, that only ten (tamten is not in the lexicon). REVIEW.
+
+## Two lexemes vy (#10)
+
+*Vy* to several people and *vy* to one person politely are two lexemes said and written alike, `vy` and `vy.formal`
+(the owner, 2026-12-22, nabu#552: distinct in meaning, and different in grammar). Until then one lexeme chose `Polite`.
+What tells them apart is what is said of them: *vy ste bratia*, *vy ste brat*; the verb is plural for both, the past too
+(*vy ste boli*; Naughton 2012, pp. 90-91). `vy.formal` is one person, so its predicate noun is singular alone. REVIEW.
