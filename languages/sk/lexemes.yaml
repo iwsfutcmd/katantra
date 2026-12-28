@@ -274,7 +274,7 @@ lexemes:
   gloss: {en: 'Englishman, English (a man)'}
   form: Angličan
 - id: lexeme:ani
-  pos: PART
+  pos: CCONJ  # it joins words as a and alebo do (ani víno, ani mlieko); before one word (ani ja) UD has it a particle, but a lexeme takes one tag. REVIEW (nabu#715)
   gloss: {en: 'not even; neither, nor'}
   notes: {en: 'Ani ja: me neither. Ani … ani: neither … nor.'}
   form: ani

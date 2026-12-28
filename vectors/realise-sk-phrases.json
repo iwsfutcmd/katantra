@@ -14715,8 +14715,16 @@
     "spellings": false
    },
    "expected": {
-    "ok": true,
-    "value": []
+    "ok": false,
+    "error": {
+     "kind": "word",
+     "n": 1,
+     "error": {
+      "kind": "attach",
+      "lexeme": "lexeme:ani",
+      "rel": "advmod"
+     }
+    }
    },
    "note": "ani>2:advmod *ja,nom>3:nsubj neg,*chcieť,pres,1sg: ani ja: stays."
   },
