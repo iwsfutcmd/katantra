@@ -53,6 +53,8 @@ catalogue grows.
 
 ## Commands
 - `npm test`: everything (about 80 s). Alone: `npm run typecheck | check | vectors | notes -- --check | build`.
+- `npm run neighbours [lang]`: where a lexeme's form is chosen by another lexeme of its word (Nabu's ADR 0167: none should be; #9).
+  `tools/neighbours.json` has each language's count, which may only fall; after a conversion, `npm run neighbours -- --write`.
 - `npm run codegen`: engine/src/generated from schemas/, after a change there. CI checks it; `npm test` does not.
 - `node tools/vectors.ts spell/uz`: the vectors whose id has that in it.
 - `npm run transforms -- <commit>`: transforms/ from cldr-rbt, where they are written (network).

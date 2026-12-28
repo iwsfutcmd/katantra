@@ -1,0 +1,38 @@
+{
+ "apc": {
+  "allomorph": 1,
+  "selects": 31
+ },
+ "arb": {
+  "allomorph": 50,
+  "selects": 39
+ },
+ "bar": {
+  "allomorph": 16
+ },
+ "chg": {
+  "allomorph": 11
+ },
+ "es": {
+  "allomorph": 105
+ },
+ "fa": {
+  "allomorph": 3
+ },
+ "grc": {
+  "allomorph": 294
+ },
+ "hbo": {
+  "allomorph": 102,
+  "selects": 100
+ },
+ "jv": {
+  "allomorph": 15
+ },
+ "mr": {
+  "allomorph": 35
+ },
+ "sk": {
+  "allomorph": 228
+ }
+}
