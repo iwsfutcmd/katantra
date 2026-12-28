@@ -1381,6 +1381,134 @@
    "note": "The suffix -r is not stated."
   },
   {
+   "id": "rewrite/persian-transcription/ipa/1",
+   "op": "rewrite",
+   "args": {
+    "scheme": "persian-transcription",
+    "to": "ipa",
+    "text": "ketāb"
+   },
+   "expected": "keˈtɑb",
+   "note": "Final stress is not marked in the reading."
+  },
+  {
+   "id": "rewrite/persian-transcription/ipa/2",
+   "op": "rewrite",
+   "args": {
+    "scheme": "persian-transcription",
+    "to": "ipa",
+    "text": "ketāb-e"
+   },
+   "expected": "keˈtɑbe",
+   "note": "The ezafe leaves the stress where it was."
+  },
+  {
+   "id": "rewrite/persian-transcription/ipa/3",
+   "op": "rewrite",
+   "args": {
+    "scheme": "persian-transcription",
+    "to": "ipa",
+    "text": "ketāb-hā-ye"
+   },
+   "expected": "ketɑbˈhɑje",
+   "note": "The plural takes the stress, the ezafe after it does not."
+  },
+  {
+   "id": "rewrite/persian-transcription/ipa/4",
+   "op": "rewrite",
+   "args": {
+    "scheme": "persian-transcription",
+    "to": "ipa",
+    "text": "ʿaks-am"
+   },
+   "expected": "ˈʔæksæm",
+   "note": "A possessive on a word of one syllable."
+  },
+  {
+   "id": "rewrite/persian-transcription/ipa/5",
+   "op": "rewrite",
+   "args": {
+    "scheme": "persian-transcription",
+    "to": "ipa",
+    "text": "barādar-am"
+   },
+   "expected": "bærɑˈdæræm"
+  },
+  {
+   "id": "rewrite/persian-transcription/ipa/6",
+   "op": "rewrite",
+   "args": {
+    "scheme": "persian-transcription",
+    "to": "ipa",
+    "text": "né-mi-xoram"
+   },
+   "expected": "ˈnemixoræm",
+   "note": "The stress the reading marks."
+  },
+  {
+   "id": "rewrite/persian-transcription/ipa/7",
+   "op": "rewrite",
+   "args": {
+    "scheme": "persian-transcription",
+    "to": "ipa",
+    "text": "dā́ram"
+   },
+   "expected": "ˈdɑræm"
+  },
+  {
+   "id": "rewrite/persian-transcription/ipa/8",
+   "op": "rewrite",
+   "args": {
+    "scheme": "persian-transcription",
+    "to": "ipa",
+    "text": "qermez-tar"
+   },
+   "expected": "ʁermezˈtær"
+  },
+  {
+   "id": "rewrite/persian-transcription/ipa/9",
+   "op": "rewrite",
+   "args": {
+    "scheme": "persian-transcription",
+    "to": "ipa",
+    "text": "ġazā"
+   },
+   "expected": "ʁæˈzɑ",
+   "note": "q and ġ are one sound."
+  },
+  {
+   "id": "rewrite/persian-transcription/ipa/10",
+   "op": "rewrite",
+   "args": {
+    "scheme": "persian-transcription",
+    "to": "ipa",
+    "text": "moʿallem"
+   },
+   "expected": "moʔælˈlem"
+  },
+  {
+   "id": "rewrite/persian-transcription/ipa/11",
+   "op": "rewrite",
+   "args": {
+    "scheme": "persian-transcription",
+    "to": "ipa",
+    "text": "rā"
+   },
+   "expected": "rɑ",
+   "note": "One syllable: no stress is written."
+  },
+  {
+   "id": "rewrite/persian-transcription/ipa/12",
+   "op": "rewrite",
+   "args": {
+    "scheme": "persian-transcription",
+    "to": "ipa",
+    "text": "wow"
+   },
+   "error": "from \"wow\"",
+   "note": "No such letter."
+  },
+  {
    "id": "rewrite/lasina/ipa/1",
    "op": "rewrite",
    "args": {
