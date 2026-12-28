@@ -960,6 +960,7 @@ that one was wrong: הִנֵּה אַב הַמֶּלֶךְ is now אֲבִי. Th
 - **A pronoun has one series.** It goes onto the bound state, and after -ay or -î has the form it has after any vowel:
   אָבִיךָ, אָבִיו, אֲבִיהֶם; so the plural's own series (-êḵā, -āw …) is gone. A possessed noun takes no second owner.
 - **Father and brother** are bound with -î (`sg.cons` by the class construct-i: אֲבִי, אֲחִי; JM § 98); אֱלֹהִים, a plural by its form, with -ay.
+- **A gentilic's plural has no bound form** (`none`): the Codex has none in 306,774 words, with a noun or a pronoun. REVIEW
 - **They, of women**: `impf-3fp` t- with -nâ, apart from `impf-3` y- (the owner's list).
 - **By sound now**: the stress of -tî and -tā after the converting vav (`rule:hbo-weqatal`), what a pronoun is after the energic
   nun, אֹת- and אֶתְ-, the stems of מִן, אֵין, הִנֵּה. בָּם, אֹתָם, אֶתְכֶם, כֻּלָּנוּ are by class (`suffix-am`, `suffix-khem`, `suffix-anu`).

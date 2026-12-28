@@ -1730,7 +1730,7 @@ lexemes:
   allomorphs:
   - {form: "ـ\u05B7י", after: {endsIn: "{L}{HIR}ים"}}  # on a plural the noun stores or is of itself, its -îm giving way (אַנְשֵׁי, פְּנֵי)
   - {form: "ـ\u05B7י", after: {endsIn: "{L}{PATS}י{HIR}ם"}}  # מֵי, שְׁמֵי
-  - {form: "ـ\u05B7\u05BCי", after: {class: gentilic}}  # on a gentilic's -î, its yod doubled
+  - {none: true, after: {class: gentilic}}  # no gentilic is bound in the Codex (עִבְרִיֵּי would be the form). REVIEW
   - {form: "ـו\u05B9ת\u05B7י", after: {class: plural-ot}}
   - {form: "ـ\u05B7י", after: {class: plural-im}}
 - id: lexeme:po

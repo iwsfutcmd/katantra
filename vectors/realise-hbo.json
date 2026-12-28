@@ -25023,23 +25023,12 @@
     ]
    },
    "expected": {
-    "ok": true,
-    "value": {
-     "form": "פְלִשְׁתִּיֵּ֫+י",
-     "status": "given",
-     "steps": [
-      {
-       "rule": "rule:hbo-construct",
-       "branch": "plural"
-      },
-      {
-       "rule": "rule:hbo-stress",
-       "branch": "stress"
-      }
-     ]
+    "ok": false,
+    "error": {
+     "kind": "form"
     }
    },
-   "note": "פְּלִשְׁתִּיֵּי: the yod of -î doubled before pl.cons."
+   "note": "A gentilic's plural has no bound form (`none`): the Codex has none, with a noun or a pronoun."
   },
   {
    "id": "realise/hbo/own/dual",
