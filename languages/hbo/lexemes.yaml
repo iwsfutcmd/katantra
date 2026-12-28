@@ -85,7 +85,6 @@ lexemes:
   gloss: {en: to eat}
   lexemes: [lexeme:√אכל, lexeme:קל, lexeme:קל.perf-a.impf-a]
   classes: [wayy-a]
-  quirks: ['rule:hbo-hataf|kaf']  # no other verb's kaf (#29)
   forms:
   - {feats: {Gender: Masc, Number: Sing, VerbForm: Part, Voice: Pass}, form: אֻכָּל, status: listed, statement: {author: 'llm:claude@provisional', status: draft}}  # the qal passive participle, no mem (Ex 3:2; JM § 56c, p. 153; § 58b)
   - {feats: {VerbForm: Inf}, form: אֲכָל, free: true, status: listed, statement: {author: 'llm:claude@provisional', status: draft}}  # the infinitive with hatef patah, as the Codex writes it before maqaf (Gn 3:11) beside אֱכֹל. REVIEW
