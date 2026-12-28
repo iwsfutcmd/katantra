@@ -340,6 +340,13 @@
             "minProperties": 1,
             "additionalProperties": false,
             "properties": {
+              "at": {
+                "description": "Of a word in a phrase: the side it stands on, where that is not `on`'s (hbo an owner after a noun in the construct, a subject on either side).",
+                "enum": [
+                  "before",
+                  "after"
+                ]
+              },
               "pos": {
                 "type": "array",
                 "minItems": 1,

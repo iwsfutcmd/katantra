@@ -4,6 +4,7 @@ license: CC-BY-4.0
 provenance: {author: 'llm:claude@6914f241714e', status: draft}
 lexemes:
 - id: lexeme:2a3ed
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: sitting; staying (somewhere)}
   notes: {en: 'An active participle: 2a3de (a woman), 2a3din (several people). wen 2a3ed? Where are you (sitting)? The verb: 2a3ad, bi23od (he sat, he sits or stays).'}
   # REVIEW (#373): Kline (2022) p. 75 lists the verb among regular Form I verbs, past a, present u (2a3ad/ye23od).
@@ -25,25 +26,30 @@ lexemes:
   form: "قَدّ\u065cيش"
   spelled: {apc-Arab/standard: [قدّيش]}
 - id: lexeme:2al
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], expects: [saying]}}  # REVIEW (katantra#8)
   gloss: {en: say; tell}
   notes: {en: 'shu 2al? What did he say? 2elli!: tell me! (to a woman: 2ulili!).'}
   lexemes: [lexeme:√قول, lexeme:فعل, lexeme:فعل.present-u]
 - id: lexeme:2alb
   pos: NOUN
+  semantic: [body]  # REVIEW
   gloss: {en: heart}
   notes: {en: '3a albak (ع قلبك): and to you, literally ''on your heart''.'}
   form: "قَلْب"
 - id: lexeme:2amis
   pos: NOUN
+  semantic: [clothing]  # REVIEW
   gloss: {en: shirt}
   form: "قَمِيص"
 - id: lexeme:2ara
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], expects: [text, saying]}}  # REVIEW (katantra#8)
   gloss: {en: read}
   lexemes: [lexeme:√قري, lexeme:فعل, lexeme:فعل.past-a.present-a]
   basis: 'The third radical is stored as ي, as the verb is conjugated: Kline classes it with the defective verbs, and where a defective verb''s last radical shows it is ي. Standard Arabic''s hamza shows in no form of the verb.'
   note: 'His ''irregular defective'': the last vowel stays a (p. 78).'
 - id: lexeme:2arib
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person, place, time, vehicle, event]}}  # REVIEW (katantra#8)
   gloss: {en: near; close}
   form: "قَرِيب"
 - id: lexeme:2asir
@@ -52,6 +58,7 @@ lexemes:
   notes: {en: 'A woman: قصيرة, 2sire (its -e after r, as kbire). REVIEW (#39: a word the lessons write bare, so that a gate can ask that -e on a word never seen with it).'}
   form: "قْصِير"
 - id: lexeme:2ata3
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], expects: [body, food, place, nature, artefact, text]}}  # REVIEW (katantra#8)
   gloss: {en: cut; cross (the street)}
   lexemes: [lexeme:√قطع, lexeme:فعل, lexeme:فعل.past-a.present-a]
 - id: lexeme:2awi
@@ -110,19 +117,23 @@ lexemes:
   - {form: "عَنّ", before: {startsIn: "ـ{V}"}, spelled: {apc-Arab/standard: [عنّ], apc-Latn/arabizi: [3ann]}}  # 3anno, 3anna (Kline p. 47, 51)
 - id: lexeme:3arabe
   pos: NOUN
+  semantic: [saying]  # REVIEW
   gloss: {en: Arabic}
   form: "عَرَبِي"
   spelled: {apc-Latn/arabizi: [3arabe]}
 - id: lexeme:3asal
   pos: NOUN
+  semantic: [food]  # REVIEW
   gloss: {en: honey}
   form: عَسَل
 - id: lexeme:3ash
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: live (one's life); live somewhere}
   notes: {en: 'kenna n3ish bel day3a: we used to live in the village. Where someone lives now: seken.'}
   lexemes: [lexeme:√عيش, lexeme:فعل, lexeme:فعل.present-i]
 - id: lexeme:3asha
   pos: NOUN
+  semantic: [food, event]  # REVIEW
   feats: {Gender: Fem}
   gloss: {en: dinner}
   form: "عَشَا"
@@ -142,29 +153,34 @@ lexemes:
   - {form: "عَشْر", free: true, before: {pos: NOUN}, spelled: {apc-Arab/standard: [عشر], apc-Latn/arabizi: [3ashr]}}  # before a counted noun (plural), its short form (Kline p. 171); free, since the course also says the long one before a noun (khamse w nos, 3ashra dolar). REVIEW
 - id: lexeme:3assoul
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: sweetheart; honey (to a child or a loved one)}
-  semantic: [person]
   notes: {en: 'A diminutive of 3asal, honey (Kline p. 191): ya 3assoul!'}
   form: عَسُّول
 - id: lexeme:3atshan
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: thirsty}
   form: "عَطْشَان"
 - id: lexeme:3ayle
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: family}
   form: "عَيْل\u065cة"
 - id: lexeme:3azam
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], expects: [person]}}  # REVIEW (katantra#8)
   gloss: {en: invite}
   notes: {en: '3azamni: he invited me; 3azmetna: she invited us.'}
   lexemes: [lexeme:√عزم, lexeme:فعل, lexeme:فعل.present-i]
   basis: 'Kline does not list it. The course writes the past (3azamni) and e3zmak, where the present vowel has dropped: a vowel that drops there is i or u, never a (ta3mli, tedrso; yitla3o keeps its a), and it is cited i, as in 3emel and 3eref. Its prefix is a before ع, Kline''s (a3ref, p. 157; ba3mel, p. 75): the course wrote e3zmak until 2026-11-23, and accepts it.'
 - id: lexeme:3elbe
+  semantic: [artefact]  # REVIEW
   gloss: {en: box; tin}
   notes: {en: 'Plural: علب, 3elab. REVIEW (closed-first host).'}
   lexemes: [lexeme:√علب, lexeme:فعلة]
   classes: [fe3le]
 - id: lexeme:3emel
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], expects: [food, drink, clothing, artefact, text, saying, event]}}  # REVIEW (katantra#8)
   gloss: {en: do; make}
   lexemes: [lexeme:√عمل, lexeme:فعل, lexeme:فعل.past-i.present-i]
   note: The prefix is ya- before ع (Kline, p. 75).
@@ -179,6 +195,7 @@ lexemes:
   - {spelled: {apc-Arab/standard: [عند], apc-Latn/arabizi: [3en]}}
   - {form: "عِنْدْ\u06df", before: {startsIn: 'ن*'}}  # the d goes into the n of -na (Kline p. 115: 3enna)
 - id: lexeme:3eref
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN]}}  # REVIEW (katantra#8)
   gloss: {en: know}
   lexemes: [lexeme:√عرف, lexeme:فعل, lexeme:فعل.past-i.present-i]
 - id: lexeme:3eshrin
@@ -188,11 +205,13 @@ lexemes:
   form: "عِشْرِين"
 - id: lexeme:3id-milad
   pos: NOUN
+  semantic: [event]  # REVIEW
   gloss: {en: birthday}
   notes: {en: '3id miladi: my birthday; 3id miladak / miladik: your birthday.'}
   form: "عِيد مِيلَاد"
 - id: lexeme:3irs
   pos: NOUN
+  semantic: [event]  # REVIEW
   gloss: {en: wedding}
   form: "عِرْس"
   spelled: {apc-Latn/arabizi: [3irs]}
@@ -204,28 +223,32 @@ lexemes:
   spelled: {apc-Arab/standard: [عمول معروف], apc-Latn/arabizi: [3mol ma3rouf]}
 - id: lexeme:3omr
   pos: NOUN
+  semantic: [time]  # REVIEW
   gloss: {en: age (literally 'life')}
   notes: {en: '2addesh 3omrak? How old are you?'}
   form: "عُمْر"
 - id: lexeme:3otle
   pos: NOUN
+  semantic: [time, event]  # REVIEW
   gloss: {en: holiday; day off}
   form: "عُطْل\u065cة"
 - id: lexeme:7a22
   pos: NOUN
+  semantic: [money]  # REVIEW
   gloss: {en: price (what something costs)}
   notes: {en: '2addesh 7a22o? How much is it? (7a22a for a feminine noun).'}
   form: "حَقّ"
   spelled: {apc-Arab/standard: [حقّ]}
 - id: lexeme:7abb
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN]}}  # REVIEW (katantra#8)
   gloss: {en: like; love}
   lexemes: [lexeme:√حبب, lexeme:فعل, lexeme:فعل.present-i]
   spelled: {apc-Arab/standard: [حبّ]}
 - id: lexeme:7abib
   pos: NOUN
+  semantic: [person]  # REVIEW
   chooses: [Gender]
   gloss: {en: dear; darling; love}
-  semantic: [person]
   notes: {en: '7abibi (حبيبي): my dear, buddy (to a man); 7abibti (حبيبتي) to a woman: 7abib with -i, my.'}
   form: "حَبِيب"
 - id: lexeme:7ada
@@ -241,9 +264,11 @@ lexemes:
   spelled: {apc-Arab/standard: [حدّ]}
 - id: lexeme:7afle
   pos: NOUN
+  semantic: [event]  # REVIEW
   gloss: {en: party}
   form: "حَفْل\u065cة"
 - id: lexeme:7aka
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], expects: [saying]}}  # REVIEW (katantra#8)
   gloss: {en: speak; talk}
   lexemes: [lexeme:√حكي, lexeme:فعل, lexeme:فعل.present-i]
   note: Kline writes the past 7eke on p. 78 and 7aka on p. 123.
@@ -255,14 +280,17 @@ lexemes:
   form: "حَكِيم"
 - id: lexeme:7ammem
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: bathroom; toilet}
   form: "حَمّ\u065cام"
   spelled: {apc-Arab/standard: [حمّام]}
 - id: lexeme:7arrak
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], expects: [body, food, drink, artefact]}}  # REVIEW (katantra#8)
   gloss: {en: stir; move}
   lexemes: [lexeme:√حرك, lexeme:فعّل]
   spelled: {apc-Arab/standard: [حرّك]}
 - id: lexeme:7att
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], expects: [animal, food, drink, nature, clothing, artefact, text, money]}}  # REVIEW (katantra#8)
   gloss: {en: put}
   lexemes: [lexeme:√حطط, lexeme:فعل, lexeme:فعل.present-u]
   spelled: {apc-Arab/standard: [حطّ]}
@@ -276,20 +304,24 @@ lexemes:
   form: "حِلُو"
 - id: lexeme:7sab
   pos: NOUN
+  semantic: [text, money]  # REVIEW
   gloss: {en: bill; check}
   form: "حْسَاب"
 - id: lexeme:7ummus
   pos: NOUN
+  semantic: [food]  # REVIEW
   gloss: {en: hummus}
   form: "حُمُّص"
   spelled: {apc-Arab/standard: [حمّص], apc-Latn/arabizi: [7ummus]}
 - id: lexeme:7zeiran
   pos: PROPN
+  semantic: [time]  # REVIEW
   gloss: {en: June}
   form: "حْز\u065cيرَان"
   spelled: {apc-Latn/arabizi: [7zeiran]}
 - id: lexeme:a7ad
   pos: NOUN
+  semantic: [time]  # REVIEW
   gloss: {en: Sunday}
   form: "أَحَد"
 - id: lexeme:a7la
@@ -309,6 +341,7 @@ lexemes:
   form: "أَحْسَن"
 - id: lexeme:ab
   pos: PROPN
+  semantic: [time]  # REVIEW
   gloss: {en: August}
   form: "آب"
 - id: lexeme:abadan
@@ -322,12 +355,14 @@ lexemes:
   lexemes: [lexeme:√بيض, lexeme:أفعل]
 - id: lexeme:adam
   pos: PROPN
+  semantic: [person]  # REVIEW
   gloss: {en: Adam (a man's name)}
   notes: {en: 'REVIEW (#247: a second word that begins with آ, written a- in Arabizi, beside ab).'}
   form: "آدَم"
   spelled: {apc-Latn/arabizi: [Adam]}
 - id: lexeme:adar
   pos: PROPN
+  semantic: [time]  # REVIEW
   gloss: {en: March}
   form: "آذَار"
 - id: lexeme:aghla
@@ -350,11 +385,13 @@ lexemes:
   form: "أَهْلَا و سَهْلَا"
 - id: lexeme:ahwe
   pos: NOUN
+  semantic: [drink]  # REVIEW
   gloss: {en: coffee}
   notes: {en: 'ق is a glottal stop in Beirut speech: ahwe, also written 2ahwe.'}
   form: "قَهْو\u065cة"
   spelled: {apc-Latn/arabizi: [ahwe]}
 - id: lexeme:akal
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person, animal]}, obj: {at: after, pos: [NOUN, PROPN], expects: [food]}}  # REVIEW (katantra#8)
   gloss: {en: eat}
   notes: {en: 'kol! eat! (to a man); kili! (to a woman); kilo! (to several people). I eat: bekol (unit 6).'}
   lexemes: [lexeme:√ءكل, lexeme:فعل, lexeme:فعل.present-u]
@@ -365,6 +402,7 @@ lexemes:
   notes: {en: kbir becomes akbar.}
   form: "أَكْبَر"
 - id: lexeme:akhad
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], expects: [person, animal, food, drink, nature, vehicle, clothing, artefact, text, money, event]}}  # REVIEW (katantra#8)
   gloss: {en: take}
   notes: {en: 'ekhod: (that) I take; khod!: take! (to a man), khedi! (to a woman). Also written 5od.'}
   lexemes: [lexeme:√ءخد, lexeme:فعل, lexeme:فعل.present-u]
@@ -378,6 +416,7 @@ lexemes:
   form: "أَكِيد"
 - id: lexeme:akl
   pos: NOUN
+  semantic: [food]  # REVIEW
   gloss: {en: food}
   form: "أَكْل"
 - id: lexeme:aktar
@@ -454,6 +493,7 @@ lexemes:
   spelled: {apc-Arab/standard: [أوّل]}
 - id: lexeme:aylul
   pos: PROPN
+  semantic: [time]  # REVIEW
   gloss: {en: September}
   form: "أَيْلُول"
 - id: lexeme:ayya
@@ -465,6 +505,7 @@ lexemes:
   spelled: {apc-Arab/standard: [أيّا]}
 - id: lexeme:ayyar
   pos: PROPN
+  semantic: [time]  # REVIEW
   gloss: {en: May}
   form: "أَيَّار"
   spelled: {apc-Arab/standard: [أيّار]}
@@ -489,6 +530,7 @@ lexemes:
   - {spelled: {apc-Arab/standard: [ب]}}
   - {form: "بِ", before: {startsIn: "ا\u06df"}}  # bi- before the article (بِالبيت: the course; Kline p. 58: bl, bil)
 - id: lexeme:b3at
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], expects: [person, animal, food, drink, nature, vehicle, clothing, artefact, text, money, saying]}}  # REVIEW (katantra#8)
   gloss: {en: send}
   notes: {en: 'b3atli!: send me! Sami b3atli: Sami sent me (the past is b3at too).'}
   lexemes: [lexeme:√بعت, lexeme:فعل, lexeme:فعل.past-a.present-a]
@@ -498,10 +540,12 @@ lexemes:
   - {feats: {Aspect: Perf}, stem: "بْعَت", status: listed, statement: {author: 'llm:claude@rules-verbs', status: draft}}
 - id: lexeme:b3id
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person, place, time, vehicle, event]}}  # REVIEW (katantra#8)
   gloss: {en: far}
   form: "بْعِيد"
 - id: lexeme:ba2dounes
   pos: NOUN
+  semantic: [food]  # REVIEW
   gloss: {en: parsley}
   form: بَقْدُونِس
 - id: lexeme:ba3d
@@ -535,10 +579,12 @@ lexemes:
   form: بَعْدْمَا
 - id: lexeme:ba7r
   pos: NOUN
+  semantic: [place, nature]  # REVIEW
   gloss: {en: sea; the beach}
   form: "بَحْر"
 - id: lexeme:badd
   pos: VERB
+  frame: {obj: {at: after, pos: [NOUN, PROPN]}}  # REVIEW (katantra#8)
   requires: []
   gloss: {en: 'want (with an ending: baddo, badda, badna)'}
   notes: {en: 'badd + the possessive ending says who wants: baddo (he), badda (she), badna (we), badkon (you, to several people): before -na and -kon the dd is said single, and is written بدنا, بدكن. Compare baddi, baddak.'}
@@ -556,29 +602,35 @@ lexemes:
   gloss: {en: without}
   form: "بَلَا"
 - id: lexeme:ballash
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person, event]}, obj: {at: after, pos: [NOUN, PROPN], expects: [saying, event]}}  # REVIEW (katantra#8)
   gloss: {en: start; begin}
   notes: {en: 'ballash el film: the film started; ballashna nedros: we started studying (the next verb without b-).'}
   lexemes: [lexeme:√بلش, lexeme:فعّل]
   spelled: {apc-Arab/standard: [بلّش]}
 - id: lexeme:bandoura
   pos: NOUN
+  semantic: [food]  # REVIEW
   gloss: {en: tomato; tomatoes}
   form: بَنَدُورَة
 - id: lexeme:bantalon
   pos: NOUN
+  semantic: [clothing]  # REVIEW
   gloss: {en: trousers; pants}
   form: "بَنْطَل\u065dون"
 - id: lexeme:bard
   pos: NOUN
+  semantic: [weather]  # REVIEW
   gloss: {en: cold (weather); the cold}
   form: "بَرْد"
 - id: lexeme:bardan
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: cold (feeling cold)}
   notes: {en: 'ana bardan: I''m cold (a woman: bardane). REVIEW: Beirut may say bardēn.'}
   form: بَرْدَان
 - id: lexeme:bared
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person, animal, body, food, drink, place, nature, weather, time, vehicle, clothing, artefact]}}  # REVIEW (katantra#8)
   gloss: {en: 'cold (of things, weather)'}
   notes: {en: 'Feminine: باردة, barde.'}
   form: بَارِد
@@ -595,14 +647,17 @@ lexemes:
   spelled: {apc-Arab/standard: [بسّ]}
 - id: lexeme:basal
   pos: NOUN
+  semantic: [food]  # REVIEW
   gloss: {en: onion; onions}
   form: بَصَل
 - id: lexeme:batn
   pos: NOUN
+  semantic: [body]  # REVIEW
   gloss: {en: stomach; belly}
   form: "بَطْن"
 - id: lexeme:bayda
   pos: NOUN
+  semantic: [food]  # REVIEW
   gloss: {en: egg}
   notes: {en: 'Plural: بيض, bayd. With an ending: baydti, my egg (a helping vowel after the glide). REVIEW (#39: a word the lessons write bare, so that a gate can ask that helping vowel on a word never seen with it).'}
   form: "بَيْضَة"
@@ -615,6 +670,7 @@ lexemes:
   spelled: {apc-Arab/standard: [بيّ]}
 - id: lexeme:beb
   pos: NOUN
+  semantic: [artefact]  # REVIEW
   gloss: {en: door}
   form: "ب\u065cاب"
 - id: lexeme:bein
@@ -625,6 +681,7 @@ lexemes:
   spelled: {apc-Latn/arabizi: [bein]}
 - id: lexeme:beirut
   pos: PROPN
+  semantic: [place]  # REVIEW
   feats: {Gender: Fem}
   gloss: {en: Beirut}
   form: "ب\u065cيرُوت"
@@ -637,6 +694,7 @@ lexemes:
   form: "بِنْت"
 - id: lexeme:bet
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: house; home}
   form: "ب\u065cيت"
 - id: lexeme:bidoun
@@ -646,6 +704,7 @@ lexemes:
   form: بِدُون
 - id: lexeme:bineye
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: building (of flats)}
   form: "بِن\u065cاي\u065cة"
   spelled: {apc-Latn/arabizi: [bineye]}
@@ -656,19 +715,23 @@ lexemes:
   spelled: {apc-Latn/arabizi: [bukra]}
 - id: lexeme:bus
   pos: NOUN
+  semantic: [vehicle]  # REVIEW
   gloss: {en: bus}
   notes: {en: Also written bas or baS; bas alone is 'only; but'.}
   form: "بَاص"
 - id: lexeme:da2i2a
   pos: NOUN
+  semantic: [time]  # REVIEW
   gloss: {en: minute}
   form: "دَقِيقَة"
 - id: lexeme:dafi
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person, animal, body, food, drink, place, nature, weather, time, vehicle, clothing, artefact]}}  # REVIEW (katantra#8)
   gloss: {en: warm}
   notes: {en: 'A woman, or a feminine noun: دافية, dafye.'}
   form: دَافِي
 - id: lexeme:dafter
+  semantic: [artefact, text]  # REVIEW
   gloss: {en: notebook; exercise book}
   notes: {en: 'Plural: دفاتر, dafeter. REVIEW (closed-first host).'}
   lexemes: [lexeme:√دفتر, lexeme:فعلل]
@@ -679,24 +742,29 @@ lexemes:
   notes: {en: 'dakhlak, wen el mat3am?: excuse me, where is the restaurant? To a woman: dakhlik, written دخلك as to a man.'}
   form: دَخْل
 - id: lexeme:dall
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person, animal, weather]}}  # REVIEW (katantra#8)
   gloss: {en: stay; keep on (doing)}
   notes: {en: 'dall 3am yedros: he kept on studying; dall hon: stay here. Spelled ضلّ as it is said (Kline: Dall); Kline writes ظلّ.'}
   lexemes: [lexeme:√ضلل, lexeme:فعل, lexeme:فعل.past-a.present-a]
   spelled: {apc-Arab/standard: [ضلّ]}
 - id: lexeme:daras
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], expects: [text, saying, event]}}  # REVIEW (katantra#8)
   gloss: {en: study}
   notes: {en: 'bedros: I study; btidros: you study; lezem edros: I have to study.'}
   lexemes: [lexeme:√درس, lexeme:فعل, lexeme:فعل.present-u]
 - id: lexeme:dars
   pos: NOUN
+  semantic: [text, event]  # REVIEW
   gloss: {en: lesson; class}
   form: "دَرْس"
 - id: lexeme:dawa
   pos: NOUN
+  semantic: [drink, artefact]  # REVIEW
   gloss: {en: medicine}
   form: "دَوَا"
 - id: lexeme:day3a
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: village; home village}
   notes: {en: 'el day3a: the village a family comes from; many go up there at weekends and in summer.'}
   form: "ضَيْعَة"
@@ -705,15 +773,18 @@ lexemes:
   gloss: {en: always}
   form: "دَايْمًا"
 - id: lexeme:de22
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person, artefact]}}  # REVIEW (katantra#8)
   gloss: {en: call (on the phone); ring; knock}
   notes: {en: 'de22elli: call me (to a man); de22ili (to a woman); de22uli (to several people).'}
   lexemes: [lexeme:√دقق, lexeme:فعل, lexeme:فعل.present-i]
   spelled: {apc-Arab/standard: [دقّ]}
 - id: lexeme:de7ek
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person]}}  # REVIEW (katantra#8)
   gloss: {en: laugh}
   lexemes: [lexeme:√ضحك, lexeme:فعل, lexeme:فعل.present-a]
 - id: lexeme:dekkene
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: corner shop; small grocery}
   form: "دِكّ\u065cان\u065cة"
   spelled: {apc-Arab/standard: [دكّانة]}
@@ -724,11 +795,13 @@ lexemes:
   spelled: {apc-Latn/arabizi: [dighri]}
 - id: lexeme:dohr
   pos: NOUN
+  semantic: [time]  # REVIEW
   gloss: {en: noon; midday}
   notes: {en: '3al dohr: at noon; ba3d el dohr: in the afternoon.'}
   form: "ضُهْر"
 - id: lexeme:dollar
   pos: NOUN
+  semantic: [money]  # REVIEW
   gloss: {en: dollar}
   form: "د\u065dولَار"
 - id: lexeme:dual
@@ -748,6 +821,7 @@ lexemes:
   form: "إ\u065cيه"
 - id: lexeme:ejtime3
   pos: NOUN
+  semantic: [event]  # REVIEW
   gloss: {en: meeting}
   notes: {en: 'el ejtime3: the meeting, its first vowel not said after the article (as el esm). REVIEW (#39: a word the lessons write bare, so that a gate can ask the article before it on a word never seen with it).'}
   form: "اِجْتِمَاع"
@@ -786,10 +860,12 @@ lexemes:
   form: "إِمْتَى"
 - id: lexeme:emte7an
   pos: NOUN
+  semantic: [text, event]  # REVIEW
   gloss: {en: exam; test}
   form: "اِمْتِحَان"
 - id: lexeme:englize
   pos: NOUN
+  semantic: [saying]  # REVIEW
   gloss: {en: English}
   form: "إِنْگْلِيزِي"
   spelled: {apc-Latn/arabizi: [englize]}
@@ -818,45 +894,55 @@ lexemes:
   form: "إِنْتُو"
   citation: {Number: Plur}  # its tokens' values: a word of its own, cited there
 - id: lexeme:eshtara
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], expects: [animal, food, drink, place, nature, vehicle, clothing, artefact, text, money]}}  # REVIEW (katantra#8)
   gloss: {en: buy}
   lexemes: [lexeme:√شري, lexeme:افتعل]
 - id: lexeme:eshteghel
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person, vehicle, artefact]}}  # REVIEW (katantra#8)
   gloss: {en: work}
   lexemes: [lexeme:√شغل, lexeme:افتعل]
 - id: lexeme:esm
   pos: NOUN
+  semantic: [saying]  # REVIEW
   gloss: {en: name}
   notes: {en: 'esmo: his name; esma: her name. Compare اسمي (esmi) and اسمك (esmak).'}
   form: "اِسْم"
 - id: lexeme:fadi
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person, place, time, vehicle]}}  # REVIEW (katantra#8)
   gloss: {en: free (not busy)}
   form: "فَاضِي"
 - id: lexeme:fakkar
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person]}}  # REVIEW (katantra#8)
   gloss: {en: think}
   notes: {en: 'bfakker enno…: I think that….'}
   lexemes: [lexeme:√فكر, lexeme:فعّل]
   basis: 'Kline does not list it. A form II verb''s citation forms follow from its radicals, as Kline cites them (p. 80: wa22af / ywa22ef), and the course''s bfakker and btfakkri agree.'
   spelled: {apc-Arab/standard: [فكّر]}
 - id: lexeme:fata7
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person, place]}, obj: {at: after, pos: [NOUN, PROPN], expects: [body, food, drink, place, vehicle, artefact, text]}}  # REVIEW (katantra#8)
   gloss: {en: open; turn on}
   lexemes: [lexeme:√فتح, lexeme:فعل, lexeme:فعل.past-a.present-a]
   source: deduced
 - id: lexeme:fatra
   pos: NOUN
+  semantic: [time]  # REVIEW
   gloss: {en: a while; a period of time}
   notes: {en: 'sarlon fatra: it''s been a while for them.'}
   form: فَتْرَة
 - id: lexeme:fehem
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], expects: [person, text, saying, event]}}  # REVIEW (katantra#8)
   gloss: {en: understand}
   notes: {en: 'fhemt: I understood; ma fhemt: I didn''t understand.'}
   lexemes: [lexeme:√فهم, lexeme:فعل, lexeme:فعل.present-a]
 - id: lexeme:fenjen
   pos: NOUN
+  semantic: [drink, artefact]  # REVIEW
   gloss: {en: cup (for coffee)}
   form: "فِنْج\u065cان"
 - id: lexeme:fer7an
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: glad; happy}
   notes: {en: 'A woman: فرحانة, fer7ane. REVIEW (closed-first host).'}
   form: "فِرْحَان"
@@ -868,6 +954,7 @@ lexemes:
   form: "فِي"
 - id: lexeme:fi.can
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person]}}  # REVIEW (katantra#8)
   requires: []
   gloss: {en: 'can (with an ending: fiyyi, fik…)'}
   notes: {en: 'fi + the possessive ending says who can: fiyyi (I, also fini), fik (you, to a man), fiki (to a woman), fih (he), fiya (she), fina (we), fikon (you, several), fiyon (they). The verb after it has no b-: ma fiyyi nem, I can''t sleep. Without an ending, في is ''there is''.'}
@@ -876,11 +963,13 @@ lexemes:
   - {form: "فِيّ", before: {startsIn: "ـِ"}, spelled: {apc-Arab/standard: [فيّ], apc-Latn/arabizi: [fiyy]}}  # fiyy- before -i (Kline p. 108: fiyye)
   - {spelled: {apc-Arab/standard: [في], apc-Latn/arabizi: [f]}}  # the course's parts of fiki (f + iki); its form is fi + ki (lexeme:poss-2fs)
 - id: lexeme:fi2
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: wake up}
   lexemes: [lexeme:√فيق, lexeme:فعل, lexeme:فعل.past-e.present-i]
   basis: Kline does not list it. The course writes only bfi2, which gives the present. The past is a hollow verb's, and its long a is cited e, as in shef, ken and nem. Where the course's hollow verbs keep a, a back consonant stands before it (ra7, 2al, sar, 3ash) or ر after it (zar); whether ق after it does the same is for a speaker. The course never writes the form.
 - id: lexeme:film
   pos: NOUN
+  semantic: [text, event]  # REVIEW
   gloss: {en: film; movie}
   form: "فِيلْم"
 - id: lexeme:fo2
@@ -889,10 +978,12 @@ lexemes:
   form: "ف\u065dوق"
 - id: lexeme:football
   pos: NOUN
+  semantic: [event]  # REVIEW
   gloss: {en: football; soccer}
   form: "فُوتْبُول"
 - id: lexeme:fostan
   pos: NOUN
+  semantic: [clothing]  # REVIEW
   gloss: {en: dress}
   form: "فُسْتَان"
 - id: lexeme:fs
@@ -913,26 +1004,32 @@ lexemes:
   - {form: "ـِي"}
 - id: lexeme:furn
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: oven; bakery}
   form: فُرْن
 - id: lexeme:ghada
   pos: NOUN
+  semantic: [food, event]  # REVIEW
   gloss: {en: lunch}
   form: "غَدَا"
 - id: lexeme:ghali
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [animal, food, drink, place, nature, vehicle, clothing, artefact, text, money, event]}}  # REVIEW (katantra#8)
   gloss: {en: expensive}
   form: "غَالِي"
 - id: lexeme:ghanne
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], expects: [saying]}}  # REVIEW (katantra#8)
   gloss: {en: sing}
   lexemes: [lexeme:√غني, lexeme:فعّل]
   spelled: {apc-Arab/standard: [غنّى]}
 - id: lexeme:ghassal
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], expects: [body, food, vehicle, clothing, artefact]}}  # REVIEW (katantra#8)
   gloss: {en: wash}
   lexemes: [lexeme:√غسل, lexeme:فعّل]
   spelled: {apc-Arab/standard: [غسّل]}
 - id: lexeme:ghaym
   pos: NOUN
+  semantic: [weather]  # REVIEW
   gloss: {en: clouds; cloud}
   form: غَيْم
 - id: lexeme:ghayr
@@ -942,6 +1039,7 @@ lexemes:
   form: غَيْر
 - id: lexeme:ghorfe
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: room; bedroom}
   form: "غُرْف\u065cة"
 - id: lexeme:hal
@@ -962,6 +1060,7 @@ lexemes:
   spelled: {apc-Arab/standard: [هلّق]}
 - id: lexeme:hawa
   pos: NOUN
+  semantic: [weather]  # REVIEW
   gloss: {en: wind; air}
   form: هَوَا
 - id: lexeme:hayda
@@ -999,6 +1098,7 @@ lexemes:
   citation: {Number: Plur}
 - id: lexeme:hdiyye
   pos: NOUN
+  semantic: [artefact]  # REVIEW
   gloss: {en: present; gift}
   form: "هْدِيّ\u065cة"
   spelled: {apc-Arab/standard: [هديّة], apc-Latn/arabizi: [hdiyye]}
@@ -1110,6 +1210,7 @@ lexemes:
   form: "إِن شَاء ا\u06dfلْلَه\u06df"  # three words in Arabic script, one in Arabizi (the profile)
 - id: lexeme:ishara
   pos: NOUN
+  semantic: [place, artefact]  # REVIEW
   gloss: {en: traffic light; sign}
   form: "إِشَارَة"
   spelled: {apc-Latn/arabizi: [ishara]}
@@ -1120,11 +1221,13 @@ lexemes:
   form: "إِذَا"
   spelled: {apc-Latn/arabizi: [iza]}
 - id: lexeme:jab
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], expects: [person, animal, food, drink, nature, vehicle, clothing, artefact, text, money, saying]}}  # REVIEW (katantra#8)
   gloss: {en: bring; get}
   notes: {en: 'jibli: bring me (to a woman: jibili).'}
   lexemes: [lexeme:√جيب, lexeme:فعل, lexeme:فعل.present-i]
 - id: lexeme:jabal
   pos: NOUN
+  semantic: [place, nature]  # REVIEW
   gloss: {en: mountain; the mountains}
   form: "جَبَل"
 - id: lexeme:janb
@@ -1140,6 +1243,7 @@ lexemes:
   notes: {en: 'A woman neighbour: جارة, jara; jarti: my neighbour (a woman).'}
   form: "جَار"
 - id: lexeme:jarrab
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], expects: [food, drink, vehicle, clothing, artefact]}}  # REVIEW (katantra#8)
   gloss: {en: try; try on}
   notes: {en: 'fiyyi jarrbo? Can I try it on?'}
   lexemes: [lexeme:√جرب, lexeme:فعّل]
@@ -1152,6 +1256,7 @@ lexemes:
   form: جْدِيد
 - id: lexeme:jebne
   pos: NOUN
+  semantic: [food]  # REVIEW
   gloss: {en: cheese}
   form: "جِبْن\u065cة"
 - id: lexeme:jeddo
@@ -1162,11 +1267,13 @@ lexemes:
   spelled: {apc-Arab/standard: [جدّو]}
 - id: lexeme:jem3a
   pos: NOUN
+  semantic: [time]  # REVIEW
   gloss: {en: Friday; week}
   notes: {en: 'el jem3a: Friday; hal jem3a: this week.'}
   form: "جِمْعَة"
 - id: lexeme:jem3a.uni
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: university}
   notes: {en: 'Arabic script tells it from الجمعة (Friday, week): جامعة. In Arabizi both are often jem3a; also jam3a.'}
   form: "ج\u065cامْعَة"
@@ -1184,6 +1291,7 @@ lexemes:
   citation: {Number: Plur}  # its tokens' values: a word of its own, cited there
 - id: lexeme:jou3an
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: hungry}
   form: "جُوعَان"
   spelled: {apc-Latn/arabizi: [jou3an]}
@@ -1195,6 +1303,7 @@ lexemes:
   spelled: {apc-Arab/standard: [جوّى], apc-Latn/arabizi: [juwwa]}
 - id: lexeme:kahraba
   pos: NOUN
+  semantic: [artefact]  # REVIEW
   feats: {Gender: Fem}
   gloss: {en: electricity; the power}
   notes: {en: 'el kahraba ma2tou3a: the power is out (feminine: ma2tou3a).'}
@@ -1215,28 +1324,34 @@ lexemes:
   lexemes: [lexeme:√كون, lexeme:فعل, lexeme:فعل.past-e.present-u]
 - id: lexeme:kanoun-awwal
   pos: PROPN
+  semantic: [time]  # REVIEW
   gloss: {en: December}
   form: "كَانُون ا\u06dfلْأَوَّل"
   spelled: {apc-Arab/standard: [كانون الأوّل], apc-Latn/arabizi: [kanoun el awwal]}
 - id: lexeme:kanoun-tene
   pos: PROPN
+  semantic: [time]  # REVIEW
   gloss: {en: January}
   form: "كَانُون ا\u06dfل\u06dfتّ\u065cانِي"  # the article's lam goes into the t (التّاني: the course)
   spelled: {apc-Latn/arabizi: [kanoun el tene]}
 - id: lexeme:kasar
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], expects: [body, artefact]}}  # REVIEW (katantra#8)
   gloss: {en: break}
   notes: {en: 'maksour: broken (maksoura, maksourin).'}
   lexemes: [lexeme:√كسر, lexeme:فعل, lexeme:فعل.present-i]
 - id: lexeme:katab
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], expects: [text, saying]}}  # REVIEW (katantra#8)
   gloss: {en: write}
   notes: {en: 'maktoub: written.'}
   lexemes: [lexeme:√كتب, lexeme:فعل, lexeme:فعل.present-u]
 - id: lexeme:kbir
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person, animal, body, food, place, nature, time, vehicle, clothing, artefact, text, money, saying, event]}}  # REVIEW (katantra#8)
   gloss: {en: big; old (of people); older}
   form: "كْبِير"
 - id: lexeme:kebbe
   pos: NOUN
+  semantic: [food]  # REVIEW
   gloss: {en: kibbeh (bulgur and meat)}
   form: "كِبّ\u065cة"
 - id: lexeme:kell
@@ -1256,6 +1371,7 @@ lexemes:
   lexemes: [lexeme:√خلي, lexeme:فعّل]
   spelled: {apc-Arab/standard: [خلّى]}
 - id: lexeme:khallas
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person, event]}, obj: {at: after, pos: [NOUN, PROPN], expects: [food, text, event]}}  # REVIEW (katantra#8)
   gloss: {en: finish; be done (with)}
   notes: {en: 'khallaset shoghli: I finished my work; khallast? are you done? (khelis, finish, is Form I: Kline p. 80).'}
   lexemes: [lexeme:√خلص, lexeme:فعّل]
@@ -1269,6 +1385,7 @@ lexemes:
   form: "خَام\u065cس"
 - id: lexeme:khamis
   pos: NOUN
+  semantic: [time]  # REVIEW
   gloss: {en: Thursday}
   form: "خَمِيس"
 - id: lexeme:khamse
@@ -1291,9 +1408,11 @@ lexemes:
   spelled: {apc-Latn/arabizi: [khamsta3sh]}
 - id: lexeme:kharif
   pos: NOUN
+  semantic: [time]  # REVIEW
   gloss: {en: autumn; fall}
   form: خَرِيف
 - id: lexeme:khayef
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: afraid; scared; worried}
   notes: {en: 'A woman: خايفة, khayfe. ma tkhaf!: don''t be afraid (to a woman: ma tkhafi!).'}
   lexemes: [lexeme:√خوف, lexeme:فعل, lexeme:فعل.past-e.present-a]
@@ -1307,6 +1426,7 @@ lexemes:
   spelled: {apc-Arab/standard: [خيّ]}
 - id: lexeme:khebz
   pos: NOUN
+  semantic: [food]  # REVIEW
   gloss: {en: bread}
   form: "خِبْز"
 - id: lexeme:kif
@@ -1317,6 +1437,7 @@ lexemes:
   form: "كِيف"
 - id: lexeme:ktab
   pos: NOUN
+  semantic: [text]  # REVIEW
   gloss: {en: book}
   form: "كْتَاب"
 - id: lexeme:ktir
@@ -1415,9 +1536,11 @@ lexemes:
   form: "لَحَال"
 - id: lexeme:laban
   pos: NOUN
+  semantic: [food]  # REVIEW
   gloss: {en: yogurt}
   form: "لَبَن"
 - id: lexeme:laff
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person, vehicle]}}  # REVIEW (katantra#8)
   gloss: {en: turn}
   notes: {en: 'liff 3al yamin: turn right (to a man); liffi (to a woman); liffo (to several people).'}
   lexemes: [lexeme:√لفف, lexeme:فعل, lexeme:فعل.present-i]
@@ -1440,17 +1563,21 @@ lexemes:
   form: "لَو سَمَحْت"
 - id: lexeme:laymoun
   pos: NOUN
+  semantic: [food]  # REVIEW
   gloss: {en: lemon; lemons}
   form: لَيْمُون
 - id: lexeme:le3eb
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person, animal]}, obj: {at: after, pos: [NOUN, PROPN], expects: [event]}}  # REVIEW (katantra#8)
   gloss: {en: play}
   lexemes: [lexeme:√لعب, lexeme:فعل, lexeme:فعل.present-a]
 - id: lexeme:lebes
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], expects: [clothing]}}  # REVIEW (katantra#8)
   gloss: {en: wear; put on (clothes)}
   notes: {en: 'shu ra7 tilbos? What are you going to wear?'}
   lexemes: [lexeme:√لبس, lexeme:فعل, lexeme:فعل.past-i.present-u]
 - id: lexeme:lebnen
   pos: PROPN
+  semantic: [place]  # REVIEW
   gloss: {en: Lebanon}
   form: "لِبْن\u065cان"
   spelled: {apc-Latn/arabizi: [Lebnen]}
@@ -1470,11 +1597,13 @@ lexemes:
   # REVIEW: ليكوا, the plural's silent alef as every other verb writes it (2026-11-23); ليكو accepted.
 - id: lexeme:lel
   pos: NOUN
+  semantic: [time]  # REVIEW
   gloss: {en: night}
   notes: {en: 'bel lel: at night.'}
   form: "ل\u065cيل"
 - id: lexeme:lele
   pos: NOUN
+  semantic: [time]  # REVIEW
   gloss: {en: night; tonight (el lele)}
   notes: {en: 'el lele: tonight.'}
   form: "ل\u065cيل\u065cة"
@@ -1492,6 +1621,7 @@ lexemes:
   form: "ل\u065cازِم"
 - id: lexeme:lira
   pos: NOUN
+  semantic: [money]  # REVIEW
   gloss: {en: lira (Lebanese pound)}
   form: "لِيرَة"
 - id: lexeme:lon
@@ -1501,6 +1631,7 @@ lexemes:
   form: "ل\u065dون"
 - id: lexeme:m2akhkhar
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person, vehicle]}}  # REVIEW (katantra#8)
   gloss: {en: late}
   form: "مْأَخَّر"
   spelled: {apc-Arab/standard: [مأخّر]}
@@ -1515,12 +1646,14 @@ lexemes:
   spelled: {apc-Arab/standard: [معلّم]}
 - id: lexeme:m3asseb
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: angry; annoyed}
   notes: {en: 'A woman: معصّبة, m3assbe.'}
   form: "مْعَصِّب"
   spelled: {apc-Arab/standard: [معصّب]}
 - id: lexeme:m3attal
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [vehicle, artefact]}}  # REVIEW (katantra#8)
   gloss: {en: broken; out of order; broken down}
   notes: {en: 'A thing feminine: معطّلة, m3attle. REVIEW (#39: a word the lessons write bare, so that a gate can ask its a dropping before -e on a word never seen with it).'}
   form: "مْعَطَّل"
@@ -1546,6 +1679,7 @@ lexemes:
   form: "مَع ا\u06dfل\u06dfسَّلَام\u065cة"
 - id: lexeme:ma3la2a
   pos: NOUN
+  semantic: [artefact]  # REVIEW
   gloss: {en: spoon}
   form: مَعْلَقَة
 - id: lexeme:ma3lesh
@@ -1560,6 +1694,7 @@ lexemes:
   spelled: {apc-Latn/arabizi: [mabrouk]}
 - id: lexeme:mabsout
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: happy; having a good time}
   form: "مَبْسُوط"
   spelled: {apc-Latn/arabizi: [mabsout]}
@@ -1570,10 +1705,12 @@ lexemes:
   form: "مَاضِي"
 - id: lexeme:madrase
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: school}
   form: "مَدْرَس\u065cة"
 - id: lexeme:man2oushe
   pos: NOUN
+  semantic: [food]  # REVIEW
   gloss: {en: man'oushe (flatbread with za'atar or cheese)}
   form: "مَنْقُوش\u065cة"
   spelled: {apc-Latn/arabizi: [man2oushe]}
@@ -1593,6 +1730,7 @@ lexemes:
   form: "مَرْحَبَا"
 - id: lexeme:marra
   pos: NOUN
+  semantic: [time]  # REVIEW
   classes: [plural-at]
   gloss: {en: 'time (once, twice…); once'}
   notes: {en: 'marra bel jem3a: once a week; kam marra? how many times?'}
@@ -1600,37 +1738,45 @@ lexemes:
   spelled: {apc-Arab/standard: [مرّة]}
 - id: lexeme:masa
   pos: NOUN
+  semantic: [time]  # REVIEW
   gloss: {en: evening}
   notes: {en: 'el masa: in the evening.'}
   form: "مَسَا"
 - id: lexeme:masari
   pos: NOUN
+  semantic: [money]  # REVIEW
   gloss: {en: money}
   form: "مَصَارِي"
   citation: {Number: Plur}  # its tokens' values: a word of its own, cited there
 - id: lexeme:mashghoul
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person, place, time, vehicle]}}  # REVIEW (katantra#8)
   gloss: {en: busy}
   form: "مَشْغُول"
   spelled: {apc-Latn/arabizi: [mashghoul]}
 - id: lexeme:mat3am
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: restaurant}
   form: "مَطْعَم"
 - id: lexeme:matar
   pos: NOUN
+  semantic: [weather]  # REVIEW
   gloss: {en: rain}
   form: "مَطَر"
 - id: lexeme:matbakh
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: kitchen}
   form: "مَطْبَخ"
 - id: lexeme:may
   pos: NOUN
+  semantic: [drink, nature]  # REVIEW
   gloss: {en: water}
   form: "مَي"
 - id: lexeme:maya
   pos: PROPN
+  semantic: [person]  # REVIEW
   feats: {Gender: Fem}
   gloss: {en: Maya (a name)}
   form: "مَايَا"
@@ -1651,6 +1797,7 @@ lexemes:
   form: "مِين"
   spelled: {apc-Latn/arabizi: [meen]}
 - id: lexeme:mefte7
+  semantic: [artefact]  # REVIEW
   gloss: {en: key}
   notes: {en: 'Plural: مفاتيح, mfeti7. REVIEW (closed-first host).'}
   lexemes: [lexeme:fata7, lexeme:مفعال]
@@ -1658,6 +1805,7 @@ lexemes:
   classes: [mef3al]
 - id: lexeme:mele7
   pos: NOUN
+  semantic: [food]  # REVIEW
   gloss: {en: salt}
   form: مِلْح
 - id: lexeme:men
@@ -1679,6 +1827,7 @@ lexemes:
   gloss: {en: thanks (from French)}
   form: "م\u065cيرْسِي"
 - id: lexeme:mesha
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person, animal, vehicle]}}  # REVIEW (katantra#8)
   gloss: {en: walk}
   notes: {en: 'byemshi: he walks. REVIEW (closed-first host).'}
   lexemes: [lexeme:√مشي, lexeme:فعل, lexeme:فعل.present-i]
@@ -1711,6 +1860,7 @@ lexemes:
   spelled: {apc-Latn/arabizi: [mit]}
 - id: lexeme:mjawwaz
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person]}}  # REVIEW (katantra#8)
   gloss: {en: married}
   notes: {en: 'A woman: مجوّزة, mjawwze; several people: mjawwzin. enta mjawwaz? Are you married? REVIEW (#247: a second adjective in -aC whose a drops before an ending, beside m2akhkhar).'}
   form: "مْجَوَّز"
@@ -1720,6 +1870,7 @@ lexemes:
   form: "مْنِيح"
 - id: lexeme:mrid
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: sick; ill}
   notes: {en: 'A woman: مريضة, mrida.'}
   form: "مْرِيض"
@@ -1748,11 +1899,13 @@ lexemes:
   spelled: {apc-Latn/arabizi: [mumken]}
 - id: lexeme:musi2a
   pos: NOUN
+  semantic: [saying]  # REVIEW
   feats: {Gender: Fem}
   gloss: {en: music}
   form: "مُوسِيقَى"
 - id: lexeme:na3san
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: sleepy}
   notes: {en: 'A woman: نعسانة, na3sane. REVIEW (closed-first host).'}
   form: "نَعْسَان"
@@ -1763,6 +1916,7 @@ lexemes:
   form: نَفْس
 - id: lexeme:nar
   pos: NOUN
+  semantic: [nature, artefact]  # REVIEW
   gloss: {en: fire; the stove (cooking heat)}
   form: نَار
 - id: lexeme:nehna
@@ -1772,6 +1926,7 @@ lexemes:
   form: "نِحْنَا"
   citation: {Number: Plur}  # its tokens' values: a word of its own, cited there
 - id: lexeme:nem
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: sleep; go to bed}
   lexemes: [lexeme:√نوم, lexeme:فعل, lexeme:فعل.past-e.present-e]
   basis: The middle radical shows in no form of the verb, and no form depends on which it is. It is stored as و, the letter Arabic dictionaries file the word under; the course has no other word of the root, and shared radicals link nothing (ADR 0145).
@@ -1783,25 +1938,30 @@ lexemes:
   form: "ن\u065cاس"
   citation: {Number: Plur}
 - id: lexeme:nezel
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person, animal, weather, vehicle]}, obl: {at: after, pos: [NOUN, PROPN], case: ['lexeme:3a'], alone: true, expects: [place, nature, event]}}  # REVIEW (katantra#8)
   gloss: {en: 'go down (to the city, the beach)'}
   notes: {en: 'Lebanese go down (nezel) to Beirut and the sea, and up (tele3) to the mountains and the village. nenzal: we go down.'}
   lexemes: [lexeme:√نزل, lexeme:فعل, lexeme:فعل.present-a]
 - id: lexeme:nhar
   pos: NOUN
+  semantic: [time]  # REVIEW
   gloss: {en: day; daytime}
   notes: {en: 'nhar el sabt: (on) Saturday.'}
   form: "نْهَار"
 - id: lexeme:nisan
   pos: PROPN
+  semantic: [time]  # REVIEW
   gloss: {en: April}
   form: "نِيسَان"
 - id: lexeme:nisi
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN]}}  # REVIEW (katantra#8)
   gloss: {en: forget}
   notes: {en: 'ma tensa!: don''t forget! (to a woman: ma tensi!).'}
   lexemes: [lexeme:√نسي, lexeme:فعل, lexeme:فعل.present-a]
   note: 'Kline gives nise / yensa (p. 163): its past in i is the default from the present''s a.'
   spelled: {apc-Latn/arabizi: [nise]}
 - id: lexeme:nkasar
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [body, vehicle, artefact]}}  # REVIEW (katantra#8)
   gloss: {en: get broken; break (of itself)}
   notes: {en: 'Form VII of kasar. mnkeser: broken; its passive participle is the same word (Kline p. 143).'}
   lexemes: [lexeme:√كسر, lexeme:انفعل]
@@ -1814,6 +1974,7 @@ lexemes:
   spelled: {apc-Arab/standard: [نصّ]}
 - id: lexeme:nour
   pos: PROPN
+  semantic: [person]  # REVIEW
   feats: {Gender: Fem}
   gloss: {en: Nour (a woman's name)}
   form: "نُور"
@@ -2067,14 +2228,17 @@ lexemes:
   allomorphs:
   - {form: ''}
 - id: lexeme:ra2as
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person]}}  # REVIEW (katantra#8)
   gloss: {en: dance}
   lexemes: [lexeme:√رقص, lexeme:فعل, lexeme:فعل.present-u]
   basis: 'Kline does not list it. The course writes only or2os (I dance): the present vowel is o, and the past is the one the course names the verb by. The prefix is cited ye-, as the course writes its other verbs of this class (edros, elbos, ekol, ekhod). The course wrote or2os until 2026-11-23 (accepted); it writes er2os, Kline''s (pp. 157-159).'
 - id: lexeme:ra2m
   pos: NOUN
+  semantic: [saying]  # REVIEW
   gloss: {en: number (phone number)}
   form: "رَقْم"
 - id: lexeme:ra7
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person, animal, time, vehicle]}, obl: {at: after, pos: [NOUN, PROPN], case: ['lexeme:3a'], alone: true, expects: [place, nature, event]}}  # REVIEW (katantra#8)
   gloss: {en: go}
   lexemes: [lexeme:√روح, lexeme:فعل, lexeme:فعل.present-u]
   source: kline 77
@@ -2093,18 +2257,22 @@ lexemes:
   form: "رَاب\u065cع"
 - id: lexeme:rabi3
   pos: NOUN
+  semantic: [time]  # REVIEW
   gloss: {en: spring}
   form: رَبِيع
 - id: lexeme:rami
   pos: PROPN
+  semantic: [person]  # REVIEW
   gloss: {en: Rami (a man's name)}
   form: "رَامِي"
   spelled: {apc-Latn/arabizi: [Rami]}
 - id: lexeme:ras
   pos: NOUN
+  semantic: [body]  # REVIEW
   gloss: {en: head}
   form: "رَاس"
 - id: lexeme:rattab
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], expects: [place, clothing, artefact]}}  # REVIEW (katantra#8)
   gloss: {en: tidy; put in order}
   notes: {en: 'byrattib: he tidies. REVIEW (closed-first host).'}
   lexemes: [lexeme:√رتب, lexeme:فعّل]
@@ -2115,10 +2283,12 @@ lexemes:
   notes: {en: 'w rebe3: and a quarter (quarter past).'}
   form: "رِبِع"
 - id: lexeme:rebe7
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], expects: [artefact, money, event]}}  # REVIEW (katantra#8)
   gloss: {en: win}
   lexemes: [lexeme:√ربح, lexeme:فعل, lexeme:فعل.present-a]
 - id: lexeme:resele
   pos: NOUN
+  semantic: [text, saying]  # REVIEW
   gloss: {en: message; letter}
   notes: {en: 'Also msg, masaj.'}
   form: "رِس\u065cال\u065cة"
@@ -2130,14 +2300,17 @@ lexemes:
   notes: {en: 'A woman friend: رفيقة, rfi2a (rfi2ti: my friend). Compare صاحب, sa7eb.'}
   form: "رْفِيق"
 - id: lexeme:rje3
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person, animal, weather, vehicle, artefact]}, obl: {at: after, pos: [NOUN, PROPN], case: ['lexeme:3a'], alone: true, expects: [place, nature, event]}}  # REVIEW (katantra#8)
   gloss: {en: come back; go back}
   notes: {en: 'reje3: he came back; rje3t: I came back (the first vowel drops before an ending that starts with a consonant).'}
   lexemes: [lexeme:√رجع, lexeme:فعل, lexeme:فعل.present-a]
 - id: lexeme:rkhis
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [animal, food, drink, place, nature, vehicle, clothing, artefact, text, money, event]}}  # REVIEW (katantra#8)
   gloss: {en: cheap}
   form: "رْخِيص"
 - id: lexeme:rte7
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: rest}
   notes: {en: 'lezem tirte7: you should rest (to a woman: tirte7i).'}
   lexemes: [lexeme:√روح, lexeme:افتعل]
@@ -2145,10 +2318,12 @@ lexemes:
   basis: 'The middle radical shows in no form of a hollow form VIII verb, and no form depends on which it is. It is stored as و, the letter Arabic dictionaries file the word under; that links it to nothing, ra7 (go) included (ADR 0145: shared radicals only sort together).'
 - id: lexeme:ruz
   pos: NOUN
+  semantic: [food]  # REVIEW
   gloss: {en: rice}
   form: رُزّ
 - id: lexeme:sa3a
   pos: NOUN
+  semantic: [time, artefact]  # REVIEW
   gloss: {en: hour; o'clock; watch}
   notes: {en: '2addesh el sa3a? What time is it? el sa3a tlete: it''s three o''clock.'}
   form: "سَاعَة"
@@ -2173,6 +2348,7 @@ lexemes:
   - {spelled: {apc-Arab/standard: [صاحب], apc-Latn/arabizi: [sa7b]}}
 - id: lexeme:sa7n
   pos: NOUN
+  semantic: [food, artefact]  # REVIEW
   gloss: {en: plate; dish}
   form: "صَحْن"
 - id: lexeme:sab3a
@@ -2195,18 +2371,22 @@ lexemes:
   gloss: {en: seventeen}
 - id: lexeme:sabt
   pos: NOUN
+  semantic: [time]  # REVIEW
   gloss: {en: Saturday}
   notes: {en: 'el sabt, nhar el sabt: (on) Saturday.'}
   form: "سَبْت"
 - id: lexeme:safar
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person]}}  # REVIEW (katantra#8)
   gloss: {en: travel; go away (on a trip)}
   lexemes: [lexeme:√سفر, lexeme:فاعل]
   note: Kline cites sefar/ysefir (p. 83). The course wrote safart and safer until 2026-11-23 (accepted); it writes sefart, sefer.
 - id: lexeme:sahra
   pos: NOUN
+  semantic: [event]  # REVIEW
   gloss: {en: evening out; party; get-together}
   form: "سَهْرَة"
 - id: lexeme:sakkar
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person, place]}, obj: {at: after, pos: [NOUN, PROPN], expects: [body, food, drink, place, vehicle, artefact, text]}}  # REVIEW (katantra#8)
   gloss: {en: close; shut}
   notes: {en: 'msakkar: closed, shut. The opposite of fata7 (open), maftou7.'}
   lexemes: [lexeme:√سكر, lexeme:فعّل]
@@ -2218,19 +2398,23 @@ lexemes:
   form: "سَل\u065cام\u065cة"
 - id: lexeme:salem
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: well; safe and sound}
   notes: {en: 'kell sene w enta salem: happy birthday (every year, and you are well).'}
   form: "سَالِم"
 - id: lexeme:salon
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: living room}
   form: "صَال\u065dون"
 - id: lexeme:sama3
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], expects: [person, animal, text, saying, event]}}  # REVIEW (katantra#8)
   gloss: {en: listen; hear}
   lexemes: [lexeme:√سمع, lexeme:فعل, lexeme:فعل.present-a]
   note: The lexeme is named sama3; Kline cites seme3, and the course's sme3t agrees with him.
 - id: lexeme:sami
   pos: PROPN
+  semantic: [person]  # REVIEW
   gloss: {en: Sami (a name)}
   form: "سَامِي"
   spelled: {apc-Latn/arabizi: [Sami]}
@@ -2244,6 +2428,7 @@ lexemes:
   form: "سَوَا"
 - id: lexeme:sayfiyye
   pos: NOUN
+  semantic: [time]  # REVIEW
   gloss: {en: summer}
   notes: {en: 'bel sayfiyye: in the summer.'}
   form: "صَيْفِيّ\u065cة"
@@ -2269,6 +2454,7 @@ lexemes:
   notes: {en: 'Kline does not list it (p. 171); REVIEW.'}
   form: "صِفْر"
 - id: lexeme:seken
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person]}, obl: {at: after, pos: [NOUN, PROPN], case: ['lexeme:b'], alone: true, expects: [place, nature]}}  # REVIEW (katantra#8)
   gloss: {en: 'living (somewhere): I live, you live; (in the past) lived'}
   notes: {en: 'sakanna: we lived. An active participle: it agrees like an adjective. seken (a man), sekne (a woman), seknin (several people). wen seken? Where do you live?'}
   lexemes: [lexeme:√سكن, lexeme:فعل, lexeme:فعل.past-a.present-u]
@@ -2276,10 +2462,12 @@ lexemes:
   citation: {Aspect: Part, Gender: Masc, Number: Sing}
 - id: lexeme:sekkine
   pos: NOUN
+  semantic: [artefact]  # REVIEW
   gloss: {en: knife}
   form: "سِكِّين\u065cة"
 - id: lexeme:sene
   pos: NOUN
+  semantic: [time]  # REVIEW
   gloss: {en: year}
   form: "سِن\u065cة"
   forms:
@@ -2288,6 +2476,7 @@ lexemes:
   - {spelled: {apc-Arab/standard: [سنت], apc-Latn/arabizi: [sint]}}
 - id: lexeme:servees
   pos: NOUN
+  semantic: [vehicle]  # REVIEW
   gloss: {en: service (a shared taxi on a fixed route)}
   notes: {en: A red-plated car that picks up several passengers along its route for a fixed fare.}
   form: "سِرْفِيس"
@@ -2318,61 +2507,75 @@ lexemes:
   form: "شَب\u065cاب"
   citation: {Number: Plur}  # its tokens' values: a word of its own, cited there
 - id: lexeme:shadd
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], expects: [body, vehicle, clothing, artefact]}}  # REVIEW (katantra#8)
   gloss: {en: pull; tighten}
   notes: {en: 'byshedd: he pulls. REVIEW (closed-first host).'}
   lexemes: [lexeme:√شدد, lexeme:فعل, lexeme:فعل.present-u]
   spelled: {apc-Arab/standard: [شدّ]}
 - id: lexeme:shahr
   pos: NOUN
+  semantic: [time]  # REVIEW
   gloss: {en: month}
   form: "شَهْر"
 - id: lexeme:shal
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], expects: [person, animal, food, drink, nature, vehicle, clothing, artefact, text, money]}}  # REVIEW (katantra#8)
   gloss: {en: take away; carry; lift}
   notes: {en: 'byshil: he takes away; shil! REVIEW (closed-first host).'}
   lexemes: [lexeme:√شيل, lexeme:فعل, lexeme:فعل.present-i]
 - id: lexeme:shams
   pos: NOUN
+  semantic: [nature, weather]  # REVIEW
   feats: {Gender: Fem}
   gloss: {en: sun}
   form: "شَمْس"
 - id: lexeme:shamsiyye
   pos: NOUN
+  semantic: [artefact]  # REVIEW
   gloss: {en: umbrella}
   form: "شَمْسِيّ\u065cة"
 - id: lexeme:shanta
   pos: NOUN
+  semantic: [artefact]  # REVIEW
   gloss: {en: bag; suitcase}
   form: "شَنْطَة"
 - id: lexeme:shatta
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [weather]}}  # REVIEW (katantra#8)
   gloss: {en: rain}
   notes: {en: 'Said of the weather in the feminine: 3am tshatti (it''s raining), shattet (it rained).'}
   lexemes: [lexeme:√شتي, lexeme:فعّل]
   spelled: {apc-Arab/standard: [شتّى]}
 - id: lexeme:shay
   pos: NOUN
+  semantic: [drink]  # REVIEW
   gloss: {en: tea}
   form: "شَاي"
 - id: lexeme:shbat
   pos: PROPN
+  semantic: [time]  # REVIEW
   gloss: {en: February}
   form: "شْبَاط"
 - id: lexeme:shebbek
   pos: NOUN
+  semantic: [artefact]  # REVIEW
   gloss: {en: window}
   form: "شِبّ\u065cاك"
 - id: lexeme:shef
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person, animal]}, obj: {at: after, pos: [NOUN, PROPN]}}  # REVIEW (katantra#8)
   gloss: {en: see; watch}
   lexemes: [lexeme:√شوف, lexeme:فعل, lexeme:فعل.past-e.present-u]
 - id: lexeme:shere3
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: street}
   form: "ش\u065cارِع"
 - id: lexeme:shereb
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person, animal]}, obj: {at: after, pos: [NOUN, PROPN], expects: [drink]}}  # REVIEW (katantra#8)
   gloss: {en: drink}
   notes: {en: shrab! drink! (to a man); shrabi! (to a woman); shrabo! (to several people).}
   lexemes: [lexeme:√شرب, lexeme:فعل, lexeme:فعل.present-a]
 - id: lexeme:sherke
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: company; firm}
   form: "شِرْك\u065cة"
 - id: lexeme:shi
@@ -2382,6 +2585,7 @@ lexemes:
   form: "شِي"
 - id: lexeme:shiti
   pos: NOUN
+  semantic: [weather, time]  # REVIEW
   gloss: {en: winter; rain}
   notes: {en: 'el shiti: winter, and also the rain itself (fi shiti: it''s rainy).'}
   form: شِتِي
@@ -2391,10 +2595,12 @@ lexemes:
   form: "شْم\u065cال"
 - id: lexeme:shob
   pos: NOUN
+  semantic: [weather]  # REVIEW
   gloss: {en: hot (weather); heat}
   form: "ش\u065dوب"
 - id: lexeme:shoghl
   pos: NOUN
+  semantic: [place, event]  # REVIEW
   gloss: {en: work; job}
   form: "شُغْل"
 - id: lexeme:shu
@@ -2428,27 +2634,32 @@ lexemes:
   spelled: {apc-Arab/standard: [ستّين], apc-Latn/arabizi: [sittin]}
 - id: lexeme:siyyara
   pos: NOUN
+  semantic: [vehicle]  # REVIEW
   classes: [plural-at]
   gloss: {en: car}
   form: "سِيَّارَة"
   spelled: {apc-Arab/standard: [سيّارة], apc-Latn/arabizi: [siyyara]}
 - id: lexeme:sob7
   pos: NOUN
+  semantic: [time]  # REVIEW
   gloss: {en: morning}
   notes: {en: 'el sob7: in the morning.'}
   form: "صُبْح"
 - id: lexeme:sobbat
   pos: NOUN
+  semantic: [clothing]  # REVIEW
   gloss: {en: shoe; shoes}
   form: "صُبَّاط"
   spelled: {apc-Arab/standard: [صبّاط]}
 - id: lexeme:sokhn
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person, animal, body, food, drink, place, nature, weather, time, vehicle, clothing, artefact]}}  # REVIEW (katantra#8)
   gloss: {en: 'hot (of food, drink, water)'}
   notes: {en: 'Feminine: سخنة, sokhne.'}
   form: سُخْن
 - id: lexeme:sou2
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: market}
   form: "سُوق"
   spelled: {apc-Latn/arabizi: [sou2]}
@@ -2460,6 +2671,7 @@ lexemes:
   form: "سُورِي"
 - id: lexeme:stanna
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], expects: [person, animal, time, vehicle, text, event]}}  # REVIEW (katantra#8)
   gloss: {en: wait (to a man)}
   notes: {en: 'To a woman: استنّي, stanne.'}
   form: "ا\u06dfسْتَنَّى"
@@ -2476,6 +2688,7 @@ lexemes:
   - {form: ''}
 - id: lexeme:sukkar
   pos: NOUN
+  semantic: [food]  # REVIEW
   gloss: {en: sugar}
   form: "سُكَّر"
   spelled: {apc-Arab/standard: [سكّر], apc-Latn/arabizi: [sukkar]}
@@ -2486,10 +2699,12 @@ lexemes:
   form: "تَا"
 - id: lexeme:ta2s
   pos: NOUN
+  semantic: [weather]  # REVIEW
   gloss: {en: weather}
   form: "طَقْس"
 - id: lexeme:ta3ban
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: tired}
   form: "تَعْبَان"
 - id: lexeme:ta3sh
@@ -2506,54 +2721,66 @@ lexemes:
   gloss: {en: downstairs; down; under}
   form: "تَحْت"
 - id: lexeme:tabakh
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], expects: [food]}}  # REVIEW (katantra#8)
   gloss: {en: cook}
   lexemes: [lexeme:√طبخ, lexeme:فعل, lexeme:فعل.present-u]
 - id: lexeme:tabbouleh
   pos: NOUN
+  semantic: [food]  # REVIEW
   gloss: {en: tabbouleh (parsley salad)}
   form: "تَبُّول\u065cة"
   spelled: {apc-Arab/standard: [تبّولة], apc-Latn/arabizi: [tabboule]}
 - id: lexeme:talj
   pos: NOUN
+  semantic: [weather]  # REVIEW
   gloss: {en: snow}
   form: "تَلْج"
 - id: lexeme:tammouz
   pos: PROPN
+  semantic: [time]  # REVIEW
   gloss: {en: July}
   form: "تَمُّوز"
   spelled: {apc-Arab/standard: [تمّوز], apc-Latn/arabizi: [tammouz]}
 - id: lexeme:tanjara
   pos: NOUN
+  semantic: [artefact]  # REVIEW
   gloss: {en: pot; saucepan}
   form: طَنْجَرَة
 - id: lexeme:tari2
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: road; way}
   notes: {en: '3al tari2: on the way.'}
   form: "طَرِيق"
 - id: lexeme:tawle
   pos: NOUN
+  semantic: [artefact]  # REVIEW
   gloss: {en: table}
   form: "طَاوْل\u065cة"
 - id: lexeme:taxi
   pos: NOUN
+  semantic: [vehicle]  # REVIEW
   gloss: {en: taxi}
   form: "تَاكْسِي"
 - id: lexeme:tayyeb
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [food, drink]}}  # REVIEW (katantra#8)
   gloss: {en: tasty; delicious}
   form: "طَيِّب"
   spelled: {apc-Arab/standard: [طيّب]}
 - id: lexeme:tayyoub
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person]}}  # REVIEW (katantra#8)
   gloss: {en: sweet; a sweetie (of a child or a loved one)}
   notes: {en: A diminutive of tayyeb (Kline p. 191).}
   form: طَيُّوب
 - id: lexeme:tele3
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person, animal, nature, vehicle]}, obl: {at: after, pos: [NOUN, PROPN], case: ['lexeme:3a'], alone: true, expects: [place, nature, event]}}  # REVIEW (katantra#8)
   gloss: {en: go out; go up}
   lexemes: [lexeme:√طلع, lexeme:فعل, lexeme:فعل.present-a]
 - id: lexeme:telefon
   pos: NOUN
+  semantic: [artefact, event]  # REVIEW
   gloss: {en: phone; phone call}
   form: "تِلِف\u065dون"
 - id: lexeme:telet
@@ -2579,6 +2806,7 @@ lexemes:
   spelled: {apc-Latn/arabizi: [tene]}
 - id: lexeme:terwi2a
   pos: NOUN
+  semantic: [food, event]  # REVIEW
   gloss: {en: breakfast}
   form: "تِرْوِيقَة"
 - id: lexeme:tes3a
@@ -2625,11 +2853,13 @@ lexemes:
   spelled: {apc-Latn/arabizi: [tilmiz]}
 - id: lexeme:tishrin-awwal
   pos: PROPN
+  semantic: [time]  # REVIEW
   gloss: {en: October}
   form: "تِشْرِين ا\u06dfلْأَوَّل"
   spelled: {apc-Arab/standard: [تشرين الأوّل], apc-Latn/arabizi: [tishrin el awwal]}
 - id: lexeme:tishrin-tene
   pos: PROPN
+  semantic: [time]  # REVIEW
   gloss: {en: November}
   form: "تِشْرِين ا\u06dfل\u06dfتّ\u065cانِي"  # the article's lam goes into the t (التّاني: the course)
   spelled: {apc-Latn/arabizi: [tishrin el tene]}
@@ -2680,6 +2910,7 @@ lexemes:
   - {form: "تْنَ", before: {starts: "ع"}, status: listed, statement: {author: 'llm:claude@apc-teens', status: draft}}  # its stem before the teens' -3sh, as the course writes them (REVIEW)
 - id: lexeme:toum
   pos: NOUN
+  semantic: [food]  # REVIEW
   gloss: {en: garlic}
   form: تُوم
 - id: lexeme:tsa3ta3sh
@@ -2687,6 +2918,7 @@ lexemes:
   gloss: {en: nineteen}
 - id: lexeme:tyeb
   pos: NOUN
+  semantic: [clothing]  # REVIEW
   gloss: {en: clothes}
   form: "تْي\u065cاب"
   citation: {Number: Plur}  # its tokens' values: a word of its own, cited there
@@ -2700,12 +2932,14 @@ lexemes:
   allomorphs:
   - {spelled: {apc-Arab/standard: [و]}}
 - id: lexeme:wa22ef
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person, vehicle]}, obj: {at: after, pos: [NOUN, PROPN], expects: [person, vehicle]}}  # REVIEW (katantra#8)
   gloss: {en: 'stop (a car, someone)'}
   notes: {en: 'wa22ef hon!: stop here! (to a driver). To a woman: wa22fi.'}
   lexemes: [lexeme:√وقف, lexeme:فعّل]
   source: kline 80
   spelled: {apc-Arab/standard: [وقّف]}
 - id: lexeme:wa2ef
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person, animal, vehicle]}}  # REVIEW (katantra#8)
   gloss: {en: standing; stopped; waiting}
   notes: {en: 'An active participle: wa2fe (a woman), wa2fin (several people).'}
   lexemes: [lexeme:√وقف, lexeme:فعل]
@@ -2713,6 +2947,7 @@ lexemes:
   citation: {Aspect: Part, Gender: Masc, Number: Sing}
 - id: lexeme:wa2t
   pos: NOUN
+  semantic: [time]  # REVIEW
   gloss: {en: time}
   form: "وَقْت"
 - id: lexeme:wa7ad
@@ -2742,6 +2977,7 @@ lexemes:
   gloss: {en: where}
   form: "و\u065cين"
 - id: lexeme:wesel
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person, animal, vehicle, text]}, obl: {at: after, pos: [NOUN, PROPN], case: ['lexeme:3a'], alone: true, expects: [place, nature, event]}}  # REVIEW (katantra#8)
   gloss: {en: arrive}
   lexemes: [lexeme:√وصل, lexeme:فعل, lexeme:فعل.present-a]
 - id: lexeme:wja3
@@ -2790,23 +3026,28 @@ lexemes:
   form: "يَمِين"
 - id: lexeme:yansib
   pos: NOUN
+  semantic: [artefact]  # REVIEW
   gloss: {en: lottery}
   form: يَانَصِيب
 - id: lexeme:yom
   pos: NOUN
+  semantic: [time]  # REVIEW
   gloss: {en: day}
   notes: {en: 'el yom: today.'}
   form: "ي\u065dوم"
 - id: lexeme:za3len
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: upset; sad; cross}
   notes: {en: 'A woman: زعلانة, za3lene.'}
   form: "زَعْل\u065cان"
 - id: lexeme:za3tar
   pos: NOUN
+  semantic: [food]  # REVIEW
   gloss: {en: za'atar (thyme and sesame mix)}
   form: "زَعْتَر"
 - id: lexeme:zad
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], expects: [food, drink, money]}}  # REVIEW (katantra#8)
   gloss: {en: add}
   lexemes: [lexeme:√زيد, lexeme:فعل, lexeme:فعل.present-i]
 - id: lexeme:zalame
@@ -2821,14 +3062,17 @@ lexemes:
   notes: {en: 'sarli zamen ma shefto: it''s been a long time since I saw him.'}
   form: "زَم\u065cان"
 - id: lexeme:zar
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], expects: [person, place]}}  # REVIEW (katantra#8)
   gloss: {en: visit}
   lexemes: [lexeme:√زور, lexeme:فعل, lexeme:فعل.present-u]
 - id: lexeme:zet
   pos: NOUN
+  semantic: [food]  # REVIEW
   gloss: {en: oil; olive oil}
   form: "ز\u065cيت"
 - id: lexeme:zghir
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person, animal, body, food, place, nature, time, vehicle, clothing, artefact, text, money, saying, event]}}  # REVIEW (katantra#8)
   gloss: {en: small; little; young}
   form: "زْغِير"
 - id: lexeme:أفعل

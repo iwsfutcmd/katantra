@@ -3393,11 +3393,34 @@
    "expected": {
     "ok": true,
     "value": {
-     "found": [],
+     "found": [
+      {
+       "n": 2,
+       "head": 1,
+       "rel": "nsubj",
+       "across": [
+        {
+         "head": 4,
+         "rel": "nsubj"
+        }
+       ]
+      },
+      {
+       "n": 6,
+       "head": 4,
+       "rel": "nsubj",
+       "across": [
+        {
+         "head": 1,
+         "rel": "nsubj"
+        }
+       ]
+      }
+     ],
      "unsettled": []
     }
    },
-   "note": "s.06.39: two clauses, two subjects: stated in the source."
+   "note": "s.06.39: two clauses, two subjects, by the verbs' frames (ADR 0186); a preposition with a suffix takes no other noun."
   },
   {
    "id": "find-heads/hbo/s.02.32",
@@ -3464,6 +3487,615 @@
     }
    },
    "note": "s.02.32: a noun subject beside its participle."
+  },
+  {
+   "id": "find-heads/hbo/frame-et",
+   "op": "find-heads",
+   "args": {
+    "lang": "hbo",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:bara",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:qatal"
+       },
+       {
+        "lexeme": "lexeme:perf-3ms"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:elohim",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:sg"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:et"
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ha"
+       },
+       {
+        "lexeme": "lexeme:shamayim",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:pl"
+       }
+      ]
+     }
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "found": [
+      {
+       "n": 2,
+       "head": 1,
+       "rel": "nsubj"
+      },
+      {
+       "n": 4,
+       "head": 1,
+       "rel": "obj"
+      }
+     ],
+     "unsettled": []
+    }
+   },
+   "note": "frame-et: what stands after אֵת is the object, so the other is the subject."
+  },
+  {
+   "id": "find-heads/hbo/frame-definite",
+   "op": "find-heads",
+   "args": {
+    "lang": "hbo",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:wayyiqtol"
+       },
+       {
+        "lexeme": "lexeme:impf-3"
+       },
+       {
+        "lexeme": "lexeme:matsa",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:ms.verb"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ha"
+       },
+       {
+        "lexeme": "lexeme:ish",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:sg"
+       }
+      ]
+     }
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "found": [
+      {
+       "n": 2,
+       "head": 1,
+       "rel": "nsubj"
+      }
+     ],
+     "unsettled": []
+    }
+   },
+   "note": "frame-definite: a definite noun with no אֵת is no object."
+  },
+  {
+   "id": "find-heads/hbo/frame-bare",
+   "op": "find-heads",
+   "args": {
+    "lang": "hbo",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:natan",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:qatal"
+       },
+       {
+        "lexeme": "lexeme:perf-3ms"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:lechem",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:sg"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:le"
+       },
+       {
+        "lexeme": "lexeme:ha"
+       },
+       {
+        "lexeme": "lexeme:sus",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:sg"
+       }
+      ]
+     }
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "found": [
+      {
+       "n": 2,
+       "head": 1,
+       "rel": "obj"
+      },
+      {
+       "n": 3,
+       "head": 1,
+       "rel": "iobj"
+      }
+     ],
+     "unsettled": []
+    }
+   },
+   "note": "frame-bare: an indefinite object, and who is given it."
+  },
+  {
+   "id": "find-heads/hbo/frame-suffix",
+   "op": "find-heads",
+   "args": {
+    "lang": "hbo",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:wayyiqtol"
+       },
+       {
+        "lexeme": "lexeme:impf-3"
+       },
+       {
+        "lexeme": "lexeme:matsa",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:ms.verb"
+       },
+       {
+        "lexeme": "lexeme:sfx-3ms"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ish",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:sg"
+       }
+      ]
+     }
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "found": [
+      {
+       "n": 2,
+       "head": 1,
+       "rel": "nsubj"
+      }
+     ],
+     "unsettled": []
+    }
+   },
+   "note": "frame-suffix: the suffix is the object, so the noun is the subject."
+  },
+  {
+   "id": "find-heads/hbo/frame-construct",
+   "op": "find-heads",
+   "args": {
+    "lang": "hbo",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ha"
+       },
+       {
+        "lexeme": "lexeme:am",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:sg"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:shama",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:qatal"
+       },
+       {
+        "lexeme": "lexeme:perf-3ms"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:et"
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:qol",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:sg"
+       },
+       {
+        "lexeme": "lexeme:cons"
+       }
+      ]
+     },
+     {
+      "n": 5,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ha"
+       },
+       {
+        "lexeme": "lexeme:melekh",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:sg"
+       }
+      ]
+     }
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "found": [
+      {
+       "n": 1,
+       "head": 2,
+       "rel": "nsubj"
+      },
+      {
+       "n": 4,
+       "head": 2,
+       "rel": "obj"
+      }
+     ],
+     "unsettled": []
+    }
+   },
+   "note": "frame-construct: a noun after a construct is its owner, no subject."
+  },
+  {
+   "id": "find-heads/hbo/frame-apposition",
+   "op": "find-heads",
+   "args": {
+    "lang": "hbo",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:weqatal"
+       },
+       {
+        "lexeme": "lexeme:ahav",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:perf-2ms"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:et"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:yhwh"
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:elohim",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:sg"
+       },
+       {
+        "lexeme": "lexeme:sfx-2ms"
+       }
+      ]
+     }
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "found": [
+      {
+       "n": 3,
+       "head": 1,
+       "rel": "obj"
+      }
+     ],
+     "unsettled": []
+    }
+   },
+   "note": "frame-apposition: a second noun beside the object says more of it: not found."
+  },
+  {
+   "id": "find-heads/hbo/frame-infinitive",
+   "op": "find-heads",
+   "args": {
+    "lang": "hbo",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:wayyiqtol"
+       },
+       {
+        "lexeme": "lexeme:impf-3"
+       },
+       {
+        "lexeme": "lexeme:qum",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:ms.verb"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:yonah"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:le"
+       },
+       {
+        "lexeme": "lexeme:barach",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:inf"
+       }
+      ]
+     }
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "found": [
+      {
+       "n": 2,
+       "head": 1,
+       "rel": "nsubj"
+      }
+     ],
+     "unsettled": []
+    }
+   },
+   "note": "frame-infinitive: an infinitive has no subject of its own."
+  },
+  {
+   "id": "find-heads/hbo/frame-time",
+   "op": "find-heads",
+   "args": {
+    "lang": "hbo",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:mut",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:qatal"
+       },
+       {
+        "lexeme": "lexeme:perf-3ms"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ha"
+       },
+       {
+        "lexeme": "lexeme:yom",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:sg"
+       }
+      ]
+     }
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "found": [],
+     "unsettled": []
+    }
+   },
+   "note": "frame-time: a day does not die: no subject, the noun says when."
+  },
+  {
+   "id": "find-heads/hbo/frame-either",
+   "op": "find-heads",
+   "args": {
+    "lang": "hbo",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:wayyiqtol"
+       },
+       {
+        "lexeme": "lexeme:impf-3"
+       },
+       {
+        "lexeme": "lexeme:raah",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:ms.verb"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:elohim",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:sg"
+       }
+      ]
+     }
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "found": [],
+     "unsettled": [
+      {
+       "n": 2,
+       "heads": [
+        {
+         "head": 1,
+         "rel": "nsubj"
+        },
+        {
+         "head": 1,
+         "rel": "obj"
+        }
+       ]
+      }
+     ]
+    }
+   },
+   "note": "frame-either: the subject or the object: unsettled, so nothing is found."
   },
   {
    "id": "find-heads/hbo/s.01.17",

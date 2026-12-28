@@ -118,6 +118,30 @@ ownLabels:
 - {feats: {Gender: Fem}, pos: NOUN, gloss: {en: feminine}}
 - {feats: {Gender: Masc}, pos: PROPN, gloss: {en: masculine}}
 - {feats: {Gender: Fem}, pos: PROPN, gloss: {en: feminine}}
+# Classes of meaning (ADR 0186): what a verb or an adjective expects of the words in its frame's slots. They mark a line
+# absurd and never refuse one (the owner: absurd is fine, ungrammatical is not); a noun of several may stand where any
+# of them may. Which noun is which, and which classes a slot expects, is REVIEW (katantra#8).
+semanticClasses:
+  person: {gloss: {en: 'people, by name, role, kin or nation'}}
+  animal: {gloss: {en: 'animals'}}
+  body: {gloss: {en: 'parts of the body'}}
+  food: {gloss: {en: 'things eaten'}}
+  drink: {gloss: {en: 'things drunk'}}
+  place: {gloss: {en: 'places, buildings, rooms, towns, countries'}}
+  nature: {gloss: {en: 'earth, sky, water, light, plants, fire'}}
+  weather: {gloss: {en: 'the weather, wind, rain, snow'}}
+  time: {gloss: {en: 'days, seasons, hours, moments'}}
+  vehicle: {gloss: {en: 'vehicles one rides'}}
+  clothing: {gloss: {en: 'things worn'}}
+  artefact: {gloss: {en: 'made things: furniture, tools, weapons, phones'}}
+  text: {gloss: {en: 'things read or written: books, letters, lessons'}}
+  money: {gloss: {en: 'money and prices'}}
+  saying: {gloss: {en: 'what is said, sung or told: a word, a name, a language'}}
+  event: {gloss: {en: 'what is done or happens: work, a journey, a meal'}}
+# A frame as its head is written (`alternations`; REVIEW): an infinitive has no subject of its own beside it (וַיָּקָם
+# יוֹנָה לִבְרֹחַ: Jonah rose), but a word it is stated of may be stated.
+alternations:
+- {has: {VerbForm: Inf}, drops: [nsubj]}
 # Merging across words (ADR 0158; notes/phrases.md; issue #64). Every role and note is REVIEW, drafted
 # 2026-12-18 from JM §§ 148-154 (the subject and the verb's agreement), 148a (adjectives), 129 (the construct).
 phrase:
@@ -141,12 +165,18 @@ phrase:
       pos: [VERB, AUX]
       has: {VerbForm: Fin}
       marks: {Person: Person, Gender: Gender, Number: Number}
+      unmarked:
+      - {leave: [Gender, Number], as: {Number: Plur}, where: {Number: Dual}}  # a dual takes the plural (רָאוּ עֵינַי; JM § 148a). REVIEW
       or:
       - rel: nsubj
         pos: [VERB, ADJ, NUM]
         marks: {Gender: Gender, Number: Number}
       - rel: nsubj
         pos: [NOUN, PROPN, PRON, ADV, ADP, DET, PART, VERB]
+      - rel: 'nmod:poss'
+        at: after
+        pos: [NOUN]
+        has: {Definite: Cons}
     realises: {Person: '3'}
     notes: {en: 'A noun heads a third person''s phrase: as a subject its verb takes the third person and its gender and number (הָאִשָּׁה אָמְרָה, הָאֲנָשִׁים הָלְכוּ; JM § 150); a participle or adjective its gender and number (הָאוֹר טוֹב).'}
   PROPN:
@@ -161,8 +191,19 @@ phrase:
         marks: {Gender: Gender, Number: Number}
       - rel: nsubj
         pos: [NOUN, PROPN, PRON, ADV, ADP, DET, PART, VERB]
+      - rel: 'nmod:poss'
+        at: after
+        pos: [NOUN]
+        has: {Definite: Cons}
     realises: {Person: '3'}
+    default: {Definite: Def, Number: Sing}  # one, and definite with no article (JM § 137b): it is no object without אֵת. REVIEW
     notes: {en: 'A name, as a noun: וַיֹּאמֶר מֹשֶׁה, שָׂרָה אָמְרָה.'}
+  ADP:
+    'on': {rel: case, at: before, pos: [NOUN, PROPN, PRON, DET, NUM]}
+    notes: {en: 'A preposition written apart stands before its noun (אֶל־הָעִיר, אֶת־הָאוֹר), which is then no subject, nor an object unless the preposition is אֵת. REVIEW.'}
+  VERB:
+    clause: {starts: ['lexeme:we', 'lexeme:wayyiqtol', 'lexeme:weqatal']}
+    notes: {en: 'A verb with a vav begins a clause of its own: in וַיָּבֹא יְהוָה וַיִּתְיַצַּב the name is the first verb''s subject. REVIEW.'}
   SCONJ:
     clause: true
     notes: {en: 'A subordinating conjunction (כִּי, אֲשֶׁר, אִם) ends a clause and begins another: in וָאִירָא כִּי־עֵירֹם אָנֹכִי the pronoun is the second clause''s subject, never the verb''s before it.'}

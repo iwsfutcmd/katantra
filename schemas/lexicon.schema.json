@@ -78,6 +78,26 @@
           "description": "The role the word in it plays, where it is not the one the language's `roles` give it (ADR 0190); an override, REVIEW. One equal to what they give is the lint `frame.role-redundant`.",
           "$ref": "common.schema.json#/$defs/ThetaRole"
         },
+        "case": {
+          "description": "The adpositions its word stands with, one of these: merged onto it or a word of its own (hbo אֵת before an object, בְּ, לְ; grc εἰς). A slot that states none takes a word that has none.",
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "common.schema.json#/$defs/LexemeId"
+          }
+        },
+        "bare": {
+          "description": "It may also stand without an adposition `case` states: true, any word; or one with none of its values against these (hbo {Definite: Ind}: an object with no אֵת is indefinite).",
+          "oneOf": [
+            {
+              "const": true
+            },
+            {
+              "$ref": "common.schema.json#/$defs/UdFeatures"
+            }
+          ]
+        },
         "alone": {
           "description": "The slot is evidence enough that a word fitting it is its head's, though the word's own part of speech states a host by that relation and the head marks nothing for it (uz Olma qimmat: a third person predicate shows no person). Unstated, such a word is attached only by what its head marks.",
           "const": true

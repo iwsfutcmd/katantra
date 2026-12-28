@@ -773,6 +773,10 @@ export interface MergeOn {
    */
   readonly or?: readonly {
     /**
+     * Of a word in a phrase: the side it stands on, where that is not `on`'s (hbo an owner after a noun in the construct, a subject on either side).
+     */
+    readonly at?: "before" | "after";
+    /**
      * @minItems 1
      */
     readonly pos?: readonly PartOfSpeech[];
@@ -1717,6 +1721,14 @@ export interface PhraseRole {
          * @minItems 1
          */
         readonly lacks: readonly string[];
+      }
+    | {
+        /**
+         * Lexemes that, merged onto a word of this part of speech, begin a clause with it (hbo a verb with vav: וַיֹּאמֶר).
+         *
+         * @minItems 1
+         */
+        readonly starts: readonly LexemeId[];
       };
   /**
    * A pronoun of it is free in its clause (`clause`): where its clause's subject is its referent, the reflexive stands, a word with `reflexive`'s values (chg öz, Reflex=Yes). Read by core `swapsAt`: a subject swap that would make a personal pronoun of its clause the subject's referent is not made. Unstated, every personal pronoun of the phrase counts and the reflexive is UD Reflex=Yes.
@@ -2256,6 +2268,16 @@ export interface FrameSlot {
    */
   readonly of?: string;
   readonly role?: ThetaRole1;
+  /**
+   * The adpositions its word stands with, one of these: merged onto it or a word of its own (hbo אֵת before an object, בְּ, לְ; grc εἰς). A slot that states none takes a word that has none.
+   *
+   * @minItems 1
+   */
+  readonly case?: readonly LexemeId[];
+  /**
+   * It may also stand without an adposition `case` states: true, any word; or one with none of its values against these (hbo {Definite: Ind}: an object with no אֵת is indefinite).
+   */
+  readonly bare?: true | UdFeatures;
   /**
    * The slot is evidence enough that a word fitting it is its head's, though the word's own part of speech states a host by that relation and the head marks nothing for it (uz Olma qimmat: a third person predicate shows no person). Unstated, such a word is attached only by what its head marks.
    */
