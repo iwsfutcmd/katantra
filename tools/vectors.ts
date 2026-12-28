@@ -7,6 +7,7 @@ import { documents, grammarOf, languages, readVectors } from "./sources.ts";
 
 /** An answer cut to the fields the expected one names. */
 const cut = (actual: unknown, expected: unknown): unknown => {
+  if (expected === null && actual === undefined) return null;
   if (Array.isArray(expected)) return Array.isArray(actual) && actual.length === expected.length ? expected.map((e, i) => cut(actual[i], e)) : actual;
   if (typeof expected === "object" && expected !== null && typeof actual === "object" && actual !== null) {
     return Object.fromEntries(Object.keys(expected).map((k) => [k, cut((actual as Record<string, unknown>)[k], (expected as Record<string, unknown>)[k])]));

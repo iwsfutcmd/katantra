@@ -51,7 +51,7 @@ Beside how it spells a form (`spell`) and what its letters say (`sound`), an ort
 
 `signs` and `subjoins` say which signs of an abugida stand for letters, and `shapes` which letters are one letter in two
 shapes. These are facts of the writing. What a program makes of them is its own: a search may pass over every variant,
-and a teacher may note some and refuse others. The engine reads `spell`, `sound`, `stress` and `correspondences`, with `case`; it does not compare texts by
+and a teacher may note some and refuse others. The engine reads `writing` ([sentence rules](rules.md#a-sentence-written-writing)), `spell`, `sound`, `stress` and `correspondences`, with `case`; it does not compare texts by
 the keys above yet.
 
 ## Beside the grammars
@@ -85,10 +85,3 @@ with every grammar open, ask `op` with `args` (operations.md).
   same length and order. `null` expects null or nothing.
 - `error` is a part of the message with which the engine refuses. The rest of the message is free.
 - `note` says why the vector is there, and is not read.
-
-## Open
-
-- `writing` (how a sentence is written from its words: its spaces, marks and capitals, and how words change beside each other: Greek's
-  grave, *de el* → *del*; what a sentence opens with: *¿*) are carried in the data, and this engine does not run them. Nabu does, in its pipeline. Their patterns are
-  regular expressions over the word in NFD, and two of them use a lookahead (`(?!…)`), so they are not yet in either
-  pattern language of rules.md. They will move here with a vector file, and the lookaheads will go.

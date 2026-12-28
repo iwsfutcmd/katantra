@@ -36,10 +36,11 @@ export const parseExemplarSet = (pattern: string): readonly string[] => {
       }
       return c;
     }
-    const e = cps[i++];
-    if (e === undefined) throw new SyntaxError(`Dangling backslash in ${pattern}`);
-    if (e === "u" && cps[i] === "{") {
+    if (i >= end) throw new SyntaxError(`Dangling backslash in ${pattern}`);
+    const e = cps[i++] as string;
+    if ((e === "u" || e === "x") && cps[i] === "{") {
       const close = cps.indexOf("}", i);
+      if (close < 0) throw new SyntaxError(`Unclosed escape in ${pattern}`);
       const body = cps.slice(i + 1, close).join("");
       i = close + 1;
       return hex(body);
@@ -54,12 +55,6 @@ export const parseExemplarSet = (pattern: string): readonly string[] => {
       i += 8;
       return hex(body);
     }
-    if (e === "x" && cps[i] === "{") {
-      const close = cps.indexOf("}", i);
-      const body = cps.slice(i + 1, close).join("");
-      i = close + 1;
-      return hex(body);
-    }
     if (e === "p" || e === "P" || e === "N") throw new SyntaxError(`Unsupported escape \\${e} in ${pattern}`);
     return e;
   };
@@ -71,12 +66,12 @@ export const parseExemplarSet = (pattern: string): readonly string[] => {
       continue;
     }
     if (c === "{") {
-      const close = cps.indexOf("}", i);
-      if (close < 0 || close > end) throw new SyntaxError(`Unclosed {string} in ${pattern}`);
       let body = "";
       i++;
-      while (i < close) body += readCodePoint();
-      i = close + 1;
+      // An escape may contain its own closing brace or quote a literal one.
+      while (i < end && cps[i] !== "}") body += readCodePoint();
+      if (i >= end) throw new SyntaxError(`Unclosed {string} in ${pattern}`);
+      i++;
       add(body);
       continue;
     }
