@@ -19069,6 +19069,1804 @@
     }
    },
    "note": "כֹּל: no ending, so nothing doubled."
+  },
+  {
+   "id": "realise/hbo/hollow-hiphil/hemit-2mp",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:hemit",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:qatal"
+     },
+     {
+      "lexeme": "lexeme:perf-2mp"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "הֲמִ+תֶּ֫ם",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-dagesh-lene",
+       "branch": "closed"
+      },
+      {
+       "rule": "rule:hbo-ending-once",
+       "branch": "once"
+      },
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ]
+    }
+   },
+   "note": "Nu 17:6: no linking ô, the unstressed ē an i (JM § 80m; #3)"
+  },
+  {
+   "id": "realise/hbo/hollow-hiphil/linking-2mp",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:heshiv",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:qatal"
+     },
+     {
+      "lexeme": "lexeme:perf-2mp"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "הֲשִׁיבֹ+תֶ֫ם",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ]
+    }
+   },
+   "note": "the linking ô; no such form in the Codex (JM § 80i; #3)"
+  },
+  {
+   "id": "realise/hbo/hollow-hiphil/linking-1cs",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:heshiv",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:qatal"
+     },
+     {
+      "lexeme": "lexeme:perf-1cs"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "הֲשִׁיבֹ֫+תִי",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ]
+    }
+   },
+   "note": "the linking ô (JM § 80i; #3)"
+  },
+  {
+   "id": "realise/hbo/suffix/geminate-guttural-1cp",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:impf-3"
+     },
+     {
+      "lexeme": "lexeme:hanan",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:yiqtol"
+     },
+     {
+      "lexeme": "lexeme:ms.verb"
+     },
+     {
+      "lexeme": "lexeme:sfx-1cp"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "יְ+חָנֵּ֫+נוּ",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-guttural",
+       "branch": "qamets"
+      },
+      {
+       "rule": "rule:hbo-reduction",
+       "branch": "prefix"
+      }
+     ]
+    }
+   },
+   "note": "Ps 67:2: o after a guttural (JM § 82; #4)"
+  },
+  {
+   "id": "realise/hbo/suffix/geminate-guttural-impv",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:hanan",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:impv"
+     },
+     {
+      "lexeme": "lexeme:ms.verb"
+     },
+     {
+      "lexeme": "lexeme:sfx-1cs"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "חָנֵּ֫+נִי",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-guttural",
+       "branch": "qamets"
+      },
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ]
+    }
+   },
+   "note": "Ps 4:2 (#1)"
+  },
+  {
+   "id": "realise/hbo/suffix/geminate-guttural-impv-mp",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:hanan",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:impv"
+     },
+     {
+      "lexeme": "lexeme:mp.verb"
+     },
+     {
+      "lexeme": "lexeme:sfx-1cs"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "חָנּ+וּ֫+נִי",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-guttural",
+       "branch": "qamets"
+      },
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ]
+    }
+   },
+   "note": "Jb 19:21, there written defectively (#1)"
+  },
+  {
+   "id": "realise/hbo/suffix/geminate-energic",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:impf-3"
+     },
+     {
+      "lexeme": "lexeme:hanan",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:yiqtol"
+     },
+     {
+      "lexeme": "lexeme:ms.verb"
+     },
+     {
+      "lexeme": "lexeme:energic"
+     },
+     {
+      "lexeme": "lexeme:sfx-3ms"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "יְ+חֻנֶּ֫++נּוּ",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-energic",
+       "branch": "he"
+      },
+      {
+       "rule": "rule:hbo-reduction",
+       "branch": "prefix"
+      }
+     ]
+    }
+   },
+   "note": "Is 27:11: u before the energic nun (#4)"
+  },
+  {
+   "id": "realise/hbo/construct/chalav",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:chalav",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:sg"
+     },
+     {
+      "lexeme": "lexeme:cons"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "חֲלֵב",
+     "status": "listed",
+     "steps": []
+    }
+   },
+   "note": "Is 60:16, Prv 27:27 (#4)"
+  },
+  {
+   "id": "realise/hbo/suffix/alef-noun-2ms",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:tsava",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:sg"
+     },
+     {
+      "lexeme": "lexeme:sfx-2ms"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "צְבָאֲ+ךָ֫",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-prefix-alef",
+       "branch": "shewa"
+      },
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      },
+      {
+       "rule": "rule:hbo-reduction",
+       "branch": "propretonic"
+      }
+     ]
+    }
+   },
+   "note": "Jdg 9:29 (#2)"
+  },
+  {
+   "id": "realise/hbo/suffix/weqatal-3mp",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:weqatal"
+     },
+     {
+      "lexeme": "lexeme:natan",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:perf-3ms"
+     },
+     {
+      "lexeme": "lexeme:sfx-3mp"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "וּ+נְתָנָ֫+ם",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-conjunction",
+       "branch": "shureq"
+      },
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      },
+      {
+       "rule": "rule:hbo-pretonic",
+       "branch": "lengthening"
+      }
+     ]
+    }
+   },
+   "note": "Dt 7:2: the perfect's stem (#1)"
+  },
+  {
+   "id": "realise/hbo/suffix/weqatal-1cs-3mp",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:weqatal"
+     },
+     {
+      "lexeme": "lexeme:natan",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:perf-1cs"
+     },
+     {
+      "lexeme": "lexeme:sfx-3mp"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "וּ+נְתַ+תִּ֫י+ם",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-conjunction",
+       "branch": "shureq"
+      },
+      {
+       "rule": "rule:hbo-dagesh-lene",
+       "branch": "closed"
+      },
+      {
+       "rule": "rule:hbo-assimilation",
+       "branch": "nun"
+      },
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ]
+    }
+   },
+   "note": "1 Chr 14:10 (#1)"
+  },
+  {
+   "id": "realise/hbo/suffix/perf-1cs-3fs",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:natan",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:qatal"
+     },
+     {
+      "lexeme": "lexeme:perf-1cs"
+     },
+     {
+      "lexeme": "lexeme:sfx-3fs"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "נְתַ+תִּ֫י+הָ",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-dagesh-lene",
+       "branch": "closed"
+      },
+      {
+       "rule": "rule:hbo-assimilation",
+       "branch": "nun"
+      },
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ]
+    }
+   },
+   "note": "Dt 2:19 and four more (#1)"
+  },
+  {
+   "id": "realise/hbo/suffix/perf-1cs-2fs",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:natan",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:qatal"
+     },
+     {
+      "lexeme": "lexeme:perf-1cs"
+     },
+     {
+      "lexeme": "lexeme:sfx-2fs"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "נְתַ+תִּ֫י+ך",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-dagesh-lene",
+       "branch": "closed"
+      },
+      {
+       "rule": "rule:hbo-assimilation",
+       "branch": "nun"
+      },
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ]
+    }
+   },
+   "note": "Ez 16:7 (#1)"
+  },
+  {
+   "id": "realise/hbo/suffix/perf-2ms-1cs",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:yada",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:qatal"
+     },
+     {
+      "lexeme": "lexeme:perf-2ms"
+     },
+     {
+      "lexeme": "lexeme:sfx-1cs"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "יְדַעְ+תָּ֫+נִי",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-dagesh-lene",
+       "branch": "closed"
+      },
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ]
+    }
+   },
+   "note": "Is 45:4 (#1)"
+  },
+  {
+   "id": "realise/hbo/suffix/iii-he-piel-3ms",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:tsivvah",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:qatal"
+     },
+     {
+      "lexeme": "lexeme:perf-3ms"
+     },
+     {
+      "lexeme": "lexeme:sfx-3ms"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "צִוָּ֫+הוּ",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ]
+    }
+   },
+   "note": "1 Chr 14:16 (JM § 79k; #1)"
+  },
+  {
+   "id": "realise/hbo/suffix/iii-he-piel-2ms",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:tsivvah",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:qatal"
+     },
+     {
+      "lexeme": "lexeme:perf-3ms"
+     },
+     {
+      "lexeme": "lexeme:sfx-2ms"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "צִוְּ+ךָ֫",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ]
+    }
+   },
+   "note": "1 Kgs 13:21 (#1)"
+  },
+  {
+   "id": "realise/hbo/suffix/iii-he-piel-1cp",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:tsivvah",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:qatal"
+     },
+     {
+      "lexeme": "lexeme:perf-3ms"
+     },
+     {
+      "lexeme": "lexeme:sfx-1cp"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "צִוָּ֫+נוּ",
+     "status": "given",
+     "steps": []
+    }
+   },
+   "note": "Dt 1:41, 6:25 (#1)"
+  },
+  {
+   "id": "realise/hbo/suffix/iii-he-qal-3ms",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:asah",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:qatal"
+     },
+     {
+      "lexeme": "lexeme:perf-3ms"
+     },
+     {
+      "lexeme": "lexeme:sfx-3ms"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "עָשָׂ֫+הוּ",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ]
+    }
+   },
+   "note": "Dt 32:15 (#1)"
+  },
+  {
+   "id": "realise/hbo/suffix/iii-he-hiphil-1cs",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:hirah",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:qatal"
+     },
+     {
+      "lexeme": "lexeme:perf-3ms"
+     },
+     {
+      "lexeme": "lexeme:sfx-1cs"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "הִרְאַ֫+נִי",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ]
+    }
+   },
+   "note": "2 Kgs 8:13 (#1)"
+  },
+  {
+   "id": "realise/hbo/suffix/iii-he-hiphil-3mp",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:hirah",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:qatal"
+     },
+     {
+      "lexeme": "lexeme:perf-3ms"
+     },
+     {
+      "lexeme": "lexeme:sfx-3mp"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "הֶרְאָ֫+ם",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ]
+    }
+   },
+   "note": "2 Kgs 20:13 (#1)"
+  },
+  {
+   "id": "realise/hbo/suffix/iii-he-impv",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:anah",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:impv"
+     },
+     {
+      "lexeme": "lexeme:ms.verb"
+     },
+     {
+      "lexeme": "lexeme:sfx-1cs"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "עֲנֵ֫+נִי",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ]
+    }
+   },
+   "note": "1 Kgs 18:37 (#1)"
+  },
+  {
+   "id": "realise/hbo/suffix/iii-he-piel-wayyiqtol",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:wayyiqtol"
+     },
+     {
+      "lexeme": "lexeme:impf-3"
+     },
+     {
+      "lexeme": "lexeme:tsivvah",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:ms.verb"
+     },
+     {
+      "lexeme": "lexeme:sfx-3ms"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "וַ+יְ+צַוֵּ֫+הוּ",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ]
+    }
+   },
+   "note": "1 Chr 22:6 (#1)"
+  },
+  {
+   "id": "realise/hbo/suffix/piel-perf-2ms",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:barakh",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:qatal"
+     },
+     {
+      "lexeme": "lexeme:perf-3ms"
+     },
+     {
+      "lexeme": "lexeme:sfx-2ms"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "בֵרַכְ+ךָ֫",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      },
+      {
+       "rule": "rule:hbo-heavy-suffix",
+       "branch": "patah"
+      }
+     ]
+    }
+   },
+   "note": "Dt 2:7: a before -ḵā (#1)"
+  },
+  {
+   "id": "realise/hbo/suffix/perf-3fs-2ms",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:yalad",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:qatal"
+     },
+     {
+      "lexeme": "lexeme:perf-3fs"
+     },
+     {
+      "lexeme": "lexeme:sfx-2ms"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "יְלָדַ֫+תְ+ךָ",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-perfect-suffix",
+       "branch": "at"
+      },
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      },
+      {
+       "rule": "rule:hbo-pretonic",
+       "branch": "lengthening"
+      }
+     ]
+    }
+   },
+   "note": "Jer 22:26 (JM § 62; #1)"
+  },
+  {
+   "id": "realise/hbo/suffix/perf-3fs-3ms",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:akhal",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:qatal"
+     },
+     {
+      "lexeme": "lexeme:perf-3fs"
+     },
+     {
+      "lexeme": "lexeme:sfx-3ms"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "אֲכָלַ֫+תְ+הוּ",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-perfect-suffix",
+       "branch": "at"
+      },
+      {
+       "rule": "rule:hbo-pretonic",
+       "branch": "lengthening"
+      }
+     ]
+    }
+   },
+   "note": "Ez 15:5 (#1)"
+  },
+  {
+   "id": "realise/hbo/suffix/inf-i-yod-alef",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:be"
+     },
+     {
+      "lexeme": "lexeme:yatsa",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:inf"
+     },
+     {
+      "lexeme": "lexeme:sfx-3mp"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "בְ+צֵאתָ֫+ם",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ]
+    }
+   },
+   "note": "1 Kgs 8:9 (#1)"
+  },
+  {
+   "id": "realise/hbo/suffix/inf-halakh",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:be"
+     },
+     {
+      "lexeme": "lexeme:halakh",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:inf"
+     },
+     {
+      "lexeme": "lexeme:sfx-3ms"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "בְ+לֶכְתּ+וֹ֫",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-dagesh-lene",
+       "branch": "closed"
+      },
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ]
+    }
+   },
+   "note": "1 Chr 12:21 (JM § 75g; #1)"
+  },
+  {
+   "id": "realise/hbo/suffix/inf-natan",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:be"
+     },
+     {
+      "lexeme": "lexeme:natan",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:inf"
+     },
+     {
+      "lexeme": "lexeme:sfx-1cs"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "בְ+תִתִּ֫+י",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ]
+    }
+   },
+   "note": "Ez 25:17 (JM § 72i; #1)"
+  },
+  {
+   "id": "realise/hbo/suffix/inf-laqach",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:le"
+     },
+     {
+      "lexeme": "lexeme:laqach",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:inf"
+     },
+     {
+      "lexeme": "lexeme:sfx-3fs"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "לְ+קַחְתָּ֫+הּ",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-dagesh-lene",
+       "branch": "closed"
+      },
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ]
+    }
+   },
+   "note": "1 Kgs 19:10 (JM § 72j; #1)"
+  },
+  {
+   "id": "realise/hbo/suffix/inf-iii-he",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:le"
+     },
+     {
+      "lexeme": "lexeme:asah",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:inf"
+     },
+     {
+      "lexeme": "lexeme:sfx-3ms"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "לַ+עֲשׂוֹת+וֹ֫",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-preposition",
+       "branch": "hataf"
+      },
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ]
+    }
+   },
+   "note": "2 Chr 30:3, there written defectively (#1)"
+  },
+  {
+   "id": "realise/hbo/suffix/inf-piel",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:be"
+     },
+     {
+      "lexeme": "lexeme:dibber",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:inf"
+     },
+     {
+      "lexeme": "lexeme:sfx-3ms"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "בְ+דַבְּר+וֹ֫",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ]
+    }
+   },
+   "note": "1 Sm 17:28 (JM § 65; #1)"
+  },
+  {
+   "id": "realise/hbo/suffix/inf-piel-guttural",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:le"
+     },
+     {
+      "lexeme": "lexeme:nicham",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:inf"
+     },
+     {
+      "lexeme": "lexeme:sfx-3ms"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "לְ+נַחֲמ+וֹ֫",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ]
+    }
+   },
+   "note": "1 Chr 7:22 (#1)"
+  },
+  {
+   "id": "realise/hbo/suffix/inf-hollow-hiphil",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:le"
+     },
+     {
+      "lexeme": "lexeme:hemit",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:inf"
+     },
+     {
+      "lexeme": "lexeme:sfx-3ms"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "לַ+הֲמִית+וֹ֫",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-preposition",
+       "branch": "hataf"
+      },
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ]
+    }
+   },
+   "note": "Dt 13:10 (#1)"
+  },
+  {
+   "id": "realise/hbo/suffix/inf-2mp",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:shama",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:inf"
+     },
+     {
+      "lexeme": "lexeme:sfx-2mp"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "שָׁמְעֲ+כֶ֫ם",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-hataf",
+       "branch": "guttural"
+      },
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ]
+    }
+   },
+   "note": "2 Sm 15:10 (#1)"
+  },
+  {
+   "id": "realise/hbo/suffix/hollow-hiphil-2ms",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:impf-3"
+     },
+     {
+      "lexeme": "lexeme:hevi",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:yiqtol"
+     },
+     {
+      "lexeme": "lexeme:ms.verb"
+     },
+     {
+      "lexeme": "lexeme:sfx-2ms"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "יְ+בִיאֲ+ךָ֫",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-prefix-alef",
+       "branch": "shewa"
+      },
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      },
+      {
+       "rule": "rule:hbo-reduction",
+       "branch": "prefix"
+      }
+     ]
+    }
+   },
+   "note": "Dt 7:1 (#1)"
+  },
+  {
+   "id": "realise/hbo/suffix/hollow-hiphil-1cs-energic",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:impf-1cs"
+     },
+     {
+      "lexeme": "lexeme:heshiv",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:yiqtol"
+     },
+     {
+      "lexeme": "lexeme:energic"
+     },
+     {
+      "lexeme": "lexeme:sfx-3ms"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "אֲ+שִׁיבֶ֫++נּוּ",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-energic",
+       "branch": "he"
+      },
+      {
+       "rule": "rule:hbo-reduction",
+       "branch": "prefix"
+      }
+     ]
+    }
+   },
+   "note": "Am 1:3 (#1)"
+  },
+  {
+   "id": "realise/hbo/suffix/energic-3fs",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:impf-1cs"
+     },
+     {
+      "lexeme": "lexeme:natan",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:yiqtol"
+     },
+     {
+      "lexeme": "lexeme:energic"
+     },
+     {
+      "lexeme": "lexeme:sfx-3fs"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "אֶ+תְּנֶ֫++נָּה",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-prefix-alef",
+       "branch": "qal"
+      },
+      {
+       "rule": "rule:hbo-energic",
+       "branch": "he"
+      }
+     ]
+    }
+   },
+   "note": "1 Sm 18:21 (#1)"
+  },
+  {
+   "id": "realise/hbo/suffix/first-person-guttural",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:impf-1cs"
+     },
+     {
+      "lexeme": "lexeme:azav",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:yiqtol"
+     },
+     {
+      "lexeme": "lexeme:energic"
+     },
+     {
+      "lexeme": "lexeme:sfx-2ms"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "אֶ+עֶזְבֶ֫++ךָּ",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-energic",
+       "branch": "kaf"
+      },
+      {
+       "rule": "rule:hbo-reduction",
+       "branch": "hataf"
+      }
+     ]
+    }
+   },
+   "note": "2 Kgs 2:2 (#1)"
+  },
+  {
+   "id": "realise/hbo/suffix/iii-he-hiphil-wayyiqtol",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:wayyiqtol"
+     },
+     {
+      "lexeme": "lexeme:impf-3"
+     },
+     {
+      "lexeme": "lexeme:heelah",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:ms.verb"
+     },
+     {
+      "lexeme": "lexeme:sfx-3ms"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "וַ+יַּ+עֲלֵ֫+הוּ",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-wayyiqtol",
+       "branch": "double"
+      },
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ]
+    }
+   },
+   "note": "1 Sm 7:9 and six more (#1)"
+  },
+  {
+   "id": "realise/hbo/suffix/a-verb-2ms",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:impf-3"
+     },
+     {
+      "lexeme": "lexeme:shaal",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:yiqtol"
+     },
+     {
+      "lexeme": "lexeme:ms.verb"
+     },
+     {
+      "lexeme": "lexeme:sfx-2ms"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "יִ+שְׁאָלְ+ךָ֫",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ]
+    }
+   },
+   "note": "Dt 6:20 (#1)"
+  },
+  {
+   "id": "realise/hbo/suffix/impv-i-nun",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:laqach",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:impv"
+     },
+     {
+      "lexeme": "lexeme:ms.verb"
+     },
+     {
+      "lexeme": "lexeme:energic"
+     },
+     {
+      "lexeme": "lexeme:sfx-3ms"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "קָחֶ֫++נּוּ",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-energic",
+       "branch": "he"
+      }
+     ]
+    }
+   },
+   "note": "1 Sm 20:21 (#1)"
+  },
+  {
+   "id": "realise/hbo/inf/iii-he-guttural",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:le"
+     },
+     {
+      "lexeme": "lexeme:asah",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:inf"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "לַ+עֲשׂוֹ֫ת",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-preposition",
+       "branch": "hataf"
+      },
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ]
+    }
+   },
+   "note": "1 Chr 13:4 and 219 more (JM § 68, 79)"
+  },
+  {
+   "id": "realise/hbo/inf/natan",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:le"
+     },
+     {
+      "lexeme": "lexeme:natan",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:inf"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "לָ+תֵ֫ת",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      },
+      {
+       "rule": "rule:hbo-preposition",
+       "branch": "pretonic"
+      }
+     ]
+    }
+   },
+   "note": "1 Kgs 5:23 (JM § 72i)"
+  },
+  {
+   "id": "realise/hbo/perf-c/iii-he-hiphil-1cs",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:heelah",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:qatal"
+     },
+     {
+      "lexeme": "lexeme:perf-1cs"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "הֶעֱלֵ֫י+תִי",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ]
+    }
+   },
+   "note": "Am 2:10 and five more: ê in the first person singular (JM § 79i, P11)"
+  },
+  {
+   "id": "realise/hbo/perf-c/iii-he-hiphil-2ms",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:heelah",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:qatal"
+     },
+     {
+      "lexeme": "lexeme:perf-2ms"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "הֶעֱלִ֫י+תָ",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ]
+    }
+   },
+   "note": "Ex 33:1, Nm 14:13, Ps 30:4: î in the second"
   }
  ]
 }

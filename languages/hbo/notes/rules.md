@@ -887,3 +887,31 @@ own lines.
 
 UD's `Deixis` says it: זה, זאת, אלה, פה and הלם are near, שם far; the far demonstrative of a thing is the pronoun הוא, which states none.
 הלם is to this place and כה first of all thus (AdvType=Man), so neither is taken for פה. REVIEW.
+
+## Verbs before a suffix, again (#1–#4; 2026-12-28)
+
+Measured as in #523's section above, on the suffixed verbs of the Codex whose lexeme the lexicon has (2,679 words now), each as its
+lexemes, the energic nun and pausal forms tried too: the rules gave 1,191 as the Codex writes them (1,391 but for a vowel letter more or
+fewer), and give 1,918 (2,246). Of the 30,937 verbs with no suffix 26,316 are right, from 25,698. Three words were right by accident and are
+not now: לְכַלֵּה and כַּלֵּה, the short infinitive beside כַּלּוֹת, and נְתֹן (Nu 20:21) beside תֵּת. Every form below is a vector; JM is
+Joüon–Muraoka 2011, and every stem is REVIEW.
+
+- **The stem before a suffix** is one a conjugation states (`selects`, first the suffix's own, else the conjugation's): `perf-s`,
+  `perf-ani` and `perf-k` (a perfect's before a vowel, before -anî and -anû, before -ḵā), `impf-s` and `impf-c`, `impv-s`, `inf-s` and
+  `inf-c` (JM §§ 61–62). The weqatal takes the perfect's (וּנְתָנָם, וּנְתַתִּים).
+- **III-he** (JM § 79k): the he is gone before a suffix, צִוָּהוּ, צִוְּךָ, צִוָּנוּ, עָשָׂהוּ, הִרְאַנִי, עֲנֵנִי; the infinitive keeps -ôt, לַעֲשׂוֹתוֹ.
+  With no suffix, its hiphil perfect has -ê- in the first person singular and -î- in the second (הֶעֱלֵיתִי, הֶעֱלִיתָ: § 79i, Paradigm 11).
+- **Infinitives** (§§ 65, 72, 75): צֵאתָם, לֶכְתּוֹ, תִּתִּי, קַחְתָּהּ, דַּבְּרוֹ, נַחֲמוֹ, הֲמִיתוֹ; before -ḵem the qal's hataf, שָׁמְעֲכֶם.
+- **The perfect's old endings** (`rule:hbo-perfect-suffix`; §§ 62, 62a): *she* has -at before a suffix, which keeps the stress, so that
+  a suffix's closed syllable after it is short and the he of *her* goes into the t: יְלָדַתְךָ, אֲכָלַתְהוּ, אֲכָלָתַם; -tem has -tû,
+  הֶעֱלִיתֻנוּ (Nu 20:5). A rule, as a noun's -â is (`rule:hbo-feminine-suffix`), and no ending of its own. *Her* after -tî is -hā, נְתַתִּיהָ.
+- **The energic nun** (lexeme:energic) before "her" is -ennāh, אֶתְּנֶנָּה.
+- **Geminates after a guttural** (`rule:hbo-guttural`, branch qamets; § 82): the short u before the doubled letter is o before -ē- and -û,
+  יְחָנֵּנוּ, חָנֵּנִי, חָנּוּנִי; before the energic nun it stays, יְחֻנֶּנּוּ (Is 27:11), as after other letters.
+- **The hollow hiphil** takes a linking ô before a consonant ending, הֲשִׁיבֹתִי (§ 80i); הֵמִית, whose last radical is the ending's own
+  letter, takes it straight on, and its ē is i where the stress has moved past it, הֲמִתֶּם (Nu 17:6; § 80m, p. 201). So for #3.
+- **Nouns in a quiescent alef** (#2): after its long vowel the alef is a consonant again before a suffix, and takes the singular's:
+  צְבָאֲךָ (Jdg 9:29), צְבָאוֹ, נְבִיאֲךָ.
+- **חָלָב** (#4) has the construct חֲלֵב (Is 60:16, Prv 27:27): stored, the one noun of its class so.
+- **Still missed:** the hatafs of ברך (בֵּרֲכוֹ, יְבָרֲכֵם), אכל's before a suffix (תֹּאכֲלֶנּוּ), the infinitive's object -ēnî beside -î
+  (לַהֲמִיתֵנִי), its -eḵā (קוּמֶךָ, pausal but written in mid-verse too), הֱיוֹתָם, לִקְרָאתוֹ (its own word), and לִשְׁמָרְךָ.
