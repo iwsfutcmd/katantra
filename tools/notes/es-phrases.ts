@@ -126,6 +126,8 @@ const SET = [
   ["los-industriales", "*el,masc,pl>2:det industriales", "a name that is plural"],
   ["como-él", "*cantar,pres,3sg como.like>3:case él>1:obl", "como before what is compared, as a preposition"],
   ["mi-vida", "*cantar,pres,2sg *mi,fem,sg>3:det *vida,sg>1:vocative", "someone addressed by what someone dear is called"],
+  ["daniel-cantas", "daniel>2:vocative *cantar,pres,2sg", "someone called by name (nabu#715)"],
+  ["una-casa-con-patio", "*un,fem,sg>2:det *casa,sg con>4:case *patio,sg>2:nmod", "one noun said of another, by a preposition (nabu#715)"],
   ["yo-te-levanto", "yo>3:nsubj te>3:expl:pv *levantarse,pres,1sg", "a reflexive pronoun of another person is no reflexive"],
 ] as const;
 out += `\n## Set phrases, names, como\n\n| | the phrase |\n|---|---|\n`;
@@ -178,6 +180,7 @@ const PREPOSITIONS = [
   ["al-parque", "al>2:case *parque,sg", "al, a word of its own, holds the article"],
   ["refused/al-feminine", "al>2:case *casa,sg", "refused: al before a feminine noun (`fits`)"],
   ["refused/after", "*casa,sg en>1:case", "refused: after its noun"],
+  ["refused/cuba-cantas", "cuba>2:vocative *cantar,pres,2sg", "refused: a place is not addressed (`vocative`, nabu#715)"],
   ["refused/mi-calle", "*cantar,pres,2sg *mi,fem,sg>3:det *calle,sg>1:vocative", "refused: a street is not addressed (`vocative`, nabu#586)"],
 ] as const;
 for (const [key, spec, why] of PREPOSITIONS) out += `| ${why} | ${phrase(`preposition/${key}`, spec).text} |\n`;

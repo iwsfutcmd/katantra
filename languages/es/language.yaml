@@ -152,6 +152,10 @@ phrase:
       # A complement with a word of its own before it (en otro país; tan bien como Abuela), stated on the token. REVIEW (#30).
       - rel: obl
         pos: [VERB, AUX]
+      # One said of another noun by a preposition of its own (la olla de presión, una data con cinco dobles), stated on the
+      # token, so that it is not taken for the verb's. REVIEW (nabu#715).
+      - rel: nmod
+        pos: [NOUN]
     realises: {Person: '3'}
     # REVIEW (#588; the owner, 2026-12-23): a singular noun needs a determiner, but for these classes. What determines
     # it: a determiner (but mucho, which only says how much: mucho café), or al and del, which hold the article. The rest that stand bare (de niño, en avión, tener
@@ -174,6 +178,10 @@ phrase:
       - rel: flat
         pos: [NOUN]
         has: {Number: Sing}
+      # Someone called by name (Daniel, ¿me haces el favor?), stated on the token. REVIEW (nabu#715).
+      - rel: vocative
+        pos: [VERB, AUX]
+        semantic: person
     realises: {Person: '3'}
     default: {Number: Sing}
     bare: {stands: [name], beside: [NOUN, PROPN]}  # REVIEW (#588): a person's name; a place's or a month's is of no class, so never swapped

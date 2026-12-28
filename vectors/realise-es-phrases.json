@@ -331,6 +331,162 @@
    "note": "*cantar,pres,2sg *mi,fem,sg>3:det *vida,sg>1:vocative."
   },
   {
+   "id": "realise/es/phrase/daniel-cantas",
+   "op": "realise-phrase",
+   "args": {
+    "lang": "es",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:daniel"
+       }
+      ],
+      "head": 2,
+      "rel": "vocative"
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:cantar",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:pres"
+       },
+       {
+        "lexeme": "lexeme:2sg"
+       }
+      ]
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": [
+     {
+      "n": 1,
+      "added": [],
+      "removed": [],
+      "realisation": {
+       "form": "Daniel"
+      }
+     },
+     {
+      "n": 2,
+      "added": [],
+      "removed": [],
+      "realisation": {
+       "form": "cant+as"
+      }
+     }
+    ]
+   },
+   "note": "daniel>2:vocative *cantar,pres,2sg."
+  },
+  {
+   "id": "realise/es/phrase/una-casa-con-patio",
+   "op": "realise-phrase",
+   "args": {
+    "lang": "es",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:un",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:fem"
+       },
+       {
+        "lexeme": "lexeme:sg"
+       }
+      ],
+      "head": 2,
+      "rel": "det"
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:casa",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:sg"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:con"
+       }
+      ],
+      "head": 4,
+      "rel": "case"
+     },
+     {
+      "n": 4,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:patio",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:sg"
+       }
+      ],
+      "head": 2,
+      "rel": "nmod"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": [
+     {
+      "n": 1,
+      "added": [],
+      "removed": [],
+      "realisation": {
+       "form": "un+a"
+      }
+     },
+     {
+      "n": 2,
+      "added": [],
+      "removed": [],
+      "realisation": {
+       "form": "casa"
+      }
+     },
+     {
+      "n": 3,
+      "added": [],
+      "removed": [],
+      "realisation": {
+       "form": "con"
+      }
+     },
+     {
+      "n": 4,
+      "added": [],
+      "removed": [],
+      "realisation": {
+       "form": "patio"
+      }
+     }
+    ]
+   },
+   "note": "*un,fem,sg>2:det *casa,sg con>4:case *patio,sg>2:nmod."
+  },
+  {
    "id": "realise/es/phrase/yo-te-levanto",
    "op": "realise-phrase",
    "args": {
@@ -5806,6 +5962,53 @@
     }
    },
    "note": "*casa,sg en>1:case: word."
+  },
+  {
+   "id": "realise/es/phrase/preposition/refused/cuba-cantas",
+   "op": "realise-phrase",
+   "args": {
+    "lang": "es",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:cuba"
+       }
+      ],
+      "head": 2,
+      "rel": "vocative"
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:cantar",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:pres"
+       },
+       {
+        "lexeme": "lexeme:2sg"
+       }
+      ]
+     }
+    ]
+   },
+   "expected": {
+    "ok": false,
+    "error": {
+     "kind": "word",
+     "n": 1,
+     "error": {
+      "kind": "attach",
+      "lexeme": "lexeme:cuba",
+      "semantic": "person"
+     }
+    }
+   },
+   "note": "cuba>2:vocative *cantar,pres,2sg: word."
   },
   {
    "id": "realise/es/phrase/preposition/refused/mi-calle",
