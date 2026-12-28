@@ -2,7 +2,9 @@
 
 from __future__ import annotations
 
+import contextlib
 import importlib.util
+import io
 import json
 import shutil
 import subprocess
@@ -104,7 +106,10 @@ class VendorTest(unittest.TestCase):
             mine.parent.mkdir(parents=True)
             mine.write_bytes(b"# edited\n")
             renamed = original.rename(original.with_name("renamed.yaml"))
-            self.assertEqual(vendor.save(to, lock, home), 1)
+            with contextlib.redirect_stdout(io.StringIO()) as said:
+                self.assertEqual(vendor.save(to, lock, home), 1)
+            # An edit carried over by hand is still an edit here: only `--discard-edits` updates past it.
+            self.assertIn(f"update --from {home} --discard-edits", said.getvalue())
             self.assertFalse(original.exists())
             self.assertEqual(renamed.read_bytes(), b"# original\n")
             self.assertEqual(mine.read_bytes(), b"# edited\n")

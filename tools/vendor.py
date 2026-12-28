@@ -216,7 +216,10 @@ def save(root: Path, lock: dict[str, Any], checkout: Path) -> int:
             theirs.write_bytes(mine)
             print(f"{name}: saved")
     if conflicts:
-        print(f"Resolve conflicts in {checkout} and check that all edits in {root} are accounted for before updating.")
+        print(
+            f"next, in {checkout}: resolve the conflicts, bring over any edit that is still only in {root}, npm test, commit and push;\n"
+            f"then, once every edit of {root} is there: vendor.py update --from {checkout} --discard-edits (not `save` again)"
+        )
     else:
         print(f"next, in {checkout}: npm test, commit and push; then here: vendor.py update --from {checkout}")
     return conflicts
