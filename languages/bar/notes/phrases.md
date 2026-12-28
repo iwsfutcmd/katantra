@@ -283,3 +283,30 @@ to for another. One of no class (Dialekt, Marende, Mittog) takes none. After an 
 | <bdi lang="bar-Latn-IT">der Hund trinkt</bdi>, word 2: with an article: any noun | `bua`, `wein` | <bdi lang="bar-Latn-IT">der Bua trinkt</bdi><br><bdi lang="bar-Latn-IT">der Wein trinkt</bdi> |
 | <bdi lang="bar-Latn-IT">afn Berg</bdi>, word 2: afn holds the article: any noun | `hof`, `wein` | <bdi lang="bar-Latn-IT">afn Hof</bdi><br><bdi lang="bar-Latn-IT">afn Wein</bdi> |
 | <bdi lang="bar-Latn-IT">er isst Knedl</bdi>, word 3: a bare plural: any noun | `apfl` | <bdi lang="bar-Latn-IT">er isst Epfl</bdi> |
+
+## A reflexive is its subject's
+
+mi, di, ins, enk and si (`Reflex=Yes`, `expl:pv`) are the object of a verb whose subject they name (nabu#698): the first four are
+written as the plain pronouns, si is not. One takes its subject's person and number, or, where du or es is left out, the
+verb's ending's. Changing the subject changes the reflexive with it; a plain pronoun never stands for the subject itself.
+A reflexive is never a subject: it has no nominative.
+
+| | | the phrase |
+|---|---|---|
+| `i-mi` | i, mi | <bdi lang="bar-Latn-IT">i wosch mi</bdi> |
+| `du-di` | du, di | <bdi lang="bar-Latn-IT">du wosch di</bdi> |
+| `er-si` | er, si | <bdi lang="bar-Latn-IT">er woscht si</bdi> |
+| `mir-ins` | mir, ins | <bdi lang="bar-Latn-IT">mir woschn ins</bdi> |
+| `es-enk` | es, enk | <bdi lang="bar-Latn-IT">es woschts enk</bdi> |
+| `sie-si` | sie, si | <bdi lang="bar-Latn-IT">sie woschn si</bdi> |
+| `kind-si` | a noun, si | <bdi lang="bar-Latn-IT">'s Kind woscht si</bdi> |
+| `imp` | a command: the ending says du | <bdi lang="bar-Latn-IT">huck di</bdi> |
+| `i-di` | refused: another person's | ✗ twice Person (di, woschn) |
+| `er-mi` | refused: another person's | ✗ twice Person (mi, woschn) |
+| `mi-nom` | refused: a reflexive has no nominative | ✗ attach nom |
+
+| the subject changed | what is made |
+|---|---|
+| <bdi lang="bar-Latn-IT">i wosch mi</bdi>: the reflexive goes with it | <bdi lang="bar-Latn-IT">du wosch di</bdi><br><bdi lang="bar-Latn-IT">es woschts enk</bdi><br><bdi lang="bar-Latn-IT">mir woschn ins</bdi><br><bdi lang="bar-Latn-IT">sie woschn si</bdi> |
+| <bdi lang="bar-Latn-IT">sie woschn si</bdi>: from si | <bdi lang="bar-Latn-IT">du wosch di</bdi><br><bdi lang="bar-Latn-IT">es woschts enk</bdi><br><bdi lang="bar-Latn-IT">i wosch mi</bdi><br><bdi lang="bar-Latn-IT">mir woschn ins</bdi> |
+| <bdi lang="bar-Latn-IT">i siach di</bdi>: a plain di: never du siachsch di, nor es, whose du is one of them | <bdi lang="bar-Latn-IT">mir sechn di</bdi><br><bdi lang="bar-Latn-IT">sie sechn di</bdi> |

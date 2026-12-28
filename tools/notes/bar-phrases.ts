@@ -10,7 +10,7 @@ import { readFileSync } from "node:fs";
 import { resolve } from "node:path";
 import type { LanguageDeclaration, Lexicon } from "../../engine/src/index.ts";
 import { parse } from "yaml";
-import { compileLanguage, compileSpeller, findHeads, phraseVariants, putsAt, realisePhrase, spell, type PhraseRealisedWord, type PhraseWord } from "../../engine/src/index.ts";
+import { compileLanguage, compileSpeller, findHeads, phraseVariants, putsAt, realisePhrase, spell, swapsAt, type PhraseRealisedWord, type PhraseWord } from "../../engine/src/index.ts";
 import { readOrthography, writeNote, writeVectors } from "../sources.ts";
 
 const ROOT = resolve(import.meta.dirname, "../..");
@@ -311,6 +311,45 @@ for (const [id, spec, n, offered, why] of PUTS) {
   const text = !r.ok ? `✗ ${r.error.kind}` : r.value.length === 0 ? "none" : r.value.map((x) => spelled(x.words)).join("<br>");
   const made = realisePhrase(lang.value, words);
   out += `| ${made.ok ? spelled(made.value) : "✗"}, word ${String(n)}: ${why} | ${offered.map((o) => `\`${o}\``).join(", ")} | ${text} |\n`;
+}
+
+out += `
+## A reflexive is its subject's
+
+mi, di, ins, enk and si (\`Reflex=Yes\`, \`expl:pv\`) are the object of a verb whose subject they name (nabu#698): the first four are
+written as the plain pronouns, si is not. One takes its subject's person and number, or, where du or es is left out, the
+verb's ending's. Changing the subject changes the reflexive with it; a plain pronoun never stands for the subject itself.
+A reflexive is never a subject: it has no nominative.
+
+| | | the phrase |
+|---|---|---|
+`;
+const REFLEXIVES = [
+  ["i-mi", "*i,nom>2:nsubj *woschn,pres,1sg *mi,acc>2:expl:pv", "i, mi"],
+  ["du-di", "*du,nom>2:nsubj *woschn,pres,2sg *di,acc>2:expl:pv", "du, di"],
+  ["er-si", "*er,nom>2:nsubj *woschn,pres,3sg *si,acc>2:expl:pv", "er, si"],
+  ["mir-ins", "*mir,nom>2:nsubj *woschn,pres,1pl *ins,acc>2:expl:pv", "mir, ins"],
+  ["es-enk", "*es,nom>2:nsubj *woschn,pres,2pl *enk,acc>2:expl:pv", "es, enk"],
+  ["sie-si", "*sie.pl,nom>2:nsubj *woschn,pres,3pl *si,acc>2:expl:pv", "sie, si"],
+  ["kind-si", "der>2:det *kind,sg,nom>3:nsubj *woschn,pres,3sg *si,acc>3:expl:pv", "a noun, si"],
+  ["imp", "*huckn,imp.sg *di,acc>1:expl:pv", "a command: the ending says du"],
+  ["i-di", "*i,nom>2:nsubj *woschn,pres,1sg *di,acc>2:expl:pv", "refused: another person's"],
+  ["er-mi", "*er,nom>2:nsubj *woschn,pres,3sg *mi,acc>2:expl:pv", "refused: another person's"],
+  ["mi-nom", "*mi,nom>2:nsubj *woschn,pres,1sg", "refused: a reflexive has no nominative"],
+] as const;
+for (const [key, spec, why] of REFLEXIVES) out += `| \`${key}\` | ${why} | ${phrase(`reflexive/${key}`, spec).text} |\n`;
+out += `\n| the subject changed | what is made |\n|---|---|\n`;
+for (const [id, spec, why] of [
+  ["i-mi", "*i,nom>2:nsubj *woschn,pres,1sg *mi,acc>2:expl:pv", "the reflexive goes with it"],
+  ["kinder-si", "*sie.pl,nom>2:nsubj *woschn,pres,3pl *si,acc>2:expl:pv", "from si"],
+  ["i-siach-di", "*i,nom>2:nsubj *sechn,pres,1sg *du,acc", "a plain di: never du siachsch di, nor es, whose du is one of them"],
+] as const) {
+  const words = parsePhrase(spec);
+  const r = swapsAt(lang.value, words, 1, { spellings: false });
+  const shown = r.ok ? r.value.map((x) => ({ lexeme: x.lexeme, words: x.words.map((w) => ({ n: w.n, added: w.added, removed: w.removed, realisation: { form: w.realisation.form } })) })) : [];
+  vectors.push({ id: `phrase-swaps/bar/reflexive/${id}`, op: "phrase-swaps", args: { lang: "bar", words, n: 1, spellings: false }, expected: r.ok ? { ok: true, value: shown } : { ok: false, error: r.error }, note: `${spec}: ${why} (nabu#698).` });
+  const made = realisePhrase(lang.value, words);
+  out += `| ${made.ok ? spelled(made.value) : "✗"}: ${why} | ${r.ok ? r.value.map((x) => spelled(x.words)).join("<br>") : `✗ ${r.error.kind}`} |\n`;
 }
 
 writeNote("bar", "phrases", out);

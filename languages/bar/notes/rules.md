@@ -285,8 +285,14 @@ Claude's; Moser gives the phrase).
 The reflexive of the first and second persons is a lexeme of its own that happens to be written as the plain object
 pronoun is (mi, di, ins, enk); only the third person's (si) looks different (Weiß 1998, pp. 80, 107, on Bavarian, not on
 South Tyrolean). So bar needs no rule of its own: a swap never puts du beside the plain di, as in every language, and *du
-siachsch di* (you see yourself) is written with the reflexive. The reflexives are not in the lexicon yet, since nothing
-teaches them; when they are, each stores Reflex=Yes beside its person. REVIEW.
+siachsch di* (you see yourself) is written with the reflexive.
+
+The five are in the lexicon (2026-12-28, Nabu #698): mi, di, ins, enk and si, each Reflex=Yes, the first four with their
+person and number, si with its person alone. Moser (2015) writes the reflexive mi and di in his examples (meld i mi, under
+båld; halt di; schleich di) and si throughout, for the accusative (aufpudeln, ausgian) and the dative (ontian). The
+dative of mi and di is the plain pronoun's, mir and dir: Claude's. A phrase joins one to its verb as `expl:pv`, as es's:
+it takes its subject's person and number, or, with du or es left out, what the verb's ending says. It has no nominative
+(`nom` lacks Reflex), so it is never put for a subject. REVIEW.
 
 ## Sources
 

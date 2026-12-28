@@ -82,6 +82,7 @@ features:
   Polite: [Form]
   Poss: ['Yes']
   PronType: [Art, Dem, Ind, Int, Neg, Prs, Tot]
+  Reflex: ['Yes']
   Tense: [Past, Pres]
   VerbForm: [Fin, Inf, Part]
 labels:
@@ -156,6 +157,15 @@ phrase:
       as: {Case: Nom}
       marks: {Person: Person, Number: Number}
       drop: {where: {Person: '2'}, at: after}
+      or:
+      # A reflexive (i wosch mi, du wosch di, er woscht si) is its subject's, or, with du or es left out, the one its verb's
+      # ending says. Si is the third person's, one or several. Stated on its
+      # token as es's is, whether the verb can also be done to another (woschn) or not. REVIEW (nabu#698).
+      - rel: expl:pv
+        pos: [VERB]
+        controller: nsubj
+        agrees: [Person, Number]
+        among: ['lexeme:mi', 'lexeme:di', 'lexeme:ins', 'lexeme:enk', 'lexeme:si']
     notes: {en: 'A subject pronoun is in the nominative and its verb takes its person and number: i bin, du bisch, mir sein. Du and es may be left out, since -sch and -ts say who is meant (Wia hoasch? Bisch va Brixn?): Weiß (1998) pp. 116–133 states it for Bavarian as a whole in the second person only; in the first and third person the pronoun stands. Not the topic drop of Weiß pp. 58–60.'}
   NOUN:
     'on':

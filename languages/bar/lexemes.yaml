@@ -273,6 +273,14 @@ lexemes:
   gloss: {en: this; that; it}
   notes: {en: 'Des isch …: this is …, that is … Stressed das is des.'}
   form: des
+- id: lexeme:di
+  pos: PRON
+  feats: {Number: Sing, Person: '2', PronType: Prs, Reflex: 'Yes'}
+  gloss: {en: 'yourself (one person you know)'}
+  notes: {en: 'The subject''s own du: du wosch di, huck di her! Written as the plain di. REVIEW.'}
+  form: di
+  forms:
+  - {feats: {Case: Dat}, form: dir, status: listed, statement: {author: 'llm:claude@reflexives-bar', status: draft}}  # as the plain pronoun's
 - id: lexeme:dialekt
   pos: NOUN
   semantic: [saying]  # REVIEW
@@ -316,6 +324,12 @@ lexemes:
   pos: ADJ
   gloss: {en: English (the language)}
   form: englisch
+- id: lexeme:enk
+  pos: PRON
+  feats: {Number: Plur, Person: '2', PronType: Prs, Reflex: 'Yes'}
+  gloss: {en: 'yourselves; each other'}
+  notes: {en: 'The subject''s own es: es woschts enk. Written as the plain enk. REVIEW.'}
+  form: enk
 - id: lexeme:eppes
   pos: PRON
   feats: {PronType: Ind}
@@ -793,6 +807,12 @@ lexemes:
   feats: {Gender: Neut}
   gloss: {en: Innsbruck}
   form: Innsbruck
+- id: lexeme:ins
+  pos: PRON
+  feats: {Number: Plur, Person: '1', PronType: Prs, Reflex: 'Yes'}
+  gloss: {en: 'ourselves; each other'}
+  notes: {en: 'The subject''s own mir: mir woschn ins. Written as the plain ins. REVIEW.'}
+  form: ins
 - id: lexeme:italien
   pos: PROPN
   semantic: [place]  # REVIEW
@@ -1037,6 +1057,14 @@ lexemes:
   feats: {Gender: Neut}
   gloss: {en: 'Meran, Merano'}
   form: Meran
+- id: lexeme:mi
+  pos: PRON
+  feats: {Number: Sing, Person: '1', PronType: Prs, Reflex: 'Yes'}
+  gloss: {en: 'myself'}
+  notes: {en: 'The subject''s own i: i wosch mi, I wash (myself). Written as the mi of i siach, du siachsch mi. REVIEW.'}
+  form: mi
+  forms:
+  - {feats: {Case: Dat}, form: mir, status: listed, statement: {author: 'llm:claude@reflexives-bar', status: draft}}  # as the plain pronoun's
 - id: lexeme:miad
   pos: ADJ
   gloss: {en: tired}
@@ -1180,7 +1208,7 @@ lexemes:
   form: nohent
 - id: lexeme:nom
   realises: {Case: Nom}
-  'on': {at: after, pos: [NOUN, PROPN, ADJ, DET], needs: [Number], or: [{pos: [PRON]}]}
+  'on': {at: after, pos: [NOUN, PROPN, ADJ, DET], needs: [Number], or: [{pos: [PRON], lacks: [Reflex]}]}
   gloss: {en: 'the subject (nominative): no ending'}
   notes: {en: 'Who or what does it: der Tatte, di Mamme, ''s Kind.'}
   allomorphs:
@@ -1526,6 +1554,12 @@ lexemes:
   allomorphs:
   - {none: true, after: {class: plural-only}}  # REVIEW: Leit has no singular (the course)
   - {form: ''}
+- id: lexeme:si
+  pos: PRON
+  feats: {Person: '3', PronType: Prs, Reflex: 'Yes'}
+  gloss: {en: 'himself, herself, itself, themselves; yourself (Sie)'}
+  notes: {en: 'German''s sich, for one or several: er woscht si, sie woschn si (Moser 2015, under aufpudeln, ausgian, ontian). REVIEW.'}
+  form: si
 - id: lexeme:sidtirol
   pos: PROPN
   semantic: [place]  # REVIEW
