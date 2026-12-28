@@ -815,7 +815,7 @@ lexemes:
   form: cafecito
 - id: lexeme:café
   pos: NOUN
-  semantic: [mass, drink]  # REVIEW
+  semantic: [mass, drink, place]  # REVIEW
   feats: {Gender: Masc}
   gloss: {en: coffee}
   notes: {en: 'Cuban coffee is espresso brewed with sugar: a cafecito is one shot; a colada is a larger cup, poured out to share in thimble-sized cups.'}
