@@ -1509,6 +1509,160 @@
    "note": "No such letter."
   },
   {
+   "id": "rewrite/mollendorff/ipa/1",
+   "op": "rewrite",
+   "args": {
+    "scheme": "mollendorff",
+    "to": "ipa",
+    "text": "Manju"
+   },
+   "expected": "mandʒu",
+   "note": "A name: read in lower case. Gorelova 2002, pp. 61-63, 77-88. REVIEW."
+  },
+  {
+   "id": "rewrite/mollendorff/ipa/2",
+   "op": "rewrite",
+   "args": {
+    "scheme": "mollendorff",
+    "to": "ipa",
+    "text": "gisun"
+   },
+   "expected": "gisun",
+   "note": "g before i is velar."
+  },
+  {
+   "id": "rewrite/mollendorff/ipa/3",
+   "op": "rewrite",
+   "args": {
+    "scheme": "mollendorff",
+    "to": "ipa",
+    "text": "gūsin"
+   },
+   "expected": "ɢʊsin",
+   "note": "g before ū is uvular."
+  },
+  {
+   "id": "rewrite/mollendorff/ipa/4",
+   "op": "rewrite",
+   "args": {
+    "scheme": "mollendorff",
+    "to": "ipa",
+    "text": "tanggū"
+   },
+   "expected": "taŋɢʊ",
+   "note": "ng is one sound, and the g after it its own."
+  },
+  {
+   "id": "rewrite/mollendorff/ipa/5",
+   "op": "rewrite",
+   "args": {
+    "scheme": "mollendorff",
+    "to": "ipa",
+    "text": "nungge"
+   },
+   "expected": "nuŋgə",
+   "note": "The same before e: velar."
+  },
+  {
+   "id": "rewrite/mollendorff/ipa/6",
+   "op": "rewrite",
+   "args": {
+    "scheme": "mollendorff",
+    "to": "ipa",
+    "text": "ohakū"
+   },
+   "expected": "ɔχaqʊ",
+   "note": "h and k before back vowels."
+  },
+  {
+   "id": "rewrite/mollendorff/ipa/7",
+   "op": "rewrite",
+   "args": {
+    "scheme": "mollendorff",
+    "to": "ipa",
+    "text": "bithe"
+   },
+   "expected": "bitxə",
+   "note": "h before e."
+  },
+  {
+   "id": "rewrite/mollendorff/ipa/8",
+   "op": "rewrite",
+   "args": {
+    "scheme": "mollendorff",
+    "to": "ipa",
+    "text": "abka"
+   },
+   "expected": "abqa",
+   "note": "k by the vowel after it."
+  },
+  {
+   "id": "rewrite/mollendorff/ipa/9",
+   "op": "rewrite",
+   "args": {
+    "scheme": "mollendorff",
+    "to": "ipa",
+    "text": "tokso"
+   },
+   "expected": "tɔqsɔ",
+   "note": "k that ends a syllable goes by the vowel before it."
+  },
+  {
+   "id": "rewrite/mollendorff/ipa/10",
+   "op": "rewrite",
+   "args": {
+    "scheme": "mollendorff",
+    "to": "ipa",
+    "text": "keksen"
+   },
+   "expected": "kəksən",
+   "note": "The same after e."
+  },
+  {
+   "id": "rewrite/mollendorff/ipa/11",
+   "op": "rewrite",
+   "args": {
+    "scheme": "mollendorff",
+    "to": "ipa",
+    "text": "gukdu"
+   },
+   "expected": "gukdu",
+   "note": "And after u."
+  },
+  {
+   "id": "rewrite/mollendorff/ipa/12",
+   "op": "rewrite",
+   "args": {
+    "scheme": "mollendorff",
+    "to": "ipa",
+    "text": "cooha"
+   },
+   "expected": "tʃɔːχa",
+   "note": "oo is one long vowel."
+  },
+  {
+   "id": "rewrite/mollendorff/ipa/13",
+   "op": "rewrite",
+   "args": {
+    "scheme": "mollendorff",
+    "to": "ipa",
+    "text": "hūwaša"
+   },
+   "expected": "χʊvaʃa",
+   "note": "w is v."
+  },
+  {
+   "id": "rewrite/mollendorff/ipa/takes",
+   "op": "rewrite",
+   "args": {
+    "scheme": "mollendorff",
+    "to": "ipa",
+    "text": "qing"
+   },
+   "error": "does not take \"qing\" from \"qing\"",
+   "note": "No letter of the transliteration."
+  },
+  {
    "id": "rewrite/lasina/ipa/1",
    "op": "rewrite",
    "args": {

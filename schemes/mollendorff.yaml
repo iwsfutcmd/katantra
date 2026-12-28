@@ -32,3 +32,26 @@ ruby: word
 # REVIEW (ADR 0148): no `of`, and nothing stated. A transliteration writes each letter of the script as one Latin letter
 # or fixed group, so the script leaves no piece of the reading open: there is no set a reading card could trade within.
 correspondences: []
+# How a reading is said, in IPA (spec/rules.md): the literary language's sounds, from Gorelova 2002, pp. 77-88. k, g and h
+# are uvular before a, o and ū and velar before e, i and u; k that ends a syllable goes by the vowel before it, as the
+# script writes it (pp. 61-63). e is mid central, ū a [ʊ] after a uvular, oo a long vowel (some say [ao], p. 85), w the
+# labiodental of her table 4. b, d, g, j are given as voiced and p, t, k, c as voiceless, as she does; Beijing's Manchus
+# told them by breath. No stress: what is written of it disagrees (pp. 99-101). The letters made for Chinese and Sanskrit
+# (kʼ, ts, dz, ž, ...) are refused: none has a word here. REVIEW.
+rewrites:
+  ipa:
+    fold: mnc
+    takes:
+      pieces: "{L}"
+      else: a word of Möllendorff's transliteration in the letters of native words
+    sets:
+      L: "[aeiouūnbpsšktdlmcjyrfwgh]"
+      B: "[aoū]"
+      C: "[ŋnbpsšktdlmcjyrfwghqɢχ]"
+    rules:
+      - { find: "ng", to: "ŋ" }
+      - { find: "oo", to: "ɔː" }
+      - { find: "[kgh]", before: "({B}|ɔ)", map: { k: q, g: ɢ, h: χ } }
+      - { find: "[kgh]", after: "({B}|ː)", before: "($|{C})", map: { k: q, g: ɢ, h: χ } }
+      - { find: "h", to: "x" }
+      - { find: "[eoūcjšyw]", map: { e: ə, o: ɔ, ū: ʊ, c: tʃ, j: dʒ, š: ʃ, y: j, w: v } }
