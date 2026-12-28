@@ -1719,8 +1719,10 @@ const bareAt = (lang: CompiledLanguage, words: readonly PhraseWord[], word: Phra
     return on === undefined ? [] : [on, ...((on.or ?? []) as readonly MergeOn[])].filter((c) => c.pos === undefined || (c.pos as readonly string[]).includes(pos));
   };
   const place = words.indexOf(word);
+  // A word may write two (bar afn, in one token a preposition and an article): what a lexeme of either brings counts.
+  const brings = (d: PhraseWord, values: UdFeatures | undefined): boolean => values !== undefined && d.lexemes.some((l) => has(lang.lexemes.get(lexemeId(l.lexeme))?.realises ?? {}, values));
   const determined = (bare.determined ?? []).some(({ rel, has: values, notSemantic }) => {
-    const determines = (d: PhraseWord): boolean => has(writtenFeats(lang, d, options), values) && (notSemantic === undefined || !(entryOf(d)?.semantic ?? []).includes(notSemantic));
+    const determines = (d: PhraseWord): boolean => (has(writtenFeats(lang, d, options), values) || brings(d, values)) && (notSemantic === undefined || !(entryOf(d)?.semantic ?? []).includes(notSemantic));
     if (words.some((d) => d.head === word.n && d.rel === rel && determines(d))) return true;
     // One that states no head (agreement proves none, so `findHeads` leaves it): the nearest before it by `rel`, with
     // only words between that agree with it (la primera casa).

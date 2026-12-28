@@ -323,3 +323,11 @@ lessons never write with it). Each now has one, every choice REVIEW:
 
 UD's `Deixis` says it: dert is far, over there; do and des say no distance (do is here or there, des this or that), so they state none. English there alone is do,
 so neither changes places with the other. REVIEW.
+
+## A noun with no article (2026-12-28, #6)
+
+A singular count noun needs an article, so nothing but another noun of the same kind may stand in a bare one's place. Before
+this the composer wrote *i trink Haus* and *heint isch Tisch*. The classes are in language.yaml `semanticClasses`: foods, drinks
+(one class for both would give *i trink Brot*), what falls from the sky, hunger and thirst, days, and relatives spoken to. They are read off the nouns Nabu's course writes
+bare. *Dialekt*, *Marende*, *Mittog*, *Herbscht* and *Uhr* stand bare too, but with nothing else of their kind in the lexicon,
+so they have no class and are never swapped. Every class is REVIEW.

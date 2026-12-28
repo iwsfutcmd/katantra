@@ -261,3 +261,21 @@ Nabu's `nabu variants ../courses/bar --write` adds the variants to the accept se
 | <bdi lang="bar-Latn-IT">du bisch miad</bdi>: du before its verb: stays (topic drop is not pro-drop) | none |
 | <bdi lang="bar-Latn-IT">bin i miad</bdi>: i after its verb: stays | none |
 | <bdi lang="bar-Latn-IT">isch er miad</bdi>: er after its verb: stays | none |
+
+## Another noun in a noun's place
+
+A composed sentence may put another noun in a noun's place (core `putsAt`). A singular noun with no article takes only one
+of its own class (`bare`, #6; REVIEW): a drink for a drink, a food for a food, a day for a day, thirst for hunger, one relative spoken
+to for another. One of no class (Dialekt, Marende, Mittog) takes none. After an article, or a preposition that holds one
+(afn), any noun of its gender may stand, and a bare plural takes any plural.
+
+| phrase | offered | the puts |
+|---|---|---|
+| <bdi lang="bar-Latn-IT">i trink Wosser</bdi>, word 3: a drink: another drink, never i trink Haus | `bier`, `haus`, `brot`, `montog` | <bdi lang="bar-Latn-IT">i trink Bier</bdi> |
+| <bdi lang="bar-Latn-IT">heint isch Mittwoch</bdi>, word 3: a day: another day | `montog`, `tisch`, `hunger` | <bdi lang="bar-Latn-IT">heint isch Montog</bdi> |
+| <bdi lang="bar-Latn-IT">i hon Hunger</bdi>, word 3: hunger: thirst | `durscht`, `kaffee`, `hund` | <bdi lang="bar-Latn-IT">i hon Durscht</bdi> |
+| <bdi lang="bar-Latn-IT">danke Oma</bdi>, word 2: spoken to: another relative | `mamme`, `kotz`, `milch` | <bdi lang="bar-Latn-IT">danke Mamme</bdi> |
+| <bdi lang="bar-Latn-IT">mir essn Marende</bdi>, word 3: of no class: not swapped | `frau`, `suppe` | none |
+| <bdi lang="bar-Latn-IT">der Hund trinkt</bdi>, word 2: with an article: any noun | `bua`, `wein` | <bdi lang="bar-Latn-IT">der Bua trinkt</bdi><br><bdi lang="bar-Latn-IT">der Wein trinkt</bdi> |
+| <bdi lang="bar-Latn-IT">afn Berg</bdi>, word 2: afn holds the article: any noun | `hof`, `wein` | <bdi lang="bar-Latn-IT">afn Hof</bdi><br><bdi lang="bar-Latn-IT">afn Wein</bdi> |
+| <bdi lang="bar-Latn-IT">er isst Knedl</bdi>, word 3: a bare plural: any noun | `apfl` | <bdi lang="bar-Latn-IT">er isst Epfl</bdi> |

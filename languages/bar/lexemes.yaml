@@ -118,6 +118,7 @@ lexemes:
 - id: lexeme:bier
   pos: NOUN
   feats: {Gender: Neut}
+  semantic: [drink]
   gloss: {en: beer}
   form: Bier
 - id: lexeme:billig
@@ -158,6 +159,7 @@ lexemes:
 - id: lexeme:brot
   pos: NOUN
   feats: {Gender: Neut}
+  semantic: [food]
   gloss: {en: bread}
   form: Brot
 - id: lexeme:bruader
@@ -266,6 +268,7 @@ lexemes:
 - id: lexeme:dienstog
   pos: NOUN
   feats: {Gender: Masc}
+  semantic: [weekday]
   gloss: {en: Tuesday}
   notes: {en: 'The old word, Ertig, is going out (Moser).'}
   form: Dienstog
@@ -291,6 +294,7 @@ lexemes:
 - id: lexeme:durscht
   pos: NOUN
   feats: {Gender: Masc}
+  semantic: [state]
   gloss: {en: thirst}
   notes: {en: 'Durscht is Durst: i hon Durscht, I''m thirsty.'}
   form: Durscht
@@ -424,6 +428,7 @@ lexemes:
 - id: lexeme:freitog
   pos: NOUN
   feats: {Gender: Masc}
+  semantic: [weekday]
   gloss: {en: Friday}
   form: Freitog
 - id: lexeme:friah
@@ -675,6 +680,7 @@ lexemes:
 - id: lexeme:hunger
   pos: NOUN
   feats: {Gender: Masc}
+  semantic: [state]
   gloss: {en: hunger}
   notes: {en: 'I hon Hunger: I''m hungry.'}
   form: Hunger
@@ -762,6 +768,7 @@ lexemes:
 - id: lexeme:kaffee
   pos: NOUN
   feats: {Gender: Masc}
+  semantic: [drink]
   gloss: {en: coffee}
   notes: {en: 'Said with the stress at the end, as Moser notes.'}
   form: Kaffee
@@ -772,6 +779,7 @@ lexemes:
 - id: lexeme:kas
   pos: NOUN
   feats: {Gender: Masc}
+  semantic: [food]
   gloss: {en: cheese}
   notes: {en: Kas is Käse.}
   form: Kas
@@ -917,6 +925,7 @@ lexemes:
 - id: lexeme:mamme
   pos: NOUN
   feats: {Gender: Fem}
+  semantic: [address]
   gloss: {en: 'mum, mother'}
   notes: {en: 'Moser: Mamme or Mamma, from Italian mamma.'}
   form: Mamme
@@ -967,6 +976,7 @@ lexemes:
 - id: lexeme:milch
   pos: NOUN
   feats: {Gender: Fem}
+  semantic: [drink]
   gloss: {en: milk}
   form: Milch
 - id: lexeme:mir
@@ -992,6 +1002,7 @@ lexemes:
 - id: lexeme:mittwoch
   pos: NOUN
   feats: {Gender: Masc}
+  semantic: [weekday]
   gloss: {en: Wednesday}
   form: Mittwoch
 - id: lexeme:mochn
@@ -1002,6 +1013,7 @@ lexemes:
 - id: lexeme:montog
   pos: NOUN
   feats: {Gender: Masc}
+  semantic: [weekday]
   gloss: {en: Monday}
   form: Montog
 - id: lexeme:morgn
@@ -1162,12 +1174,14 @@ lexemes:
 - id: lexeme:oma
   pos: NOUN
   feats: {Gender: Fem}
+  semantic: [address]
   gloss: {en: grandma}
   notes: {en: The old words are Nandl (grandma) and Nene (grandpa).}
   form: Oma
 - id: lexeme:opa
   pos: NOUN
   feats: {Gender: Masc}
+  semantic: [address]
   gloss: {en: grandpa}
   form: Opa
 - id: lexeme:orbatn
@@ -1207,6 +1221,7 @@ lexemes:
 - id: lexeme:pfinztig
   pos: NOUN
   feats: {Gender: Masc}
+  semantic: [weekday]
   gloss: {en: Thursday}
   notes: {en: Pfinztig is Thursday all over the Bavarian dialects (Donnerstag in the standard).}
   form: Pfinztig
@@ -1269,6 +1284,7 @@ lexemes:
 - id: lexeme:regn
   pos: NOUN
   feats: {Gender: Masc}
+  semantic: [weather]
   gloss: {en: rain}
   form: Regn
 - id: lexeme:regnen
@@ -1284,6 +1300,7 @@ lexemes:
 - id: lexeme:samstog
   pos: NOUN
   feats: {Gender: Masc}
+  semantic: [weekday]
   gloss: {en: Saturday}
   form: Samstog
 - id: lexeme:schaugn
@@ -1310,6 +1327,7 @@ lexemes:
 - id: lexeme:schittlbrot
   pos: NOUN
   feats: {Gender: Neut}
+  semantic: [food]
   gloss: {en: 'crispbread (rye, with caraway)'}
   notes: {en: 'Schüttelbrot: thin, hard rye bread with caraway, made to keep.'}
   form: Schittlbrot
@@ -1321,6 +1339,7 @@ lexemes:
 - id: lexeme:schnee
   pos: NOUN
   feats: {Gender: Masc}
+  semantic: [weather]
   gloss: {en: snow}
   form: Schnee
 - id: lexeme:schneibm
@@ -1453,6 +1472,7 @@ lexemes:
 - id: lexeme:speck
   pos: NOUN
   feats: {Gender: Masc}
+  semantic: [food]
   gloss: {en: 'speck (cured, smoked ham)'}
   form: Speck
 - id: lexeme:spieln
@@ -1521,16 +1541,19 @@ lexemes:
 - id: lexeme:sunntig
   pos: NOUN
   feats: {Gender: Masc}
+  semantic: [weekday]
   gloss: {en: Sunday}
   form: Sunntig
 - id: lexeme:suppe
   pos: NOUN
   feats: {Gender: Fem}
+  semantic: [food]
   gloss: {en: soup}
   form: Suppe
 - id: lexeme:tatte
   pos: NOUN
   feats: {Gender: Masc}
+  semantic: [address]
   classes: [pl-n]
   gloss: {en: 'dad, father'}
   notes: {en: 'Moser: Tatte or Tatta.'}
@@ -1654,6 +1677,7 @@ lexemes:
 - id: lexeme:wein
   pos: NOUN
   feats: {Gender: Masc}
+  semantic: [drink]
   gloss: {en: wine}
   form: Wein
 - id: lexeme:weit
@@ -1749,6 +1773,7 @@ lexemes:
 - id: lexeme:wosser
   pos: NOUN
   feats: {Gender: Neut}
+  semantic: [drink]
   gloss: {en: water}
   form: Wosser
 - id: lexeme:za
