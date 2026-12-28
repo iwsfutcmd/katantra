@@ -36,6 +36,13 @@ lexemes:
   - {form: āl, after: {feats: {Tense: Fut}}}
   - {form: āt, after: {feats: {Tense: Past}}}
   - {form: ā}
+- id: lexeme:2pl.subj
+  realises: {'Number[subj]': Plur, 'Person[subj]': '2'}  # as 2sg.subj, for तुम्ही; it may always be left out
+  'on': {at: after, pos: [VERB], has: {Subcat: Tran, Tense: Past}, needs: [Person, Number]}
+  gloss: {en: 'you (तुम्ही), the doer: -त after the ending that agrees with the object'}
+  notes: {en: 'तुम्ही मदत केलीत, तुम्ही आंबा खाल्लात: as -स for तू, but it may be left out (तुम्ही आंबा खाल्ला). Berntsen & Nimbkar (1975) p. 97; Masica (1991) p. 261. REVIEW.'}
+  allomorphs:
+  - {form: t}
 - id: lexeme:2sg
   realises: {Number: Sing, Person: '2'}
   # Never on a past verb that takes an object, which agrees with that object: its -स is 2sg.subj's (#458).

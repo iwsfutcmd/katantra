@@ -111,7 +111,7 @@ object takes -ला (an animate or definite one, in the oblique) or is left uns
 neutral, the neuter third person singular (त्याने मुलाला पाहिले, मी खाल्ले: Dhongade & Wali 2009, pp. 179-182), so a
 -ला object (\`obj\` in the oblique) merges only onto a neutral verb.
 
-Of the doers, तू alone is marked on such a past verb as well: after the agreement with the object, or the neutral ending,
+Of the doers, तू and तुम्ही alone are marked on such a past verb as well: after the agreement with the object, or the neutral ending,
 stands -स (\`2sg.subj\`, UD's [subj] layer: तू आंबा खाल्लास, तू पोळी खाल्लीस, तू मुलाला पाहिलेस: Dhongade & Wali
 2009, pp. 182-185, whose n. 2 finds it in every aspect and context; Masica 1991, p. 261; Pandharipande 2007, p. 775;
 #458). The course writes it always; an answer may leave it out while तू itself stands (\`unmarked\`, \`beside\`: तू आंबा
@@ -119,7 +119,11 @@ stands -स (\`2sg.subj\`, UD's [subj] layer: तू आंबा खाल्�
 is read from an adult's question in Dhongade & Wali's Appendix B (p. 305); Pandharipande's example (46), p. 781, has तू
 with an unmarked verb, and Navalkar (1894, § 222) gives no -स with तूं's older form त्वां; no source states it as a
 choice. A child's line there (p. 317) says little: the appendix finds her person endings not yet right (p. 323). In a negative
-नाही carries it (केले नाहीस: Dhongade & Wali, p. 228). तुम्ही stands as it did: its -त there is not modelled yet (#577).
+नाही carries it (केले नाहीस: Dhongade & Wali, p. 228). For तुम्ही the
+verb takes -त in the same place (\`2pl.subj\`: तुम्ही आंबा खाल्लात, तुम्ही पोळी खाल्लीत), and there the sources do say that it is
+optional: "a t is optionally added" (Berntsen & Nimbkar 1975, p. 97, with a feminine object, केलीत). So both are right, and an
+answer may have either where the line has -त. Its form follows from the ending it is put after, as -स's does: -āt after a
+masculine thing, with Masica (1991, p. 261: kelā-t), against Pandharipande's kele-t (2007, p. 775). REVIEW (#5).
 
 An adjective in -ā, a possessive or a determiner before its noun takes its gender, number and case (\`agrees\`: मोठा घोडा,
 मोठ्या घरात, माझी बहीण). A noun or a name heads a third person's phrase. Dhongade & Wali (2009), pp. 91-93; Pandharipande
@@ -172,6 +176,10 @@ const TABLES = [
       ["bananas", "*tu,dir>3:nsubj *kele,dir.pl>3:obj *kha,pst,m,3sg,2sg.subj", "you ate bananas"],
       ["neutral", "*tu,dir>3:nsubj *mulga,obl.sg,la>3:obj *pah,pst,n,3sg,2sg.subj", "you saw the boy (his -ला: neutral, then -स)"],
       ["unsaid", "*tu,dir>2:nsubj *kha,pst,n,3sg,2sg.subj", "you ate (its object unsaid)"],
+      ["several-mango", "*tumhi,dir>3:nsubj *amba,dir.sg>3:obj *kha,pst,m,3sg,2pl.subj", "you (several, or polite) ate a mango: -त"],
+      ["several-chapati", "*tumhi,dir>3:nsubj *poli,dir.sg>3:obj *kha,pst,m,3sg,2pl.subj", "you ate a chapati: -त"],
+      ["several-banana", "*tumhi,dir>3:nsubj *kele,dir.sg>3:obj *kha,pst,m,3sg,2pl.subj", "you ate a banana: -त"],
+      ["several-bare", "*tumhi,dir>3:nsubj *amba,dir.sg>3:obj *kha,pst,m,3sg", "the same without it: right too"],
       ["negative", "*tu,dir>3:nsubj *kha,pst,n,3sg *nahi,prs,2sg", "you did not eat (नाही says तू, the verb does not)"],
     ],
   ],
@@ -217,6 +225,8 @@ const refused = [
   ["you-unmarked", "*tu,dir>3:nsubj *amba,dir.sg>3:obj *kha,pst,m,3sg", "तू with a past verb written without its -स (तू आंबा खाल्ला): a course line writes it; only an answer may leave it out (Left out, below)."],
   ["you-unmarked-neutral", "*tu,dir>3:nsubj *mulga,obl.sg,la>3:obj *pah,pst,n,3sg", "The same where the verb is neutral (तू मुलाला पाहिले)."],
   ["i-marked", "*mi,dir>3:nsubj *amba,dir.sg>3:obj *kha,pst,m,3sg,2sg.subj", "-स with another subject (मी आंबा खाल्लास)."],
+  ["i-marked-t", "*mi,dir>3:nsubj *amba,dir.sg>3:obj *kha,pst,m,3sg,2pl.subj", "-त with another subject (मी आंबा खाल्लात)."],
+  ["you-marked-t", "*tu,dir>3:nsubj *amba,dir.sg>3:obj *kha,pst,m,3sg,2pl.subj", "तुम्ही's -त with तू (तू आंबा खाल्लात)."],
   ["he-marked", "*to@Gender=Masc&Number=Sing,obl,ne>3:nsubj *amba,dir.sg>3:obj *kha,pst,m,3sg,2sg.subj", "-स with a doer in -ने (त्याने आंबा खाल्लास)."],
   ["rahul-marked", "*rahul,obl.sg,ne>3:nsubj *amba,dir.sg>3:obj *kha,pst,m,3sg,2sg.subj", "The same with a name (राहुलने आंबा खाल्लास)."],
   ["he-direct", "*to@Gender=Masc&Number=Sing,dir>3:nsubj *amba,dir.sg>3:obj *kha,pst,m,3sg", "A third person doer without -ने (तो आंबा खाल्ला)."],
@@ -286,6 +296,7 @@ const VARIANTS = [
   ["drop-transitive", "*mi,dir>3:nsubj *amba,dir.sg *kha,prs,m,1sg", "the ending says I, an object beside it"],
   ["drop-tu-object", "*tu,dir>3:nsubj *amba,dir.sg>3:obj *kha,pst,m,3sg,2sg.subj", "-स says you; beside तू it may be left out"],
   ["drop-tu-neutral", "*tu,dir>3:nsubj *mulga,obl.sg,la>3:obj *pah,pst,n,3sg,2sg.subj", "-स says you, the verb neutral"],
+  ["drop-tumhi-object", "*tumhi,dir>3:nsubj *amba,dir.sg>3:obj *kha,pst,m,3sg,2pl.subj", "-त says you; beside तुम्ही it may be left out"],
   ["keep-s-alone", "*amba,dir.sg>2:obj *kha,pst,m,3sg,2sg.subj", "without तू, only -स says you: it stays"],
   ["keep-i-object", "*mi,dir>3:nsubj *amba,dir.sg>3:obj *kha,pst,m,3sg", "the verb says the mango, not I"],
   ["keep-ha", "*ha@Gender=Masc&Number=Sing,dir>3:nsubj *rahul,dir.sg *as,prs,3sg", "this one: the proximal stays"],
