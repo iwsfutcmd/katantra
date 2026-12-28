@@ -394,6 +394,7 @@ notation:
     # (it opens the syllable before it).
     SHV: "[{\u05B0} {\u05B0\u05BC} {\u05B0\u05C1} {\u05B0\u05C2} {\u05B0\u05BC\u05C1} {\u05B0\u05BC\u05C2}]"
     HSE: "[{\u05B1} {\u05B1\u05BC} {\u05B1\u05C1} {\u05B1\u05C2} {\u05B1\u05BC\u05C1} {\u05B1\u05BC\u05C2}]"
+    HAT: "[{\u05B1} {\u05B2}]"
     HPA: "[{\u05B2} {\u05B2\u05BC} {\u05B2\u05C1} {\u05B2\u05C2} {\u05B2\u05BC\u05C1} {\u05B2\u05BC\u05C2}]"
     HQA: "[{\u05B3} {\u05B3\u05BC} {\u05B3\u05C1} {\u05B3\u05C2} {\u05B3\u05BC\u05C1} {\u05B3\u05BC\u05C2}]"
     HIR: "[{\u05B4} {\u05B4\u05BC} {\u05B4\u05C1} {\u05B4\u05C2} {\u05B4\u05BC\u05C1} {\u05B4\u05BC\u05C2}]"
@@ -448,6 +449,8 @@ classes:
 - {id: short-tsere, pos: NOUN, notes: {en: 'REVIEW: a monosyllable whose tsere was a short i (בֵּן < *bin-, שֵׁם < *šim-): before an ending a shewa (בְּנִי, בְּנוֹ, שְׁמִי), and before a shewa hireq closing the syllable (בִּנְךָ, שִׁמְךָ: JM § 96Ab): stated per noun.'}}
 - {id: construct-same, pos: NOUN, notes: {en: 'REVIEW: a noun whose construct singular is its absolute: a monosyllable whose vowel does not reduce, or a segolate (קוֹל, שֵׁם, אֶרֶץ: JM § 92): stated per noun.'}}
 - {id: construct-i, pos: NOUN, notes: {en: 'Father and brother (אָב, אָח; JM § 98, nos. 1-2, and חָם): -î- before the singular suffixes (אָבִיךָ, אָחִיו, אָבִינוּ), the old genitive vowel: the suffixes'' own forms after the class.'}}
+- {id: resh-hataf, pos: VERB, notes: {en: 'REVIEW: a verb whose resh, after a long vowel and before the stress, has hataf patah for shewa: ברך alone (JM § 9c3; #29).'}}
+- {id: wayy-a, pos: VERB, notes: {en: 'REVIEW: a I-alef verb whose wayyiqtol keeps a: וַיֹּאכַל, beside וַיֹּאמֶר, וַיֹּאחֶז (JM § 73d; #29): stated per verb.'}}
 - {id: qere-adonay, pos: PROPN, notes: {en: 'REVIEW: יְהוָה, read ʾădōnāy (its qere): a prefix takes the vowel it would before אֲדֹנָי and the yod no shewa (לַיהוָה, בַּיהוָה, וַיהוָה; ADR 0084).'}}
 # A verb's root class: the first that holds, never stored (Nabu's docs/lexical-forms/apc.md, 'A verb's form'; JM §§ 68-82).
 rootClasses:
@@ -479,9 +482,10 @@ stems:
 - {id: perf-h, form: qal, template: "1\u05B02{perf}3"}  # שְׁמַרְתֶּם: the first vowel reduced before the heavy -tem, -ten (JM § 42f, P2 p. 620)
 - {id: perf-h, form: qal, radical: 1, in: "{G}", template: "1\u05B22{perf}3"}  # עֲמַדְתֶּם
 - {id: perf-h, form: qal, class: iii-he, template: "1\u05B02\u05B4י"}  # רְאִיתֶם
-- {id: perf-h, form: qal, class: iii-he, radical: 1, in: "{G}", template: "1\u05B22\u05B4י"}  # עֲשִׂיתֶם
+- {id: perf-h, form: qal, class: iii-he, radical: 1, in: "{GF}", template: "1\u05B22\u05B4י"}  # עֲשִׂיתֶם
 - {id: perf-h, form: qal, class: hollow, template: "1\u05B73"}  # קַמְתֶּם: a hollow verb's stem as before the other consonant endings (JM § 80b-c). REVIEW
 - {id: perf-h, form: qal, class: hollow, radical: 3, in: "{A}", template: "1\u05B83"}  # בָּאתֶם (Codex; JM § 80b-c, 78). REVIEW
+- {id: perf-h, form: qal, class: iii-he, radical: 1, in: "{HE}", template: "1\u05B12\u05B4י"}  # הֱיִיתֶם; וִהְיִיתֶם (JM § 79s). REVIEW (#29)
 # The perfect before an object suffix (perf-s, which every suffix selects): its first vowel reduced, as before the heavy
 # endings (שְׁמַרְתִּיו, שְׁלָחַנִי, the second vowel lengthened where it stands open before the stress: JM § 62, P2; REVIEW).
 # A III-he verb's third person keeps its stem (עָשָׂהוּ); a hollow verb's is the perfect's own (שָׂמַנִי, שַׂמְתִּיו).
@@ -515,6 +519,7 @@ stems:
 - {id: perf-v, form: qal, class: iii-he, template: "1\u05B82"}  # הָיוּ (JM § 79)
 - {id: perf-v, form: qal, class: hollow, template: "1{perf}\u05AB3"}  # שָׁבָה, קָמוּ (JM § 80b-c)
 - {id: perf-3fs, form: qal, class: iii-he, template: "1\u05B82\u05B0ת"}  # הָיְתָה, עָלְתָה (JM § 79d)
+- {id: perf-3fs, form: qal, class: iii-he, radical: 2, in: "{A}", template: "1\u05B82\u05B2ת"}  # רָאֲתָה (JM § 69, 79). REVIEW (#29)
 # Qal: the imperfect (JM § 44, p. 124; P2 p. 620), its short form after wayyiqtol's vav (JM § 47)
 - {id: impf, feats: {Mood: 'Ind,Jus,Opt'}, form: qal, template: "ـ\u05B41\u05B02{impf}3"}  # יִשְׁמֹר, יִשְׁמַע, תִּגְנֹב
 - {id: impf, feats: {Mood: 'Ind,Jus,Opt'}, form: qal, radical: 1, in: "{A}", template: "ـ\u05B912{impf}3"}  # יֹאמַר, אֹכַל: the alef quiescent (JM § 73f)
@@ -553,6 +558,9 @@ stems:
 - {id: impf-v, context: pause, feats: {Mood: 'Ind,Jus,Opt'}, form: qal, class: i-yod, vowels: {pfx: i}, template: "ـ\u05B412{impf}\u05AB3"}  # תִּירָ֫אוּ (Gn 50:19; JM § 32d). REVIEW
 - {id: impf-v, feats: {Mood: 'Ind,Jus,Opt'}, form: qal, class: i-nun, template: "ـ\u05B42\u05B0\u05BC3"}  # יִתְּנוּ
 - {id: impf-v, context: pause, feats: {Mood: 'Ind,Jus,Opt'}, form: qal, class: i-nun, template: "ـ\u05B42\u05BC{impf}\u05AB3"}  # יִתֵּ֫נוּ (JM § 32d). REVIEW
+- {id: impf-v, feats: {Mood: 'Ind,Jus,Opt'}, form: qal, radical: 1, in: "[עה]", template: "ـ\u05B71\u05B72\u05B03"}  # יַעַמְדוּ, וַיַּהַרְגוּ: the hataf a full vowel before a shewa (JM § 68). REVIEW (#29)
+- {id: impf-v, feats: {Mood: 'Ind,Jus,Opt'}, form: qal, radical: 2, in: "{G}", template: "ـ\u05B41\u05B02\u05B23"}  # יִשְׁאֲלוּ, וַיִּצְעֲקוּ (JM § 69). REVIEW (#29)
+- {id: impf-v, feats: {Mood: 'Ind,Jus,Opt', Person: '1', Number: Sing}, form: qal, radical: 1, in: "[עה]", template: "ـ\u05B61\u05B62\u05B03"}  # אֶעֶזְבָה, אֶעֶמְדָה (JM § 68). REVIEW (#29)
 # Qal: the imperfect before a suffix that begins with a vowel (JM § 61-62, P2 p. 620): o reduced, a lengthened in the open pretonic syllable
 - {id: impf-s, feats: {Aspect: Imp, Mood: 'Ind,Jus,Opt'}, lacks: [Tense], form: qal, class: geminate, template: "ـ\u05B81\u05BB2\u05BC"}  # יְסֻבֵּנִי, יְחֻנֶּךָּ: before a suffix the like radicals one doubled letter, its vowel u (JM § 82; the prefix reduces: rule:hbo-reduction, prefix).
 - {id: impf-s, feats: {Tense: Past}, form: qal, class: geminate, template: "ـ\u05B81\u05BB2\u05BC"}  # the same after the wayyiqtol's vav
@@ -588,6 +596,8 @@ stems:
 - {id: impf-s, feats: {Tense: Past, Person: '1', Number: Sing}, form: qal, radical: 1, in: "[עה]", template: "ـ\u05B61\u05B12\u05B03"}  # אֶעֶזְבֶךָּ: the first person's e (JM § 68)
 - {id: impf-s, feats: {Aspect: Imp, Mood: 'Ind,Jus,Opt', Person: '1', Number: Sing}, lacks: [Tense], form: qal, class: iii-he, radical: 1, in: "[ע]", template: "ـ\u05B61\u05B12"}  # אֶעֶשֶׂנָּה
 - {id: impf-s, feats: {Tense: Past, Person: '1', Number: Sing}, form: qal, class: iii-he, radical: 1, in: "[ע]", template: "ـ\u05B61\u05B12"}  # אֶעֶשֶׂנָּה
+- {id: impf-s, feats: {Aspect: Imp, Mood: 'Ind,Jus,Opt'}, lacks: [Tense], form: qal, class: i-yod, vowels: {pfx: i}, template: "ـ\u05B412\u05B83"}  # יִירָאוּךָ, תִּירָאוּם: ירא keeps its ā (JM § 62b, 75d). REVIEW (#29)
+- {id: impf-s, feats: {Tense: Past}, form: qal, class: i-yod, vowels: {pfx: i}, template: "ـ\u05B412\u05B83"}  # יִירָאוּךָ, תִּירָאוּם: ירא keeps its ā (JM § 62b, 75d). REVIEW (#29)
 # Before -ḵā (impf-c), a III-he imperfect drops its he, its last radical closing the syllable (JM § 79: אֶעֶשְׂךָ). REVIEW
 - {id: impf-c, feats: {Aspect: Imp, Mood: 'Ind,Jus,Opt'}, lacks: [Tense], form: qal, class: iii-he, template: "ـ\u05B41\u05B02\u05B0"}  # יִבְנְךָ
 - {id: impf-c, feats: {Aspect: Imp, Mood: 'Ind,Jus,Opt'}, lacks: [Tense], form: qal, class: iii-he, radical: 1, in: "{G}", template: "ـ\u05B71\u05B22\u05B0"}  # יַעַשְׂךָ, אֶעֶשְׂךָ (the hataf full before the shewa: rule:hbo-reduction, hataf)
@@ -596,9 +606,11 @@ stems:
 - {id: impf-c, feats: {Aspect: Imp, Mood: 'Ind,Jus,Opt', Number: Plur}, lacks: [Tense], form: qal, class: sound, vowels: {impf: a}, radical: 1, in: "{A}", template: "ـ\u05B912\u05B03"}  # יֹאמְרוּךָ (Ps 139:20)
 - {id: impf-c, feats: {Aspect: Imp, Mood: 'Ind,Jus,Opt', Number: Sing}, lacks: [Tense], form: qal, class: alef-e, vowels: {impf: a}, radical: 1, in: "{A}", template: "ـ\u05B61\u05B12\u05B83"}  # יֶאֱהָבְךָ
 - {id: impf-c, feats: {Aspect: Imp, Mood: 'Ind,Jus,Opt'}, lacks: [Tense], form: qal, class: sound, vowels: {impf: a}, radical: 3, in: "[בגדזטיכלמנספצקרשת]", template: "ـ\u05B41\u05B02\u05B83"}  # יִשְׁאָלְךָ (Dt 6:20): an a-verb keeps ā before -ḵā; before a last guttural, rule:hbo-heavy-suffix. REVIEW (#1)
+- {id: impf-c, feats: {Aspect: Imp, Mood: 'Ind,Jus,Opt', Number: Plur}, lacks: [Tense], form: qal, class: i-yod, vowels: {pfx: i}, template: "ـ\u05B412\u05B83"}  # יִירָאוּךָ. REVIEW (#29)
 - {id: impf-c, feats: {Aspect: Imp, Mood: 'Ind,Jus,Opt'}, lacks: [Tense], form: piel, class: iii-he, template: "ـ\u05B01\u05B72\u05BC"}  # אֲצַוְּךָ (Jer 1:7)
 - {id: wayy, feats: {Tense: Past}, form: qal, radical: 1, in: "{A}", template: "ـ\u05B9\u05AB12\u05B63"}  # וַיֹּאמֶר: its stress drawn back (JM § 47, 73b)
 - {id: wayy, feats: {Tense: Past, Person: '1', Number: Sing}, form: qal, radical: 1, in: "{A}", template: "ـ\u05B912{impf}3"}  # וָאֹמַר: the 1cs wayyiqtol is not shortened, its stress not drawn back (JM § 47, 73b). REVIEW
+- {id: wayy, feats: {Tense: Past, Person: '2,3'}, form: qal, class: wayy-a, radical: 1, in: "{A}", template: "ـ\u05B9\u05AB12\u05B73"}  # וַיֹּאכַל, its a kept (JM § 73d). REVIEW (#29)
 - {id: wayy, feats: {Tense: Past}, form: qal, class: alef-e, radical: 1, in: "{A}", template: "ـ\u05B61\u05B12{impf}3"}  # וַיֶּאֱהַב: not shortened, its stress kept (Gn 29:18; JM § 73a). REVIEW
 - {id: wayy, feats: {Tense: Past, Person: '1', Number: Sing}, form: qal, class: alef-e, radical: 1, in: "{A}", template: "ـ\u05B912{impf}3"}  # וָאֹהַב (Mal 1:2)
 - {id: wayy, feats: {Tense: Past}, form: qal, class: iii-he, template: "ـ\u05B4\u05AB1\u05B62"}  # stress drawn back to the prefix (JM § 47; REVIEW): וַיִּבֶן: apocopated (JM § 79i)
@@ -615,6 +627,12 @@ stems:
 - {id: wayy, feats: {Tense: Past}, form: qal, class: i-yod, vowels: {pfx: i}, radical: 3, in: "{A}", template: "ـ\u05B412{impf}3"}  # וָאִירָא: a III-alef verb's prefix i kept (JM § 75d, 78)
 - {id: wayy, feats: {Tense: Past, Gender: Fem, Number: Plur}, form: qal, class: i-yod, template: "ـ\u05B52\u05B73"}  # וַתֵּלַכְנָה (Ru 1:7), as the imperfect: the -nâ keeps the stress on the stem. REVIEW
 - {id: wayy, feats: {Tense: Past, Gender: Fem, Number: Plur}, form: qal, class: i-yod, radical: 3, in: "{A}", template: "ـ\u05B52\u05B63"}  # וַתֵּצֶאנָה
+- {id: wayy, feats: {Tense: Past, Person: '3', Gender: Fem}, form: qal, class: iii-he, radical: 2, in: "{A}", template: "ـ\u05B5\u05AB1\u05B62"}  # וַתֵּרֶא: only the third masculine is וַיַּרְא (JM § 79i). REVIEW (#29)
+- {id: wayy, feats: {Tense: Past, Person: '2'}, form: qal, class: iii-he, radical: 2, in: "{A}", template: "ـ\u05B5\u05AB1\u05B62"}  # as the feminine: only the third masculine is וַיַּרְא (JM § 79i). REVIEW (#29)
+- {id: wayy, feats: {Tense: Past, Person: '1'}, form: qal, class: iii-he, radical: 2, in: "{A}", template: "ـ\u05B5\u05AB1\u05B62"}  # וָאֵרֶא: only the third masculine is וַיַּרְא (JM § 79i). REVIEW (#29)
+- {id: wayy, feats: {Tense: Past}, form: qal, class: hollow, radical: 3, in: "[החער]", template: "ـ\u05B8\u05AB1\u05B73"}  # וַיָּסַר, וַיָּנַח: a before a guttural or resh (JM § 80k). REVIEW (#29)
+- {id: wayy, feats: {Tense: Past, Person: '1', Number: Sing}, form: qal, class: i-yod, template: "ـ\u05B52{impf}3"}  # וָאֵשֵׁב, וָאֵרֵד: the first person not drawn back (JM § 47). REVIEW (#29)
+- {id: wayy, feats: {Tense: Past, Person: '1', Number: Sing}, form: qal, class: i-yod, vowels: {pfx: i}, template: "ـ\u05B412{impf}3"}  # וָאִירָא (JM § 75d). REVIEW (#29)
 # The jussive's short form (JM § 46, p. 127; § 79i, p. 191; § 80): where a verb has none, the imperfect's.
 - {id: jus, feats: {Mood: Jus}, form: qal, class: iii-he, template: "ـ\u05B4\u05AB1\u05B62"}  # יִ֫בֶן: apocopated, the stress on the prefix (JM § 79i)
 - {id: jus, feats: {Mood: Jus}, form: qal, class: iii-he, radical: 1, in: "[ע]", template: "ـ\u05B7\u05AB1\u05B72"}  # יַ֫עַל (JM § 79i)
@@ -624,6 +642,8 @@ stems:
 - {id: jus, feats: {Mood: Jus}, form: hiphil, template: "ـ\u05B71\u05B02\u05B53"}  # יַבְדֵּל: the hiphil's ê (JM § 54c)
 - {id: jus, feats: {Mood: Jus}, form: hiphil, class: i-nun, template: "ـ\u05B72\u05B5\u05BC3"}  # יַגֵּד
 - {id: jus, feats: {Mood: Jus}, form: hiphil, class: hollow, template: "ـ\u05B81\u05B53"}  # יָאֵר, יָמֵת (JM § 80)
+- {id: jus, feats: {Mood: Jus}, form: hiphil, class: i-yod, template: "ـו\u05B92\u05B53"}  # יוֹסֵף, תּוֹצֵא (JM § 75f). REVIEW (#29)
+- {id: jus, feats: {Mood: Jus}, form: hiphil, class: iii-he, radical: 1, in: "[ע]", template: "ـ\u05B7\u05AB1\u05B72"}  # יַעַל (JM § 79i). REVIEW (#29)
 - {id: coh, feats: {Mood: Opt}, form: qal, class: iii-he, template: "ـ\u05B41\u05B02\u05B6ה"}  # אֶרְאֶה: a III-he verb's cohortative is its long form (JM § 79, p. 193)
 - {id: coh, feats: {Mood: Opt}, form: qal, class: iii-he, radical: 1, in: "[ע]", template: "ـ\u05B71\u05B22\u05B6ה"}  # אַעֲשֶׂה
 # Qal: the imperative (JM § 48, P2 p. 620)
@@ -637,12 +657,19 @@ stems:
 - {id: impv, feats: {Mood: Imp}, form: qal, class: i-nun, template: "2{impf}3"}  # תֵּן, שַׁל (JM § 72)
 - {id: impv, feats: {Mood: Imp}, form: qal, class: i-nun, vowels: {impf: o}, template: "1\u05B02\u05B93"}  # נְפֹל: an o-verb keeps its nun (JM § 72)
 - {id: impv, feats: {Mood: Imp}, form: qal, class: i-yod, template: "2{impf}3"}  # שֵׁב, צֵא, דַּע (JM § 75)
+- {id: impv, feats: {Mood: Imp}, form: qal, radical: 1, in: "[חע]", template: "1\u05B22{impf}3"}  # עֲמֹד, חֲזַק: hataf patah under ה, ח, ע (JM § 68). REVIEW (#29)
+- {id: impv, feats: {Mood: Imp}, form: qal, radical: 1, in: "{HE}", template: "1\u05B22{impf}3"}  # הֲרֹג, הֲפֹךְ. REVIEW (#29)
+- {id: impv, feats: {Mood: Imp}, form: qal, class: i-yod, vowels: {pfx: i}, template: "1\u05B02{impf}3"}  # יְרָא: ירא keeps its yod (JM § 75d). REVIEW (#29)
 - {id: impv-v, feats: {Mood: Imp}, form: qal, template: "1\u05B42\u05B03"}  # שִׁמְעִי, שִׁמְעוּ, גִּזְרוּ
 - {id: impv-v, context: pause, feats: {Mood: Imp}, form: qal, template: "1\u05B02{impf}\u05AB3"}  # in pause the theme vowel kept and stressed: גְּזֹ֫רוּ (1 Kgs 3:26; JM § 32d). REVIEW
 - {id: impv-v, feats: {Mood: Imp}, form: qal, class: iii-he, template: "1\u05B02"}  # רְאִי, רְאוּ, שְׁתוּ
 - {id: impv-v, feats: {Mood: Imp}, form: qal, class: hollow, template: "1{long impf}3"}  # קוּמִי, שׁוּבוּ
 - {id: impv-v, feats: {Mood: Imp}, form: qal, class: i-nun, template: "2\u05B03"}  # תְּנִי, תְּנוּ
 - {id: impv-v, feats: {Mood: Imp}, form: qal, class: i-yod, template: "2\u05B03"}  # שְׁבוּ
+- {id: impv-v, feats: {Mood: Imp}, form: qal, class: i-yod, vowels: {pfx: i}, template: "1\u05B42\u05B03"}  # יִרְאוּ. REVIEW (#29)
+- {id: impv-v, feats: {Mood: Imp}, form: qal, radical: 2, in: "{G}", template: "1\u05B72\u05B23"}  # שַׁאֲלוּ, זַעֲקוּ (JM § 69). REVIEW (#29)
+- {id: impv-v, feats: {Mood: Imp}, form: qal, class: iii-he, radical: 1, in: "[חע]", template: "1\u05B22"}  # עֲשׂוּ, עֲלִי (JM § 68, 79). REVIEW (#29)
+- {id: impv-v, feats: {Mood: Imp}, form: qal, class: iii-he, radical: 1, in: "{HE}", template: "1\u05B12"}  # הֱיוּ; with a prefix וִהְיוּ (`rule:hbo-haya`; JM § 79s). REVIEW (#29)
 # Qal: the infinitive construct (JM § 49)
 - {id: inf, form: qal, template: "1\u05B02\u05B93"}  # שְׁמֹר, שְׁאֹב
 - {id: inf, form: qal, radical: 1, in: "{A}", template: "1\u05B12\u05B93"}  # אֱכֹל, אֱמֹר
@@ -651,10 +678,14 @@ stems:
 - {id: inf, form: qal, class: iii-he, radical: 1, in: "[חע]", template: "1\u05B22ו\u05B9ת"}  # עֲשׂוֹת, עֲלוֹת (JM § 68, 79)
 - {id: inf, form: qal, class: hollow, template: "1{long inf}3"}  # קוּם, בּוֹא, מוּת (JM § 80)
 - {id: inf, form: qal, class: i-yod, template: "2\u05B6\u05AB3\u05B6ת"}  # the stress before the ending (JM § 89, 75; REVIEW): שֶׁבֶת, לֶדֶת (JM § 75)
-- {id: inf, form: qal, class: i-nun, radical: 3, in: "{G}", template: "2\u05B7\u05AB3\u05B7ת"}  # the stress before the ending (JM § 89, 75; REVIEW): טַעַת, the nun gone (JM § 72)
-- {id: inf, form: qal, class: i-yod, radical: 3, in: "{G}", template: "2\u05B73\u05B7ת"}  # דַּעַת
+- {id: inf, form: qal, class: i-nun, radical: 3, in: "[החע]", template: "2\u05B7\u05AB3\u05B7ת"}  # the stress before the ending (JM § 89, 75; REVIEW): טַעַת, the nun gone (JM § 72)
+- {id: inf, form: qal, class: i-yod, radical: 3, in: "[החע]", template: "2\u05B7\u05AB3\u05B7ת"}  # דַּעַת
 - {id: inf, form: qal, class: i-yod, radical: 3, in: "{A}", template: "2\u05B53ת"}  # צֵאת
 - {id: inf, form: qal, class: nun-assimilating, template: "2\u05B5ת"}  # תֵּת, of *tint: נתן alone (JM § 72i)
+- {id: inf, form: qal, class: iii-he, radical: 1, in: "{HE}", template: "1\u05B12ו\u05B9ת"}  # הֱיוֹת; לִהְיוֹת, מִהְיוֹת (JM § 79s). REVIEW (#29)
+- {id: inf, form: qal, class: i-nun, radical: 3, in: "{A}", template: "2\u05B03\u05B5ת"}  # שְׂאֵת; לָשֵׂאת (JM § 72h, 78l). REVIEW (#29)
+- {id: inf, form: qal, class: i-yod, vowels: {pfx: i}, radical: 3, in: "{A}", template: "1\u05B42\u05B03\u05B8ה"}  # יִרְאָה: an infinitive in -â (JM § 49d). REVIEW (#29)
+- {id: inf, form: qal, class: alef-e, radical: 1, in: "{A}", template: "1\u05B72\u05B23\u05B8ה"}  # אַהֲבָה (JM § 49d). REVIEW (#29)
 - {id: inf-s, feats: {VerbForm: Inf}, form: qal, class: sound, template: "1\u05B82\u05B03"}  # שָׁכְבְּךָ, עָזְבֵךְ: o short before a suffix, the qamets qatan (JM § 49d, 61; P2 p. 620)
 - {id: inf-s, feats: {VerbForm: Inf}, form: qal, class: iii-alef, template: "1\u05B82\u05B03"}  # קָרְאִי, קָרְאָם (Ps 4:2; JM § 78)
 - {id: inf-s, feats: {VerbForm: Inf}, form: qal, class: i-yod, template: "2\u05B43\u05B0ת"}  # שִׁבְתְּךָ, לִדְתָּהּ: the segolate's *šibt before a suffix (JM § 75a, 96A). REVIEW
@@ -662,7 +693,8 @@ stems:
 - {id: inf-s, feats: {VerbForm: Inf}, form: qal, class: i-yod, radical: 3, in: "{G}", template: "2\u05B73\u05B0ת"}  # דַּעְתְּךָ (JM § 75a). REVIEW
 - {id: inf-s, feats: {VerbForm: Inf}, form: qal, class: i-yod, radical: 1, in: "[ה]", template: "2\u05B63\u05B0ת"}  # לֶכְתּוֹ, לֶכְתְּךָ: הלך alone (JM § 75g)
 - {id: inf-s, feats: {VerbForm: Inf}, form: qal, class: nun-assimilating, template: "2\u05B4ת\u05BC"}  # תִּתִּי, תִּתְּךָ: נתן alone (JM § 72i)
-- {id: inf-s, feats: {VerbForm: Inf}, form: qal, class: i-nun, radical: 3, in: "{G}", template: "2\u05B73\u05B0ת"}  # קַחְתּוֹ, נַעַת: the segolate's stem (JM § 72)
+- {id: inf-s, feats: {VerbForm: Inf}, form: qal, class: i-nun, radical: 3, in: "[החע]", template: "2\u05B73\u05B0ת"}  # קַחְתּוֹ, נַעַת: the segolate's stem (JM § 72)
+- {id: inf-s, feats: {VerbForm: Inf}, form: qal, class: i-nun, radical: 3, in: "{A}", template: "2\u05B03\u05B5ת"}  # שְׂאֵתִי, שְׂאֵתוֹ (JM § 72h). REVIEW (#29)
 # Qal: the participles (JM § 50, P2 p. 620)
 - {id: ptc, form: qal, template: "1\u05B92\u05B53"}  # שֹׁמֵר, נֹתֵן, יֹשֵׁב
 - {id: ptc, form: qal, vowels: {perf: ee}, template: "1\u05B82\u05B53"}  # יָרֵא, חָסֵר: a stative's verbal adjective (JM § 50b)
@@ -697,18 +729,28 @@ stems:
 - {id: perf-s, feats: {Tense: Fut, Person: '3'}, form: piel, radical: 2, in: "[ר]", template: "1\u05B52\u05B03"}  # the weqatal's
 - {id: perf-s, feats: {Aspect: Perf, Person: '3'}, lacks: [Tense], form: piel, class: iii-he, template: "1\u05B42\u05BC"}  # צִוַּנִי, צִוָּהוּ, צִוְּךָ: the he gone (JM § 79k)
 - {id: perf-s, feats: {Tense: Fut, Person: '3'}, form: piel, class: iii-he, template: "1\u05B42\u05BC"}  # the weqatal's
+- {id: perf-s, feats: {Aspect: Perf, Person: '3'}, lacks: [Tense], form: piel, radical: 2, in: "[ק]", template: "1\u05B42\u05B03"}  # בִּקְשֻׁהוּ. REVIEW (#29)
+- {id: perf-s, feats: {Tense: Fut, Person: '3'}, form: piel, radical: 2, in: "[ק]", template: "1\u05B42\u05B03"}  # בִּקְשֻׁהוּ. REVIEW (#29)
 - {id: perf-c, form: piel, template: "1\u05B42\u05B7\u05BC3"}  # דִּבַּרְתָּ, שִׁנַּנְתָּ
 - {id: perf-c, form: piel, radical: 2, in: "{HH}", template: "1\u05B42\u05B73"}
 - {id: perf-c, form: piel, radical: 2, in: "{AER}", template: "1\u05B52\u05B73"}
 - {id: perf-c, form: piel, class: iii-he, template: "1\u05B42\u05B4\u05BCי"}  # צִוִּיתִי
 - {id: perf-v, form: piel, template: "1\u05B42\u05B0\u05BC3"}  # דִּבְּרוּ
 - {id: perf-v, form: piel, class: iii-he, template: "1\u05B42\u05BC"}  # כִּלּוּ
+- {id: perf-v, form: piel, radical: 2, in: "{HH}", template: "1\u05B42\u05B23"}  # a guttural not doubled, its shewa hataf (JM § 69). REVIEW (#29)
+- {id: perf-v, form: piel, radical: 2, in: "[אע]", template: "1\u05B52\u05B23"}  # an alef or ayin: the vowel before it long (JM § 69). REVIEW (#29)
+- {id: perf-v, form: piel, radical: 2, in: "[ר]", template: "1\u05B52\u05B03"}  # a resh: the vowel before it long (JM § 69). REVIEW (#29)
+- {id: perf-v, form: piel, radical: 2, in: "[ק]", template: "1\u05B42\u05B03"}  # בִּקְשׁוּ, יְבַקְשׁוּ, מְבַקְשִׁים: ק with shewa loses the doubling (JM § 18m). REVIEW (#29)
 - {id: impf, feats: {Mood: 'Ind,Jus,Opt'}, form: piel, template: "ـ\u05B01\u05B72\u05B5\u05BC3"}  # יְדַבֵּר, תְּבַקֵּשׁ
 - {id: impf, feats: {Mood: 'Ind,Jus,Opt'}, form: piel, radical: 2, in: "{HH}", template: "ـ\u05B01\u05B72\u05B53"}  # יְנַהֵל, וַתְּמַהֵר
 - {id: impf, feats: {Mood: 'Ind,Jus,Opt'}, form: piel, radical: 2, in: "{AER}", template: "ـ\u05B01\u05B82\u05B53"}  # יְבָרֵךְ
 - {id: impf, feats: {Mood: 'Ind,Jus,Opt'}, form: piel, class: iii-he, template: "ـ\u05B01\u05B72\u05B6\u05BCה"}  # יְצַוֶּה
 - {id: impf-v, feats: {Mood: 'Ind,Jus,Opt'}, form: piel, template: "ـ\u05B01\u05B72\u05B0\u05BC3"}  # יְדַבְּרוּ
 - {id: impf-v, feats: {Mood: 'Ind,Jus,Opt'}, form: piel, radical: 2, in: "{HH}", template: "ـ\u05B01\u05B72\u05B23"}  # יְנַחֲמוּ
+- {id: impf-v, feats: {Mood: 'Ind,Jus,Opt'}, form: piel, radical: 2, in: "[אע]", template: "ـ\u05B01\u05B82\u05B23"}  # an alef or ayin: the vowel before it long (JM § 69). REVIEW (#29)
+- {id: impf-v, feats: {Mood: 'Ind,Jus,Opt'}, form: piel, radical: 2, in: "[ר]", template: "ـ\u05B01\u05B82\u05B03"}  # a resh: the vowel before it long (JM § 69). REVIEW (#29)
+- {id: impf-v, feats: {Mood: 'Ind,Jus,Opt'}, form: piel, radical: 2, in: "[ק]", template: "ـ\u05B01\u05B72\u05B03"}  # בִּקְשׁוּ, יְבַקְשׁוּ, מְבַקְשִׁים: ק with shewa loses the doubling (JM § 18m). REVIEW (#29)
+- {id: impf-v, feats: {Mood: 'Ind,Jus,Opt'}, form: piel, class: iii-he, template: "ـ\u05B01\u05B72\u05BC"}  # וַיְצַוּוּ, וַיְנַסּוּ (JM § 79). REVIEW (#29)
 - {id: impf-s, feats: {Aspect: Imp, Mood: 'Ind,Jus,Opt'}, lacks: [Tense], form: piel, template: "ـ\u05B01\u05B72\u05B0\u05BC3"}  # the piel's before a suffix's vowel (JM § 61-62)
 - {id: impf-s, feats: {Tense: Past}, form: piel, template: "ـ\u05B01\u05B72\u05B0\u05BC3"}  # the same after the wayyiqtol's vav
 - {id: impf-s, feats: {Aspect: Imp, Mood: 'Ind,Jus,Opt'}, lacks: [Tense], form: piel, radical: 2, in: "{HH}", template: "ـ\u05B01\u05B72\u05B23"}  # יְנַהֲלֵנִי
@@ -717,40 +759,62 @@ stems:
 - {id: impf-s, feats: {Tense: Past}, form: piel, radical: 2, in: "{AER}", template: "ـ\u05B01\u05B82\u05B03"}  # the same after the wayyiqtol's vav
 - {id: impf-s, feats: {Aspect: Imp, Mood: 'Ind,Jus,Opt'}, lacks: [Tense], form: piel, class: iii-he, template: "ـ\u05B01\u05B72\u05BC"}  # יְצַוֵּהוּ: the he gone (JM § 79k)
 - {id: impf-s, feats: {Tense: Past}, form: piel, class: iii-he, template: "ـ\u05B01\u05B72\u05BC"}  # וַיְצַוֵּם
+- {id: impf-s, feats: {Aspect: Imp, Mood: 'Ind,Jus,Opt'}, lacks: [Tense], form: piel, radical: 2, in: "[ק]", template: "ـ\u05B01\u05B72\u05B03"}  # וַיְבַקְשֻׁהוּ (JM § 18m). REVIEW (#29)
+- {id: impf-s, feats: {Tense: Past}, form: piel, radical: 2, in: "[ק]", template: "ـ\u05B01\u05B72\u05B03"}  # וַיְבַקְשֻׁהוּ (JM § 18m). REVIEW (#29)
 - {id: wayy, feats: {Tense: Past}, form: piel, class: iii-he, template: "ـ\u05B01\u05B72"}  # וַיְצַו, וַתְּכַל, וַתְּעַר: apocopated (JM § 79i)
+- {id: wayy, feats: {Tense: Past, Person: '2,3', Number: Sing}, form: piel, radical: 2, in: "[ר]", template: "ـ\u05B01\u05B8\u05AB2\u05B63"}  # וַיְבָרֶךְ: drawn back (JM § 69, 47). REVIEW (#29)
 - {id: impv, feats: {Mood: Imp}, form: piel, template: "1\u05B72\u05B5\u05BC3"}  # דַּבֵּר
 - {id: impv, feats: {Mood: Imp}, form: piel, radical: 2, in: "{HH}", template: "1\u05B72\u05B53"}
 - {id: impv, feats: {Mood: Imp}, form: piel, radical: 2, in: "{AER}", template: "1\u05B82\u05B53"}  # בָּרֵךְ: a guttural or resh, not doubled, lengthens the vowel before it (JM § 69a)
 - {id: impv-v, feats: {Mood: Imp}, form: piel, template: "1\u05B72\u05B0\u05BC3"}  # דַּבְּרוּ
 - {id: impv-v, feats: {Mood: Imp}, form: piel, radical: 2, in: "{HH}", template: "1\u05B72\u05B23"}  # נַחֲמוּ
+- {id: impv-v, feats: {Mood: Imp}, form: piel, radical: 2, in: "[אע]", template: "1\u05B82\u05B23"}  # an alef or ayin: the vowel before it long (JM § 69). REVIEW (#29)
+- {id: impv-v, feats: {Mood: Imp}, form: piel, radical: 2, in: "[ר]", template: "1\u05B82\u05B03"}  # a resh: the vowel before it long (JM § 69). REVIEW (#29)
+- {id: impv-v, feats: {Mood: Imp}, form: piel, class: iii-he, template: "1\u05B72\u05BC"}  # צַוּוּ, נַסּוּ (JM § 79). REVIEW (#29)
 - {id: inf, form: piel, template: "1\u05B72\u05B5\u05BC3"}
 - {id: inf, form: piel, class: iii-he, template: "1\u05B72\u05BCו\u05B9ת"}  # כַּלּוֹת, צַוּוֹת (JM § 79)
+- {id: inf, form: piel, radical: 2, in: "{HH}", template: "1\u05B72\u05B53"}  # נַחֵם (JM § 69). REVIEW (#29)
+- {id: inf, form: piel, radical: 2, in: "{AER}", template: "1\u05B82\u05B53"}  # בָּרֵךְ, חָרֵף (JM § 69). REVIEW (#29)
 # The piel infinitive before a suffix: its second vowel lost before a vowel (דַּבְּרוֹ, נַחֲמוֹ), kept before -ḵā (inf-c; JM § 65, 61). REVIEW (#1)
 - {id: inf-s, feats: {VerbForm: Inf}, form: piel, template: "1\u05B72\u05B0\u05BC3"}  # דַּבְּרוֹ
 - {id: inf-s, feats: {VerbForm: Inf}, form: piel, radical: 2, in: "{HH}", template: "1\u05B72\u05B23"}  # נַחֲמוֹ
 - {id: inf-s, feats: {VerbForm: Inf}, form: piel, radical: 2, in: "[אע]", template: "1\u05B82\u05B23"}
 - {id: inf-s, feats: {VerbForm: Inf}, form: piel, radical: 2, in: "[ר]", template: "1\u05B82\u05B03"}  # בָּרְכוֹ
 - {id: inf-s, feats: {VerbForm: Inf}, form: piel, class: iii-he, template: "1\u05B72\u05BCו\u05B9ת"}  # כַּלּוֹתוֹ
+- {id: inf-s, feats: {VerbForm: Inf}, form: piel, radical: 2, in: "[ק]", template: "1\u05B72\u05B03"}  # לְבַקְשׁוֹ. REVIEW (#29)
 - {id: inf-c, feats: {VerbForm: Inf}, form: piel, template: "1\u05B72\u05B5\u05BC3"}
 - {id: inf-c, feats: {VerbForm: Inf}, form: piel, radical: 2, in: "{AER}", template: "1\u05B82\u05B53"}
 - {id: inf-c, feats: {VerbForm: Inf}, form: piel, class: iii-he, template: "1\u05B72\u05BCו\u05B9ת"}
 - {id: infabs, form: piel, template: "1\u05B72\u05B5\u05BC3"}  # כַּבֵּד (JM § 52)
+- {id: infabs, form: piel, radical: 2, in: "{HH}", template: "1\u05B72\u05B53"}  # נַחֵם (JM § 69). REVIEW (#29)
+- {id: infabs, form: piel, radical: 2, in: "{AER}", template: "1\u05B82\u05B53"}  # בָּרֵךְ, חָרֵף (JM § 69). REVIEW (#29)
 - {id: ptc, form: piel, template: "מ\u05B01\u05B72\u05B5\u05BC3"}  # מְבַקֵּשׁ
 - {id: ptc, form: piel, radical: 2, in: "{HH}", template: "מ\u05B01\u05B72\u05B53"}
 - {id: ptc, form: piel, class: iii-he, template: "מ\u05B01\u05B72\u05B6\u05BCה"}  # מְצַוֶּה
+- {id: ptc, form: piel, radical: 2, in: "{AER}", template: "מ\u05B01\u05B82\u05B53"}  # מְבָרֵךְ, מְשָׁרֵת (JM § 69). REVIEW (#29)
 - {id: ptc-s, feats: {VerbForm: Part}, form: piel, class: iii-he, template: "מ\u05B01\u05B72\u05B0\u05BC"}  # מְצַוְּךָ: the he gone before a suffix (JM § 79)
 - {id: ptc-fs, form: piel, template: "מ\u05B01\u05B72\u05B6\u05BC\u05AB3\u05B6ת"}  # the stress before the ending (JM § 89, 75; REVIEW): מְבַקֶּשֶׁת
 - {id: ptc-fs, form: piel, radical: 2, in: "{HH}", template: "מ\u05B01\u05B72\u05B6\u05AB3\u05B6ת"}  # the stress before the ending (JM § 89, 75; REVIEW): מְרַחֶפֶת
 - {id: ptc-v, form: piel, template: "מ\u05B01\u05B72\u05B0\u05BC3"}
+- {id: ptc-v, form: piel, radical: 2, in: "{HH}", template: "מ\u05B01\u05B72\u05B23"}  # a guttural not doubled, its shewa hataf (JM § 69). REVIEW (#29)
+- {id: ptc-v, form: piel, radical: 2, in: "[אע]", template: "מ\u05B01\u05B82\u05B23"}  # an alef or ayin: the vowel before it long (JM § 69). REVIEW (#29)
+- {id: ptc-v, form: piel, radical: 2, in: "[ר]", template: "מ\u05B01\u05B82\u05B03"}  # a resh: the vowel before it long (JM § 69). REVIEW (#29)
+- {id: ptc-v, form: piel, radical: 2, in: "[ק]", template: "מ\u05B01\u05B72\u05B03"}  # בִּקְשׁוּ, יְבַקְשׁוּ, מְבַקְשִׁים: ק with shewa loses the doubling (JM § 18m). but the imperative keeps it: בַּקְּשׁוּ. REVIEW (#29)
+- {id: ptc-v, form: piel, class: iii-he, template: "מ\u05B01\u05B72\u05BC"}  # מְצַוִּים (JM § 79). REVIEW (#29)
 # Hiphil (JM § 54, P2 p. 621; P16 p. 640)
 - {id: perf, form: hiphil, template: "ה\u05B41\u05B02\u05B4י3"}  # הִבְדִּיל, הִסְתִּיר, הִרְבִּיץ
-- {id: perf, form: hiphil, radical: 1, in: "{A}", template: "ה\u05B61\u05B12\u05B4י3"}  # הֶאֱרִיךְ (JM § 68)
+- {id: perf, form: hiphil, radical: 1, in: "{G}", template: "ה\u05B61\u05B12\u05B4י3"}  # הֶאֱרִיךְ (JM § 68)
 - {id: perf, form: hiphil, class: i-nun, template: "ה\u05B42\u05B4\u05BCי3"}  # הִגִּיד, הִבִּיט, הִפִּיל (JM § 72)
 - {id: perf, form: hiphil, class: hollow, template: "ה\u05B51\u05B4י3"}  # הֵמִית, הֵשִׁיב, הֵבִיא (JM § 80g)
 - {id: perf, form: hiphil, class: i-yod, template: "הו\u05B92\u05B4י3"}  # הוֹרִיד, הוֹצִיא, הוֹשִׁיעַ (JM § 75)
 - {id: perf, form: hiphil, class: iii-he, template: "ה\u05B41\u05B02\u05B8ה"}  # הִשְׁקָה, הִנְחָה (JM § 79)
 - {id: perf, form: hiphil, class: iii-he, radical: 1, in: "{G}", template: "ה\u05B61\u05B12\u05B8ה"}  # הֶעֱלָה
 - {id: perf, form: hiphil, class: iii-he, radical: 2, in: "{A}", template: "ה\u05B61\u05B02\u05B8ה"}  # הֶרְאָה
+- {id: perf-3fs, form: hiphil, class: iii-he, template: "ה\u05B41\u05B02\u05B0ת"}  # הִשְׁקְתָה (JM § 79d). REVIEW (#29)
+- {id: perf-3fs, form: hiphil, class: iii-he, radical: 1, in: "{G}", template: "ה\u05B61\u05B62\u05B0ת"}  # הֶעֶלְתָה. REVIEW (#29)
+- {id: perf-v, form: hiphil, class: iii-he, template: "ה\u05B41\u05B02"}  # הִשְׁקוּ: the he gone before a vowel ending (JM § 79). REVIEW (#29)
+- {id: perf-v, form: hiphil, class: iii-he, radical: 1, in: "{G}", template: "ה\u05B61\u05B12"}  # הֶעֱלוּ. REVIEW (#29)
+- {id: perf-v, form: hiphil, class: iii-he, radical: 2, in: "{A}", template: "ה\u05B61\u05B02"}  # הֶרְאוּ. REVIEW (#29)
 # A III-he hiphil has -ê- in the first person singular, -î- in the second: הִכֵּיתִי, הֶעֱלִיתָ (44 and 40 in the Codex; JM § 79i, P11);
 # before a suffix -î-. REVIEW (#1)
 - {id: perf-c, feats: {Person: '1', Number: Sing}, form: hiphil, class: iii-he, radical: 1, in: "{G}", template: "ה\u05B61\u05B12\u05B5י"}  # הֶעֱלֵיתִי
@@ -767,6 +831,9 @@ stems:
 # few take the ending straight on (class hollow-straight). REVIEW (#3)
 - {id: perf-c, form: hiphil, class: hollow, template: "ה\u05B21\u05B4י3\u05B9"}  # הֲקִימֹתִי
 - {id: perf-c, form: hiphil, class: hollow, radical: 1, in: "[חע]", template: "ה\u05B71\u05B4י3\u05B9"}  # הַעִירוֹתִי: before a guttural (JM § 80m)
+- {id: perf-c, form: hiphil, radical: 1, in: "{G}", template: "ה\u05B61\u05B12\u05B73"}  # הֶעֱמַדְתָּ (JM § 68). REVIEW (#29)
+- {id: perf-c, feats: {Tense: Fut, Person: '2'}, form: hiphil, radical: 1, in: "{G}", template: "ה\u05B71\u05B22\u05B73"}  # וְהַעֲבַרְתָּ: a where the stress goes to the ending (JM § 68). REVIEW (#29)
+- {id: perf-c, feats: {Tense: Fut, Person: '2'}, form: hiphil, class: iii-he, radical: 1, in: "{G}", template: "ה\u05B71\u05B22\u05B4י"}  # וְהַעֲלִיתָ, וְהַעֲלִיתֶם. REVIEW (#29)
 - {id: perf-h, form: hiphil, class: hollow, template: "ה\u05B21\u05B4י3\u05B9"}  # הֲשִׁיבֹתֶם
 - {id: perf-h, form: hiphil, class: hollow-straight, template: "ה\u05B21\u05B43"}  # הֲמִתֶּם (Nu 17:6): the ē, unstressed, is i (JM § 80m)
 - {id: perf-h, form: hiphil, class: hollow-straight, radical: 3, in: "{A}", template: "ה\u05B21\u05B53"}  # הֲבֵאתֶם (JM § 78)
@@ -802,13 +869,13 @@ stems:
 - {id: perf-s, feats: {Aspect: Perf, Person: '3'}, lacks: [Tense], form: hiphil, class: hollow, template: "ה\u05B11\u05B4י3"}  # הֱשִׁיבוֹ
 - {id: perf-s, feats: {Tense: Fut, Person: '3'}, form: hiphil, class: hollow, template: "ה\u05B11\u05B4י3"}  # the weqatal's
 - {id: perf-s, feats: {Aspect: Perf, Person: '1,2'}, lacks: [Tense], form: hiphil, class: iii-he, radical: 1, in: "{G}", template: "ה\u05B61\u05B12\u05B4י"}  # הֶעֱלִיתָנוּ
-- {id: perf-s, feats: {Tense: Fut, Person: '1,2'}, form: hiphil, class: iii-he, radical: 1, in: "{G}", template: "ה\u05B61\u05B12\u05B4י"}  # the weqatal's
+- {id: perf-s, feats: {Tense: Fut, Person: '1,2'}, form: hiphil, class: iii-he, radical: 1, in: "{G}", template: "ה\u05B71\u05B22\u05B4י"}  # וְהַעֲלִיתִיךָ: the weqatal's a (JM § 68). REVIEW (#29)
 - {id: perf-s, feats: {Aspect: Perf, Person: '1,2'}, lacks: [Tense], form: hiphil, class: iii-he, template: "ה\u05B41\u05B02\u05B4י"}  # הִרְאִיתַנִי
 - {id: perf-s, feats: {Tense: Fut, Person: '1,2'}, form: hiphil, class: iii-he, template: "ה\u05B41\u05B02\u05B4י"}  # the weqatal's
 - {id: perf-s, feats: {Aspect: Perf, Person: '1,2'}, lacks: [Tense], form: hiphil, class: hollow, template: "ה\u05B21\u05B4י3\u05B9"}  # הֲשִׁיבֹתִים
 - {id: perf-s, feats: {Tense: Fut, Person: '1,2'}, form: hiphil, class: hollow, template: "ה\u05B21\u05B4י3\u05B9"}  # the weqatal's
-- {id: perf-s, feats: {Aspect: Perf, Person: '1,2'}, lacks: [Tense], form: hiphil, class: hollow-straight, radical: 3, in: "{A}", template: "ה\u05B21\u05B53"}  # הֲבֵאתִיו
-- {id: perf-s, feats: {Tense: Fut, Person: '1,2'}, form: hiphil, class: hollow-straight, radical: 3, in: "{A}", template: "ה\u05B21\u05B53"}  # the weqatal's
+- {id: perf-s, feats: {Aspect: Perf, Person: '1,2'}, lacks: [Tense], form: hiphil, class: hollow-straight, radical: 3, in: "{A}", template: "ה\u05B21\u05B4י3\u05B9"}  # הֲבִיאֹתִיו: with the linking ô before a suffix, though הֵבֵאתִי without (the Codex 15 : 7 הֲבֵאתִיהָ; JM § 80i). REVIEW (#29)
+- {id: perf-s, feats: {Tense: Fut, Person: '1,2'}, form: hiphil, class: hollow-straight, radical: 3, in: "{A}", template: "ה\u05B21\u05B4י3\u05B9"}  # הֲבִיאֹתִיו: with the linking ô before a suffix, though הֵבֵאתִי without (the Codex 15 : 7 הֲבֵאתִיהָ; JM § 80i). REVIEW (#29)
 - {id: perf-s, feats: {Aspect: Perf, Person: '1,2'}, lacks: [Tense], form: hiphil, class: hollow-straight, template: "ה\u05B21\u05B43"}  # הֲמִתִּיהָ
 - {id: perf-s, feats: {Tense: Fut, Person: '1,2'}, form: hiphil, class: hollow-straight, template: "ה\u05B21\u05B43"}  # the weqatal's
 - {id: impf, feats: {Mood: 'Ind,Jus,Opt'}, form: hiphil, template: "ـ\u05B71\u05B02\u05B4י3"}  # יַרְבִּיץ, יַסְתִּיר
@@ -838,6 +905,17 @@ stems:
 - {id: wayy, feats: {Tense: Past}, form: hiphil, class: apocope-ee, template: "ـ\u05B71\u05B02"}  # וַיַּשְׁקְ (Gn 29:10): not segholised, its last two radicals a cluster, as the qal's; a in the prefix, the hiphil's (JM § 79i, p. 191; Paradigm 11, p. 633, n. 4; the owner, 2026-12-24: fine as in the tables)
 - {id: wayy, feats: {Tense: Past}, form: hiphil, class: iii-he, radical: 1, in: "[ע]", template: "ـ\u05B7\u05AB1\u05B72"}  # וַיַּעַל: with a guttural first radical, written as the qal's (JM § 79i, p. 191; the owner, 2026-12-24: fine as in the tables)
 - {id: wayy, feats: {Tense: Past}, form: hiphil, class: hollow, template: "ـ\u05B8\u05AB1\u05B63"}  # וַיָּשֶׁב
+- {id: wayy, feats: {Tense: Past}, form: hiphil, class: hollow, radical: 3, in: "{A}", template: "ـ\u05B81\u05B53"}  # וַיָּבֵא: a quiescent alef keeps the stress (JM § 78, 80). REVIEW (#29)
+- {id: wayy, feats: {Tense: Past}, form: hiphil, class: hollow, radical: 3, in: "[החע]", template: "ـ\u05B8\u05AB1\u05B73"}  # וַיָּנַח (JM § 80k). REVIEW (#29)
+- {id: wayy, feats: {Tense: Past}, form: hiphil, class: i-yod, radical: 3, in: "{A}", template: "ـ\u05B92\u05B53"}  # וַיּוֹצֵא (JM § 75, 78). REVIEW (#29)
+- {id: wayy, feats: {Tense: Past}, form: hiphil, class: i-yod, radical: 3, in: "[החע]", template: "ـ\u05B9\u05AB2\u05B73"}  # וַיּוֹשַׁע, וַיֹּשַׁע (JM § 70, 75). REVIEW (#29)
+- {id: wayy, feats: {Tense: Past, Person: '1', Number: Sing}, form: hiphil, template: "ـ\u05B71\u05B02\u05B4י3"}  # וָאָבִיא, וָאוֹצִיא, וָאַגִּיד, וָאַעֲלֶה: the first person is not shortened (JM § 47). REVIEW (#29)
+- {id: wayy, feats: {Tense: Past, Person: '1', Number: Sing}, form: hiphil, radical: 1, in: "{G}", template: "ـ\u05B71\u05B22\u05B4י3"}  # וָאָבִיא, וָאוֹצִיא, וָאַגִּיד, וָאַעֲלֶה: the first person is not shortened (JM § 47). REVIEW (#29)
+- {id: wayy, feats: {Tense: Past, Person: '1', Number: Sing}, form: hiphil, class: i-nun, template: "ـ\u05B72\u05B4\u05BCי3"}  # וָאָבִיא, וָאוֹצִיא, וָאַגִּיד, וָאַעֲלֶה: the first person is not shortened (JM § 47). REVIEW (#29)
+- {id: wayy, feats: {Tense: Past, Person: '1', Number: Sing}, form: hiphil, class: hollow, template: "ـ\u05B81\u05B4י3"}  # וָאָבִיא, וָאוֹצִיא, וָאַגִּיד, וָאַעֲלֶה: the first person is not shortened (JM § 47). REVIEW (#29)
+- {id: wayy, feats: {Tense: Past, Person: '1', Number: Sing}, form: hiphil, class: i-yod, template: "ـו\u05B92\u05B4י3"}  # וָאָבִיא, וָאוֹצִיא, וָאַגִּיד, וָאַעֲלֶה: the first person is not shortened (JM § 47). REVIEW (#29)
+- {id: wayy, feats: {Tense: Past, Person: '1', Number: Sing}, form: hiphil, class: iii-he, template: "ـ\u05B71\u05B02\u05B6ה"}  # וָאָבִיא, וָאוֹצִיא, וָאַגִּיד, וָאַעֲלֶה: the first person is not shortened (JM § 47). REVIEW (#29)
+- {id: wayy, feats: {Tense: Past, Person: '1', Number: Sing}, form: hiphil, class: iii-he, radical: 1, in: "{G}", template: "ـ\u05B71\u05B22\u05B6ה"}  # וָאָבִיא, וָאוֹצִיא, וָאַגִּיד, וָאַעֲלֶה: the first person is not shortened (JM § 47). REVIEW (#29)
 - {id: impv, feats: {Mood: Imp}, form: hiphil, template: "ה\u05B71\u05B02\u05B53"}  # הַבְדֵּל
 - {id: impv, feats: {Mood: Imp}, form: hiphil, class: i-nun, template: "ה\u05B72\u05B5\u05BC3"}  # הַגֵּד
 - {id: impv-v, feats: {Mood: Imp}, form: hiphil, template: "ה\u05B71\u05B02\u05B4י3"}  # הַגְמִיאִי
@@ -868,6 +946,7 @@ stems:
 - {id: impv-s, feats: {Mood: Imp}, form: qal, class: nun-assimilating, template: "2\u05B03"}  # תְּנֵהוּ (1 Chr 21:22; JM § 72)
 - {id: impv-s, feats: {Mood: Imp}, form: qal, class: i-nun, vowels: {impf: a}, template: "2\u05B83"}  # קָחֶנּוּ, קָחֵם; שָׂאֵהוּ (JM § 72)
 - {id: impv-s, feats: {Mood: Imp}, form: qal, class: i-yod, vowels: {impf: a}, template: "2\u05B83"}  # דָּעֵהוּ (Pr 3:6; JM § 75)
+- {id: impv-s, feats: {Mood: Imp}, form: qal, class: i-nun, radical: 3, in: "{A}", template: "2\u05B83"}  # שָׂאוּנִי (JM § 72, 78). REVIEW (#29)
 - {id: impv-s, feats: {Mood: Imp}, form: hiphil, template: "ה\u05B71\u05B02\u05B4י3"}  # הַשְׁמִיעֵנִי
 - {id: impv-s, feats: {Mood: Imp}, form: hiphil, class: hollow, template: "ה\u05B21\u05B4י3"}  # הֲשִׁיבֵנִי: the qamets reduced before the stress (JM § 80g)
 - {id: impv-s, feats: {Mood: Imp}, form: hiphil, class: i-yod, template: "הו\u05B92\u05B4י3"}  # הוֹשִׁיעֵנִי (JM § 75f)
@@ -885,17 +964,33 @@ stems:
 - {id: perf, form: niphal, template: "נ\u05B41\u05B02\u05B73"}  # נִקְבַּר, נִשְׁבַּר, נִכְמַר
 - {id: perf, form: niphal, radical: 1, in: "{G}", template: "נ\u05B61\u05B02\u05B73"}
 - {id: perf-v, form: niphal, template: "נ\u05B41\u05B02\u05B03"}  # נִכְמְרוּ
+- {id: perf-v, form: niphal, class: iii-he, template: "נ\u05B41\u05B02"}  # נִרְאוּ (JM § 79). REVIEW (#29)
 - {id: perf, form: niphal, radical: 1, in: "{G}", class: iii-alef, template: "נ\u05B61\u05B02\u05B83"}  # נֶחְבָּא
 - {id: perf, form: niphal, class: iii-he, template: "נ\u05B41\u05B02\u05B8ה"}  # נִרְאָה (JM § 79)
+- {id: perf-3fs, form: niphal, class: iii-he, template: "נ\u05B41\u05B02\u05B0ת"}  # נִבְנְתָה (JM § 79d). REVIEW (#29)
+- {id: perf-3fs, form: niphal, class: iii-he, radical: 2, in: "{A}", template: "נ\u05B41\u05B02\u05B2ת"}  # נִרְאֲתָה. REVIEW (#29)
 - {id: impf, feats: {Mood: 'Ind,Jus,Opt'}, form: niphal, template: "ـ\u05B41\u05B8\u05BC2\u05B53"}  # יִקָּבֵר
 - {id: inf, form: niphal, template: "ה\u05B41\u05B8\u05BC2\u05B53"}  # הִשָּׁבֵר, הִקָּבֵר: the imperfect's stem after ה (JM § 51b). REVIEW
 - {id: inf, form: niphal, radical: 1, in: "{GR}", template: "ה\u05B51\u05B82\u05B53"}  # הֵחָבֵא (JM § 51b, 68). REVIEW
 - {id: impf, feats: {Mood: 'Ind,Jus,Opt'}, form: niphal, radical: 1, in: "{GR}", template: "ـ\u05B51\u05B82\u05B53"}  # וָאֵחָבֵא (JM § 68)
 - {id: impf, feats: {Mood: 'Ind,Jus,Opt'}, form: niphal, class: iii-he, template: "ـ\u05B41\u05B8\u05BC2\u05B6ה"}
+- {id: impf, feats: {Mood: 'Ind,Jus,Opt'}, form: niphal, class: iii-he, radical: 1, in: "{GR}", template: "ـ\u05B51\u05B82\u05B6ה"}  # יֵרָאֶה (JM § 51b, 79). REVIEW (#29)
+- {id: impf-v, feats: {Mood: 'Ind,Jus,Opt'}, form: niphal, template: "ـ\u05B41\u05B8\u05BC2\u05B03"}  # יִקָּבְרוּ (JM § 51). REVIEW (#29)
+- {id: impf-v, feats: {Mood: 'Ind,Jus,Opt'}, form: niphal, radical: 1, in: "{GR}", template: "ـ\u05B51\u05B82\u05B03"}  # יֵאָסְפוּ (JM § 51b, 68). REVIEW (#29)
+- {id: impf-v, feats: {Mood: 'Ind,Jus,Opt'}, form: niphal, class: iii-he, template: "ـ\u05B41\u05B8\u05BC2"}  # יִבָּנוּ (JM § 79). REVIEW (#29)
+- {id: impf-v, feats: {Mood: 'Ind,Jus,Opt'}, form: niphal, class: iii-he, radical: 1, in: "{GR}", template: "ـ\u05B51\u05B82"}  # יֵרָאוּ. REVIEW (#29)
+- {id: impf-v, context: pause, feats: {Mood: 'Ind,Jus,Opt'}, form: niphal, template: "ـ\u05B41\u05B8\u05BC2\u05B5\u05AB3"}  # יִקָּבֵ֫רוּ: in pause the ē kept and stressed (JM § 32d). REVIEW (#29)
 - {id: wayy, feats: {Tense: Past}, form: niphal, class: iii-he, radical: 1, in: "{GR}", template: "ـ\u05B51\u05B82"}  # וַיֵּרָא (JM § 79i)
+- {id: jus, feats: {Mood: Jus}, form: niphal, class: iii-he, radical: 1, in: "{GR}", template: "ـ\u05B51\u05B82"}  # יֵרָא (JM § 79i). REVIEW (#29)
 # Hithpael (JM § 53, P2 p. 621)
 - {id: perf, form: hithpael, template: "ה\u05B4ת\u05B01\u05B72\u05B5\u05BC3"}  # הִתְהַלֵּךְ, הִתְיַצֵּב
+- {id: perf-v, form: hithpael, template: "ה\u05B4ת\u05B01\u05B72\u05B0\u05BC3"}  # הִתְהַלְּכוּ (JM § 53). REVIEW (#29)
+- {id: perf-c, form: hithpael, template: "ה\u05B4ת\u05B01\u05B72\u05B7\u05BC3"}  # הִתְהַלַּכְתִּי (JM § 53). REVIEW (#29)
 - {id: impf, feats: {Mood: 'Ind,Jus,Opt'}, form: hithpael, template: "ـ\u05B4ת\u05B01\u05B72\u05B5\u05BC3"}  # וַיִּתְחַבֵּא
+- {id: inf, form: hithpael, template: "ה\u05B4ת\u05B01\u05B72\u05B5\u05BC3"}  # הִתְיַצֵּב (JM § 53). REVIEW (#29)
+- {id: impv, feats: {Mood: Imp}, form: hithpael, template: "ה\u05B4ת\u05B01\u05B72\u05B5\u05BC3"}  # הִתְיַצֵּב (JM § 53). REVIEW (#29)
+- {id: impv-v, feats: {Mood: Imp}, form: hithpael, template: "ה\u05B4ת\u05B01\u05B72\u05B0\u05BC3"}  # הִתְיַצְּבוּ. REVIEW (#29)
+- {id: impf-v, feats: {Mood: 'Ind,Jus,Opt'}, form: hithpael, template: "ـ\u05B4ת\u05B01\u05B72\u05B0\u05BC3"}  # וַיִּתְיַצְּבוּ (JM § 53). REVIEW (#29)
 - {id: ptc, form: hithpael, template: "מ\u05B4ת\u05B01\u05B72\u05B5\u05BC3"}  # מִתְהַלֵּךְ
 - {id: ptc-fs, form: hithpael, template: "מ\u05B4ת\u05B01\u05B72\u05B6\u05BC\u05AB3\u05B6ת"}  # the stress before the ending (JM § 89, 75; REVIEW): מִתְהַלֶּכֶת
 # Polel of a hollow verb (JM § 59a, 80h, p. 198)
@@ -925,6 +1020,10 @@ phonology:
 - {id: 'rule:hbo-wayyiqtol', branch: double, when: {feats: {Tense: Past}}, find: "ו\u05B7+{Y}{FULL}", to: "ו\u05B7+{Y}\u05BC"}
 - {id: 'rule:hbo-wayyiqtol', branch: double, when: {feats: {Tense: Past}}, find: "ו\u05B7+{Y}", before: ["+ו\u05B9", "ו\u05B9"], to: "ו\u05B7+{Y}\u05BC"}  # וַיּוֹצֵא, וַיּוֹשִׁיעֵם: its vowel a letter of its own. REVIEW (#1)
 - {id: 'rule:hbo-wayyiqtol', branch: alef, when: {feats: {Tense: Past}}, find: "ו\u05B7+", before: "א*", to: "ו\u05B8+"}
+# A ק, a ס or a שׂ with shewa loses the doubling of the nun it took in: יִקְחוּ, יִסְעוּ, יִשְׂאוּ (JM § 18m, 72). REVIEW (#29)
+- {id: 'rule:hbo-undoubled', branch: nun, when: {pos: VERB, feats: {VerbForm: Fin}}, find: "+ק\u05B0\u05BC", after: [".{HIR}", ".{SEG}"], to: "+ק\u05B0"}
+- {id: 'rule:hbo-undoubled', branch: nun, when: {pos: VERB, feats: {VerbForm: Fin}}, find: "+ס\u05B0\u05BC", after: [".{HIR}", ".{SEG}"], to: "+ס\u05B0"}
+- {id: 'rule:hbo-undoubled', branch: nun, when: {pos: VERB, feats: {VerbForm: Fin}}, find: "+ש\u05B0\u05BC\u05C2", after: [".{HIR}", ".{SEG}"], to: "+ש\u05B0\u05C2"}
 # The article (JM § 35, p. 102): the next letter doubled.
 - {id: 'rule:hbo-article', branch: double, find: "ה\u05B7+{NG}*", after: ["#", "#{L}*+", "#{L}*+{L}*+"], to: "ה\u05B7+{NG}\u05BC"}
 # The relative שֶׁ: the next letter doubled (JM § 38)
@@ -959,20 +1058,29 @@ phonology:
 # A prefix before יְהוָה takes the vowel it would before its qere, אֲדֹנָי; the yod has no shewa (ADR 0084)
 - {id: 'rule:hbo-qere', branch: adonay, when: {class: qere-adonay}, find: "{L}\u05B0+י\u05B0", to: "{L}\u05B7+י"}
 - {id: 'rule:hbo-qere', branch: adonay, when: {class: qere-adonay}, find: "מ\u05B4+י\u05B0", to: "מ\u05B5+י"}
-# וְ (JM § 104c-d, p. 319): וּ before ב מ פ and a shewa; before יְ, וִי; before a hataf, its vowel.
-- {id: 'rule:hbo-conjunction', branch: he, find: "ו\u05B0+ה\u05B1", before: "י*", to: "ו\u05B6+ה\u05B0"}  # וֶהְיֵה: before הֱ, וֶ, and the hataf closes the syllable (JM § 104d; REVIEW)
-- {id: 'rule:hbo-conjunction', branch: yod, find: "ו\u05B0+י\u05B0", to: "ו\u05B4+י"}
-- {id: 'rule:hbo-conjunction', branch: he, find: "ו\u05B0+", before: "ה{SHV}", to: "ו\u05B6+"}
-- {id: 'rule:hbo-conjunction', branch: shureq, find: "ו\u05B0+", before: ["{LAB}*", "{L}{SHV}"], to: "ו\u05BC+"}
-- {id: 'rule:hbo-conjunction', branch: hataf, find: "ו\u05B0+", before: "{L}{HPA}", to: "ו\u05B7+"}
-- {id: 'rule:hbo-conjunction', branch: hataf, find: "ו\u05B0+", before: "{L}{HSE}", to: "ו\u05B6+"}
-- {id: 'rule:hbo-conjunction', branch: hataf, find: "ו\u05B0+", before: "{L}{HQA}", to: "ו\u05B8+"}
+# היה and חיה have no hataf after a prefix, which has their i (לִהְיוֹת, מִהְיוֹת, וִהְיִיתֶם, וִהְיוּ, לִחְיוֹת), but וֶ before the
+# singular imperative (וֶהְיֵה, וֶחְיֵה): JM § 79s. REVIEW (#29)
+- {id: 'rule:hbo-conjunction', branch: he, find: "ו\u05B0+ה\u05B1", before: "י\u05B5", to: "ו\u05B6+ה\u05B0"}  # וֶהְיֵה: before הֱ, וֶ, and the hataf closes the syllable (JM § 104d; REVIEW)
+- {id: 'rule:hbo-conjunction', branch: he, find: "ו\u05B0+ח\u05B2", before: "י\u05B5", to: "ו\u05B6+ח\u05B0"}  # וֶחְיֵה. REVIEW (#29)
+- {id: 'rule:hbo-haya', branch: prefix, when: {pos: VERB}, find: "ו\u05B0+[הח]{HAT}", before: "י*", to: "ו\u05B4+[הח]\u05B0"}
+- {id: 'rule:hbo-haya', branch: prefix, when: {pos: VERB}, find: "{BKL}\u05B0+[הח]{HAT}", before: "י*", to: "{BKL}\u05B4+[הח]\u05B0"}
+- {id: 'rule:hbo-haya', branch: prefix, when: {pos: VERB}, find: "מ\u05B5+[הח]{HAT}", before: "י*", to: "מ\u05B4+[הח]\u05B0"}
+# נשא's infinitive after לְ is לָשֵׂאת, its alef quiescent, beside שְׂאֵת, מִשְּׂאֵת (JM § 72h). REVIEW (#29)
+- {id: 'rule:hbo-quiescent-alef', branch: infinitive, when: {pos: VERB, feats: {VerbForm: Inf}, with: ['lexeme:le']}, find: "ל\u05B0+{L}{SHV}א\u05B5ת", at: end, to: "ל\u05B8+{L}\u05B5את"}
 # בְּ כְּ לְ (JM § 103b): before יְ, hiriq and the yod's shewa goes; before a shewa, hiriq; before a hataf, its vowel.
 - {id: 'rule:hbo-preposition', branch: yod, find: "{BKL}\u05B0+י\u05B0", to: "{BKL}\u05B4+י"}
 - {id: 'rule:hbo-preposition', branch: shewa, find: "{BKL}\u05B0+", before: "{L}{SHV}", to: "{BKL}\u05B4+"}
 - {id: 'rule:hbo-preposition', branch: hataf, find: "{BKL}\u05B0+", before: "{L}{HPA}", to: "{BKL}\u05B7+"}
 - {id: 'rule:hbo-preposition', branch: hataf, find: "{BKL}\u05B0+", before: "{L}{HSE}", to: "{BKL}\u05B6+"}
 - {id: 'rule:hbo-preposition', branch: hataf, find: "{BKL}\u05B0+", before: "{L}{HQA}", to: "{BKL}\u05B8+"}
+# After the prepositions, whose vowel it reads: וְלִשְׁמֹר, וְלַעֲשׂוֹת, but וּלְבָרֵךְ (#29).
+# וְ (JM § 104c-d, p. 319): וּ before ב מ פ and a shewa; before יְ, וִי; before a hataf, its vowel.
+- {id: 'rule:hbo-conjunction', branch: yod, find: "ו\u05B0+י\u05B0", to: "ו\u05B4+י"}
+- {id: 'rule:hbo-conjunction', branch: he, find: "ו\u05B0+", before: "ה{SHV}", to: "ו\u05B6+"}
+- {id: 'rule:hbo-conjunction', branch: shureq, find: "ו\u05B0+", before: ["{LAB}*", "{L}{SHV}"], to: "ו\u05BC+"}
+- {id: 'rule:hbo-conjunction', branch: hataf, find: "ו\u05B0+", before: "{L}{HPA}", to: "ו\u05B7+"}
+- {id: 'rule:hbo-conjunction', branch: hataf, find: "ו\u05B0+", before: "{L}{HSE}", to: "ו\u05B6+"}
+- {id: 'rule:hbo-conjunction', branch: hataf, find: "ו\u05B0+", before: "{L}{HQA}", to: "ו\u05B8+"}
 # מִן joined to its word: the next letter doubled (מִפְּנֵי); before a guttural or ר, מֵ (its allomorph) (JM § 103c-d)
 - {id: 'rule:hbo-min', branch: double, find: "מ\u05B4+{NG}*", after: ["#", "#{L}*+"], to: "מ\u05B4+{NG}\u05BC"}
 # A preposition of a geminate root doubles its last letter before a suffix (עִמִּי, עִמָּכֶם: JM § 103i). REVIEW.
@@ -1100,6 +1208,10 @@ phonology:
 # before it: its syllable is unstressed (JM §§ 21f, 22a-b). The Codex has no bare shewa there. REVIEW.
 - {id: 'rule:hbo-hataf', branch: guttural, when: {pos: NOUN}, find: "{G}{SHVND}+", to: "{G}\u05B2+"}
 - {id: 'rule:hbo-hataf', branch: guttural, when: {pos: VERB, feats: {VerbForm: Inf}}, find: "{G}{SHVND}+", before: "[כך]*", to: "{G}\u05B2+"}  # an infinitive's: שָׁמְעֲךָ, שָׁמְעֲכֶם (JM § 22b). REVIEW (#1)
+# ברך's resh, its shewa after a long vowel and before the stress, is a hataf patah in most of the Codex's forms (בָּרֲכוּ, יְבָרֲכוּ, בֵּרֲכוֹ;
+# 70 : 26 with the shewa), and in no other verb's with a resh there (חֵרְפוּ, עָרְכוּ, דָּרְכוּ): JM § 9c3, p. 51. REVIEW (#29)
+- {id: 'rule:hbo-hataf', branch: resh, when: {pos: VERB, class: resh-hataf}, find: "ר\u05B0", after: [".{QAM}", ".{TSE}"], before: ["כ{FULLND}", "כו\u05B9", "כו\u05BC", "כ+ו\u05B9", "כ+ו\u05BC"], to: "ר\u05B2"}
+- {id: 'rule:hbo-hataf', branch: kaf, when: {pos: VERB, with: ['lexeme:energic']}, find: "אכ\u05B0", before: "ל\u05B6", to: "אכ\u05B2"}  # so אכל's kaf before the energic suffixes: תֹּאכֲלֶנּוּ, תֹּאכֲלֶנָּה (14 : 10; JM § 9c3). REVIEW (#29)
 # A segolate before an ending (JM §§ 88C, 96A; Lambdin § 74): its stem CaCC (CiCC: segolate-i), a guttural's shewa
 # hataf patah; in the plural CəCāC (a guttural's shewa hataf patah); the stress taken off for the stress rule. REVIEW.
 - {id: 'rule:hbo-segolate', branch: singular, when: {pos: NOUN, class: segolate, feats: {Number: 'Sing,Dual'}}, find: "{L}{SP}{G}{SP}", before: "{L}*+", to: "{L}\u05B7{G}\u05B2", unstress: true}
@@ -1120,10 +1232,13 @@ phonology:
 # pause (JM § 53c, p. 146). REVIEW.
 - {id: 'rule:hbo-pause', branch: hithpael, when: {context: pause-minor, pos: VERB}, find: "{L}{TSE}{L}", at: end, after: ["ת{SHV}{L}{PAT}"], to: "{L}\u05B7{L}"}
 - {id: 'rule:hbo-pause', branch: hithpael, when: {context: pause, pos: VERB}, find: "{L}{TSE}{L}", at: end, after: ["ת{SHV}{L}{PAT}"], to: "{L}\u05B8{L}"}
+# The plural's -û, unstressed after a long vowel, takes the stress with the suffix -m that closes its syllable: וַיְבִיאוּם. REVIEW (#29)
+- {id: 'rule:hbo-suffix-stress', branch: plural, when: {pos: VERB}, find: "ו\u05BC+ם", at: end, to: "ו\u05BC+ם", unstress: true}
 - {id: 'rule:hbo-stress', branch: stress, accent: stress}
 # לְ is לָ before an infinitive's stressed syllable (JM § 103b: לָשׁוּב, לָבוֹא, לָלֶ֫דֶת, לָטַ֫עַת; the owner, 2026-12-06:
 # a rule, never a free form).
 - {id: 'rule:hbo-preposition', branch: pretonic, when: {feats: {VerbForm: Inf}}, beforeStress: 1, find: "ל\u05B0", before: "+", to: "ל\u05B8"}
+- {id: 'rule:hbo-conjunction', branch: before-pretonic, when: {feats: {VerbForm: Inf}}, find: "ו\u05BC+ל\u05B8", before: "+", to: "ו\u05B0+ל\u05B8"}  # וְלָדַעַת, וְלָתֵת, וְלָבוֹא: no shewa under the ל, so וְ (JM § 104c). REVIEW (#29)
 # Nesiga and pause (JM §§ 31c, 32; Lambdin § 37): the stress drawn back one syllable before a word stressed on its
 # first (`context: nesiga`: קָ֫רָא לָיְלָה), and in pause in a few words (class pause-retract: אָ֫תָּה, אָנֹ֫כִי); in pause
 # a stressed patah lengthens to qamets (מָ֫יִם, תִּרְצָח), and a segolate's segol too (חָ֫רֶב, זָ֫רַע; never

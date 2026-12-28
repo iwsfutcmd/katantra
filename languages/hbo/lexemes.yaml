@@ -84,6 +84,7 @@ lexemes:
   frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person, animal, nature]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:et'], bare: {Definite: Ind}, expects: [animal, food, nature]}}  # REVIEW (katantra#8)
   gloss: {en: to eat}
   lexemes: [lexeme:√אכל, lexeme:קל, lexeme:קל.perf-a.impf-a]
+  classes: [wayy-a]
   forms:
   - {feats: {Gender: Masc, Number: Sing, VerbForm: Part, Voice: Pass}, form: אֻכָּל, status: listed, statement: {author: 'llm:claude@provisional', status: draft}}  # the qal passive participle, no mem (Ex 3:2; JM § 56c, p. 153; § 58b)
   - {feats: {VerbForm: Inf}, form: אֲכָל, free: true, status: listed, statement: {author: 'llm:claude@provisional', status: draft}}  # the infinitive with hatef patah, as the Codex writes it before maqaf (Gn 3:11) beside אֱכֹל. REVIEW
@@ -290,6 +291,7 @@ lexemes:
   frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:et'], bare: {Definite: Ind}, expects: [person, animal, food, time]}}  # REVIEW (katantra#8)
   gloss: {en: to bless (piel)}
   lexemes: [lexeme:√ברכ, lexeme:פיעל, lexeme:פיעל.perf-a]
+  classes: [resh-hataf]
 - id: lexeme:barukh
   gloss: {en: blessed (a qal passive participle; the verb is piel בֵּרַךְ)}
   lexemes: [lexeme:√ברכ, lexeme:קל]
@@ -948,7 +950,7 @@ lexemes:
   gloss: {en: 'to save, deliver (hiphil)'}
   lexemes: [lexeme:√ישׁע, lexeme:הפעיל]
   forms:
-  - {feats: {Aspect: Imp, Gender: Masc, Mood: Ind, Number: Sing, Person: '3', VerbForm: Fin}, form: יְהוֹשִׁיעַ, status: listed, statement: {author: 'llm:claude@provisional', status: draft}}  # the hiphil's he kept after the prefix (1 Sm 17:47; JM § 54b, p. 149)
+  - {feats: {Aspect: Imp, Gender: Masc, Mood: Ind, Number: Sing, Person: '3', VerbForm: Fin}, form: יְהוֹשִׁיעַ, free: true, status: listed, statement: {author: 'llm:claude@provisional', status: draft}}  # the hiphil's he kept after the prefix (1 Sm 17:47; JM § 54b, p. 149)
 - id: lexeme:hosif
   frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person]}}  # REVIEW (katantra#8)
   gloss: {en: 'to add; to do again, do more (hiphil of יָסַף)'}
@@ -1940,6 +1942,7 @@ lexemes:
   selects: [perf-ani, impf-s, inf-s, ptc-s, impv-s, perf-s]  # a verb's stem before a suffix that begins with a vowel where its conjugation has one, else the conjugation's own (JM § 61-62)
   gloss: {en: 'my; me (the suffix -î, -nî)'}
   allomorphs:
+  - {form: "ـ\u05B5נ\u05B4\u05A4י", context: object, after: {pos: VERB, feats: {VerbForm: Inf}}, spelled: {hbo-Hebr/tiberian: [ני]}}  # the infinitive's object: לַהֲמִיתֵנִי, לְהוֹשִׁיעֵנִי, beside the subject's -î (JM § 65a, p. 165). REVIEW (#29)
   - {form: "נ\u05B4י", after: {with: ['lexeme:perf-3fs']}}  # after her -at, which keeps the stress: אֲכָלַתְהוּ (rule:hbo-perfect-suffix; JM § 62). REVIEW (#1)
   - {form: "נ\u05B4י", after: {with: ['lexeme:energic']}, spelled: {hbo-Hebr/tiberian: [ני]}}  # after the energic nun, which goes into it: -ennî (rule:hbo-energic; JM § 61f, 102k)
   - {form: "ـ\u05B4י", after: {class: construct-i, feats: {Number: Sing}}}  # אָבִי, אָחִי: the -î- of father and brother (JM § 98, nos. 1-2).

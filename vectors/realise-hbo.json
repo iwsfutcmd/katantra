@@ -20867,6 +20867,3953 @@
     }
    },
    "note": "Ex 33:1, Nm 14:13, Ps 30:4: î in the second"
+  },
+  {
+   "id": "realise/hbo/wayy/i-guttural-3mp",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:wayyiqtol"
+     },
+     {
+      "lexeme": "lexeme:impf-3"
+     },
+     {
+      "lexeme": "lexeme:amad",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:mp.verb"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "וַ+יַּ+עַמְד+וּ֫",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-wayyiqtol",
+       "branch": "double"
+      },
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ],
+     "allomorphs": [
+      "lexeme:impf-3|else",
+      "lexeme:mp.verb|form=ـוּ"
+     ],
+     "morphs": [
+      {
+       "lexeme": "lexeme:wayyiqtol",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:impf-3",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:amad",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:mp.verb",
+       "written": true
+      }
+     ],
+     "feats": {
+      "Aspect": "Perf",
+      "Tense": "Past",
+      "Mood": "Ind",
+      "VerbForm": "Fin",
+      "Person": "3",
+      "Gender": "Masc",
+      "Number": "Plur"
+     },
+     "inflected": true
+    }
+   },
+   "note": "וַיַּעַמְדוּ, 28 times: JM § 68"
+  },
+  {
+   "id": "realise/hbo/impf-v/i-guttural",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:impf-3"
+     },
+     {
+      "lexeme": "lexeme:azav",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:yiqtol"
+     },
+     {
+      "lexeme": "lexeme:mp.verb"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "יַ+עַזְב+וּ֫",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ],
+     "allomorphs": [
+      "lexeme:impf-3|else",
+      "lexeme:mp.verb|form=ـוּ"
+     ],
+     "morphs": [
+      {
+       "lexeme": "lexeme:impf-3",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:azav",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:yiqtol",
+       "written": false
+      },
+      {
+       "lexeme": "lexeme:mp.verb",
+       "written": true
+      }
+     ],
+     "feats": {
+      "Person": "3",
+      "Aspect": "Imp",
+      "Mood": "Ind",
+      "VerbForm": "Fin",
+      "Gender": "Masc",
+      "Number": "Plur"
+     },
+     "inflected": true
+    }
+   },
+   "note": "יַעַזְבוּ, JM § 68"
+  },
+  {
+   "id": "realise/hbo/impf-v/i-guttural-1cs",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:impf-1cs"
+     },
+     {
+      "lexeme": "lexeme:azav",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:coh"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "אֶ+עֶזְבָ֫+ה",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ],
+     "allomorphs": [
+      "lexeme:coh|else"
+     ],
+     "morphs": [
+      {
+       "lexeme": "lexeme:impf-1cs",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:azav",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:coh",
+       "written": true
+      }
+     ],
+     "feats": {
+      "Person": "1",
+      "Number": "Sing",
+      "Aspect": "Imp",
+      "Mood": "Opt",
+      "VerbForm": "Fin"
+     },
+     "inflected": true
+    }
+   },
+   "note": "אֶעֶזְבָה, JM § 68"
+  },
+  {
+   "id": "realise/hbo/wayy/ii-guttural-3mp",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:wayyiqtol"
+     },
+     {
+      "lexeme": "lexeme:impf-3"
+     },
+     {
+      "lexeme": "lexeme:shaal",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:mp.verb"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "וַ+יִּ+שְׁאֲל+וּ֫",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-wayyiqtol",
+       "branch": "double"
+      },
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ],
+     "allomorphs": [
+      "lexeme:impf-3|else",
+      "lexeme:mp.verb|form=ـוּ"
+     ],
+     "morphs": [
+      {
+       "lexeme": "lexeme:wayyiqtol",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:impf-3",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:shaal",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:mp.verb",
+       "written": true
+      }
+     ],
+     "feats": {
+      "Aspect": "Perf",
+      "Tense": "Past",
+      "Mood": "Ind",
+      "VerbForm": "Fin",
+      "Person": "3",
+      "Gender": "Masc",
+      "Number": "Plur"
+     },
+     "inflected": true
+    }
+   },
+   "note": "וַיִּשְׁאֲלוּ, 10 times: JM § 69"
+  },
+  {
+   "id": "realise/hbo/wayy/undoubled-qof",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:wayyiqtol"
+     },
+     {
+      "lexeme": "lexeme:impf-3"
+     },
+     {
+      "lexeme": "lexeme:laqach",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:mp.verb"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "וַ+יִּ+קְח+וּ֫",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-wayyiqtol",
+       "branch": "double"
+      },
+      {
+       "rule": "rule:hbo-undoubled",
+       "branch": "nun"
+      },
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ],
+     "allomorphs": [
+      "lexeme:impf-3|else",
+      "lexeme:mp.verb|form=ـוּ"
+     ],
+     "morphs": [
+      {
+       "lexeme": "lexeme:wayyiqtol",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:impf-3",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:laqach",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:mp.verb",
+       "written": true
+      }
+     ],
+     "feats": {
+      "Aspect": "Perf",
+      "Tense": "Past",
+      "Mood": "Ind",
+      "VerbForm": "Fin",
+      "Person": "3",
+      "Gender": "Masc",
+      "Number": "Plur"
+     },
+     "inflected": true
+    }
+   },
+   "note": "וַיִּקְחוּ, 54 times: JM § 18m"
+  },
+  {
+   "id": "realise/hbo/wayy/undoubled-sin",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:wayyiqtol"
+     },
+     {
+      "lexeme": "lexeme:impf-3"
+     },
+     {
+      "lexeme": "lexeme:nasa",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:mp.verb"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "וַ+יִּ+שְׂא+וּ֫",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-wayyiqtol",
+       "branch": "double"
+      },
+      {
+       "rule": "rule:hbo-undoubled",
+       "branch": "nun"
+      },
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ],
+     "allomorphs": [
+      "lexeme:impf-3|else",
+      "lexeme:mp.verb|form=ـוּ"
+     ],
+     "morphs": [
+      {
+       "lexeme": "lexeme:wayyiqtol",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:impf-3",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:nasa",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:mp.verb",
+       "written": true
+      }
+     ],
+     "feats": {
+      "Aspect": "Perf",
+      "Tense": "Past",
+      "Mood": "Ind",
+      "VerbForm": "Fin",
+      "Person": "3",
+      "Gender": "Masc",
+      "Number": "Plur"
+     },
+     "inflected": true
+    }
+   },
+   "note": "וַיִּשְׂאוּ, 43 times: JM § 18m"
+  },
+  {
+   "id": "realise/hbo/impv/i-guttural",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:amad",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:impv"
+     },
+     {
+      "lexeme": "lexeme:ms.verb"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "עֲמֹ֫ד",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ],
+     "morphs": [
+      {
+       "lexeme": "lexeme:amad",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:impv",
+       "written": false
+      },
+      {
+       "lexeme": "lexeme:ms.verb",
+       "written": false
+      }
+     ],
+     "feats": {
+      "Mood": "Imp",
+      "Person": "2",
+      "VerbForm": "Fin",
+      "Gender": "Masc",
+      "Number": "Sing"
+     },
+     "inflected": true
+    }
+   },
+   "note": "עֲמֹד, JM § 68"
+  },
+  {
+   "id": "realise/hbo/impv/yare",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:yare",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:impv"
+     },
+     {
+      "lexeme": "lexeme:ms.verb"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "יְרָ֫א",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ],
+     "morphs": [
+      {
+       "lexeme": "lexeme:yare",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:impv",
+       "written": false
+      },
+      {
+       "lexeme": "lexeme:ms.verb",
+       "written": false
+      }
+     ],
+     "feats": {
+      "Mood": "Imp",
+      "Person": "2",
+      "VerbForm": "Fin",
+      "Gender": "Masc",
+      "Number": "Sing"
+     },
+     "inflected": true
+    }
+   },
+   "note": "יְרָא, JM § 75d"
+  },
+  {
+   "id": "realise/hbo/impv-v/ii-guttural",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:shaal",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:impv"
+     },
+     {
+      "lexeme": "lexeme:mp.verb"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "שַׁאֲל+וּ֫",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ],
+     "allomorphs": [
+      "lexeme:mp.verb|form=ـוּ"
+     ],
+     "morphs": [
+      {
+       "lexeme": "lexeme:shaal",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:impv",
+       "written": false
+      },
+      {
+       "lexeme": "lexeme:mp.verb",
+       "written": true
+      }
+     ],
+     "feats": {
+      "Mood": "Imp",
+      "Person": "2",
+      "VerbForm": "Fin",
+      "Gender": "Masc",
+      "Number": "Plur"
+     },
+     "inflected": true
+    }
+   },
+   "note": "שַׁאֲלוּ, JM § 69"
+  },
+  {
+   "id": "realise/hbo/impv-v/iii-he-i-guttural",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:asah",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:impv"
+     },
+     {
+      "lexeme": "lexeme:mp.verb"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "עֲשׂ+וּ֫",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ],
+     "allomorphs": [
+      "lexeme:mp.verb|form=ـוּ"
+     ],
+     "morphs": [
+      {
+       "lexeme": "lexeme:asah",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:impv",
+       "written": false
+      },
+      {
+       "lexeme": "lexeme:mp.verb",
+       "written": true
+      }
+     ],
+     "feats": {
+      "Mood": "Imp",
+      "Person": "2",
+      "VerbForm": "Fin",
+      "Gender": "Masc",
+      "Number": "Plur"
+     },
+     "inflected": true
+    }
+   },
+   "note": "עֲשׂוּ, 19 times: JM §§ 68, 79"
+  },
+  {
+   "id": "realise/hbo/haya/perf-h",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:hayah",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:qatal"
+     },
+     {
+      "lexeme": "lexeme:perf-2mp"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "הֱיִי+תֶ֫ם",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ],
+     "morphs": [
+      {
+       "lexeme": "lexeme:hayah",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:qatal",
+       "written": false
+      },
+      {
+       "lexeme": "lexeme:perf-2mp",
+       "written": true
+      }
+     ],
+     "feats": {
+      "Aspect": "Perf",
+      "Mood": "Ind",
+      "VerbForm": "Fin",
+      "Person": "2",
+      "Gender": "Masc",
+      "Number": "Plur"
+     },
+     "inflected": true
+    }
+   },
+   "note": "הֱיִיתֶם, 12 times: JM § 79s"
+  },
+  {
+   "id": "realise/hbo/haya/perf-h-prefix",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:weqatal"
+     },
+     {
+      "lexeme": "lexeme:hayah",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:perf-2mp"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "וִ+הְיִי+תֶ֫ם",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-haya",
+       "branch": "prefix"
+      },
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ],
+     "morphs": [
+      {
+       "lexeme": "lexeme:weqatal",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:hayah",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:perf-2mp",
+       "written": true
+      }
+     ],
+     "feats": {
+      "Aspect": "Imp",
+      "Tense": "Fut",
+      "Mood": "Ind",
+      "VerbForm": "Fin",
+      "Person": "2",
+      "Gender": "Masc",
+      "Number": "Plur"
+     },
+     "inflected": true
+    }
+   },
+   "note": "וִהְיִיתֶם, 15 times: JM § 79s"
+  },
+  {
+   "id": "realise/hbo/haya/impv-prefix",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:we"
+     },
+     {
+      "lexeme": "lexeme:hayah",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:impv"
+     },
+     {
+      "lexeme": "lexeme:mp.verb"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "וִ+הְי+וּ֫",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-haya",
+       "branch": "prefix"
+      },
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ],
+     "allomorphs": [
+      "lexeme:mp.verb|form=ـוּ"
+     ],
+     "morphs": [
+      {
+       "lexeme": "lexeme:we",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:hayah",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:impv",
+       "written": false
+      },
+      {
+       "lexeme": "lexeme:mp.verb",
+       "written": true
+      }
+     ],
+     "feats": {
+      "Mood": "Imp",
+      "Person": "2",
+      "VerbForm": "Fin",
+      "Gender": "Masc",
+      "Number": "Plur"
+     },
+     "inflected": true
+    }
+   },
+   "note": "וִהְיוּ, 7 times: JM § 79s"
+  },
+  {
+   "id": "realise/hbo/haya/inf",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:hayah",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:inf"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "הֱיוֹ֫ת",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ],
+     "morphs": [
+      {
+       "lexeme": "lexeme:hayah",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:inf",
+       "written": false
+      }
+     ],
+     "feats": {
+      "VerbForm": "Inf"
+     },
+     "inflected": true
+    }
+   },
+   "note": "הֱיוֹת, 16 times: JM § 79s"
+  },
+  {
+   "id": "realise/hbo/haya/inf-min",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:min"
+     },
+     {
+      "lexeme": "lexeme:hayah",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:inf"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "מִ+הְיוֹ֫ת",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-haya",
+       "branch": "prefix"
+      },
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ],
+     "allomorphs": [
+      "lexeme:min|before.startsIn={GR}*"
+     ],
+     "morphs": [
+      {
+       "lexeme": "lexeme:min",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:hayah",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:inf",
+       "written": false
+      }
+     ],
+     "feats": {
+      "VerbForm": "Inf"
+     },
+     "inflected": true
+    }
+   },
+   "note": "מִהְיוֹת, 8 times: JM § 79s"
+  },
+  {
+   "id": "realise/hbo/haya/inf-le",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:le"
+     },
+     {
+      "lexeme": "lexeme:hayah",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:inf"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "לִ+הְיוֹ֫ת",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-haya",
+       "branch": "prefix"
+      },
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ],
+     "morphs": [
+      {
+       "lexeme": "lexeme:le",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:hayah",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:inf",
+       "written": false
+      }
+     ],
+     "feats": {
+      "VerbForm": "Inf"
+     },
+     "inflected": true
+    }
+   },
+   "note": "לִהְיוֹת, JM § 79s"
+  },
+  {
+   "id": "realise/hbo/perf-3fs/iii-he-ii-guttural",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:raah",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:qatal"
+     },
+     {
+      "lexeme": "lexeme:perf-3fs"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "רָאֲתָ֫+ה",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ],
+     "morphs": [
+      {
+       "lexeme": "lexeme:raah",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:qatal",
+       "written": false
+      },
+      {
+       "lexeme": "lexeme:perf-3fs",
+       "written": true
+      }
+     ],
+     "feats": {
+      "Aspect": "Perf",
+      "Mood": "Ind",
+      "VerbForm": "Fin",
+      "Person": "3",
+      "Gender": "Fem",
+      "Number": "Sing"
+     },
+     "inflected": true
+    }
+   },
+   "note": "רָאֲתָה, 10 times: JM §§ 69, 79"
+  },
+  {
+   "id": "realise/hbo/inf/nasa",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:nasa",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:inf"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "שְׂאֵ֫ת",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ],
+     "morphs": [
+      {
+       "lexeme": "lexeme:nasa",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:inf",
+       "written": false
+      }
+     ],
+     "feats": {
+      "VerbForm": "Inf"
+     },
+     "inflected": true
+    }
+   },
+   "note": "שְׂאֵת, 7 times: JM § 72h"
+  },
+  {
+   "id": "realise/hbo/inf/nasa-le",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:le"
+     },
+     {
+      "lexeme": "lexeme:nasa",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:inf"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "לָ+שֵׂ֫את",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-quiescent-alef",
+       "branch": "infinitive"
+      },
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ],
+     "morphs": [
+      {
+       "lexeme": "lexeme:le",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:nasa",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:inf",
+       "written": false
+      }
+     ],
+     "feats": {
+      "VerbForm": "Inf"
+     },
+     "inflected": true
+    }
+   },
+   "note": "לָשֵׂאת, 24 times: JM § 72h"
+  },
+  {
+   "id": "realise/hbo/inf/yada-le",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:le"
+     },
+     {
+      "lexeme": "lexeme:yada",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:inf"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "לָ+דַ֫עַת",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-preposition",
+       "branch": "pretonic"
+      }
+     ],
+     "morphs": [
+      {
+       "lexeme": "lexeme:le",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:yada",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:inf",
+       "written": false
+      }
+     ],
+     "feats": {
+      "VerbForm": "Inf"
+     },
+     "inflected": true
+    }
+   },
+   "note": "לָדַעַת, 32 times: JM § 75"
+  },
+  {
+   "id": "realise/hbo/inf/yada-we-le",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:we"
+     },
+     {
+      "lexeme": "lexeme:le"
+     },
+     {
+      "lexeme": "lexeme:yada",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:inf"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "וְ+לָ+דַ֫עַת",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-conjunction",
+       "branch": "shureq"
+      },
+      {
+       "rule": "rule:hbo-preposition",
+       "branch": "pretonic"
+      },
+      {
+       "rule": "rule:hbo-conjunction",
+       "branch": "before-pretonic"
+      }
+     ],
+     "morphs": [
+      {
+       "lexeme": "lexeme:we",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:le",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:yada",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:inf",
+       "written": false
+      }
+     ],
+     "feats": {
+      "VerbForm": "Inf"
+     },
+     "inflected": true
+    }
+   },
+   "note": "וְלָדַעַת, JM § 104c: no shewa under the lamed"
+  },
+  {
+   "id": "realise/hbo/inf/yatsa-le",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:le"
+     },
+     {
+      "lexeme": "lexeme:yatsa",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:inf"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "לָ+צֵ֫את",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      },
+      {
+       "rule": "rule:hbo-preposition",
+       "branch": "pretonic"
+      }
+     ],
+     "morphs": [
+      {
+       "lexeme": "lexeme:le",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:yatsa",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:inf",
+       "written": false
+      }
+     ],
+     "feats": {
+      "VerbForm": "Inf"
+     },
+     "inflected": true
+    }
+   },
+   "note": "לָצֵאת, 9 times: JM § 75g"
+  },
+  {
+   "id": "realise/hbo/inf/yare",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:le"
+     },
+     {
+      "lexeme": "lexeme:yare",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:inf"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "לְ+יִרְאָ֫ה",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ],
+     "morphs": [
+      {
+       "lexeme": "lexeme:le",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:yare",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:inf",
+       "written": false
+      }
+     ],
+     "feats": {
+      "VerbForm": "Inf"
+     },
+     "inflected": true
+    }
+   },
+   "note": "לְיִרְאָה, 12 times: JM § 49d"
+  },
+  {
+   "id": "realise/hbo/inf/ahav",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:le"
+     },
+     {
+      "lexeme": "lexeme:ahav",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:inf"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "לְ+אַהֲבָ֫ה",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ],
+     "morphs": [
+      {
+       "lexeme": "lexeme:le",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:ahav",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:inf",
+       "written": false
+      }
+     ],
+     "feats": {
+      "VerbForm": "Inf"
+     },
+     "inflected": true
+    }
+   },
+   "note": "לְאַהֲבָה, 10 times: JM § 49d"
+  },
+  {
+   "id": "realise/hbo/inf/we-le-shewa",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:we"
+     },
+     {
+      "lexeme": "lexeme:le"
+     },
+     {
+      "lexeme": "lexeme:shamar",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:inf"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "וְ+לִ+שְׁמֹ֫ר",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-preposition",
+       "branch": "shewa"
+      },
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ],
+     "morphs": [
+      {
+       "lexeme": "lexeme:we",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:le",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:shamar",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:inf",
+       "written": false
+      }
+     ],
+     "feats": {
+      "VerbForm": "Inf"
+     },
+     "inflected": true
+    }
+   },
+   "note": "וְלִשְׁמֹר, 8 times: JM § 104c"
+  },
+  {
+   "id": "realise/hbo/inf/we-le-hataf",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:we"
+     },
+     {
+      "lexeme": "lexeme:le"
+     },
+     {
+      "lexeme": "lexeme:asah",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:inf"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "וְ+לַ+עֲשׂוֹ֫ת",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-preposition",
+       "branch": "hataf"
+      },
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ],
+     "morphs": [
+      {
+       "lexeme": "lexeme:we",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:le",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:asah",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:inf",
+       "written": false
+      }
+     ],
+     "feats": {
+      "VerbForm": "Inf"
+     },
+     "inflected": true
+    }
+   },
+   "note": "וְלַעֲשׂוֹת, 14 times: JM § 104c"
+  },
+  {
+   "id": "realise/hbo/wayy/raah-3fs",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:wayyiqtol"
+     },
+     {
+      "lexeme": "lexeme:impf-3fs"
+     },
+     {
+      "lexeme": "lexeme:raah",
+      "base": true
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "וַ+תֵּ֫+רֶא",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-wayyiqtol",
+       "branch": "double"
+      }
+     ],
+     "morphs": [
+      {
+       "lexeme": "lexeme:wayyiqtol",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:impf-3fs",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:raah",
+       "written": true
+      }
+     ],
+     "feats": {
+      "Aspect": "Perf",
+      "Tense": "Past",
+      "Mood": "Ind",
+      "VerbForm": "Fin",
+      "Person": "3",
+      "Gender": "Fem",
+      "Number": "Sing"
+     },
+     "inflected": true
+    }
+   },
+   "note": "וַתֵּרֶא, 29 times: JM § 79i"
+  },
+  {
+   "id": "realise/hbo/wayy/raah-1cs",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:wayyiqtol"
+     },
+     {
+      "lexeme": "lexeme:impf-1cs"
+     },
+     {
+      "lexeme": "lexeme:raah",
+      "base": true
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "וָ+אֵ֫+רֶא",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-wayyiqtol",
+       "branch": "alef"
+      }
+     ],
+     "morphs": [
+      {
+       "lexeme": "lexeme:wayyiqtol",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:impf-1cs",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:raah",
+       "written": true
+      }
+     ],
+     "feats": {
+      "Aspect": "Perf",
+      "Tense": "Past",
+      "Mood": "Ind",
+      "VerbForm": "Fin",
+      "Person": "1",
+      "Number": "Sing"
+     },
+     "inflected": true
+    }
+   },
+   "note": "וָאֵרֶא, 16 times, beside וָאֶרְאֶה: JM § 79i"
+  },
+  {
+   "id": "realise/hbo/wayy/hollow-resh",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:wayyiqtol"
+     },
+     {
+      "lexeme": "lexeme:impf-3"
+     },
+     {
+      "lexeme": "lexeme:sur",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:ms.verb"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "וַ+יָּ֫+סַר",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-wayyiqtol",
+       "branch": "double"
+      }
+     ],
+     "allomorphs": [
+      "lexeme:impf-3|else"
+     ],
+     "morphs": [
+      {
+       "lexeme": "lexeme:wayyiqtol",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:impf-3",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:sur",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:ms.verb",
+       "written": false
+      }
+     ],
+     "feats": {
+      "Aspect": "Perf",
+      "Tense": "Past",
+      "Mood": "Ind",
+      "VerbForm": "Fin",
+      "Person": "3",
+      "Gender": "Masc",
+      "Number": "Sing"
+     },
+     "inflected": true
+    }
+   },
+   "note": "וַיָּסַר, 7 times: JM § 80k"
+  },
+  {
+   "id": "realise/hbo/wayy/i-yod-1cs",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:wayyiqtol"
+     },
+     {
+      "lexeme": "lexeme:impf-1cs"
+     },
+     {
+      "lexeme": "lexeme:yashav",
+      "base": true
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "וָ+אֵ+שֵׁ֫ב",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-wayyiqtol",
+       "branch": "alef"
+      },
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ],
+     "morphs": [
+      {
+       "lexeme": "lexeme:wayyiqtol",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:impf-1cs",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:yashav",
+       "written": true
+      }
+     ],
+     "feats": {
+      "Aspect": "Perf",
+      "Tense": "Past",
+      "Mood": "Ind",
+      "VerbForm": "Fin",
+      "Person": "1",
+      "Number": "Sing"
+     },
+     "inflected": true
+    }
+   },
+   "note": "וָאֵשֵׁב, 5 times: JM § 47"
+  },
+  {
+   "id": "realise/hbo/wayy/piel-resh",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:wayyiqtol"
+     },
+     {
+      "lexeme": "lexeme:impf-3"
+     },
+     {
+      "lexeme": "lexeme:barakh",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:ms.verb"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "וַ+יְ+בָ֫רֶכ",
+     "status": "given",
+     "steps": [],
+     "allomorphs": [
+      "lexeme:impf-3|else"
+     ],
+     "morphs": [
+      {
+       "lexeme": "lexeme:wayyiqtol",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:impf-3",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:barakh",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:ms.verb",
+       "written": false
+      }
+     ],
+     "feats": {
+      "Aspect": "Perf",
+      "Tense": "Past",
+      "Mood": "Ind",
+      "VerbForm": "Fin",
+      "Person": "3",
+      "Gender": "Masc",
+      "Number": "Sing"
+     },
+     "inflected": true
+    }
+   },
+   "note": "וַיְבָרֶךְ, 29 times: JM § 69"
+  },
+  {
+   "id": "realise/hbo/hataf/resh-impv",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:barakh",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:impv"
+     },
+     {
+      "lexeme": "lexeme:mp.verb"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "בָרֲכ+וּ֫",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-hataf",
+       "branch": "resh"
+      },
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ],
+     "allomorphs": [
+      "lexeme:mp.verb|form=ـוּ"
+     ],
+     "morphs": [
+      {
+       "lexeme": "lexeme:barakh",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:impv",
+       "written": false
+      },
+      {
+       "lexeme": "lexeme:mp.verb",
+       "written": true
+      }
+     ],
+     "feats": {
+      "Mood": "Imp",
+      "Person": "2",
+      "VerbForm": "Fin",
+      "Gender": "Masc",
+      "Number": "Plur"
+     },
+     "inflected": true
+    }
+   },
+   "note": "בָּרֲכוּ, 13 times, 3 with the shewa: JM § 9c3"
+  },
+  {
+   "id": "realise/hbo/hataf/resh-suffix",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:barakh",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:qatal"
+     },
+     {
+      "lexeme": "lexeme:perf-3ms"
+     },
+     {
+      "lexeme": "lexeme:sfx-3ms"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "בֵרֲכ+וֹ֫",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-hataf",
+       "branch": "resh"
+      },
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ],
+     "allomorphs": [
+      "lexeme:sfx-3ms|form=ـוֹ"
+     ],
+     "patterns": [
+      {
+       "atom": "lexeme:sfx-3ms|form=ـוֹ",
+       "pattern": "after.endsIn={CLOSE};after.pos=VERB;after.with=lexeme:perf-3ms"
+      }
+     ],
+     "morphs": [
+      {
+       "lexeme": "lexeme:barakh",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:qatal",
+       "written": false
+      },
+      {
+       "lexeme": "lexeme:perf-3ms",
+       "written": false
+      },
+      {
+       "lexeme": "lexeme:sfx-3ms",
+       "written": true
+      }
+     ],
+     "feats": {
+      "Aspect": "Perf",
+      "Mood": "Ind",
+      "VerbForm": "Fin",
+      "Person": "3",
+      "Gender": "Masc",
+      "Number": "Sing"
+     },
+     "inflected": true
+    }
+   },
+   "note": "בֵּרֲכוֹ, JM § 9c3"
+  },
+  {
+   "id": "realise/hbo/hataf/kaf-energic",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:impf-2"
+     },
+     {
+      "lexeme": "lexeme:akhal",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:yiqtol"
+     },
+     {
+      "lexeme": "lexeme:ms.verb"
+     },
+     {
+      "lexeme": "lexeme:energic"
+     },
+     {
+      "lexeme": "lexeme:sfx-3fs"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "תֹ+אכֲלֶ֫++נָּה",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-energic",
+       "branch": "he"
+      },
+      {
+       "rule": "rule:hbo-hataf",
+       "branch": "kaf"
+      }
+     ],
+     "allomorphs": [
+      "lexeme:sfx-3fs|form=הּ"
+     ],
+     "morphs": [
+      {
+       "lexeme": "lexeme:impf-2",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:akhal",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:yiqtol",
+       "written": false
+      },
+      {
+       "lexeme": "lexeme:ms.verb",
+       "written": false
+      },
+      {
+       "lexeme": "lexeme:energic",
+       "written": false
+      },
+      {
+       "lexeme": "lexeme:sfx-3fs",
+       "written": true
+      }
+     ],
+     "feats": {
+      "Person": "2",
+      "Aspect": "Imp",
+      "Mood": "Ind",
+      "VerbForm": "Fin",
+      "Gender": "Masc",
+      "Number": "Sing"
+     },
+     "inflected": true
+    }
+   },
+   "note": "תֹּאכֲלֶנָּה, JM § 9c3"
+  },
+  {
+   "id": "realise/hbo/perf-v/piel-resh",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:heref",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:qatal"
+     },
+     {
+      "lexeme": "lexeme:perf-3cp"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "חֵרְפ+וּ֫",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ],
+     "morphs": [
+      {
+       "lexeme": "lexeme:heref",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:qatal",
+       "written": false
+      },
+      {
+       "lexeme": "lexeme:perf-3cp",
+       "written": true
+      }
+     ],
+     "feats": {
+      "Aspect": "Perf",
+      "Mood": "Ind",
+      "VerbForm": "Fin",
+      "Person": "3",
+      "Number": "Plur"
+     },
+     "inflected": true
+    }
+   },
+   "note": "חֵרְפוּ, 4 times: a resh not doubled, JM § 69"
+  },
+  {
+   "id": "realise/hbo/perf-v/piel-qof",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:biqqesh",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:qatal"
+     },
+     {
+      "lexeme": "lexeme:perf-3cp"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "בִקְשׁ+וּ֫",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ],
+     "morphs": [
+      {
+       "lexeme": "lexeme:biqqesh",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:qatal",
+       "written": false
+      },
+      {
+       "lexeme": "lexeme:perf-3cp",
+       "written": true
+      }
+     ],
+     "feats": {
+      "Aspect": "Perf",
+      "Mood": "Ind",
+      "VerbForm": "Fin",
+      "Person": "3",
+      "Number": "Plur"
+     },
+     "inflected": true
+    }
+   },
+   "note": "בִּקְשׁוּ, 13 times: JM § 18m"
+  },
+  {
+   "id": "realise/hbo/impv-v/piel-qof",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:biqqesh",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:impv"
+     },
+     {
+      "lexeme": "lexeme:mp.verb"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "בַקְּשׁ+וּ֫",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ],
+     "allomorphs": [
+      "lexeme:mp.verb|form=ـוּ"
+     ],
+     "morphs": [
+      {
+       "lexeme": "lexeme:biqqesh",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:impv",
+       "written": false
+      },
+      {
+       "lexeme": "lexeme:mp.verb",
+       "written": true
+      }
+     ],
+     "feats": {
+      "Mood": "Imp",
+      "Person": "2",
+      "VerbForm": "Fin",
+      "Gender": "Masc",
+      "Number": "Plur"
+     },
+     "inflected": true
+    }
+   },
+   "note": "בַּקְּשׁוּ, 7 times: the imperative keeps the doubling"
+  },
+  {
+   "id": "realise/hbo/wayy/piel-qof",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:wayyiqtol"
+     },
+     {
+      "lexeme": "lexeme:impf-3"
+     },
+     {
+      "lexeme": "lexeme:biqqesh",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:mp.verb"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "וַ+יְ+בַקְשׁ+וּ֫",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ],
+     "allomorphs": [
+      "lexeme:impf-3|else",
+      "lexeme:mp.verb|form=ـוּ"
+     ],
+     "morphs": [
+      {
+       "lexeme": "lexeme:wayyiqtol",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:impf-3",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:biqqesh",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:mp.verb",
+       "written": true
+      }
+     ],
+     "feats": {
+      "Aspect": "Perf",
+      "Tense": "Past",
+      "Mood": "Ind",
+      "VerbForm": "Fin",
+      "Person": "3",
+      "Gender": "Masc",
+      "Number": "Plur"
+     },
+     "inflected": true
+    }
+   },
+   "note": "וַיְבַקְשׁוּ, 9 times: JM § 18m"
+  },
+  {
+   "id": "realise/hbo/wayy/piel-iii-he-3mp",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:wayyiqtol"
+     },
+     {
+      "lexeme": "lexeme:impf-3"
+     },
+     {
+      "lexeme": "lexeme:nissah",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:mp.verb"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "וַ+יְ+נַסּ+וּ֫",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ],
+     "allomorphs": [
+      "lexeme:impf-3|else",
+      "lexeme:mp.verb|form=ـוּ"
+     ],
+     "morphs": [
+      {
+       "lexeme": "lexeme:wayyiqtol",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:impf-3",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:nissah",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:mp.verb",
+       "written": true
+      }
+     ],
+     "feats": {
+      "Aspect": "Perf",
+      "Tense": "Past",
+      "Mood": "Ind",
+      "VerbForm": "Fin",
+      "Person": "3",
+      "Gender": "Masc",
+      "Number": "Plur"
+     },
+     "inflected": true
+    }
+   },
+   "note": "וַיְנַסּוּ, 5 times: JM § 79"
+  },
+  {
+   "id": "realise/hbo/inf/piel-resh",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:le"
+     },
+     {
+      "lexeme": "lexeme:barakh",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:inf"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "לְ+בָרֵ֫כ",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ],
+     "morphs": [
+      {
+       "lexeme": "lexeme:le",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:barakh",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:inf",
+       "written": false
+      }
+     ],
+     "feats": {
+      "VerbForm": "Inf"
+     },
+     "inflected": true
+    }
+   },
+   "note": "לְבָרֵךְ, 9 times: JM § 69"
+  },
+  {
+   "id": "realise/hbo/perf-v/hiphil-iii-he",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:heelah",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:qatal"
+     },
+     {
+      "lexeme": "lexeme:perf-3cp"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "הֶעֱל+וּ֫",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ],
+     "morphs": [
+      {
+       "lexeme": "lexeme:heelah",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:qatal",
+       "written": false
+      },
+      {
+       "lexeme": "lexeme:perf-3cp",
+       "written": true
+      }
+     ],
+     "feats": {
+      "Aspect": "Perf",
+      "Mood": "Ind",
+      "VerbForm": "Fin",
+      "Person": "3",
+      "Number": "Plur"
+     },
+     "inflected": true
+    }
+   },
+   "note": "הֶעֱלוּ, 7 times: JM § 79"
+  },
+  {
+   "id": "realise/hbo/perf-c/hiphil-weqatal",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:weqatal"
+     },
+     {
+      "lexeme": "lexeme:heelah",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:perf-2mp"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "וְ+הַעֲלִי+תֶ֫ם",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ],
+     "morphs": [
+      {
+       "lexeme": "lexeme:weqatal",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:heelah",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:perf-2mp",
+       "written": true
+      }
+     ],
+     "feats": {
+      "Aspect": "Imp",
+      "Tense": "Fut",
+      "Mood": "Ind",
+      "VerbForm": "Fin",
+      "Person": "2",
+      "Gender": "Masc",
+      "Number": "Plur"
+     },
+     "inflected": true
+    }
+   },
+   "note": "וְהַעֲלִיתֶם, JM § 68"
+  },
+  {
+   "id": "realise/hbo/wayy/hevi",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:wayyiqtol"
+     },
+     {
+      "lexeme": "lexeme:impf-3"
+     },
+     {
+      "lexeme": "lexeme:hevi",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:ms.verb"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "וַ+יָּ+בֵ֫א",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-wayyiqtol",
+       "branch": "double"
+      },
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ],
+     "allomorphs": [
+      "lexeme:impf-3|else"
+     ],
+     "morphs": [
+      {
+       "lexeme": "lexeme:wayyiqtol",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:impf-3",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:hevi",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:ms.verb",
+       "written": false
+      }
+     ],
+     "feats": {
+      "Aspect": "Perf",
+      "Tense": "Past",
+      "Mood": "Ind",
+      "VerbForm": "Fin",
+      "Person": "3",
+      "Gender": "Masc",
+      "Number": "Sing"
+     },
+     "inflected": true
+    }
+   },
+   "note": "וַיָּבֵא, 50 times: JM §§ 78, 80"
+  },
+  {
+   "id": "realise/hbo/wayy/hevi-1cs",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:wayyiqtol"
+     },
+     {
+      "lexeme": "lexeme:impf-1cs"
+     },
+     {
+      "lexeme": "lexeme:hevi",
+      "base": true
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "וָ+אָ+בִ֫יא",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-wayyiqtol",
+       "branch": "alef"
+      },
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ],
+     "morphs": [
+      {
+       "lexeme": "lexeme:wayyiqtol",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:impf-1cs",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:hevi",
+       "written": true
+      }
+     ],
+     "feats": {
+      "Aspect": "Perf",
+      "Tense": "Past",
+      "Mood": "Ind",
+      "VerbForm": "Fin",
+      "Person": "1",
+      "Number": "Sing"
+     },
+     "inflected": true
+    }
+   },
+   "note": "וָאָבִיא, JM § 47"
+  },
+  {
+   "id": "realise/hbo/wayy/hotsi",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:wayyiqtol"
+     },
+     {
+      "lexeme": "lexeme:impf-3"
+     },
+     {
+      "lexeme": "lexeme:hotsi",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:ms.verb"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "וַ+יֹּ+צֵ֫א",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-wayyiqtol",
+       "branch": "double"
+      },
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ],
+     "allomorphs": [
+      "lexeme:impf-3|else"
+     ],
+     "morphs": [
+      {
+       "lexeme": "lexeme:wayyiqtol",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:impf-3",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:hotsi",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:ms.verb",
+       "written": false
+      }
+     ],
+     "feats": {
+      "Aspect": "Perf",
+      "Tense": "Past",
+      "Mood": "Ind",
+      "VerbForm": "Fin",
+      "Person": "3",
+      "Gender": "Masc",
+      "Number": "Sing"
+     },
+     "inflected": true
+    }
+   },
+   "note": "וַיֹּצֵא, 14 times, 11 with the vav: JM §§ 75, 78"
+  },
+  {
+   "id": "realise/hbo/wayy/hoshia",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:wayyiqtol"
+     },
+     {
+      "lexeme": "lexeme:impf-3"
+     },
+     {
+      "lexeme": "lexeme:hoshia",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:ms.verb"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "וַ+יֹּ֫+שַׁע",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-wayyiqtol",
+       "branch": "double"
+      }
+     ],
+     "allomorphs": [
+      "lexeme:impf-3|else"
+     ],
+     "morphs": [
+      {
+       "lexeme": "lexeme:wayyiqtol",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:impf-3",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:hoshia",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:ms.verb",
+       "written": false
+      }
+     ],
+     "feats": {
+      "Aspect": "Perf",
+      "Tense": "Past",
+      "Mood": "Ind",
+      "VerbForm": "Fin",
+      "Person": "3",
+      "Gender": "Masc",
+      "Number": "Sing"
+     },
+     "inflected": true
+    }
+   },
+   "note": "וַיּוֹשַׁע, 11 times: JM § 75"
+  },
+  {
+   "id": "realise/hbo/jus/hosif",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:impf-3"
+     },
+     {
+      "lexeme": "lexeme:hosif",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:jus"
+     },
+     {
+      "lexeme": "lexeme:ms.verb"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "י+וֹסֵ֫פ",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ],
+     "allomorphs": [
+      "lexeme:impf-3|else"
+     ],
+     "morphs": [
+      {
+       "lexeme": "lexeme:impf-3",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:hosif",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:jus",
+       "written": false
+      },
+      {
+       "lexeme": "lexeme:ms.verb",
+       "written": false
+      }
+     ],
+     "feats": {
+      "Person": "3",
+      "Aspect": "Imp",
+      "Mood": "Jus",
+      "VerbForm": "Fin",
+      "Gender": "Masc",
+      "Number": "Sing"
+     },
+     "inflected": true
+    }
+   },
+   "note": "יוֹסֵף, JM § 75f"
+  },
+  {
+   "id": "realise/hbo/impf/nirah",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:impf-3"
+     },
+     {
+      "lexeme": "lexeme:nirah",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:yiqtol"
+     },
+     {
+      "lexeme": "lexeme:ms.verb"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "יֵ+רָאֶ֫ה",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ],
+     "allomorphs": [
+      "lexeme:impf-3|else"
+     ],
+     "morphs": [
+      {
+       "lexeme": "lexeme:impf-3",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:nirah",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:yiqtol",
+       "written": false
+      },
+      {
+       "lexeme": "lexeme:ms.verb",
+       "written": false
+      }
+     ],
+     "feats": {
+      "Person": "3",
+      "Aspect": "Imp",
+      "Mood": "Ind",
+      "VerbForm": "Fin",
+      "Gender": "Masc",
+      "Number": "Sing"
+     },
+     "inflected": true
+    }
+   },
+   "note": "יֵרָאֶה, 13 times: JM §§ 51b, 79"
+  },
+  {
+   "id": "realise/hbo/impf-v/nirah",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:impf-3"
+     },
+     {
+      "lexeme": "lexeme:nirah",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:yiqtol"
+     },
+     {
+      "lexeme": "lexeme:mp.verb"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "יֵ+רָא+וּ֫",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ],
+     "allomorphs": [
+      "lexeme:impf-3|else",
+      "lexeme:mp.verb|form=ـוּ"
+     ],
+     "morphs": [
+      {
+       "lexeme": "lexeme:impf-3",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:nirah",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:yiqtol",
+       "written": false
+      },
+      {
+       "lexeme": "lexeme:mp.verb",
+       "written": true
+      }
+     ],
+     "feats": {
+      "Person": "3",
+      "Aspect": "Imp",
+      "Mood": "Ind",
+      "VerbForm": "Fin",
+      "Gender": "Masc",
+      "Number": "Plur"
+     },
+     "inflected": true
+    }
+   },
+   "note": "יֵרָאוּ, 5 times"
+  },
+  {
+   "id": "realise/hbo/perf-v/nirah",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:nirah",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:qatal"
+     },
+     {
+      "lexeme": "lexeme:perf-3cp"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "נִרְא+וּ֫",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ],
+     "morphs": [
+      {
+       "lexeme": "lexeme:nirah",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:qatal",
+       "written": false
+      },
+      {
+       "lexeme": "lexeme:perf-3cp",
+       "written": true
+      }
+     ],
+     "feats": {
+      "Aspect": "Perf",
+      "Mood": "Ind",
+      "VerbForm": "Fin",
+      "Person": "3",
+      "Number": "Plur"
+     },
+     "inflected": true
+    }
+   },
+   "note": "נִרְאוּ, 4 times"
+  },
+  {
+   "id": "realise/hbo/perf-c/hithpael",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:hithallekh",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:qatal"
+     },
+     {
+      "lexeme": "lexeme:perf-1cs"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "הִתְהַלַּ֫כְ+תִּי",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-dagesh-lene",
+       "branch": "closed"
+      },
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ],
+     "allomorphs": [
+      "lexeme:perf-1cs|else"
+     ],
+     "morphs": [
+      {
+       "lexeme": "lexeme:hithallekh",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:qatal",
+       "written": false
+      },
+      {
+       "lexeme": "lexeme:perf-1cs",
+       "written": true
+      }
+     ],
+     "feats": {
+      "Aspect": "Perf",
+      "Mood": "Ind",
+      "VerbForm": "Fin",
+      "Person": "1",
+      "Number": "Sing"
+     },
+     "inflected": true
+    }
+   },
+   "note": "הִתְהַלַּכְתִּי, 8 times: JM § 53"
+  },
+  {
+   "id": "realise/hbo/wayy/hithpael-3mp",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:wayyiqtol"
+     },
+     {
+      "lexeme": "lexeme:impf-3"
+     },
+     {
+      "lexeme": "lexeme:hityatsev",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:mp.verb"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "וַ+יִּ+תְיַצְּב+וּ֫",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-wayyiqtol",
+       "branch": "double"
+      },
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ],
+     "allomorphs": [
+      "lexeme:impf-3|else",
+      "lexeme:mp.verb|form=ـוּ"
+     ],
+     "morphs": [
+      {
+       "lexeme": "lexeme:wayyiqtol",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:impf-3",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:hityatsev",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:mp.verb",
+       "written": true
+      }
+     ],
+     "feats": {
+      "Aspect": "Perf",
+      "Tense": "Past",
+      "Mood": "Ind",
+      "VerbForm": "Fin",
+      "Person": "3",
+      "Gender": "Masc",
+      "Number": "Plur"
+     },
+     "inflected": true
+    }
+   },
+   "note": "וַיִּתְיַצְּבוּ, 5 times: JM § 53"
+  },
+  {
+   "id": "realise/hbo/impv-v/hithpael",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:hityatsev",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:impv"
+     },
+     {
+      "lexeme": "lexeme:mp.verb"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "הִתְיַצְּב+וּ֫",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ],
+     "allomorphs": [
+      "lexeme:mp.verb|form=ـוּ"
+     ],
+     "morphs": [
+      {
+       "lexeme": "lexeme:hityatsev",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:impv",
+       "written": false
+      },
+      {
+       "lexeme": "lexeme:mp.verb",
+       "written": true
+      }
+     ],
+     "feats": {
+      "Mood": "Imp",
+      "Person": "2",
+      "VerbForm": "Fin",
+      "Gender": "Masc",
+      "Number": "Plur"
+     },
+     "inflected": true
+    }
+   },
+   "note": "הִתְיַצְּבוּ, 8 times: JM § 53"
+  },
+  {
+   "id": "realise/hbo/impf-s/yare",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:impf-3"
+     },
+     {
+      "lexeme": "lexeme:yare",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:yiqtol"
+     },
+     {
+      "lexeme": "lexeme:mp.verb"
+     },
+     {
+      "lexeme": "lexeme:sfx-2ms"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "יִ+ירָא+וּ֫+ךָ",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ],
+     "allomorphs": [
+      "lexeme:impf-3|else",
+      "lexeme:mp.verb|form=ـוּ",
+      "lexeme:sfx-2ms|else"
+     ],
+     "morphs": [
+      {
+       "lexeme": "lexeme:impf-3",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:yare",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:yiqtol",
+       "written": false
+      },
+      {
+       "lexeme": "lexeme:mp.verb",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:sfx-2ms",
+       "written": true
+      }
+     ],
+     "feats": {
+      "Person": "3",
+      "Aspect": "Imp",
+      "Mood": "Ind",
+      "VerbForm": "Fin",
+      "Gender": "Masc",
+      "Number": "Plur"
+     },
+     "inflected": true
+    }
+   },
+   "note": "יִירָאוּךָ, 3 times: JM § 62b"
+  },
+  {
+   "id": "realise/hbo/impf-s/hevi-3mp-3mp",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:wayyiqtol"
+     },
+     {
+      "lexeme": "lexeme:impf-3"
+     },
+     {
+      "lexeme": "lexeme:hevi",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:mp.verb"
+     },
+     {
+      "lexeme": "lexeme:sfx-3mp"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "וַ+יְ+בִיא+וּ֫+ם",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-wayyiqtol",
+       "branch": "double"
+      },
+      {
+       "rule": "rule:hbo-suffix-stress",
+       "branch": "plural"
+      },
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      },
+      {
+       "rule": "rule:hbo-reduction",
+       "branch": "prefix"
+      }
+     ],
+     "allomorphs": [
+      "lexeme:impf-3|else",
+      "lexeme:mp.verb|form=ـוּ֤",
+      "lexeme:sfx-3mp|else"
+     ],
+     "morphs": [
+      {
+       "lexeme": "lexeme:wayyiqtol",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:impf-3",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:hevi",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:mp.verb",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:sfx-3mp",
+       "written": true
+      }
+     ],
+     "feats": {
+      "Aspect": "Perf",
+      "Tense": "Past",
+      "Mood": "Ind",
+      "VerbForm": "Fin",
+      "Person": "3",
+      "Gender": "Masc",
+      "Number": "Plur"
+     },
+     "inflected": true
+    }
+   },
+   "note": "וַיְבִיאוּם, 3 times"
+  },
+  {
+   "id": "realise/hbo/inf-s/nasa",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:nasa",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:inf"
+     },
+     {
+      "lexeme": "lexeme:sfx-1cs"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "שְׂאֵתִ֫+י",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ],
+     "allomorphs": [
+      "lexeme:sfx-1cs|form=ـִי"
+     ],
+     "patterns": [
+      {
+       "atom": "lexeme:sfx-1cs|form=ـִי",
+       "pattern": "after.endsIn={CLOSE}"
+      }
+     ],
+     "morphs": [
+      {
+       "lexeme": "lexeme:nasa",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:inf",
+       "written": false
+      },
+      {
+       "lexeme": "lexeme:sfx-1cs",
+       "written": true
+      }
+     ],
+     "feats": {
+      "VerbForm": "Inf"
+     },
+     "inflected": true
+    }
+   },
+   "note": "שְׂאֵתִי, JM § 72h"
+  },
+  {
+   "id": "realise/hbo/impv-s/nasa-mp",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:nasa",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:impv"
+     },
+     {
+      "lexeme": "lexeme:mp.verb"
+     },
+     {
+      "lexeme": "lexeme:sfx-1cs"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "שָׂא+וּ֫+נִי",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ],
+     "allomorphs": [
+      "lexeme:mp.verb|form=ـוּ",
+      "lexeme:sfx-1cs|form=נִ֤י"
+     ],
+     "patterns": [
+      {
+       "atom": "lexeme:sfx-1cs|form=נִ֤י",
+       "pattern": "after.endsIn=וּ;after.pos=VERB"
+      }
+     ],
+     "morphs": [
+      {
+       "lexeme": "lexeme:nasa",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:impv",
+       "written": false
+      },
+      {
+       "lexeme": "lexeme:mp.verb",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:sfx-1cs",
+       "written": true
+      }
+     ],
+     "feats": {
+      "Mood": "Imp",
+      "Person": "2",
+      "VerbForm": "Fin",
+      "Gender": "Masc",
+      "Number": "Plur"
+     },
+     "inflected": true
+    }
+   },
+   "note": "שָׂאוּנִי, 2 times"
+  },
+  {
+   "id": "realise/hbo/perf-s/hevi",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:hevi",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:qatal"
+     },
+     {
+      "lexeme": "lexeme:perf-1cs"
+     },
+     {
+      "lexeme": "lexeme:sfx-3ms"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "הֲבִיאֹ+תִ֫י+ו",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ],
+     "allomorphs": [
+      "lexeme:perf-1cs|form=תִי",
+      "lexeme:sfx-3ms|after.endsIn={L}{FULL}י"
+     ],
+     "morphs": [
+      {
+       "lexeme": "lexeme:hevi",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:qatal",
+       "written": false
+      },
+      {
+       "lexeme": "lexeme:perf-1cs",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:sfx-3ms",
+       "written": true
+      }
+     ],
+     "feats": {
+      "Aspect": "Perf",
+      "Mood": "Ind",
+      "VerbForm": "Fin",
+      "Person": "1",
+      "Number": "Sing"
+     },
+     "inflected": true
+    }
+   },
+   "note": "הֲבִיאֹתִיו, the linking ô before a suffix, 15 : 7: JM § 80i"
+  },
+  {
+   "id": "realise/hbo/perf-s/hiphil-weqatal",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:weqatal"
+     },
+     {
+      "lexeme": "lexeme:heelah",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:perf-1cs"
+     },
+     {
+      "lexeme": "lexeme:sfx-2ms"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "וְ+הַעֲלִי+תִ֫י+ךָ",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ],
+     "allomorphs": [
+      "lexeme:perf-1cs|form=תִי",
+      "lexeme:sfx-2ms|else"
+     ],
+     "morphs": [
+      {
+       "lexeme": "lexeme:weqatal",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:heelah",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:perf-1cs",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:sfx-2ms",
+       "written": true
+      }
+     ],
+     "feats": {
+      "Aspect": "Imp",
+      "Tense": "Fut",
+      "Mood": "Ind",
+      "VerbForm": "Fin",
+      "Person": "1",
+      "Number": "Sing"
+     },
+     "inflected": true
+    }
+   },
+   "note": "וְהַעֲלִיתִיךָ, JM § 68"
+  },
+  {
+   "id": "realise/hbo/inf-s/object",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:le"
+     },
+     {
+      "lexeme": "lexeme:hemit",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:inf"
+     },
+     {
+      "lexeme": "lexeme:sfx-1cs"
+     }
+    ],
+    "context": [
+     "object"
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "לַ+הֲמִיתֵ֫+נִי",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-preposition",
+       "branch": "hataf"
+      },
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ],
+     "allomorphs": [
+      "lexeme:sfx-1cs|form=ـֵנִ֤י"
+     ],
+     "patterns": [
+      {
+       "atom": "lexeme:sfx-1cs|form=ـֵנִ֤י",
+       "pattern": "after.pos=VERB;context=object"
+      }
+     ],
+     "morphs": [
+      {
+       "lexeme": "lexeme:le",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:hemit",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:inf",
+       "written": false
+      },
+      {
+       "lexeme": "lexeme:sfx-1cs",
+       "written": true
+      }
+     ],
+     "feats": {
+      "VerbForm": "Inf"
+     },
+     "inflected": true
+    }
+   },
+   "note": "לַהֲמִיתֵנִי, the object's -ēnî: JM § 65a"
+  },
+  {
+   "id": "realise/hbo/impf/yoshia",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:impf-3"
+     },
+     {
+      "lexeme": "lexeme:hoshia",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:yiqtol"
+     },
+     {
+      "lexeme": "lexeme:mp.verb"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "י+וֹשִׁ֫יע+וּ",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ],
+     "allomorphs": [
+      "lexeme:impf-3|else",
+      "lexeme:mp.verb|form=ـוּ֤"
+     ],
+     "morphs": [
+      {
+       "lexeme": "lexeme:impf-3",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:hoshia",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:yiqtol",
+       "written": false
+      },
+      {
+       "lexeme": "lexeme:mp.verb",
+       "written": true
+      }
+     ],
+     "feats": {
+      "Person": "3",
+      "Aspect": "Imp",
+      "Mood": "Ind",
+      "VerbForm": "Fin",
+      "Gender": "Masc",
+      "Number": "Plur"
+     },
+     "inflected": true
+    }
+   },
+   "note": "יוֹשִׁיעוּ, the regular form beside the listed יְהוֹשִׁיעַ"
+  },
+  {
+   "id": "realise/hbo/wayy/akhal",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:wayyiqtol"
+     },
+     {
+      "lexeme": "lexeme:impf-3"
+     },
+     {
+      "lexeme": "lexeme:akhal",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:ms.verb"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "וַ+יֹּ֫+אכַל",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-wayyiqtol",
+       "branch": "double"
+      }
+     ],
+     "allomorphs": [
+      "lexeme:impf-3|else"
+     ],
+     "morphs": [
+      {
+       "lexeme": "lexeme:wayyiqtol",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:impf-3",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:akhal",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:ms.verb",
+       "written": false
+      }
+     ],
+     "feats": {
+      "Aspect": "Perf",
+      "Tense": "Past",
+      "Mood": "Ind",
+      "VerbForm": "Fin",
+      "Person": "3",
+      "Gender": "Masc",
+      "Number": "Sing"
+     },
+     "inflected": true
+    }
+   },
+   "note": "וַיֹּאכַל, 21 times: JM § 73d"
   }
  ]
 }

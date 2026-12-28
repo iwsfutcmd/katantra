@@ -915,3 +915,32 @@ Joüon–Muraoka 2011, and every stem is REVIEW.
 - **חָלָב** (#4) has the construct חֲלֵב (Is 60:16, Prv 27:27): stored, the one noun of its class so.
 - **Still missed:** the hatafs of ברך (בֵּרֲכוֹ, יְבָרֲכֵם), אכל's before a suffix (תֹּאכֲלֶנּוּ), the infinitive's object -ēnî beside -î
   (לַהֲמִיתֵנִי), its -eḵā (קוּמֶךָ, pausal but written in mid-verse too), הֱיוֹתָם, לִקְרָאתוֹ (its own word), and לִשְׁמָרְךָ.
+
+## Verbs against the Codex, suffixed or not (#29; 2026-12-28)
+
+The same measure as the section before. The list of #29 was about suffixed verbs, but looking at every word the rules missed showed that
+many of the commonest forms with no suffix were wrong too, for want of a stem. Of the 30,937 verbs with no suffix the rules now give 27,393 as
+the Codex writes them, from 26,316 (28,421 but for a vowel letter), and of the 2,679 with one 1,990, from 1,918 (2,339). Most of what is
+left of the first is pausal. Each form below is a vector; JM is Joüon–Muraoka 2011, and every stem is REVIEW.
+
+- **Gutturals** (JM §§ 68–69): a first ה or ע before a vowel ending, יַעַמְדוּ, אֶעֶזְבָה; a second guttural's hataf, יִשְׁאֲלוּ, שַׁאֲלוּ, רָאֲתָה; the
+  imperative's hataf, עֲמֹד, עֲשׂוּ; the piel's, with ברך and חרף (לְבָרֵךְ, וַיְבָרֶךְ, חֵרְפוּ).
+- **היה and חיה** (§ 79s): הֱיוֹת, הֱיִיתֶם, הֱיוּ, but after a prefix no hataf and its hireq, לִהְיוֹת, מִהְיוֹת, וִהְיִיתֶם, וִהְיוּ
+  (`rule:hbo-haya`); וֶ before the singular imperative, וֶהְיֵה, וֶחְיֵה.
+- **ק, ס and שׂ with shewa** lose the nun's doubling (§ 18m): יִקְחוּ, יִשְׂאוּ, אֶקְחָה (`rule:hbo-undoubled`); so בקש's piel, בִּקְשׁוּ, וַיְבַקְשׁוּ, whose
+  imperative keeps it, בַּקְּשׁוּ.
+- **Infinitives**: לָדַעַת, לָצֵאת, שְׂאֵת but לָשֵׂאת (§ 72h), and in -â לְיִרְאָה, לְאַהֲבָה (§ 49d).
+- **וְ before לְ** (§ 104c) is read after the preposition's vowel is known: וְלִשְׁמֹר, וְלַעֲשׂוֹת, וְלָדַעַת, but וּלְבָרֵךְ. It was וּ for all.
+- **The wayyiqtol** (§§ 47, 73d, 79i, 80): וַיֹּאכַל (a class of that verb, beside וַיֹּאמֶר), וַתֵּרֶא, וַיָּסַר, וַיָּבֵא, וַיֹּצֵא, וַיּוֹשַׁע; its first person is not shortened, וָאֵשֵׁב, וָאָבִיא. ראה's has
+  both (וָאֵרֶא 16, וָאֶרְאֶה 20), and the rules give the short one.
+- **III-he with a vowel ending** in the piel, hiphil and niphal: וַיְנַסּוּ, הֶעֱלוּ, יֵרָאוּ, נִרְאוּ; the niphal's יֵרָאֶה; the hithpael before an ending,
+  וַיִּתְיַצְּבוּ, הִתְהַלַּכְתִּי; the hiphil weqatal with a guttural, וְהַעֲלִיתֶם.
+- **ברך's resh** after a long vowel, before the stress, has hataf patah (`rule:hbo-hataf`, branch resh; § 9c3): 70 times, against 26 with the shewa.
+  No other verb's has (עָרְכוּ, חֵרְפוּ), so it is a class of that verb. אכל's kaf before the energic suffixes, תֹּאכֲלֶנָּה: 14 against 10.
+- **The infinitive's object** of the first person is -ēnî, לַהֲמִיתֵנִי, its subject -î (§ 65a). A token that means the object says so:
+  `context: object`.
+- **Before a suffix**: יִירָאוּךָ, שְׂאֵתִי, שָׂאוּנִי, וַיְבִיאוּם (the -û takes the stress: `rule:hbo-suffix-stress`), and הֲבִיאֹתִיו with the linking ô,
+  though הֵבֵאתִי has none (15 against 7 as הֲבֵאתִיהָ).
+- **יְהוֹשִׁיעַ** is a free form now: the regular יוֹשִׁיעַ is the commoner, and the only one with a suffix.
+- **Still missed:** לִשְׁמָרְךָ and אֲכָלְךָ, qtol for qotl before -ḵā (§ 65c, now and then); לִקְרָאתוֹ, which is its own word; -eḵā in mid-verse
+  (קוּמֶךָ); נִטְעוּ, a nun kept.
