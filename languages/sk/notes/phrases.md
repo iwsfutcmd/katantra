@@ -307,7 +307,7 @@ A noun subject is never left out. Nabu's `nabu variants ../courses/sk --write` a
 | <bdi lang="sk">ja som robil</bdi>: ja before the past auxiliary: stays | none |
 | <bdi lang="sk">my sme robili</bdi>: my before the past auxiliary: stays | none |
 | <bdi lang="sk">ja som doma</bdi>: ja before the copula: left out | <bdi lang="sk">som doma</bdi> |
-| ✗: ani ja: stays | ✗ word |
+| <bdi lang="sk">ani ja nechcem</bdi>: ani ja: stays | none |
 | <bdi lang="sk">brat robí</bdi>: a noun: stays | none |
 | <bdi lang="sk">vy ste brat</bdi>: a polite vy with a singular noun: left out, the noun kept (ADR 0187) | <bdi lang="sk">ste brat</bdi> |
 | <bdi lang="sk">vy ste bratia</bdi>: a plain vy with a plural noun: left out | <bdi lang="sk">ste bratia</bdi> |

@@ -465,9 +465,15 @@ phrase:
       rel: advmod
       at: before
       pos: [PRON, NOUN, PROPN]
-    notes: {en: 'A focus particle (aj, ani, i) stands before the word it is about: aj ja, ani ja, i ja. Its pronoun is stressed and never left out (ani ja nechcem: me neither; ani nechcem: I do not even want). Stated on the tokens: it marks nothing, so the merge finds none.'}
+    notes: {en: 'A focus particle (aj, i), and the conjunction ani used as one, stands before the word it is about: aj ja, ani ja, i ja. Its pronoun is stressed and never left out (ani ja nechcem: me neither; ani nechcem: I do not even want). Stated on the tokens: it marks nothing, so the merge finds none.'}
   # REVIEW (#472): ale joins clauses; a and alebo join words as often, and their place does not say which.
   CCONJ:
+    # Ani before one word is about that word, as the particles aj and i are (ani ja nechcem). REVIEW (nabu#715).
+    'on':
+      rel: advmod
+      at: before
+      among: ['lexeme:ani']
+      pos: [PRON, NOUN, PROPN]
     clause: {lacks: ['lexeme:a', 'lexeme:alebo', 'lexeme:ani']}
     notes: {en: 'Ale ends the clause before it: in Mama pije víno, ale otec pije mlieko each verb has its own subject.'}
   # A subordinator (že, lebo, pretože, ak, keď, keby, aby) ends the clause it stands in; než stands before a noun
