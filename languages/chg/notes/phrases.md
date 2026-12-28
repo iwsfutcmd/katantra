@@ -172,3 +172,5 @@ but not after bir, nor a counting word or a measure. A predicate with no copula 
 | <bdi lang="chg" dir="rtl">بیر آط</bdi> bir aṭ: bir is singular: no plural | none |
 | <bdi lang="chg" dir="rtl">یتی پاره</bdi> yätti pāra: a counting word: no plural | none |
 | <bdi lang="chg" dir="rtl">ایکی یاشته</bdi> ikki yašta: years of age: no plural | none |
+| <bdi lang="chg" dir="rtl">بو شهر</bdi> bu šahar: asked by this: šu too | <bdi lang="chg" dir="rtl">شو شهر</bdi> šu šahar |
+| <bdi lang="chg" dir="rtl">بو شهر اول شهردین کچیکراک&#x200C;دور</bdi> bu šahar ul šahardin kičikräk·dur: this against that: šu for either, never for both | <bdi lang="chg" dir="rtl">بو شهر شو شهردین کچیکراک&#x200C;دور</bdi> bu šahar šu šahardin kičikräk·dur<br><bdi lang="chg" dir="rtl">شو شهر اول شهردین کچیکراک&#x200C;دور</bdi> šu šahar ul šahardin kičikräk·dur |

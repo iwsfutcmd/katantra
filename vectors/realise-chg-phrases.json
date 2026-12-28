@@ -8166,6 +8166,229 @@
     "value": []
    },
    "note": "ikki>2:nummod *yash,loc: years of age: no plural."
+  },
+  {
+   "id": "phrase-variants/chg/this",
+   "op": "phrase-variants",
+   "args": {
+    "lang": "chg",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:bu"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:shahar",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:nom"
+       }
+      ]
+     }
+    ],
+    "spellings": false,
+    "said": {
+     "lang": "en",
+     "text": "this town"
+    }
+   },
+   "expected": {
+    "ok": true,
+    "value": [
+     {
+      "dropped": [],
+      "left": [],
+      "alike": [
+       {
+        "n": 1,
+        "lexeme": "lexeme:shu"
+       }
+      ],
+      "words": [
+       {
+        "n": 1,
+        "realisation": {
+         "form": "šu"
+        }
+       },
+       {
+        "n": 2,
+        "realisation": {
+         "form": "šahaͤr"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "note": "bu *shahar,nom: asked by this: šu too."
+  },
+  {
+   "id": "phrase-variants/chg/this-that",
+   "op": "phrase-variants",
+   "args": {
+    "lang": "chg",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:bu"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:shahar",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:nom"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ul.that"
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:shahar",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:abl"
+       }
+      ]
+     },
+     {
+      "n": 5,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:kichik",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:cmp"
+       },
+       {
+        "lexeme": "lexeme:dur"
+       }
+      ]
+     }
+    ],
+    "spellings": false,
+    "said": {
+     "lang": "en",
+     "text": "This town is smaller than that town."
+    }
+   },
+   "expected": {
+    "ok": true,
+    "value": [
+     {
+      "dropped": [],
+      "left": [],
+      "alike": [
+       {
+        "n": 3,
+        "lexeme": "lexeme:shu"
+       }
+      ],
+      "words": [
+       {
+        "n": 1,
+        "realisation": {
+         "form": "bu"
+        }
+       },
+       {
+        "n": 2,
+        "realisation": {
+         "form": "šahaͤr"
+        }
+       },
+       {
+        "n": 3,
+        "realisation": {
+         "form": "šu"
+        }
+       },
+       {
+        "n": 4,
+        "realisation": {
+         "form": "šahaͤr+din"
+        }
+       },
+       {
+        "n": 5,
+        "realisation": {
+         "form": "kiči̩k+rAK+·dur"
+        }
+       }
+      ]
+     },
+     {
+      "dropped": [],
+      "left": [],
+      "alike": [
+       {
+        "n": 1,
+        "lexeme": "lexeme:shu"
+       }
+      ],
+      "words": [
+       {
+        "n": 1,
+        "realisation": {
+         "form": "šu"
+        }
+       },
+       {
+        "n": 2,
+        "realisation": {
+         "form": "šahaͤr"
+        }
+       },
+       {
+        "n": 3,
+        "realisation": {
+         "form": "ul"
+        }
+       },
+       {
+        "n": 4,
+        "realisation": {
+         "form": "šahaͤr+din"
+        }
+       },
+       {
+        "n": 5,
+        "realisation": {
+         "form": "kiči̩k+rAK+·dur"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "note": "bu *shahar,nom ul.that *shahar,abl *kichik,cmp,dur: this against that: šu for either, never for both."
   }
  ]
 }

@@ -381,4 +381,8 @@ derived words: yaghachchi is one lexeme now).
 ## How far a demonstrative points (2026-12-27, Nabu #601)
 
 UD's `Deixis` says it: bu and ushbu are near, ul and shul far (two distances: Eckmann 1966, p. 113). shu, just mentioned, states none. shubu, shul and ushbu point with emphasis
-(PronType=Emp, UD's), so none is taken for bu or ul. shu is PRON here and bu and ul DET, so `phrase-variants` changes neither for the other. REVIEW.
+(PronType=Emp, UD's), so none is taken for bu or ul. REVIEW.
+
+shu is a DET, as bu is (#28): Schluessel gives bu, ul, šu, šul and ušbu as one set (2018, pp. 7-8), and šu stands before a noun as
+bu does (p. 26). bu points at what is near, šu at an idea or what was just mentioned (p. 8), which an English "this" does not say,
+so `phrase-variants` changes each for the other. REVIEW.
