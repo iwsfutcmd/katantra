@@ -25,6 +25,7 @@ const FOUND = [
   ["preposition", "君子 以 義 行", "a noun with a preposition is no argument"],
   ["pivot", "父 使 子 學", "the one told and the one who learns: unsettled"],
   ["pronoun", "雖 無 舟 吾 將 行", "the pronoun is the second verb's subject, so the noun is the first's object"],
+  ["owner", "其 父 學", "其 owns the noun after it, and is no subject (nabu#715)"],
 ] as const;
 
 const vectors: unknown[] = [];

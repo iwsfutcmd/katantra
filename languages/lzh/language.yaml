@@ -50,6 +50,10 @@ phrase:
   PROPN:
     'on': {rel: nmod, at: before, pos: [NOUN]}
     notes: {en: 'A name, as a noun (魯人).'}
+  # REVIEW (nabu#715): 其 is always an owner before its noun, never found as the subject of what comes after it.
+  PRON:
+    'on': {rel: 'nmod:poss', at: before, pos: [NOUN, ADJ], among: ['lexeme:其']}
+    notes: {en: '其 stands before the noun it owns (其盾), or before a describing word that 者 makes a noun of (其善者).'}
   ADJ:
     'on': {rel: amod, at: before, pos: [NOUN]}
     notes: {en: 'An adjective stands before its noun (小人).'}

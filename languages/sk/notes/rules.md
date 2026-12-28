@@ -376,3 +376,9 @@ UD's `Deixis` says it: tento, tu and sem are near, tam far; ten says no distance
 (the owner, 2026-12-22, nabu#552: distinct in meaning, and different in grammar). Until then one lexeme chose `Polite`.
 What tells them apart is what is said of them: *vy ste bratia*, *vy ste brat*; the verb is plural for both, the past too
 (*vy ste boli*; Naughton 2012, pp. 90-91). `vy.formal` is one person, so its predicate noun is singular alone. REVIEW.
+
+## ani is a conjunction (2026-12-28, Nabu #715)
+
+*Ani víno, ani mlieko* joins two objects as *a* and *alebo* do, so *ani* is CCONJ, and like them it does not end a clause.
+Before one word (*ani ja nechcem*) UD has it a particle; a lexeme takes one tag, so CCONJ has the particles' `advmod` role for
+*ani* alone. REVIEW.

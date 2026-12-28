@@ -31,3 +31,9 @@ feature value. So tok gets stage 1 of Nabu's docs/rules-design.md and the token 
   own). The token check gives the same 5,330 tokens, and the bundle is byte for byte what it was (71346218…). The
   vector `realise/tok/no-rule` now asks its cell strictly, as a paradigm does: in a language that merges, a cell no
   lexeme brings, asked loosely, is taken as values chosen on the base (as an unconverted token's) and gives jan. REVIEW.
+
+## wile takes an object (2026-12-28, Nabu #715)
+
+*wile*'s frame has `obj` after e (mi wile e kon), as *open*'s has. Nouns get no `phrase` role: tried, a role made the frames
+find fewer heads (263 forms to 254 or fewer), so someone addressed, a noun after pi and a time before la are stated on tokens
+alone, and nothing is composed from those lines. REVIEW.

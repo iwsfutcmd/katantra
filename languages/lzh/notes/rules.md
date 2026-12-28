@@ -24,3 +24,10 @@ rules, as tok does (languages/tok/notes/rules.md).
 ## How far a demonstrative points (2026-12-27, Nabu #601)
 
 UD's `Deixis` says it: 此, 斯 and 茲 are near, 彼 and 夫 far; 是 says no distance and states none (Pulleyblank 1995, p. 85). REVIEW.
+
+## 其 is an owner (2026-12-28, Nabu #715)
+
+其 has a phrase role of its own, `nmod:poss` before a noun (其盾) or before a word that 者 makes a noun of (其善者), so no head
+is found for it as a subject: 其盾堅 had been read as "it is hard". Nabu's course states it on the token where the rules cannot
+place it. The rest is stated there too: a pronoun object between a negative and its verb (王不我知), the one 使 or 有 shares
+with a second verb (their object), and a count after its noun (子一人, `nmod`). REVIEW.

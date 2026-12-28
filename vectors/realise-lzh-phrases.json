@@ -361,6 +361,54 @@
     }
    },
    "note": "雖 無 舟 吾 將 行: the pronoun is the second verb's subject, so the noun is the first's object."
+  },
+  {
+   "id": "find-heads/lzh/owner",
+   "op": "find-heads",
+   "args": {
+    "lang": "lzh",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:其"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:父"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:學"
+       }
+      ]
+     }
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "found": [
+      {
+       "n": 2,
+       "head": 3,
+       "rel": "nsubj"
+      }
+     ],
+     "unsettled": []
+    }
+   },
+   "note": "其 父 學: 其 owns the noun after it, and is no subject (nabu#715)."
   }
  ]
 }
