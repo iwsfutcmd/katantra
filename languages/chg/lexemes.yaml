@@ -2710,7 +2710,7 @@ lexemes:
   form: "ši\u0329ri\u0329n"
   readings: {schluessel: širin}
 - id: lexeme:shu
-  pos: PRON
+  pos: DET
   feats: {PronType: Dem}
   gloss: {en: 'this, that (just mentioned)'}
   form: "šu"
