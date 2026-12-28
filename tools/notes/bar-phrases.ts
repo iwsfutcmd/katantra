@@ -281,7 +281,7 @@ out += `
 ## Another noun in a noun's place
 
 A composed sentence may put another noun in a noun's place (core \`putsAt\`). A singular noun with no article takes only one
-of its own class (\`bare\`, #6; REVIEW): a substance for a substance, a day for a day, thirst for hunger, one relative spoken
+of its own class (\`bare\`, #6; REVIEW): a drink for a drink, a food for a food, a day for a day, thirst for hunger, one relative spoken
 to for another. One of no class (Dialekt, Marende, Mittog) takes none. After an article, or a preposition that holds one
 (afn), any noun of its gender may stand, and a bare plural takes any plural.
 
@@ -289,7 +289,7 @@ to for another. One of no class (Dialekt, Marende, Mittog) takes none. After an 
 |---|---|---|
 `;
 const PUTS = [
-  ["mass", "*i,nom>2:nsubj *trinkn,pres,1sg *wosser,sg,acc", 3, ["bier", "haus", "kind", "montog"], "a substance: another substance, never i trink Haus"],
+  ["drink", "*i,nom>2:nsubj *trinkn,pres,1sg *wosser,sg,acc", 3, ["bier", "haus", "brot", "montog"], "a drink: another drink, never i trink Haus"],
   ["weekday", "heint *sein,pres,3sg *mittwoch,sg,nom", 3, ["montog", "tisch", "hunger"], "a day: another day"],
   ["state", "*i,nom>2:nsubj *hobm,pres,1sg *hunger,sg,acc", 3, ["durscht", "kaffee", "hund"], "hunger: thirst"],
   ["address", "danke *oma,sg,nom", 2, ["mamme", "kotz", "milch"], "spoken to: another relative"],

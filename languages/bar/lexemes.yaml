@@ -118,7 +118,7 @@ lexemes:
 - id: lexeme:bier
   pos: NOUN
   feats: {Gender: Neut}
-  semantic: [mass]
+  semantic: [drink]
   gloss: {en: beer}
   form: Bier
 - id: lexeme:billig
@@ -159,7 +159,7 @@ lexemes:
 - id: lexeme:brot
   pos: NOUN
   feats: {Gender: Neut}
-  semantic: [mass]
+  semantic: [food]
   gloss: {en: bread}
   form: Brot
 - id: lexeme:bruader
@@ -768,7 +768,7 @@ lexemes:
 - id: lexeme:kaffee
   pos: NOUN
   feats: {Gender: Masc}
-  semantic: [mass]
+  semantic: [drink]
   gloss: {en: coffee}
   notes: {en: 'Said with the stress at the end, as Moser notes.'}
   form: Kaffee
@@ -779,7 +779,7 @@ lexemes:
 - id: lexeme:kas
   pos: NOUN
   feats: {Gender: Masc}
-  semantic: [mass]
+  semantic: [food]
   gloss: {en: cheese}
   notes: {en: Kas is Käse.}
   form: Kas
@@ -976,7 +976,7 @@ lexemes:
 - id: lexeme:milch
   pos: NOUN
   feats: {Gender: Fem}
-  semantic: [mass]
+  semantic: [drink]
   gloss: {en: milk}
   form: Milch
 - id: lexeme:mir
@@ -1327,7 +1327,7 @@ lexemes:
 - id: lexeme:schittlbrot
   pos: NOUN
   feats: {Gender: Neut}
-  semantic: [mass]
+  semantic: [food]
   gloss: {en: 'crispbread (rye, with caraway)'}
   notes: {en: 'Schüttelbrot: thin, hard rye bread with caraway, made to keep.'}
   form: Schittlbrot
@@ -1472,7 +1472,7 @@ lexemes:
 - id: lexeme:speck
   pos: NOUN
   feats: {Gender: Masc}
-  semantic: [mass]
+  semantic: [food]
   gloss: {en: 'speck (cured, smoked ham)'}
   form: Speck
 - id: lexeme:spieln
@@ -1547,7 +1547,7 @@ lexemes:
 - id: lexeme:suppe
   pos: NOUN
   feats: {Gender: Fem}
-  semantic: [mass]
+  semantic: [food]
   gloss: {en: soup}
   form: Suppe
 - id: lexeme:tatte
@@ -1677,7 +1677,7 @@ lexemes:
 - id: lexeme:wein
   pos: NOUN
   feats: {Gender: Masc}
-  semantic: [mass]
+  semantic: [drink]
   gloss: {en: wine}
   form: Wein
 - id: lexeme:weit
@@ -1773,7 +1773,7 @@ lexemes:
 - id: lexeme:wosser
   pos: NOUN
   feats: {Gender: Neut}
-  semantic: [mass]
+  semantic: [drink]
   gloss: {en: water}
   form: Wosser
 - id: lexeme:za

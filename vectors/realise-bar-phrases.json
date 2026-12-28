@@ -10760,7 +10760,7 @@
    "note": "*sein,pres,3sg *er,nom>1:nsubj miad: er after its verb: stays."
   },
   {
-   "id": "phrase-puts/bar/mass",
+   "id": "phrase-puts/bar/drink",
    "op": "phrase-puts",
    "args": {
     "lang": "bar",
@@ -10814,7 +10814,7 @@
     "lexemes": [
      "lexeme:bier",
      "lexeme:haus",
-     "lexeme:kind",
+     "lexeme:brot",
      "lexeme:montog"
     ],
     "spellings": false
@@ -10886,7 +10886,7 @@
      }
     ]
    },
-   "note": "*i,nom>2:nsubj *trinkn,pres,1sg *wosser,sg,acc: a substance: another substance, never i trink Haus."
+   "note": "*i,nom>2:nsubj *trinkn,pres,1sg *wosser,sg,acc: a drink: another drink, never i trink Haus."
   },
   {
    "id": "phrase-puts/bar/weekday",

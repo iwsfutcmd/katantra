@@ -127,7 +127,8 @@ predication: {across: true, subject: [{pos: [PROPN]}, {with: {rel: det, has: {De
 # Which nouns stand with no article, and as what (`bare`, #6; REVIEW). Read off Nabu's course. Not `name`: a name takes the
 # article here (der Hans), and Oma or Tatte stands bare only when spoken to.
 semanticClasses:
-  mass: {gloss: {en: 'a substance, not counted: no article where no one amount is meant (i trink Wosser)'}}
+  food: {gloss: {en: 'a food, not counted: no article where no one amount is meant (i iss Brot)'}}
+  drink: {gloss: {en: 'a drink, as a food (i trink Wosser)'}}
   weather: {gloss: {en: 'what falls: no article after gip''s (gip''s Schnee?)'}}
   state: {gloss: {en: 'what one has and is not: no article (i hon Hunger)'}}
   weekday: {gloss: {en: 'a day of the week: no article after sein (heint isch Montog)'}}
@@ -155,7 +156,7 @@ phrase:
     bare:
       where: {Number: Sing}
       determined: [{rel: det}, {rel: case, has: {Number: Sing}}]
-      stands: [mass, weather, state, weekday, address]
+      stands: [food, drink, weather, state, weekday, address]
     notes: {en: 'A noun heads a third person''s phrase: as a subject it is nominative and its verb takes the third person and its number (der Hund bellt, di Kinder spieln).'}
   PROPN:
     'on':
