@@ -214,12 +214,14 @@ subject never is. A plural that names no person has its verb, predicate or adjec
 ## Another noun in a noun's place
 
 A lexical swap (`putsAt`, ADR 0171): what agrees is made again. A noun the lexicon gives no plural is not put in a
-plural's place: the broken plural's zero would leave it as its singular is (Nabu #579).
+plural's place: the broken plural's zero would leave it as its singular is (Nabu #579). A noun only
+ever plural (class `plural-only`) is not put in a singular's, where nothing would make what agrees with it plural.
 
 | in | offered | made |
 |---|---|---|
 | <bdi lang="apc-Arab" dir="rtl">التياب رخيصة</bdi>, word 1: clothes: a plural the class gives (dafeter) or a word cited as one (wlad), never grandpa or Thursday | `jeddo`, `khamis`, `dafter`, `wlad` | <bdi lang="apc-Arab" dir="rtl">الدفاتر رخيصة</bdi><br><bdi lang="apc-Arab" dir="rtl">الولاد رخيصين</bdi> |
 | <bdi lang="apc-Arab" dir="rtl">تيابك حلوة</bdi>, word 1: the same with an owner's ending, which writes letters of its own | `jeddo`, `khamis`, `dafter` | <bdi lang="apc-Arab" dir="rtl">دفاترك حلوة</bdi> |
+| <bdi lang="apc-Arab" dir="rtl">فستاني زغير</bdi>, word 1: a singular: never a noun that is only ever plural (Katantra #24) | `bet`, `wlad`, `masari` | <bdi lang="apc-Arab" dir="rtl">بيتي زغير</bdi> |
 
 ## A subject swapped
 

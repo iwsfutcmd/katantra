@@ -373,6 +373,7 @@ lexemes:
   form: "أَغْلَى"
 - id: lexeme:ahl
   pos: NOUN
+  classes: [plural-only]
   gloss: {en: parents; family}
   semantic: [person]
   notes: {en: 'ahli: my parents; bet ahli: my parents'' house.'}
@@ -1284,6 +1285,7 @@ lexemes:
   form: "ج\u065cاي"
 - id: lexeme:jiren
   pos: NOUN
+  classes: [plural-only]
   gloss: {en: neighbours}
   semantic: [person]
   notes: {en: 'The plural of جار, jar.'}
@@ -1745,6 +1747,7 @@ lexemes:
 - id: lexeme:masari
   pos: NOUN
   semantic: [money]  # REVIEW
+  classes: [plural-only]
   gloss: {en: money}
   form: "مَصَارِي"
   citation: {Number: Plur}  # its tokens' values: a word of its own, cited there
@@ -1933,6 +1936,7 @@ lexemes:
   note: 'One of the hollow verbs whose vowel does not change (Kline, p. 77): nem / ynem, its present e as its past (khaf / ykhaf changes it).'
 - id: lexeme:nes
   pos: NOUN
+  classes: [plural-only]
   gloss: {en: people}
   semantic: [person]
   form: "ن\u065cاس"
@@ -2499,9 +2503,11 @@ lexemes:
   'on': {at: after, pos: [NOUN]}
   gloss: {en: 'one (a noun): no ending, a zero'}
   allomorphs:
+  - {none: true, after: {class: plural-only}}  # REVIEW (#24): wlad, masari have no singular
   - {form: ''}
 - id: lexeme:shabeb
   pos: NOUN
+  classes: [plural-only]
   gloss: {en: guys; young people; friends}
   semantic: [person]
   form: "شَب\u065cاب"
@@ -2919,6 +2925,7 @@ lexemes:
 - id: lexeme:tyeb
   pos: NOUN
   semantic: [clothing]  # REVIEW
+  classes: [plural-only]
   gloss: {en: clothes}
   form: "تْي\u065cاب"
   citation: {Number: Plur}  # its tokens' values: a word of its own, cited there
@@ -2987,6 +2994,7 @@ lexemes:
   form: "وْجَع"
 - id: lexeme:wlad
   pos: NOUN
+  classes: [plural-only]
   gloss: {en: children; kids}
   semantic: [person]
   form: "وْلَاد"

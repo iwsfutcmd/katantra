@@ -7026,6 +7026,99 @@
    "note": "*tyeb,pl.noun,poss-2fs>2:nsubj *7elo,fs: the same with an owner's ending, which writes letters of its own."
   },
   {
+   "id": "phrase-puts/apc/singular",
+   "op": "phrase-puts",
+   "args": {
+    "lang": "apc",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:fostan",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:sg"
+       },
+       {
+        "lexeme": "lexeme:poss-1sg"
+       }
+      ],
+      "head": 2,
+      "rel": "nsubj"
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:zghir",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:ms"
+       }
+      ]
+     }
+    ],
+    "n": 1,
+    "lexemes": [
+     "lexeme:bet",
+     "lexeme:wlad",
+     "lexeme:masari"
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": [
+     {
+      "lexeme": "lexeme:bet",
+      "words": [
+       {
+        "n": 1,
+        "lexemes": [
+         {
+          "lexeme": "lexeme:bet",
+          "base": true
+         },
+         {
+          "lexeme": "lexeme:sg"
+         },
+         {
+          "lexeme": "lexeme:poss-1sg"
+         }
+        ],
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "بٜيتِ+ي"
+        }
+       },
+       {
+        "n": 2,
+        "lexemes": [
+         {
+          "lexeme": "lexeme:zghir",
+          "base": true
+         },
+         {
+          "lexeme": "lexeme:ms"
+         }
+        ],
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "زْغِير"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "note": "*fostan,sg,poss-1sg>2:nsubj *zghir,ms: a singular: never a noun that is only ever plural (Katantra #24)."
+  },
+  {
    "id": "phrase-swaps/apc/obj-1pl",
    "op": "phrase-swaps",
    "args": {
