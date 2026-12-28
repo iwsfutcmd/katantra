@@ -155,3 +155,9 @@ own (`on.stored`): listed (sene), given by its pattern (dafter), or the word its
 ## How far a demonstrative points (2026-12-27, Nabu #601)
 
 UD's `Deixis` says it: هيدا, هيدي, هيدول, هالـ and هون are near, هيداك, هيديك, هوليك and هونيك far (two distances: Kline 2022, p. 43). REVIEW.
+
+## Nouns only ever plural (2026-12-28, #24)
+
+ولاد, جيران, شباب, ناس, أهل, مصاري and تياب are the class `plural-only`, as sk's and bar's are: `sg` never merges onto them, and
+their tokens take `pl.noun`, so what agrees with them is plural. Before this a swap wrote *wlade zghir*, my children is small.
+Whether أهل and مصاري may ever take a singular is REVIEW.
