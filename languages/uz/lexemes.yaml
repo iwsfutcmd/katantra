@@ -1502,7 +1502,7 @@ lexemes:
   - {spelled: {uz-Latn/standard: [tushun], uz-Cyrl/standard: [тушун]}}  # its lexical form
 - id: lexeme:u
   pos: PRON
-  feats: {Deixis: Remt, Number: Sing, Person: '3', PronType: Prs}  # the person and number its verb's and predicate's endings mark (#93; REVIEW)
+  feats: {Number: Sing, Person: '3', PronType: Prs}  # the person and number its verb's and predicate's endings mark (#93; REVIEW)
   gloss: {en: 'he, she, it; that'}
   notes: {en: 'Uzbek has one third-person pronoun for he, she and it.'}
   form: "u"
