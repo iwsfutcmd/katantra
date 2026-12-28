@@ -20,6 +20,7 @@ if (!lang.ok || !written.ok) throw new Error(JSON.stringify([lang, written].flat
 
 const FOUND = [
   ["svo", "jan li moku e pan", "a subject before its verb, an object after e"],
+  ["wanted", "jan li wile e pan", "what is wanted, after e"],
   ["modifier", "mama meli mi li pali e moku", "a noun after a noun says more of it: the first is the subject"],
   ["adjective", "jan lili li moku", "an adjective after a noun describes it"],
   ["verb", "tomo moku li suli", "so does a verb with no li before it"],

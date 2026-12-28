@@ -803,7 +803,7 @@ lexemes:
   spelled: {tok-Qaap/sitelen-pona: [󱥶]}
 - id: lexeme:wile
   pos: VERB
-  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true}}  # REVIEW (katantra#8)
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:e'], alone: true}}  # REVIEW (katantra#8)
   gloss: {en: 'want, need; want to; wish'}
   notes: {en: 'Before another verb wile means want to, with no e: mi wile moku, I want to eat.'}
   form: "wile"

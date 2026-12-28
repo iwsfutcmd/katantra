@@ -6,6 +6,7 @@ What stands with a noun (language.yaml's `phrase`) says where it cannot be one. 
 | why | the words | found | unsettled |
 |---|---|---|---|
 | a subject before its verb, an object after e | <bdi lang="tok-Latn">jan li moku e pan</bdi> | 1 → 3 nsubj, 5 → 3 obj | none |
+| what is wanted, after e | <bdi lang="tok-Latn">jan li wile e pan</bdi> | 1 → 3 nsubj, 5 → 3 obj | none |
 | a noun after a noun says more of it: the first is the subject | <bdi lang="tok-Latn">mama meli mi li pali e moku</bdi> | 1 → 5 nsubj | none |
 | an adjective after a noun describes it | <bdi lang="tok-Latn">jan lili li moku</bdi> | 1 → 4 nsubj | none |
 | so does a verb with no li before it | <bdi lang="tok-Latn">tomo moku li suli</bdi> | none | none |
