@@ -523,6 +523,9 @@ is the word merged with its lexemes (ADR 0158), vocalized, then as written. Ever
 - they wrote it: كَتَبُوهُ كتبوه
 - you (men) wrote it: كَتَبْتُمُوهُ كتبتموه
 - he throws it: يَرْمِيهِ يرميه
+- he threw it: رَمَاهُ رماه
+- his meaning: مَعْنَاهُ معناه
+- my meaning: مَعْنَايَ معناي
 
 ## Proclitics and the article
 

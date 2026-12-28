@@ -4670,6 +4670,154 @@
    "note": "rama obj 3ms."
   },
   {
+   "id": "realise/arb/nominal/rama-perf-obj-3ms",
+   "op": "realise-token",
+   "args": {
+    "lang": "arb",
+    "lexemes": [
+     {
+      "lexeme": "lexeme:rama",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:perf-3ms"
+     },
+     {
+      "lexeme": "lexeme:obj-3ms"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "رَمَا+هُ"
+    }
+   },
+   "note": "rama perf obj 3ms."
+  },
+  {
+   "id": "realise/arb/nominal/daa-perf-obj-1sg",
+   "op": "realise-token",
+   "args": {
+    "lang": "arb",
+    "lexemes": [
+     {
+      "lexeme": "lexeme:daa",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:perf-3ms"
+     },
+     {
+      "lexeme": "lexeme:obj-1sg"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "دَعَا+نِي"
+    }
+   },
+   "note": "daa perf obj 1sg."
+  },
+  {
+   "id": "realise/arb/nominal/laqiya-obj-3ms",
+   "op": "realise-token",
+   "args": {
+    "lang": "arb",
+    "lexemes": [
+     {
+      "lexeme": "lexeme:impf-3"
+     },
+     {
+      "lexeme": "lexeme:laqiya",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:ms"
+     },
+     {
+      "lexeme": "lexeme:ind"
+     },
+     {
+      "lexeme": "lexeme:obj-3ms"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "يَ+لْقَا+هُ"
+    }
+   },
+   "note": "laqiya obj 3ms."
+  },
+  {
+   "id": "realise/arb/nominal/mana-3ms",
+   "op": "realise-token",
+   "args": {
+    "lang": "arb",
+    "lexemes": [
+     {
+      "lexeme": "lexeme:mana",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:sing"
+     },
+     {
+      "lexeme": "lexeme:gen"
+     },
+     {
+      "lexeme": "lexeme:cons"
+     },
+     {
+      "lexeme": "lexeme:poss-3ms"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "مَعْنَا+هُ"
+    }
+   },
+   "note": "mana 3ms."
+  },
+  {
+   "id": "realise/arb/nominal/mana-1sg",
+   "op": "realise-token",
+   "args": {
+    "lang": "arb",
+    "lexemes": [
+     {
+      "lexeme": "lexeme:mana",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:sing"
+     },
+     {
+      "lexeme": "lexeme:nom"
+     },
+     {
+      "lexeme": "lexeme:cons"
+     },
+     {
+      "lexeme": "lexeme:poss-1sg"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "مَعْنَا+يَ"
+    }
+   },
+   "note": "mana 1sg."
+  },
+  {
    "id": "realise/arb/nominal/wa-al-kitab",
    "op": "realise-token",
    "args": {

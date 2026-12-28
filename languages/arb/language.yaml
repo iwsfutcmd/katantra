@@ -1400,6 +1400,15 @@ phonology:
     with:
     - lexeme:poss-1sg
 - id: rule:arb-my
+  branch: a-stem
+  find: يِ+ي
+  after: '{C}{A}'
+  to: ا+يَ
+  when:
+    pos: NOUN
+    with:
+    - lexeme:poss-1sg
+- id: rule:arb-my
   branch: ay
   find: يِ+ي
   after: '{C}{A}+?'
@@ -1561,6 +1570,12 @@ phonology:
   find: يِ+ي
   after: '{C}{A}'
   to: يْ
+- id: rule:arb-defective
+  branch: a-suffix
+  find: '{W}{V}+'
+  after: '{C}{A}'
+  before: '[هكن]*'
+  to: ا+
 - id: rule:arb-defective
   branch: iy-suffix
   find: ي{UI}

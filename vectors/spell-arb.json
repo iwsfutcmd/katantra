@@ -4700,6 +4700,141 @@
    "note": "rama obj 3ms."
   },
   {
+   "id": "spell/arb/vocalized/nominal/rama-perf-obj-3ms",
+   "op": "spell",
+   "args": {
+    "orthography": "arb-Arab/standard",
+    "layer": "vocalized",
+    "form": "رَمَا+هُ"
+   },
+   "expected": {
+    "spelling": "رَمَاهُ",
+    "alternatives": []
+   },
+   "note": "rama perf obj 3ms."
+  },
+  {
+   "id": "spell/arb/plain/nominal/rama-perf-obj-3ms",
+   "op": "spell",
+   "args": {
+    "orthography": "arb-Arab/standard",
+    "form": "رَمَا+هُ"
+   },
+   "expected": {
+    "spelling": "رماه",
+    "alternatives": []
+   },
+   "note": "rama perf obj 3ms."
+  },
+  {
+   "id": "spell/arb/vocalized/nominal/daa-perf-obj-1sg",
+   "op": "spell",
+   "args": {
+    "orthography": "arb-Arab/standard",
+    "layer": "vocalized",
+    "form": "دَعَا+نِي"
+   },
+   "expected": {
+    "spelling": "دَعَانِي",
+    "alternatives": []
+   },
+   "note": "daa perf obj 1sg."
+  },
+  {
+   "id": "spell/arb/plain/nominal/daa-perf-obj-1sg",
+   "op": "spell",
+   "args": {
+    "orthography": "arb-Arab/standard",
+    "form": "دَعَا+نِي"
+   },
+   "expected": {
+    "spelling": "دعاني",
+    "alternatives": []
+   },
+   "note": "daa perf obj 1sg."
+  },
+  {
+   "id": "spell/arb/vocalized/nominal/laqiya-obj-3ms",
+   "op": "spell",
+   "args": {
+    "orthography": "arb-Arab/standard",
+    "layer": "vocalized",
+    "form": "يَ+لْقَا+هُ"
+   },
+   "expected": {
+    "spelling": "يَلْقَاهُ",
+    "alternatives": []
+   },
+   "note": "laqiya obj 3ms."
+  },
+  {
+   "id": "spell/arb/plain/nominal/laqiya-obj-3ms",
+   "op": "spell",
+   "args": {
+    "orthography": "arb-Arab/standard",
+    "form": "يَ+لْقَا+هُ"
+   },
+   "expected": {
+    "spelling": "يلقاه",
+    "alternatives": []
+   },
+   "note": "laqiya obj 3ms."
+  },
+  {
+   "id": "spell/arb/vocalized/nominal/mana-3ms",
+   "op": "spell",
+   "args": {
+    "orthography": "arb-Arab/standard",
+    "layer": "vocalized",
+    "form": "مَعْنَا+هُ"
+   },
+   "expected": {
+    "spelling": "مَعْنَاهُ",
+    "alternatives": []
+   },
+   "note": "mana 3ms."
+  },
+  {
+   "id": "spell/arb/plain/nominal/mana-3ms",
+   "op": "spell",
+   "args": {
+    "orthography": "arb-Arab/standard",
+    "form": "مَعْنَا+هُ"
+   },
+   "expected": {
+    "spelling": "معناه",
+    "alternatives": []
+   },
+   "note": "mana 3ms."
+  },
+  {
+   "id": "spell/arb/vocalized/nominal/mana-1sg",
+   "op": "spell",
+   "args": {
+    "orthography": "arb-Arab/standard",
+    "layer": "vocalized",
+    "form": "مَعْنَا+يَ"
+   },
+   "expected": {
+    "spelling": "مَعْنَايَ",
+    "alternatives": []
+   },
+   "note": "mana 1sg."
+  },
+  {
+   "id": "spell/arb/plain/nominal/mana-1sg",
+   "op": "spell",
+   "args": {
+    "orthography": "arb-Arab/standard",
+    "form": "مَعْنَا+يَ"
+   },
+   "expected": {
+    "spelling": "معناي",
+    "alternatives": []
+   },
+   "note": "mana 1sg."
+  },
+  {
    "id": "spell/arb/vocalized/nominal/wa-al-kitab",
    "op": "spell",
    "args": {

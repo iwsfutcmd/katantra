@@ -88,7 +88,8 @@ only onto one that stores none (`on.stored`). REVIEW.
 - **Rules**: the h's u is i after i, ī and ay (`rule:arb-hu`), so -hu, -humā, -hum, -hunna are one lexeme each; -ī takes the
   place of the case vowel before it; li- before a suffix is la- (lahu, but lī), and so keeps the u; ʿalā and ilā end in ay before one (ʿalayhi); the plural's
   unsaid alif goes before an object suffix (katabūhu), and -tum is -tumū (katabtumūhu); a defective verb's long
-  vowel before a suffix (yarmīhi).
+  vowel before a suffix (yarmīhi), and -ā in a verb or a noun (ramāhu, maʿnāhu, maʿnāya: 2026-12-28; the rules had left them
+  *ramayahu, *maʿnayuhu, *maʿnayya).
 - **Proclitics** (lexemes of the token, before its base): bi-, li-, ka- (onto a genitive), wa-, fa-, sa- (onto an
   imperfect indicative: sayaktubu).
 - **Free words**: the independent and demonstrative pronouns (ʾanā … hāʾulāʾi), the relatives (alladhī, allatī),

@@ -145,6 +145,9 @@ for (const [label, ids] of [
   ["they wrote it", ["*kataba", "perf-3mpl", "obj-3ms"]],
   ["you (men) wrote it", ["*kataba", "perf-2mpl", "obj-3ms"]],
   ["he throws it", ["impf-3", "*rama", "ms", "ind", "obj-3ms"]],
+  ["he threw it", ["*rama", "perf-3ms", "obj-3ms"]],
+  ["his meaning", ["*mana", "sing", "nom", "cons", "poss-3ms"]],
+  ["my meaning", ["*mana", "sing", "nom", "cons", "poss-1sg"]],
 ] as const) {
   out += `- ${label}: ${show(ids)}\n`;
 }
