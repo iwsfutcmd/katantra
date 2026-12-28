@@ -485,6 +485,7 @@ export const compileLanguage = (declared: LanguageDeclaration, lexicon: Lexicon)
 
   const lexemes = new Map<string, Lexeme>();
   for (const lexeme of lexicon.lexemes) {
+    if (lexemes.has(lexeme.id)) errors.push(`${lexeme.id} occurs twice in the lexicon`);
     lexemes.set(lexeme.id, lexeme);
     // A tie is an authoring error unless both forms are free (ADR 0145). Forms that pin spellings
     // only (no form, no stem) are two spellings of a cell, not two lexical forms: no tie.

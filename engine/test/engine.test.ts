@@ -32,6 +32,22 @@ test("an overlay cannot replace an entry", () => {
   assert.ok(!made.ok && made.error[0]?.includes("already"));
 });
 
+test("an overlay cannot give one id two entries", () => {
+  const made = openGrammar(uz, { lexemes: [...tree.lexemes, ...tree.lexemes] });
+  assert.ok(!made.ok && made.error.some((e) => e.includes("lexeme:daraxt")));
+});
+
+test("reopening a grammar invalidates cached spellers using its id", () => {
+  const host = createHost();
+  const request = { op: "spell", form: "bola", orthography: "uz-Latn/standard", notation: uz.language?.notation };
+  host.open(uz);
+  assert.deepEqual(host.ask(request), { spelling: "bola", alternatives: [] });
+  const changed = structuredClone(uz) as { orthographies: Record<string, { spell: { rules: unknown[] } }> } & GrammarFile;
+  changed.orthographies[request.orthography]?.spell.rules.push({ find: "a", to: "á" });
+  host.open(changed);
+  assert.deepEqual(host.ask(request), { spelling: "bolá", alternatives: [] });
+});
+
 test("two versions of a grammar run side by side", () => {
   const changed = structuredClone(uz) as { orthographies: Record<string, { spell: { rules: unknown[] } }> } & GrammarFile;
   changed.orthographies["uz-Latn/standard"]?.spell.rules.push({ find: "a", to: "á" });
@@ -53,7 +69,7 @@ test("every word made is complete, and a phrase is one", () => {
 
 test("a host answers in JSON whatever it is sent", () => {
   const host = createHost();
-  for (const bad of ["", "null", "[]", '{"op":"nothing"}', '{"op":"words","lang":"uz","lexeme":"kitob"}']) assert.equal((JSON.parse(host.call(bad)) as { ok: boolean }).ok, false);
+  for (const bad of ["", "null", "[]", '{"op":"nothing"}', '{"op":"constructor"}', '{"op":"toString"}', '{"op":"words","lang":"uz","lexeme":"kitob"}']) assert.equal((JSON.parse(host.call(bad)) as { ok: boolean }).ok, false);
 });
 
 test("the engine asks nothing of the host's locale data", () => {
