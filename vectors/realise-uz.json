@@ -5258,6 +5258,72 @@
     }
    },
    "note": "ishlaylik: -aylik after a vowel, one y."
+  },
+  {
+   "id": "realise/uz/rivals/rule",
+   "op": "realise-token",
+   "args": {
+    "lang": "uz",
+    "spellings": false,
+    "rivals": true,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:eshik",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:dat"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "eshik+ka",
+     "rivals": [
+      {
+       "atom": "rule:uz-hard-g|k",
+       "form": "eshik+ġa"
+      }
+     ]
+    }
+   },
+   "note": "What a learner who does not know that g is k after k writes: eshikga (a rewrite's branch not run)."
+  },
+  {
+   "id": "realise/uz/rivals/allomorph",
+   "op": "realise-token",
+   "args": {
+    "lang": "uz",
+    "spellings": false,
+    "rivals": true,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:aka",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:poss-3"
+     },
+     {
+      "lexeme": "lexeme:loc"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "aka+si+da",
+     "rivals": [
+      {
+       "atom": "lexeme:poss-3|after.endsIn={V}",
+       "by": "lexeme:poss-3|else",
+       "form": "aka+i+da"
+      }
+     ]
+    }
+   },
+   "note": "The other allomorph of the ending in its place, the case ending after it as ever: akaida."
   }
  ]
 }

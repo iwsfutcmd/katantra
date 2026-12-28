@@ -76,6 +76,13 @@ export interface Realisation {
    */
   readonly free?: readonly string[];
   /**
+   * Asked with `RealiseOptions.rivals`: what the token would be with each of its atoms (`allomorphs`, `steps`) come out
+   * otherwise (ADR 0172 §1: an atom's competitors): another allomorph of the same lexeme in its place (`by`), the other
+   * places and the rewrites run around it; or a rewrite's branch not run (no `by`). No word of the language as a rule:
+   * what a learner who does not know the atom writes. Those that come out as the token itself does are left out.
+   */
+  readonly rivals?: readonly Rival[];
+  /**
    * Realised by cell in a language that merges lexemes (ADR 0158, 0159): the lexemes merged with the base to make
    * the cell (`mergeFor`), before it and after it, in the order a token writes them; zero ones included. What a
    * paradigm's form is made of, so a typed word is read back as lexemes.
@@ -207,6 +214,16 @@ export interface RealiseOptions {
    * What grading knows of a word said in no level (a bundle lexeme's `mixed`); nothing shows it.
    */
   readonly unsaid?: boolean;
+  /** true: `realiseToken` gives the token's `rivals` too. */
+  readonly rivals?: boolean;
+}
+
+/** A token with one of its atoms come out otherwise (`Realisation.rivals`). */
+export interface Rival {
+  readonly atom: string;
+  /** The atom in its place, where it is another allomorph of the lexeme's. */
+  readonly by?: string;
+  readonly form: string;
 }
 
 /** A lexeme as one piece of a realised token (`Realisation.morphs`). */
@@ -2636,13 +2653,48 @@ export const realiseToken = (lang: CompiledLanguage, given: readonly WrittenLexe
   // covers: hbo's אֱכֹל, akhal with inf), and nothing is joined either.
   const alone = (pieces: readonly (readonly Unit[])[], around: readonly (readonly Unit[])[]): boolean =>
     written.length === 1 || (lang.declared.requires !== undefined && pieces.every((p, k) => k === baseAt || p.length === 0) && around.every((a) => a.length === 0));
-  const finish = (pieces: readonly (readonly Unit[])[], around: readonly (readonly Unit[])[], picked: readonly (Allomorph | undefined)[]): { readonly units: readonly Unit[]; readonly steps: readonly Step[] } => {
+  const finish = (pieces: readonly (readonly Unit[])[], around: readonly (readonly Unit[])[], picked: readonly (Allomorph | undefined)[], by: CompiledLanguage = lang): { readonly units: readonly Unit[]; readonly steps: readonly Step[] } => {
     const units = assemble(pieces, around, picked);
     if (built.value.whole && alone(pieces, around)) return { units, steps: built.value.steps };
-    const rewritten = rewrite(lang, units, built.value.lexeme, cell, options.blocking ?? true, options.context, present);
+    const rewritten = rewrite(by, units, built.value.lexeme, cell, options.blocking ?? true, options.context, present);
     return { units: rewritten.units, steps: [...built.value.steps, ...ownSteps, ...rewritten.steps] };
   };
   const chosen = finish(forms, settled.value.around, settled.value.picked);
+  const rivals: Rival[] = [];
+  if (options.rivals === true) {
+    const own = textOf(chosen.units);
+    const add = (rival: Rival): void => {
+      if (rival.form !== own && !rivals.some((r) => r.atom === rival.atom && r.form === rival.form)) rivals.push(rival);
+    };
+    settled.value.picked.forEach((a, k) => {
+      if (a === undefined || k === baseAt) return;
+      const lexeme = lexemes[k] as Lexeme;
+      const atom = allomorphAtom(lexeme, a);
+      for (const other of choosable(lexeme)) {
+        const by = allomorphAtom(lexeme, other);
+        if (other.none === true || by === atom) continue;
+        const around = choose(
+          forms.map((f, i) => (i === k ? unitsOf(other.form ?? "") : f)),
+          new Set([k]),
+        );
+        if (!around.ok) continue;
+        const { pieces, around: parts, picked } = around.value;
+        const made = finish(
+          pieces,
+          parts.map((p, i) => (i === k && k > baseAt ? unitsOf(other.prefix ?? "") : p)),
+          picked.map((p, i) => (i === k ? other : p)),
+        );
+        add({ atom, by, form: textOf(made.units) });
+      }
+    });
+    for (const step of chosen.steps) {
+      const taken = (r: { readonly id: string; readonly branch?: string | undefined } | undefined): boolean => r?.id === step.rule && r.branch === step.branch;
+      const phonology = lang.phonology.filter((p) => !taken(p.rewrite) && !taken(p.accent));
+      if (phonology.length === lang.phonology.length) continue;
+      const without = finish(forms, settled.value.around, settled.value.picked, { ...lang, phonology });
+      add({ atom: step.branch === undefined ? step.rule : `${step.rule}|${step.branch}`, form: textOf(without.units) });
+    }
+  }
   const morphs = written.length > 1 ? morphsOf(written, forms, settled.value.around, baseAt, textOf(chosen.units)) : undefined;
   // The allomorph each place chose, where its lexeme had more than one to choose among (ADR 0172's atoms).
   const allomorphs = settled.value.picked.flatMap((a, k) => (a !== undefined && choosable(lexemes[k] as Lexeme).length > 1 ? [allomorphAtom(lexemes[k] as Lexeme, a)] : []));
@@ -2656,6 +2708,7 @@ export const realiseToken = (lang: CompiledLanguage, given: readonly WrittenLexe
     ...realisation(built.value, chosen.units, chosen.steps),
     ...(allomorphs !== undefined && allomorphs.length > 0 && { allomorphs }),
     ...(patterns !== undefined && patterns.length > 0 && { patterns }),
+    ...(rivals.length > 0 && { rivals }),
     ...(morphs !== undefined && { morphs }),
     ...(merging.value.missing !== undefined && { missing: merging.value.missing }),
     ...(lang.declared.requires !== undefined && { feats: cell }),

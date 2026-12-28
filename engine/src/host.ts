@@ -38,7 +38,7 @@ const text = (a: Request, key = "text"): string => {
 };
 const optional = (a: Request, key: string): string | undefined => (a[key] === undefined || a[key] === null ? undefined : text(a, key));
 const options = (a: Request): RealiseOptions =>
-  Object.fromEntries(["blocking", "spellings", "pinned", "word", "next", "nextText", "strict", "unsaid", "context", "variant"].filter((k) => a[k] !== undefined).map((k) => [k, a[k]])) as RealiseOptions;
+  Object.fromEntries(["blocking", "spellings", "pinned", "word", "next", "nextText", "strict", "unsaid", "rivals", "context", "variant"].filter((k) => a[k] !== undefined).map((k) => [k, a[k]])) as RealiseOptions;
 
 export const createHost = (): Host => {
   const opened = new Map<string, Grammar>();
