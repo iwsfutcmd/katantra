@@ -1137,11 +1137,11 @@
    }
   },
   {
-   "id": "words/apc/m3allem",
+   "id": "words/hbo/ivri",
    "op": "words",
    "args": {
-    "lang": "apc",
-    "lexeme": "m3allem"
+    "lang": "hbo",
+    "lexeme": "ivri"
    },
    "expected": {
     "truncated": false,
@@ -1149,40 +1149,201 @@
      {
       "lexemes": [
        {
-        "lexeme": "lexeme:m3allem"
+        "lexeme": "lexeme:ivri"
+       },
+       {
+        "lexeme": "lexeme:du"
+       }
+      ],
+      "realisation": {
+       "form": "עִבְרִיַ֫+יִם"
+      }
+     },
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ha"
+       },
+       {
+        "lexeme": "lexeme:ivri"
+       },
+       {
+        "lexeme": "lexeme:du"
+       }
+      ],
+      "realisation": {
+       "form": "הָ+עִבְרִיַ֫+יִם"
+      }
+     },
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ivri"
+       },
+       {
+        "lexeme": "lexeme:du.cons"
+       }
+      ],
+      "realisation": {
+       "form": "עִבְרִיֵ֫+י"
+      }
+     },
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ivri"
+       },
+       {
+        "lexeme": "lexeme:fp"
+       }
+      ],
+      "realisation": {
+       "form": "עִבְרִי+וֹ֫ת"
+      }
+     },
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ha"
+       },
+       {
+        "lexeme": "lexeme:ivri"
+       },
+       {
+        "lexeme": "lexeme:fp"
+       }
+      ],
+      "realisation": {
+       "form": "הָ+עִבְרִי+וֹ֫ת"
+      }
+     },
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ivri"
        },
        {
         "lexeme": "lexeme:fs"
        }
       ],
       "realisation": {
-       "form": "مْعَلّْمٜ+ة"
+       "form": "עִבְרִיָּ֫+ה"
       }
      },
      {
       "lexemes": [
        {
-        "lexeme": "lexeme:m3allem"
+        "lexeme": "lexeme:ha"
+       },
+       {
+        "lexeme": "lexeme:ivri"
+       },
+       {
+        "lexeme": "lexeme:fs"
+       }
+      ],
+      "realisation": {
+       "form": "הָ+עִבְרִיָּ֫+ה"
+      }
+     },
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ivri"
+       },
+       {
+        "lexeme": "lexeme:mp"
+       }
+      ],
+      "realisation": {
+       "form": "עִבְרִיִ֫+ים"
+      }
+     },
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ha"
+       },
+       {
+        "lexeme": "lexeme:ivri"
+       },
+       {
+        "lexeme": "lexeme:mp"
+       }
+      ],
+      "realisation": {
+       "form": "הָ+עִבְרִיִ֫+ים"
+      }
+     },
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ivri"
        },
        {
         "lexeme": "lexeme:ms"
        }
       ],
       "realisation": {
-       "form": "مْعَلِّم"
+       "form": "עִבְרִ֫י"
       }
      },
      {
       "lexemes": [
        {
-        "lexeme": "lexeme:m3allem"
+        "lexeme": "lexeme:ha"
        },
        {
-        "lexeme": "lexeme:pl.sound"
+        "lexeme": "lexeme:ivri"
+       },
+       {
+        "lexeme": "lexeme:ms"
        }
       ],
       "realisation": {
-       "form": "مْعَلّْمِ+ين"
+       "form": "הָ+עִבְרִ֫י"
+      }
+     },
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ivri"
+       },
+       {
+        "lexeme": "lexeme:pl"
+       }
+      ],
+      "realisation": {
+       "form": "עִבְרִ֫י+ם"
+      }
+     },
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ha"
+       },
+       {
+        "lexeme": "lexeme:ivri"
+       },
+       {
+        "lexeme": "lexeme:pl"
+       }
+      ],
+      "realisation": {
+       "form": "הָ+עִבְרִ֫י+ם"
+      }
+     },
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ivri"
+       },
+       {
+        "lexeme": "lexeme:sg.cons"
+       }
+      ],
+      "realisation": {
+       "form": "עִבְרִ֫י"
       }
      }
     ]

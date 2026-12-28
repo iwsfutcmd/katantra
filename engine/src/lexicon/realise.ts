@@ -2167,8 +2167,7 @@ export interface ParadigmMerge {
  * each complete word by adding a lexeme that brings a value it has none of (a plural, a possessive, a negative) and
  * filling again. Lexemes that bring nothing (a clitic of its own) are left out: they make no cell. A feature the base
  * leaves to its tokens (`chooses`) is brought first as well as last, since what the base stores may hang on it (arb
- * talib's plural ṭullāb is its masculine's), and a word that leaves it open is left out where another makes the choice
- * and is otherwise the same (es doctor + pl beside doctor + masc + pl; hbo's dual, whose gender none brings, stays). The words are
+ * talib's plural ṭullāb is its masculine's). The words are
  * in the order found; `truncated` where the search stopped at its budget.
  */
 export const paradigmMerges = (
@@ -2217,11 +2216,7 @@ export const paradigmMerges = (
     for (const l of pool) if (fits(l)) visit([...chosen, l]);
   };
   visit([]);
-  const chosenOtherwise = ({ cell }: ParadigmMerge): boolean => {
-    const open = chooses.filter((f) => cell[f] === undefined);
-    return open.length > 0 && merges.some((m) => open.every((f) => m.cell[f] !== undefined) && hasValues(m.cell, cell));
-  };
-  return { merges: merges.filter((m) => !chosenOtherwise(m)), truncated: left < 0 };
+  return { merges, truncated: left < 0 };
 };
 
 /** A stem choice tried first, then the choice it follows, where both name stem ids (a pattern's is its own). */

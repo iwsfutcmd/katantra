@@ -3,7 +3,7 @@
  * and nothing is cached outside the object `openGrammar` returns, so several versions of a grammar, or of the engine,
  * live beside each other in one program.
  */
-import { compileLanguage, baseRequires, paradigmMerges, realise, realiseToken, type CompiledLanguage, type Realisation, type RealiseError, type RealiseOptions, type WrittenLexeme } from "./lexicon/realise.ts";
+import { compileLanguage, baseRequires, hasValues, paradigmMerges, realise, realiseToken, type CompiledLanguage, type Realisation, type RealiseError, type RealiseOptions, type WrittenLexeme } from "./lexicon/realise.ts";
 import { segmentSpelling } from "./lexicon/segment.ts";
 import { compileSpeller, spell, type Spelled, type Speller } from "./lexicon/spell.ts";
 import { compileReadingProjection, type ReadingProjection } from "./project/reading.ts";
@@ -181,7 +181,15 @@ export const openGrammar = (file: GrammarFile, overlay?: Overlay): Result<Gramma
       }
     }
     for (const m of merges) add([...m.before.map((l) => ({ lexeme: l })), { lexeme: id, base: true }, ...m.after.map((l) => ({ lexeme: l }))], m.cell);
-    return { words: out, truncated };
+    // A feature the entry leaves to its tokens (`chooses`) is theirs to state: a word that leaves it open is left out where
+    // one that states it has the same form and is otherwise the same (es doctor + pl, beside doctor + masc + pl). One
+    // with a form of its own stays (hbo ivri + pl beside ivri + mp), so no form is lost.
+    const chooses = entry.chooses ?? [];
+    const statedBeside = (w: CompleteWord): boolean => {
+      const open = chooses.filter((f) => w.feats[f] === undefined);
+      return open.length > 0 && out.some((o) => o.realisation.form === w.realisation.form && open.every((f) => o.feats[f] !== undefined) && hasValues(o.feats, w.feats));
+    };
+    return { words: out.filter((w) => !statedBeside(w)), truncated };
   };
 
   return ok({
