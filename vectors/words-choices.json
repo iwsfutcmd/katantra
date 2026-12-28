@@ -1,0 +1,134 @@
+{
+ "$comment": "A noun can choose gender where its category usually supplies one.",
+ "vectors": [
+  {
+   "id": "words/es/doctor",
+   "op": "words",
+   "args": {
+    "lang": "es",
+    "lexeme": "doctor"
+   },
+   "expected": {
+    "truncated": false,
+    "words": [
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:doctor"
+       },
+       {
+        "lexeme": "lexeme:pl"
+       }
+      ],
+      "realisation": {
+       "form": "doctor+es"
+      }
+     },
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:doctor"
+       },
+       {
+        "lexeme": "lexeme:fem"
+       },
+       {
+        "lexeme": "lexeme:pl"
+       }
+      ],
+      "realisation": {
+       "form": "doctor+a+s"
+      }
+     },
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:doctor"
+       },
+       {
+        "lexeme": "lexeme:masc"
+       },
+       {
+        "lexeme": "lexeme:pl"
+       }
+      ],
+      "realisation": {
+       "form": "doctor+es"
+      }
+     },
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:doctor"
+       },
+       {
+        "lexeme": "lexeme:sg"
+       }
+      ],
+      "realisation": {
+       "form": "doctor"
+      }
+     },
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:doctor"
+       },
+       {
+        "lexeme": "lexeme:fem"
+       },
+       {
+        "lexeme": "lexeme:sg"
+       }
+      ],
+      "realisation": {
+       "form": "doctor+a"
+      }
+     },
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:doctor"
+       },
+       {
+        "lexeme": "lexeme:masc"
+       },
+       {
+        "lexeme": "lexeme:sg"
+       }
+      ],
+      "realisation": {
+       "form": "doctor"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "realise/grc/pais-no-neuter",
+   "op": "realise-token",
+   "args": {
+    "lang": "grc",
+    "lexemes": [
+     {
+      "lexeme": "lexeme:pais",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:neut"
+     },
+     {
+      "lexeme": "lexeme:nom.sg"
+     }
+    ]
+   },
+   "expected": {
+    "ok": false,
+    "error": {
+     "kind": "attach",
+     "lexeme": "lexeme:neut"
+    }
+   }
+  }
+ ]
+}

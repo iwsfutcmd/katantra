@@ -1286,7 +1286,7 @@ lexemes:
   - {spelled: {grc-Grek/polytonic: [νεώτερός]}}
 - id: lexeme:neut
   realises: {Gender: Neut}
-  'on': {at: after, pos: [ADJ, DET, PRON, NOUN], outside: [Degree], or: [{pos: [VERB], has: {VerbForm: Part}}]}
+  'on': {at: after, pos: [ADJ, DET, PRON], outside: [Degree], or: [{pos: [VERB], has: {VerbForm: Part}}]}
   gloss: {en: 'neuter: no ending of its own (σοφὸν τέκνον, τό)'}
   allomorphs:
   - {form: ''}  # REVIEW: a zero; the ending after it reads it

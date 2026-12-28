@@ -2160,7 +2160,8 @@ export const paradigmMerges = (
   const baseLexeme = lang.lexemes.get(lexemeId(base));
   if (baseLexeme === undefined) return { merges: [], truncated: false };
   const pos = baseLexeme.pos;
-  const allowed = new Set(dimensions);
+  // A lexical feature may be chosen separately for each token of this base.
+  const allowed = new Set([...dimensions, ...(baseLexeme.chooses ?? [])]);
   const pool = [...lang.lexemes.values()]
     .filter(
       (l) =>
