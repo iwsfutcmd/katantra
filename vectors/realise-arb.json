@@ -211,17 +211,14 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:fs"
-     },
-     {
-      "lexeme": "lexeme:ind"
+      "lexeme": "lexeme:fs.ind"
      }
     ]
    },
    "expected": {
     "ok": true,
     "value": {
-     "form": "تَ+كْتُبِ+ي+نَ"
+     "form": "تَ+كْتُبِ+ينَ"
     }
    },
    "note": "kataba, ind 2fs."
@@ -240,17 +237,14 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:mpl"
-     },
-     {
-      "lexeme": "lexeme:ind"
+      "lexeme": "lexeme:mpl.ind"
      }
     ]
    },
    "expected": {
     "ok": true,
     "value": {
-     "form": "يَ+كْتُبُ+و+نَ"
+     "form": "يَ+كْتُبُ+ونَ"
     }
    },
    "note": "kataba, ind 3mpl."
@@ -269,10 +263,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:fpl"
-     },
-     {
-      "lexeme": "lexeme:ind"
+      "lexeme": "lexeme:fpl.impf"
      }
     ]
    },
@@ -298,17 +289,14 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:du"
-     },
-     {
-      "lexeme": "lexeme:ind"
+      "lexeme": "lexeme:du.ind"
      }
     ]
    },
    "expected": {
     "ok": true,
     "value": {
-     "form": "يَ+كْتُبَ+ا+نِ"
+     "form": "يَ+كْتُبَ+انِ"
     }
    },
    "note": "kataba, ind 3mdu."
@@ -356,17 +344,14 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:mpl"
-     },
-     {
-      "lexeme": "lexeme:sub"
+      "lexeme": "lexeme:mpl.sub"
      }
     ]
    },
    "expected": {
     "ok": true,
     "value": {
-     "form": "يَ+كْتُبُ+و+ا۟"
+     "form": "يَ+كْتُبُ+وا۟"
     }
    },
    "note": "kataba, sub 3mpl."
@@ -860,17 +845,14 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:fs"
-     },
-     {
-      "lexeme": "lexeme:ind"
+      "lexeme": "lexeme:fs.ind"
      }
     ]
    },
    "expected": {
     "ok": true,
     "value": {
-     "form": "تَ+قْرَءِ+ي+نَ"
+     "form": "تَ+قْرَءِ+ينَ"
     }
    },
    "note": "qaraa, ind 2fs."
@@ -1161,10 +1143,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:fpl"
-     },
-     {
-      "lexeme": "lexeme:ind"
+      "lexeme": "lexeme:fpl.impf"
      }
     ]
    },
@@ -1609,17 +1588,14 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:mpl"
-     },
-     {
-      "lexeme": "lexeme:ind"
+      "lexeme": "lexeme:mpl.ind"
      }
     ]
    },
    "expected": {
     "ok": true,
     "value": {
-     "form": "يَ+رْمُ+و+نَ"
+     "form": "يَ+رْمُ+ونَ"
     }
    },
    "note": "rama, ind 3mpl."
@@ -1638,17 +1614,14 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:fs"
-     },
-     {
-      "lexeme": "lexeme:ind"
+      "lexeme": "lexeme:fs.ind"
      }
     ]
    },
    "expected": {
     "ok": true,
     "value": {
-     "form": "تَ+رْمِ+ي+نَ"
+     "form": "تَ+رْمِ+ينَ"
     }
    },
    "note": "rama, ind 2fs."
@@ -1667,10 +1640,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:fpl"
-     },
-     {
-      "lexeme": "lexeme:ind"
+      "lexeme": "lexeme:fpl.impf"
      }
     ]
    },
@@ -2043,17 +2013,14 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:fs"
-     },
-     {
-      "lexeme": "lexeme:ind"
+      "lexeme": "lexeme:fs.ind"
      }
     ]
    },
    "expected": {
     "ok": true,
     "value": {
-     "form": "تَ+دْعِ+ي+نَ"
+     "form": "تَ+دْعِ+ينَ"
     }
    },
    "note": "daa, ind 2fs."
@@ -2208,17 +2175,14 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:fs"
-     },
-     {
-      "lexeme": "lexeme:ind"
+      "lexeme": "lexeme:fs.ind"
      }
     ]
    },
    "expected": {
     "ok": true,
     "value": {
-     "form": "تَ+لْقَيْ+نَ"
+     "form": "تَ+لْقَيْنَ"
     }
    },
    "note": "laqiya, ind 2fs."
@@ -2237,17 +2201,14 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:mpl"
-     },
-     {
-      "lexeme": "lexeme:ind"
+      "lexeme": "lexeme:mpl.ind"
      }
     ]
    },
    "expected": {
     "ok": true,
     "value": {
-     "form": "يَ+لْقَ+وْ+نَ"
+     "form": "يَ+لْقَ+وْنَ"
     }
    },
    "note": "laqiya, ind 3mpl."
@@ -2370,10 +2331,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:fpl"
-     },
-     {
-      "lexeme": "lexeme:ind"
+      "lexeme": "lexeme:fpl.impf"
      }
     ]
    },
@@ -2951,17 +2909,14 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:mpl"
-     },
-     {
-      "lexeme": "lexeme:ind"
+      "lexeme": "lexeme:mpl.ind"
      }
     ]
    },
    "expected": {
     "ok": true,
     "value": {
-     "form": "يُ+عْطُ+و+نَ"
+     "form": "يُ+عْطُ+ونَ"
     }
    },
    "note": "ata, ind 3mpl."
@@ -3539,7 +3494,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "كِتَابً+ا"
+     "form": "كِتَابًا"
     }
    },
    "note": "kitab indef acc."
@@ -3584,13 +3539,10 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:dual"
+      "lexeme": "lexeme:dual.nom"
      },
      {
-      "lexeme": "lexeme:nom"
-     },
-     {
-      "lexeme": "lexeme:indef"
+      "lexeme": "lexeme:indef.0"
      }
     ]
    },
@@ -3613,13 +3565,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:dual"
-     },
-     {
-      "lexeme": "lexeme:gen"
-     },
-     {
-      "lexeme": "lexeme:cons"
+      "lexeme": "lexeme:dual.obl.cons"
      }
     ]
    },
@@ -3674,10 +3620,7 @@
       "lexeme": "lexeme:pl"
      },
      {
-      "lexeme": "lexeme:gen"
-     },
-     {
-      "lexeme": "lexeme:indef"
+      "lexeme": "lexeme:dip.obl"
      }
     ]
    },
@@ -3732,7 +3675,7 @@
       "lexeme": "lexeme:fpl-sound"
      },
      {
-      "lexeme": "lexeme:acc"
+      "lexeme": "lexeme:obl"
      },
      {
       "lexeme": "lexeme:indef"
@@ -3758,13 +3701,10 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:dual"
+      "lexeme": "lexeme:dual.nom"
      },
      {
-      "lexeme": "lexeme:nom"
-     },
-     {
-      "lexeme": "lexeme:indef"
+      "lexeme": "lexeme:indef.0"
      }
     ]
    },
@@ -3790,13 +3730,10 @@
       "lexeme": "lexeme:masc"
      },
      {
-      "lexeme": "lexeme:mpl-sound"
+      "lexeme": "lexeme:mpl.nom"
      },
      {
-      "lexeme": "lexeme:nom"
-     },
-     {
-      "lexeme": "lexeme:indef"
+      "lexeme": "lexeme:indef.0"
      }
     ]
    },
@@ -3822,13 +3759,7 @@
       "lexeme": "lexeme:masc"
      },
      {
-      "lexeme": "lexeme:mpl-sound"
-     },
-     {
-      "lexeme": "lexeme:gen"
-     },
-     {
-      "lexeme": "lexeme:cons"
+      "lexeme": "lexeme:mpl.obl.cons"
      }
     ]
    },
@@ -3963,7 +3894,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "عَرَبِيًّ+ا"
+     "form": "عَرَبِيًّا"
     }
    },
    "note": "arabi indef acc."
@@ -3985,10 +3916,7 @@
       "lexeme": "lexeme:sing"
      },
      {
-      "lexeme": "lexeme:nom"
-     },
-     {
-      "lexeme": "lexeme:indef"
+      "lexeme": "lexeme:dip.nom"
      }
     ]
    },
@@ -4014,13 +3942,10 @@
       "lexeme": "lexeme:fem"
      },
      {
-      "lexeme": "lexeme:dual"
+      "lexeme": "lexeme:dual.obl"
      },
      {
-      "lexeme": "lexeme:gen"
-     },
-     {
-      "lexeme": "lexeme:indef"
+      "lexeme": "lexeme:indef.0"
      }
     ]
    },
@@ -4043,10 +3968,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:gen"
-     },
-     {
-      "lexeme": "lexeme:indef"
+      "lexeme": "lexeme:dip.obl"
      }
     ]
    },
@@ -4224,7 +4146,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "قَاضِيً+ا"
+     "form": "قَاضِيًا"
     }
    },
    "note": "qadi acc."
@@ -4272,7 +4194,7 @@
       "lexeme": "lexeme:pl"
      },
      {
-      "lexeme": "lexeme:acc"
+      "lexeme": "lexeme:obl"
      },
      {
       "lexeme": "lexeme:indef"
@@ -4333,6 +4255,9 @@
       "lexeme": "lexeme:nom"
      },
      {
+      "lexeme": "lexeme:cons"
+     },
+     {
       "lexeme": "lexeme:poss-3ms"
      }
     ]
@@ -4360,6 +4285,9 @@
      },
      {
       "lexeme": "lexeme:gen"
+     },
+     {
+      "lexeme": "lexeme:cons"
      },
      {
       "lexeme": "lexeme:poss-3ms"
@@ -4391,6 +4319,9 @@
       "lexeme": "lexeme:nom"
      },
      {
+      "lexeme": "lexeme:cons"
+     },
+     {
       "lexeme": "lexeme:poss-1sg"
      }
     ]
@@ -4414,10 +4345,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:dual"
-     },
-     {
-      "lexeme": "lexeme:gen"
+      "lexeme": "lexeme:dual.obl.cons"
      },
      {
       "lexeme": "lexeme:poss-1sg"
@@ -4446,10 +4374,7 @@
       "lexeme": "lexeme:masc"
      },
      {
-      "lexeme": "lexeme:mpl-sound"
-     },
-     {
-      "lexeme": "lexeme:nom"
+      "lexeme": "lexeme:mpl.nom.cons"
      },
      {
       "lexeme": "lexeme:poss-1sg"
@@ -4479,6 +4404,9 @@
      },
      {
       "lexeme": "lexeme:nom"
+     },
+     {
+      "lexeme": "lexeme:cons"
      },
      {
       "lexeme": "lexeme:poss-3ms"
@@ -4870,6 +4798,93 @@
    "note": "li al lugha."
   },
   {
+   "id": "realise/arb/nominal/bi-al-muallimin",
+   "op": "realise-token",
+   "args": {
+    "lang": "arb",
+    "lexemes": [
+     {
+      "lexeme": "lexeme:bi"
+     },
+     {
+      "lexeme": "lexeme:al"
+     },
+     {
+      "lexeme": "lexeme:muallim",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:masc"
+     },
+     {
+      "lexeme": "lexeme:mpl.obl"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "بِ+الْ+مُعَلِّمِ+ينَ"
+    }
+   },
+   "note": "bi al muallimin."
+  },
+  {
+   "id": "realise/arb/nominal/li-ahmad",
+   "op": "realise-token",
+   "args": {
+    "lang": "arb",
+    "lexemes": [
+     {
+      "lexeme": "lexeme:li"
+     },
+     {
+      "lexeme": "lexeme:ahmad",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:dip.obl"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "لِ+ءَحْمَدَ"
+    }
+   },
+   "note": "li ahmad."
+  },
+  {
+   "id": "realise/arb/nominal/sa-yaktubna",
+   "op": "realise-token",
+   "args": {
+    "lang": "arb",
+    "lexemes": [
+     {
+      "lexeme": "lexeme:sa"
+     },
+     {
+      "lexeme": "lexeme:impf-3"
+     },
+     {
+      "lexeme": "lexeme:kataba",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:fpl.impf"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "سَ+يَ+كْتُبْ+نَ"
+    }
+   },
+   "note": "sa yaktubna."
+  },
+  {
    "id": "realise/arb/nominal/sa-yaktubu",
    "op": "realise-token",
    "args": {
@@ -5011,6 +5026,205 @@
     }
    },
    "note": "ptcp musamma acc."
+  },
+  {
+   "id": "realise/arb/refused/bi-acc",
+   "op": "realise-token",
+   "args": {
+    "lang": "arb",
+    "lexemes": [
+     {
+      "lexeme": "lexeme:bi"
+     },
+     {
+      "lexeme": "lexeme:kitab",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:sing"
+     },
+     {
+      "lexeme": "lexeme:acc"
+     },
+     {
+      "lexeme": "lexeme:indef"
+     }
+    ]
+   },
+   "expected": {
+    "ok": false,
+    "error": {
+     "kind": "attach",
+     "lexeme": "lexeme:bi",
+     "has": {
+      "Case": "Gen"
+     }
+    }
+   },
+   "note": "No word: bi acc."
+  },
+  {
+   "id": "realise/arb/refused/sayyara-fpl-acc",
+   "op": "realise-token",
+   "args": {
+    "lang": "arb",
+    "lexemes": [
+     {
+      "lexeme": "lexeme:sayyara",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:fpl-sound"
+     },
+     {
+      "lexeme": "lexeme:acc"
+     },
+     {
+      "lexeme": "lexeme:indef"
+     }
+    ]
+   },
+   "expected": {
+    "ok": false,
+    "error": {
+     "kind": "attach",
+     "lexeme": "lexeme:acc",
+     "has": {
+      "Number": "Sing"
+     }
+    }
+   },
+   "note": "No word: sayyara fpl acc."
+  },
+  {
+   "id": "realise/arb/refused/ahmar-tanwin",
+   "op": "realise-token",
+   "args": {
+    "lang": "arb",
+    "lexemes": [
+     {
+      "lexeme": "lexeme:ahmar",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:masc"
+     },
+     {
+      "lexeme": "lexeme:sing"
+     },
+     {
+      "lexeme": "lexeme:nom"
+     },
+     {
+      "lexeme": "lexeme:indef"
+     }
+    ]
+   },
+   "expected": {
+    "ok": false,
+    "error": {
+     "kind": "attach",
+     "lexeme": "lexeme:indef",
+     "lacks": [
+      "InflClass[sg]"
+     ]
+    }
+   },
+   "note": "No word: ahmar tanwin."
+  },
+  {
+   "id": "realise/arb/refused/muallim-mpl-tanwin",
+   "op": "realise-token",
+   "args": {
+    "lang": "arb",
+    "lexemes": [
+     {
+      "lexeme": "lexeme:muallim",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:masc"
+     },
+     {
+      "lexeme": "lexeme:mpl.nom"
+     },
+     {
+      "lexeme": "lexeme:indef"
+     }
+    ]
+   },
+   "expected": {
+    "ok": false,
+    "error": {
+     "kind": "attach",
+     "lexeme": "lexeme:indef",
+     "has": {
+      "Number": "Sing"
+     }
+    }
+   },
+   "note": "No word: muallim mpl tanwin."
+  },
+  {
+   "id": "realise/arb/refused/kitab-mpl",
+   "op": "realise-token",
+   "args": {
+    "lang": "arb",
+    "lexemes": [
+     {
+      "lexeme": "lexeme:kitab",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:mpl.nom"
+     },
+     {
+      "lexeme": "lexeme:indef.0"
+     }
+    ]
+   },
+   "expected": {
+    "ok": false,
+    "error": {
+     "kind": "attach",
+     "lexeme": "lexeme:mpl.nom",
+     "stored": false
+    }
+   },
+   "note": "No word: kitab mpl."
+  },
+  {
+   "id": "realise/arb/refused/kitab-dual-cons",
+   "op": "realise-token",
+   "args": {
+    "lang": "arb",
+    "lexemes": [
+     {
+      "lexeme": "lexeme:kitab",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:dual.nom"
+     },
+     {
+      "lexeme": "lexeme:cons"
+     }
+    ]
+   },
+   "expected": {
+    "ok": false,
+    "error": {
+     "kind": "attach",
+     "lexeme": "lexeme:cons",
+     "lacks": [
+      "lexeme:dual.nom",
+      "lexeme:dual.obl",
+      "lexeme:mpl.nom",
+      "lexeme:mpl.obl"
+     ]
+    }
+   },
+   "note": "No word: kitab dual cons."
   },
   {
    "id": "realise/arb/refused/al-ind-3ms",
@@ -5204,7 +5418,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:dual"
+      "lexeme": "lexeme:dual.nom"
      },
      {
       "lexeme": "lexeme:ind"
@@ -5215,7 +5429,7 @@
     "ok": false,
     "error": {
      "kind": "attach",
-     "lexeme": "lexeme:dual",
+     "lexeme": "lexeme:dual.nom",
      "pos": [
       "ADJ",
       "NOUN"
@@ -5238,7 +5452,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:mpl-sound"
+      "lexeme": "lexeme:mpl.nom"
      },
      {
       "lexeme": "lexeme:ind"
@@ -5249,7 +5463,7 @@
     "ok": false,
     "error": {
      "kind": "attach",
-     "lexeme": "lexeme:mpl-sound",
+     "lexeme": "lexeme:mpl.nom",
      "pos": [
       "ADJ",
       "NOUN"

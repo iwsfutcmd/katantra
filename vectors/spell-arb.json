@@ -223,7 +223,7 @@
    "args": {
     "orthography": "arb-Arab/standard",
     "layer": "vocalized",
-    "form": "تَ+كْتُبِ+ي+نَ"
+    "form": "تَ+كْتُبِ+ينَ"
    },
    "expected": {
     "spelling": "تَكْتُبِينَ",
@@ -236,7 +236,7 @@
    "op": "spell",
    "args": {
     "orthography": "arb-Arab/standard",
-    "form": "تَ+كْتُبِ+ي+نَ"
+    "form": "تَ+كْتُبِ+ينَ"
    },
    "expected": {
     "spelling": "تكتبين",
@@ -250,7 +250,7 @@
    "args": {
     "orthography": "arb-Arab/standard",
     "layer": "vocalized",
-    "form": "يَ+كْتُبُ+و+نَ"
+    "form": "يَ+كْتُبُ+ونَ"
    },
    "expected": {
     "spelling": "يَكْتُبُونَ",
@@ -263,7 +263,7 @@
    "op": "spell",
    "args": {
     "orthography": "arb-Arab/standard",
-    "form": "يَ+كْتُبُ+و+نَ"
+    "form": "يَ+كْتُبُ+ونَ"
    },
    "expected": {
     "spelling": "يكتبون",
@@ -304,7 +304,7 @@
    "args": {
     "orthography": "arb-Arab/standard",
     "layer": "vocalized",
-    "form": "يَ+كْتُبَ+ا+نِ"
+    "form": "يَ+كْتُبَ+انِ"
    },
    "expected": {
     "spelling": "يَكْتُبَانِ",
@@ -317,7 +317,7 @@
    "op": "spell",
    "args": {
     "orthography": "arb-Arab/standard",
-    "form": "يَ+كْتُبَ+ا+نِ"
+    "form": "يَ+كْتُبَ+انِ"
    },
    "expected": {
     "spelling": "يكتبان",
@@ -358,7 +358,7 @@
    "args": {
     "orthography": "arb-Arab/standard",
     "layer": "vocalized",
-    "form": "يَ+كْتُبُ+و+ا۟"
+    "form": "يَ+كْتُبُ+وا۟"
    },
    "expected": {
     "spelling": "يَكْتُبُوا",
@@ -371,7 +371,7 @@
    "op": "spell",
    "args": {
     "orthography": "arb-Arab/standard",
-    "form": "يَ+كْتُبُ+و+ا۟"
+    "form": "يَ+كْتُبُ+وا۟"
    },
    "expected": {
     "spelling": "يكتبوا",
@@ -844,7 +844,7 @@
    "args": {
     "orthography": "arb-Arab/standard",
     "layer": "vocalized",
-    "form": "تَ+قْرَءِ+ي+نَ"
+    "form": "تَ+قْرَءِ+ينَ"
    },
    "expected": {
     "spelling": "تَقْرَئِينَ",
@@ -857,7 +857,7 @@
    "op": "spell",
    "args": {
     "orthography": "arb-Arab/standard",
-    "form": "تَ+قْرَءِ+ي+نَ"
+    "form": "تَ+قْرَءِ+ينَ"
    },
    "expected": {
     "spelling": "تقرئين",
@@ -1600,7 +1600,7 @@
    "args": {
     "orthography": "arb-Arab/standard",
     "layer": "vocalized",
-    "form": "يَ+رْمُ+و+نَ"
+    "form": "يَ+رْمُ+ونَ"
    },
    "expected": {
     "spelling": "يَرْمُونَ",
@@ -1613,7 +1613,7 @@
    "op": "spell",
    "args": {
     "orthography": "arb-Arab/standard",
-    "form": "يَ+رْمُ+و+نَ"
+    "form": "يَ+رْمُ+ونَ"
    },
    "expected": {
     "spelling": "يرمون",
@@ -1627,7 +1627,7 @@
    "args": {
     "orthography": "arb-Arab/standard",
     "layer": "vocalized",
-    "form": "تَ+رْمِ+ي+نَ"
+    "form": "تَ+رْمِ+ينَ"
    },
    "expected": {
     "spelling": "تَرْمِينَ",
@@ -1640,7 +1640,7 @@
    "op": "spell",
    "args": {
     "orthography": "arb-Arab/standard",
-    "form": "تَ+رْمِ+ي+نَ"
+    "form": "تَ+رْمِ+ينَ"
    },
    "expected": {
     "spelling": "ترمين",
@@ -2032,7 +2032,7 @@
    "args": {
     "orthography": "arb-Arab/standard",
     "layer": "vocalized",
-    "form": "تَ+دْعِ+ي+نَ"
+    "form": "تَ+دْعِ+ينَ"
    },
    "expected": {
     "spelling": "تَدْعِينَ",
@@ -2045,7 +2045,7 @@
    "op": "spell",
    "args": {
     "orthography": "arb-Arab/standard",
-    "form": "تَ+دْعِ+ي+نَ"
+    "form": "تَ+دْعِ+ينَ"
    },
    "expected": {
     "spelling": "تدعين",
@@ -2194,7 +2194,7 @@
    "args": {
     "orthography": "arb-Arab/standard",
     "layer": "vocalized",
-    "form": "تَ+لْقَيْ+نَ"
+    "form": "تَ+لْقَيْنَ"
    },
    "expected": {
     "spelling": "تَلْقَيْنَ",
@@ -2207,7 +2207,7 @@
    "op": "spell",
    "args": {
     "orthography": "arb-Arab/standard",
-    "form": "تَ+لْقَيْ+نَ"
+    "form": "تَ+لْقَيْنَ"
    },
    "expected": {
     "spelling": "تلقين",
@@ -2221,7 +2221,7 @@
    "args": {
     "orthography": "arb-Arab/standard",
     "layer": "vocalized",
-    "form": "يَ+لْقَ+وْ+نَ"
+    "form": "يَ+لْقَ+وْنَ"
    },
    "expected": {
     "spelling": "يَلْقَوْنَ",
@@ -2234,7 +2234,7 @@
    "op": "spell",
    "args": {
     "orthography": "arb-Arab/standard",
-    "form": "يَ+لْقَ+وْ+نَ"
+    "form": "يَ+لْقَ+وْنَ"
    },
    "expected": {
     "spelling": "يلقون",
@@ -2950,7 +2950,7 @@
    "args": {
     "orthography": "arb-Arab/standard",
     "layer": "vocalized",
-    "form": "يُ+عْطُ+و+نَ"
+    "form": "يُ+عْطُ+ونَ"
    },
    "expected": {
     "spelling": "يُعْطُونَ",
@@ -2963,7 +2963,7 @@
    "op": "spell",
    "args": {
     "orthography": "arb-Arab/standard",
-    "form": "يُ+عْطُ+و+نَ"
+    "form": "يُ+عْطُ+ونَ"
    },
    "expected": {
     "spelling": "يعطون",
@@ -3544,7 +3544,7 @@
    "args": {
     "orthography": "arb-Arab/standard",
     "layer": "vocalized",
-    "form": "كِتَابً+ا"
+    "form": "كِتَابًا"
    },
    "expected": {
     "spelling": "كِتَابًا",
@@ -3557,7 +3557,7 @@
    "op": "spell",
    "args": {
     "orthography": "arb-Arab/standard",
-    "form": "كِتَابً+ا"
+    "form": "كِتَابًا"
    },
    "expected": {
     "spelling": "كتابا",
@@ -3922,7 +3922,7 @@
    "args": {
     "orthography": "arb-Arab/standard",
     "layer": "vocalized",
-    "form": "عَرَبِيًّ+ا"
+    "form": "عَرَبِيًّا"
    },
    "expected": {
     "spelling": "عَرَبِيًّا",
@@ -3935,7 +3935,7 @@
    "op": "spell",
    "args": {
     "orthography": "arb-Arab/standard",
-    "form": "عَرَبِيًّ+ا"
+    "form": "عَرَبِيًّا"
    },
    "expected": {
     "spelling": "عربيا",
@@ -4165,7 +4165,7 @@
    "args": {
     "orthography": "arb-Arab/standard",
     "layer": "vocalized",
-    "form": "قَاضِيً+ا"
+    "form": "قَاضِيًا"
    },
    "expected": {
     "spelling": "قَاضِيًا",
@@ -4178,7 +4178,7 @@
    "op": "spell",
    "args": {
     "orthography": "arb-Arab/standard",
-    "form": "قَاضِيً+ا"
+    "form": "قَاضِيًا"
    },
    "expected": {
     "spelling": "قاضيا",
@@ -4806,6 +4806,87 @@
     "alternatives": []
    },
    "note": "li al lugha."
+  },
+  {
+   "id": "spell/arb/vocalized/nominal/bi-al-muallimin",
+   "op": "spell",
+   "args": {
+    "orthography": "arb-Arab/standard",
+    "layer": "vocalized",
+    "form": "بِ+الْ+مُعَلِّمِ+ينَ"
+   },
+   "expected": {
+    "spelling": "بِالْمُعَلِّمِينَ",
+    "alternatives": []
+   },
+   "note": "bi al muallimin."
+  },
+  {
+   "id": "spell/arb/plain/nominal/bi-al-muallimin",
+   "op": "spell",
+   "args": {
+    "orthography": "arb-Arab/standard",
+    "form": "بِ+الْ+مُعَلِّمِ+ينَ"
+   },
+   "expected": {
+    "spelling": "بالمعلمين",
+    "alternatives": []
+   },
+   "note": "bi al muallimin."
+  },
+  {
+   "id": "spell/arb/vocalized/nominal/li-ahmad",
+   "op": "spell",
+   "args": {
+    "orthography": "arb-Arab/standard",
+    "layer": "vocalized",
+    "form": "لِ+ءَحْمَدَ"
+   },
+   "expected": {
+    "spelling": "لِئَحْمَدَ",
+    "alternatives": []
+   },
+   "note": "li ahmad."
+  },
+  {
+   "id": "spell/arb/plain/nominal/li-ahmad",
+   "op": "spell",
+   "args": {
+    "orthography": "arb-Arab/standard",
+    "form": "لِ+ءَحْمَدَ"
+   },
+   "expected": {
+    "spelling": "لئحمد",
+    "alternatives": []
+   },
+   "note": "li ahmad."
+  },
+  {
+   "id": "spell/arb/vocalized/nominal/sa-yaktubna",
+   "op": "spell",
+   "args": {
+    "orthography": "arb-Arab/standard",
+    "layer": "vocalized",
+    "form": "سَ+يَ+كْتُبْ+نَ"
+   },
+   "expected": {
+    "spelling": "سَيَكْتُبْنَ",
+    "alternatives": []
+   },
+   "note": "sa yaktubna."
+  },
+  {
+   "id": "spell/arb/plain/nominal/sa-yaktubna",
+   "op": "spell",
+   "args": {
+    "orthography": "arb-Arab/standard",
+    "form": "سَ+يَ+كْتُبْ+نَ"
+   },
+   "expected": {
+    "spelling": "سيكتبن",
+    "alternatives": []
+   },
+   "note": "sa yaktubna."
   },
   {
    "id": "spell/arb/vocalized/nominal/sa-yaktubu",

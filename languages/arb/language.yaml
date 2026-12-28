@@ -66,6 +66,11 @@ features:
   Gender:
   - Masc
   - Fem
+  InflClass[pl]:
+  - At
+  - Dip
+  InflClass[sg]:
+  - Dip
   Mood:
   - Ind
   - Sub
@@ -1269,6 +1274,32 @@ stems:
   feats: *id006
   template: مُتَّ2َ3
 phonology:
+- id: rule:arb-tanwin
+  branch: un
+  find: '{C}{U}+نْ'
+  at: end
+  to: '{C}ٌ'
+- id: rule:arb-tanwin
+  branch: in
+  find: '{C}{I}+نْ'
+  at: end
+  to: '{C}ٍ'
+- id: rule:arb-tanwin
+  branch: an-bare
+  find: 'ة{A}+نْ'
+  at: end
+  to: ةً
+- id: rule:arb-tanwin
+  branch: an-bare
+  find: 'ء{A}+نْ'
+  after: ا
+  at: end
+  to: ءً
+- id: rule:arb-tanwin
+  branch: an
+  find: '{C}{A}+نْ'
+  at: end
+  to: '{C}ًا'
 - id: rule:arb-article
   branch: sun
   find: لْ+{SUN}*
@@ -1319,16 +1350,6 @@ phonology:
   map:
     ة: ت
 - id: rule:arb-hamza-w
-  branch: dual
-  find: ء*
-  after: '{C}{A}ا'
-  before: +
-  map:
-    ء: و
-  when:
-    with:
-    - lexeme:dual
-- id: rule:arb-hamza-w
   branch: plural
   find: ء*
   after: '{C}{A}ا'
@@ -1338,6 +1359,24 @@ phonology:
   when:
     with:
     - lexeme:fpl-sound
+- id: rule:arb-hamza-w
+  branch: dual
+  find: ء*
+  after: '{C}{A}ا'
+  before: [+ا, +يْ]
+  map:
+    ء: و
+  when:
+    pos: NOUN
+- id: rule:arb-hamza-w
+  branch: dual
+  find: ء*
+  after: '{C}{A}ا'
+  before: [+ا, +يْ]
+  map:
+    ء: و
+  when:
+    pos: ADJ
 - id: rule:arb-defective-noun
   branch: in
   find: '{C}{I}ي{UNIN}'
@@ -1345,7 +1384,7 @@ phonology:
   to: '{C}ٍ'
 - id: rule:arb-defective-noun
   branch: an-acc
-  find: '{C}{A}يً+ا'
+  find: '{C}{A}يًا'
   at: end
   to: '{C}ًى'
 - id: rule:arb-defective-noun
@@ -1574,3 +1613,18 @@ phonology:
   find: '{C}ّْ'
   at: end
   to: '{C}َ'
+- id: rule:arb-hu
+  branch: i
+  find: +هُ
+  after: '{C}{I}'
+  to: +هِ
+- id: rule:arb-hu
+  branch: long-i
+  find: +هُ
+  after: '{C}{I}ي'
+  to: +هِ
+- id: rule:arb-hu
+  branch: ay
+  find: +هُ
+  after: ['{C}{A}ي', '{C}{A}+?يْ']
+  to: +هِ

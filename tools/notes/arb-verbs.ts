@@ -57,18 +57,21 @@ const PERF: Cell[] = [
   ["1sg", [], ["perf-1sg"]],
   ["1pl", [], ["perf-1pl"]],
 ];
+/** The endings that say their mood: with no n the subjunctive and the jussive are one, and -na says none. */
+const said = (ending: string, mood: string): string =>
+  ending === "fpl" ? "fpl.impf" : `${ending}.${mood === "ind" ? "ind" : "sub"}`;
 const IMPF = (mood: string): Cell[] => [
   ["3ms", ["impf-3"], ["ms", mood]],
   ["3fs", ["impf-3f"], ["sg", mood]],
-  ["3mdu", ["impf-3"], ["du", mood]],
-  ["3fdu", ["impf-3f"], ["du", mood]],
-  ["3mpl", ["impf-3"], ["mpl", mood]],
-  ["3fpl", ["impf-3"], ["fpl", mood]],
+  ["3mdu", ["impf-3"], [said("du", mood)]],
+  ["3fdu", ["impf-3f"], [said("du", mood)]],
+  ["3mpl", ["impf-3"], [said("mpl", mood)]],
+  ["3fpl", ["impf-3"], [said("fpl", mood)]],
   ["2ms", ["impf-2"], ["ms", mood]],
-  ["2fs", ["impf-2"], ["fs", mood]],
-  ["2du", ["impf-2"], ["du", mood]],
-  ["2mpl", ["impf-2"], ["mpl", mood]],
-  ["2fpl", ["impf-2"], ["fpl", mood]],
+  ["2fs", ["impf-2"], [said("fs", mood)]],
+  ["2du", ["impf-2"], [said("du", mood)]],
+  ["2mpl", ["impf-2"], [said("mpl", mood)]],
+  ["2fpl", ["impf-2"], [said("fpl", mood)]],
   ["1sg", ["impf-1sg"], [mood]],
   ["1pl", ["impf-1pl"], [mood]],
 ];

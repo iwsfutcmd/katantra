@@ -12,58 +12,59 @@ lexemes:
     Case: Acc
   'on':
     at: after
-    needs:
-    - Number
-    pos: &id002
+    pos:
     - NOUN
     - ADJ
     - PROPN
-    or:  # a verb only as its participle
+    has:
+      Number: Sing
+    or:
+    - pos:
+      - NOUN
+      - ADJ
+      has:
+        Number: Plur
+      lacks:
+      - lexeme:fpl-sound
+      - 'InflClass[pl]'
+    - pos:
+      - NOUN
+      - ADJ
+      has:
+        Number: Plur
+        InflClass[pl]: Dip
+      lacks:
+      - lexeme:fpl-sound
     - pos:
       - VERB
       has:
         VerbForm: Part
-      needs:
-      - Number
+        Number: Sing
+    - pos:
+      - VERB
+      has:
+        VerbForm: Part
+        Number: Plur
+      lacks:
+      - lexeme:fpl-sound
+      - 'InflClass[pl]'
   gloss:
     en: '-a: accusative'
   allomorphs:
-  - form: ''
-    after: &id003
-      with:
-      - lexeme:dual
-  - form: ''
-    after: &id004
-      with:
-      - lexeme:mpl-sound
-  - form: ''
-    after:
-      with:
-      - lexeme:poss-1sg
-  - form: ـِ
-    after:
-      with:
-      - lexeme:fpl-sound
-  - form: ـِ
-    after:
-      class: plural-at
-      feats:
-        Number: Plur
   - form: ـَ
 - id: lexeme:ahmad
   pos: PROPN
   feats:
     Gender: Masc
     Number: Sing
-  classes:
-  - diptote
+    InflClass[sg]: Dip
   gloss:
     en: Ahmad
   form: ءَحْمَد
 - id: lexeme:ahmar
   pos: ADJ
-  classes:
-  - diptote
+  feats:
+    InflClass[sg]: Dip
   gloss:
     en: red
   form: ءَحْمَر
@@ -97,8 +98,8 @@ lexemes:
     statement: *id001
 - id: lexeme:akbar
   pos: ADJ
-  classes:
-  - diptote
+  feats:
+    InflClass[sg]: Dip
   gloss:
     en: bigger, biggest
   form: ءَكْبَر
@@ -222,6 +223,12 @@ lexemes:
     complete: true
     has:
       Case: Gen
+    or:  # an ending that says both the accusative and the genitive (-ayni, -īna, -ātin, a diptote's -a)
+    - complete: true
+      has:
+        Case: Acc,Gen
+      lacks:
+      - lexeme:acc
   gloss:
     en: 'bi-: with, by'
   form: بِ
@@ -230,8 +237,7 @@ lexemes:
   feats:
     Animacy: Hum
     Gender: Fem
-  classes:
-  - plural-at
+    InflClass[pl]: At
   gloss:
     en: girl, daughter
   form: بِنْت
@@ -246,22 +252,32 @@ lexemes:
     Definite: Cons
   'on':
     at: after
-    needs:
-    - Case
     pos:
     - NOUN
     - ADJ
-    or:  # a verb only as its participle
+    needs:
+    - Case
+    lacks:
+    - lexeme:dual.nom
+    - lexeme:dual.obl
+    - lexeme:mpl.nom
+    - lexeme:mpl.obl
+    or:
     - pos:
       - VERB
       has:
         VerbForm: Part
       needs:
       - Case
+      lacks:
+      - lexeme:dual.nom
+      - lexeme:dual.obl
+      - lexeme:mpl.nom
+      - lexeme:mpl.obl
   gloss:
-    en: construct state (zero)
+    en: 'construct state (zero)'
   notes:
-    en: 'The word owned by the next one (kitābu l-waladi): no article, no tanwīn, and the dual''s and plural''s n gone. A possessive suffix brings it itself.'
+    en: 'The word owned by the next one (kitābu l-waladi) or by a pronoun suffix (kitābuhu): no article, no tanwīn.'
   allomorphs:
   - form: ''
 - id: lexeme:daa
@@ -277,29 +293,109 @@ lexemes:
   gloss:
     en: that
   form: ذَٰلِكَ
+- id: lexeme:dip.nom
+  realises:
+    Case: Nom
+    Definite: Ind
+  'on':
+    at: after
+    pos:
+    - NOUN
+    - ADJ
+    - PROPN
+    has:
+      Number: Sing
+      InflClass[sg]: Dip
+    or:
+    - pos:
+      - NOUN
+      - ADJ
+      has:
+        Number: Plur
+        InflClass[pl]: Dip
+  gloss:
+    en: '-u: nominative, indefinite, of a word with two cases (a diptote)'
+  notes:
+    en: 'One ending for the case and the state: no tanwīn.'
+  allomorphs:
+  - form: ـُ
+- id: lexeme:dip.obl
+  realises:
+    Case: Acc,Gen
+    Definite: Ind
+  'on':
+    at: after
+    pos:
+    - NOUN
+    - ADJ
+    - PROPN
+    has:
+      Number: Sing
+      InflClass[sg]: Dip
+    or:
+    - pos:
+      - NOUN
+      - ADJ
+      has:
+        Number: Plur
+        InflClass[pl]: Dip
+  gloss:
+    en: '-a: accusative or genitive, indefinite, of a word with two cases (a diptote)'
+  notes:
+    en: 'With the article or an owner it has the three cases of any noun (al-ʾaḥmari).'
+  allomorphs:
+  - form: ـَ
 - id: lexeme:du
   realises:
     Number: Dual
   'on':
     at: after
     has:
-      Person: 2,3
-      VerbForm: Fin
+      Mood: Imp
   gloss:
-    en: '-ā: two'
+    en: '-ā: two (imperative)'
   allomorphs:
   - form: ـَا
-- id: lexeme:dual
+- id: lexeme:du.ind
   realises:
     Number: Dual
+    Mood: Ind
   'on':
     at: after
-    needs:
-    - Gender
+    has:
+      Aspect: Imp
+      Person: 2,3
+  gloss:
+    en: '-āni: two (indicative)'
+  allomorphs:
+  - form: ـَانِ
+- id: lexeme:du.sub
+  realises:
+    Number: Dual
+    Mood: Jus,Sub
+  'on':
+    at: after
+    has:
+      Aspect: Imp
+      Person: 2,3
+  gloss:
+    en: '-ā: two (subjunctive, jussive)'
+  notes:
+    en: 'Its mood in it: with no n, after a long vowel, the subjunctive and the jussive are one.'
+  allomorphs:
+  - form: ـَا
+- id: lexeme:dual.nom
+  realises:
+    Number: Dual
+    Case: Nom
+  'on':
+    at: after
     pos:
     - ADJ
     - NOUN
-    or:  # a verb only as its participle
+    needs:
+    - Gender
+    or:
     - pos:
       - VERB
       has:
@@ -307,24 +403,85 @@ lexemes:
       needs:
       - Gender
   gloss:
-    en: '-āni, -ayni: two'
+    en: '-āni: two, nominative'
   notes:
-    en: Its case is in it (-āni with the nominative, -ayni otherwise); its n goes in the construct state.
+    en: 'Its number and its case in one ending; its n stays with the article.'
+  allomorphs:
+  - form: ـَانِ
+- id: lexeme:dual.nom.cons
+  realises:
+    Number: Dual
+    Case: Nom
+    Definite: Cons
+  'on':
+    at: after
+    pos:
+    - ADJ
+    - NOUN
+    needs:
+    - Gender
+    or:
+    - pos:
+      - VERB
+      has:
+        VerbForm: Part
+      needs:
+      - Gender
+  gloss:
+    en: '-ā: two, nominative, owned'
+  notes:
+    en: 'Its number and its case in one ending, and its construct state.'
   allomorphs:
   - form: ـَا
-    after:
-      feats:
-        Case: Nom
-        Definite: Cons
-  - form: ـَيْ
-    after:
-      feats:
-        Definite: Cons
-  - form: ـَانِ
-    after:
-      feats:
-        Case: Nom
+- id: lexeme:dual.obl
+  realises:
+    Number: Dual
+    Case: Acc,Gen
+  'on':
+    at: after
+    pos:
+    - ADJ
+    - NOUN
+    needs:
+    - Gender
+    or:
+    - pos:
+      - VERB
+      has:
+        VerbForm: Part
+      needs:
+      - Gender
+  gloss:
+    en: '-ayni: two, accusative or genitive'
+  notes:
+    en: 'Its number and its case in one ending; its n stays with the article.'
+  allomorphs:
   - form: ـَيْنِ
+- id: lexeme:dual.obl.cons
+  realises:
+    Number: Dual
+    Case: Acc,Gen
+    Definite: Cons
+  'on':
+    at: after
+    pos:
+    - ADJ
+    - NOUN
+    needs:
+    - Gender
+    or:
+    - pos:
+      - VERB
+      has:
+        VerbForm: Part
+      needs:
+      - Gender
+  gloss:
+    en: '-ay: two, accusative or genitive, owned'
+  notes:
+    en: 'Its number and its case in one ending, and its construct state.'
+  allomorphs:
+  - form: ـَيْ
 - id: lexeme:fa
   pos: CCONJ
   'on':
@@ -346,8 +503,7 @@ lexemes:
   feats:
     Gender: Fem
     Number: Sing
-  classes:
-  - diptote
+    InflClass[sg]: Dip
   gloss:
     en: Fatima
   form: فَاطِمَة
@@ -382,14 +538,10 @@ lexemes:
   'on':
     at: after
     has:
-      Person: 2,3
-      VerbForm: Fin
-  selects: &id012
-  - short
-  - stem
-  - command
+      Mood: Imp
+  selects: short
   gloss:
-    en: '-na: women, several'
+    en: '-na: women, several (imperative)'
   allomorphs:
   - form: نَ
 - id: lexeme:fpl-sound
@@ -415,6 +567,23 @@ lexemes:
     en: Its accusative is its genitive (-ātin).
   allomorphs:
   - form: ـَات
+- id: lexeme:fpl.impf
+  realises:
+    Gender: Fem
+    Number: Plur
+    Mood: Ind,Jus,Sub
+  'on':
+    at: after
+    has:
+      Aspect: Imp
+      Person: 2,3
+  selects: short
+  gloss:
+    en: '-na: women, several (present)'
+  notes:
+    en: 'It says no mood: the indicative, the subjunctive and the jussive are one.'
+  allomorphs:
+  - form: نَ
 - id: lexeme:fs
   realises:
     Gender: Fem
@@ -422,10 +591,39 @@ lexemes:
   'on':
     at: after
     has:
-      Person: '2'
-      VerbForm: Fin
+      Mood: Imp
   gloss:
-    en: '-ī: you, a woman'
+    en: '-ī: a woman (imperative)'
+  allomorphs:
+  - form: ـِي
+- id: lexeme:fs.ind
+  realises:
+    Gender: Fem
+    Number: Sing
+    Mood: Ind
+  'on':
+    at: after
+    has:
+      Aspect: Imp
+      Person: '2'
+  gloss:
+    en: '-īna: you, a woman (indicative)'
+  allomorphs:
+  - form: ـِينَ
+- id: lexeme:fs.sub
+  realises:
+    Gender: Fem
+    Number: Sing
+    Mood: Jus,Sub
+  'on':
+    at: after
+    has:
+      Aspect: Imp
+      Person: '2'
+  gloss:
+    en: '-ī: you, a woman (subjunctive, jussive)'
+  notes:
+    en: 'Its mood in it: with no n, after a long vowel, the subjunctive and the jussive are one.'
   allomorphs:
   - form: ـِي
 - id: lexeme:gen
@@ -433,39 +631,45 @@ lexemes:
     Case: Gen
   'on':
     at: after
-    needs:
-    - Number
-    pos: *id002
-    or:  # a verb only as its participle
+    pos:
+    - NOUN
+    - ADJ
+    - PROPN
+    has:
+      Number: Sing
+    or:
+    - pos:
+      - NOUN
+      - ADJ
+      has:
+        Number: Plur
+      lacks:
+      - lexeme:fpl-sound
+      - 'InflClass[pl]'
+    - pos:
+      - NOUN
+      - ADJ
+      has:
+        Number: Plur
+        InflClass[pl]: Dip
+      lacks:
+      - lexeme:fpl-sound
     - pos:
       - VERB
       has:
         VerbForm: Part
-      needs:
-      - Number
+        Number: Sing
+    - pos:
+      - VERB
+      has:
+        VerbForm: Part
+        Number: Plur
+      lacks:
+      - lexeme:fpl-sound
+      - 'InflClass[pl]'
   gloss:
     en: '-i: genitive'
   allomorphs:
-  - form: ''
-    after: *id003
-  - form: ''
-    after: *id004
-  - form: ''
-    after:
-      with:
-      - lexeme:poss-1sg
-  - form: ـَ
-    after:
-      class: diptote
-      feats:
-        Number: Sing
-        Definite: Ind
-  - form: ـَ
-    after:
-      class: diptote-plural
-      feats:
-        Number: Plur
-        Definite: Ind
   - form: ـِ
 - id: lexeme:hadha
   pos: PRON
@@ -527,7 +731,7 @@ lexemes:
     Person: '2'
   'on':
     at: after
-    pos: &id011
+    pos:
     - VERB
     lacks:  # no passive imperative
     - Voice
@@ -657,31 +861,11 @@ lexemes:
     at: after
     needs:
     - Number
-    has: &id005
+    has:
       Aspect: Imp
   gloss:
-    en: indicative
+    en: '-u: indicative'
   allomorphs:
-  - form: نِ
-    after:
-      feats:
-        Number: Dual
-  - form: نَ
-    after:
-      feats:
-        Gender: Masc
-        Number: Plur
-  - form: نَ
-    after:
-      feats:
-        Person: '2'
-        Gender: Fem
-        Number: Sing
-  - form: ''
-    after:
-      feats:
-        Gender: Fem
-        Number: Plur
   - form: ـُ
 - id: lexeme:inda
   pos: ADP
@@ -693,66 +877,117 @@ lexemes:
     Definite: Ind
   'on':
     at: after
+    pos:
+    - NOUN
+    - ADJ
+    - PROPN
+    has:
+      Number: Sing
     needs:
     - Case
-    pos: *id002
-    or:  # a verb only as its participle
+    lacks:
+    - 'InflClass[sg]'
+    or:
+    - pos:
+      - NOUN
+      - ADJ
+      has:
+        Number: Plur
+      needs:
+      - Case
+      lacks:
+      - 'InflClass[pl]'
+      - lexeme:mpl.nom
+      - lexeme:mpl.obl
+      - lexeme:mpl.nom.cons
+      - lexeme:mpl.obl.cons
+    - pos:
+      - NOUN
+      - ADJ
+      has:
+        Number: Plur
+        InflClass[pl]: At
+      needs:
+      - Case
+      lacks:
+      - lexeme:mpl.nom
+      - lexeme:mpl.obl
+      - lexeme:mpl.nom.cons
+      - lexeme:mpl.obl.cons
     - pos:
       - VERB
       has:
         VerbForm: Part
+        Number: Sing
       needs:
       - Case
+      lacks:
+      - 'InflClass[sg]'
+    - pos:
+      - VERB
+      has:
+        VerbForm: Part
+        Number: Plur
+      needs:
+      - Case
+      lacks:
+      - 'InflClass[pl]'
+      - lexeme:mpl.nom
+      - lexeme:mpl.obl
+      - lexeme:mpl.nom.cons
+      - lexeme:mpl.obl.cons
   gloss:
     en: 'indefinite: -n (tanwīn)'
   notes:
-    en: 'The case vowel doubled: -un, -an (written with an alif but after a ة or ءا), -in; none on a diptote, the dual or the sound masculine plural.'
+    en: 'An n after the case vowel (-un, -an, -in), written by doubling the vowel; the accusative''s with an alif but after a ة or ءا.'
+  allomorphs:
+  - form: نْ
+- id: lexeme:indef.0
+  realises:
+    Definite: Ind
+  'on':
+    at: after
+    pos:
+    - NOUN
+    - ADJ
+    has:
+      Number: Dual
+    needs:
+    - Case
+    or:
+    - pos:
+      - NOUN
+      - ADJ
+      has:
+        Number: Plur
+      needs:
+      - Case
+      lacks:
+      - lexeme:pl
+      - lexeme:fpl-sound
+    - pos:
+      - VERB
+      has:
+        VerbForm: Part
+        Number: Dual
+      needs:
+      - Case
+    - pos:
+      - VERB
+      has:
+        VerbForm: Part
+        Number: Plur
+      needs:
+      - Case
+      lacks:
+      - lexeme:pl
+      - lexeme:fpl-sound
+  gloss:
+    en: 'indefinite, of the dual and the sound masculine plural (zero)'
+  notes:
+    en: 'Their n is no tanwīn: it stays with the article (al-kitābāni).'
   allomorphs:
   - form: ''
-    after: *id003
-  - form: ''
-    after: *id004
-  - form: ''
-    after:
-      class: diptote
-      feats:
-        Number: Sing
-  - form: ''
-    after:
-      class: diptote-plural
-      feats:
-        Number: Plur
-  - form: ـٍ
-    after:
-      with:
-      - lexeme:fpl-sound
-      feats:
-        Case: Acc
-  - form: ـٍ
-    after:
-      class: plural-at
-      feats:
-        Number: Plur
-        Case: Acc
-  - form: ـً
-    after:
-      endsIn: ة*
-      feats:
-        Case: Acc
-  - form: ـً
-    after:
-      endsIn: اء*
-      feats:
-        Case: Acc
-  - form: ـًا
-    after:
-      feats:
-        Case: Acc
-  - form: ـٌ
-    after:
-      feats:
-        Case: Nom
-  - form: ـٍ
 - id: lexeme:inkasara
   gloss:
     en: break (intransitive)
@@ -809,30 +1044,11 @@ lexemes:
     at: after
     needs:
     - Number
-    has: *id005
+    has:
+      Aspect: Imp
   gloss:
-    en: jussive
+    en: 'jussive: no vowel'
   allomorphs:
-  - form: ''
-    after:
-      feats:
-        Number: Dual
-  - form: "ا\u06df"
-    after:
-      feats:
-        Gender: Masc
-        Number: Plur
-  - form: ''
-    after:
-      feats:
-        Person: '2'
-        Gender: Fem
-        Number: Sing
-  - form: ''
-    after:
-      feats:
-        Gender: Fem
-        Number: Plur
   - form: ـْ
 - id: lexeme:ka
   pos: ADP
@@ -841,6 +1057,12 @@ lexemes:
     complete: true
     has:
       Case: Gen
+    or:  # an ending that says both the accusative and the genitive (-ayni, -īna, -ātin, a diptote's -a)
+    - complete: true
+      has:
+        Case: Acc,Gen
+      lacks:
+      - lexeme:acc
   gloss:
     en: 'ka-: like'
   form: كَ
@@ -911,6 +1133,12 @@ lexemes:
     complete: true
     has:
       Case: Gen
+    or:  # an ending that says both the accusative and the genitive (-ayni, -īna, -ātin, a diptote's -a)
+    - complete: true
+      has:
+        Case: Acc,Gen
+      lacks:
+      - lexeme:acc
   gloss:
     en: 'li-: for, to'
   form: لِ
@@ -934,8 +1162,7 @@ lexemes:
   pos: NOUN
   feats:
     Gender: Fem
-  classes:
-  - diptote-plural
+    InflClass[pl]: Dip
   gloss:
     en: school
   form: مَدْرَسَة
@@ -988,8 +1215,7 @@ lexemes:
   feats:
     Gender: Fem
     Number: Sing
-  classes:
-  - diptote
+    InflClass[sg]: Dip
   gloss:
     en: Egypt
   form: مِصْر
@@ -1000,50 +1226,143 @@ lexemes:
   'on':
     at: after
     has:
-      Person: 2,3
-      VerbForm: Fin
+      Mood: Imp
   gloss:
-    en: '-ū: men, several'
+    en: '-ū: men, several (imperative)'
   allomorphs:
-  - form: "ـُوا\u06df"
-    after:
-      feats:
-        Mood: Imp
-  - form: ـُو
-- id: lexeme:mpl-sound
+  - form: "ـُوا۟"
+- id: lexeme:mpl.ind
+  realises:
+    Gender: Masc
+    Number: Plur
+    Mood: Ind
+  'on':
+    at: after
+    has:
+      Aspect: Imp
+      Person: 2,3
+  gloss:
+    en: '-ūna: men, several (indicative)'
+  allomorphs:
+  - form: ـُونَ
+- id: lexeme:mpl.nom
   realises:
     Number: Plur
+    Case: Nom
   'on':
-    stored: false
     at: after
     pos:
     - ADJ
     - NOUN
+    stored: false
     has:
       Gender: Masc
-    or:  # a verb only as its participle
+    or:
     - pos:
       - VERB
       has:
         VerbForm: Part
         Gender: Masc
+      stored: false
   gloss:
-    en: '-ūna, -īna: the sound masculine plural'
+    en: '-ūna: the sound masculine plural, nominative'
+  notes:
+    en: 'Its number and its case in one ending; its n stays with the article.'
+  allomorphs:
+  - form: ـُونَ
+- id: lexeme:mpl.nom.cons
+  realises:
+    Number: Plur
+    Case: Nom
+    Definite: Cons
+  'on':
+    at: after
+    pos:
+    - ADJ
+    - NOUN
+    stored: false
+    has:
+      Gender: Masc
+    or:
+    - pos:
+      - VERB
+      has:
+        VerbForm: Part
+        Gender: Masc
+      stored: false
+  gloss:
+    en: '-ū: the sound masculine plural, nominative, owned'
+  notes:
+    en: 'Its number and its case in one ending, and its construct state.'
   allomorphs:
   - form: ـُو
-    after:
-      feats:
-        Case: Nom
-        Definite: Cons
-  - form: ـِي
-    after:
-      feats:
-        Definite: Cons
-  - form: ـُونَ
-    after:
-      feats:
-        Case: Nom
+- id: lexeme:mpl.obl
+  realises:
+    Number: Plur
+    Case: Acc,Gen
+  'on':
+    at: after
+    pos:
+    - ADJ
+    - NOUN
+    stored: false
+    has:
+      Gender: Masc
+    or:
+    - pos:
+      - VERB
+      has:
+        VerbForm: Part
+        Gender: Masc
+      stored: false
+  gloss:
+    en: '-īna: the sound masculine plural, accusative or genitive'
+  notes:
+    en: 'Its number and its case in one ending; its n stays with the article.'
+  allomorphs:
   - form: ـِينَ
+- id: lexeme:mpl.obl.cons
+  realises:
+    Number: Plur
+    Case: Acc,Gen
+    Definite: Cons
+  'on':
+    at: after
+    pos:
+    - ADJ
+    - NOUN
+    stored: false
+    has:
+      Gender: Masc
+    or:
+    - pos:
+      - VERB
+      has:
+        VerbForm: Part
+        Gender: Masc
+      stored: false
+  gloss:
+    en: '-ī: the sound masculine plural, accusative or genitive, owned'
+  notes:
+    en: 'Its number and its case in one ending, and its construct state.'
+  allomorphs:
+  - form: ـِي
+- id: lexeme:mpl.sub
+  realises:
+    Gender: Masc
+    Number: Plur
+    Mood: Jus,Sub
+  'on':
+    at: after
+    has:
+      Aspect: Imp
+      Person: 2,3
+  gloss:
+    en: '-ū: men, several (subjunctive, jussive)'
+  notes:
+    en: 'Its mood in it: with no n, after a long vowel, the subjunctive and the jussive are one.'
+  allomorphs:
+  - form: "ـُوا۟"
 - id: lexeme:ms
   realises:
     Gender: Masc
@@ -1092,33 +1411,27 @@ lexemes:
     Case: Nom
   'on':
     at: after
-    needs:
-    - Number
-    pos: *id002
-    or:  # a verb only as its participle
+    pos:
+    - NOUN
+    - ADJ
+    - PROPN
+    has:
+      Number: Sing,Plur
+    or:
     - pos:
       - VERB
       has:
         VerbForm: Part
-      needs:
-      - Number
+        Number: Sing,Plur
   gloss:
     en: '-u: nominative'
   allomorphs:
-  - form: ''
-    after: *id003
-  - form: ''
-    after: *id004
-  - form: ''
-    after:
-      with:
-      - lexeme:poss-1sg
   - form: ـُ
 - id: lexeme:obj-1pl
   realises:
     Person[obj]: '1'
     Number[obj]: Plur
-  'on': &id006
+  'on':
     at: after
     complete: true
     pos:
@@ -1133,7 +1446,13 @@ lexemes:
   realises:
     Person[obj]: '1'
     Number[obj]: Sing
-  'on': *id006
+  'on':
+    at: after
+    complete: true
+    pos:
+    - VERB
+    has:
+      VerbForm: Fin
   gloss:
     en: me
   allomorphs:
@@ -1142,7 +1461,13 @@ lexemes:
   realises:
     Person[obj]: '2'
     Number[obj]: Dual
-  'on': *id006
+  'on':
+    at: after
+    complete: true
+    pos:
+    - VERB
+    has:
+      VerbForm: Fin
   gloss:
     en: your, you (two)
   allomorphs:
@@ -1152,7 +1477,13 @@ lexemes:
     Person[obj]: '2'
     Number[obj]: Plur
     Gender[obj]: Fem
-  'on': *id006
+  'on':
+    at: after
+    complete: true
+    pos:
+    - VERB
+    has:
+      VerbForm: Fin
   gloss:
     en: your, you (women)
   allomorphs:
@@ -1162,7 +1493,13 @@ lexemes:
     Person[obj]: '2'
     Number[obj]: Sing
     Gender[obj]: Fem
-  'on': *id006
+  'on':
+    at: after
+    complete: true
+    pos:
+    - VERB
+    has:
+      VerbForm: Fin
   gloss:
     en: your, you (a woman)
   allomorphs:
@@ -1172,7 +1509,13 @@ lexemes:
     Person[obj]: '2'
     Number[obj]: Plur
     Gender[obj]: Masc
-  'on': *id006
+  'on':
+    at: after
+    complete: true
+    pos:
+    - VERB
+    has:
+      VerbForm: Fin
   gloss:
     en: your, you (men)
   allomorphs:
@@ -1182,7 +1525,13 @@ lexemes:
     Person[obj]: '2'
     Number[obj]: Sing
     Gender[obj]: Masc
-  'on': *id006
+  'on':
+    at: after
+    complete: true
+    pos:
+    - VERB
+    has:
+      VerbForm: Fin
   gloss:
     en: your, you (a man)
   allomorphs:
@@ -1191,63 +1540,45 @@ lexemes:
   realises:
     Person[obj]: '3'
     Number[obj]: Dual
-  'on': *id006
+  'on':
+    at: after
+    complete: true
+    pos:
+    - VERB
+    has:
+      VerbForm: Fin
   gloss:
     en: their, them (two)
   allomorphs:
-  - form: هُمَا
-    after:
-      pos: ADP
-      with:
-      - lexeme:li
-  - form: هِمَا
-    after: &id007
-      endsIn: '{C}{I}'
-  - form: هِمَا
-    after: &id008
-      endsIn: '{C}{I}ي'
-  - form: هِمَا
-    after: &id009
-      endsIn: '{C}{I}ي{UI}'
-  - form: هِمَا
-    after: &id010
-      endsIn: '{C}{A}ي'
-  - form: هِمَا
-    after:
-      endsIn: '{C}{A}+?يْ'
   - form: هُمَا
 - id: lexeme:obj-3fpl
   realises:
     Person[obj]: '3'
     Number[obj]: Plur
     Gender[obj]: Fem
-  'on': *id006
+  'on':
+    at: after
+    complete: true
+    pos:
+    - VERB
+    has:
+      VerbForm: Fin
   gloss:
     en: their, them (women)
   allomorphs:
-  - form: هُنَّ
-    after:
-      pos: ADP
-      with:
-      - lexeme:li
-  - form: هِنَّ
-    after: *id007
-  - form: هِنَّ
-    after: *id008
-  - form: هِنَّ
-    after: *id009
-  - form: هِنَّ
-    after: *id010
-  - form: هِنَّ
-    after:
-      endsIn: '{C}{A}+?يْ'
-  - form: هُنَّ
+  - form: هُنَّ
 - id: lexeme:obj-3fs
   realises:
     Person[obj]: '3'
     Number[obj]: Sing
     Gender[obj]: Fem
-  'on': *id006
+  'on':
+    at: after
+    complete: true
+    pos:
+    - VERB
+    has:
+      VerbForm: Fin
   gloss:
     en: her
   allomorphs:
@@ -1257,59 +1588,74 @@ lexemes:
     Person[obj]: '3'
     Number[obj]: Plur
     Gender[obj]: Masc
-  'on': *id006
+  'on':
+    at: after
+    complete: true
+    pos:
+    - VERB
+    has:
+      VerbForm: Fin
   gloss:
     en: their, them (men)
   allomorphs:
-  - form: هُمْ
-    after:
-      pos: ADP
-      with:
-      - lexeme:li
-  - form: هِمْ
-    after: *id007
-  - form: هِمْ
-    after: *id008
-  - form: هِمْ
-    after: *id009
-  - form: هِمْ
-    after: *id010
-  - form: هِمْ
-    after:
-      endsIn: '{C}{A}+?يْ'
   - form: هُمْ
 - id: lexeme:obj-3ms
   realises:
     Person[obj]: '3'
     Number[obj]: Sing
     Gender[obj]: Masc
-  'on': *id006
+  'on':
+    at: after
+    complete: true
+    pos:
+    - VERB
+    has:
+      VerbForm: Fin
   gloss:
     en: his, him
   allomorphs:
   - form: هُ
-    after:
-      pos: ADP
-      with:
-      - lexeme:li
-  - form: هِ
-    after: *id007
-  - form: هِ
-    after: *id008
-  - form: هِ
-    after: *id009
-  - form: هِ
-    after: *id010
-  - form: هِ
-    after:
-      endsIn: '{C}{A}+?يْ'
-  - form: هُ
+- id: lexeme:obl
+  realises:
+    Case: Acc,Gen
+  'on':
+    at: after
+    pos:
+    - NOUN
+    - ADJ
+    has:
+      Number: Plur
+      Gender: Fem
+    lacks:
+    - lexeme:pl
+    or:
+    - pos:
+      - NOUN
+      - ADJ
+      has:
+        Number: Plur
+        InflClass[pl]: At
+    - pos:
+      - VERB
+      has:
+        VerbForm: Part
+        Number: Plur
+        Gender: Fem
+      lacks:
+      - lexeme:pl
+  gloss:
+    en: '-i: accusative or genitive of a plural in -āt'
+  notes:
+    en: 'The plurals in -āt have two cases (-ātu, -āti), so one ending says both.'
+  allomorphs:
+  - form: ـِ
 - id: lexeme:pass
   realises:
     Voice: Pass
   'on':
     at: after
-    pos: *id011
+    pos:
+    - VERB
   gloss:
     en: passive
   notes:
@@ -1326,7 +1672,9 @@ lexemes:
     at: after
     pos:
     - VERB
-  selects: *id012
+  selects:
+  - short
+  - stem
   gloss:
     en: '-nā: we (past)'
   notes:
@@ -1343,7 +1691,9 @@ lexemes:
     at: after
     pos:
     - VERB
-  selects: *id012
+  selects:
+  - short
+  - stem
   gloss:
     en: '-tu: I (past)'
   notes:
@@ -1360,7 +1710,9 @@ lexemes:
     at: after
     pos:
     - VERB
-  selects: *id012
+  selects:
+  - short
+  - stem
   gloss:
     en: '-tumā: you two (past)'
   notes:
@@ -1378,7 +1730,9 @@ lexemes:
     at: after
     pos:
     - VERB
-  selects: *id012
+  selects:
+  - short
+  - stem
   gloss:
     en: '-tunna: you, women (past)'
   notes:
@@ -1396,7 +1750,9 @@ lexemes:
     at: after
     pos:
     - VERB
-  selects: *id012
+  selects:
+  - short
+  - stem
   gloss:
     en: '-ti: you, a woman (past)'
   notes:
@@ -1414,7 +1770,9 @@ lexemes:
     at: after
     pos:
     - VERB
-  selects: *id012
+  selects:
+  - short
+  - stem
   gloss:
     en: '-tum: you, men (past)'
   notes:
@@ -1432,7 +1790,9 @@ lexemes:
     at: after
     pos:
     - VERB
-  selects: *id012
+  selects:
+  - short
+  - stem
   gloss:
     en: '-ta: you, a man (past)'
   notes:
@@ -1468,7 +1828,9 @@ lexemes:
     at: after
     pos:
     - VERB
-  selects: *id012
+  selects:
+  - short
+  - stem
   gloss:
     en: '-na: they, women (past)'
   notes:
@@ -1568,7 +1930,6 @@ lexemes:
   realises:
     Person[psor]: '1'
     Number[psor]: Plur
-    Definite: Cons
   feats:
     Definite: Def
   'on':
@@ -1579,24 +1940,28 @@ lexemes:
     pos:
     - NOUN
     - ADJ
-    - ADP
+    has:
+      Definite: Cons
     or:
+    - pos:
+      - ADP
+      complete: true
     - pos:
       - VERB
       has:
         VerbForm: Part
+        Definite: Cons
       complete: true
   gloss:
     en: our, us
   notes:
-    en: 'Its host is owned by it: the construct state (no article, no tanwīn, the dual''s and plural''s n gone) comes with it.'
+    en: Its host is owned by it, and stands in the construct state.
   allomorphs:
   - form: نَا
 - id: lexeme:poss-1sg
   realises:
     Person[psor]: '1'
     Number[psor]: Sing
-    Definite: Cons
   feats:
     Definite: Def
   'on':
@@ -1607,17 +1972,22 @@ lexemes:
     pos:
     - NOUN
     - ADJ
-    - ADP
+    has:
+      Definite: Cons
     or:
+    - pos:
+      - ADP
+      complete: true
     - pos:
       - VERB
       has:
         VerbForm: Part
+        Definite: Cons
       complete: true
   gloss:
     en: my, me
   notes:
-    en: 'Its host is owned by it: the construct state (no article, no tanwīn, the dual''s and plural''s n gone) comes with it.'
+    en: Its host is owned by it, and stands in the construct state.
   allomorphs:
   - form: نِي
     after:
@@ -1627,7 +1997,6 @@ lexemes:
   realises:
     Person[psor]: '2'
     Number[psor]: Dual
-    Definite: Cons
   feats:
     Definite: Def
   'on':
@@ -1638,17 +2007,22 @@ lexemes:
     pos:
     - NOUN
     - ADJ
-    - ADP
+    has:
+      Definite: Cons
     or:
+    - pos:
+      - ADP
+      complete: true
     - pos:
       - VERB
       has:
         VerbForm: Part
+        Definite: Cons
       complete: true
   gloss:
     en: your, you (two)
   notes:
-    en: 'Its host is owned by it: the construct state (no article, no tanwīn, the dual''s and plural''s n gone) comes with it.'
+    en: Its host is owned by it, and stands in the construct state.
   allomorphs:
   - form: كُمَا
 - id: lexeme:poss-2fpl
@@ -1656,7 +2030,6 @@ lexemes:
     Person[psor]: '2'
     Number[psor]: Plur
     Gender[psor]: Fem
-    Definite: Cons
   feats:
     Definite: Def
   'on':
@@ -1667,17 +2040,22 @@ lexemes:
     pos:
     - NOUN
     - ADJ
-    - ADP
+    has:
+      Definite: Cons
     or:
+    - pos:
+      - ADP
+      complete: true
     - pos:
       - VERB
       has:
         VerbForm: Part
+        Definite: Cons
       complete: true
   gloss:
     en: your, you (women)
   notes:
-    en: 'Its host is owned by it: the construct state (no article, no tanwīn, the dual''s and plural''s n gone) comes with it.'
+    en: Its host is owned by it, and stands in the construct state.
   allomorphs:
   - form: كُنَّ
 - id: lexeme:poss-2fs
@@ -1685,7 +2063,6 @@ lexemes:
     Person[psor]: '2'
     Number[psor]: Sing
     Gender[psor]: Fem
-    Definite: Cons
   feats:
     Definite: Def
   'on':
@@ -1696,17 +2073,22 @@ lexemes:
     pos:
     - NOUN
     - ADJ
-    - ADP
+    has:
+      Definite: Cons
     or:
+    - pos:
+      - ADP
+      complete: true
     - pos:
       - VERB
       has:
         VerbForm: Part
+        Definite: Cons
       complete: true
   gloss:
     en: your, you (a woman)
   notes:
-    en: 'Its host is owned by it: the construct state (no article, no tanwīn, the dual''s and plural''s n gone) comes with it.'
+    en: Its host is owned by it, and stands in the construct state.
   allomorphs:
   - form: كِ
 - id: lexeme:poss-2mpl
@@ -1714,7 +2096,6 @@ lexemes:
     Person[psor]: '2'
     Number[psor]: Plur
     Gender[psor]: Masc
-    Definite: Cons
   feats:
     Definite: Def
   'on':
@@ -1725,17 +2106,22 @@ lexemes:
     pos:
     - NOUN
     - ADJ
-    - ADP
+    has:
+      Definite: Cons
     or:
+    - pos:
+      - ADP
+      complete: true
     - pos:
       - VERB
       has:
         VerbForm: Part
+        Definite: Cons
       complete: true
   gloss:
     en: your, you (men)
   notes:
-    en: 'Its host is owned by it: the construct state (no article, no tanwīn, the dual''s and plural''s n gone) comes with it.'
+    en: Its host is owned by it, and stands in the construct state.
   allomorphs:
   - form: كُمْ
 - id: lexeme:poss-2ms
@@ -1743,7 +2129,6 @@ lexemes:
     Person[psor]: '2'
     Number[psor]: Sing
     Gender[psor]: Masc
-    Definite: Cons
   feats:
     Definite: Def
   'on':
@@ -1754,24 +2139,28 @@ lexemes:
     pos:
     - NOUN
     - ADJ
-    - ADP
+    has:
+      Definite: Cons
     or:
+    - pos:
+      - ADP
+      complete: true
     - pos:
       - VERB
       has:
         VerbForm: Part
+        Definite: Cons
       complete: true
   gloss:
     en: your, you (a man)
   notes:
-    en: 'Its host is owned by it: the construct state (no article, no tanwīn, the dual''s and plural''s n gone) comes with it.'
+    en: Its host is owned by it, and stands in the construct state.
   allomorphs:
   - form: كَ
 - id: lexeme:poss-3du
   realises:
     Person[psor]: '3'
     Number[psor]: Dual
-    Definite: Cons
   feats:
     Definite: Def
   'on':
@@ -1782,41 +2171,29 @@ lexemes:
     pos:
     - NOUN
     - ADJ
-    - ADP
+    has:
+      Definite: Cons
     or:
+    - pos:
+      - ADP
+      complete: true
     - pos:
       - VERB
       has:
         VerbForm: Part
+        Definite: Cons
       complete: true
   gloss:
     en: their, them (two)
   notes:
-    en: 'Its host is owned by it: the construct state (no article, no tanwīn, the dual''s and plural''s n gone) comes with it.'
+    en: Its host is owned by it, and stands in the construct state.
   allomorphs:
-  - form: هُمَا
-    after:
-      pos: ADP
-      with:
-      - lexeme:li
-  - form: هِمَا
-    after: *id007
-  - form: هِمَا
-    after: *id008
-  - form: هِمَا
-    after: *id009
-  - form: هِمَا
-    after: *id010
-  - form: هِمَا
-    after:
-      endsIn: '{C}{A}+?يْ'
   - form: هُمَا
 - id: lexeme:poss-3fpl
   realises:
     Person[psor]: '3'
     Number[psor]: Plur
     Gender[psor]: Fem
-    Definite: Cons
   feats:
     Definite: Def
   'on':
@@ -1827,41 +2204,29 @@ lexemes:
     pos:
     - NOUN
     - ADJ
-    - ADP
+    has:
+      Definite: Cons
     or:
+    - pos:
+      - ADP
+      complete: true
     - pos:
       - VERB
       has:
         VerbForm: Part
+        Definite: Cons
       complete: true
   gloss:
     en: their, them (women)
   notes:
-    en: 'Its host is owned by it: the construct state (no article, no tanwīn, the dual''s and plural''s n gone) comes with it.'
+    en: Its host is owned by it, and stands in the construct state.
   allomorphs:
-  - form: هُنَّ
-    after:
-      pos: ADP
-      with:
-      - lexeme:li
-  - form: هِنَّ
-    after: *id007
-  - form: هِنَّ
-    after: *id008
-  - form: هِنَّ
-    after: *id009
-  - form: هِنَّ
-    after: *id010
-  - form: هِنَّ
-    after:
-      endsIn: '{C}{A}+?يْ'
-  - form: هُنَّ
+  - form: هُنَّ
 - id: lexeme:poss-3fs
   realises:
     Person[psor]: '3'
     Number[psor]: Sing
     Gender[psor]: Fem
-    Definite: Cons
   feats:
     Definite: Def
   'on':
@@ -1872,17 +2237,22 @@ lexemes:
     pos:
     - NOUN
     - ADJ
-    - ADP
+    has:
+      Definite: Cons
     or:
+    - pos:
+      - ADP
+      complete: true
     - pos:
       - VERB
       has:
         VerbForm: Part
+        Definite: Cons
       complete: true
   gloss:
     en: her
   notes:
-    en: 'Its host is owned by it: the construct state (no article, no tanwīn, the dual''s and plural''s n gone) comes with it.'
+    en: Its host is owned by it, and stands in the construct state.
   allomorphs:
   - form: هَا
 - id: lexeme:poss-3mpl
@@ -1890,7 +2260,6 @@ lexemes:
     Person[psor]: '3'
     Number[psor]: Plur
     Gender[psor]: Masc
-    Definite: Cons
   feats:
     Definite: Def
   'on':
@@ -1901,41 +2270,29 @@ lexemes:
     pos:
     - NOUN
     - ADJ
-    - ADP
+    has:
+      Definite: Cons
     or:
+    - pos:
+      - ADP
+      complete: true
     - pos:
       - VERB
       has:
         VerbForm: Part
+        Definite: Cons
       complete: true
   gloss:
     en: their, them (men)
   notes:
-    en: 'Its host is owned by it: the construct state (no article, no tanwīn, the dual''s and plural''s n gone) comes with it.'
+    en: Its host is owned by it, and stands in the construct state.
   allomorphs:
-  - form: هُمْ
-    after:
-      pos: ADP
-      with:
-      - lexeme:li
-  - form: هِمْ
-    after: *id007
-  - form: هِمْ
-    after: *id008
-  - form: هِمْ
-    after: *id009
-  - form: هِمْ
-    after: *id010
-  - form: هِمْ
-    after:
-      endsIn: '{C}{A}+?يْ'
   - form: هُمْ
 - id: lexeme:poss-3ms
   realises:
     Person[psor]: '3'
     Number[psor]: Sing
     Gender[psor]: Masc
-    Definite: Cons
   feats:
     Definite: Def
   'on':
@@ -1946,41 +2303,31 @@ lexemes:
     pos:
     - NOUN
     - ADJ
-    - ADP
+    has:
+      Definite: Cons
     or:
+    - pos:
+      - ADP
+      complete: true
     - pos:
       - VERB
       has:
         VerbForm: Part
+        Definite: Cons
       complete: true
   gloss:
     en: his, him
   notes:
-    en: 'Its host is owned by it: the construct state (no article, no tanwīn, the dual''s and plural''s n gone) comes with it.'
+    en: Its host is owned by it, and stands in the construct state.
   allomorphs:
-  - form: هُ
-    after:
-      pos: ADP
-      with:
-      - lexeme:li
-  - form: هِ
-    after: *id007
-  - form: هِ
-    after: *id008
-  - form: هِ
-    after: *id009
-  - form: هِ
-    after: *id010
-  - form: هِ
-    after:
-      endsIn: '{C}{A}+?يْ'
   - form: هُ
 - id: lexeme:ptcp
   realises:
     VerbForm: Part
   'on':
     at: after
-    pos: *id011
+    pos:
+    - VERB
   requires:
   - Gender
   - Number
@@ -2067,6 +2414,17 @@ lexemes:
     has:
       Aspect: Imp
       Mood: Ind
+    or:  # -na says every mood
+    - complete: true
+      has:
+        Aspect: Imp
+        Mood: Ind,Jus,Sub
+      lacks:
+      - lexeme:sub
+      - lexeme:jus
+      - lexeme:du.sub
+      - lexeme:mpl.sub
+      - lexeme:fs.sub
   gloss:
     en: 'sa-: will'
   form: سَ
@@ -2094,8 +2452,7 @@ lexemes:
   pos: NOUN
   feats:
     Gender: Fem
-  classes:
-  - diptote
+    InflClass[sg]: Dip
   gloss:
     en: desert
   form: صَحْرَاء
@@ -2179,30 +2536,11 @@ lexemes:
     at: after
     needs:
     - Number
-    has: *id005
+    has:
+      Aspect: Imp
   gloss:
-    en: subjunctive
+    en: '-a: subjunctive'
   allomorphs:
-  - form: ''
-    after:
-      feats:
-        Number: Dual
-  - form: "ا\u06df"
-    after:
-      feats:
-        Gender: Masc
-        Number: Plur
-  - form: ''
-    after:
-      feats:
-        Person: '2'
-        Gender: Fem
-        Number: Sing
-  - form: ''
-    after:
-      feats:
-        Gender: Fem
-        Number: Plur
   - form: ـَ
 - id: lexeme:taallama
   gloss:

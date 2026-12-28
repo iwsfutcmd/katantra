@@ -1689,10 +1689,12 @@ export interface MergeConditions {
  * has and which names every feature the lexeme brings (kitāb's plural kutub for every plural cell; never akbar's
  * feminine kubrā for its plural, kubrayāt); a stem its pattern gives for such values (apc dafter: dafeter, the plural of
  * its CaCCaC); or its own form, where it is cited with them (apc wlad, children). A listed one counts only with blocking on.
+ * `some`: a form that names any of the features (`stored: false`): arb's -ūna brings a case with its number, and is refused
+ * where the word lists its plural, whatever the case.
  */
-const storesFor = (base: Lexeme, lexeme: Lexeme, word: UdFeatures, blocking: boolean, stems: CompiledLanguage["stems"]): boolean => {
+const storesFor = (base: Lexeme, lexeme: Lexeme, word: UdFeatures, blocking: boolean, stems: CompiledLanguage["stems"], some = false): boolean => {
   const brought = Object.entries(lexeme.realises ?? {});
-  const covers = (feats: UdFeatures | undefined): boolean => feats !== undefined && brought.every(([k]) => feats[k] !== undefined) && hasValues(word, feats);
+  const covers = (feats: UdFeatures | undefined): boolean => feats !== undefined && (some ? brought.some(([k]) => feats[k] !== undefined) : brought.every(([k]) => feats[k] !== undefined)) && hasValues(word, feats);
   const radicals = typeof base.form === "object" && "radicals" in base.form ? base.form : undefined;
   return (
     (base.forms ?? []).some((f) => (f.form !== undefined || f.stem !== undefined) && f.before === undefined && (blocking || f.status === "pinned") && covers(f.feats)) ||
@@ -1746,7 +1748,7 @@ const TAKES: Verdict = { kind: "takes" };
 /** What one host's conditions say of the finished word (`verdictOf`); a phrase's word reads its host's phrase so (core `realisePhrase`). */
 export const hostVerdict = (base: Lexeme, lexeme: Lexeme, c: MergeConditions, others: UdFeatures, word: UdFeatures, required: ReadonlySet<string>, blocking: boolean, stems: CompiledLanguage["stems"], ids: ReadonlySet<string> = new Set()): Verdict => {
   if (c.pos !== undefined && (base.pos === undefined || !c.pos.includes(base.pos))) return { kind: "refuses", error: { kind: "attach", lexeme: lexeme.id, pos: c.pos } };
-  if (c.stored !== undefined && storesFor(base, lexeme, word, blocking, stems) !== c.stored) return { kind: "refuses", error: { kind: "attach", lexeme: lexeme.id, stored: c.stored } };
+  if (c.stored !== undefined && storesFor(base, lexeme, word, blocking, stems, !c.stored) !== c.stored) return { kind: "refuses", error: { kind: "attach", lexeme: lexeme.id, stored: c.stored } };
   // Government by lexeme (#97): the host's base lists the word's base (yue 書 lists 本 under `classifiers`).
   if (c.listed !== undefined && !(base[c.listed] ?? []).some((id) => lexemeId(id) === lexemeId(lexeme.id))) return { kind: "refuses", error: { kind: "attach", lexeme: lexeme.id, listed: c.listed } };
   // A `lacks` names a feature another lexeme brings, or a lexeme the word has (`ids`: chg -dur never with -mu).

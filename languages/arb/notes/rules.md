@@ -33,14 +33,14 @@ only onto one that stores none (`on.stored`). REVIEW.
     number at once (`perf-1sg` -tu … `perf-3fpl` -na), on the perfect stem;
   - the imperfect's five prefixes, each bringing the imperfect (VerbForm=Fin, Aspect=Imp) with its person (`impf-1sg`
     ʾa-, `impf-1pl` na-, `impf-2` ta-, `impf-3` ya-, `impf-3f` ta-: she, they two women) and requiring a mood, and a
-    number where it brings none; on the imperfect stem. Then its endings (`ms` ∅, `sg` ∅ after she's ta-, `fs` -ī,
-    `du` -ā, `mpl` -ū, `fpl` -na) and its moods (`ind` -u, -na after -ū and -ī, -ni after -ā, nothing after -na;
-    `sub` -a, nothing after a long vowel, an unsaid alif after -ū; `jus` no vowel, the same after a long vowel);
-  - `imp` (∅: Mood=Imp, Person=2; needs Number), the verb's one null lexeme for its tense and mood (the owner,
+    number where it brings none; on the imperfect stem. Then a zero number (`ms`, and `sg`
+    after she's ta-) with a mood (`ind` -u, `sub` -a, `jus` no vowel), or one ending that says both: `du.ind` -āni,
+    `mpl.ind` -ūna, `fs.ind` -īna; `du.sub` -ā, `mpl.sub` -ū, `fs.sub` -ī, subjunctive and jussive; `fpl.impf` -na, any mood;
+  - `imp` (∅: Mood=Imp, Person=2; needs Number: `ms` ∅, `fs` -ī, `du` -ā, `mpl` -ū, `fpl` -na), the verb's one null lexeme for its tense and mood (the owner,
     2026-11-26/27): no prefix where the imperfect has one, on the command stem, the jussive without its prefix;
   - `ptcp` (∅: VerbForm=Part; needs Gender, Number, Case, Definite: a pattern with no sound of its own) and `pass` (∅:
     Voice=Pass).
-  So يَكْتُبُونَ is ya- + katab + -ū + ind; كُتِبْتُ is katab + pass + -tu; اُكْتُبْ is katab + imp + ms.
+  So يَكْتُبُونَ is ya- + katab + -ūna; كُتِبْتُ is katab + pass + -tu; اُكْتُبْ is katab + imp + ms.
 - **Stems** (language.yaml `stems`): a template per Form, root class and the word's values (a template's `feats`,
   new with this language: the passive's stem differs in the perfect and the imperfect). An imperfect stem begins with
   the prefix's vowel (ya-, yu-), which the person prefix takes. The perfect's endings that begin with a consonant
@@ -59,17 +59,18 @@ only onto one that stores none (`on.stored`). REVIEW.
 - **A noun is its stem and its own gender** (كِتَاب Masc; سَيَّارَة Fem); one that takes either (muʿallim, ṭālib)
   stores none and `chooses` it. An adjective stores none. A name stores its gender and its number. NOUN requires
   Number, Case and Definite; ADJ Gender too; a name Case and Definite; a participle (a verb's `ptcp`) all four.
-- **Lexemes**: `masc` ∅, `fem` -a(t) ة; `sing` ∅, `dual` (its case in it: -āni, -ayni; -ā, -ay in the construct
-  state), `mpl-sound` (-ūna, -īna; -ū, -ī), `fpl-sound` -āt, `pl` ∅ (a broken plural: the word's listed plural
-  stands for it, kutub); `nom` -u, `acc` -a, `gen` -i; `indef` (tanwīn: the case vowel doubled, -an with its alif
-  but after ة and ءا), `al` the article, `cons` the construct state ∅. A word's own values count: no feminine onto
+- **Lexemes**: `masc` ∅, `fem` -a(t) ة; `sing` ∅, `fpl-sound` -āt, `pl` ∅ (a broken plural: the word's listed plural
+  stands for it, kutub); `nom` -u, `acc` -a, `gen` -i; `indef` -n (tanwīn), `al` the article, `cons` the construct state ∅.
+  The dual and the sound masculine plural say number and case in one ending, and have another where the word is owned:
+  `dual.nom` -āni, `dual.obl` -ayni, `dual.nom.cons` -ā, `dual.obl.cons` -ay; `mpl.nom` -ūna, `mpl.obl` -īna,
+  `mpl.nom.cons` -ū, `mpl.obl.cons` -ī; with no article they take `indef.0` ∅. A word's own values count: no feminine onto
   a feminine noun (`twice`).
 - **On a verb** the gender, number, case and state endings and the article merge only with its participle (`on.or`, as
   apc's): al-kātibu, never al- or -u on yaktubu. `imp` lacks a Voice: Arabic has no passive imperative.
-- **What the allomorphs say** (a condition's `with`, new with this language: the token writes that lexeme): no case
-  vowel after the dual's or the sound plural's ending; the feminine plural's accusative is its genitive (and a listed
-  plural in -āt, class `plural-at`: banātin); a diptote (class `diptote`, or `diptote-plural` for a broken plural
-  like madāris) has no tanwīn and an indefinite genitive in -a; -ī "my" takes the case vowel's place.
+- **Two cases**: a plural in -āt (fpl-sound; or a listed one, `InflClass[pl]: At`: banāt) has `nom` -u and `obl` -i,
+  accusative and genitive. A diptote (`InflClass[sg]: Dip`; `InflClass[pl]: Dip` for a broken plural like madāris) has one
+  ending for its case and its indefinite state, `dip.nom` -u and `dip.obl` -a, and otherwise the three cases of any noun.
+  An ending of two cases brings both (`Case: Acc,Gen`), so bi-, li- and ka- take it, though never a plain accusative.
 - **Rules**: the article's l doubled into a sun letter (ash-shams), its alif unsaid after a proclitic (bi-l-bayt) and
   unwritten after li- (li-l-bayt; li-l-lugha with one l between them); the feminine's ة gone before -āt and t before
   any other ending (sayyāratuhu); -āʾ's hamza w before the dual and the feminine plural (ṣaḥrāwāni, samāwāt); the
@@ -82,16 +83,33 @@ only onto one that stores none (`on.stored`). REVIEW.
   each a lexeme bringing `Person[psor]` or `Person[obj]` with its number and gender. -hu, -humā, -hum, -hunna are
   -hi … after i, ī or ay (fīhi, ʿalayhi, kitābihi, yarmīhi); -ī is -nī after min and ʿan (minnī), and on verbs
   (katabanī). A possessive suffix merges onto a verb only as its participle (`on.or`: kātibuhu, never kataba +
-  `poss-3ms`). It brings the construct state itself (`Definite=Cons`: kitābuhu, kitābāya), so it merges
-  onto no word with the article or tanwīn (`twice`); `cons` is the construct state of a noun owned by the next one
-  (kitābu l-waladi). The suffix merges onto a word it leaves complete.
-- **Rules**: li- before a suffix is la- (lahu, but lī); ʿalā and ilā end in ay before one (ʿalayhi); the plural's
+  `poss-3ms`). It merges onto a word in the construct state (`Definite=Cons`: kitāb + sing + nom + cons + -hu, kitāb + dual.nom.cons +
+  -ya), as a noun owned by the next one stands in it (kitābu l-waladi), so onto none with the article or tanwīn. The suffix merges onto a word it leaves complete.
+- **Rules**: the h's u is i after i, ī and ay (`rule:arb-hu`), so -hu, -humā, -hum, -hunna are one lexeme each; -ī takes the
+  place of the case vowel before it; li- before a suffix is la- (lahu, but lī), and so keeps the u; ʿalā and ilā end in ay before one (ʿalayhi); the plural's
   unsaid alif goes before an object suffix (katabūhu), and -tum is -tumū (katabtumūhu); a defective verb's long
   vowel before a suffix (yarmīhi).
 - **Proclitics** (lexemes of the token, before its base): bi-, li-, ka- (onto a genitive), wa-, fa-, sa- (onto an
   imperfect indicative: sayaktubu).
 - **Free words**: the independent and demonstrative pronouns (ʾanā … hāʾulāʾi), the relatives (alladhī, allatī),
   the prepositions fī, min, ʿan, ʿalā, ilā, maʿa, ʿinda, the particles lā, lam, lan, qad: complete alone.
+
+## No ending chosen by its neighbour (ADR 0167, #9, 2026-12-28)
+
+What the owner decided for arb on 2026-12-02, built. 50 allomorphs read another lexeme of their word; none does now. Every
+cell of [verbs.md](verbs.md), [nominals.md](nominals.md) and [phrases.md](phrases.md) was written before and after: none differs.
+
+- **What sound explains stays one ending** (the owner's condition): tanwīn is -n after any case vowel, and the four signs are
+  `rule:arb-tanwin`'s; -hu after i, ī, ay is `rule:arb-hu`'s; a hamza after ā is w before a noun's -ā and -ay (ṣaḥrāwāni).
+- **What it does not is one lexeme for both values.** yaktubāni beside yaktuba: an indicative -u after -ā would leave -ā or
+  -āʾu, never -āni, and yaktubna has no mood at all. kitābāni keeps its n after the article where kitābun loses it
+  (al-kitābāni, al-kitābu), so that n is no tanwīn. sayyārātin and ʾaḥmara: after the same consonants bayta has -a and
+  baytin -i, so the word's class, not a sound, takes a case away.
+- **One ending for two values** (`Acc,Gen`, `Jus,Sub`, `Ind,Jus,Sub`) is one lexeme, as grc's `dir.sg` is.
+  Beside such a noun an adjective with an ending for each may be either: it lists the one meant (phrases.md).
+- **Left as they were**: the stem a person ending takes (`selects`: qultu, qāla), which stays with the verb. The imperative's
+  -ū, -ā, -ī are lexemes apart from the subjunctive's, which sound the same: `imp` brings the mood there, and a word's value is
+  brought once.
 
 ## The spelling (languages/arb/orthographies/arb-Arab.standard.yaml)
 
@@ -112,8 +130,8 @@ a sukun is on the line whatever its case vowel (ḥamrāʾu, samāʾi); the tanw
 5. **Gender is not required** of a finite verb: the first person and the dual say none.
 6. **What is listed**: akala's imperative kul (akhadha's khudh and amara's mur when they are added); each broken
    plural, and a colour adjective's feminine (ḥamrāʾ) and an elative's (kubrā).
-7. **Diptotes by class**: a word's class says it (`diptote`, `diptote-plural` for its broken plural), not its shape
-   (mafāʿil): the shape would need no class, at the cost of a pattern that also matches words that are not.
+7. **Diptotes by a feature**: the word's entry says it (UD's `InflClass`, for its singular and for its plural: `InflClass[sg]`,
+   `InflClass[pl]`; the brackets are ours), not its shape (mafāʿil): the shape would need no feature, at the cost of a pattern that also matches words that are not.
 8. **Pronoun suffixes' features**: `Person[psor]` and `Person[obj]` (UD has the first; the second is ours).
 9. **wa- and fa- beside sa- or bi-**: all four merge onto a complete word, so nothing says which is outermost;
     the explorer writes them as picked, and the engine takes sa-wa-yaktubu as well as wa-sa-yaktubu. A conjunction

@@ -3,13 +3,13 @@
 Written by tools/notes/arb-nominals.ts from languages/arb: never by hand. Each cell
 is the word merged with its lexemes (ADR 0158), vocalized, then as written. Every form is REVIEW (languages/arb/notes/rules.md).
 
-## ahmad (PROPN, diptote): Ahmad
+## ahmad (PROPN): Ahmad
 
 | | | nominative | accusative | genitive |
 |---|---|---|---|---|
 |  name | indefinite | أَحْمَدُ أحمد | أَحْمَدَ أحمد | أَحْمَدَ أحمد |
 
-## ahmar (ADJ, diptote): red
+## ahmar (ADJ): red
 
 | | | nominative | accusative | genitive |
 |---|---|---|---|---|
@@ -32,7 +32,7 @@ is the word merged with its lexemes (ADR 0158), vocalized, then as written. Ever
 | fem several | definite | اَلْحُمْرُ الحمر | اَلْحُمْرَ الحمر | اَلْحُمْرِ الحمر |
 | fem several | construct | حُمْرُ حمر | حُمْرَ حمر | حُمْرِ حمر |
 
-## akbar (ADJ, diptote): bigger, biggest
+## akbar (ADJ): bigger, biggest
 
 | | | nominative | accusative | genitive |
 |---|---|---|---|---|
@@ -92,7 +92,7 @@ is the word merged with its lexemes (ADR 0158), vocalized, then as written. Ever
 |  several | definite | اَلْبُيُوتُ البيوت | اَلْبُيُوتَ البيوت | اَلْبُيُوتِ البيوت |
 |  several | construct | بُيُوتُ بيوت | بُيُوتَ بيوت | بُيُوتِ بيوت |
 
-## bint (NOUN, plural-at): girl, daughter
+## bint (NOUN): girl, daughter
 
 | | | nominative | accusative | genitive |
 |---|---|---|---|---|
@@ -106,7 +106,7 @@ is the word merged with its lexemes (ADR 0158), vocalized, then as written. Ever
 |  several | definite | اَلْبَنَاتُ البنات | اَلْبَنَاتِ البنات | اَلْبَنَاتِ البنات |
 |  several | construct | بَنَاتُ بنات | بَنَاتِ بنات | بَنَاتِ بنات |
 
-## fatima (PROPN, diptote): Fatima
+## fatima (PROPN): Fatima
 
 | | | nominative | accusative | genitive |
 |---|---|---|---|---|
@@ -223,7 +223,7 @@ is the word merged with its lexemes (ADR 0158), vocalized, then as written. Ever
 |  several | definite | اَللُّغَاتُ اللغات | اَللُّغَاتِ اللغات | اَللُّغَاتِ اللغات |
 |  several | construct | لُغَاتُ لغات | لُغَاتِ لغات | لُغَاتِ لغات |
 
-## madrasa (NOUN, diptote-plural): school
+## madrasa (NOUN): school
 
 | | | nominative | accusative | genitive |
 |---|---|---|---|---|
@@ -274,7 +274,7 @@ is the word merged with its lexemes (ADR 0158), vocalized, then as written. Ever
 | fem several | definite | اَلْمَشْغُولَاتُ المشغولات | اَلْمَشْغُولَاتِ المشغولات | اَلْمَشْغُولَاتِ المشغولات |
 | fem several | construct | مَشْغُولَاتُ مشغولات | مَشْغُولَاتِ مشغولات | مَشْغُولَاتِ مشغولات |
 
-## misr (PROPN, diptote): Egypt
+## misr (PROPN): Egypt
 
 | | | nominative | accusative | genitive |
 |---|---|---|---|---|
@@ -388,7 +388,7 @@ is the word merged with its lexemes (ADR 0158), vocalized, then as written. Ever
 | fem several | definite | اَلصَّغِيرَاتُ الصغيرات | اَلصَّغِيرَاتِ الصغيرات | اَلصَّغِيرَاتِ الصغيرات |
 | fem several | construct | صَغِيرَاتُ صغيرات | صَغِيرَاتِ صغيرات | صَغِيرَاتِ صغيرات |
 
-## sahra (NOUN, diptote): desert
+## sahra (NOUN): desert
 
 | | | nominative | accusative | genitive |
 |---|---|---|---|---|

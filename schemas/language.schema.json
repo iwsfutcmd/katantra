@@ -1212,7 +1212,7 @@
           "$ref": "common.schema.json#/$defs/UdFeatures"
         },
         "with": {
-          "description": "Of an allomorph or a rewrite: the token writes each of these lexemes (ADR 0158: a rule where lexemes meet). arb's case vowel is nothing in a word with the dual's or the sound plural's ending, which says the case itself.",
+          "description": "Of an allomorph or a rewrite: the token writes each of these lexemes (ADR 0158: a rule where lexemes meet). arb's article loses its alif after li-.",
           "type": "array",
           "minItems": 1,
           "uniqueItems": true,

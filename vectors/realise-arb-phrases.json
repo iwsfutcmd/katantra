@@ -106,7 +106,7 @@
       "n": 1,
       "added": [],
       "realisation": {
-       "form": "كِتَابً+ا"
+       "form": "كِتَابًا"
       }
      },
      {
@@ -118,7 +118,7 @@
        "lexeme:indef"
       ],
       "realisation": {
-       "form": "جَدِيدً+ا"
+       "form": "جَدِيدًا"
       }
      }
     ]
@@ -387,13 +387,10 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:dual"
+        "lexeme": "lexeme:dual.nom"
        },
        {
-        "lexeme": "lexeme:nom"
-       },
-       {
-        "lexeme": "lexeme:indef"
+        "lexeme": "lexeme:indef.0"
        }
       ]
      },
@@ -423,9 +420,8 @@
       "n": 2,
       "added": [
        "lexeme:masc",
-       "lexeme:dual",
-       "lexeme:nom",
-       "lexeme:indef"
+       "lexeme:dual.nom",
+       "lexeme:indef.0"
       ],
       "realisation": {
        "form": "جَدِيدَ+انِ"
@@ -433,7 +429,7 @@
      }
     ]
    },
-   "note": "كِتَابَانِ جَدِيدَانِ (*kitab,dual,nom,indef jadid>1:amod)."
+   "note": "كِتَابَانِ جَدِيدَانِ (*kitab,dual.nom,indef.0 jadid>1:amod)."
   },
   {
    "id": "realise/arb/phrase/kitab-jadid/two/indefinite/acc",
@@ -449,13 +445,10 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:dual"
+        "lexeme": "lexeme:dual.obl"
        },
        {
-        "lexeme": "lexeme:acc"
-       },
-       {
-        "lexeme": "lexeme:indef"
+        "lexeme": "lexeme:indef.0"
        }
       ]
      },
@@ -485,9 +478,8 @@
       "n": 2,
       "added": [
        "lexeme:masc",
-       "lexeme:dual",
-       "lexeme:acc",
-       "lexeme:indef"
+       "lexeme:dual.obl",
+       "lexeme:indef.0"
       ],
       "realisation": {
        "form": "جَدِيدَ+يْنِ"
@@ -495,7 +487,7 @@
      }
     ]
    },
-   "note": "كِتَابَيْنِ جَدِيدَيْنِ (*kitab,dual,acc,indef jadid>1:amod)."
+   "note": "كِتَابَيْنِ جَدِيدَيْنِ (*kitab,dual.obl,indef.0 jadid>1:amod)."
   },
   {
    "id": "realise/arb/phrase/kitab-jadid/two/indefinite/gen",
@@ -511,13 +503,10 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:dual"
+        "lexeme": "lexeme:dual.obl"
        },
        {
-        "lexeme": "lexeme:gen"
-       },
-       {
-        "lexeme": "lexeme:indef"
+        "lexeme": "lexeme:indef.0"
        }
       ]
      },
@@ -547,9 +536,8 @@
       "n": 2,
       "added": [
        "lexeme:masc",
-       "lexeme:dual",
-       "lexeme:gen",
-       "lexeme:indef"
+       "lexeme:dual.obl",
+       "lexeme:indef.0"
       ],
       "realisation": {
        "form": "جَدِيدَ+يْنِ"
@@ -557,7 +545,7 @@
      }
     ]
    },
-   "note": "كِتَابَيْنِ جَدِيدَيْنِ (*kitab,dual,gen,indef jadid>1:amod)."
+   "note": "كِتَابَيْنِ جَدِيدَيْنِ (*kitab,dual.obl,indef.0 jadid>1:amod)."
   },
   {
    "id": "realise/arb/phrase/kitab-jadid/two/definite/nom",
@@ -576,10 +564,7 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:dual"
-       },
-       {
-        "lexeme": "lexeme:nom"
+        "lexeme": "lexeme:dual.nom"
        }
       ]
      },
@@ -610,8 +595,7 @@
       "added": [
        "lexeme:al",
        "lexeme:masc",
-       "lexeme:dual",
-       "lexeme:nom"
+       "lexeme:dual.nom"
       ],
       "realisation": {
        "form": "اَلْ+جَدِيدَ+انِ"
@@ -619,7 +603,7 @@
      }
     ]
    },
-   "note": "اَلْكِتَابَانِ اَلْجَدِيدَانِ (al,*kitab,dual,nom jadid>1:amod)."
+   "note": "اَلْكِتَابَانِ اَلْجَدِيدَانِ (al,*kitab,dual.nom jadid>1:amod)."
   },
   {
    "id": "realise/arb/phrase/kitab-jadid/two/definite/acc",
@@ -638,10 +622,7 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:dual"
-       },
-       {
-        "lexeme": "lexeme:acc"
+        "lexeme": "lexeme:dual.obl"
        }
       ]
      },
@@ -672,8 +653,7 @@
       "added": [
        "lexeme:al",
        "lexeme:masc",
-       "lexeme:dual",
-       "lexeme:acc"
+       "lexeme:dual.obl"
       ],
       "realisation": {
        "form": "اَلْ+جَدِيدَ+يْنِ"
@@ -681,7 +661,7 @@
      }
     ]
    },
-   "note": "اَلْكِتَابَيْنِ اَلْجَدِيدَيْنِ (al,*kitab,dual,acc jadid>1:amod)."
+   "note": "اَلْكِتَابَيْنِ اَلْجَدِيدَيْنِ (al,*kitab,dual.obl jadid>1:amod)."
   },
   {
    "id": "realise/arb/phrase/kitab-jadid/two/definite/gen",
@@ -700,10 +680,7 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:dual"
-       },
-       {
-        "lexeme": "lexeme:gen"
+        "lexeme": "lexeme:dual.obl"
        }
       ]
      },
@@ -734,8 +711,7 @@
       "added": [
        "lexeme:al",
        "lexeme:masc",
-       "lexeme:dual",
-       "lexeme:gen"
+       "lexeme:dual.obl"
       ],
       "realisation": {
        "form": "اَلْ+جَدِيدَ+يْنِ"
@@ -743,7 +719,7 @@
      }
     ]
    },
-   "note": "اَلْكِتَابَيْنِ اَلْجَدِيدَيْنِ (al,*kitab,dual,gen jadid>1:amod)."
+   "note": "اَلْكِتَابَيْنِ اَلْجَدِيدَيْنِ (al,*kitab,dual.obl jadid>1:amod)."
   },
   {
    "id": "realise/arb/phrase/kitab-jadid/several/indefinite/nom",
@@ -850,7 +826,7 @@
       "n": 1,
       "added": [],
       "realisation": {
-       "form": "كُتُبً+ا"
+       "form": "كُتُبًا"
       }
      },
      {
@@ -1168,8 +1144,7 @@
       "added": [
        "lexeme:fem",
        "lexeme:sing",
-       "lexeme:nom",
-       "lexeme:indef"
+       "lexeme:dip.nom"
       ],
       "realisation": {
        "form": "حَمْرَاءُ"
@@ -1230,8 +1205,7 @@
       "added": [
        "lexeme:fem",
        "lexeme:sing",
-       "lexeme:acc",
-       "lexeme:indef"
+       "lexeme:dip.obl"
       ],
       "realisation": {
        "form": "حَمْرَاءَ"
@@ -1292,8 +1266,7 @@
       "added": [
        "lexeme:fem",
        "lexeme:sing",
-       "lexeme:gen",
-       "lexeme:indef"
+       "lexeme:dip.obl"
       ],
       "realisation": {
        "form": "حَمْرَاءَ"
@@ -1503,13 +1476,10 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:dual"
+        "lexeme": "lexeme:dual.nom"
        },
        {
-        "lexeme": "lexeme:nom"
-       },
-       {
-        "lexeme": "lexeme:indef"
+        "lexeme": "lexeme:indef.0"
        }
       ]
      },
@@ -1539,9 +1509,8 @@
       "n": 2,
       "added": [
        "lexeme:fem",
-       "lexeme:dual",
-       "lexeme:nom",
-       "lexeme:indef"
+       "lexeme:dual.nom",
+       "lexeme:indef.0"
       ],
       "realisation": {
        "form": "حَمْرَاوَ+انِ"
@@ -1549,7 +1518,7 @@
      }
     ]
    },
-   "note": "سَيَّارَتَانِ حَمْرَاوَانِ (*sayyara,dual,nom,indef ahmar>1:amod)."
+   "note": "سَيَّارَتَانِ حَمْرَاوَانِ (*sayyara,dual.nom,indef.0 ahmar>1:amod)."
   },
   {
    "id": "realise/arb/phrase/sayyara-ahmar/two/indefinite/acc",
@@ -1565,13 +1534,10 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:dual"
+        "lexeme": "lexeme:dual.obl"
        },
        {
-        "lexeme": "lexeme:acc"
-       },
-       {
-        "lexeme": "lexeme:indef"
+        "lexeme": "lexeme:indef.0"
        }
       ]
      },
@@ -1601,9 +1567,8 @@
       "n": 2,
       "added": [
        "lexeme:fem",
-       "lexeme:dual",
-       "lexeme:acc",
-       "lexeme:indef"
+       "lexeme:dual.obl",
+       "lexeme:indef.0"
       ],
       "realisation": {
        "form": "حَمْرَاوَ+يْنِ"
@@ -1611,7 +1576,7 @@
      }
     ]
    },
-   "note": "سَيَّارَتَيْنِ حَمْرَاوَيْنِ (*sayyara,dual,acc,indef ahmar>1:amod)."
+   "note": "سَيَّارَتَيْنِ حَمْرَاوَيْنِ (*sayyara,dual.obl,indef.0 ahmar>1:amod)."
   },
   {
    "id": "realise/arb/phrase/sayyara-ahmar/two/indefinite/gen",
@@ -1627,13 +1592,10 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:dual"
+        "lexeme": "lexeme:dual.obl"
        },
        {
-        "lexeme": "lexeme:gen"
-       },
-       {
-        "lexeme": "lexeme:indef"
+        "lexeme": "lexeme:indef.0"
        }
       ]
      },
@@ -1663,9 +1625,8 @@
       "n": 2,
       "added": [
        "lexeme:fem",
-       "lexeme:dual",
-       "lexeme:gen",
-       "lexeme:indef"
+       "lexeme:dual.obl",
+       "lexeme:indef.0"
       ],
       "realisation": {
        "form": "حَمْرَاوَ+يْنِ"
@@ -1673,7 +1634,7 @@
      }
     ]
    },
-   "note": "سَيَّارَتَيْنِ حَمْرَاوَيْنِ (*sayyara,dual,gen,indef ahmar>1:amod)."
+   "note": "سَيَّارَتَيْنِ حَمْرَاوَيْنِ (*sayyara,dual.obl,indef.0 ahmar>1:amod)."
   },
   {
    "id": "realise/arb/phrase/sayyara-ahmar/two/definite/nom",
@@ -1692,10 +1653,7 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:dual"
-       },
-       {
-        "lexeme": "lexeme:nom"
+        "lexeme": "lexeme:dual.nom"
        }
       ]
      },
@@ -1726,8 +1684,7 @@
       "added": [
        "lexeme:al",
        "lexeme:fem",
-       "lexeme:dual",
-       "lexeme:nom"
+       "lexeme:dual.nom"
       ],
       "realisation": {
        "form": "اَلْ+حَمْرَاوَ+انِ"
@@ -1735,7 +1692,7 @@
      }
     ]
    },
-   "note": "اَلسَّيَّارَتَانِ اَلْحَمْرَاوَانِ (al,*sayyara,dual,nom ahmar>1:amod)."
+   "note": "اَلسَّيَّارَتَانِ اَلْحَمْرَاوَانِ (al,*sayyara,dual.nom ahmar>1:amod)."
   },
   {
    "id": "realise/arb/phrase/sayyara-ahmar/two/definite/acc",
@@ -1754,10 +1711,7 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:dual"
-       },
-       {
-        "lexeme": "lexeme:acc"
+        "lexeme": "lexeme:dual.obl"
        }
       ]
      },
@@ -1788,8 +1742,7 @@
       "added": [
        "lexeme:al",
        "lexeme:fem",
-       "lexeme:dual",
-       "lexeme:acc"
+       "lexeme:dual.obl"
       ],
       "realisation": {
        "form": "اَلْ+حَمْرَاوَ+يْنِ"
@@ -1797,7 +1750,7 @@
      }
     ]
    },
-   "note": "اَلسَّيَّارَتَيْنِ اَلْحَمْرَاوَيْنِ (al,*sayyara,dual,acc ahmar>1:amod)."
+   "note": "اَلسَّيَّارَتَيْنِ اَلْحَمْرَاوَيْنِ (al,*sayyara,dual.obl ahmar>1:amod)."
   },
   {
    "id": "realise/arb/phrase/sayyara-ahmar/two/definite/gen",
@@ -1816,10 +1769,7 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:dual"
-       },
-       {
-        "lexeme": "lexeme:gen"
+        "lexeme": "lexeme:dual.obl"
        }
       ]
      },
@@ -1850,8 +1800,7 @@
       "added": [
        "lexeme:al",
        "lexeme:fem",
-       "lexeme:dual",
-       "lexeme:gen"
+       "lexeme:dual.obl"
       ],
       "realisation": {
        "form": "اَلْ+حَمْرَاوَ+يْنِ"
@@ -1859,7 +1808,7 @@
      }
     ]
    },
-   "note": "اَلسَّيَّارَتَيْنِ اَلْحَمْرَاوَيْنِ (al,*sayyara,dual,gen ahmar>1:amod)."
+   "note": "اَلسَّيَّارَتَيْنِ اَلْحَمْرَاوَيْنِ (al,*sayyara,dual.obl ahmar>1:amod)."
   },
   {
    "id": "realise/arb/phrase/sayyara-ahmar/several/indefinite/nom",
@@ -1912,8 +1861,7 @@
       "added": [
        "lexeme:fem",
        "lexeme:sing",
-       "lexeme:nom",
-       "lexeme:indef"
+       "lexeme:dip.nom"
       ],
       "realisation": {
        "form": "حَمْرَاءُ"
@@ -1940,7 +1888,7 @@
         "lexeme": "lexeme:fpl-sound"
        },
        {
-        "lexeme": "lexeme:acc"
+        "lexeme": "lexeme:obl"
        },
        {
         "lexeme": "lexeme:indef"
@@ -1974,8 +1922,7 @@
       "added": [
        "lexeme:fem",
        "lexeme:sing",
-       "lexeme:acc",
-       "lexeme:indef"
+       "lexeme:dip.obl"
       ],
       "realisation": {
        "form": "حَمْرَاءَ"
@@ -1983,7 +1930,7 @@
      }
     ]
    },
-   "note": "سَيَّارَاتٍ حَمْرَاءَ (*sayyara,fpl-sound,acc,indef ahmar>1:amod)."
+   "note": "سَيَّارَاتٍ حَمْرَاءَ (*sayyara,fpl-sound,obl,indef ahmar>1:amod)."
   },
   {
    "id": "realise/arb/phrase/sayyara-ahmar/several/indefinite/gen",
@@ -2002,7 +1949,7 @@
         "lexeme": "lexeme:fpl-sound"
        },
        {
-        "lexeme": "lexeme:gen"
+        "lexeme": "lexeme:obl"
        },
        {
         "lexeme": "lexeme:indef"
@@ -2036,8 +1983,7 @@
       "added": [
        "lexeme:fem",
        "lexeme:sing",
-       "lexeme:gen",
-       "lexeme:indef"
+       "lexeme:dip.obl"
       ],
       "realisation": {
        "form": "حَمْرَاءَ"
@@ -2045,7 +1991,7 @@
      }
     ]
    },
-   "note": "سَيَّارَاتٍ حَمْرَاءَ (*sayyara,fpl-sound,gen,indef ahmar>1:amod)."
+   "note": "سَيَّارَاتٍ حَمْرَاءَ (*sayyara,fpl-sound,obl,indef ahmar>1:amod)."
   },
   {
    "id": "realise/arb/phrase/sayyara-ahmar/several/definite/nom",
@@ -2129,7 +2075,7 @@
         "lexeme": "lexeme:fpl-sound"
        },
        {
-        "lexeme": "lexeme:acc"
+        "lexeme": "lexeme:obl"
        }
       ]
      },
@@ -2137,7 +2083,11 @@
       "n": 2,
       "lexemes": [
        {
-        "lexeme": "lexeme:ahmar"
+        "lexeme": "lexeme:ahmar",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:acc"
        }
       ],
       "head": 1,
@@ -2160,8 +2110,7 @@
       "added": [
        "lexeme:al",
        "lexeme:fem",
-       "lexeme:sing",
-       "lexeme:acc"
+       "lexeme:sing"
       ],
       "realisation": {
        "form": "اَلْ+حَمْرَاءَ"
@@ -2169,7 +2118,7 @@
      }
     ]
    },
-   "note": "اَلسَّيَّارَاتِ اَلْحَمْرَاءَ (al,*sayyara,fpl-sound,acc ahmar>1:amod)."
+   "note": "اَلسَّيَّارَاتِ اَلْحَمْرَاءَ (al,*sayyara,fpl-sound,obl *ahmar,acc>1:amod)."
   },
   {
    "id": "realise/arb/phrase/sayyara-ahmar/several/definite/gen",
@@ -2191,7 +2140,7 @@
         "lexeme": "lexeme:fpl-sound"
        },
        {
-        "lexeme": "lexeme:gen"
+        "lexeme": "lexeme:obl"
        }
       ]
      },
@@ -2199,7 +2148,11 @@
       "n": 2,
       "lexemes": [
        {
-        "lexeme": "lexeme:ahmar"
+        "lexeme": "lexeme:ahmar",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:gen"
        }
       ],
       "head": 1,
@@ -2222,8 +2175,7 @@
       "added": [
        "lexeme:al",
        "lexeme:fem",
-       "lexeme:sing",
-       "lexeme:gen"
+       "lexeme:sing"
       ],
       "realisation": {
        "form": "اَلْ+حَمْرَاءِ"
@@ -2231,7 +2183,7 @@
      }
     ]
    },
-   "note": "اَلسَّيَّارَاتِ اَلْحَمْرَاءِ (al,*sayyara,fpl-sound,gen ahmar>1:amod)."
+   "note": "اَلسَّيَّارَاتِ اَلْحَمْرَاءِ (al,*sayyara,fpl-sound,obl *ahmar,gen>1:amod)."
   },
   {
    "id": "realise/arb/phrase/rajul-kabir/one/indefinite/nom",
@@ -2338,7 +2290,7 @@
       "n": 1,
       "added": [],
       "realisation": {
-       "form": "رَجُلً+ا"
+       "form": "رَجُلًا"
       }
      },
      {
@@ -2350,7 +2302,7 @@
        "lexeme:indef"
       ],
       "realisation": {
-       "form": "كَبِيرً+ا"
+       "form": "كَبِيرًا"
       }
      }
     ]
@@ -2619,13 +2571,10 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:dual"
+        "lexeme": "lexeme:dual.nom"
        },
        {
-        "lexeme": "lexeme:nom"
-       },
-       {
-        "lexeme": "lexeme:indef"
+        "lexeme": "lexeme:indef.0"
        }
       ]
      },
@@ -2655,9 +2604,8 @@
       "n": 2,
       "added": [
        "lexeme:masc",
-       "lexeme:dual",
-       "lexeme:nom",
-       "lexeme:indef"
+       "lexeme:dual.nom",
+       "lexeme:indef.0"
       ],
       "realisation": {
        "form": "كَبِيرَ+انِ"
@@ -2665,7 +2613,7 @@
      }
     ]
    },
-   "note": "رَجُلَانِ كَبِيرَانِ (*rajul,dual,nom,indef kabir>1:amod)."
+   "note": "رَجُلَانِ كَبِيرَانِ (*rajul,dual.nom,indef.0 kabir>1:amod)."
   },
   {
    "id": "realise/arb/phrase/rajul-kabir/two/indefinite/acc",
@@ -2681,13 +2629,10 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:dual"
+        "lexeme": "lexeme:dual.obl"
        },
        {
-        "lexeme": "lexeme:acc"
-       },
-       {
-        "lexeme": "lexeme:indef"
+        "lexeme": "lexeme:indef.0"
        }
       ]
      },
@@ -2717,9 +2662,8 @@
       "n": 2,
       "added": [
        "lexeme:masc",
-       "lexeme:dual",
-       "lexeme:acc",
-       "lexeme:indef"
+       "lexeme:dual.obl",
+       "lexeme:indef.0"
       ],
       "realisation": {
        "form": "كَبِيرَ+يْنِ"
@@ -2727,7 +2671,7 @@
      }
     ]
    },
-   "note": "رَجُلَيْنِ كَبِيرَيْنِ (*rajul,dual,acc,indef kabir>1:amod)."
+   "note": "رَجُلَيْنِ كَبِيرَيْنِ (*rajul,dual.obl,indef.0 kabir>1:amod)."
   },
   {
    "id": "realise/arb/phrase/rajul-kabir/two/indefinite/gen",
@@ -2743,13 +2687,10 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:dual"
+        "lexeme": "lexeme:dual.obl"
        },
        {
-        "lexeme": "lexeme:gen"
-       },
-       {
-        "lexeme": "lexeme:indef"
+        "lexeme": "lexeme:indef.0"
        }
       ]
      },
@@ -2779,9 +2720,8 @@
       "n": 2,
       "added": [
        "lexeme:masc",
-       "lexeme:dual",
-       "lexeme:gen",
-       "lexeme:indef"
+       "lexeme:dual.obl",
+       "lexeme:indef.0"
       ],
       "realisation": {
        "form": "كَبِيرَ+يْنِ"
@@ -2789,7 +2729,7 @@
      }
     ]
    },
-   "note": "رَجُلَيْنِ كَبِيرَيْنِ (*rajul,dual,gen,indef kabir>1:amod)."
+   "note": "رَجُلَيْنِ كَبِيرَيْنِ (*rajul,dual.obl,indef.0 kabir>1:amod)."
   },
   {
    "id": "realise/arb/phrase/rajul-kabir/two/definite/nom",
@@ -2808,10 +2748,7 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:dual"
-       },
-       {
-        "lexeme": "lexeme:nom"
+        "lexeme": "lexeme:dual.nom"
        }
       ]
      },
@@ -2842,8 +2779,7 @@
       "added": [
        "lexeme:al",
        "lexeme:masc",
-       "lexeme:dual",
-       "lexeme:nom"
+       "lexeme:dual.nom"
       ],
       "realisation": {
        "form": "اَلْ+كَبِيرَ+انِ"
@@ -2851,7 +2787,7 @@
      }
     ]
    },
-   "note": "اَلرَّجُلَانِ اَلْكَبِيرَانِ (al,*rajul,dual,nom kabir>1:amod)."
+   "note": "اَلرَّجُلَانِ اَلْكَبِيرَانِ (al,*rajul,dual.nom kabir>1:amod)."
   },
   {
    "id": "realise/arb/phrase/rajul-kabir/two/definite/acc",
@@ -2870,10 +2806,7 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:dual"
-       },
-       {
-        "lexeme": "lexeme:acc"
+        "lexeme": "lexeme:dual.obl"
        }
       ]
      },
@@ -2904,8 +2837,7 @@
       "added": [
        "lexeme:al",
        "lexeme:masc",
-       "lexeme:dual",
-       "lexeme:acc"
+       "lexeme:dual.obl"
       ],
       "realisation": {
        "form": "اَلْ+كَبِيرَ+يْنِ"
@@ -2913,7 +2845,7 @@
      }
     ]
    },
-   "note": "اَلرَّجُلَيْنِ اَلْكَبِيرَيْنِ (al,*rajul,dual,acc kabir>1:amod)."
+   "note": "اَلرَّجُلَيْنِ اَلْكَبِيرَيْنِ (al,*rajul,dual.obl kabir>1:amod)."
   },
   {
    "id": "realise/arb/phrase/rajul-kabir/two/definite/gen",
@@ -2932,10 +2864,7 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:dual"
-       },
-       {
-        "lexeme": "lexeme:gen"
+        "lexeme": "lexeme:dual.obl"
        }
       ]
      },
@@ -2966,8 +2895,7 @@
       "added": [
        "lexeme:al",
        "lexeme:masc",
-       "lexeme:dual",
-       "lexeme:gen"
+       "lexeme:dual.obl"
       ],
       "realisation": {
        "form": "اَلْ+كَبِيرَ+يْنِ"
@@ -2975,7 +2903,7 @@
      }
     ]
    },
-   "note": "اَلرَّجُلَيْنِ اَلْكَبِيرَيْنِ (al,*rajul,dual,gen kabir>1:amod)."
+   "note": "اَلرَّجُلَيْنِ اَلْكَبِيرَيْنِ (al,*rajul,dual.obl kabir>1:amod)."
   },
   {
    "id": "realise/arb/phrase/rajul-kabir/several/indefinite/nom",
@@ -3082,7 +3010,7 @@
       "n": 1,
       "added": [],
       "realisation": {
-       "form": "رِجَالً+ا"
+       "form": "رِجَالًا"
       }
      },
      {
@@ -3094,7 +3022,7 @@
        "lexeme:indef"
       ],
       "realisation": {
-       "form": "كِبَارً+ا"
+       "form": "كِبَارًا"
       }
      }
     ]
@@ -3454,7 +3382,7 @@
       "n": 1,
       "added": [],
       "realisation": {
-       "form": "بِنْتً+ا"
+       "form": "بِنْتًا"
       }
      },
      {
@@ -3735,13 +3663,10 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:dual"
+        "lexeme": "lexeme:dual.nom"
        },
        {
-        "lexeme": "lexeme:nom"
-       },
-       {
-        "lexeme": "lexeme:indef"
+        "lexeme": "lexeme:indef.0"
        }
       ]
      },
@@ -3771,9 +3696,8 @@
       "n": 2,
       "added": [
        "lexeme:fem",
-       "lexeme:dual",
-       "lexeme:nom",
-       "lexeme:indef"
+       "lexeme:dual.nom",
+       "lexeme:indef.0"
       ],
       "realisation": {
        "form": "جَمِيلَ+تَ+انِ"
@@ -3781,7 +3705,7 @@
      }
     ]
    },
-   "note": "بِنْتَانِ جَمِيلَتَانِ (*bint,dual,nom,indef jamil>1:amod)."
+   "note": "بِنْتَانِ جَمِيلَتَانِ (*bint,dual.nom,indef.0 jamil>1:amod)."
   },
   {
    "id": "realise/arb/phrase/bint-jamil/two/indefinite/acc",
@@ -3797,13 +3721,10 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:dual"
+        "lexeme": "lexeme:dual.obl"
        },
        {
-        "lexeme": "lexeme:acc"
-       },
-       {
-        "lexeme": "lexeme:indef"
+        "lexeme": "lexeme:indef.0"
        }
       ]
      },
@@ -3833,9 +3754,8 @@
       "n": 2,
       "added": [
        "lexeme:fem",
-       "lexeme:dual",
-       "lexeme:acc",
-       "lexeme:indef"
+       "lexeme:dual.obl",
+       "lexeme:indef.0"
       ],
       "realisation": {
        "form": "جَمِيلَ+تَ+يْنِ"
@@ -3843,7 +3763,7 @@
      }
     ]
    },
-   "note": "بِنْتَيْنِ جَمِيلَتَيْنِ (*bint,dual,acc,indef jamil>1:amod)."
+   "note": "بِنْتَيْنِ جَمِيلَتَيْنِ (*bint,dual.obl,indef.0 jamil>1:amod)."
   },
   {
    "id": "realise/arb/phrase/bint-jamil/two/indefinite/gen",
@@ -3859,13 +3779,10 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:dual"
+        "lexeme": "lexeme:dual.obl"
        },
        {
-        "lexeme": "lexeme:gen"
-       },
-       {
-        "lexeme": "lexeme:indef"
+        "lexeme": "lexeme:indef.0"
        }
       ]
      },
@@ -3895,9 +3812,8 @@
       "n": 2,
       "added": [
        "lexeme:fem",
-       "lexeme:dual",
-       "lexeme:gen",
-       "lexeme:indef"
+       "lexeme:dual.obl",
+       "lexeme:indef.0"
       ],
       "realisation": {
        "form": "جَمِيلَ+تَ+يْنِ"
@@ -3905,7 +3821,7 @@
      }
     ]
    },
-   "note": "بِنْتَيْنِ جَمِيلَتَيْنِ (*bint,dual,gen,indef jamil>1:amod)."
+   "note": "بِنْتَيْنِ جَمِيلَتَيْنِ (*bint,dual.obl,indef.0 jamil>1:amod)."
   },
   {
    "id": "realise/arb/phrase/bint-jamil/two/definite/nom",
@@ -3924,10 +3840,7 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:dual"
-       },
-       {
-        "lexeme": "lexeme:nom"
+        "lexeme": "lexeme:dual.nom"
        }
       ]
      },
@@ -3958,8 +3871,7 @@
       "added": [
        "lexeme:al",
        "lexeme:fem",
-       "lexeme:dual",
-       "lexeme:nom"
+       "lexeme:dual.nom"
       ],
       "realisation": {
        "form": "اَلْ+جَمِيلَ+تَ+انِ"
@@ -3967,7 +3879,7 @@
      }
     ]
    },
-   "note": "اَلْبِنْتَانِ اَلْجَمِيلَتَانِ (al,*bint,dual,nom jamil>1:amod)."
+   "note": "اَلْبِنْتَانِ اَلْجَمِيلَتَانِ (al,*bint,dual.nom jamil>1:amod)."
   },
   {
    "id": "realise/arb/phrase/bint-jamil/two/definite/acc",
@@ -3986,10 +3898,7 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:dual"
-       },
-       {
-        "lexeme": "lexeme:acc"
+        "lexeme": "lexeme:dual.obl"
        }
       ]
      },
@@ -4020,8 +3929,7 @@
       "added": [
        "lexeme:al",
        "lexeme:fem",
-       "lexeme:dual",
-       "lexeme:acc"
+       "lexeme:dual.obl"
       ],
       "realisation": {
        "form": "اَلْ+جَمِيلَ+تَ+يْنِ"
@@ -4029,7 +3937,7 @@
      }
     ]
    },
-   "note": "اَلْبِنْتَيْنِ اَلْجَمِيلَتَيْنِ (al,*bint,dual,acc jamil>1:amod)."
+   "note": "اَلْبِنْتَيْنِ اَلْجَمِيلَتَيْنِ (al,*bint,dual.obl jamil>1:amod)."
   },
   {
    "id": "realise/arb/phrase/bint-jamil/two/definite/gen",
@@ -4048,10 +3956,7 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:dual"
-       },
-       {
-        "lexeme": "lexeme:gen"
+        "lexeme": "lexeme:dual.obl"
        }
       ]
      },
@@ -4082,8 +3987,7 @@
       "added": [
        "lexeme:al",
        "lexeme:fem",
-       "lexeme:dual",
-       "lexeme:gen"
+       "lexeme:dual.obl"
       ],
       "realisation": {
        "form": "اَلْ+جَمِيلَ+تَ+يْنِ"
@@ -4091,7 +3995,7 @@
      }
     ]
    },
-   "note": "اَلْبِنْتَيْنِ اَلْجَمِيلَتَيْنِ (al,*bint,dual,gen jamil>1:amod)."
+   "note": "اَلْبِنْتَيْنِ اَلْجَمِيلَتَيْنِ (al,*bint,dual.obl jamil>1:amod)."
   },
   {
    "id": "realise/arb/phrase/bint-jamil/several/indefinite/nom",
@@ -4172,7 +4076,7 @@
         "lexeme": "lexeme:pl"
        },
        {
-        "lexeme": "lexeme:acc"
+        "lexeme": "lexeme:obl"
        },
        {
         "lexeme": "lexeme:indef"
@@ -4206,7 +4110,7 @@
       "added": [
        "lexeme:fem",
        "lexeme:fpl-sound",
-       "lexeme:acc",
+       "lexeme:obl",
        "lexeme:indef"
       ],
       "realisation": {
@@ -4215,7 +4119,7 @@
      }
     ]
    },
-   "note": "بَنَاتٍ جَمِيلَاتٍ (*bint,pl,acc,indef jamil>1:amod)."
+   "note": "بَنَاتٍ جَمِيلَاتٍ (*bint,pl,obl,indef jamil>1:amod)."
   },
   {
    "id": "realise/arb/phrase/bint-jamil/several/indefinite/gen",
@@ -4234,7 +4138,7 @@
         "lexeme": "lexeme:pl"
        },
        {
-        "lexeme": "lexeme:gen"
+        "lexeme": "lexeme:obl"
        },
        {
         "lexeme": "lexeme:indef"
@@ -4268,7 +4172,7 @@
       "added": [
        "lexeme:fem",
        "lexeme:fpl-sound",
-       "lexeme:gen",
+       "lexeme:obl",
        "lexeme:indef"
       ],
       "realisation": {
@@ -4277,7 +4181,7 @@
      }
     ]
    },
-   "note": "بَنَاتٍ جَمِيلَاتٍ (*bint,pl,gen,indef jamil>1:amod)."
+   "note": "بَنَاتٍ جَمِيلَاتٍ (*bint,pl,obl,indef jamil>1:amod)."
   },
   {
    "id": "realise/arb/phrase/bint-jamil/several/definite/nom",
@@ -4361,7 +4265,7 @@
         "lexeme": "lexeme:pl"
        },
        {
-        "lexeme": "lexeme:acc"
+        "lexeme": "lexeme:obl"
        }
       ]
      },
@@ -4393,7 +4297,7 @@
        "lexeme:al",
        "lexeme:fem",
        "lexeme:fpl-sound",
-       "lexeme:acc"
+       "lexeme:obl"
       ],
       "realisation": {
        "form": "اَلْ+جَمِيلَ++اتِ"
@@ -4401,7 +4305,7 @@
      }
     ]
    },
-   "note": "اَلْبَنَاتِ اَلْجَمِيلَاتِ (al,*bint,pl,acc jamil>1:amod)."
+   "note": "اَلْبَنَاتِ اَلْجَمِيلَاتِ (al,*bint,pl,obl jamil>1:amod)."
   },
   {
    "id": "realise/arb/phrase/bint-jamil/several/definite/gen",
@@ -4423,7 +4327,7 @@
         "lexeme": "lexeme:pl"
        },
        {
-        "lexeme": "lexeme:gen"
+        "lexeme": "lexeme:obl"
        }
       ]
      },
@@ -4455,7 +4359,7 @@
        "lexeme:al",
        "lexeme:fem",
        "lexeme:fpl-sound",
-       "lexeme:gen"
+       "lexeme:obl"
       ],
       "realisation": {
        "form": "اَلْ+جَمِيلَ++اتِ"
@@ -4463,7 +4367,7 @@
      }
     ]
    },
-   "note": "اَلْبَنَاتِ اَلْجَمِيلَاتِ (al,*bint,pl,gen jamil>1:amod)."
+   "note": "اَلْبَنَاتِ اَلْجَمِيلَاتِ (al,*bint,pl,obl jamil>1:amod)."
   },
   {
    "id": "realise/arb/phrase/construct/kitab-jadid/one/the-boy/nom",
@@ -4898,7 +4802,7 @@
        "lexeme:indef"
       ],
       "realisation": {
-       "form": "جَدِيدً+ا"
+       "form": "جَدِيدًا"
       }
      }
     ]
@@ -5544,7 +5448,7 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:indef"
+        "lexeme": "lexeme:dip.obl"
        }
       ],
       "head": 1,
@@ -5574,9 +5478,7 @@
      },
      {
       "n": 2,
-      "added": [
-       "lexeme:gen"
-      ],
+      "added": [],
       "realisation": {
        "form": "فَاطِمَةَ"
       }
@@ -5595,7 +5497,7 @@
      }
     ]
    },
-   "note": "كِتَابُ فَاطِمَةَ اَلْجَدِيدُ (*kitab,sing,nom,cons *fatima,indef>1:nmod:poss jadid>1:amod)."
+   "note": "كِتَابُ فَاطِمَةَ اَلْجَدِيدُ (*kitab,sing,nom,cons *fatima,dip.obl>1:nmod:poss jadid>1:amod)."
   },
   {
    "id": "realise/arb/phrase/construct/kitab-jadid/one/fatima/acc",
@@ -5629,7 +5531,7 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:indef"
+        "lexeme": "lexeme:dip.obl"
        }
       ],
       "head": 1,
@@ -5659,9 +5561,7 @@
      },
      {
       "n": 2,
-      "added": [
-       "lexeme:gen"
-      ],
+      "added": [],
       "realisation": {
        "form": "فَاطِمَةَ"
       }
@@ -5680,7 +5580,7 @@
      }
     ]
    },
-   "note": "كِتَابَ فَاطِمَةَ اَلْجَدِيدَ (*kitab,sing,acc,cons *fatima,indef>1:nmod:poss jadid>1:amod)."
+   "note": "كِتَابَ فَاطِمَةَ اَلْجَدِيدَ (*kitab,sing,acc,cons *fatima,dip.obl>1:nmod:poss jadid>1:amod)."
   },
   {
    "id": "realise/arb/phrase/construct/kitab-jadid/one/fatima/gen",
@@ -5714,7 +5614,7 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:indef"
+        "lexeme": "lexeme:dip.obl"
        }
       ],
       "head": 1,
@@ -5744,9 +5644,7 @@
      },
      {
       "n": 2,
-      "added": [
-       "lexeme:gen"
-      ],
+      "added": [],
       "realisation": {
        "form": "فَاطِمَةَ"
       }
@@ -5765,7 +5663,7 @@
      }
     ]
    },
-   "note": "كِتَابِ فَاطِمَةَ اَلْجَدِيدِ (*kitab,sing,gen,cons *fatima,indef>1:nmod:poss jadid>1:amod)."
+   "note": "كِتَابِ فَاطِمَةَ اَلْجَدِيدِ (*kitab,sing,gen,cons *fatima,dip.obl>1:nmod:poss jadid>1:amod)."
   },
   {
    "id": "realise/arb/phrase/construct/kitab-jadid/one/his/nom",
@@ -5785,6 +5683,9 @@
        },
        {
         "lexeme": "lexeme:nom"
+       },
+       {
+        "lexeme": "lexeme:cons"
        },
        {
         "lexeme": "lexeme:poss-3ms"
@@ -5827,7 +5728,7 @@
      }
     ]
    },
-   "note": "كِتَابُهُ اَلْجَدِيدُ (*kitab,sing,nom,poss-3ms jadid>1:amod)."
+   "note": "كِتَابُهُ اَلْجَدِيدُ (*kitab,sing,nom,cons,poss-3ms jadid>1:amod)."
   },
   {
    "id": "realise/arb/phrase/construct/kitab-jadid/one/his/acc",
@@ -5847,6 +5748,9 @@
        },
        {
         "lexeme": "lexeme:acc"
+       },
+       {
+        "lexeme": "lexeme:cons"
        },
        {
         "lexeme": "lexeme:poss-3ms"
@@ -5889,7 +5793,7 @@
      }
     ]
    },
-   "note": "كِتَابَهُ اَلْجَدِيدَ (*kitab,sing,acc,poss-3ms jadid>1:amod)."
+   "note": "كِتَابَهُ اَلْجَدِيدَ (*kitab,sing,acc,cons,poss-3ms jadid>1:amod)."
   },
   {
    "id": "realise/arb/phrase/construct/kitab-jadid/one/his/gen",
@@ -5909,6 +5813,9 @@
        },
        {
         "lexeme": "lexeme:gen"
+       },
+       {
+        "lexeme": "lexeme:cons"
        },
        {
         "lexeme": "lexeme:poss-3ms"
@@ -5951,7 +5858,7 @@
      }
     ]
    },
-   "note": "كِتَابِهِ اَلْجَدِيدِ (*kitab,sing,gen,poss-3ms jadid>1:amod)."
+   "note": "كِتَابِهِ اَلْجَدِيدِ (*kitab,sing,gen,cons,poss-3ms jadid>1:amod)."
   },
   {
    "id": "realise/arb/phrase/construct/kitab-jadid/two/the-boy/nom",
@@ -5967,13 +5874,7 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:dual"
-       },
-       {
-        "lexeme": "lexeme:nom"
-       },
-       {
-        "lexeme": "lexeme:cons"
+        "lexeme": "lexeme:dual.nom.cons"
        }
       ]
      },
@@ -6030,8 +5931,7 @@
       "added": [
        "lexeme:al",
        "lexeme:masc",
-       "lexeme:dual",
-       "lexeme:nom"
+       "lexeme:dual.nom"
       ],
       "realisation": {
        "form": "اَلْ+جَدِيدَ+انِ"
@@ -6039,7 +5939,7 @@
      }
     ]
    },
-   "note": "كِتَابَا اَلْوَلَدِ اَلْجَدِيدَانِ (*kitab,dual,nom,cons al,*walad,sing>1:nmod:poss jadid>1:amod)."
+   "note": "كِتَابَا اَلْوَلَدِ اَلْجَدِيدَانِ (*kitab,dual.nom.cons al,*walad,sing>1:nmod:poss jadid>1:amod)."
   },
   {
    "id": "realise/arb/phrase/construct/kitab-jadid/two/the-boy/acc",
@@ -6055,13 +5955,7 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:dual"
-       },
-       {
-        "lexeme": "lexeme:acc"
-       },
-       {
-        "lexeme": "lexeme:cons"
+        "lexeme": "lexeme:dual.obl.cons"
        }
       ]
      },
@@ -6118,8 +6012,7 @@
       "added": [
        "lexeme:al",
        "lexeme:masc",
-       "lexeme:dual",
-       "lexeme:acc"
+       "lexeme:dual.obl"
       ],
       "realisation": {
        "form": "اَلْ+جَدِيدَ+يْنِ"
@@ -6127,7 +6020,7 @@
      }
     ]
    },
-   "note": "كِتَابَيْ اَلْوَلَدِ اَلْجَدِيدَيْنِ (*kitab,dual,acc,cons al,*walad,sing>1:nmod:poss jadid>1:amod)."
+   "note": "كِتَابَيْ اَلْوَلَدِ اَلْجَدِيدَيْنِ (*kitab,dual.obl.cons al,*walad,sing>1:nmod:poss jadid>1:amod)."
   },
   {
    "id": "realise/arb/phrase/construct/kitab-jadid/two/the-boy/gen",
@@ -6143,13 +6036,7 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:dual"
-       },
-       {
-        "lexeme": "lexeme:gen"
-       },
-       {
-        "lexeme": "lexeme:cons"
+        "lexeme": "lexeme:dual.obl.cons"
        }
       ]
      },
@@ -6206,8 +6093,7 @@
       "added": [
        "lexeme:al",
        "lexeme:masc",
-       "lexeme:dual",
-       "lexeme:gen"
+       "lexeme:dual.obl"
       ],
       "realisation": {
        "form": "اَلْ+جَدِيدَ+يْنِ"
@@ -6215,7 +6101,7 @@
      }
     ]
    },
-   "note": "كِتَابَيْ اَلْوَلَدِ اَلْجَدِيدَيْنِ (*kitab,dual,gen,cons al,*walad,sing>1:nmod:poss jadid>1:amod)."
+   "note": "كِتَابَيْ اَلْوَلَدِ اَلْجَدِيدَيْنِ (*kitab,dual.obl.cons al,*walad,sing>1:nmod:poss jadid>1:amod)."
   },
   {
    "id": "realise/arb/phrase/construct/kitab-jadid/two/a-boy/nom",
@@ -6231,13 +6117,7 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:dual"
-       },
-       {
-        "lexeme": "lexeme:nom"
-       },
-       {
-        "lexeme": "lexeme:cons"
+        "lexeme": "lexeme:dual.nom.cons"
        }
       ]
      },
@@ -6293,9 +6173,8 @@
       "n": 3,
       "added": [
        "lexeme:masc",
-       "lexeme:dual",
-       "lexeme:nom",
-       "lexeme:indef"
+       "lexeme:dual.nom",
+       "lexeme:indef.0"
       ],
       "realisation": {
        "form": "جَدِيدَ+انِ"
@@ -6303,7 +6182,7 @@
      }
     ]
    },
-   "note": "كِتَابَا وَلَدٍ جَدِيدَانِ (*kitab,dual,nom,cons *walad,sing,indef>1:nmod:poss jadid>1:amod)."
+   "note": "كِتَابَا وَلَدٍ جَدِيدَانِ (*kitab,dual.nom.cons *walad,sing,indef>1:nmod:poss jadid>1:amod)."
   },
   {
    "id": "realise/arb/phrase/construct/kitab-jadid/two/a-boy/acc",
@@ -6319,13 +6198,7 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:dual"
-       },
-       {
-        "lexeme": "lexeme:acc"
-       },
-       {
-        "lexeme": "lexeme:cons"
+        "lexeme": "lexeme:dual.obl.cons"
        }
       ]
      },
@@ -6381,9 +6254,8 @@
       "n": 3,
       "added": [
        "lexeme:masc",
-       "lexeme:dual",
-       "lexeme:acc",
-       "lexeme:indef"
+       "lexeme:dual.obl",
+       "lexeme:indef.0"
       ],
       "realisation": {
        "form": "جَدِيدَ+يْنِ"
@@ -6391,7 +6263,7 @@
      }
     ]
    },
-   "note": "كِتَابَيْ وَلَدٍ جَدِيدَيْنِ (*kitab,dual,acc,cons *walad,sing,indef>1:nmod:poss jadid>1:amod)."
+   "note": "كِتَابَيْ وَلَدٍ جَدِيدَيْنِ (*kitab,dual.obl.cons *walad,sing,indef>1:nmod:poss jadid>1:amod)."
   },
   {
    "id": "realise/arb/phrase/construct/kitab-jadid/two/a-boy/gen",
@@ -6407,13 +6279,7 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:dual"
-       },
-       {
-        "lexeme": "lexeme:gen"
-       },
-       {
-        "lexeme": "lexeme:cons"
+        "lexeme": "lexeme:dual.obl.cons"
        }
       ]
      },
@@ -6469,9 +6335,8 @@
       "n": 3,
       "added": [
        "lexeme:masc",
-       "lexeme:dual",
-       "lexeme:gen",
-       "lexeme:indef"
+       "lexeme:dual.obl",
+       "lexeme:indef.0"
       ],
       "realisation": {
        "form": "جَدِيدَ+يْنِ"
@@ -6479,7 +6344,7 @@
      }
     ]
    },
-   "note": "كِتَابَيْ وَلَدٍ جَدِيدَيْنِ (*kitab,dual,gen,cons *walad,sing,indef>1:nmod:poss jadid>1:amod)."
+   "note": "كِتَابَيْ وَلَدٍ جَدِيدَيْنِ (*kitab,dual.obl.cons *walad,sing,indef>1:nmod:poss jadid>1:amod)."
   },
   {
    "id": "realise/arb/phrase/construct/kitab-jadid/two/the-boys/nom",
@@ -6495,13 +6360,7 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:dual"
-       },
-       {
-        "lexeme": "lexeme:nom"
-       },
-       {
-        "lexeme": "lexeme:cons"
+        "lexeme": "lexeme:dual.nom.cons"
        }
       ]
      },
@@ -6558,8 +6417,7 @@
       "added": [
        "lexeme:al",
        "lexeme:masc",
-       "lexeme:dual",
-       "lexeme:nom"
+       "lexeme:dual.nom"
       ],
       "realisation": {
        "form": "اَلْ+جَدِيدَ+انِ"
@@ -6567,7 +6425,7 @@
      }
     ]
    },
-   "note": "كِتَابَا اَلْأَوْلَادِ اَلْجَدِيدَانِ (*kitab,dual,nom,cons al,*walad,pl>1:nmod:poss jadid>1:amod)."
+   "note": "كِتَابَا اَلْأَوْلَادِ اَلْجَدِيدَانِ (*kitab,dual.nom.cons al,*walad,pl>1:nmod:poss jadid>1:amod)."
   },
   {
    "id": "realise/arb/phrase/construct/kitab-jadid/two/the-boys/acc",
@@ -6583,13 +6441,7 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:dual"
-       },
-       {
-        "lexeme": "lexeme:acc"
-       },
-       {
-        "lexeme": "lexeme:cons"
+        "lexeme": "lexeme:dual.obl.cons"
        }
       ]
      },
@@ -6646,8 +6498,7 @@
       "added": [
        "lexeme:al",
        "lexeme:masc",
-       "lexeme:dual",
-       "lexeme:acc"
+       "lexeme:dual.obl"
       ],
       "realisation": {
        "form": "اَلْ+جَدِيدَ+يْنِ"
@@ -6655,7 +6506,7 @@
      }
     ]
    },
-   "note": "كِتَابَيْ اَلْأَوْلَادِ اَلْجَدِيدَيْنِ (*kitab,dual,acc,cons al,*walad,pl>1:nmod:poss jadid>1:amod)."
+   "note": "كِتَابَيْ اَلْأَوْلَادِ اَلْجَدِيدَيْنِ (*kitab,dual.obl.cons al,*walad,pl>1:nmod:poss jadid>1:amod)."
   },
   {
    "id": "realise/arb/phrase/construct/kitab-jadid/two/the-boys/gen",
@@ -6671,13 +6522,7 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:dual"
-       },
-       {
-        "lexeme": "lexeme:gen"
-       },
-       {
-        "lexeme": "lexeme:cons"
+        "lexeme": "lexeme:dual.obl.cons"
        }
       ]
      },
@@ -6734,8 +6579,7 @@
       "added": [
        "lexeme:al",
        "lexeme:masc",
-       "lexeme:dual",
-       "lexeme:gen"
+       "lexeme:dual.obl"
       ],
       "realisation": {
        "form": "اَلْ+جَدِيدَ+يْنِ"
@@ -6743,7 +6587,7 @@
      }
     ]
    },
-   "note": "كِتَابَيْ اَلْأَوْلَادِ اَلْجَدِيدَيْنِ (*kitab,dual,gen,cons al,*walad,pl>1:nmod:poss jadid>1:amod)."
+   "note": "كِتَابَيْ اَلْأَوْلَادِ اَلْجَدِيدَيْنِ (*kitab,dual.obl.cons al,*walad,pl>1:nmod:poss jadid>1:amod)."
   },
   {
    "id": "realise/arb/phrase/construct/kitab-jadid/two/muhammad/nom",
@@ -6759,13 +6603,7 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:dual"
-       },
-       {
-        "lexeme": "lexeme:nom"
-       },
-       {
-        "lexeme": "lexeme:cons"
+        "lexeme": "lexeme:dual.nom.cons"
        }
       ]
      },
@@ -6819,8 +6657,7 @@
       "added": [
        "lexeme:al",
        "lexeme:masc",
-       "lexeme:dual",
-       "lexeme:nom"
+       "lexeme:dual.nom"
       ],
       "realisation": {
        "form": "اَلْ+جَدِيدَ+انِ"
@@ -6828,7 +6665,7 @@
      }
     ]
    },
-   "note": "كِتَابَا مُحَمَّدٍ اَلْجَدِيدَانِ (*kitab,dual,nom,cons *muhammad,indef>1:nmod:poss jadid>1:amod)."
+   "note": "كِتَابَا مُحَمَّدٍ اَلْجَدِيدَانِ (*kitab,dual.nom.cons *muhammad,indef>1:nmod:poss jadid>1:amod)."
   },
   {
    "id": "realise/arb/phrase/construct/kitab-jadid/two/muhammad/acc",
@@ -6844,13 +6681,7 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:dual"
-       },
-       {
-        "lexeme": "lexeme:acc"
-       },
-       {
-        "lexeme": "lexeme:cons"
+        "lexeme": "lexeme:dual.obl.cons"
        }
       ]
      },
@@ -6904,8 +6735,7 @@
       "added": [
        "lexeme:al",
        "lexeme:masc",
-       "lexeme:dual",
-       "lexeme:acc"
+       "lexeme:dual.obl"
       ],
       "realisation": {
        "form": "اَلْ+جَدِيدَ+يْنِ"
@@ -6913,7 +6743,7 @@
      }
     ]
    },
-   "note": "كِتَابَيْ مُحَمَّدٍ اَلْجَدِيدَيْنِ (*kitab,dual,acc,cons *muhammad,indef>1:nmod:poss jadid>1:amod)."
+   "note": "كِتَابَيْ مُحَمَّدٍ اَلْجَدِيدَيْنِ (*kitab,dual.obl.cons *muhammad,indef>1:nmod:poss jadid>1:amod)."
   },
   {
    "id": "realise/arb/phrase/construct/kitab-jadid/two/muhammad/gen",
@@ -6929,13 +6759,7 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:dual"
-       },
-       {
-        "lexeme": "lexeme:gen"
-       },
-       {
-        "lexeme": "lexeme:cons"
+        "lexeme": "lexeme:dual.obl.cons"
        }
       ]
      },
@@ -6989,8 +6813,7 @@
       "added": [
        "lexeme:al",
        "lexeme:masc",
-       "lexeme:dual",
-       "lexeme:gen"
+       "lexeme:dual.obl"
       ],
       "realisation": {
        "form": "اَلْ+جَدِيدَ+يْنِ"
@@ -6998,7 +6821,7 @@
      }
     ]
    },
-   "note": "كِتَابَيْ مُحَمَّدٍ اَلْجَدِيدَيْنِ (*kitab,dual,gen,cons *muhammad,indef>1:nmod:poss jadid>1:amod)."
+   "note": "كِتَابَيْ مُحَمَّدٍ اَلْجَدِيدَيْنِ (*kitab,dual.obl.cons *muhammad,indef>1:nmod:poss jadid>1:amod)."
   },
   {
    "id": "realise/arb/phrase/construct/kitab-jadid/two/fatima/nom",
@@ -7014,13 +6837,7 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:dual"
-       },
-       {
-        "lexeme": "lexeme:nom"
-       },
-       {
-        "lexeme": "lexeme:cons"
+        "lexeme": "lexeme:dual.nom.cons"
        }
       ]
      },
@@ -7032,7 +6849,7 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:indef"
+        "lexeme": "lexeme:dip.obl"
        }
       ],
       "head": 1,
@@ -7062,9 +6879,7 @@
      },
      {
       "n": 2,
-      "added": [
-       "lexeme:gen"
-      ],
+      "added": [],
       "realisation": {
        "form": "فَاطِمَةَ"
       }
@@ -7074,8 +6889,7 @@
       "added": [
        "lexeme:al",
        "lexeme:masc",
-       "lexeme:dual",
-       "lexeme:nom"
+       "lexeme:dual.nom"
       ],
       "realisation": {
        "form": "اَلْ+جَدِيدَ+انِ"
@@ -7083,7 +6897,7 @@
      }
     ]
    },
-   "note": "كِتَابَا فَاطِمَةَ اَلْجَدِيدَانِ (*kitab,dual,nom,cons *fatima,indef>1:nmod:poss jadid>1:amod)."
+   "note": "كِتَابَا فَاطِمَةَ اَلْجَدِيدَانِ (*kitab,dual.nom.cons *fatima,dip.obl>1:nmod:poss jadid>1:amod)."
   },
   {
    "id": "realise/arb/phrase/construct/kitab-jadid/two/fatima/acc",
@@ -7099,13 +6913,7 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:dual"
-       },
-       {
-        "lexeme": "lexeme:acc"
-       },
-       {
-        "lexeme": "lexeme:cons"
+        "lexeme": "lexeme:dual.obl.cons"
        }
       ]
      },
@@ -7117,7 +6925,7 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:indef"
+        "lexeme": "lexeme:dip.obl"
        }
       ],
       "head": 1,
@@ -7147,9 +6955,7 @@
      },
      {
       "n": 2,
-      "added": [
-       "lexeme:gen"
-      ],
+      "added": [],
       "realisation": {
        "form": "فَاطِمَةَ"
       }
@@ -7159,8 +6965,7 @@
       "added": [
        "lexeme:al",
        "lexeme:masc",
-       "lexeme:dual",
-       "lexeme:acc"
+       "lexeme:dual.obl"
       ],
       "realisation": {
        "form": "اَلْ+جَدِيدَ+يْنِ"
@@ -7168,7 +6973,7 @@
      }
     ]
    },
-   "note": "كِتَابَيْ فَاطِمَةَ اَلْجَدِيدَيْنِ (*kitab,dual,acc,cons *fatima,indef>1:nmod:poss jadid>1:amod)."
+   "note": "كِتَابَيْ فَاطِمَةَ اَلْجَدِيدَيْنِ (*kitab,dual.obl.cons *fatima,dip.obl>1:nmod:poss jadid>1:amod)."
   },
   {
    "id": "realise/arb/phrase/construct/kitab-jadid/two/fatima/gen",
@@ -7184,13 +6989,7 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:dual"
-       },
-       {
-        "lexeme": "lexeme:gen"
-       },
-       {
-        "lexeme": "lexeme:cons"
+        "lexeme": "lexeme:dual.obl.cons"
        }
       ]
      },
@@ -7202,7 +7001,7 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:indef"
+        "lexeme": "lexeme:dip.obl"
        }
       ],
       "head": 1,
@@ -7232,9 +7031,7 @@
      },
      {
       "n": 2,
-      "added": [
-       "lexeme:gen"
-      ],
+      "added": [],
       "realisation": {
        "form": "فَاطِمَةَ"
       }
@@ -7244,8 +7041,7 @@
       "added": [
        "lexeme:al",
        "lexeme:masc",
-       "lexeme:dual",
-       "lexeme:gen"
+       "lexeme:dual.obl"
       ],
       "realisation": {
        "form": "اَلْ+جَدِيدَ+يْنِ"
@@ -7253,7 +7049,7 @@
      }
     ]
    },
-   "note": "كِتَابَيْ فَاطِمَةَ اَلْجَدِيدَيْنِ (*kitab,dual,gen,cons *fatima,indef>1:nmod:poss jadid>1:amod)."
+   "note": "كِتَابَيْ فَاطِمَةَ اَلْجَدِيدَيْنِ (*kitab,dual.obl.cons *fatima,dip.obl>1:nmod:poss jadid>1:amod)."
   },
   {
    "id": "realise/arb/phrase/construct/kitab-jadid/two/his/nom",
@@ -7269,10 +7065,7 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:dual"
-       },
-       {
-        "lexeme": "lexeme:nom"
+        "lexeme": "lexeme:dual.nom.cons"
        },
        {
         "lexeme": "lexeme:poss-3ms"
@@ -7306,8 +7099,7 @@
       "added": [
        "lexeme:al",
        "lexeme:masc",
-       "lexeme:dual",
-       "lexeme:nom"
+       "lexeme:dual.nom"
       ],
       "realisation": {
        "form": "اَلْ+جَدِيدَ+انِ"
@@ -7315,7 +7107,7 @@
      }
     ]
    },
-   "note": "كِتَابَاهُ اَلْجَدِيدَانِ (*kitab,dual,nom,poss-3ms jadid>1:amod)."
+   "note": "كِتَابَاهُ اَلْجَدِيدَانِ (*kitab,dual.nom.cons,poss-3ms jadid>1:amod)."
   },
   {
    "id": "realise/arb/phrase/construct/kitab-jadid/two/his/acc",
@@ -7331,10 +7123,7 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:dual"
-       },
-       {
-        "lexeme": "lexeme:acc"
+        "lexeme": "lexeme:dual.obl.cons"
        },
        {
         "lexeme": "lexeme:poss-3ms"
@@ -7368,8 +7157,7 @@
       "added": [
        "lexeme:al",
        "lexeme:masc",
-       "lexeme:dual",
-       "lexeme:acc"
+       "lexeme:dual.obl"
       ],
       "realisation": {
        "form": "اَلْ+جَدِيدَ+يْنِ"
@@ -7377,7 +7165,7 @@
      }
     ]
    },
-   "note": "كِتَابَيْهِ اَلْجَدِيدَيْنِ (*kitab,dual,acc,poss-3ms jadid>1:amod)."
+   "note": "كِتَابَيْهِ اَلْجَدِيدَيْنِ (*kitab,dual.obl.cons,poss-3ms jadid>1:amod)."
   },
   {
    "id": "realise/arb/phrase/construct/kitab-jadid/two/his/gen",
@@ -7393,10 +7181,7 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:dual"
-       },
-       {
-        "lexeme": "lexeme:gen"
+        "lexeme": "lexeme:dual.obl.cons"
        },
        {
         "lexeme": "lexeme:poss-3ms"
@@ -7430,8 +7215,7 @@
       "added": [
        "lexeme:al",
        "lexeme:masc",
-       "lexeme:dual",
-       "lexeme:gen"
+       "lexeme:dual.obl"
       ],
       "realisation": {
        "form": "اَلْ+جَدِيدَ+يْنِ"
@@ -7439,7 +7223,7 @@
      }
     ]
    },
-   "note": "كِتَابَيْهِ اَلْجَدِيدَيْنِ (*kitab,dual,gen,poss-3ms jadid>1:amod)."
+   "note": "كِتَابَيْهِ اَلْجَدِيدَيْنِ (*kitab,dual.obl.cons,poss-3ms jadid>1:amod)."
   },
   {
    "id": "realise/arb/phrase/construct/kitab-jadid/several/the-boy/nom",
@@ -8520,7 +8304,7 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:indef"
+        "lexeme": "lexeme:dip.obl"
        }
       ],
       "head": 1,
@@ -8550,9 +8334,7 @@
      },
      {
       "n": 2,
-      "added": [
-       "lexeme:gen"
-      ],
+      "added": [],
       "realisation": {
        "form": "فَاطِمَةَ"
       }
@@ -8571,7 +8353,7 @@
      }
     ]
    },
-   "note": "كُتُبُ فَاطِمَةَ اَلْجَدِيدَةُ (*kitab,pl,nom,cons *fatima,indef>1:nmod:poss jadid>1:amod)."
+   "note": "كُتُبُ فَاطِمَةَ اَلْجَدِيدَةُ (*kitab,pl,nom,cons *fatima,dip.obl>1:nmod:poss jadid>1:amod)."
   },
   {
    "id": "realise/arb/phrase/construct/kitab-jadid/several/fatima/acc",
@@ -8605,7 +8387,7 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:indef"
+        "lexeme": "lexeme:dip.obl"
        }
       ],
       "head": 1,
@@ -8635,9 +8417,7 @@
      },
      {
       "n": 2,
-      "added": [
-       "lexeme:gen"
-      ],
+      "added": [],
       "realisation": {
        "form": "فَاطِمَةَ"
       }
@@ -8656,7 +8436,7 @@
      }
     ]
    },
-   "note": "كُتُبَ فَاطِمَةَ اَلْجَدِيدَةَ (*kitab,pl,acc,cons *fatima,indef>1:nmod:poss jadid>1:amod)."
+   "note": "كُتُبَ فَاطِمَةَ اَلْجَدِيدَةَ (*kitab,pl,acc,cons *fatima,dip.obl>1:nmod:poss jadid>1:amod)."
   },
   {
    "id": "realise/arb/phrase/construct/kitab-jadid/several/fatima/gen",
@@ -8690,7 +8470,7 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:indef"
+        "lexeme": "lexeme:dip.obl"
        }
       ],
       "head": 1,
@@ -8720,9 +8500,7 @@
      },
      {
       "n": 2,
-      "added": [
-       "lexeme:gen"
-      ],
+      "added": [],
       "realisation": {
        "form": "فَاطِمَةَ"
       }
@@ -8741,7 +8519,7 @@
      }
     ]
    },
-   "note": "كُتُبِ فَاطِمَةَ اَلْجَدِيدَةِ (*kitab,pl,gen,cons *fatima,indef>1:nmod:poss jadid>1:amod)."
+   "note": "كُتُبِ فَاطِمَةَ اَلْجَدِيدَةِ (*kitab,pl,gen,cons *fatima,dip.obl>1:nmod:poss jadid>1:amod)."
   },
   {
    "id": "realise/arb/phrase/construct/kitab-jadid/several/his/nom",
@@ -8761,6 +8539,9 @@
        },
        {
         "lexeme": "lexeme:nom"
+       },
+       {
+        "lexeme": "lexeme:cons"
        },
        {
         "lexeme": "lexeme:poss-3ms"
@@ -8803,7 +8584,7 @@
      }
     ]
    },
-   "note": "كُتُبُهُ اَلْجَدِيدَةُ (*kitab,pl,nom,poss-3ms jadid>1:amod)."
+   "note": "كُتُبُهُ اَلْجَدِيدَةُ (*kitab,pl,nom,cons,poss-3ms jadid>1:amod)."
   },
   {
    "id": "realise/arb/phrase/construct/kitab-jadid/several/his/acc",
@@ -8823,6 +8604,9 @@
        },
        {
         "lexeme": "lexeme:acc"
+       },
+       {
+        "lexeme": "lexeme:cons"
        },
        {
         "lexeme": "lexeme:poss-3ms"
@@ -8865,7 +8649,7 @@
      }
     ]
    },
-   "note": "كُتُبَهُ اَلْجَدِيدَةَ (*kitab,pl,acc,poss-3ms jadid>1:amod)."
+   "note": "كُتُبَهُ اَلْجَدِيدَةَ (*kitab,pl,acc,cons,poss-3ms jadid>1:amod)."
   },
   {
    "id": "realise/arb/phrase/construct/kitab-jadid/several/his/gen",
@@ -8885,6 +8669,9 @@
        },
        {
         "lexeme": "lexeme:gen"
+       },
+       {
+        "lexeme": "lexeme:cons"
        },
        {
         "lexeme": "lexeme:poss-3ms"
@@ -8927,7 +8714,7 @@
      }
     ]
    },
-   "note": "كُتُبِهِ اَلْجَدِيدَةِ (*kitab,pl,gen,poss-3ms jadid>1:amod)."
+   "note": "كُتُبِهِ اَلْجَدِيدَةِ (*kitab,pl,gen,cons,poss-3ms jadid>1:amod)."
   },
   {
    "id": "realise/arb/phrase/chain",
@@ -9378,10 +9165,7 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:dual"
-       },
-       {
-        "lexeme": "lexeme:gen"
+        "lexeme": "lexeme:dual.obl"
        }
       ]
      },
@@ -9412,8 +9196,7 @@
       "added": [
        "lexeme:al",
        "lexeme:masc",
-       "lexeme:dual",
-       "lexeme:gen"
+       "lexeme:dual.obl"
       ],
       "realisation": {
        "form": "اَلْ+كَبِيرَ+يْنِ"
@@ -9421,7 +9204,7 @@
      }
     ]
    },
-   "note": "اَلرَّجُلَيْنِ اَلْكَبِيرَيْنِ (al,*rajul,dual,gen kabir>1:amod)."
+   "note": "اَلرَّجُلَيْنِ اَلْكَبِيرَيْنِ (al,*rajul,dual.obl kabir>1:amod)."
   },
   {
    "id": "realise/arb/phrase/thing-dual",
@@ -9437,13 +9220,10 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:dual"
+        "lexeme": "lexeme:dual.obl"
        },
        {
-        "lexeme": "lexeme:acc"
-       },
-       {
-        "lexeme": "lexeme:indef"
+        "lexeme": "lexeme:indef.0"
        }
       ]
      },
@@ -9473,9 +9253,8 @@
       "n": 2,
       "added": [
        "lexeme:fem",
-       "lexeme:dual",
-       "lexeme:acc",
-       "lexeme:indef"
+       "lexeme:dual.obl",
+       "lexeme:indef.0"
       ],
       "realisation": {
        "form": "حَمْرَاوَ+يْنِ"
@@ -9483,7 +9262,7 @@
      }
     ]
    },
-   "note": "سَيَّارَتَيْنِ حَمْرَاوَيْنِ (*sayyara,dual,acc,indef ahmar>1:amod)."
+   "note": "سَيَّارَتَيْنِ حَمْرَاوَيْنِ (*sayyara,dual.obl,indef.0 ahmar>1:amod)."
   },
   {
    "id": "realise/arb/phrase/disagrees",

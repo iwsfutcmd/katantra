@@ -19,6 +19,7 @@ import {
   spell,
 } from "../../engine/src/index.ts";
 import { readOrthography, writeNote } from "../sources.ts";
+import { endings, type Count } from "./arb-endings.ts";
 
 const ROOT = resolve(import.meta.dirname, "../..");
 const declared = parse(
@@ -76,30 +77,15 @@ for (const e of entries) {
       : own !== undefined
         ? [undefined]
         : ["masc", "fem"];
-  const listed = (gender: string): boolean =>
-    (e.forms ?? []).some(
-      (f) =>
-        f.feats?.["Number"] === "Plur" &&
-        (f.feats["Gender"] === undefined ||
-          f.feats["Gender"] === (gender === "fem" ? "Fem" : "Masc")),
-    );
   out += `\n## ${id} (${e.pos}${e.classes === undefined ? "" : `, ${e.classes.join(", ")}`}): ${e.gloss?.["en"] ?? ""}\n\n| | | nominative | accusative | genitive |\n|---|---|---|---|---|\n`;
   for (const g of genders) {
-    const gender = g ?? (own === "Fem" ? "fem" : "masc");
-    const numbers: readonly (readonly [string, string])[] =
+    const numbers: readonly (readonly [Count, string])[] =
       e.pos === "PROPN"
-        ? [["", "name"]]
+        ? [["one", "name"]]
         : [
-            ["sing", "one"],
-            ["dual", "two"],
-            [
-              listed(gender)
-                ? "pl"
-                : gender === "fem"
-                  ? "fpl-sound"
-                  : "mpl-sound",
-              "several",
-            ],
+            ["one", "one"],
+            ["two", "two"],
+            ["several", "several"],
           ];
     for (const [number, label] of numbers) {
       // A name takes neither the article nor the construct state.
@@ -111,9 +97,7 @@ for (const e of entries) {
             ...(state === "al" ? ["al"] : []),
             `*${id}`,
             ...(g === undefined ? [] : [g]),
-            ...(number === "" ? [] : [number]),
-            c,
-            ...(state === "al" ? [] : [state]),
+            ...endings(e, g, number, c, state),
           ]),
         );
         out += `| ${g ?? ""} ${label} | ${stateLabel} | ${row.join(" | ")} |\n`;
@@ -138,7 +122,7 @@ for (const p of [
   "3fpl",
 ]) {
   const cells = [
-    show(["*kitab", "sing", "nom", `poss-${p}`]),
+    show(["*kitab", "sing", "nom", "cons", `poss-${p}`]),
     show(["*fi", `poss-${p}`]),
     show(["*ala", `poss-${p}`]),
     show(["*li", `poss-${p}`]),
@@ -149,14 +133,14 @@ for (const p of [
 }
 out += "\n## Before a suffix\n\n";
 for (const [label, ids] of [
-  ["his book, genitive", ["*kitab", "sing", "gen", "poss-3ms"]],
-  ["his car", ["*sayyara", "sing", "nom", "poss-3ms"]],
-  ["my two books", ["*kitab", "dual", "nom", "poss-1sg"]],
-  ["my two books, genitive", ["*kitab", "dual", "gen", "poss-1sg"]],
-  ["my teachers", ["*muallim", "masc", "mpl-sound", "nom", "poss-1sg"]],
+  ["his book, genitive", ["*kitab", "sing", "gen", "cons", "poss-3ms"]],
+  ["his car", ["*sayyara", "sing", "nom", "cons", "poss-3ms"]],
+  ["my two books", ["*kitab", "dual.nom.cons", "poss-1sg"]],
+  ["my two books, genitive", ["*kitab", "dual.obl.cons", "poss-1sg"]],
+  ["my teachers", ["*muallim", "masc", "mpl.nom.cons", "poss-1sg"]],
   [
     "my teachers, genitive",
-    ["*muallim", "masc", "mpl-sound", "gen", "poss-1sg"],
+    ["*muallim", "masc", "mpl.obl.cons", "poss-1sg"],
   ],
   ["they wrote it", ["*kataba", "perf-3mpl", "obj-3ms"]],
   ["you (men) wrote it", ["*kataba", "perf-2mpl", "obj-3ms"]],

@@ -572,8 +572,9 @@ export const realisePhrase = (lang: CompiledLanguage, words: readonly PhraseWord
     }
     const headId = word.head === undefined ? "" : (baseOf(byN.get(word.head) as PhraseWord)?.lexeme ?? "");
     // A value its base stores may be several (UD's multi-value: bar's in and af govern Acc,Dat): it fits any of them. So
-    // may one a lexeme brings (a syncretic ending: grc's neuter dir.sg, Acc,Nom,Voc, is a subject's nominative too).
-    const fitsGiven = (g: { value: string; by: string }, value: string): boolean => g.value === value || g.value.split(",").includes(value);
+    // may one a lexeme brings (a syncretic ending: grc's neuter dir.sg, Acc,Nom,Voc, is a subject's nominative too), and
+    // the value its host has (arb's plural in -āti, Acc,Gen, beside an adjective's genitive -i).
+    const fitsGiven = (g: { value: string; by: string }, value: string): boolean => g.value === value || value.split(",").some((v) => g.value.split(",").includes(v));
     for (const d of agrees) {
       const g = given[d.feature];
       if (g !== undefined && !fitsGiven(g, d.value)) return err({ kind: "word", n, error: { kind: "twice", feature: d.feature, lexemes: [g.by, lexemeId(headId)] } });
@@ -665,6 +666,12 @@ export const realisePhrase = (lang: CompiledLanguage, words: readonly PhraseWord
     const asked: Record<string, string> = {};
     for (const w of removed) for (const [f, v] of Object.entries(lang.lexemes.get(lexemeId(w.lexeme))?.realises ?? {})) if (!targets.has(f) && cellOf[f] === undefined && own[f] === undefined) asked[f] = v;
     if (Object.keys(asked).length > 0) for (const a of [...attempts]) attempts.push({ ...a, cell: { ...asked, ...a.cell } });
+    // A value of several that its host has and no lexeme of this word brings whole is each of them in turn (arb: beside
+    // kutubayni's Acc,Gen or sayyārāti's, a singular adjective has an ending for the one and another for the other).
+    for (const a of [...attempts]) {
+      const several = missingValues.find((d) => d.value.includes(",") && a.cell[d.feature] === d.value);
+      if (several !== undefined) for (const value of several.value.split(",")) attempts.push({ ...a, cell: { ...a.cell, [several.feature]: value } });
+    }
     for (const { subset, cell, open: leaves } of attempts) {
       // An ending of several values fits as one listed does (`fitsGiven`), where none brings the value alone.
       const found = mergeFor(lang, baseEntry.id, cell, { ...options, open: leaves }) ?? mergeFor(lang, baseEntry.id, cell, { ...options, open: leaves, several: true });

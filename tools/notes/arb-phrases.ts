@@ -12,6 +12,7 @@ import type { LanguageDeclaration, Lexicon } from "../../engine/src/index.ts";
 import { parse } from "yaml";
 import { compileLanguage, compileSpeller, realisePhrase, spell, type PhraseRealisedWord, type PhraseWord } from "../../engine/src/index.ts";
 import { readOrthography, writeNote, writeVectors } from "../sources.ts";
+import { endings, type Case, type Count, type State } from "./arb-endings.ts";
 
 const ROOT = resolve(import.meta.dirname, "../..");
 const declared = parse(readFileSync(`${ROOT}/languages/arb/language.yaml`, "utf8")) as LanguageDeclaration;
@@ -87,11 +88,25 @@ const CASES = [
   ["gen", "genitive"],
 ] as const;
 const glossOf = (id: string): string => lexicon.lexemes.find((l) => l.id === `lexeme:${id}`)?.gloss?.["en"] ?? "";
-const pluralOf = (noun: string, gender: string | undefined): string => {
-  const e = lexicon.lexemes.find((l) => l.id === `lexeme:${noun}`);
-  const own = e?.feats?.["Gender"] ?? (gender === "fem" ? "Fem" : "Masc");
-  const listed = (e?.forms ?? []).some((f) => f.feats?.["Number"] === "Plur" && (f.feats["Gender"] === undefined || f.feats["Gender"] === own));
-  return listed ? "pl" : own === "Fem" ? "fpl-sound" : "mpl-sound";
+const entryOf = (id: string): Lexicon["lexemes"][number] => {
+  const e = lexicon.lexemes.find((l) => l.id === `lexeme:${id}`);
+  if (e === undefined) throw new Error(id);
+  return e;
+};
+const COUNTS = [
+  ["one", "one"],
+  ["two", "two"],
+  ["several", "several"],
+] as const;
+
+/**
+ * An adjective as its noun's dependent. A noun whose ending says two cases (sayyārātin) leaves its adjective either, where it is
+ * a feminine singular beside a plural that names no person and has an ending for each: it lists the one meant.
+ */
+const adjective = (adj: string, noun: string, count: Count, kase: Case, state: State): string => {
+  const alone = count === "several" && entryOf(noun).feats?.["Animacy"] !== "Hum";
+  const ambiguous = !endings(entryOf(noun), undefined, count, kase, state).includes(kase);
+  return alone && ambiguous && endings(entryOf(adj), "fem", "one", kase, state).includes(kase) ? `*${adj},${kase}` : adj;
 };
 
 let out = `# arb noun phrases: agreement across words (generated)
@@ -130,19 +145,15 @@ out += "\n## A noun and its adjective\n";
 for (const [noun, adj, gender] of PAIRS) {
   const key = `${noun}${gender === undefined ? "" : `-${gender}`}-${adj}`;
   out += `\n### ${noun}${gender === undefined ? "" : ` (${gender})`} + ${adj}: ${glossOf(noun)}, ${glossOf(adj)}\n\n| | | nominative | accusative | genitive | the adjective |\n|---|---|---|---|---|---|\n`;
-  for (const [number, label] of [
-    ["sing", "one"],
-    ["dual", "two"],
-    [pluralOf(noun, gender), "several"],
-  ] as const) {
+  for (const [number, label] of COUNTS) {
     for (const [state, stateLabel] of [
       ["indef", "indefinite"],
       ["al", "definite"],
     ] as const) {
       let last: PhraseRealisedWord | undefined;
       const cells = CASES.map(([c]) => {
-        const head = [...(state === "al" ? ["al"] : []), `*${noun}`, ...(gender === undefined ? [] : [gender]), number, c, ...(state === "al" ? [] : [state])].join(",");
-        const r = phrase(`${key}/${label}/${stateLabel}/${c}`, `${head} ${adj}>1:amod`, PINNED_PAIRS.has(`${noun}-${adj}`));
+        const head = [...(state === "al" ? ["al"] : []), `*${noun}`, ...(gender === undefined ? [] : [gender]), ...endings(entryOf(noun), gender, number, c, state)].join(",");
+        const r = phrase(`${key}/${label}/${stateLabel}/${c}`, `${head} ${adjective(adj, noun, number, c, state)}>1:amod`, PINNED_PAIRS.has(`${noun}-${adj}`));
         if (c === "nom") last = r.words?.[1];
         return r.text;
       });
@@ -157,13 +168,13 @@ const OWNERS: readonly (readonly [string, string, string])[] = [
   ["a-boy", "a boy's", "*walad,sing,indef"],
   ["the-boys", "the boys'", "al,*walad,pl"],
   ["muhammad", "Muhammad's", "*muhammad,indef"],
-  ["fatima", "Fatima's", "*fatima,indef"],
+  ["fatima", "Fatima's", "*fatima,dip.obl"],
   ["his", "his", ""],
 ];
 out += `
 ## A construct, its owner and an adjective
 
-The noun stands in the construct state (\`cons\`, or a pronoun suffix that brings it); its owner depends on it as \`nmod:poss\`
+The noun stands in the construct state (\`cons\`, or the dual's and the sound plural's own ending); its owner depends on it as \`nmod:poss\`
 and is genitive, and brings its definiteness onto the noun's phrase; the adjective depends on the noun as \`amod\` and shares
 that definiteness. A pronoun suffix brings its own (definite) as an owner word does.
 `;
@@ -173,15 +184,13 @@ for (const [noun, adj] of [
   ["bint", "jamil"],
 ] as const) {
   out += `\n### ${noun} + owner + ${adj}\n\n| | owner | nominative | accusative | genitive | the adjective |\n|---|---|---|---|---|---|\n`;
-  for (const [number, label] of [
-    ["sing", "one"],
-    ["dual", "two"],
-    [pluralOf(noun, undefined), "several"],
-  ] as const) {
+  for (const [number, label] of COUNTS) {
     for (const [ownerKey, ownerLabel, owner] of OWNERS) {
       let last: PhraseRealisedWord | undefined;
       const cells = CASES.map(([c]) => {
-        const spec = owner === "" ? `*${noun},${number},${c},poss-3ms ${adj}>1:amod` : `*${noun},${number},${c},cons ${owner}>1:nmod:poss ${adj}>1:amod`;
+        const owned = [`*${noun}`, ...endings(entryOf(noun), undefined, number, c, "cons")].join(",");
+        const one = adjective(adj, noun, number, c, ownerKey === "a-boy" ? "indef" : "al");
+        const spec = owner === "" ? `${owned},poss-3ms ${one}>1:amod` : `${owned} ${owner}>1:nmod:poss ${one}>1:amod`;
         const r = phrase(`construct/${noun}-${adj}/${label}/${ownerKey}/${c}`, spec, noun === "kitab");
         if (c === "nom") last = r.words?.[r.words.length - 1];
         return r.text;
@@ -197,8 +206,8 @@ const HARD: readonly (readonly [string, string, string])[] = [
   ["chain-middle", "*kitab,sing,nom,cons *bint,sing,cons>1:nmod:poss al,*muallim,masc,sing>2:nmod:poss jamil>2:amod", "The same chain, the adjective on the daughter: genitive, feminine. Only the relation tells the two apart."],
   ["owner-adjective", "*kitab,sing,acc,cons al,*walad,sing>1:nmod:poss saghir>2:amod jadid>1:amod", "Two adjectives: the small boy's new book. The owner's comes first, after it; the construct's last."],
   ["owner-plural-thing", "*kitab,sing,nom,cons al,*bayt,pl>1:nmod:poss kabir>2:amod", "An owner that is a plural thing: its adjective deflects."],
-  ["human-dual", "al,*rajul,dual,gen kabir>1:amod", "A dual agrees as it is, a person or not."],
-  ["thing-dual", "*sayyara,dual,acc,indef ahmar>1:amod", "A colour in the dual: its regular stem, not ḥamrāʾ."],
+  ["human-dual", "al,*rajul,dual.obl kabir>1:amod", "A dual agrees as it is, a person or not."],
+  ["thing-dual", "*sayyara,dual.obl,indef.0 ahmar>1:amod", "A colour in the dual: its regular stem, not ḥamrāʾ."],
 ];
 const REFUSED: readonly (readonly [string, string, string])[] = [
   ["disagrees", "*kitab,sing,nom,indef al,*jadid>1:amod", "An adjective given the article after an indefinite noun: its host gives it another definiteness (`twice`)."],
