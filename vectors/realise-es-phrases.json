@@ -6769,6 +6769,335 @@
    "note": "me-duele: no reflexive verb: none (#13)."
   },
   {
+   "id": "find-heads/es/frame-obj",
+   "op": "find-heads",
+   "args": {
+    "lang": "es",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:lili"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ver",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:pres"
+       },
+       {
+        "lexeme": "lexeme:3sg"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:el",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:fem"
+       },
+       {
+        "lexeme": "lexeme:sg"
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:foto",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:sg"
+       }
+      ]
+     }
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "found": [
+      {
+       "n": 1,
+       "head": 2,
+       "rel": "nsubj"
+      },
+      {
+       "n": 4,
+       "head": 2,
+       "rel": "obj"
+      }
+     ],
+     "unsettled": []
+    }
+   },
+   "note": "frame-obj: the subject before, the object after: Lili ve la foto."
+  },
+  {
+   "id": "find-heads/es/frame-person",
+   "op": "find-heads",
+   "args": {
+    "lang": "es",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:yo"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ver",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:pres"
+       },
+       {
+        "lexeme": "lexeme:1sg"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:a"
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:lili"
+       }
+      ]
+     }
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "found": [
+      {
+       "n": 1,
+       "head": 2,
+       "rel": "nsubj"
+      },
+      {
+       "n": 4,
+       "head": 2,
+       "rel": "obj"
+      }
+     ],
+     "unsettled": []
+    }
+   },
+   "note": "frame-person: a person's name is an object with a."
+  },
+  {
+   "id": "find-heads/es/frame-title",
+   "op": "find-heads",
+   "args": {
+    "lang": "es",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:yo"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ir",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:pres"
+       },
+       {
+        "lexeme": "lexeme:1sg"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:con"
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:don",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:fem"
+       },
+       {
+        "lexeme": "lexeme:sg"
+       }
+      ]
+     },
+     {
+      "n": 5,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ofelia"
+       }
+      ]
+     }
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "found": [
+      {
+       "n": 1,
+       "head": 2,
+       "rel": "nsubj"
+      }
+     ],
+     "unsettled": []
+    }
+   },
+   "note": "frame-title: a name after a noun stands under its preposition too."
+  },
+  {
+   "id": "find-heads/es/frame-list",
+   "op": "find-heads",
+   "args": {
+    "lang": "es",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:yo"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:hacer",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:pres"
+       },
+       {
+        "lexeme": "lexeme:1sg"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:sofrito",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:sg"
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:con"
+       }
+      ]
+     },
+     {
+      "n": 5,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ajo",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:sg"
+       }
+      ]
+     },
+     {
+      "n": 6,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:y"
+       }
+      ]
+     },
+     {
+      "n": 7,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:cebolla",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:sg"
+       }
+      ]
+     }
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "found": [
+      {
+       "n": 1,
+       "head": 2,
+       "rel": "nsubj"
+      },
+      {
+       "n": 3,
+       "head": 2,
+       "rel": "obj"
+      }
+     ],
+     "unsettled": []
+    }
+   },
+   "note": "frame-list: so does a list."
+  },
+  {
    "id": "phrase-variants/es/yo-before",
    "op": "phrase-variants",
    "args": {

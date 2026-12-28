@@ -241,6 +241,9 @@ const FOUND = [
   ["you-object", "*tu,dir *amba,dir.sg *kha,pst,m,3sg,2sg.subj", "तू by its -स, the object by the verb's agreement"],
   ["you-negative", "*tu,dir *kha,pst,n,3sg *nahi,prs,2sg", "तू by नाही's ending, never the past verb's"],
   ["two-verbs", "*mi,dir *caha,dir.sg *pi,prs,f,1sg ani *ja,prs,f,1sg", "a subject before two verbs: unsettled"],
+  ["frame-obj", "*mulga,dir.sg *amba,dir.sg *kha,prs,m,3sg", "a thing in the direct case next to its verb is the object"],
+  ["frame-dative", "*rahul,obl.sg,la *caha,dir.sg *avad,prs,m,3sg", "who likes it stands with -ला, and what is liked is the subject"],
+  ["frame-where", "*mi,dir *bajar,obl.sg,ta *ja,prs,m,1sg", "where to, by its postposition"],
 ] as const;
 for (const [id, spec, why] of FOUND) {
   const words = parsePhrase(spec);

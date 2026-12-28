@@ -1021,8 +1021,8 @@ const searchHeads = (lang: CompiledLanguage, words: readonly PhraseWord[], optio
   // The adpositions word `i` stands with: those merged onto it (hbo בַּבֹּקֶר, apc عالبيت), and the one apart that takes it
   // (hbo אֶת־הָאוֹר), past what merges onto the word between them (apc b el bet) and a word a conjunction joins to it
   // (es con Ana y Luis).
-  // A case its part of speech can do without (hbo -â, toward; none of a language whose nouns require one) is one too.
-  const adpositional = (w: PhraseWord, l: Lexeme | undefined): boolean => l?.pos === "ADP" || (l?.realises?.["Case"] !== undefined && lang.declared.requires?.[posOf(w) as keyof NonNullable<LanguageDeclaration["requires"]>]?.includes("Case") !== true);
+  // A case its part of speech can do without (hbo -â, toward; none of a language whose nouns require one) is one too, but for the nominative, which says none.
+  const adpositional = (w: PhraseWord, l: Lexeme | undefined): boolean => l?.pos === "ADP" || (l?.realises?.["Case"] !== undefined && l.realises["Case"] !== "Nom" && lang.declared.requires?.[posOf(w) as keyof NonNullable<LanguageDeclaration["requires"]>]?.includes("Case") !== true);
   const adpositionsOf = (i: number): readonly string[] => {
     const w = words[i] as PhraseWord;
     const posAt = (j: number): string | undefined => (words[j] === undefined ? undefined : posOf(words[j] as PhraseWord));
@@ -1070,6 +1070,19 @@ const searchHeads = (lang: CompiledLanguage, words: readonly PhraseWord[], optio
     return !words.slice(from, Math.max(i, j)).some((w, k) => nominal(w) && !joined(from + k - 1));
   };
   const clauses = clausesOf(lang, words);
+  // Two nouns a head marks alike, neither joined to the other, are not both its subject: where its frame proves a word by
+  // the slot alone, the frame places them (mr मुलगा आंबा खातो, both masculine singular: the one next to the verb is eaten).
+  const contested = [...takes].filter(([n, [only, ...more]]) => {
+    const at = words.findIndex((x) => x.n === n);
+    if (only === undefined || more.length > 0 || !["NOUN", "PROPN"].includes(posOf(words[at] as PhraseWord) ?? "")) return false;
+    const head = words.find((x) => x.n === only.head);
+    if (head === undefined || frameAs(lang, head)?.[only.rel]?.alone !== true) return false;
+    return [...takes].some(([m, [other, ...others]]) => {
+      const to = words.findIndex((x) => x.n === m);
+      return m !== n && others.length === 0 && other?.head === only.head && other.rel === only.rel && ["NOUN", "PROPN"].includes(posOf(words[to] as PhraseWord) ?? "") && !words.slice(Math.min(at, to), Math.max(at, to)).some((x) => posOf(x) === "CCONJ");
+    });
+  });
+  for (const [n] of contested) takes.delete(n);
   const argued: { readonly n: number; readonly heads: readonly { readonly head: number; readonly rel: string }[] }[] = [];
   for (const [i, w] of words.entries()) {
     if (w.head !== undefined || w.rel !== undefined || headsClause(w) || takes.has(w.n)) continue;

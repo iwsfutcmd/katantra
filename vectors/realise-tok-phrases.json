@@ -1,0 +1,492 @@
+{
+ "$comment": "Toki Pona heads found by a verb's or an adjective's frame.",
+ "vectors": [
+  {
+   "id": "find-heads/tok/svo",
+   "op": "find-heads",
+   "args": {
+    "lang": "tok",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:jan"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:li"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:moku"
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:e"
+       }
+      ]
+     },
+     {
+      "n": 5,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:pan"
+       }
+      ]
+     }
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "found": [
+      {
+       "n": 1,
+       "head": 3,
+       "rel": "nsubj"
+      },
+      {
+       "n": 5,
+       "head": 3,
+       "rel": "obj"
+      }
+     ],
+     "unsettled": []
+    }
+   },
+   "note": "jan li moku e pan: a subject before its verb, an object after e."
+  },
+  {
+   "id": "find-heads/tok/modifier",
+   "op": "find-heads",
+   "args": {
+    "lang": "tok",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:mama"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:meli"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:mi"
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:li"
+       }
+      ]
+     },
+     {
+      "n": 5,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:pali"
+       }
+      ]
+     },
+     {
+      "n": 6,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:e"
+       }
+      ]
+     },
+     {
+      "n": 7,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:moku"
+       }
+      ]
+     }
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "found": [
+      {
+       "n": 1,
+       "head": 5,
+       "rel": "nsubj",
+       "across": [
+        {
+         "head": 7,
+         "rel": "nsubj"
+        }
+       ]
+      }
+     ],
+     "unsettled": [],
+     "shared": [
+      1
+     ]
+    }
+   },
+   "note": "mama meli mi li pali e moku: a noun after a noun says more of it: the first is the subject."
+  },
+  {
+   "id": "find-heads/tok/adjective",
+   "op": "find-heads",
+   "args": {
+    "lang": "tok",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:jan"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:lili"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:li"
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:moku"
+       }
+      ]
+     }
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "found": [
+      {
+       "n": 1,
+       "head": 4,
+       "rel": "nsubj"
+      }
+     ],
+     "unsettled": []
+    }
+   },
+   "note": "jan lili li moku: an adjective after a noun describes it."
+  },
+  {
+   "id": "find-heads/tok/verb",
+   "op": "find-heads",
+   "args": {
+    "lang": "tok",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:tomo"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:moku"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:li"
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:suli"
+       }
+      ]
+     }
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "found": [],
+     "unsettled": []
+    }
+   },
+   "note": "tomo moku li suli: so does a verb with no li before it."
+  },
+  {
+   "id": "find-heads/tok/scene",
+   "op": "find-heads",
+   "args": {
+    "lang": "tok",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:tenpo"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ni"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:la"
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:jan"
+       }
+      ]
+     },
+     {
+      "n": 5,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:li"
+       }
+      ]
+     },
+     {
+      "n": 6,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:kama"
+       }
+      ]
+     }
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "found": [
+      {
+       "n": 4,
+       "head": 6,
+       "rel": "nsubj"
+      }
+     ],
+     "unsettled": []
+    }
+   },
+   "note": "tenpo ni la jan li kama: what la follows is no subject."
+  },
+  {
+   "id": "find-heads/tok/goal",
+   "op": "find-heads",
+   "args": {
+    "lang": "tok",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:jan"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:li"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:kama"
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:tan"
+       }
+      ]
+     },
+     {
+      "n": 5,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ma"
+       }
+      ]
+     }
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "found": [
+      {
+       "n": 1,
+       "head": 3,
+       "rel": "nsubj"
+      },
+      {
+       "n": 5,
+       "head": 3,
+       "rel": "obl"
+      }
+     ],
+     "unsettled": []
+    }
+   },
+   "note": "jan li kama tan ma: where from, by its preposition."
+  },
+  {
+   "id": "find-heads/tok/to",
+   "op": "find-heads",
+   "args": {
+    "lang": "tok",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:mi"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:pana"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:e"
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:mani"
+       }
+      ]
+     },
+     {
+      "n": 5,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:tawa"
+       }
+      ]
+     },
+     {
+      "n": 6,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:jan"
+       }
+      ]
+     }
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "found": [
+      {
+       "n": 1,
+       "head": 2,
+       "rel": "nsubj"
+      },
+      {
+       "n": 4,
+       "head": 2,
+       "rel": "obj"
+      },
+      {
+       "n": 6,
+       "head": 2,
+       "rel": "iobj"
+      }
+     ],
+     "unsettled": []
+    }
+   },
+   "note": "mi pana e mani tawa jan: who gets it, by tawa."
+  }
+ ]
+}

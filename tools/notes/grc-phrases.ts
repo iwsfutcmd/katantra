@@ -376,6 +376,9 @@ const FOUND = [
     "ho,fem,nom.sg *meter,nom.sg ho,neut,dir.sg *paidion,dir.sg *thelazo,aor,3sg",
     "a nominative beside a neuter's Acc,Nom,Voc: the nominative alone is the subject",
   ],
+  ["frame-obj", "*horao,pres,1sg *ho,fem,acc.sg *oikia,acc.sg", "the object by its case"],
+  ["frame-dative", "*lego,pres,1sg *ho,masc,dat.sg *polites,dat.sg", "whom one tells stands in the dative"],
+  ["frame-where", "eis *peiraieus,acc.sg *katabaino,aor,1sg", "where to, by its preposition"],
 ] as const;
 for (const [id, spec, why] of FOUND) {
   const words = parsePhrase(spec);

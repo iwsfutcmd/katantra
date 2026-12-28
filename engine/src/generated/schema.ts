@@ -172,7 +172,7 @@ export type UdFeatures1 = Readonly<Record<string, string>>;
 /**
  * In a phrase, with `agrees`: the lexemes that are, between them, the one word that stands here, each written for some values of what it agrees in (es me, te, nos and se, a reflexive verb's pronoun). Only one of them merges here. A value one of them has must be the one it agrees with; a feature it has no value of says nothing (es se: the third person, one or several). Where a swap changes what it agrees with (`swapsAt`, `putsAt`), the first of them that fits takes its place: tú te levantas, él se levanta. `findHeads` finds one under the nearest word of these parts of speech, where its `frame` has a slot of this relation.
  *
- * @minItems 2
+ * @minItems 1
  *
  * This interface was referenced by `SchemaIndex`'s JSON-Schema
  * via the `definition` "Among".

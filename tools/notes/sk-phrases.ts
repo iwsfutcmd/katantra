@@ -307,6 +307,7 @@ const FOUND = [
   ["s.u18.3", "*liam,nom.sg *byť,pres,3sg než *samko,nom.sg", "one compared, after než: unsettled"],
   ["s.cv04.73", "*mama,nom.sg *piť,pres,3sg *víno,acc.sg ale *otec,nom.sg *piť,pres,3sg *mlieko,acc.sg", "ale between two clauses: each verb its own subject (#472)"],
   ["s.cv08.64", "*lucka,nom.sg *byť,pres,3sg doma lebo *pršať,pres,3sg", "lebo ends the first clause: Lucka is je's (#472)"],
+  ["frame-obj", "*marta,nom.sg *čítať,pres,3sg *kniha,acc.sg", "the object by its case"],
 ] as const;
 for (const [id, spec, why] of FOUND) {
   const words = parsePhrase(spec);

@@ -3319,6 +3319,7 @@ lexemes:
   form: "učun"
 - id: lexeme:uddin
   pos: PROPN
+  semantic: [person]  # REVIEW
   gloss: {en: '"of the faith" (in names: Šahāb ud-Dīn, Jalāl ud-Dīn)'}
   form: "u\u0326l\u0338d\u0326-Dīn"
   readings: {schluessel: ud-Dīn}

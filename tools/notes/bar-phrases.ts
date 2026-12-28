@@ -223,6 +223,10 @@ const FOUND = [
   ["name-after-sein", "*mei,ms,nom *bruader,sg,nom *sein,pres,3sg *der,ms,nom *hannes,sg,nom", "the name after the verb (Mei Bruader isch der Hannes): still the one described"],
   ["s.cv07.3", "*mei,fs,nom *freindin,sg,nom *hoaßn,pres,3sg *giulia,sg,nom", "who is called, and the name, which is the predicate of hoaßn wherever it stands"],
   ["s.cv01.13", "*der,ms,nom *herr,sg,nom *gruber,sg,nom *sein,pres,3sg do", "a title and a name on one side of sein: unsettled"],
+  ["frame-obj", "*i,nom *essn,pres,1sg *der,ns,acc *brot,sg,acc", "the object by its case"],
+  ["frame-aux", "*i,nom *hobm,pres,1sg *der,ns,acc *brot,sg,acc *essn,ptcp", "the object is the participle's, not the auxiliary's"],
+  ["frame-dative", "*i,nom *helfn,pres,1sg *der,ms,dat *tatte,sg,dat", "whom one helps stands in the dative"],
+  ["frame-where", "*i,nom *gian,pres,1sg in *der,fs,acc *schual,sg,acc", "where to, by its preposition"],
 ] as const;
 for (const [id, spec, why] of FOUND) {
   const words = parsePhrase(spec);

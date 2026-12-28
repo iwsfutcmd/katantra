@@ -216,6 +216,10 @@ const FOUND = [
   ["s.u22.9", "te *congelarse,pret,2sg no te *ver,pres,1sg", "the second te is ver's object, no pronoun of congelarse (#13)"],
   ["s.u23.4", "camarón que se *dormirse,pres,3sg se lo *llevarse,pres,3sg", "each its own (#13)"],
   ["me-duele", "me *doler,pres,3sg", "no reflexive verb: none (#13)"],
+  ["frame-obj", "*lili *ver,pres,3sg *el,fem,sg *foto,sg", "the subject before, the object after: Lili ve la foto"],
+  ["frame-person", "*yo *ver,pres,1sg a *lili", "a person's name is an object with a"],
+  ["frame-title", "*yo *ir,pres,1sg con *don,fem,sg *ofelia", "a name after a noun stands under its preposition too"],
+  ["frame-list", "*yo *hacer,pres,1sg *sofrito,sg con *ajo,sg y *cebolla,sg", "so does a list"],
 ] as const;
 for (const [id, spec, why] of FOUND) {
   const words = parsePhrase(spec.replace("Qué ", "qué "));

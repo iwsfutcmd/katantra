@@ -82,6 +82,7 @@ lexemes:
   form: af
 - id: lexeme:apfl
   pos: NOUN
+  semantic: [dish]  # REVIEW
   feats: {Gender: Masc}
   classes: [pl-zero, umlaut]
   gloss: {en: apple}
@@ -89,6 +90,7 @@ lexemes:
   form: Apfl
 - id: lexeme:bar
   pos: NOUN
+  semantic: [place]  # REVIEW
   feats: {Gender: Fem}
   gloss: {en: 'café, coffee bar'}
   notes: {en: 'An Italian-style bar, where people stand at the counter for a coffee. Moser: it competes with Kaffee (café), each with its own sense.'}
@@ -101,24 +103,27 @@ lexemes:
   form: bei
 - id: lexeme:berg
   pos: NOUN
+  semantic: [place, nature]  # REVIEW
   feats: {Gender: Masc}
   classes: [pl-zero]
   gloss: {en: mountain}
   form: Berg
 - id: lexeme:betn
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person]}}  # REVIEW (katantra#8)
   gloss: {en: to pray}
   notes: {en: 'I bet, mir betn; er betet, with -et after t as orbatet (Moser: betn).'}
   form: bet  # REVIEW (#188): Moser: betn [betn]; the -et after t as his gebeitet [beitn]
 - id: lexeme:bett
   pos: NOUN
+  semantic: [place, artefact]  # REVIEW
   feats: {Gender: Neut}
   gloss: {en: bed}
   form: Bett
 - id: lexeme:bier
   pos: NOUN
+  semantic: [drink]  # REVIEW
   feats: {Gender: Neut}
-  semantic: [drink]
   gloss: {en: beer}
   form: Bier
 - id: lexeme:billig
@@ -136,34 +141,39 @@ lexemes:
   form: bitte
 - id: lexeme:bohnhof
   pos: NOUN
+  semantic: [place]  # REVIEW
   feats: {Gender: Masc}
   gloss: {en: station}
   form: Bohnhof
 - id: lexeme:bozn
   pos: PROPN
+  semantic: [place]  # REVIEW
   feats: {Gender: Neut}
   gloss: {en: 'Bozen, Bolzano'}
   notes: {en: 'Bozen (Bolzano), South Tyrol''s capital, said Bozn.'}
   form: Bozn
 - id: lexeme:bringen
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}, expects: [person, animal, food, dish, drink, nature, vehicle, clothing, artefact, text, money]}, iobj: {pos: [NOUN, PROPN], as: {Case: Dat}, expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: to bring}
   form: bring
   forms:
   - {feats: {VerbForm: Part}, stem: broch, status: listed, statement: {author: 'llm:claude@rules-bar', status: draft}}  # the course: brocht
 - id: lexeme:brixn
   pos: PROPN
+  semantic: [place]  # REVIEW
   feats: {Gender: Neut}
   gloss: {en: 'Brixen, Bressanone'}
   form: Brixn
 - id: lexeme:brot
   pos: NOUN
+  semantic: [food]  # REVIEW
   feats: {Gender: Neut}
-  semantic: [food]
   gloss: {en: bread}
   form: Brot
 - id: lexeme:bruader
   pos: NOUN
+  semantic: [person]  # REVIEW
   feats: {Gender: Masc}
   classes: [pl-zero, umlaut]
   gloss: {en: brother}
@@ -171,6 +181,7 @@ lexemes:
   form: Bruader
 - id: lexeme:bua
   pos: NOUN
+  semantic: [person]  # REVIEW
   feats: {Gender: Masc}
   gloss: {en: boy; son}
   notes: {en: 'Bua is the everyday word for a boy (and a son); Buabm, boys.'}
@@ -179,6 +190,7 @@ lexemes:
   - {feats: {Number: Plur}, form: Buabm, status: listed, statement: {author: 'llm:claude@rules-bar', status: draft}}  # the course; Moser: Buabmfescht [Bua]
 - id: lexeme:buach
   pos: NOUN
+  semantic: [artefact, text]  # REVIEW
   feats: {Gender: Neut}
   classes: [pl-er, umlaut]  # REVIEW (#188): Biacher, Claude's by Moser's neuter -er with umlaut (Jecher [Joch]) and ua to ia (Fias [Fuas])
   gloss: {en: book}
@@ -186,6 +198,7 @@ lexemes:
   form: Buach
 - id: lexeme:bus
   pos: NOUN
+  semantic: [vehicle]  # REVIEW
   feats: {Gender: Masc}
   gloss: {en: bus}
   form: Bus
@@ -262,13 +275,14 @@ lexemes:
   form: des
 - id: lexeme:dialekt
   pos: NOUN
+  semantic: [saying]  # REVIEW
   feats: {Gender: Masc}
   gloss: {en: dialect}
   form: Dialekt
 - id: lexeme:dienstog
   pos: NOUN
+  semantic: [weekday, time]  # REVIEW
   feats: {Gender: Masc}
-  semantic: [weekday]
   gloss: {en: Tuesday}
   notes: {en: 'The old word, Ertig, is going out (Moser).'}
   form: Dienstog
@@ -336,28 +350,33 @@ lexemes:
   - {form: '''s', after: {endsIn: '{L}'}}  # geat's, gip's: written onto the verb (Moser: ’s² [Personalpron.]; Weiß 101)
 - id: lexeme:essn
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}, expects: [food, dish]}}  # REVIEW (katantra#8)
   classes: [strong, e-i]
   gloss: {en: to eat}
   notes: {en: 'I iss, er isst, mir essn. The past: i hon gessn.'}
   form: ess
 - id: lexeme:essn.noun
   pos: NOUN
+  semantic: [dish, event]  # REVIEW
   feats: {Gender: Neut}
   gloss: {en: food; meal}
   form: Essn
 - id: lexeme:euro
   pos: NOUN
+  semantic: [money]  # REVIEW
   feats: {Gender: Masc}
   classes: [pl-zero]
   gloss: {en: euro}
   form: Euro
 - id: lexeme:familie
   pos: NOUN
+  semantic: [person]  # REVIEW
   feats: {Gender: Fem}
   gloss: {en: family}
   form: Familie
 - id: lexeme:feiern
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}, expects: [time, event]}}  # REVIEW (katantra#8)
   gloss: {en: to celebrate}
   form: feier
 - id: lexeme:fein
@@ -367,18 +386,21 @@ lexemes:
   form: fein
 - id: lexeme:fenschter
   pos: NOUN
+  semantic: [artefact]  # REVIEW
   feats: {Gender: Neut}
   gloss: {en: window}
   notes: {en: 'Fenschter is Fenster: -scht- inside a word, as it is said.'}
   form: Fenschter
 - id: lexeme:fescht
   pos: NOUN
+  semantic: [event]  # REVIEW
   feats: {Gender: Neut}
   gloss: {en: party; feast}
   notes: {en: Fescht is Fest.}
   form: Fescht
 - id: lexeme:film
   pos: NOUN
+  semantic: [text, event]  # REVIEW
   feats: {Gender: Masc}
   gloss: {en: film}
   form: Film
@@ -389,6 +411,7 @@ lexemes:
   form: fimf
 - id: lexeme:findn
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}}}  # REVIEW (katantra#8)
   classes: [strong, ablaut-iii]
   gloss: {en: to find}
   form: find
@@ -399,40 +422,46 @@ lexemes:
   form: fir
 - id: lexeme:flori
   pos: PROPN
+  semantic: [person]  # REVIEW
   feats: {Gender: Masc}
   gloss: {en: Flori}
   notes: {en: Short for Florian.}
   form: Flori
 - id: lexeme:fohrn
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, vehicle]}, obl: {pos: [NOUN, PROPN], case: ['lexeme:noch', 'lexeme:in', 'lexeme:af'], expects: [place, nature, event]}}  # REVIEW (katantra#8)
   classes: [strong]
   gloss: {en: 'to go (by car, bus or train), drive'}
   form: fohr
 - id: lexeme:frau
   pos: NOUN
+  semantic: [person]  # REVIEW
   feats: {Gender: Fem}
   gloss: {en: woman; Mrs}
   notes: {en: 'Di Frau Pichler: Mrs Pichler (with the article, as people say it).'}
   form: Frau
 - id: lexeme:freind
   pos: NOUN
+  semantic: [person]  # REVIEW
   feats: {Gender: Masc}
   gloss: {en: friend (a man)}
   notes: {en: 'Freind is Freund, with the dialect''s ei for eu.'}
   form: Freind
 - id: lexeme:freindin
   pos: NOUN
+  semantic: [person]  # REVIEW
   feats: {Gender: Fem}
   gloss: {en: friend (a woman)}
   form: Freindin
 - id: lexeme:freitog
   pos: NOUN
+  semantic: [weekday, time]  # REVIEW
   feats: {Gender: Masc}
-  semantic: [weekday]
   gloss: {en: Friday}
   form: Freitog
 - id: lexeme:friah
   pos: NOUN
+  semantic: [time]  # REVIEW
   feats: {Gender: Fem}
   gloss: {en: morning}
   notes: {en: 'In der Friah: in the morning.'}
@@ -443,6 +472,7 @@ lexemes:
   form: frisch
 - id: lexeme:frogn
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}, expects: [person]}}  # REVIEW (katantra#8)
   gloss: {en: to ask}
   form: frog
 - id: lexeme:fs
@@ -458,6 +488,7 @@ lexemes:
   - {form: '', after: {class: ein, feats: {Case: 'Acc,Nom'}}}  # REVIEW: a, koan, mei as they are (Moser: a [a¹]); ar and koane are listed
 - id: lexeme:fuass
   pos: NOUN
+  semantic: [body]  # REVIEW
   feats: {Gender: Masc}
   classes: [pl-zero, umlaut]
   gloss: {en: foot}
@@ -475,6 +506,7 @@ lexemes:
   form: gearn
 - id: lexeme:gebm
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}, expects: [person, animal, food, dish, drink, nature, vehicle, clothing, artefact, text, money]}, iobj: {pos: [NOUN, PROPN], as: {Case: Dat}, expects: [person, animal]}}  # REVIEW (katantra#8)
   classes: [strong, e-i]
   gloss: {en: to give}
   notes: {en: 'Do gip''s …: there is … (it gives). Gib mir …: give me …'}
@@ -485,12 +517,14 @@ lexemes:
   form: geschter
 - id: lexeme:gfolln
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}}, iobj: {pos: [NOUN, PROPN], as: {Case: Dat}, expects: [person, animal]}}  # REVIEW (katantra#8)
   classes: [strong]
   gloss: {en: 'to please (I like it: des gfållt mir)'}
   notes: {en: 'Des gfollt mir: I like that (it pleases me).'}
   form: gfoll
 - id: lexeme:gian
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal]}, obl: {pos: [NOUN, PROPN], case: ['lexeme:in', 'lexeme:af', 'lexeme:za'], expects: [person, place, nature, event]}}  # REVIEW (katantra#8)
   classes: [strong, ian]
   gloss: {en: 'to go; (it) goes (how are you?)'}
   notes: {en: 'Wia geat''s? How''s it going? Gea! Go on! (also: come on, please). Moser''s spelling gian; others write gean.'}
@@ -499,6 +533,7 @@ lexemes:
   - {feats: {VerbForm: Part}, stem: gong, status: listed, statement: {author: 'llm:claude@rules-bar', status: draft}}  # the course: gongen; Moser: gangen [gleim]
 - id: lexeme:giulia
   pos: PROPN
+  semantic: [person]  # REVIEW
   feats: {Gender: Fem}
   gloss: {en: Giulia}
   notes: {en: 'An Italian name: Giulia''s family speaks Italian at home.'}
@@ -509,6 +544,7 @@ lexemes:
   form: glei
 - id: lexeme:gortn
   pos: NOUN
+  semantic: [place, nature]  # REVIEW
   feats: {Gender: Masc}
   classes: [pl-zero, umlaut]  # REVIEW (#188): Gertn, Claude's by Moser's masculine umlaut plural (Falbedn [Falbodn])
   gloss: {en: garden}
@@ -516,11 +552,13 @@ lexemes:
   form: Gortn
 - id: lexeme:goschthaus
   pos: NOUN
+  semantic: [place]  # REVIEW
   feats: {Gender: Neut}
   gloss: {en: inn}
   form: Goschthaus
 - id: lexeme:gott
   pos: NOUN
+  semantic: [person]  # REVIEW
   feats: {Gender: Masc}
   gloss: {en: God}
   notes: {en: 'In griaß Gott (hello) and vergelts Gott (thank you).'}
@@ -549,6 +587,7 @@ lexemes:
   spelled: {bar-Latn/moser: [griaß Gott]}
 - id: lexeme:griaßen
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}, expects: [person]}}  # REVIEW (katantra#8)
   gloss: {en: to greet}
   notes: {en: 'Griaß di, griaß enk, griaß Gott: hello. Moser also has gríaßt enk, the command to several people.'}
   form: griaß
@@ -558,12 +597,14 @@ lexemes:
   form: groaß
 - id: lexeme:gruber
   pos: PROPN
+  semantic: [person]  # REVIEW
   feats: {Gender: Masc}
   gloss: {en: Gruber (a surname)}
   notes: {en: 'The Herr Gruber of the course, the neighbour across the landing.'}
   form: Gruber
 - id: lexeme:gscheft
   pos: NOUN
+  semantic: [place]  # REVIEW
   feats: {Gender: Neut}
   gloss: {en: shop}
   notes: {en: Gscheft is Geschäft.}
@@ -585,12 +626,14 @@ lexemes:
   spelled: {bar-Latn/moser: [guatn Morgn]}
 - id: lexeme:hannes
   pos: PROPN
+  semantic: [person]  # REVIEW
   feats: {Gender: Masc}
   gloss: {en: Hannes}
   notes: {en: Short for Johannes.}
   form: Hannes
 - id: lexeme:haus
   pos: NOUN
+  semantic: [place]  # REVIEW
   feats: {Gender: Neut}
   classes: [pl-er, umlaut]
   gloss: {en: house}
@@ -602,6 +645,7 @@ lexemes:
   form: heint
 - id: lexeme:helfn
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person]}, iobj: {pos: [NOUN, PROPN], as: {Case: Dat}, expects: [person]}}  # REVIEW (katantra#8)
   classes: [strong, ablaut-iii, e-i]
   gloss: {en: to help}
   form: helf
@@ -611,17 +655,20 @@ lexemes:
   form: her
 - id: lexeme:herbscht
   pos: NOUN
+  semantic: [time]  # REVIEW
   feats: {Gender: Masc}
   gloss: {en: autumn}
   notes: {en: Herbscht is Herbst.}
   form: Herbscht
 - id: lexeme:herr
   pos: NOUN
+  semantic: [person]  # REVIEW
   feats: {Gender: Masc}
   gloss: {en: Mr; gentleman}
   form: Herr
 - id: lexeme:hittn
   pos: NOUN
+  semantic: [place]  # REVIEW
   feats: {Gender: Fem}
   gloss: {en: hut (on a mountain)}
   notes: {en: Hittn is Hütte.}
@@ -647,6 +694,7 @@ lexemes:
   form: hoaß
 - id: lexeme:hobm
   pos: AUX
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}}}  # REVIEW (katantra#8)
   classes: [subjunctive]
   gloss: {en: to have}
   notes: {en: 'I hon, du hosch, er hot, mir hobm, es hobts, sie hobm. It makes the past of most verbs: i hon gessn, I (have) ate. I hatt gearn …: I would like …'}
@@ -657,22 +705,26 @@ lexemes:
   - {feats: {Mood: Sub}, stem: hatt, status: listed, statement: {author: 'llm:claude@rules-bar', status: draft}}  # Moser: hatt [hobm, guatnkei]
 - id: lexeme:hof
   pos: NOUN
+  semantic: [place]  # REVIEW
   feats: {Gender: Masc}
   gloss: {en: farm}
   notes: {en: 'A Hof is a farm, house and land together, often in one family for centuries.'}
   form: Hof
 - id: lexeme:huastn
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: to cough}
   notes: {en: 'Er huaschtet, with -scht- as it is said. Added 2026-12-25 (#30) beside kostn: the lessons write its infinitive, the gates ask huaschtet. REVIEW.'}
   form: huast
 - id: lexeme:huckn
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: to sit}
   notes: {en: Huckn is to sit. Huck di her! Sit down (here)!}
   form: huck
 - id: lexeme:hund
   pos: NOUN
+  semantic: [animal]  # REVIEW
   feats: {Gender: Masc}
   classes: [pl-zero]
   gloss: {en: dog}
@@ -737,11 +789,13 @@ lexemes:
   - {form: n}  # REVIEW: -n (Moser), -en after a nasal (Moser: kemmen; the course: lernen, wohnen), -m after b (Moser: Fachausdrücke, Assimilation)
 - id: lexeme:innsbruck
   pos: PROPN
+  semantic: [place]  # REVIEW
   feats: {Gender: Neut}
   gloss: {en: Innsbruck}
   form: Innsbruck
 - id: lexeme:italien
   pos: PROPN
+  semantic: [place]  # REVIEW
   feats: {Gender: Neut}
   gloss: {en: Italy}
   form: Italien
@@ -756,6 +810,7 @@ lexemes:
   form: jo
 - id: lexeme:johr
   pos: NOUN
+  semantic: [time]  # REVIEW
   feats: {Gender: Neut}
   classes: [pl-zero]
   gloss: {en: year}
@@ -767,30 +822,33 @@ lexemes:
   form: jung
 - id: lexeme:kaffee
   pos: NOUN
+  semantic: [drink]  # REVIEW
   feats: {Gender: Masc}
-  semantic: [drink]
   gloss: {en: coffee}
   notes: {en: 'Said with the stress at the end, as Moser notes.'}
   form: Kaffee
 - id: lexeme:kafn
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}, expects: [animal, food, dish, drink, place, nature, vehicle, clothing, artefact, text, money]}}  # REVIEW (katantra#8)
   gloss: {en: to buy}
   form: kaf
 - id: lexeme:kas
   pos: NOUN
+  semantic: [food]  # REVIEW
   feats: {Gender: Masc}
-  semantic: [food]
   gloss: {en: cheese}
   notes: {en: Kas is Käse.}
   form: Kas
 - id: lexeme:kemmen
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal, weather, time, vehicle]}, obl: {pos: [NOUN, PROPN], case: ['lexeme:in', 'lexeme:af', 'lexeme:za', 'lexeme:va', 'lexeme:noch'], expects: [person, place, nature, event]}}  # REVIEW (katantra#8)
   classes: [strong, e-i]
   gloss: {en: to come}
   notes: {en: 'I kimm, du kimmsch, er kimp. The past: i bin kemmen.'}
   form: kemm
 - id: lexeme:keschtn
   pos: NOUN
+  semantic: [dish]  # REVIEW
   feats: {Gender: Fem}
   classes: [pl-n]
   gloss: {en: chestnut}
@@ -798,6 +856,7 @@ lexemes:
   form: Keschtn
 - id: lexeme:kind
   pos: NOUN
+  semantic: [person]  # REVIEW
   feats: {Gender: Neut}
   classes: [pl-er]
   gloss: {en: child}
@@ -811,6 +870,7 @@ lexemes:
   - {feats: {Mood: Ind, Number: Sing, Tense: Pres}, stem: konn, status: listed, statement: {author: 'llm:claude@rules-bar', status: draft}}  # the course; Moser: kunn, kannsch [gach, dasig]: for the owner
 - id: lexeme:kirch
   pos: NOUN
+  semantic: [place, event]  # REVIEW
   feats: {Gender: Fem}
   gloss: {en: church}
   form: Kirch
@@ -820,6 +880,7 @@ lexemes:
   form: kloan
 - id: lexeme:knedl
   pos: NOUN
+  semantic: [dish]  # REVIEW
   feats: {Gender: Masc}
   classes: [pl-zero]
   gloss: {en: dumpling}
@@ -839,22 +900,26 @@ lexemes:
   form: kolt
 - id: lexeme:kondominium
   pos: NOUN
+  semantic: [place]  # REVIEW
   feats: {Gender: Neut}
   gloss: {en: apartment building}
   notes: {en: 'From Italian condominio. Moser: a young loanword.'}
   form: Kondominium
 - id: lexeme:kostn
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [animal, food, dish, drink, place, nature, vehicle, clothing, artefact, text, money, event]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}, expects: [money]}}  # REVIEW (katantra#8)
   gloss: {en: to cost}
   notes: {en: 'Koschtet: costs, with -scht- as it is said.'}
   form: kost
 - id: lexeme:kotz
   pos: NOUN
+  semantic: [animal]  # REVIEW
   feats: {Gender: Fem}
   gloss: {en: cat}
   form: Kotz
 - id: lexeme:krapfn
   pos: NOUN
+  semantic: [dish]  # REVIEW
   feats: {Gender: Masc}
   classes: [pl-zero]
   gloss: {en: 'doughnut, fried pastry (Krapfen)'}
@@ -865,6 +930,7 @@ lexemes:
   form: kronk
 - id: lexeme:kuchl
   pos: NOUN
+  semantic: [place]  # REVIEW
   feats: {Gender: Fem}
   gloss: {en: kitchen}
   notes: {en: Kuchl is Küche.}
@@ -876,6 +942,7 @@ lexemes:
   form: lei
 - id: lexeme:leit
   pos: NOUN
+  semantic: [person]  # REVIEW
   classes: [plural-only]
   citation: {Case: Nom, Number: Plur}
   gloss: {en: people}
@@ -883,11 +950,13 @@ lexemes:
   form: Leit
 - id: lexeme:lena
   pos: PROPN
+  semantic: [person]  # REVIEW
   feats: {Gender: Fem}
   gloss: {en: Lena}
   form: Lena
 - id: lexeme:lernen
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}, expects: [text, saying, event]}}  # REVIEW (katantra#8)
   gloss: {en: to learn}
   form: lern
 - id: lexeme:liab
@@ -906,37 +975,42 @@ lexemes:
   form: links
 - id: lexeme:lossn
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}}}  # REVIEW (katantra#8)
   classes: [strong]
   gloss: {en: to let; to leave}
   notes: {en: 'I loss, du losch, er losst; i hon glossn. Du losch, as du isch (essn): -sch after ss.'}
   form: loss  # REVIEW (#188): Moser's låssn (auer|låssn, vir|låssn, zua|låssn), å written o; strong as German lassen
 - id: lexeme:luis
   pos: PROPN
+  semantic: [person]  # REVIEW
   feats: {Gender: Masc}
   gloss: {en: Luis}
   notes: {en: 'Luis is Alois, an old Tyrolean name.'}
   form: Luis
 - id: lexeme:madl
   pos: NOUN
+  semantic: [person]  # REVIEW
   feats: {Gender: Neut}
   gloss: {en: girl; daughter}
   notes: {en: 'Madl is girl in most of South Tyrol. Gitsche is the word in the Pustertal, the Sarntal and the Eisacktal.'}
   form: Madl
 - id: lexeme:mamme
   pos: NOUN
+  semantic: [address, person]  # REVIEW
   feats: {Gender: Fem}
-  semantic: [address]
   gloss: {en: 'mum, mother'}
   notes: {en: 'Moser: Mamme or Mamma, from Italian mamma.'}
   form: Mamme
 - id: lexeme:marende
   pos: NOUN
+  semantic: [dish, event]  # REVIEW
   feats: {Gender: Fem}
   gloss: {en: 'afternoon snack (bread, speck, cheese)'}
   notes: {en: 'Marende (from Italian merenda) is the snack of the afternoon, around five: bread, speck, cheese, wine. It also names that time of day.'}
   form: Marende
 - id: lexeme:maus
   pos: NOUN
+  semantic: [animal]  # REVIEW
   feats: {Gender: Fem}
   classes: [pl-zero, umlaut]
   gloss: {en: mouse}
@@ -944,6 +1018,7 @@ lexemes:
   form: Maus
 - id: lexeme:megn
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}}}  # REVIEW (katantra#8)
   classes: [modal]
   gloss: {en: to like}
   notes: {en: 'I mog Knedl: I like dumplings. With a verb, gearn: i iss gearn Knedl.'}
@@ -958,6 +1033,7 @@ lexemes:
   form: mei
 - id: lexeme:meran
   pos: PROPN
+  semantic: [place]  # REVIEW
   feats: {Gender: Neut}
   gloss: {en: 'Meran, Merano'}
   form: Meran
@@ -975,8 +1051,8 @@ lexemes:
   - {feats: {Mood: Ind, Number: Sing, Tense: Pres}, stem: muaß, status: listed, statement: {author: 'llm:claude@rules-bar', status: draft}}  # Moser: muaß [akrat]
 - id: lexeme:milch
   pos: NOUN
+  semantic: [drink]  # REVIEW
   feats: {Gender: Fem}
-  semantic: [drink]
   gloss: {en: milk}
   form: Milch
 - id: lexeme:mir
@@ -995,25 +1071,27 @@ lexemes:
   form: mit
 - id: lexeme:mittog
   pos: NOUN
+  semantic: [time]  # REVIEW
   feats: {Gender: Masc}
   gloss: {en: midday; lunch}
   notes: {en: 'Af Mittog: at midday.'}
   form: Mittog
 - id: lexeme:mittwoch
   pos: NOUN
+  semantic: [weekday, time]  # REVIEW
   feats: {Gender: Masc}
-  semantic: [weekday]
   gloss: {en: Wednesday}
   form: Mittwoch
 - id: lexeme:mochn
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}}}  # REVIEW (katantra#8)
   gloss: {en: to make; to do}
   notes: {en: 'Mochn is machen: wos mochsch? what are you doing?'}
   form: moch
 - id: lexeme:montog
   pos: NOUN
+  semantic: [weekday, time]  # REVIEW
   feats: {Gender: Masc}
-  semantic: [weekday]
   gloss: {en: Monday}
   form: Montog
 - id: lexeme:morgn
@@ -1022,12 +1100,14 @@ lexemes:
   form: morgn
 - id: lexeme:morgn.noun
   pos: NOUN
+  semantic: [time]  # REVIEW
   feats: {Gender: Masc}
   gloss: {en: morning}
   notes: {en: 'Guatn Morgn: good morning. Morgn alone is tomorrow.'}
   form: Morgn
 - id: lexeme:morkt
   pos: NOUN
+  semantic: [place]  # REVIEW
   feats: {Gender: Masc}
   gloss: {en: market}
   form: Morkt
@@ -1046,6 +1126,7 @@ lexemes:
   - {form: '', after: {pos: DET, feats: {Case: Nom}}}  # der, a, mei as they are
 - id: lexeme:musig
   pos: NOUN
+  semantic: [saying, event]  # REVIEW
   feats: {Gender: Fem}
   gloss: {en: music}
   form: Musig
@@ -1061,6 +1142,7 @@ lexemes:
   form: nein
 - id: lexeme:nemmen
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}}}  # REVIEW (katantra#8)
   classes: [strong, e-i]
   gloss: {en: to take}
   notes: {en: 'I nimm, du nimmsch, er nimp; i hon gnommen (Moser: gnommen [hurti]). Nimp is kimp''s pattern (#42).'}
@@ -1086,6 +1168,7 @@ lexemes:
   form: noch
 - id: lexeme:nocht
   pos: NOUN
+  semantic: [time]  # REVIEW
   feats: {Gender: Fem}
   gloss: {en: night}
   notes: {en: 'Af der Nocht: in the evening, at night.'}
@@ -1163,6 +1246,7 @@ lexemes:
   form: olle
 - id: lexeme:olm
   pos: NOUN
+  semantic: [place, nature]  # REVIEW
   feats: {Gender: Fem}
   gloss: {en: mountain pasture (with its hut)}
   notes: {en: 'Olm is Alm: high summer pastures, and the huts on them where you can eat and drink.'}
@@ -1173,23 +1257,25 @@ lexemes:
   form: olt
 - id: lexeme:oma
   pos: NOUN
+  semantic: [address, person]  # REVIEW
   feats: {Gender: Fem}
-  semantic: [address]
   gloss: {en: grandma}
   notes: {en: The old words are Nandl (grandma) and Nene (grandpa).}
   form: Oma
 - id: lexeme:opa
   pos: NOUN
+  semantic: [address, person]  # REVIEW
   feats: {Gender: Masc}
-  semantic: [address]
   gloss: {en: grandpa}
   form: Opa
 - id: lexeme:orbatn
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person]}}  # REVIEW (katantra#8)
   gloss: {en: to work}
   form: orbat
 - id: lexeme:orbet
   pos: NOUN
+  semantic: [event]  # REVIEW
   feats: {Gender: Fem}
   gloss: {en: work; job}
   form: Orbet
@@ -1220,13 +1306,14 @@ lexemes:
   spelled: {bar-Latn/moser: [pfiat enk]}
 - id: lexeme:pfinztig
   pos: NOUN
+  semantic: [weekday, time]  # REVIEW
   feats: {Gender: Masc}
-  semantic: [weekday]
   gloss: {en: Thursday}
   notes: {en: Pfinztig is Thursday all over the Bavarian dialects (Donnerstag in the standard).}
   form: Pfinztig
 - id: lexeme:pichler
   pos: PROPN
+  semantic: [person]  # REVIEW
   feats: {Gender: Fem}
   gloss: {en: Pichler (a surname)}
   notes: {en: 'The Frau Pichler of the course, the neighbour downstairs.'}
@@ -1247,6 +1334,7 @@ lexemes:
   - {form: e, after: {pos: ADJ}}  # REVIEW: with no article (Weiß 84: roude Haisa); after koane, meine Claude's (guate Leit, koane guate Leit)
 - id: lexeme:plotz
   pos: NOUN
+  semantic: [place]  # REVIEW
   feats: {Gender: Masc}
   gloss: {en: square}
   form: Plotz
@@ -1269,6 +1357,7 @@ lexemes:
   - {form: t, prefix: g}  # REVIEW: g- … -t (the course: gmocht, gredt, gfrogt; Moser: gsagt [gach], ghabt [hobm])
 - id: lexeme:ratschn
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person]}}  # REVIEW (katantra#8)
   gloss: {en: to chat}
   notes: {en: 'Ratschn is a long, friendly chat.'}
   form: ratsch
@@ -1278,13 +1367,14 @@ lexemes:
   form: rechts
 - id: lexeme:redn
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person]}}  # REVIEW (katantra#8)
   gloss: {en: 'to speak, talk'}
   notes: {en: 'I red deitsch: I speak German. Redsch du walsch? Do you speak Italian?'}
   form: red
 - id: lexeme:regn
   pos: NOUN
+  semantic: [nature, weather]  # REVIEW
   feats: {Gender: Masc}
-  semantic: [weather]
   gloss: {en: rain}
   form: Regn
 - id: lexeme:regnen
@@ -1293,23 +1383,26 @@ lexemes:
   form: regn
 - id: lexeme:ritten
   pos: PROPN
+  semantic: [place]  # REVIEW
   feats: {Gender: Masc}
   gloss: {en: 'the Ritten (Renon), the high plateau above Bozen'}
   notes: {en: 'Afn Ritten: up on the Ritten.'}
   form: Ritten
 - id: lexeme:samstog
   pos: NOUN
+  semantic: [weekday, time]  # REVIEW
   feats: {Gender: Masc}
-  semantic: [weekday]
   gloss: {en: Saturday}
   form: Samstog
 - id: lexeme:schaugn
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person]}}  # REVIEW (katantra#8)
   gloss: {en: to look}
   notes: {en: Schaug! Look!}
   form: schaug
 - id: lexeme:schelle
   pos: NOUN
+  semantic: [artefact]  # REVIEW
   feats: {Gender: Fem}
   classes: [pl-n]
   gloss: {en: bell (a cowbell)}
@@ -1326,20 +1419,21 @@ lexemes:
   form: schian
 - id: lexeme:schittlbrot
   pos: NOUN
+  semantic: [food]  # REVIEW
   feats: {Gender: Neut}
-  semantic: [food]
   gloss: {en: 'crispbread (rye, with caraway)'}
   notes: {en: 'Schüttelbrot: thin, hard rye bread with caraway, made to keep.'}
   form: Schittlbrot
 - id: lexeme:schlofn
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal]}}  # REVIEW (katantra#8)
   classes: [strong]
   gloss: {en: to sleep}
   form: schlof
 - id: lexeme:schnee
   pos: NOUN
+  semantic: [nature, weather]  # REVIEW
   feats: {Gender: Masc}
-  semantic: [weather]
   gloss: {en: snow}
   form: Schnee
 - id: lexeme:schneibm
@@ -1349,6 +1443,7 @@ lexemes:
   form: schneib
 - id: lexeme:schual
   pos: NOUN
+  semantic: [place, event]  # REVIEW
   feats: {Gender: Fem}
   gloss: {en: school}
   notes: {en: Schual is Schule.}
@@ -1359,17 +1454,20 @@ lexemes:
   form: schun
 - id: lexeme:schwester
   pos: NOUN
+  semantic: [person]  # REVIEW
   feats: {Gender: Fem}
   gloss: {en: sister}
   form: Schwester
 - id: lexeme:schwimmen
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal]}}  # REVIEW (katantra#8)
   classes: [strong, ablaut-iii]
   gloss: {en: to swim}
   notes: {en: 'I schwimm, mir schwimmen; i bin gschwummen, with the u of trunkn.'}
   form: schwimm  # REVIEW (#188): Claude's (Moser has the standard word only, as schwimmen in his glosses); gschwummen as Bavarian's
 - id: lexeme:sechn
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}}}  # REVIEW (katantra#8)
   classes: [strong]
   gloss: {en: to see}
   notes: {en: 'I siach, du siachsch: I see, you see. The past: i hon gsechn.'}
@@ -1383,11 +1481,13 @@ lexemes:
   form: sechs
 - id: lexeme:see
   pos: NOUN
+  semantic: [place, nature]  # REVIEW
   feats: {Gender: Masc}
   gloss: {en: lake}
   form: See
 - id: lexeme:segnen
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}, expects: [person]}}  # REVIEW (katantra#8)
   gloss: {en: to bless}
   notes: {en: 'I segn, mir segnen; er segnet, with -et after g and n as regnet (Moser: auf|segnan).'}
   form: segn  # REVIEW (#188): Moser: auf|segnan (to bless a mother at her first churchgoing), its -an Passeier's; -en here as regnen
@@ -1428,6 +1528,7 @@ lexemes:
   - {form: ''}
 - id: lexeme:sidtirol
   pos: PROPN
+  semantic: [place]  # REVIEW
   feats: {Gender: Neut}
   gloss: {en: South Tyrol}
   notes: {en: 'Südtirol, with the dialect''s i for ü.'}
@@ -1461,31 +1562,36 @@ lexemes:
   form: siebm
 - id: lexeme:singen
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person]}}  # REVIEW (katantra#8)
   classes: [strong, ablaut-iii]
   gloss: {en: to sing}
   form: sing
 - id: lexeme:sogn
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}, expects: [saying]}, iobj: {pos: [NOUN, PROPN], as: {Case: Dat}, expects: [person]}}  # REVIEW (katantra#8)
   gloss: {en: to say}
   notes: {en: 'Sogn is sagen, with o for the long a.'}
   form: sog
 - id: lexeme:speck
   pos: NOUN
+  semantic: [food]  # REVIEW
   feats: {Gender: Masc}
-  semantic: [food]
   gloss: {en: 'speck (cured, smoked ham)'}
   form: Speck
 - id: lexeme:spieln
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: to play}
   form: spiel
 - id: lexeme:spitol
   pos: NOUN
+  semantic: [place]  # REVIEW
   feats: {Gender: Neut}
   gloss: {en: hospital}
   form: Spitol
 - id: lexeme:sproch
   pos: NOUN
+  semantic: [saying]  # REVIEW
   feats: {Gender: Fem}
   gloss: {en: language}
   form: Sproch
@@ -1495,12 +1601,14 @@ lexemes:
   form: steil
 - id: lexeme:sterbm
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal]}}  # REVIEW (katantra#8)
   classes: [strong, ablaut-iii, e-i]
   gloss: {en: to die}
   notes: {en: 'Er stirp; er isch gstorbm. Added 2026-12-25 (#30) as the second verb of gip and gholfn: the lessons write its infinitive, the gates ask the rest. REVIEW.'}
   form: sterb
 - id: lexeme:stian
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal]}}  # REVIEW (katantra#8)
   classes: [strong, ian]
   gloss: {en: to stand}
   notes: {en: 'I steah, er steat, mir stian, as gian (Moser: in Borscht stian låssn [Borscht]). REVIEW: the participle gstondn is Claude''s. Added for -ian (#42).'}
@@ -1509,12 +1617,14 @@ lexemes:
   - {feats: {VerbForm: Part}, stem: stond, status: listed, statement: {author: 'llm:claude@rules-bar', status: draft}}  # REVIEW: Claude's (German gestanden)
 - id: lexeme:stodt
   pos: NOUN
+  semantic: [place]  # REVIEW
   feats: {Gender: Fem}
   gloss: {en: 'town, city'}
   notes: {en: Stodt is Stadt.}
   form: Stodt
 - id: lexeme:stube
   pos: NOUN
+  semantic: [place]  # REVIEW
   feats: {Gender: Fem}
   classes: [pl-n]  # REVIEW (#188): Stubn, Claude's by Moser's feminine -e to -n (Achn [Ache], Tattn [Tatte])
   gloss: {en: living room (the panelled main room)}
@@ -1522,6 +1632,7 @@ lexemes:
   form: Stube
 - id: lexeme:suachn
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}}}  # REVIEW (katantra#8)
   gloss: {en: to look for}
   form: suach
 - id: lexeme:sub
@@ -1534,26 +1645,27 @@ lexemes:
   - {form: '', after: {class: subjunctive}}  # REVIEW: hobm and tian alone (Moser: hatt [hobm, guatnkei]; tetn, Deutschn. [Fetz]); their stems are listed
 - id: lexeme:sunn
   pos: NOUN
+  semantic: [nature]  # REVIEW
   feats: {Gender: Fem}
   gloss: {en: sun}
   notes: {en: Sunn is Sonne.}
   form: Sunn
 - id: lexeme:sunntig
   pos: NOUN
+  semantic: [weekday, time]  # REVIEW
   feats: {Gender: Masc}
-  semantic: [weekday]
   gloss: {en: Sunday}
   form: Sunntig
 - id: lexeme:suppe
   pos: NOUN
+  semantic: [food]  # REVIEW
   feats: {Gender: Fem}
-  semantic: [food]
   gloss: {en: soup}
   form: Suppe
 - id: lexeme:tatte
   pos: NOUN
+  semantic: [address, person]  # REVIEW
   feats: {Gender: Masc}
-  semantic: [address]
   classes: [pl-n]
   gloss: {en: 'dad, father'}
   notes: {en: 'Moser: Tatte or Tatta.'}
@@ -1565,6 +1677,7 @@ lexemes:
   form: teier
 - id: lexeme:tian
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}}}  # REVIEW (katantra#8)
   classes: [subjunctive, ian]
   gloss: {en: to do; would (tat)}
   notes: {en: 'Tian is tun. Its old past tat, with another verb, is the dialect''s würde: i tat gearn kemmen, I''d like to come.'}
@@ -1574,16 +1687,19 @@ lexemes:
   - {feats: {VerbForm: Part}, form: geton, status: listed, statement: {author: 'llm:claude@rules-bar', status: draft}}  # Moser: geton (the notes, §1.3)
 - id: lexeme:tisch
   pos: NOUN
+  semantic: [artefact]  # REVIEW
   feats: {Gender: Masc}
   gloss: {en: table}
   form: Tisch
 - id: lexeme:tiwaggnen
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person]}}  # REVIEW (katantra#8)
   gloss: {en: to smoke (tobacco)}
   notes: {en: 'From Tabak (Moser: tiwạggnen [tiwạggnen]). Er tiwaggnet, with -et after g and n as in regnet (#42).'}
   form: tiwaggn
 - id: lexeme:tog
   pos: NOUN
+  semantic: [time]  # REVIEW
   feats: {Gender: Masc}
   classes: [pl-zero, umlaut]
   gloss: {en: day}
@@ -1591,11 +1707,13 @@ lexemes:
   form: Tog
 - id: lexeme:trinkn
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}, expects: [drink]}}  # REVIEW (katantra#8)
   classes: [strong, ablaut-iii]
   gloss: {en: to drink}
   form: trink
 - id: lexeme:törggelen
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person]}}  # REVIEW (katantra#8)
   gloss: {en: 'to go törggelen (for chestnuts and new wine, in the autumn)'}
   notes: {en: 'In the autumn people go törggelen: to a farm or an inn for roast chestnuts, new wine and a hearty meal, after the grape harvest.'}
   form: törggel
@@ -1603,6 +1721,7 @@ lexemes:
   - {feats: {VerbForm: Inf}, form: törggel+en, status: listed, statement: {author: 'llm:claude@provisional', status: draft}}  # Moser (2015), s.v. törggelen (tọ̈rggelen, tẹrggelen): the -en after an l, where the rules give törggeln. REVIEW
 - id: lexeme:uhr
   pos: NOUN
+  semantic: [time, artefact]  # REVIEW
   feats: {Gender: Fem}
   gloss: {en: o'clock; clock}
   form: Uhr
@@ -1628,6 +1747,7 @@ lexemes:
   form: va
 - id: lexeme:vergeltn
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person]}, iobj: {pos: [NOUN, PROPN], as: {Case: Dat}, expects: [person]}}  # REVIEW (katantra#8)
   gloss: {en: to repay}
   notes: {en: 'Vergelts Gott: may God repay it, thank you.'}
   form: vergelt  # REVIEW: Claude's; Moser gives the phrase, not the verb
@@ -1638,6 +1758,7 @@ lexemes:
   spelled: {bar-Latn/moser: [vergelts Gott]}
 - id: lexeme:vergessn
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}}}  # REVIEW (katantra#8)
   classes: [strong]
   gloss: {en: to forget}
   notes: {en: 'I vergiss, du vergisch, er vergisst; i hon vergessn, with no g- before ver-. REVIEW: Claude''s; Moser has no entry. Added for -sch after ss and for ver- (#42).'}
@@ -1650,6 +1771,7 @@ lexemes:
   form: verheiratet
 - id: lexeme:versteahn
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}, expects: [person, text, saying, event]}}  # REVIEW (katantra#8)
   classes: [strong]
   gloss: {en: to understand}
   form: versteah
@@ -1671,13 +1793,14 @@ lexemes:
   form: walsch
 - id: lexeme:weg
   pos: NOUN
+  semantic: [place, nature]  # REVIEW
   feats: {Gender: Masc}
   gloss: {en: path; way}
   form: Weg
 - id: lexeme:wein
   pos: NOUN
+  semantic: [drink]  # REVIEW
   feats: {Gender: Masc}
-  semantic: [drink]
   gloss: {en: wine}
   form: Wein
 - id: lexeme:weit
@@ -1686,6 +1809,7 @@ lexemes:
   form: weit
 - id: lexeme:welln
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}}}  # REVIEW (katantra#8)
   classes: [modal]
   gloss: {en: to want}
   form: well
@@ -1713,16 +1837,19 @@ lexemes:
   form: wiaviel
 - id: lexeme:wien
   pos: PROPN
+  semantic: [place]  # REVIEW
   feats: {Gender: Neut}
   gloss: {en: Vienna}
   form: Wien
 - id: lexeme:wirt
   pos: NOUN
+  semantic: [person]  # REVIEW
   feats: {Gender: Masc}
   gloss: {en: innkeeper}
   form: Wirt
 - id: lexeme:wischn
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}, expects: [place, artefact]}}  # REVIEW (katantra#8)
   gloss: {en: to wipe}
   notes: {en: 'I wisch, du wisch, er wischt: -sch after sch, as du ratsch. In South Tyrol it also means to beat (Moser).'}
   form: wisch  # REVIEW (#188): Moser: wịschn, as standard German wischen
@@ -1733,25 +1860,30 @@ lexemes:
   form: wo
 - id: lexeme:wochn
   pos: NOUN
+  semantic: [time]  # REVIEW
   feats: {Gender: Fem}
   gloss: {en: week}
   form: Wochn
 - id: lexeme:wochnend
   pos: NOUN
+  semantic: [time]  # REVIEW
   feats: {Gender: Neut}
   gloss: {en: weekend}
   form: Wochnend
 - id: lexeme:wohnen
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person]}}  # REVIEW (katantra#8)
   gloss: {en: to live (somewhere)}
   form: wohn
 - id: lexeme:wold
   pos: NOUN
+  semantic: [place, nature]  # REVIEW
   feats: {Gender: Masc}
   gloss: {en: 'forest, wood'}
   form: Wold
 - id: lexeme:wondern
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person]}}  # REVIEW (katantra#8)
   gloss: {en: 'to hike, walk'}
   form: wonder
 - id: lexeme:worm
@@ -1766,14 +1898,15 @@ lexemes:
   form: wos
 - id: lexeme:woschn
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}, expects: [person, animal, body, food, dish, vehicle, clothing, artefact]}}  # REVIEW (katantra#8)
   classes: [strong]
   gloss: {en: to wash}
   notes: {en: 'I wosch, du wosch, er woscht; i hon gwoschn (Moser: wåschn [wåschn]). Du wosch, as du ratsch: -sch after sch (#42).'}
   form: wosch
 - id: lexeme:wosser
   pos: NOUN
+  semantic: [drink, nature]  # REVIEW
   feats: {Gender: Neut}
-  semantic: [drink]
   gloss: {en: water}
   form: Wosser
 - id: lexeme:za
@@ -1793,12 +1926,14 @@ lexemes:
   form: zfriedn
 - id: lexeme:zimmer
   pos: NOUN
+  semantic: [place]  # REVIEW
   feats: {Gender: Neut}
   classes: [pl-zero]
   gloss: {en: room}
   form: Zimmer
 - id: lexeme:zohln
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person]}}  # REVIEW (katantra#8)
   gloss: {en: to pay}
   form: zohl
 - id: lexeme:zomm
@@ -1807,6 +1942,7 @@ lexemes:
   form: zomm
 - id: lexeme:zug
   pos: NOUN
+  semantic: [vehicle]  # REVIEW
   feats: {Gender: Masc}
   gloss: {en: train}
   form: Zug

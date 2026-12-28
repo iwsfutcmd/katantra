@@ -146,11 +146,14 @@ bring what a head marks (a predicate with its copula) heads its clause. Each row
 const FOUND = [
   ["s.cf01.2", "*man,nom *ini,nom,cop.1s", "the predicate's copula marks its subject"],
   ["s.cf07.1", "*man,nom *kat,past,pp1s", "the verb's ending marks its subject"],
-  ["s.cf05.1", "*man,nom *pichaq,acc *ach,pres,p1s", "an object in the accusative is not taken"],
-  ["s.cv04.2", "*ul,nom *namaz,nom *ota,pres,p3.dur", "a bare object is not taken: the noun's third person is its own"],
+  ["s.cf05.1", "*man,nom *pichaq,acc *ach,pres,p1s", "an object in the accusative is no subject"],
+  ["s.cv04.2", "*ul,nom *namaz,nom *ota,pres,p3.dur", "an object with no ending is no subject: it stands next to its verb"],
   ["s.02.24", "ul.that *shahar,loc *at,nom yoq", "ul as a determiner (ul.that) is no subject; yoq marks no person"],
   ["s.cf01.19", "*ul,nom *alma,nom emas", "emas marks no person: nothing proves the relation"],
   ["s.13.20", "*ul,nom *bazar,dat *bar.go,aor,p3 *er,past,p3", "two verbs that each mark a third person: unsettled"],
+  ["frame-both", "*ini,nom *alma,nom *ye,past,p3", "an object with no ending stands next to its verb"],
+  ["frame-name", "*shaykh,nom *shahab,nom *uddin,nom *oqu,past,p3", "a name of several words is one subject"],
+  ["frame-goal", "*ini,nom *oy,dat *bar.go,past,p3", "where to, by its case"],
 ] as const;
 for (const [id, spec, why] of FOUND) {
   const words = parsePhrase(spec);

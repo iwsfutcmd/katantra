@@ -58,11 +58,15 @@ shorthand into its address: `#/mnc/mnc-Latn/mollendorff/phrases/w=*bi,nom>2:nsub
 
 ## Heads found by the merge
 
-A course's tokens state no head: core `findHeads` finds one only where the head marks a value the word decides. No
-Manchu head marks anything, so the merge finds no head and leaves none unsettled (Nabu's `nabu heads ../courses/mnc`: 0 found,
-0 unsettled). Composition rests on noun swaps, which need no head (ADR 0171 amendment).
+A course's tokens state no head: core `findHeads` finds one where the head marks a value the word decides, or where the
+head's `frame` has a slot for it. No Manchu head marks anything, so a verb's or an adjective's frame finds them all: the
+object stands next to its verb or has be, the subject before it (REVIEW, #8).
 
 | sentence | the words | found | unsettled |
 |---|---|---|---|
-| a subject and its verb | `*bi,nom *genembi,impf` | none | none |
+| a subject and its verb | `*bi,nom *genembi,impf` | 1 → 2 nsubj | none |
 | an owner and its noun | `*bi,i.gen boo` | none | none |
+| an object with no be stands next to its verb | `ama morin *udambi,prf` | 1 → 3 nsubj, 2 → 3 obj | none |
+| an object with be | `ama bithe be.acc *hūlambi,impf` | 1 → 4 nsubj, 2 → 4 obj | none |
+| a pronoun with no case is the subject, so the noun is the object | `i honin *sabumbi,prf` | 1 → 3 nsubj, 2 → 3 obj | none |
+| where, by de | `ama boo de bi.ex` | 1 → 4 nsubj, 2 → 4 obl | none |

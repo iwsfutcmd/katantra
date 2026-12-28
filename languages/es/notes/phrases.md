@@ -190,6 +190,10 @@ a course sentence's tokens.
 | s.u22.9: the second te is ver's object, no pronoun of congelarse (#13) | <bdi lang="es-Latn-CU">te congelaste no te veo</bdi> | 1 → 2 expl:pv |  |
 | s.u23.4: each its own (#13) | `camarón que se *dormirse,pres,3sg se lo *llevarse,pres,3sg` | 3 → 4 expl:pv, 5 → 7 expl:pv |  |
 | me-duele: no reflexive verb: none (#13) | <bdi lang="es-Latn-CU">me duele</bdi> | none |  |
+| frame-obj: the subject before, the object after: Lili ve la foto | <bdi lang="es-Latn-CU">Lili ve la foto</bdi> | 1 → 2 nsubj, 4 → 2 obj |  |
+| frame-person: a person's name is an object with a | <bdi lang="es-Latn-CU">yo veo a Lili</bdi> | 1 → 2 nsubj, 4 → 2 obj |  |
+| frame-title: a name after a noun stands under its preposition too | <bdi lang="es-Latn-CU">yo voy con doña Ofelia</bdi> | 1 → 2 nsubj |  |
+| frame-list: so does a list | <bdi lang="es-Latn-CU">yo hago sofrito con ajo y cebolla</bdi> | 1 → 2 nsubj, 3 → 2 obj |  |
 
 ## Left out
 

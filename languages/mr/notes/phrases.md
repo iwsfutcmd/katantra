@@ -176,6 +176,9 @@ only by its part of speech. Each row is a phrase as a course sentence writes it.
 | you-object: तू by its -स, the object by the verb's agreement | <bdi lang="mr-Deva">तू आंबा खाल्लास</bdi> | 1 → 3 nsubj, 2 → 3 obj |  |
 | you-negative: तू by नाही's ending, never the past verb's | <bdi lang="mr-Deva">तू खाल्ले नाहीस</bdi> | 1 → 3 nsubj |  |
 | two-verbs: a subject before two verbs: unsettled | <bdi lang="mr-Deva">मी चहा पिते आणि जाते</bdi> | none | 1: 3 nsubj or 5 nsubj |
+| frame-obj: a thing in the direct case next to its verb is the object | <bdi lang="mr-Deva">मुलगा आंबा खातो</bdi> | 1 → 3 nsubj, 2 → 3 obj |  |
+| frame-dative: who likes it stands with -ला, and what is liked is the subject | <bdi lang="mr-Deva">राहुलला चहा आवडतो</bdi> | 1 → 3 iobj, 2 → 3 nsubj |  |
+| frame-where: where to, by its postposition | <bdi lang="mr-Deva">मी बाजारात जातो</bdi> | 1 → 3 nsubj, 2 → 3 obl |  |
 
 ## Left out
 

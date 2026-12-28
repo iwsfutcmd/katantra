@@ -234,13 +234,17 @@ in both), else a noun with the definite article, else the first; beside hoaßn o
 |---|---|---|---|
 | s.u02.2: the verb's ending marks its subject | <bdi lang="bar-Latn-IT">i bin va Bozn</bdi> | 1 → 2 nsubj |  |
 | s.u02.4: a subject after its verb, in a question | <bdi lang="bar-Latn-IT">bisch du va Brixn</bdi> | 2 → 1 nsubj |  |
-| s.u04.4: a subject before two verbs: unsettled | <bdi lang="bar-Latn-IT">mir essn Brot und trinkn Milch</bdi> | none | 1: 2 nsubj or 5 nsubj |
-| s.u04.4-stated: stated under the first verb: shared with the second | <bdi lang="bar-Latn-IT">mir essn Brot und trinkn Milch</bdi> | none |  |
+| s.u04.4: a subject before two verbs: unsettled | <bdi lang="bar-Latn-IT">mir essn Brot und trinkn Milch</bdi> | 3 → 2 obj, 6 → 5 obj | 1: 2 nsubj or 5 nsubj |
+| s.u04.4-stated: stated under the first verb: shared with the second | <bdi lang="bar-Latn-IT">mir essn Brot und trinkn Milch</bdi> | 3 → 2 obj, 6 → 5 obj |  |
 | s.u01.34: a pronoun and a name beside sein: the pronoun's person proves it | <bdi lang="bar-Latn-IT">sie isch Giulia</bdi> | 1 → 2 nsubj |  |
 | s.u03.4: a name and a noun beside sein: the name is described | <bdi lang="bar-Latn-IT">Hannes isch mei Bruader</bdi> | 1 → 2 nsubj, 4 → 2 xcomp |  |
 | name-after-sein: the name after the verb (Mei Bruader isch der Hannes): still the one described | <bdi lang="bar-Latn-IT">mei Bruader isch der Hannes</bdi> | 2 → 3 xcomp, 5 → 3 nsubj |  |
 | s.cv07.3: who is called, and the name, which is the predicate of hoaßn wherever it stands | <bdi lang="bar-Latn-IT">mei Freindin hoaßt Giulia</bdi> | 2 → 3 nsubj, 4 → 3 xcomp |  |
 | s.cv01.13: a title and a name on one side of sein: unsettled | <bdi lang="bar-Latn-IT">der Herr Gruber isch do</bdi> | none | 2: 4 nsubj; 3: 4 nsubj |
+| frame-obj: the object by its case | <bdi lang="bar-Latn-IT">i iss 's Brot</bdi> | 1 → 2 nsubj, 4 → 2 obj |  |
+| frame-aux: the object is the participle's, not the auxiliary's | <bdi lang="bar-Latn-IT">i hon 's Brot gessn</bdi> | 1 → 2 nsubj, 4 → 5 obj |  |
+| frame-dative: whom one helps stands in the dative | <bdi lang="bar-Latn-IT">i hilf in Tatte</bdi> | 1 → 2 nsubj, 4 → 2 iobj |  |
+| frame-where: where to, by its preposition | <bdi lang="bar-Latn-IT">i gea in di Schual</bdi> | 1 → 2 nsubj, 5 → 2 obl |  |
 
 ## Left out
 

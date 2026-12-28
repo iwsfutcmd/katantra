@@ -112,9 +112,9 @@ for (const [key, spec, why] of refused) out += `| ${phrase(`refused/${key}`, spe
 out += `
 ## Heads found by the merge
 
-A course's tokens state no head: core \`findHeads\` finds one only where the head marks a value the word decides. No
-Manchu head marks anything, so the merge finds no head and leaves none unsettled (Nabu's \`nabu heads ../courses/mnc\`: 0 found,
-0 unsettled). Composition rests on noun swaps, which need no head (ADR 0171 amendment).
+A course's tokens state no head: core \`findHeads\` finds one where the head marks a value the word decides, or where the
+head's \`frame\` has a slot for it. No Manchu head marks anything, so a verb's or an adjective's frame finds them all: the
+object stands next to its verb or has be, the subject before it (REVIEW, #8).
 
 | sentence | the words | found | unsettled |
 |---|---|---|---|
@@ -122,6 +122,10 @@ Manchu head marks anything, so the merge finds no head and leaves none unsettled
 const FOUND = [
   ["subject", "*bi,nom *genembi,impf", "a subject and its verb"],
   ["owner", "*bi,i.gen boo", "an owner and its noun"],
+  ["frame-both", "ama morin *udambi,prf", "an object with no be stands next to its verb"],
+  ["frame-be", "ama bithe be.acc *hūlambi,impf", "an object with be"],
+  ["frame-pronoun", "i honin *sabumbi,prf", "a pronoun with no case is the subject, so the noun is the object"],
+  ["frame-where", "ama boo de bi.ex", "where, by de"],
 ] as const;
 for (const [id, spec, why] of FOUND) {
   const words = parsePhrase(spec);

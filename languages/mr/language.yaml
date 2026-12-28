@@ -224,19 +224,17 @@ phrase:
         pos: [VERB]
         has: {Tense: Past, Subcat: Tran}
         lacks: ['Person[subj]']
-      # An object of a verb that marks its subject: direct if no person or animal, else with -ला. REVIEW (katantra#8)
-      - {rel: obj, pos: [VERB], has: {Subcat: Tran, Tense: 'Pres,Fut'}, as: {Case: Nom}, notSemantic: animate}
-      - {rel: obj, pos: [VERB], has: {Subcat: Tran, Tense: 'Pres,Fut'}, as: {Case: Obl}}
-      - {rel: obj, pos: [VERB], has: {Subcat: Tran, Mood: Imp}, as: {Case: Nom}, notSemantic: animate}
-      - {rel: obj, pos: [VERB], has: {Subcat: Tran, Mood: Imp}, as: {Case: Obl}}
-      - {rel: obj, pos: [VERB], has: {Subcat: Tran}, lacks: [Tense, Mood], as: {Case: Nom}, notSemantic: animate}
-      - {rel: obj, pos: [VERB], has: {Subcat: Tran}, lacks: [Tense, Mood], as: {Case: Obl}}
       - rel: obj
         pos: [VERB]
         has: {Tense: Past, Subcat: Tran}
         as: {Case: Nom}
         marks: {Person: Person, Number: Number, Gender: Gender}
         notSemantic: animate  # an animate object takes -ला (Dhongade & Wali 2009, p. 191; Nabu #603). REVIEW
+      # An object of a verb that marks its subject: direct if no person or animal, else with -ला. REVIEW (katantra#8)
+      - {rel: obj, pos: [VERB], has: {Subcat: Tran, Tense: 'Pres,Fut'}, as: {Case: Nom}, notSemantic: animate}
+      - {rel: obj, pos: [VERB], has: {Subcat: Tran, Tense: 'Pres,Fut'}, as: {Case: Obl}}
+      - {rel: obj, pos: [VERB], has: {Subcat: Tran}, lacks: [Tense], as: {Case: Nom}, notSemantic: animate}
+      - {rel: obj, pos: [VERB], has: {Subcat: Tran}, lacks: [Tense], as: {Case: Obl}}
       - rel: obj
         pos: [VERB]
         has: {Tense: Past, Subcat: Tran, Gender: Neut, Number: Sing, Person: '3'}
@@ -267,19 +265,17 @@ phrase:
         pos: [VERB]
         has: {Tense: Past, Subcat: Tran}
         lacks: ['Person[subj]']
-      # An object of a verb that marks its subject: direct if no person or animal, else with -ला. REVIEW (katantra#8)
-      - {rel: obj, pos: [VERB], has: {Subcat: Tran, Tense: 'Pres,Fut'}, as: {Case: Nom}, notSemantic: animate}
-      - {rel: obj, pos: [VERB], has: {Subcat: Tran, Tense: 'Pres,Fut'}, as: {Case: Obl}}
-      - {rel: obj, pos: [VERB], has: {Subcat: Tran, Mood: Imp}, as: {Case: Nom}, notSemantic: animate}
-      - {rel: obj, pos: [VERB], has: {Subcat: Tran, Mood: Imp}, as: {Case: Obl}}
-      - {rel: obj, pos: [VERB], has: {Subcat: Tran}, lacks: [Tense, Mood], as: {Case: Nom}, notSemantic: animate}
-      - {rel: obj, pos: [VERB], has: {Subcat: Tran}, lacks: [Tense, Mood], as: {Case: Obl}}
       - rel: obj
         pos: [VERB]
         has: {Tense: Past, Subcat: Tran}
         as: {Case: Nom}
         marks: {Person: Person, Number: Number, Gender: Gender}
         notSemantic: animate  # an animate object takes -ला (Dhongade & Wali 2009, p. 191; Nabu #603). REVIEW
+      # An object of a verb that marks its subject: direct if no person or animal, else with -ला. REVIEW (katantra#8)
+      - {rel: obj, pos: [VERB], has: {Subcat: Tran, Tense: 'Pres,Fut'}, as: {Case: Nom}, notSemantic: animate}
+      - {rel: obj, pos: [VERB], has: {Subcat: Tran, Tense: 'Pres,Fut'}, as: {Case: Obl}}
+      - {rel: obj, pos: [VERB], has: {Subcat: Tran}, lacks: [Tense], as: {Case: Nom}, notSemantic: animate}
+      - {rel: obj, pos: [VERB], has: {Subcat: Tran}, lacks: [Tense], as: {Case: Obl}}
       - rel: obj
         pos: [VERB]
         has: {Tense: Past, Subcat: Tran, Gender: Neut, Number: Sing, Person: '3'}

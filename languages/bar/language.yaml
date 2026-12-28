@@ -133,6 +133,20 @@ semanticClasses:
   state: {gloss: {en: 'what one has and is not: no article (i hon Hunger)'}}
   weekday: {gloss: {en: 'a day of the week: no article after sein (heint isch Montog)'}}
   address: {gloss: {en: 'a relative''s name, bare when spoken to (danke, Oma!)'}}
+  person: {gloss: {en: 'people, by name, role, kin or nation'}}
+  animal: {gloss: {en: 'animals'}}
+  body: {gloss: {en: 'parts of the body'}}
+  dish: {gloss: {en: 'things eaten that are counted or served, so with an article'}}
+  place: {gloss: {en: 'places, buildings, rooms, towns, countries'}}
+  nature: {gloss: {en: 'earth, sky, water, light, plants, fire'}}
+  time: {gloss: {en: 'days, seasons, hours, moments'}}
+  vehicle: {gloss: {en: 'vehicles one rides'}}
+  clothing: {gloss: {en: 'things worn'}}
+  artefact: {gloss: {en: 'made things: furniture, tools, weapons, phones'}}
+  text: {gloss: {en: 'things read or written: books, letters, lessons'}}
+  money: {gloss: {en: 'money and prices'}}
+  saying: {gloss: {en: 'what is said, sung or told: a word, a name, a language'}}
+  event: {gloss: {en: 'what is done or happens: work, a journey, a meal'}}
 # Merging across words (ADR 0158 carried to phrases; notes/phrases.md). Drafted 2026-12-17, every ruling REVIEW.
 phrase:
   PRON:

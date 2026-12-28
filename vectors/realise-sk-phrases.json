@@ -13705,6 +13705,11 @@
        ]
       },
       {
+       "n": 3,
+       "head": 2,
+       "rel": "obj"
+      },
+      {
        "n": 5,
        "head": 6,
        "rel": "nsubj",
@@ -13714,6 +13719,11 @@
          "rel": "nsubj"
         }
        ]
+      },
+      {
+       "n": 7,
+       "head": 6,
+       "rel": "obj"
       }
      ],
      "unsettled": []
@@ -13811,6 +13821,74 @@
     }
    },
    "note": "s.cv08.64: lebo ends the first clause: Lucka is je's (#472)."
+  },
+  {
+   "id": "find-heads/sk/frame-obj",
+   "op": "find-heads",
+   "args": {
+    "lang": "sk",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:marta",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:nom.sg"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:čítať",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:pres"
+       },
+       {
+        "lexeme": "lexeme:3sg"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:kniha",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:acc.sg"
+       }
+      ]
+     }
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "found": [
+      {
+       "n": 1,
+       "head": 2,
+       "rel": "nsubj"
+      },
+      {
+       "n": 3,
+       "head": 2,
+       "rel": "obj"
+      }
+     ],
+     "unsettled": []
+    }
+   },
+   "note": "frame-obj: the object by its case."
   },
   {
    "id": "phrase-variants/sk/ja",

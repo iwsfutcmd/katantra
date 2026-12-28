@@ -77,6 +77,10 @@ tokens.
 | s.day.1: the verb's ending marks its subject | <bdi lang="fa-Arab" dir="rtl">من دارم</bdi> | 1 → 2 nsubj |  |
 | copula: a third person: the copula's zero marks it | <bdi lang="fa-Arab" dir="rtl">او است</bdi> | 1 → 2 nsubj |  |
 | want: a subject before a verb and its subjunctive: unsettled | <bdi lang="fa-Arab" dir="rtl">من می&#x200C;خواهم بخرم</bdi> | none | 1: 2 nsubj or 3 nsubj |
+| frame-both: an object with no را stands next to its verb, and a name is none: the subject before it | <bdi lang="fa-Arab" dir="rtl">علی کتاب دارد</bdi> | 1 → 3 nsubj, 2 → 3 obj |  |
+| frame-ra: an object with را | <bdi lang="fa-Arab" dir="rtl">علی کتاب را گرفت</bdi> | 1 → 4 nsubj, 2 → 4 obj |  |
+| frame-to: who gets it, by be | <bdi lang="fa-Arab" dir="rtl">من کتاب را به علی دادم</bdi> | 1 → 6 nsubj, 2 → 6 obj, 5 → 6 iobj |  |
+| frame-list: a list is one object, left open | <bdi lang="fa-Arab" dir="rtl">من یک برادر و یک خواهر دارم</bdi> | 1 → 7 nsubj | 3: 7 obj; 6: 7 obj |
 
 ## Left out, left unmarked
 

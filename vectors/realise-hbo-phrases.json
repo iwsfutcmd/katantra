@@ -3397,24 +3397,12 @@
       {
        "n": 2,
        "head": 1,
-       "rel": "nsubj",
-       "across": [
-        {
-         "head": 4,
-         "rel": "nsubj"
-        }
-       ]
+       "rel": "nsubj"
       },
       {
        "n": 6,
        "head": 4,
-       "rel": "nsubj",
-       "across": [
-        {
-         "head": 1,
-         "rel": "nsubj"
-        }
-       ]
+       "rel": "nsubj"
       }
      ],
      "unsettled": []
