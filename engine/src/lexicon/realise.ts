@@ -687,12 +687,11 @@ const composeAll = (lang: CompiledLanguage): ReadonlyMap<string, Composite> => {
     const free = all.filter((e) => !affix(e));
     if (ownHeads.length === 0 && vowelIds.length === 0 && free.length > 1 && l.form === undefined && all.every((b) => b !== undefined)) {
       if (l.pos === undefined) findings.push({ kind: "underivable", field: "pos", why: "a phrase states its part of speech" });
-      // Its own values (a noun's gender) are those of its one free part of its part of speech (es fin de semana is
-      // fin's masculine, sk Veľká noc noc's feminine), never a default read off the whole phrase's spelling.
+      // Its own values are those of its one free part of its part of speech (es fin de semana is fin's masculine, sk
+      // Veľká noc noc's feminine; fa doost dashtan is imperfective as dashtan is, so what lacks Aspect merges onto
+      // neither), never a default read off the whole phrase's spelling.
       const ofPos = free.filter((e) => e !== undefined && e.pos === l.pos);
-      const lexical = l.pos === undefined ? [] : (lang.declared.lexical?.[l.pos] ?? []);
-      const headOwn = ofPos.length === 1 && ofPos[0] !== undefined ? ownOf(lang.declared, ofPos[0]) : {};
-      const feats = Object.fromEntries(lexical.flatMap((f) => (headOwn[f] === undefined ? [] : [[f, headOwn[f]]])));
+      const feats = ofPos.length === 1 && ofPos[0] !== undefined ? ownOf(lang.declared, ofPos[0]) : {};
       for (const [k, v] of Object.entries(feats)) {
         const stored = l.feats?.[k];
         if (stored !== undefined) findings.push(stored === v ? { kind: "derivable", field: "feats", feature: k } : { kind: "override", field: "feats", feature: k, stored, derived: v });

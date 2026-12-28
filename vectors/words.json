@@ -1,5 +1,5 @@
 {
- "$comment": "Complete paradigms with restricted cells or required features outside the category dimensions.",
+ "$comment": "Complete paradigms with restricted cells or required features outside the category dimensions, and a phrase that has the values of its verb.",
  "vectors": [
   {
    "id": "words/es/hay",
@@ -79,6 +79,220 @@
      }
     ]
    }
+  },
+  {
+   "id": "words/fa/doost-dashtan",
+   "op": "words",
+   "args": {
+    "lang": "fa",
+    "lexeme": "doost-dashtan"
+   },
+   "expected": {
+    "truncated": false,
+    "words": [
+     {
+      "realisation": {
+       "form": "دوست داشتَن"
+      }
+     },
+     {
+      "realisation": {
+       "form": "دوست نَ+داشتَن"
+      }
+     },
+     {
+      "realisation": {
+       "form": "دوست داشتْ"
+      }
+     },
+     {
+      "realisation": {
+       "form": "دوست نَ+داشتْ"
+      }
+     },
+     {
+      "realisation": {
+       "form": "دوست داشتْ+یم"
+      }
+     },
+     {
+      "realisation": {
+       "form": "دوست نَ+داشتْ+یم"
+      }
+     },
+     {
+      "realisation": {
+       "form": "دوست داشتَ+م"
+      }
+     },
+     {
+      "realisation": {
+       "form": "دوست نَ+داشتَ+م"
+      }
+     },
+     {
+      "realisation": {
+       "form": "دوست داشتْ+ید"
+      }
+     },
+     {
+      "realisation": {
+       "form": "دوست نَ+داشتْ+ید"
+      }
+     },
+     {
+      "realisation": {
+       "form": "دوست داشتْ+ی"
+      }
+     },
+     {
+      "realisation": {
+       "form": "دوست نَ+داشتْ+ی"
+      }
+     },
+     {
+      "realisation": {
+       "form": "دوست داشتَ+ند"
+      }
+     },
+     {
+      "realisation": {
+       "form": "دوست نَ+داشتَ+ند"
+      }
+     },
+     {
+      "realisation": {
+       "form": "دوست داشتْ"
+      }
+     },
+     {
+      "realisation": {
+       "form": "دوست نَ+داشتْ"
+      }
+     },
+     {
+      "realisation": {
+       "form": "دوست دارْ+یم"
+      }
+     },
+     {
+      "realisation": {
+       "form": "دوست نَ+دارْ+یم"
+      }
+     },
+     {
+      "realisation": {
+       "form": "دوست دارَ+م"
+      }
+     },
+     {
+      "realisation": {
+       "form": "دوست نَ+دارَ+م"
+      }
+     },
+     {
+      "realisation": {
+       "form": "دوست دارْ+ید"
+      }
+     },
+     {
+      "realisation": {
+       "form": "دوست نَ+دارْ+ید"
+      }
+     },
+     {
+      "realisation": {
+       "form": "دوست دارْ+ی"
+      }
+     },
+     {
+      "realisation": {
+       "form": "دوست نَ+دارْ+ی"
+      }
+     },
+     {
+      "realisation": {
+       "form": "دوست دارَ+ند"
+      }
+     },
+     {
+      "realisation": {
+       "form": "دوست نَ+دارَ+ند"
+      }
+     },
+     {
+      "realisation": {
+       "form": "دوست دارَ+د"
+      }
+     },
+     {
+      "realisation": {
+       "form": "دوست نَ+دارَ+د"
+      }
+     },
+     {
+      "realisation": {
+       "form": "دوست داشتِ+ه۟"
+      }
+     },
+     {
+      "realisation": {
+       "form": "دوست داشتِ+ه۟+\u200cایم"
+      }
+     },
+     {
+      "realisation": {
+       "form": "دوست نَ+داشتِ+ه۟+\u200cایم"
+      }
+     },
+     {
+      "realisation": {
+       "form": "دوست داشتِ+ه۟+\u200cاَم"
+      }
+     },
+     {
+      "realisation": {
+       "form": "دوست نَ+داشتِ+ه۟+\u200cاَم"
+      }
+     },
+     {
+      "realisation": {
+       "form": "دوست داشتِ+ه۟+\u200cاید"
+      }
+     },
+     {
+      "realisation": {
+       "form": "دوست نَ+داشتِ+ه۟+\u200cاید"
+      }
+     },
+     {
+      "realisation": {
+       "form": "دوست داشتِ+ه۟+\u200cای"
+      }
+     },
+     {
+      "realisation": {
+       "form": "دوست نَ+داشتِ+ه۟+\u200cای"
+      }
+     },
+     {
+      "realisation": {
+       "form": "دوست داشتِ+ه۟+\u200cاَند"
+      }
+     },
+     {
+      "realisation": {
+       "form": "دوست نَ+داشتِ+ه۟+\u200cاَند"
+      }
+     },
+     {
+      "realisation": {
+       "form": "دوست نَ+داشتِ+ه۟"
+      }
+     }
+    ]
+   },
+   "note": "The phrase is imperfective of itself, as its verb dashtan is: 2sg.imp, which lacks Aspect after a negative present, merges onto neither."
   }
  ]
 }

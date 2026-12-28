@@ -82,3 +82,9 @@ test("completing a defective verb can supply its required person later", () => {
   assert.deepEqual(mergeable(es.language, "hay", {}, [], ["pres", "1sg", "3sg"]), ["pres", "3sg"]);
   assert.equal(es.words("hay", 1).truncated, true);
 });
+
+test("a phrase takes no lexeme its inflecting word refuses for a value of its own", () => {
+  const fa = open(grammarOf("fa"));
+  const negativeImperative = (id: string): boolean => fa.words(id).words.some((w) => ["lexeme:neg", "lexeme:2sg.imp"].every((l) => w.lexemes.some((x) => x.lexeme === l)));
+  assert.deepEqual(["neveshtan", "kar-kardan", "dashtan", "doost-dashtan"].map(negativeImperative), [true, true, false, false]);
+});
