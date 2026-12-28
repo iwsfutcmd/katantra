@@ -84,7 +84,7 @@ const SUBJECTS = [
   ["*ona@Number=Sing,nom", "ona", "she"],
   ["*ono,nom", "ono", "it"],
   ["*my,nom", "my", "we"],
-  ["*vy,nom", "vy", "you (several, or polite)"],
+  ["*vy,nom", "vy", "you (several people)"],
   ["*ona@Number=Plur,nom", "ony", "they (women, or things)"],
   ["*on@Number=Plur;Animacy=Anim,nom", "oni", "they (men, or people)"],
   ["*brat,nom.sg", "brat", "the brother"],
@@ -207,9 +207,9 @@ A noun said of the subject after byť is stated on its token (\`xcomp\` of byť)
 (\`agrees: [Number]\`): *my sme bratia*. A group noun (language.yaml's semantic class \`group\`: rodina, tím) keeps its own number
 (\`notSemantic: group\` on the agreeing host; another host for the class agrees in nothing): *my sme rodina*. The owner's
 ruling on #453 (2026-12-20). Written so, a singular after a plural subject is refused, so the compiler catches the slip.
-The number is read off the subject itself (\`controller: nsubj\`, ADR 0187), never off byť: a vy addressing one person
-politely (\`Polite: Form\`, chosen on its token) takes a plural verb and a singular or plural noun (*vy ste brat*; Naughton
-2012 pp. 7, 133, 150), a plain vy a plural one. With no subject, byť stands for it (*ste bratia*).
+The number is read off the subject itself (\`controller: nsubj\`, ADR 0187), never off byť: the vy said to one person
+politely (\`vy.formal\`, \`Polite: Form\`) takes a plural verb and a singular noun (*vy ste brat*; Naughton 2012 pp. 7, 133,
+150), the vy said to several (\`vy\`) a plural one: two lexemes said and written alike (#10). With no subject, byť stands for it (*ste bratia*).
 A subject swapped (core \`swapsAt\`, ADR 0171) remakes its verb and what agrees with the phrase that changed: the noun's
 number is taken away and found again (#318), but a group noun's is its own.
 
@@ -221,8 +221,8 @@ const PREDICATES = [
   ["my-rodina", "*my,nom>2:nsubj *byť,pres,1pl *rodina,nom.sg>2:xcomp", "a group noun keeps its own number"],
   ["my-tim", "*my,nom>2:nsubj *byť,pres,1pl *tím,nom.sg>2:xcomp", "tím, a group noun"],
   ["refused/my-brat", "*my,nom>2:nsubj *byť,pres,1pl *brat,nom.sg>2:xcomp", "refused: a singular noun said of a plural subject"],
-  ["vy-polite-brat", "*vy@Polite=Form,nom>2:nsubj *byť,pres,2pl *brat,nom.sg>2:xcomp", "a polite vy (one person): a singular noun"],
-  ["vy-polite-bratia", "*vy@Polite=Form,nom>2:nsubj *byť,pres,2pl *brat,nom.pl>2:xcomp", "a polite vy: a plural noun too"],
+  ["vy-polite-brat", "*vy.formal,nom>2:nsubj *byť,pres,2pl *brat,nom.sg>2:xcomp", "a polite vy (one person): a singular noun"],
+  ["refused/vy-polite-bratia", "*vy.formal,nom>2:nsubj *byť,pres,2pl *brat,nom.pl>2:xcomp", "refused: the polite vy, one person, with a plural noun"],
   ["vy-bratia", "*vy,nom>2:nsubj *byť,pres,2pl *brat,nom.pl>2:xcomp", "a plain vy (several people): a plural noun"],
   ["refused/vy-brat", "*vy,nom>2:nsubj *byť,pres,2pl *brat,nom.sg>2:xcomp", "refused: a plain vy with a singular noun"],
   ["ste-bratia", "*byť,pres,2pl *brat,nom.pl>1:xcomp", "no subject: the noun reads byť's number"],
@@ -232,7 +232,7 @@ const PREDICATES = [
   ["on-dominik", "*on@Number=Sing,nom>2:nsubj *byť,pres,3sg *dominik,nom.sg>2:xcomp", "a person's name, of its own gender"],
   ["refused/ona-dominik", "*ona@Number=Sing,nom>2:nsubj *byť,pres,3sg *dominik,nom.sg>2:xcomp", "refused: Dominik said of ona"],
   ["refused/my-dominik", "*my,nom>2:nsubj *byť,pres,1pl *dominik,nom.sg>2:xcomp", "refused: a name, one person's, said of several"],
-  ["vy-polite-pán-baláž", "*vy@Polite=Form,nom>2:nsubj *byť,pres,2pl *pán,nom.sg>2:xcomp *baláž,nom.sg>3:flat", "a polite vy; a name after its title (`flat`)"],
+  ["vy-polite-pán-baláž", "*vy.formal,nom>2:nsubj *byť,pres,2pl *pán,nom.sg>2:xcomp *baláž,nom.sg>3:flat", "a polite vy; a name after its title (`flat`)"],
 ] as const;
 for (const [key, spec, why] of PREDICATES) out += `| ${why} | ${phrase(`predicate/${key}`, spec).text} |\n`;
 out += `\n| sentence | the swaps |\n|---|---|\n`;
@@ -361,7 +361,7 @@ const VARIANTS = [
   ["ja-som-cop", "*ja,nom>2:nsubj *byť,pres,1sg doma", "ja before the copula: left out"],
   ["ani-ja", "ani>2:advmod *ja,nom>3:nsubj neg,*chcieť,pres,1sg", "ani ja: stays"],
   ["noun", "*brat,nom.sg>2:nsubj *robiť,pres,3sg", "a noun: stays"],
-  ["vy-polite-brat", "*vy@Polite=Form,nom>2:nsubj *byť,pres,2pl *brat,nom.sg>2:xcomp", "a polite vy with a singular noun: left out, the noun kept (ADR 0187)"],
+  ["vy-polite-brat", "*vy.formal,nom>2:nsubj *byť,pres,2pl *brat,nom.sg>2:xcomp", "a polite vy with a singular noun: left out, the noun kept (ADR 0187)"],
   ["vy-bratia", "*vy,nom>2:nsubj *byť,pres,2pl *brat,nom.pl>2:xcomp", "a plain vy with a plural noun: left out"],
   // What the sentence was asked by, last: a demonstrative of another distance it does not rule out.
   ["this-new", "*ten,masc,inan,nom.sg>2:det *dom,nom.sg", "asked by this: tento too", "this house"],

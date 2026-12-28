@@ -33,7 +33,7 @@ its lexemes apart by commas, the base marked *, then `>head:rel`).
 | ona | she | <bdi lang="sk">ona je</bdi> | **byť** + pres + 3sg (in place of 1sg) |
 | ono | it | <bdi lang="sk">ono je</bdi> | **byť** + pres + 3sg (in place of 1sg) |
 | my | we | <bdi lang="sk">my sme</bdi> | **byť** + pres + 1pl (in place of 1sg) |
-| vy | you (several, or polite) | <bdi lang="sk">vy ste</bdi> | **byť** + pres + 2pl (in place of 1sg) |
+| vy | you (several people) | <bdi lang="sk">vy ste</bdi> | **byť** + pres + 2pl (in place of 1sg) |
 | ony | they (women, or things) | <bdi lang="sk">ony sú</bdi> | **byť** + pres + 3pl (in place of 1sg) |
 | oni | they (men, or people) | <bdi lang="sk">oni sú</bdi> | **byť** + pres + 3pl (in place of 1sg) |
 | brat | the brother | <bdi lang="sk">brat je</bdi> | **byť** + pres + 3sg (in place of 1sg) |
@@ -52,7 +52,7 @@ its lexemes apart by commas, the base marked *, then `>head:rel`).
 | ona | she | <bdi lang="sk">ona robí</bdi> | **robiť** + pres + 3sg (in place of 1sg) |
 | ono | it | <bdi lang="sk">ono robí</bdi> | **robiť** + pres + 3sg (in place of 1sg) |
 | my | we | <bdi lang="sk">my robíme</bdi> | **robiť** + pres + 1pl (in place of 1sg) |
-| vy | you (several, or polite) | <bdi lang="sk">vy robíte</bdi> | **robiť** + pres + 2pl (in place of 1sg) |
+| vy | you (several people) | <bdi lang="sk">vy robíte</bdi> | **robiť** + pres + 2pl (in place of 1sg) |
 | ony | they (women, or things) | <bdi lang="sk">ony robia</bdi> | **robiť** + pres + 3pl (in place of 1sg) |
 | oni | they (men, or people) | <bdi lang="sk">oni robia</bdi> | **robiť** + pres + 3pl (in place of 1sg) |
 | brat | the brother | <bdi lang="sk">brat robí</bdi> | **robiť** + pres + 3sg (in place of 1sg) |
@@ -71,7 +71,7 @@ its lexemes apart by commas, the base marked *, then `>head:rel`).
 | ona | she | <bdi lang="sk">ona robila</bdi> | **robiť** + pst.f (in place of pst.m) |
 | ono | it | <bdi lang="sk">ono robilo</bdi> | **robiť** + pst.n (in place of pst.m) |
 | my | we | <bdi lang="sk">my sme robili</bdi> | **robiť** + pst.pl (in place of pst.m) |
-| vy | you (several, or polite) | <bdi lang="sk">vy ste robili</bdi> | **robiť** + pst.pl (in place of pst.m) |
+| vy | you (several people) | <bdi lang="sk">vy ste robili</bdi> | **robiť** + pst.pl (in place of pst.m) |
 | ony | they (women, or things) | <bdi lang="sk">ony robili</bdi> | **robiť** + pst.pl (in place of pst.m) |
 | oni | they (men, or people) | <bdi lang="sk">oni robili</bdi> | **robiť** + pst.pl (in place of pst.m) |
 | brat | the brother | <bdi lang="sk">brat robil</bdi> | **robiť** + pst.m |
@@ -90,7 +90,7 @@ its lexemes apart by commas, the base marked *, then `>head:rel`).
 | ona | she | <bdi lang="sk">ona robila</bdi> | **robiť** + pst.f |
 | ono | it | <bdi lang="sk">ono robilo</bdi> | **robiť** + pst.n (in place of pst.f) |
 | my | we | <bdi lang="sk">my sme robili</bdi> | **robiť** + pst.pl (in place of pst.f) |
-| vy | you (several, or polite) | <bdi lang="sk">vy ste robili</bdi> | **robiť** + pst.pl (in place of pst.f) |
+| vy | you (several people) | <bdi lang="sk">vy ste robili</bdi> | **robiť** + pst.pl (in place of pst.f) |
 | ony | they (women, or things) | <bdi lang="sk">ony robili</bdi> | **robiť** + pst.pl (in place of pst.f) |
 | oni | they (men, or people) | <bdi lang="sk">oni robili</bdi> | **robiť** + pst.pl (in place of pst.f) |
 | brat | the brother | <bdi lang="sk">brat robil</bdi> | **robiť** + pst.m (in place of pst.f) |
@@ -194,9 +194,9 @@ A noun said of the subject after byť is stated on its token (`xcomp` of byť) a
 (`agrees: [Number]`): *my sme bratia*. A group noun (language.yaml's semantic class `group`: rodina, tím) keeps its own number
 (`notSemantic: group` on the agreeing host; another host for the class agrees in nothing): *my sme rodina*. The owner's
 ruling on #453 (2026-12-20). Written so, a singular after a plural subject is refused, so the compiler catches the slip.
-The number is read off the subject itself (`controller: nsubj`, ADR 0187), never off byť: a vy addressing one person
-politely (`Polite: Form`, chosen on its token) takes a plural verb and a singular or plural noun (*vy ste brat*; Naughton
-2012 pp. 7, 133, 150), a plain vy a plural one. With no subject, byť stands for it (*ste bratia*).
+The number is read off the subject itself (`controller: nsubj`, ADR 0187), never off byť: the vy said to one person
+politely (`vy.formal`, `Polite: Form`) takes a plural verb and a singular noun (*vy ste brat*; Naughton 2012 pp. 7, 133,
+150), the vy said to several (`vy`) a plural one: two lexemes said and written alike (#10). With no subject, byť stands for it (*ste bratia*).
 A subject swapped (core `swapsAt`, ADR 0171) remakes its verb and what agrees with the phrase that changed: the noun's
 number is taken away and found again (#318), but a group noun's is its own.
 
@@ -207,7 +207,7 @@ number is taken away and found again (#318), but a group noun's is its own.
 | tím, a group noun | <bdi lang="sk">my sme tím</bdi> |
 | refused: a singular noun said of a plural subject | ✗ twice Number (nom.sg, byť) |
 | a polite vy (one person): a singular noun | <bdi lang="sk">vy ste brat</bdi> |
-| a polite vy: a plural noun too | <bdi lang="sk">vy ste bratia</bdi> |
+| refused: the polite vy, one person, with a plural noun | ✗ twice Number (nom.pl, byť) |
 | a plain vy (several people): a plural noun | <bdi lang="sk">vy ste bratia</bdi> |
 | refused: a plain vy with a singular noun | ✗ twice Number (nom.sg, byť) |
 | no subject: the noun reads byť's number | <bdi lang="sk">ste bratia</bdi> |
@@ -221,16 +221,16 @@ number is taken away and found again (#318), but a group noun's is its own.
 
 | sentence | the swaps |
 |---|---|
-| ja som brat: the noun takes the new subject's number | <bdi lang="sk">my sme bratia</bdi><br><bdi lang="sk">oni sú bratia</bdi> (Number=Plur)<br><bdi lang="sk">on je brat</bdi> (Number=Sing)<br><bdi lang="sk">ty si brat</bdi><br><bdi lang="sk">vy ste bratia</bdi><br><bdi lang="sk">vy ste brat</bdi> (Polite=Form) |
-| ja som rodina: a group noun keeps its own | <bdi lang="sk">my sme rodina</bdi><br><bdi lang="sk">oni sú rodina</bdi> (Number=Plur)<br><bdi lang="sk">on je rodina</bdi> (Number=Sing)<br><bdi lang="sk">ony sú rodina</bdi> (Number=Plur)<br><bdi lang="sk">ona je rodina</bdi> (Number=Sing)<br><bdi lang="sk">ono je rodina</bdi><br><bdi lang="sk">ty si rodina</bdi><br><bdi lang="sk">vy ste rodina</bdi> |
-| ty si brat: vy remakes bratia, a polite vy keeps brat | <bdi lang="sk">ja som brat</bdi><br><bdi lang="sk">my sme bratia</bdi><br><bdi lang="sk">oni sú bratia</bdi> (Number=Plur)<br><bdi lang="sk">on je brat</bdi> (Number=Sing)<br><bdi lang="sk">vy ste bratia</bdi><br><bdi lang="sk">vy ste brat</bdi> (Polite=Form) |
-| on je Dominik: ja, ty and a polite vy alone may be Dominik too | <bdi lang="sk">ja som Dominik</bdi><br><bdi lang="sk">ty si Dominik</bdi><br><bdi lang="sk">vy ste Dominik</bdi> (Polite=Form) |
-| on je: ja, ty, my and vy choose no number or animacy, so on's stay behind (#509) | <bdi lang="sk">ja som</bdi><br><bdi lang="sk">my sme</bdi><br><bdi lang="sk">ona je</bdi><br><bdi lang="sk">ono je</bdi><br><bdi lang="sk">ty si</bdi><br><bdi lang="sk">vy ste</bdi> |
-| oni sú: ona chooses its number too, so it is ony | <bdi lang="sk">ja som</bdi><br><bdi lang="sk">my sme</bdi><br><bdi lang="sk">ony sú</bdi><br><bdi lang="sk">ono je</bdi><br><bdi lang="sk">ty si</bdi><br><bdi lang="sk">vy ste</bdi> |
-| ty vidíš môjho brata: never ja, whose own brother would be svojho; my may, since my and our are two owners (#601) | <bdi lang="sk">my vidíme môjho brata</bdi><br><bdi lang="sk">oni vidia môjho brata</bdi> (Number=Plur)<br><bdi lang="sk">on vidí môjho brata</bdi> (Number=Sing)<br><bdi lang="sk">ony vidia môjho brata</bdi> (Number=Plur)<br><bdi lang="sk">ona vidí môjho brata</bdi> (Number=Sing)<br><bdi lang="sk">ono vidí môjho brata</bdi><br><bdi lang="sk">vy vidíte môjho brata</bdi> |
-| on vidí jej brata: ona too, another woman's brother (#601) | <bdi lang="sk">ja vidím jej brata</bdi><br><bdi lang="sk">my vidíme jej brata</bdi><br><bdi lang="sk">ona vidí jej brata</bdi><br><bdi lang="sk">ono vidí jej brata</bdi><br><bdi lang="sk">ty vidíš jej brata</bdi><br><bdi lang="sk">vy vidíte jej brata</bdi> |
+| ja som brat: the noun takes the new subject's number | <bdi lang="sk">my sme bratia</bdi><br><bdi lang="sk">oni sú bratia</bdi> (Number=Plur)<br><bdi lang="sk">on je brat</bdi> (Number=Sing)<br><bdi lang="sk">ty si brat</bdi><br><bdi lang="sk">vy ste bratia</bdi><br><bdi lang="sk">vy ste brat</bdi> |
+| ja som rodina: a group noun keeps its own | <bdi lang="sk">my sme rodina</bdi><br><bdi lang="sk">oni sú rodina</bdi> (Number=Plur)<br><bdi lang="sk">on je rodina</bdi> (Number=Sing)<br><bdi lang="sk">ony sú rodina</bdi> (Number=Plur)<br><bdi lang="sk">ona je rodina</bdi> (Number=Sing)<br><bdi lang="sk">ono je rodina</bdi><br><bdi lang="sk">ty si rodina</bdi><br><bdi lang="sk">vy ste rodina</bdi><br><bdi lang="sk">vy ste rodina</bdi> |
+| ty si brat: vy remakes bratia, a polite vy keeps brat | <bdi lang="sk">ja som brat</bdi><br><bdi lang="sk">my sme bratia</bdi><br><bdi lang="sk">oni sú bratia</bdi> (Number=Plur)<br><bdi lang="sk">on je brat</bdi> (Number=Sing)<br><bdi lang="sk">vy ste bratia</bdi><br><bdi lang="sk">vy ste brat</bdi> |
+| on je Dominik: ja, ty and a polite vy alone may be Dominik too | <bdi lang="sk">ja som Dominik</bdi><br><bdi lang="sk">ty si Dominik</bdi><br><bdi lang="sk">vy ste Dominik</bdi> |
+| on je: ja, ty, my and vy choose no number or animacy, so on's stay behind (#509) | <bdi lang="sk">ja som</bdi><br><bdi lang="sk">my sme</bdi><br><bdi lang="sk">ona je</bdi><br><bdi lang="sk">ono je</bdi><br><bdi lang="sk">ty si</bdi><br><bdi lang="sk">vy ste</bdi><br><bdi lang="sk">vy ste</bdi> |
+| oni sú: ona chooses its number too, so it is ony | <bdi lang="sk">ja som</bdi><br><bdi lang="sk">my sme</bdi><br><bdi lang="sk">ony sú</bdi><br><bdi lang="sk">ono je</bdi><br><bdi lang="sk">ty si</bdi><br><bdi lang="sk">vy ste</bdi><br><bdi lang="sk">vy ste</bdi> |
+| ty vidíš môjho brata: never ja, whose own brother would be svojho; my may, since my and our are two owners (#601) | <bdi lang="sk">my vidíme môjho brata</bdi><br><bdi lang="sk">oni vidia môjho brata</bdi> (Number=Plur)<br><bdi lang="sk">on vidí môjho brata</bdi> (Number=Sing)<br><bdi lang="sk">ony vidia môjho brata</bdi> (Number=Plur)<br><bdi lang="sk">ona vidí môjho brata</bdi> (Number=Sing)<br><bdi lang="sk">ono vidí môjho brata</bdi><br><bdi lang="sk">vy vidíte môjho brata</bdi><br><bdi lang="sk">vy vidíte môjho brata</bdi> |
+| on vidí jej brata: ona too, another woman's brother (#601) | <bdi lang="sk">ja vidím jej brata</bdi><br><bdi lang="sk">my vidíme jej brata</bdi><br><bdi lang="sk">ona vidí jej brata</bdi><br><bdi lang="sk">ono vidí jej brata</bdi><br><bdi lang="sk">ty vidíš jej brata</bdi><br><bdi lang="sk">vy vidíte jej brata</bdi><br><bdi lang="sk">vy vidíte jej brata</bdi> |
 | ja vidím ťa: never ty or vy, one person twice or perhaps (#601) | <bdi lang="sk">my vidíme ťa</bdi><br><bdi lang="sk">oni vidia ťa</bdi> (Number=Plur)<br><bdi lang="sk">on vidí ťa</bdi> (Number=Sing)<br><bdi lang="sk">ony vidia ťa</bdi> (Number=Plur)<br><bdi lang="sk">ona vidí ťa</bdi> (Number=Sing)<br><bdi lang="sk">ono vidí ťa</bdi> |
-| on je tu, ale ona nie: never ona, who is said not to be (#601) | <bdi lang="sk">ja som tu ale ona nie</bdi><br><bdi lang="sk">my sme tu ale ona nie</bdi><br><bdi lang="sk">ono je tu ale ona nie</bdi><br><bdi lang="sk">ty si tu ale ona nie</bdi><br><bdi lang="sk">vy ste tu ale ona nie</bdi> |
+| on je tu, ale ona nie: never ona, who is said not to be (#601) | <bdi lang="sk">ja som tu ale ona nie</bdi><br><bdi lang="sk">my sme tu ale ona nie</bdi><br><bdi lang="sk">ono je tu ale ona nie</bdi><br><bdi lang="sk">ty si tu ale ona nie</bdi><br><bdi lang="sk">vy ste tu ale ona nie</bdi><br><bdi lang="sk">vy ste tu ale ona nie</bdi> |
 
 ## The past auxiliary
 
@@ -251,7 +251,7 @@ the auxiliary's role reads its verb's tense and the subject's person (`controlle
 
 | sentence | the swaps |
 |---|---|
-| ja som bola: the auxiliary is the new subject's; never a third person's | <bdi lang="sk">my sme boli</bdi><br><bdi lang="sk">ty si bola</bdi><br><bdi lang="sk">vy ste boli</bdi> |
+| ja som bola: the auxiliary is the new subject's; never a third person's | <bdi lang="sk">my sme boli</bdi><br><bdi lang="sk">ty si bola</bdi><br><bdi lang="sk">vy ste boli</bdi><br><bdi lang="sk">vy ste boli</bdi> |
 | ona bola: only a third person, which has none | <bdi lang="sk">oni boli</bdi> (Number=Plur)<br><bdi lang="sk">on bol</bdi> (Number=Sing)<br><bdi lang="sk">ono bolo</bdi> |
 
 ## Heads found by the merge

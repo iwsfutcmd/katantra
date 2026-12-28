@@ -3555,9 +3555,21 @@ lexemes:
 - id: lexeme:vy
   pos: PRON
   feats: {Number: Plur, Person: '2', PronType: Prs}
-  chooses: [Polite]
-  gloss: {en: 'you (several people, or one person politely)'}
-  notes: {en: 'To several people, and to one person you do not know well, or older than you: Ako sa máte? Its verb is plural either way (vy ste, vy ste boli; Naughton 2012 pp. 90-91); a token addressing one person states Polite=Form, and a noun said of it is then singular or plural (vy ste brat; ADR 0187, REVIEW).'}
+  gloss: {en: 'you (several people)'}
+  notes: {en: 'To several people. Its verb is plural, and a noun said of it too (vy ste bratia). Said and written as the polite vy to one person is. REVIEW.'}
+  form: vy
+  citation: {Case: Nom, Number: Plur}
+  forms:
+  - {feats: {Case: Gen, Number: Plur}, form: vás, status: listed, statement: {author: 'llm:claude@sk-rules-v1', status: draft}}
+  - {feats: {Case: Dat, Number: Plur}, form: vám, status: listed, statement: {author: 'llm:claude@sk-rules-v1', status: draft}}
+  - {feats: {Case: Acc, Number: Plur}, form: vás, status: listed, statement: {author: 'llm:claude@sk-rules-v1', status: draft}}
+  - {feats: {Case: Loc, Number: Plur}, form: vás, status: listed, statement: {author: 'llm:claude@sk-rules-v1', status: draft}}
+  - {feats: {Case: Ins, Number: Plur}, form: vami, status: listed, statement: {author: 'llm:claude@sk-rules-v1', status: draft}}
+- id: lexeme:vy.formal
+  pos: PRON
+  feats: {Number: Plur, Person: '2', Polite: Form, PronType: Prs}
+  gloss: {en: 'you (one person, politely)'}
+  notes: {en: 'To one person you do not know well, or older than you: Ako sa máte? Its verb is plural (vy ste, vy ste boli; Naughton 2012 pp. 90-91), and a noun said of it is singular (vy ste brat). Said and written as vy to several people is. REVIEW.'}
   form: vy
   citation: {Case: Nom, Number: Plur}
   forms:
