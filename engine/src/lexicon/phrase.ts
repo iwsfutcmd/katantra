@@ -1637,6 +1637,14 @@ export const swapsAt = (lang: CompiledLanguage, words: readonly PhraseWord[], n:
       return [head, ...(alternatives ?? [])].flatMap((c) => [...Object.keys(c.has ?? {}), ...(c.lacks ?? []).filter((f) => !f.startsWith("lexeme:"))]);
     }),
   );
+  // A noun never bare in these values (its role's `bare.never`, katantra#18: es yo soy hermana) that a swap would leave so.
+  const bereft = (ws: readonly PhraseWord[]): readonly number[] =>
+    ws.filter((w) => {
+      const e = entryAt(w);
+      const never = e?.pos === undefined ? undefined : roles[e.pos]?.bare?.never;
+      return e !== undefined && never !== undefined && (e.semantic ?? []).some((c) => never.includes(c)) && bareAt(lang, ws, w, e, options) !== undefined;
+    }).map((w) => w.n);
+  const bereftBefore = bereft(words);
   const out: PhraseSwap[] = [];
   for (const [id, other] of [...lang.lexemes].sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0))) {
     if (id === lexemeId(base.lexeme) || other.pos !== entry.pos || own(other.feats, false) !== rest) continue;
@@ -1678,6 +1686,8 @@ export const swapsAt = (lang: CompiledLanguage, words: readonly PhraseWord[], n:
       const swapped = words.map((w) => (w.n === n ? { ...w, lexemes: w.lexemes.map((l) => (l === base ? put : l)) } : w));
       const r = realisePhrase(lang, swapped, options, new Map(), true);
       if (!r.ok) continue;
+      const remade = swapped.map((w) => ({ ...w, lexemes: r.value.find((x) => x.n === w.n)?.lexemes ?? w.lexemes }));
+      if (bereft(remade).some((k) => !bereftBefore.includes(k))) continue;
       // Its head marks the honour given or given up, or the swap would leave it unmarked (panjenengan krungu).
       const head = r.value.find((x) => x.n === word.head);
       if (crosses.some((h) => !(head?.agrees ?? []).some((d) => d.by === "marks" && d.from === n && d.feature === h.to))) continue;

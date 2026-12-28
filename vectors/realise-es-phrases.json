@@ -12507,6 +12507,168 @@
    "note": "ellos>2:nsubj *ser,pres,3pl *su,masc,pl>4:det *hermano,masc,pl>2:xcomp: su: a third person names anyone."
   },
   {
+   "id": "phrase-swaps/es/ellos-primos",
+   "op": "phrase-swaps",
+   "args": {
+    "lang": "es",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ellos"
+       }
+      ],
+      "head": 2,
+      "rel": "nsubj"
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ser",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:pres"
+       },
+       {
+        "lexeme": "lexeme:3pl"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:primo",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:masc"
+       },
+       {
+        "lexeme": "lexeme:pl"
+       }
+      ],
+      "head": 2,
+      "rel": "xcomp"
+     }
+    ],
+    "n": 1,
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": [
+     {
+      "lexeme": "lexeme:ellas",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "ellas"
+        }
+       },
+       {
+        "n": 2,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "son"
+        }
+       },
+       {
+        "n": 3,
+        "added": [
+         "lexeme:fem"
+        ],
+        "removed": [
+         "lexeme:masc"
+        ],
+        "realisation": {
+         "form": "prim+a+s"
+        }
+       }
+      ]
+     },
+     {
+      "lexeme": "lexeme:nosotras",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "nosotras"
+        }
+       },
+       {
+        "n": 2,
+        "added": [
+         "lexeme:1pl"
+        ],
+        "removed": [
+         "lexeme:3pl"
+        ],
+        "realisation": {
+         "form": "somos"
+        }
+       },
+       {
+        "n": 3,
+        "added": [
+         "lexeme:fem"
+        ],
+        "removed": [
+         "lexeme:masc"
+        ],
+        "realisation": {
+         "form": "prim+a+s"
+        }
+       }
+      ]
+     },
+     {
+      "lexeme": "lexeme:nosotros",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "nosotros"
+        }
+       },
+       {
+        "n": 2,
+        "added": [
+         "lexeme:1pl"
+        ],
+        "removed": [
+         "lexeme:3pl"
+        ],
+        "realisation": {
+         "form": "somos"
+        }
+       },
+       {
+        "n": 3,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "primo+s"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "note": "ellos>2:nsubj *ser,pres,3pl *primo,masc,pl>2:xcomp: a relation each has to the other, bare only of several: never él es primo (#18)."
+  },
+  {
    "id": "phrase-swaps/es/él-mi-vida",
    "op": "phrase-swaps",
    "args": {
@@ -14193,45 +14355,6 @@
     "ok": true,
     "value": [
      {
-      "lexeme": "lexeme:ella",
-      "words": [
-       {
-        "n": 1,
-        "added": [],
-        "removed": [],
-        "realisation": {
-         "form": "ella"
-        }
-       },
-       {
-        "n": 2,
-        "added": [
-         "lexeme:3sg"
-        ],
-        "removed": [
-         "lexeme:1pl"
-        ],
-        "realisation": {
-         "form": "es"
-        }
-       },
-       {
-        "n": 3,
-        "added": [
-         "lexeme:fem",
-         "lexeme:sg"
-        ],
-        "removed": [
-         "lexeme:masc",
-         "lexeme:pl"
-        ],
-        "realisation": {
-         "form": "herman+a"
-        }
-       }
-      ]
-     },
-     {
       "lexeme": "lexeme:ellas",
       "words": [
        {
@@ -14335,80 +14458,6 @@
       ]
      },
      {
-      "lexeme": "lexeme:tú",
-      "words": [
-       {
-        "n": 1,
-        "added": [],
-        "removed": [],
-        "realisation": {
-         "form": "tú"
-        }
-       },
-       {
-        "n": 2,
-        "added": [
-         "lexeme:2sg"
-        ],
-        "removed": [
-         "lexeme:1pl"
-        ],
-        "realisation": {
-         "form": "eres"
-        }
-       },
-       {
-        "n": 3,
-        "added": [
-         "lexeme:sg"
-        ],
-        "removed": [
-         "lexeme:pl"
-        ],
-        "realisation": {
-         "form": "hermano"
-        }
-       }
-      ]
-     },
-     {
-      "lexeme": "lexeme:usted",
-      "words": [
-       {
-        "n": 1,
-        "added": [],
-        "removed": [],
-        "realisation": {
-         "form": "usted"
-        }
-       },
-       {
-        "n": 2,
-        "added": [
-         "lexeme:3sg"
-        ],
-        "removed": [
-         "lexeme:1pl"
-        ],
-        "realisation": {
-         "form": "es"
-        }
-       },
-       {
-        "n": 3,
-        "added": [
-         "lexeme:sg"
-        ],
-        "removed": [
-         "lexeme:pl"
-        ],
-        "realisation": {
-         "form": "hermano"
-        }
-       }
-      ]
-     },
-     {
       "lexeme": "lexeme:ustedes",
       "words": [
        {
@@ -14437,80 +14486,6 @@
         "removed": [],
         "realisation": {
          "form": "hermano+s"
-        }
-       }
-      ]
-     },
-     {
-      "lexeme": "lexeme:yo",
-      "words": [
-       {
-        "n": 1,
-        "added": [],
-        "removed": [],
-        "realisation": {
-         "form": "yo"
-        }
-       },
-       {
-        "n": 2,
-        "added": [
-         "lexeme:1sg"
-        ],
-        "removed": [
-         "lexeme:1pl"
-        ],
-        "realisation": {
-         "form": "soy"
-        }
-       },
-       {
-        "n": 3,
-        "added": [
-         "lexeme:sg"
-        ],
-        "removed": [
-         "lexeme:pl"
-        ],
-        "realisation": {
-         "form": "hermano"
-        }
-       }
-      ]
-     },
-     {
-      "lexeme": "lexeme:él",
-      "words": [
-       {
-        "n": 1,
-        "added": [],
-        "removed": [],
-        "realisation": {
-         "form": "él"
-        }
-       },
-       {
-        "n": 2,
-        "added": [
-         "lexeme:3sg"
-        ],
-        "removed": [
-         "lexeme:1pl"
-        ],
-        "realisation": {
-         "form": "es"
-        }
-       },
-       {
-        "n": 3,
-        "added": [
-         "lexeme:sg"
-        ],
-        "removed": [
-         "lexeme:pl"
-        ],
-        "realisation": {
-         "form": "hermano"
         }
        }
       ]

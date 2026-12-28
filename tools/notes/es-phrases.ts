@@ -308,6 +308,7 @@ const SWAPS = [
   ["él-mi-hermano", "él>2:nsubj *ser,pres,3sg *mi,masc,sg>4:det *hermano,masc,sg>2:xcomp", "never yo or nosotros: no one is one's own brother (#17)"],
   ["él-tu-hermano", "él>2:nsubj *ser,pres,3sg *tu,masc,sg>4:det *hermano,masc,sg>2:xcomp", "never tú; ustedes may be others (#17)"],
   ["ellos-su-hermano", "ellos>2:nsubj *ser,pres,3pl *su,masc,pl>4:det *hermano,masc,pl>2:xcomp", "su: a third person names anyone"],
+  ["ellos-primos", "ellos>2:nsubj *ser,pres,3pl *primo,masc,pl>2:xcomp", "a relation each has to the other, bare only of several: never él es primo (#18)"],
   ["él-mi-vida", "él>2:nsubj *ser,pres,3sg *mi,fem,sg>4:det *vida,sg>2:xcomp", "nor with any other noun said of the subject"],
   ["él-en-mi-casa", "él>2:nsubj *vivir,pres,3sg en>5:case *mi,fem,sg>5:det *casa,sg", "a possessive elsewhere is nothing said of the subject"],
   ["yo-ultimo", "yo>2:nsubj *ser,pres,1sg *el,masc,sg>4:det *último,masc,sg>2:xcomp", "el último: the article on an adjective"],

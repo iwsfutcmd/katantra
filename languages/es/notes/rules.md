@@ -425,3 +425,10 @@ own forms where it writes them.
 ## How far a demonstrative points (2026-12-27, Nabu #601)
 
 UD's `Deixis` says it: este and aquí are near, ese and ahí in between, allá far; aquel is not in the lexicon. English there takes ahí and allá, that only ese. REVIEW.
+
+## Yo soy hermana (2026-12-28, #18)
+
+*Hermano, primo, amigo, vecino, novio* name a relation each has to the other (the class `mutual`). Bare, one is said of several
+(*somos hermanas*); of one person it needs an owner or an article (*soy tu hermana, soy una amiga*). So a swap of the subject that
+would leave one bare in the singular is not made (`bare.never`). *Hijo, padre* or *abuela* are not in it: *es padre* says what he
+is. An owner said with *de* (*es hermano de Yunior*) is not seen, and such a line gets no singular subject either. REVIEW.
