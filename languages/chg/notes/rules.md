@@ -273,9 +273,12 @@ day (the owner: "ezafe constructions may have to be seen as atomic … same with
   an affix in a phrase joins the free part beside it (core `phraseWords`), so the first word is whole and the case
   goes to the last (dargāh-i ḥaqqkä, never dargāhqa ḥaqqkä). ḥażrat-i + a name, tārīḫ-i + a year, malik-i jabbār and
   āwāz-i ḫoš stay free: the ezafe is productive there.
-- A noun that carries the ezafe is given only a noun the course writes with the ezafe (`lexicalSwaps.attested:
-  [lexeme:ezafe]`): the ezafe's `on` cannot yet say that a Persian or Arabic noun takes it and a Turkic one does not.
-  A lexicon field naming a word's stratum would let it (proposed separately).
+- The words that take the ezafe are marked, and every other word refuses it (2026-12-28, #7; Nabu's ADR 0176, as the owner accepted it: a
+  mark, and no word's origin): `classes: [ezafe]`, read by the ezafe's own allomorph, which is none after a word without it. Marked are
+  the 13 nouns the course writes with it (ḥażrat, tārīḫ, rūy, dargāh, šajara, āwāz, sajdāt, malik, aṣḥāb, faqīr, qaṣaba, ibn, kitāb), and
+  pādišāh and sulṭān from the references (Schluessel 2018 § 10.4, p. 77; Eckmann 1966 § 51, p. 103). Daryā, which takes it as -ye after its
+  vowel, waits for that form. Eckmann's yarlïġ-i, a Turkic host, is verse and called rare: not marked. REVIEW. It replaces Nabu's list of
+  attested hosts (`lexicalSwaps.attested`).
 
 ## Accept sets by rule (2026-12-08)
 
@@ -291,7 +294,7 @@ listed by hand:
   (`beside: true`; S 4.3.3: män bay), never with the pronoun gone, never beside ul (ul ini reads "that brother");
 - a pronoun of the same part of speech, values and glosses may stand for the subject (biz, bizlär);
 - a noun after a cardinal may be plural (`opens: {Number: Plur}` on NUM, ADR 0189, #505): "usually in the singular",
-  the plural where plurality is emphasised (Eckmann 1966 §94), which no English prompt says. toqquz at yoq, toqquz atlar
+  the plural where plurality is emphasised (Eckmann 1966 §54), which no English prompt says. toqquz at yoq, toqquz atlar
   yoq; where it is the subject, its verb may take -lar too. Not after bir (Number=Sing, as UD has it), nor on a counting
   word (pāra), yaš (years of age) or yaǧač (a league). Durations (qirq kün) take both. The numeral states its noun
   (`rel: nummod`); a compound's last word does. On 2026-12-21 it added 119 variants to 117 sentences.

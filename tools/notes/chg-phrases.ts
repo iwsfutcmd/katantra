@@ -255,7 +255,7 @@ What the prompt does not decide, the learner may choose (ADR 0085): the subject 
 pronoun may be left out where its verb or copula still marks one of its values (chg is pro-drop: S 4.3.3); a third
 person's -lAr may be left out on the verb or the copula (S 5.2.1, 6.3.1); a copula's person may be left out beside its
 subject pronoun (S 4.3.3: män bay), never with the pronoun gone; and a pronoun of the same values and meaning may stand
-for it (biz, bizlär). A numeral's noun may take the plural, its number stressed (Eckmann 1966 §94; \`opens\`, ADR 0189),
+for it (biz, bizlär). A numeral's noun may take the plural, its number stressed (Eckmann 1966 §54; \`opens\`, ADR 0189),
 but not after bir, nor a counting word or a measure. A predicate with no copula marks nothing: its subject stays. Every row is REVIEW.
 
 | phrase | the variants |
