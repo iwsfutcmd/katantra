@@ -292,7 +292,6 @@ lexemes:
   gloss: {en: to bless (piel)}
   lexemes: [lexeme:√ברכ, lexeme:פיעל, lexeme:פיעל.perf-a]
   classes: [resh-hataf]
-  quirks: ['rule:hbo-hataf|resh']  # no other verb's resh (#29)
 - id: lexeme:barukh
   gloss: {en: blessed (a qal passive participle; the verb is piel בֵּרַךְ)}
   lexemes: [lexeme:√ברכ, lexeme:קל]
