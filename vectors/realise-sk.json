@@ -1100,7 +1100,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "bud+em",
+     "form": "bud+e+m",
      "status": "listed",
      "steps": [],
      "listed": "lexeme:byť|stem:bud",
@@ -1140,7 +1140,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "bud+eš",
+     "form": "bud+e+š",
      "status": "listed",
      "steps": [],
      "listed": "lexeme:byť|stem:bud",
@@ -1220,7 +1220,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "bud+eme",
+     "form": "bud+e+me",
      "status": "listed",
      "steps": [],
      "listed": "lexeme:byť|stem:bud",
@@ -1260,7 +1260,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "bud+ete",
+     "form": "bud+e+te",
      "status": "listed",
      "steps": [],
      "listed": "lexeme:byť|stem:bud",
@@ -1300,9 +1300,14 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "bud+ú",
+     "form": "bud++ú",
      "status": "listed",
-     "steps": [],
+     "steps": [
+      {
+       "rule": "rule:sk-theme",
+       "branch": "drop"
+      }
+     ],
      "listed": "lexeme:byť|stem:bud",
      "feats": {
       "Aspect": "Imp",
@@ -1692,7 +1697,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "chc+em",
+     "form": "chc+e+m",
      "status": "listed",
      "steps": [],
      "listed": "lexeme:chcieť|stem:chc",
@@ -1732,7 +1737,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "môž+eš",
+     "form": "môž+e+š",
      "status": "listed",
      "steps": [],
      "listed": "lexeme:môcť|stem:môž",
@@ -1812,7 +1817,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "id+eme",
+     "form": "id+e+me",
      "status": "listed",
      "steps": [],
      "listed": "lexeme:ísť|stem:id",
@@ -1852,7 +1857,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "chc+ete",
+     "form": "chc+e+te",
      "status": "listed",
      "steps": [],
      "listed": "lexeme:chcieť|stem:chc",
@@ -1892,9 +1897,14 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "id+ú",
+     "form": "id++ú",
      "status": "listed",
-     "steps": [],
+     "steps": [
+      {
+       "rule": "rule:sk-theme",
+       "branch": "drop"
+      }
+     ],
      "listed": "lexeme:ísť|stem:id",
      "feats": {
       "Aspect": "Imp",
@@ -2040,7 +2050,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "píš+em",
+     "form": "píš+e+m",
      "status": "given",
      "steps": [
       {
@@ -2088,7 +2098,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "napíš+eš",
+     "form": "napíš+e+š",
      "status": "given",
      "steps": [
       {
@@ -2184,7 +2194,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "napíš+eme",
+     "form": "napíš+e+me",
      "status": "given",
      "steps": [
       {
@@ -2232,7 +2242,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "napíš+ete",
+     "form": "napíš+e+te",
      "status": "given",
      "steps": [
       {
@@ -2280,12 +2290,16 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "napíš+u",
+     "form": "napíš++u",
      "status": "given",
      "steps": [
       {
        "rule": "rule:sk-infinitive",
        "branch": "theme"
+      },
+      {
+       "rule": "rule:sk-theme",
+       "branch": "drop"
       },
       {
        "rule": "rule:sk-present-cesat",
@@ -2464,7 +2478,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "pi+jem",
+     "form": "pi+je+m",
      "status": "given",
      "steps": [
       {
@@ -2508,7 +2522,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "pi+ješ",
+     "form": "pi+je+š",
      "status": "given",
      "steps": [
       {
@@ -2596,7 +2610,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "pi+jeme",
+     "form": "pi+je+me",
      "status": "given",
      "steps": [
       {
@@ -2640,7 +2654,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "pi+jete",
+     "form": "pi+je+te",
      "status": "given",
      "steps": [
       {
@@ -2684,12 +2698,16 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "pi+jú",
+     "form": "pi+j+ú",
      "status": "given",
      "steps": [
       {
        "rule": "rule:sk-infinitive",
        "branch": "ending"
+      },
+      {
+       "rule": "rule:sk-theme",
+       "branch": "drop"
       }
      ],
      "feats": {
@@ -2848,7 +2866,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "nes+iem",
+     "form": "nes+ie+m",
      "status": "given",
      "steps": [
       {
@@ -2896,7 +2914,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "nes+ieš",
+     "form": "nes+ie+š",
      "status": "given",
      "steps": [
       {
@@ -2992,7 +3010,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "nes+ieme",
+     "form": "nes+ie+me",
      "status": "given",
      "steps": [
       {
@@ -3040,7 +3058,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "nes+iete",
+     "form": "nes+ie+te",
      "status": "given",
      "steps": [
       {
@@ -3088,12 +3106,16 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "nes+ú",
+     "form": "nes++ú",
      "status": "given",
      "steps": [
       {
        "rule": "rule:sk-infinitive",
        "branch": "ending"
+      },
+      {
+       "rule": "rule:sk-theme",
+       "branch": "drop"
       },
       {
        "rule": "rule:sk-present-niest",
@@ -3268,7 +3290,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "pozr+iem",
+     "form": "pozr+ie+m",
      "status": "given",
      "steps": [
       {
@@ -3312,7 +3334,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "pozr+ieš",
+     "form": "pozr+ie+š",
      "status": "given",
      "steps": [
       {
@@ -3400,7 +3422,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "pozr+ieme",
+     "form": "pozr+ie+me",
      "status": "given",
      "steps": [
       {
@@ -3444,7 +3466,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "pozr+iete",
+     "form": "pozr+ie+te",
      "status": "given",
      "steps": [
       {
@@ -3488,12 +3510,16 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "pozr+ú",
+     "form": "pozr++ú",
      "status": "given",
      "steps": [
       {
        "rule": "rule:sk-infinitive",
        "branch": "theme"
+      },
+      {
+       "rule": "rule:sk-theme",
+       "branch": "drop"
       }
      ],
      "feats": {
@@ -3664,7 +3690,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "mus+ím",
+     "form": "mus+í+m",
      "status": "given",
      "steps": [
       {
@@ -3708,7 +3734,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "viď+íš",
+     "form": "viď+í+š",
      "status": "given",
      "steps": [
       {
@@ -3796,7 +3822,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "mus+íme",
+     "form": "mus+í+me",
      "status": "given",
      "steps": [
       {
@@ -3840,7 +3866,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "mus+íte",
+     "form": "mus+í+te",
      "status": "given",
      "steps": [
       {
@@ -3884,12 +3910,16 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "mus+ia",
+     "form": "mus++ia",
      "status": "given",
      "steps": [
       {
        "rule": "rule:sk-infinitive",
        "branch": "theme"
+      },
+      {
+       "rule": "rule:sk-theme",
+       "branch": "drop"
       }
      ],
      "feats": {
@@ -4048,7 +4078,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "sp+ím",
+     "form": "sp+í+m",
      "status": "given",
      "steps": [
       {
@@ -4092,7 +4122,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "lež+íš",
+     "form": "lež+í+š",
      "status": "given",
      "steps": [
       {
@@ -4180,7 +4210,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "sp+íme",
+     "form": "sp+í+me",
      "status": "given",
      "steps": [
       {
@@ -4224,7 +4254,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "lež+íte",
+     "form": "lež+í+te",
      "status": "given",
      "steps": [
       {
@@ -4268,12 +4298,16 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "lež+ia",
+     "form": "lež++ia",
      "status": "given",
      "steps": [
       {
        "rule": "rule:sk-infinitive",
        "branch": "theme"
+      },
+      {
+       "rule": "rule:sk-theme",
+       "branch": "drop"
       }
      ],
      "feats": {
@@ -4432,7 +4466,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "ďakuj+em",
+     "form": "ďakuj+e+m",
      "status": "given",
      "steps": [
       {
@@ -4480,7 +4514,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "študuj+eš",
+     "form": "študuj+e+š",
      "status": "given",
      "steps": [
       {
@@ -4576,7 +4610,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "maľuj+eme",
+     "form": "maľuj+e+me",
      "status": "given",
      "steps": [
       {
@@ -4624,7 +4658,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "cestuj+ete",
+     "form": "cestuj+e+te",
      "status": "given",
      "steps": [
       {
@@ -4672,12 +4706,16 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "cestuj+ú",
+     "form": "cestuj++ú",
      "status": "given",
      "steps": [
       {
        "rule": "rule:sk-infinitive",
        "branch": "theme"
+      },
+      {
+       "rule": "rule:sk-theme",
+       "branch": "drop"
       },
       {
        "rule": "rule:sk-present-pracovat",
@@ -4852,7 +4890,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "stretn+em",
+     "form": "stretn+e+m",
      "status": "given",
      "steps": [
       {
@@ -4896,7 +4934,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "stretn+eš",
+     "form": "stretn+e+š",
      "status": "given",
      "steps": [
       {
@@ -4984,7 +5022,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "stretn+eme",
+     "form": "stretn+e+me",
      "status": "given",
      "steps": [
       {
@@ -5028,7 +5066,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "stretn+ete",
+     "form": "stretn+e+te",
      "status": "given",
      "steps": [
       {
@@ -5072,12 +5110,16 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "stretn+ú",
+     "form": "stretn++ú",
      "status": "given",
      "steps": [
       {
        "rule": "rule:sk-infinitive",
        "branch": "theme"
+      },
+      {
+       "rule": "rule:sk-theme",
+       "branch": "drop"
       }
      ],
      "feats": {
@@ -5250,7 +5292,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "rozum+iem",
+     "form": "rozum+ie+m",
      "status": "given",
      "steps": [
       {
@@ -5294,7 +5336,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "rozum+ieš",
+     "form": "rozum+ie+š",
      "status": "given",
      "steps": [
       {
@@ -5382,7 +5424,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "rozum+ieme",
+     "form": "rozum+ie+me",
      "status": "given",
      "steps": [
       {
@@ -5426,7 +5468,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "rozum+iete",
+     "form": "rozum+ie+te",
      "status": "given",
      "steps": [
       {
@@ -5470,12 +5512,16 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "rozum+ejú",
+     "form": "rozum+e+jú",
      "status": "given",
      "steps": [
       {
        "rule": "rule:sk-infinitive",
        "branch": "theme"
+      },
+      {
+       "rule": "rule:sk-theme",
+       "branch": "short"
       }
      ],
      "feats": {
@@ -5634,7 +5680,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "pros+ím",
+     "form": "pros+í+m",
      "status": "given",
      "steps": [
       {
@@ -5678,7 +5724,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "hovor+íš",
+     "form": "hovor+í+š",
      "status": "given",
      "steps": [
       {
@@ -5766,7 +5812,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "hovor+íme",
+     "form": "hovor+í+me",
      "status": "given",
      "steps": [
       {
@@ -5810,7 +5856,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "hovor+íte",
+     "form": "hovor+í+te",
      "status": "given",
      "steps": [
       {
@@ -5854,12 +5900,16 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "chuť+ia",
+     "form": "chuť++ia",
      "status": "given",
      "steps": [
       {
        "rule": "rule:sk-infinitive",
        "branch": "theme"
+      },
+      {
+       "rule": "rule:sk-theme",
+       "branch": "drop"
       }
      ],
      "feats": {
@@ -6019,7 +6069,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "vol+ám",
+     "form": "vol+á+m",
      "status": "given",
      "steps": [
       {
@@ -6064,7 +6114,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "vol+áš",
+     "form": "vol+á+š",
      "status": "given",
      "steps": [
       {
@@ -6152,7 +6202,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "býv+ame",
+     "form": "býv+a+me",
      "status": "given",
      "steps": [
       {
@@ -6201,7 +6251,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "m+áte",
+     "form": "m+á+te",
      "status": "given",
      "steps": [
       {
@@ -6245,12 +6295,16 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "m+ajú",
+     "form": "m+a+jú",
      "status": "given",
      "steps": [
       {
        "rule": "rule:sk-infinitive",
        "branch": "theme"
+      },
+      {
+       "rule": "rule:sk-theme",
+       "branch": "short"
       }
      ],
      "feats": {
@@ -13673,7 +13727,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "ďakuj+em",
+     "form": "ďakuj+e+m",
      "status": "given",
      "steps": [
       {
@@ -13721,7 +13775,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "pi+jem",
+     "form": "pi+je+m",
      "status": "given",
      "steps": [
       {
@@ -13765,7 +13819,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "ďakuj+em",
+     "form": "ďakuj+e+m",
      "status": "given",
      "steps": [
       {
@@ -13813,7 +13867,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "píš+em",
+     "form": "píš+e+m",
      "status": "given",
      "steps": [
       {
@@ -14733,9 +14787,13 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "stoj+a",
+     "form": "stoj++a",
      "status": "listed",
      "steps": [
+      {
+       "rule": "rule:sk-theme",
+       "branch": "drop"
+      },
       {
        "rule": "rule:sk-soft",
        "branch": "j"
@@ -15190,7 +15248,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "vrac+iam",
+     "form": "vrac+ia+m",
      "status": "given",
      "steps": [
       {
@@ -15241,7 +15299,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "ne+rozum+iem",
+     "form": "ne+rozum+ie+m",
      "status": "given",
      "steps": [
       {

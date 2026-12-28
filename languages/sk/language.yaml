@@ -256,6 +256,7 @@ classes:
 - {id: athematic, pos: VERB, gloss: {en: 'jesť, vedieť: -m, -š, -, -me, -te, 3rd plural -ia'}, notes: {en: 'REVIEW: Mistrík p. 85-86 (jesť, vedieť); povedať as vedieť.'}}
 - {id: e-present, pos: VERB, gloss: {en: 'an irregular verb with the present in -em, -eš … -ú (idem, môžem, chcem)'}, notes: {en: 'REVIEW: Mistrík p. 85-86, 88 (chcieť, ísť, budem); its stems are listed.'}}
 - {id: cesat, pos: VERB, gloss: {en: 'písať: píšem, píšu (s becomes š)'}, notes: {en: 'REVIEW: Mistrík p. 78, 81 (česať, češem).'}}
+- {id: listed-present, pos: AUX, gloss: {en: 'byť, whose present is listed form by form: som, si, je, sme, ste, sú'}, notes: {en: 'REVIEW: Mistrík p. 88.'}}
 - {id: zut, pos: VERB, gloss: {en: 'piť, žiť: pijem, žijem'}, notes: {en: 'REVIEW: Mistrík p. 78, 82 (žuť, žujem; biť, piť, šiť, žiť).'}}
 - {id: niest, pos: VERB, gloss: {en: 'niesť: nesiem, nesú (ie becomes e)'}, notes: {en: 'REVIEW: Mistrík p. 78, 80.'}}
 - {id: triet, pos: VERB, gloss: {en: 'pozrieť: pozriem, pozrú'}, notes: {en: 'REVIEW: Mistrík p. 78, 81.'}}
@@ -494,6 +495,9 @@ rules:
 - id: 'rule:sk-infinitive'
   name: {en: "a verb's infinitive -ť before an ending"}
   branches: {theme: {en: "the theme vowel and -ť give way to the present's or the command's ending (robiť, robím)"}, ending: {en: "-ť gives way to any other ending (volať, volal)"}}
+- id: 'rule:sk-theme'
+  name: {en: "the present's vowel before they's ending"}
+  branches: {drop: {en: "it drops before -ú and -ia (nesie, nesú; robí, robia)"}, short: {en: "it is short before -jú (chytá, chytajú; rozumie, rozumejú)"}}
 - id: 'rule:sk-present-pracovat'
   name: {en: "the present of verbs in -ovať"}
   branches: {uj: {en: "-ov- becomes -uj- (pracovať, pracujem)"}}
@@ -544,7 +548,7 @@ rules:
   branches: {soft: {en: "á is ia after a soft consonant (vracať, vraciam)"}}
 # Rules in a lexicon (spec/rules.md; notes/rules.md): sk's rewrite rules. sk merges lexemes (ADR 0158,
 # 2026-11-29): what its realisation rules added by feature value, one rule a paradigm of Mistrík's, is the affix lexemes'
-# own forms now (lexemes.yaml: a case and number's ending, by declension; the present's person endings, by paradigm; the
+# own forms now (lexemes.yaml: a case and number's ending, by declension; the present's vowel, by paradigm; the
 # command's; the -l form's; the comparative's -š- and the superlative's naj- … -š-; the passive's -n-; the negative's
 # ne-), each allomorph with the rule's condition, in the rules' order, and its exponent's values. The ending the lemma
 # is cited in gives way to the cell's (rule:sk-ending). Every allomorph and rewrite is REVIEW until the owner signs it
@@ -558,6 +562,14 @@ phonology:
 - {id: 'rule:sk-infinitive', branch: theme, when: {feats: {Mood: 'Ind,Imp'}}, find: '+{TH}+ť', at: end, to: ''}
 - {id: 'rule:sk-infinitive', branch: ending, find: +ť+, to: +}
 - {id: 'rule:sk-infinitive', branch: ending, when: {feats: {Mood: 'Ind,Imp'}}, find: +ť, at: end, to: ''}
+# The present's vowel before the 3rd plural's: it drops before -ú and -ia (nes-ie-ú: nesú, rob-í-ia: robia), and is short
+# before -jú (chyt-á-jú: chytajú, rozum-ie-jú: rozumejú), Mistrík p. 78-84. Its place stays, empty (++).
+- {id: 'rule:sk-theme', branch: drop, when: {feats: {Mood: Ind}}, find: '+ie+ú', at: end, to: ++ú}
+- {id: 'rule:sk-theme', branch: drop, when: {feats: {Mood: Ind}}, find: '+e+ú', at: end, to: ++ú}
+- {id: 'rule:sk-theme', branch: drop, when: {feats: {Mood: Ind}}, find: '+je+ú', at: end, to: +j+ú}
+- {id: 'rule:sk-theme', branch: drop, when: {feats: {Mood: Ind}}, find: '+í+ia', at: end, to: ++ia}
+- {id: 'rule:sk-theme', branch: short, when: {feats: {Mood: Ind}}, find: '+á+jú', at: end, to: +a+jú}
+- {id: 'rule:sk-theme', branch: short, when: {feats: {Mood: Ind}}, find: '+ie+jú', at: end, to: +e+jú}
 # A present stem's own changes.
 - {id: 'rule:sk-present-pracovat', branch: uj, when: {ends: ov+a+ť, feats: {Mood: 'Ind,Imp'}}, find: ov, before: [+, '#'], to: uj}  # pracuj-e-m (Mistrík p. 83)
 - {id: 'rule:sk-present-cesat', branch: alternation, when: {class: cesat, feats: {Mood: 'Ind,Imp'}}, find: '{CS}', before: [+, '#'], map: {s: š, z: ž, k: č, h: ž, c: č}}  # češ-e-m (Mistrík p. 81)
@@ -627,7 +639,7 @@ phonology:
 - {id: 'rule:sk-pronominal', branch: nom-pl-c, when: {class: pronominal-hard, feats: {Animacy: Anim, Case: Nom, Number: Plur}}, find: k+i, at: end, to: c+i}  # všetci (p. 62)
 # Soft endings after i and j (Mistrík p. 37-38, 86): televíziám, koľajam, stoja.
 - {id: 'rule:sk-soft', branch: ia, find: i+ia, to: i+á}
-- {id: 'rule:sk-soft', branch: j, find: i, after: j+, before: a, to: ''}
+- {id: 'rule:sk-soft', branch: j, find: i, after: j++?, before: a, to: ''}
 # The comparative (Mistrík p. 49): -ký, -oký, -eký, -iký lose their k (sladší, hlbší); -ejší after a cluster or a long
 # syllable (bystrejší, sýtejší; not after a syllabic l or r: dlhší, žltší), and where the class says so.
 - {id: 'rule:sk-comparative', branch: k, when: {feats: {Degree: 'Cmp,Sup'}}, find: '[oei]k+š+', to: +š+}
@@ -645,7 +657,7 @@ phonology:
 - {id: 'rule:sk-imperative', branch: i, when: {feats: {Mood: Imp}}, find: '{C}{CL2}+', before: '[tm]', to: '{C}{CL2}i+'}
 # The rhythmic rule (Mistrík p. 35, 37, 38, 83, 92): an ending's long vowel, or its diphthong, is short after a long
 # syllable (krásna, čítam, kúpim, píšu, prácam); not the genitive plural's -í (piesní), nor a verb's -ia (kúpia).
-- {id: 'rule:sk-rhythmic', branch: long, when: {notClass: pronominal-soft, feats: {Case: 'Nom,Dat,Acc,Loc,Ins'}}, find: '{LV}', after: &long ['{LS}+', '{LS}{C}+', '{LS}{C}{C}+', '{LS}{C}{C}{C}+', 'i[aeu]+', 'i[aeu]{C}+', 'i[aeu]{C}{C}+', 'i[aeu]{C}{C}{C}+'], map: &shorter {á: a, é: e, í: i, ó: o, ú: u, ý: y}}
+- {id: 'rule:sk-rhythmic', branch: long, when: {notClass: pronominal-soft, feats: {Case: 'Nom,Dat,Acc,Loc,Ins'}}, find: '{LV}', after: &long ['{LS}++?', '{LS}{C}++?', '{LS}{C}{C}++?', '{LS}{C}{C}{C}++?', 'i[aeu]+', 'i[aeu]{C}+', 'i[aeu]{C}{C}+', 'i[aeu]{C}{C}{C}+'], map: &shorter {á: a, é: e, í: i, ó: o, ú: u, ý: y}}
 - {id: 'rule:sk-rhythmic', branch: long, when: {feats: {Case: Gen, Number: Sing}}, find: '{LV}', after: *long, map: *shorter}
 - {id: 'rule:sk-rhythmic', branch: long, when: {feats: {Case: Gen, Number: Plur}, endsIn: '+[ýyíi]'}, find: '{LV}', after: *long, map: *shorter}
 - {id: 'rule:sk-rhythmic', branch: long, when: {feats: {Mood: 'Ind,Imp'}}, find: '{LV}', after: *long, map: *shorter}

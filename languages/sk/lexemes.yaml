@@ -9,115 +9,42 @@ lexemes:
   'on': {at: after, pos: [VERB, AUX], has: {Mood: Ind}, needs: [Tense]}
   gloss: {en: 'we: the present''s (and the future''s) ending'}
   allomorphs:
-  - {form: eme, after: {class: future, feats: {Tense: Fut}}}  # REVIEW: rule:sk-future|1pl (Mistrík p. 88)
-  - {form: me, after: {class: athematic, feats: {Tense: Pres}}}  # REVIEW: rule:sk-present-athematic|1pl (Mistrík p. 85-86)
-  - {form: eme, after: {class: e-present, feats: {Tense: Pres}}}  # REVIEW: rule:sk-present-e|1pl (Mistrík p. 85-86, 88)
-  - {form: eme, after: {class: cesat, feats: {Tense: Pres}}}  # REVIEW: rule:sk-present-cesat|1pl (Mistrík p. 78, 81)
-  - {form: jeme, after: {class: zut, feats: {Tense: Pres}}}  # REVIEW: rule:sk-present-zut|1pl (Mistrík p. 78, 82)
-  - {form: ieme, after: {class: niest, feats: {Tense: Pres}}}  # REVIEW: rule:sk-present-niest|1pl (Mistrík p. 78, 80)
-  - {form: ieme, after: {class: triet, feats: {Tense: Pres}}}  # REVIEW: rule:sk-present-triet|1pl (Mistrík p. 78, 81)
-  - {form: íme, after: {class: vidiet, feats: {Tense: Pres}}}  # REVIEW: rule:sk-present-vidiet|1pl (Mistrík p. 78, 83-84)
-  - {form: íme, after: {class: kricat, feats: {Tense: Pres}}}  # REVIEW: rule:sk-present-kricat|1pl (Mistrík p. 78, 84)
-  - {form: eme, after: {ends: ov+a+ť, feats: {Tense: Pres}}}  # REVIEW: rule:sk-present-pracovat|1pl (Mistrík p. 78, 83)
-  - {form: eme, after: {endsIn: '{C}n+ú+ť', feats: {Tense: Pres}}}  # REVIEW: rule:sk-present-chudnut|1pl (Mistrík p. 78, 82)
-  - {form: ieme, after: {ends: +ie+ť, feats: {Tense: Pres}}}  # REVIEW: rule:sk-present-rozumiet|1pl (Mistrík p. 78-80)
-  - {form: íme, after: {ends: +i+ť, feats: {Tense: Pres}}}  # REVIEW: rule:sk-present-robit|1pl (Mistrík p. 78, 83)
-  - {form: áme, after: {ends: +a+ť, feats: {Tense: Pres}}}  # REVIEW: rule:sk-present-chytat|1pl (Mistrík p. 78-79)
+  - {form: me}  # REVIEW: Mistrík p. 78-88: one ending in every paradigm
 - id: lexeme:1sg
   realises: {Number: Sing, Person: '1'}
   'on': {at: after, pos: [VERB, AUX], has: {Mood: Ind}, needs: [Tense]}
   gloss: {en: 'I: the present''s (and the future''s) ending'}
   allomorphs:
-  - {form: em, after: {class: future, feats: {Tense: Fut}}}  # REVIEW: rule:sk-future|1sg (Mistrík p. 88)
-  - {form: m, after: {class: athematic, feats: {Tense: Pres}}}  # REVIEW: rule:sk-present-athematic|1sg (Mistrík p. 85-86)
-  - {form: em, after: {class: e-present, feats: {Tense: Pres}}}  # REVIEW: rule:sk-present-e|1sg (Mistrík p. 85-86, 88)
-  - {form: em, after: {class: cesat, feats: {Tense: Pres}}}  # REVIEW: rule:sk-present-cesat|1sg (Mistrík p. 78, 81)
-  - {form: jem, after: {class: zut, feats: {Tense: Pres}}}  # REVIEW: rule:sk-present-zut|1sg (Mistrík p. 78, 82)
-  - {form: iem, after: {class: niest, feats: {Tense: Pres}}}  # REVIEW: rule:sk-present-niest|1sg (Mistrík p. 78, 80)
-  - {form: iem, after: {class: triet, feats: {Tense: Pres}}}  # REVIEW: rule:sk-present-triet|1sg (Mistrík p. 78, 81)
-  - {form: ím, after: {class: vidiet, feats: {Tense: Pres}}}  # REVIEW: rule:sk-present-vidiet|1sg (Mistrík p. 78, 83-84)
-  - {form: ím, after: {class: kricat, feats: {Tense: Pres}}}  # REVIEW: rule:sk-present-kricat|1sg (Mistrík p. 78, 84)
-  - {form: em, after: {ends: ov+a+ť, feats: {Tense: Pres}}}  # REVIEW: rule:sk-present-pracovat|1sg (Mistrík p. 78, 83)
-  - {form: em, after: {endsIn: '{C}n+ú+ť', feats: {Tense: Pres}}}  # REVIEW: rule:sk-present-chudnut|1sg (Mistrík p. 78, 82)
-  - {form: iem, after: {ends: +ie+ť, feats: {Tense: Pres}}}  # REVIEW: rule:sk-present-rozumiet|1sg (Mistrík p. 78-80)
-  - {form: ím, after: {ends: +i+ť, feats: {Tense: Pres}}}  # REVIEW: rule:sk-present-robit|1sg (Mistrík p. 78, 83)
-  - {form: ám, after: {ends: +a+ť, feats: {Tense: Pres}}}  # REVIEW: rule:sk-present-chytat|1sg (Mistrík p. 78-79)
+  - {form: m}  # REVIEW: Mistrík p. 78-88: one ending in every paradigm
 - id: lexeme:2pl
   realises: {Number: Plur, Person: '2'}
   'on': {at: after, pos: [VERB, AUX], has: {Mood: Ind}, needs: [Tense]}
   gloss: {en: 'you (vy): the present''s (and the future''s) ending'}
   allomorphs:
-  - {form: ete, after: {class: future, feats: {Tense: Fut}}}  # REVIEW: rule:sk-future|2pl (Mistrík p. 88)
-  - {form: te, after: {class: athematic, feats: {Tense: Pres}}}  # REVIEW: rule:sk-present-athematic|2pl (Mistrík p. 85-86)
-  - {form: ete, after: {class: e-present, feats: {Tense: Pres}}}  # REVIEW: rule:sk-present-e|2pl (Mistrík p. 85-86, 88)
-  - {form: ete, after: {class: cesat, feats: {Tense: Pres}}}  # REVIEW: rule:sk-present-cesat|2pl (Mistrík p. 78, 81)
-  - {form: jete, after: {class: zut, feats: {Tense: Pres}}}  # REVIEW: rule:sk-present-zut|2pl (Mistrík p. 78, 82)
-  - {form: iete, after: {class: niest, feats: {Tense: Pres}}}  # REVIEW: rule:sk-present-niest|2pl (Mistrík p. 78, 80)
-  - {form: iete, after: {class: triet, feats: {Tense: Pres}}}  # REVIEW: rule:sk-present-triet|2pl (Mistrík p. 78, 81)
-  - {form: íte, after: {class: vidiet, feats: {Tense: Pres}}}  # REVIEW: rule:sk-present-vidiet|2pl (Mistrík p. 78, 83-84)
-  - {form: íte, after: {class: kricat, feats: {Tense: Pres}}}  # REVIEW: rule:sk-present-kricat|2pl (Mistrík p. 78, 84)
-  - {form: ete, after: {ends: ov+a+ť, feats: {Tense: Pres}}}  # REVIEW: rule:sk-present-pracovat|2pl (Mistrík p. 78, 83)
-  - {form: ete, after: {endsIn: '{C}n+ú+ť', feats: {Tense: Pres}}}  # REVIEW: rule:sk-present-chudnut|2pl (Mistrík p. 78, 82)
-  - {form: iete, after: {ends: +ie+ť, feats: {Tense: Pres}}}  # REVIEW: rule:sk-present-rozumiet|2pl (Mistrík p. 78-80)
-  - {form: íte, after: {ends: +i+ť, feats: {Tense: Pres}}}  # REVIEW: rule:sk-present-robit|2pl (Mistrík p. 78, 83)
-  - {form: áte, after: {ends: +a+ť, feats: {Tense: Pres}}}  # REVIEW: rule:sk-present-chytat|2pl (Mistrík p. 78-79)
+  - {form: te}  # REVIEW: Mistrík p. 78-88: one ending in every paradigm
 - id: lexeme:2sg
   realises: {Number: Sing, Person: '2'}
   'on': {at: after, pos: [VERB, AUX], has: {Mood: Ind}, needs: [Tense]}
   gloss: {en: 'you (ty): the present''s (and the future''s) ending'}
   allomorphs:
-  - {form: eš, after: {class: future, feats: {Tense: Fut}}}  # REVIEW: rule:sk-future|2sg (Mistrík p. 88)
-  - {form: š, after: {class: athematic, feats: {Tense: Pres}}}  # REVIEW: rule:sk-present-athematic|2sg (Mistrík p. 85-86)
-  - {form: eš, after: {class: e-present, feats: {Tense: Pres}}}  # REVIEW: rule:sk-present-e|2sg (Mistrík p. 85-86, 88)
-  - {form: eš, after: {class: cesat, feats: {Tense: Pres}}}  # REVIEW: rule:sk-present-cesat|2sg (Mistrík p. 78, 81)
-  - {form: ješ, after: {class: zut, feats: {Tense: Pres}}}  # REVIEW: rule:sk-present-zut|2sg (Mistrík p. 78, 82)
-  - {form: ieš, after: {class: niest, feats: {Tense: Pres}}}  # REVIEW: rule:sk-present-niest|2sg (Mistrík p. 78, 80)
-  - {form: ieš, after: {class: triet, feats: {Tense: Pres}}}  # REVIEW: rule:sk-present-triet|2sg (Mistrík p. 78, 81)
-  - {form: íš, after: {class: vidiet, feats: {Tense: Pres}}}  # REVIEW: rule:sk-present-vidiet|2sg (Mistrík p. 78, 83-84)
-  - {form: íš, after: {class: kricat, feats: {Tense: Pres}}}  # REVIEW: rule:sk-present-kricat|2sg (Mistrík p. 78, 84)
-  - {form: eš, after: {ends: ov+a+ť, feats: {Tense: Pres}}}  # REVIEW: rule:sk-present-pracovat|2sg (Mistrík p. 78, 83)
-  - {form: eš, after: {endsIn: '{C}n+ú+ť', feats: {Tense: Pres}}}  # REVIEW: rule:sk-present-chudnut|2sg (Mistrík p. 78, 82)
-  - {form: ieš, after: {ends: +ie+ť, feats: {Tense: Pres}}}  # REVIEW: rule:sk-present-rozumiet|2sg (Mistrík p. 78-80)
-  - {form: íš, after: {ends: +i+ť, feats: {Tense: Pres}}}  # REVIEW: rule:sk-present-robit|2sg (Mistrík p. 78, 83)
-  - {form: áš, after: {ends: +a+ť, feats: {Tense: Pres}}}  # REVIEW: rule:sk-present-chytat|2sg (Mistrík p. 78-79)
+  - {form: š}  # REVIEW: Mistrík p. 78-88: one ending in every paradigm
 - id: lexeme:3pl
   realises: {Number: Plur, Person: '3'}
   'on': {at: after, pos: [VERB, AUX], has: {Mood: Ind}, needs: [Tense]}
   gloss: {en: 'they: the present''s (and the future''s) ending'}
   allomorphs:
-  - {form: ú, after: {class: future, feats: {Tense: Fut}}}  # REVIEW: rule:sk-future|3pl (Mistrík p. 88)
-  - {form: ia, after: {class: athematic, feats: {Tense: Pres}}}  # REVIEW: rule:sk-present-athematic|3pl (Mistrík p. 85-86)
-  - {form: ú, after: {class: e-present, feats: {Tense: Pres}}}  # REVIEW: rule:sk-present-e|3pl (Mistrík p. 85-86, 88)
-  - {form: ú, after: {class: cesat, feats: {Tense: Pres}}}  # REVIEW: rule:sk-present-cesat|3pl (Mistrík p. 78, 81)
-  - {form: jú, after: {class: zut, feats: {Tense: Pres}}}  # REVIEW: rule:sk-present-zut|3pl (Mistrík p. 78, 82)
-  - {form: ú, after: {class: niest, feats: {Tense: Pres}}}  # REVIEW: rule:sk-present-niest|3pl (Mistrík p. 78, 80)
-  - {form: ú, after: {class: triet, feats: {Tense: Pres}}}  # REVIEW: rule:sk-present-triet|3pl (Mistrík p. 78, 81)
-  - {form: ia, after: {class: vidiet, feats: {Tense: Pres}}}  # REVIEW: rule:sk-present-vidiet|3pl (Mistrík p. 78, 83-84)
-  - {form: ia, after: {class: kricat, feats: {Tense: Pres}}}  # REVIEW: rule:sk-present-kricat|3pl (Mistrík p. 78, 84)
-  - {form: ú, after: {ends: ov+a+ť, feats: {Tense: Pres}}}  # REVIEW: rule:sk-present-pracovat|3pl (Mistrík p. 78, 83)
-  - {form: ú, after: {endsIn: '{C}n+ú+ť', feats: {Tense: Pres}}}  # REVIEW: rule:sk-present-chudnut|3pl (Mistrík p. 78, 82)
-  - {form: ejú, after: {ends: +ie+ť, feats: {Tense: Pres}}}  # REVIEW: rule:sk-present-rozumiet|3pl (Mistrík p. 78-80)
-  - {form: ia, after: {ends: +i+ť, feats: {Tense: Pres}}}  # REVIEW: rule:sk-present-robit|3pl (Mistrík p. 78, 83)
-  - {form: ajú, after: {ends: +a+ť, feats: {Tense: Pres}}}  # REVIEW: rule:sk-present-chytat|3pl (Mistrík p. 78-79)
+  - {form: ú, after: {class: triet}}  # REVIEW: pozrú (Mistrík p. 78, 81)
+  - {form: ia, after: {class: athematic}}  # REVIEW: jedia, vedia (Mistrík p. 85-86)
+  - {form: ia, after: {ends: +í}}  # REVIEW: robia, vidia (p. 78, 83-84)
+  - {form: jú, after: {ends: +á}}  # REVIEW: chytajú (p. 78-79)
+  - {form: jú, after: {ends: +ie+ť+ie}}  # REVIEW: rozumejú (p. 78-80)
+  - {form: ú}  # REVIEW: nesú, píšu, pracujú, budú (p. 78-88)
 - id: lexeme:3sg
   realises: {Number: Sing, Person: '3'}
   'on': {at: after, pos: [VERB, AUX], has: {Mood: Ind}, needs: [Tense]}
   gloss: {en: 'he, she, it: the present''s (and the future''s) ending'}
   allomorphs:
-  - {form: e, after: {class: future, feats: {Tense: Fut}}}  # REVIEW: rule:sk-future|3sg (Mistrík p. 88)
-  - {form: '', after: {class: athematic, feats: {Tense: Pres}}}  # REVIEW: rule:sk-present-athematic|3sg (Mistrík p. 85-86)
-  - {form: e, after: {class: e-present, feats: {Tense: Pres}}}  # REVIEW: rule:sk-present-e|3sg (Mistrík p. 85-86, 88)
-  - {form: e, after: {class: cesat, feats: {Tense: Pres}}}  # REVIEW: rule:sk-present-cesat|3sg (Mistrík p. 78, 81)
-  - {form: je, after: {class: zut, feats: {Tense: Pres}}}  # REVIEW: rule:sk-present-zut|3sg (Mistrík p. 78, 82)
-  - {form: ie, after: {class: niest, feats: {Tense: Pres}}}  # REVIEW: rule:sk-present-niest|3sg (Mistrík p. 78, 80)
-  - {form: ie, after: {class: triet, feats: {Tense: Pres}}}  # REVIEW: rule:sk-present-triet|3sg (Mistrík p. 78, 81)
-  - {form: í, after: {class: vidiet, feats: {Tense: Pres}}}  # REVIEW: rule:sk-present-vidiet|3sg (Mistrík p. 78, 83-84)
-  - {form: í, after: {class: kricat, feats: {Tense: Pres}}}  # REVIEW: rule:sk-present-kricat|3sg (Mistrík p. 78, 84)
-  - {form: e, after: {ends: ov+a+ť, feats: {Tense: Pres}}}  # REVIEW: rule:sk-present-pracovat|3sg (Mistrík p. 78, 83)
-  - {form: e, after: {endsIn: '{C}n+ú+ť', feats: {Tense: Pres}}}  # REVIEW: rule:sk-present-chudnut|3sg (Mistrík p. 78, 82)
-  - {form: ie, after: {ends: +ie+ť, feats: {Tense: Pres}}}  # REVIEW: rule:sk-present-rozumiet|3sg (Mistrík p. 78-80)
-  - {form: í, after: {ends: +i+ť, feats: {Tense: Pres}}}  # REVIEW: rule:sk-present-robit|3sg (Mistrík p. 78, 83)
-  - {form: á, after: {ends: +a+ť, feats: {Tense: Pres}}}  # REVIEW: rule:sk-present-chytat|3sg (Mistrík p. 78-79)
+  - {form: ''}  # REVIEW: Mistrík p. 78-88: one ending in every paradigm
 - id: lexeme:a
   pos: CCONJ
   gloss: {en: and}
@@ -381,7 +308,7 @@ lexemes:
 - id: lexeme:byť
   pos: AUX
   feats: {Aspect: Imp}
-  classes: [e-present, future]
+  classes: [e-present, future, listed-present]
   frame: {nsubj: {pos: [PRON, NOUN, PROPN], as: {Case: Nom}}, xcomp: {of: nsubj, pos: [NOUN, PROPN], as: {Case: Nom}}}  # REVIEW (ADR 0190): who or what is described, and what is said of it
   gloss: {en: to be}
   notes: {en: 'Som, si, je, sme, ste, sú. Not: nie som, nie si, nie je … The past: bol som (a man), bola som (a woman).'}
@@ -831,7 +758,7 @@ lexemes:
   gloss: {en: 'will (the future of byť and ísť): budem, pôjdem'}
   notes: {en: 'Budem doma: I will be at home. With an imperfective infinitive it makes the future: budem robiť. A perfective verb needs no budem: urobím, I will do.'}
   allomorphs:
-  - {form: '', after: {class: future}}  # REVIEW: rule:sk-future: byť and ísť alone (Mistrík p. 88); their stems are listed
+  - {form: e, after: {class: future}}  # REVIEW: byť and ísť alone, budem, pôjdem (Mistrík p. 88); their stems are listed
 - id: lexeme:fľaša
   pos: NOUN
   semantic: [artefact]  # REVIEW
@@ -2546,10 +2473,23 @@ lexemes:
   realises: {Mood: Ind, Tense: Pres, VerbForm: Fin}
   'on': {at: after, pos: [VERB, AUX]}
   requires: [Number, Person]
-  gloss: {en: 'the present: no ending of its own (robím, robíš)'}
-  notes: {en: 'The person''s ending says it: robím, robíš, robí. With a perfective verb (urobiť, kúpiť) the present says the future: urobím, I will do.'}
+  gloss: {en: 'the present: the vowel before the person''s ending (robím, nesiem, chytám)'}
+  notes: {en: 'Each kind of verb has its own vowel: robím, nesiem, píšem, chytám. It drops before they''s -ú and -ia: nesú, robia. With a perfective verb (urobiť, kúpiť) the present says the future: urobím, I will do.'}
   allomorphs:
-  - {form: ''}  # REVIEW: Mistrík p. 79-84: the present is its endings
+  - {form: '', after: {class: listed-present}}  # REVIEW: byť: som, si, je … are listed whole (Mistrík p. 88)
+  - {form: '', after: {class: athematic}}  # REVIEW: the present's vowel, by paradigm: jesť, vedieť: Mistrík p. 85-86
+  - {form: e, after: {class: e-present}}  # REVIEW: the present's vowel, by paradigm: idem, chcem: p. 85-86, 88
+  - {form: e, after: {class: cesat}}  # REVIEW: the present's vowel, by paradigm: píšem: p. 78, 81
+  - {form: je, after: {class: zut}}  # REVIEW: the present's vowel, by paradigm: pijem: p. 78, 82
+  - {form: ie, after: {class: niest}}  # REVIEW: the present's vowel, by paradigm: nesiem: p. 78, 80
+  - {form: ie, after: {class: triet}}  # REVIEW: the present's vowel, by paradigm: pozriem: p. 78, 81
+  - {form: í, after: {class: vidiet}}  # REVIEW: the present's vowel, by paradigm: vidím: p. 78, 83-84
+  - {form: í, after: {class: kricat}}  # REVIEW: the present's vowel, by paradigm: ležím: p. 78, 84
+  - {form: e, after: {ends: ov+a+ť}}  # REVIEW: the present's vowel, by paradigm: pracujem: p. 78, 83
+  - {form: e, after: {endsIn: '{C}n+ú+ť'}}  # REVIEW: the present's vowel, by paradigm: zapnem: p. 78, 82
+  - {form: ie, after: {ends: +ie+ť}}  # REVIEW: the present's vowel, by paradigm: rozumiem: p. 78-80
+  - {form: í, after: {ends: +i+ť}}  # REVIEW: the present's vowel, by paradigm: robím: p. 78, 83
+  - {form: á, after: {ends: +a+ť}}  # REVIEW: the present's vowel, by paradigm: chytám: p. 78-79
 - id: lexeme:preto
   pos: ADV
   feats: {PronType: Dem}

@@ -382,3 +382,16 @@ What tells them apart is what is said of them: *vy ste bratia*, *vy ste brat*; t
 *Ani víno, ani mlieko* joins two objects as *a* and *alebo* do, so *ani* is CCONJ, and like them it does not end a clause.
 Before one word (*ani ja nechcem*) UD has it a particle; a lexeme takes one tag, so CCONJ has the particles' `advmod` role for
 *ani* alone. REVIEW.
+
+## The present's vowel is the present's (2026-12-28, #9, ADR 0167)
+- The six person endings each had 14 allomorphs, by paradigm and by `Tense=Pres`: *-em, -iem, -ím, -ám* for one *-m*. The
+  vowel says which verb it is and that it is present; the person does not choose it. So `pres` (and `fut`: bud-e-m)
+  writes it, by the verb's paradigm, and the persons are *-m, -š, -, -me, -te* in all of them (Mistrík p. 78-88).
+- They's ending is *-ia* after the í of robiť, vidieť, kričať and in the athematic verbs, *-jú* after the á of chytať and the
+  ie of rozumieť, *-ú* elsewhere (triet, which has ie too, by its class: pozrú). Each reads what it follows in the written
+  word or the verb's class, never another lexeme.
+- Before *-ú* and *-ia* the vowel drops, before *-jú* it is short: `rule:sk-theme|drop`, `|short`. The place it had stays as an
+  empty piece (nes++ú), so the rhythmic rule (píšu, môžu) and `sk-soft|j` (boja) look past it.
+- byť lists its present whole (`listed-present`): som, si, je take no vowel. `by` has no present of its own.
+- 4,956 forms of the lexicon's verbs were compared before and after, affirmative and negative: every spelling is the same.
+- What is left in sk (144) is the agreeing word's gender, which waits for the owner on #9.
