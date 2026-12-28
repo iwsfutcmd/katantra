@@ -7099,6 +7099,480 @@
    "note": "frame-where: where to, by its postposition."
   },
   {
+   "id": "phrase-puts/mr/object",
+   "op": "phrase-puts",
+   "args": {
+    "lang": "mr",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:mi",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:dir"
+       }
+      ],
+      "head": 3,
+      "rel": "nsubj"
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:caha",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:dir.sg"
+       }
+      ],
+      "head": 3,
+      "rel": "obj"
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:pi",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:prs"
+       },
+       {
+        "lexeme": "lexeme:m"
+       },
+       {
+        "lexeme": "lexeme:1sg"
+       }
+      ]
+     }
+    ],
+    "n": 2,
+    "lexemes": [
+     "lexeme:kaka",
+     "lexeme:rupaya"
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": [
+     {
+      "lexeme": "lexeme:rupaya",
+      "words": [
+       {
+        "n": 1,
+        "lexemes": [
+         {
+          "lexeme": "lexeme:mi",
+          "base": true
+         },
+         {
+          "lexeme": "lexeme:dir"
+         }
+        ],
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "mī"
+        }
+       },
+       {
+        "n": 2,
+        "lexemes": [
+         {
+          "lexeme": "lexeme:rupaya",
+          "base": true
+         },
+         {
+          "lexeme": "lexeme:dir.sg"
+         }
+        ],
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "rupay+ā"
+        }
+       },
+       {
+        "n": 3,
+        "lexemes": [
+         {
+          "lexeme": "lexeme:pi",
+          "base": true
+         },
+         {
+          "lexeme": "lexeme:m"
+         },
+         {
+          "lexeme": "lexeme:prs"
+         },
+         {
+          "lexeme": "lexeme:1sg"
+         }
+        ],
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "pi+t+o"
+        }
+       }
+      ],
+      "absurd": true
+     }
+    ]
+   },
+   "note": "*mi,dir *caha,dir.sg *pi,prs,m,1sg: no person is a plain object, and what nobody drinks is marked."
+  },
+  {
+   "id": "phrase-puts/mr/joined-first",
+   "op": "phrase-puts",
+   "args": {
+    "lang": "mr",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:amhi",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:dir"
+       }
+      ],
+      "head": 5,
+      "rel": "nsubj"
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:bhaji",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:dir.sg"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ani"
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:poli",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:dir.sg"
+       }
+      ]
+     },
+     {
+      "n": 5,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:kha",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:prs"
+       },
+       {
+        "lexeme": "lexeme:1pl"
+       }
+      ]
+     }
+    ],
+    "n": 2,
+    "lexemes": [
+     "lexeme:ai",
+     "lexeme:kophi"
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": [
+     {
+      "lexeme": "lexeme:kophi",
+      "words": [
+       {
+        "n": 1,
+        "lexemes": [
+         {
+          "lexeme": "lexeme:amhi",
+          "base": true
+         },
+         {
+          "lexeme": "lexeme:dir"
+         }
+        ],
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "ām_hī"
+        }
+       },
+       {
+        "n": 2,
+        "lexemes": [
+         {
+          "lexeme": "lexeme:kophi",
+          "base": true
+         },
+         {
+          "lexeme": "lexeme:dir.sg"
+         }
+        ],
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "kôph+ī"
+        }
+       },
+       {
+        "n": 3,
+        "lexemes": [
+         {
+          "lexeme": "lexeme:ani"
+         }
+        ],
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "āṇi"
+        }
+       },
+       {
+        "n": 4,
+        "lexemes": [
+         {
+          "lexeme": "lexeme:poli",
+          "base": true
+         },
+         {
+          "lexeme": "lexeme:dir.sg"
+         }
+        ],
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "poḷ+ī"
+        }
+       },
+       {
+        "n": 5,
+        "lexemes": [
+         {
+          "lexeme": "lexeme:kha",
+          "base": true
+         },
+         {
+          "lexeme": "lexeme:prs"
+         },
+         {
+          "lexeme": "lexeme:1pl"
+         }
+        ],
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "khā+t+o"
+        }
+       }
+      ],
+      "absurd": true
+     }
+    ]
+   },
+   "note": "*amhi,dir *bhaji,dir.sg ani *poli,dir.sg *kha,prs,1pl: the first of two joined objects."
+  },
+  {
+   "id": "phrase-puts/mr/joined-second",
+   "op": "phrase-puts",
+   "args": {
+    "lang": "mr",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:amhi",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:dir"
+       }
+      ],
+      "head": 5,
+      "rel": "nsubj"
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:bhaji",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:dir.sg"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ani"
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:poli",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:dir.sg"
+       }
+      ]
+     },
+     {
+      "n": 5,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:kha",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:prs"
+       },
+       {
+        "lexeme": "lexeme:1pl"
+       }
+      ]
+     }
+    ],
+    "n": 4,
+    "lexemes": [
+     "lexeme:bahin",
+     "lexeme:kophi"
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": [
+     {
+      "lexeme": "lexeme:kophi",
+      "words": [
+       {
+        "n": 1,
+        "lexemes": [
+         {
+          "lexeme": "lexeme:amhi",
+          "base": true
+         },
+         {
+          "lexeme": "lexeme:dir"
+         }
+        ],
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "ām_hī"
+        }
+       },
+       {
+        "n": 2,
+        "lexemes": [
+         {
+          "lexeme": "lexeme:bhaji",
+          "base": true
+         },
+         {
+          "lexeme": "lexeme:dir.sg"
+         }
+        ],
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "bhāj+ī"
+        }
+       },
+       {
+        "n": 3,
+        "lexemes": [
+         {
+          "lexeme": "lexeme:ani"
+         }
+        ],
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "āṇi"
+        }
+       },
+       {
+        "n": 4,
+        "lexemes": [
+         {
+          "lexeme": "lexeme:kophi",
+          "base": true
+         },
+         {
+          "lexeme": "lexeme:dir.sg"
+         }
+        ],
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "kôph+ī"
+        }
+       },
+       {
+        "n": 5,
+        "lexemes": [
+         {
+          "lexeme": "lexeme:kha",
+          "base": true
+         },
+         {
+          "lexeme": "lexeme:prs"
+         },
+         {
+          "lexeme": "lexeme:1pl"
+         }
+        ],
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "khā+t+o"
+        }
+       }
+      ],
+      "absurd": true
+     }
+    ]
+   },
+   "note": "*amhi,dir *bhaji,dir.sg ani *poli,dir.sg *kha,prs,1pl: the second."
+  },
+  {
    "id": "phrase-variants/mr/drop-mi",
    "op": "phrase-variants",
    "args": {

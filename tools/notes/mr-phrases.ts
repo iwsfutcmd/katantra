@@ -10,7 +10,7 @@ import { readFileSync } from "node:fs";
 import { resolve } from "node:path";
 import type { LanguageDeclaration, Lexicon } from "../../engine/src/index.ts";
 import { parse } from "yaml";
-import { compileLanguage, compileSpeller, findHeads, phraseVariants, realisePhrase, spell, type PhraseRealisedWord, type PhraseWord } from "../../engine/src/index.ts";
+import { compileLanguage, compileSpeller, findHeads, phraseVariants, putsAt, realisePhrase, spell, type PhraseRealisedWord, type PhraseWord } from "../../engine/src/index.ts";
 import { readOrthography, writeNote, writeVectors } from "../sources.ts";
 
 const ROOT = resolve(import.meta.dirname, "../..");
@@ -275,6 +275,33 @@ for (const [id, spec, why] of FOUND) {
   const found = r.value.found.map((x) => `${String(x.n)} → ${String(x.head)} ${x.rel}`).join(", ");
   const unsettled = r.value.unsettled.map((x) => `${String(x.n)}: ${x.heads.map((h) => `${String(h.head)} ${h.rel}`).join(" or ")}`).join("; ");
   out += `| ${id}: ${why} | ${text} | ${found || "none"} | ${unsettled} |\n`;
+}
+
+out += `
+## Another noun in a noun's place
+
+A composed sentence may put another noun in a noun's place (\`putsAt\`). One of two nouns joined by आणि has no head of its own;
+what is put there must do as the verb's object alone (#30): a person takes -ला, so none stands there in the direct case.
+
+| phrase | offered | the puts |
+|---|---|---|
+`;
+const PUTS = [
+  ["object", "*mi,dir *caha,dir.sg *pi,prs,m,1sg", 2, ["kaka", "rupaya"], "no person is a plain object, and what nobody drinks is marked"],
+  ["joined-first", "*amhi,dir *bhaji,dir.sg ani *poli,dir.sg *kha,prs,1pl", 2, ["ai", "kophi"], "the first of two joined objects"],
+  ["joined-second", "*amhi,dir *bhaji,dir.sg ani *poli,dir.sg *kha,prs,1pl", 4, ["bahin", "kophi"], "the second"],
+] as const;
+for (const [id, spec, n, offered, why] of PUTS) {
+  const given = parsePhrase(spec);
+  const heads = findHeads(lang.value, given, { spellings: false });
+  const words = given.map((w) => { const f = heads.ok ? heads.value.found.find((x) => x.n === w.n) : undefined; return f === undefined ? w : { ...w, head: f.head, rel: f.rel }; });
+  const lexemes = offered.map((o) => `lexeme:${o}`);
+  const r = putsAt(lang.value, words, n, lexemes, { spellings: false });
+  const shown = r.ok ? r.value.map((x) => ({ lexeme: x.lexeme, words: x.words.map((w) => ({ n: w.n, lexemes: w.lexemes, added: w.added, removed: w.removed, realisation: { form: w.realisation.form } })), ...(x.absurd === true && { absurd: true }) })) : [];
+  vectors.push({ id: `phrase-puts/mr/${id}`, op: "phrase-puts", args: { lang: "mr", words, n, lexemes, spellings: false }, expected: r.ok ? { ok: true, value: shown } : { ok: false, error: r.error }, note: `${spec}: ${why}.` });
+  const made = realisePhrase(lang.value, words);
+  const text = !r.ok ? `✗ ${r.error.kind}` : r.value.length === 0 ? "none" : r.value.map((x) => `${spelled(x.words)}${x.absurd === true ? " (absurd)" : ""}`).join("<br>");
+  out += `| ${made.ok ? spelled(made.value) : "✗"}, word ${String(n)}: ${why} | ${offered.map((o) => `\`${o}\``).join(", ")} | ${text} |\n`;
 }
 
 out += `

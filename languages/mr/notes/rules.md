@@ -213,5 +213,6 @@ A present or future verb marks its subject alone, so nothing it writes proves it
 places a noun beside a pronoun too (*मी चहा पितो*, *ती पोळी खाते*, where the verb agrees with either word but the pronoun is
 the better proven), as it did beside a noun (*मुलगा आंबा खातो*). So a person or an animal is no plain object there: it takes
 -ला, and *मी काका पितो* is not made. पिणे and शिकणे, which mark the subject in the past as well (*मी चहा प्यायले*), take the
-same two objects in every tense (NOUN's and PROPN's `on`, `lacks: [Subcat]`). A pair joined by आणि (*भाजी आणि पोळी*) still has
-no head of its own. REVIEW.
+same two objects in every tense (NOUN's and PROPN's `on`, `lacks: [Subcat]`). Two
+nouns joined by आणि (*भाजी आणि पोळी*) have no head of their own; one put in for either must do as the object alone (#30), so
+*आम्ही आई आणि पोळी खातो* is not made. REVIEW.

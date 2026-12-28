@@ -193,6 +193,17 @@ only by its part of speech. Each row is a phrase as a course sentence writes it.
 | frame-dative: who likes it stands with -ला, and what is liked is the subject | <bdi lang="mr-Deva">राहुलला चहा आवडतो</bdi> | 1 → 3 iobj, 2 → 3 nsubj |  |
 | frame-where: where to, by its postposition | <bdi lang="mr-Deva">मी बाजारात जातो</bdi> | 1 → 3 nsubj, 2 → 3 obl |  |
 
+## Another noun in a noun's place
+
+A composed sentence may put another noun in a noun's place (`putsAt`). One of two nouns joined by आणि has no head of its own;
+what is put there must do as the verb's object alone (#30): a person takes -ला, so none stands there in the direct case.
+
+| phrase | offered | the puts |
+|---|---|---|
+| <bdi lang="mr-Deva">मी चहा पितो</bdi>, word 2: no person is a plain object, and what nobody drinks is marked | `kaka`, `rupaya` | <bdi lang="mr-Deva">मी रुपया पितो</bdi> (absurd) |
+| <bdi lang="mr-Deva">आम्ही भाजी आणि पोळी खातो</bdi>, word 2: the first of two joined objects | `ai`, `kophi` | <bdi lang="mr-Deva">आम्ही कॉफी आणि पोळी खातो</bdi> (absurd) |
+| <bdi lang="mr-Deva">आम्ही भाजी आणि पोळी खातो</bdi>, word 4: the second | `bahin`, `kophi` | <bdi lang="mr-Deva">आम्ही भाजी आणि कॉफी खातो</bdi> (absurd) |
+
 ## Left out
 
 What the prompt does not decide, the learner may choose (ADR 0085): a subject pronoun may be left out where the verb's

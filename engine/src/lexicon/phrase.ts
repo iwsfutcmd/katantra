@@ -1776,6 +1776,45 @@ const defaulted = (lang: CompiledLanguage, lexemes: readonly WrittenLexeme[], fr
 };
 
 /**
+ * The phrase with word `n` alone where it and others stand joined by a conjunction under one head (`joined`: mr आम्ही भाजी
+ * आणि पोळी खातो → आम्ही पोळी खातो), the head it then has stated; undefined where the word has a head, is joined to none, or
+ * alone has none either (a verb plural for the two of them). The others go with what depends on them.
+ */
+const aloneOf = (lang: CompiledLanguage, words: readonly PhraseWord[], n: number, options: Pick<RealiseOptions, "blocking" | "pinned" | "spellings">): readonly PhraseWord[] | undefined => {
+  const at = words.findIndex((w) => w.n === n);
+  const word = words[at];
+  if (word === undefined || word.head !== undefined || word.rel !== undefined) return undefined;
+  const posOf = (w: PhraseWord | undefined): string | undefined => { const base = w === undefined ? undefined : baseOf(w); return base === undefined ? undefined : lang.lexemes.get(lexemeId(base.lexeme))?.pos; };
+  const nominal = (w: PhraseWord | undefined): boolean => ["NOUN", "PROPN", "PRON"].includes(posOf(w) ?? "");
+  const conjoins = (w: PhraseWord): boolean => w.lexemes.some((l) => lang.lexemes.get(lexemeId(l.lexeme))?.pos === "CCONJ");
+  const gone = new Set<number>();
+  for (const step of [-1, 1]) {
+    let since: PhraseWord[] = [];
+    let last = word;
+    for (let i = at + step; i >= 0 && i < words.length; i += step) {
+      const w = words[i] as PhraseWord;
+      if (["VERB", "AUX"].includes(posOf(w) ?? "")) break;
+      since.push(w);
+      if (!nominal(w) || w.head !== undefined) continue;
+      // Joined where a conjunction stands between the two, or is merged onto the later one (hbo וְאֵת הַיַּבָּשָׁה).
+      if (!since.slice(0, -1).some(conjoins) && !conjoins(step === -1 ? last : w)) break;
+      last = w;
+      for (const x of since) if (x === w || conjoins(x)) gone.add(x.n);
+      since = [];
+    }
+  }
+  if (gone.size === 0) return undefined;
+  for (let more = true; more; ) {
+    more = false;
+    for (const w of words) if (w.head !== undefined && gone.has(w.head) && !gone.has(w.n) && w.n !== n) { gone.add(w.n); more = true; }
+  }
+  const left = words.filter((w) => !gone.has(w.n));
+  const heads = findHeads(lang, left, options);
+  if (!heads.ok || !heads.value.found.some((f) => f.n === n)) return undefined;
+  return left.map((w) => { const f = heads.value.found.find((x) => x.n === w.n); return f === undefined ? w : { ...w, head: f.head, rel: f.rel }; });
+};
+
+/**
  * The phrases made by putting each of `lexemes` in word `n`'s place (ADR 0171 amendment: a lexical swap, man kitābni
  * oqudum → man atni oqudum): another lexeme of the base's part of speech with the same values of its own (a noun with
  * none beside a noun with none; never a classifier for a noun, NounType=Clf) and another meaning (a lexeme with the
@@ -1785,7 +1824,8 @@ const defaulted = (lang: CompiledLanguage, lexemes: readonly WrittenLexeme[], fr
  * is left out, and so is a lexeme another word of the phrase writes (the sentence would repeat itself). A phrase's word (ADR 0170: chg šukr qïl-, a light verb; dargāh-i ḥaqq) takes none, and no phrase is put
  * in: its meaning is the phrase's, not its word's. Which lexemes to try is the caller's (what the sentence's place has
  * taught); of those that may stand there at all (its part of speech, or the class a bare word is of: `bareAt`), only the
- * first `tries` are tried, where stated. In the order given. The words are a phrase whole, with their relations.
+ * first `tries` are tried, where stated. In the order given. The words are a phrase whole, with their relations. One of
+ * several words a conjunction joins has no head of its own: what is put there must do in the place of them all (`aloneOf`).
  */
 export const putsAt = (lang: CompiledLanguage, words: readonly PhraseWord[], n: number, lexemes: readonly string[], options: Pick<RealiseOptions, "blocking" | "pinned" | "spellings"> = {}, tries?: number): Result<readonly PhraseSwap[], PhraseError> => {
   const made = realisePhrase(lang, words, options);
@@ -1803,6 +1843,7 @@ export const putsAt = (lang: CompiledLanguage, words: readonly PhraseWord[], n: 
   // A lexeme another word of the phrase writes is not put in (issue #104: ini pičaq tilädi → ini ini tilädi, the brother
   // asked for the brother): the sentence would say the same thing of itself twice.
   const elsewhere = new Set(words.filter((w) => w.n !== n).flatMap((w) => w.lexemes.map((l) => lexemeId(l.lexeme))));
+  const alone = aloneOf(lang, words, n, options);
   const out: PhraseSwap[] = [];
   let tried = 0;
   for (const id of [...new Set(lexemes.map(lexemeId))]) {
@@ -1819,7 +1860,10 @@ export const putsAt = (lang: CompiledLanguage, words: readonly PhraseWord[], n: 
     // Grammatical valency (ADR 0186): a swap that breaks a frame is not made; one that only makes little sense is marked.
     const found = swapFindings(lang, words, swapped);
     if (found.ungrammatical) continue;
-    const absurd = found.absurd ? { absurd: true as const } : {};
+    const single = alone?.map((w) => (w.n === n ? { ...w, lexemes: lexemesOf } : w));
+    const there = alone === undefined || single === undefined ? undefined : swapFindings(lang, alone, single);
+    if (there?.ungrammatical === true || (single !== undefined && !realisePhrase(lang, single, options, new Map(), true).ok)) continue;
+    const absurd = found.absurd || there?.absurd === true ? { absurd: true as const } : {};
     const r = realisePhrase(lang, swapped, options, new Map(), true);
     if (r.ok) {
       out.push({ lexeme: id, words: r.value, ...absurd });
