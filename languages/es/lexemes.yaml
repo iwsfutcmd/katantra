@@ -327,7 +327,7 @@ lexemes:
   form: americano
 - id: lexeme:amigo
   pos: NOUN
-  semantic: [sexed]
+  semantic: [sexed, mutual]
   gloss: {en: friend}
   notes: {en: 'Amiga for a woman. Cubans also say mi socio, and asere among men.'}
   form: amigo
@@ -2141,7 +2141,7 @@ lexemes:
   form: hecho
 - id: lexeme:hermano
   pos: NOUN
-  semantic: [sexed]
+  semantic: [sexed, mutual]
   chooses: [Gender]
   gloss: {en: 'brother (hermana: sister)'}
   notes: {en: 'Hermanos is brothers, or brothers and sisters: siblings. Cubans also call a close friend mi hermano, or mi herma.'}
@@ -3156,7 +3156,7 @@ lexemes:
   form: noventa
 - id: lexeme:novio
   pos: NOUN
-  semantic: [sexed]
+  semantic: [sexed, mutual]
   chooses: [Gender]
   gloss: {en: 'boyfriend; fiancé; groom (novia: girlfriend; bride)'}
   notes: {en: 'One word for boyfriend, fiancé and groom. In Abuela''s day a novio visited at the house, with the family in the sala.'}
@@ -3689,7 +3689,7 @@ lexemes:
   - {form: primer, before: {pos: NOUN}, spelled: {es-Latn/standard: [primer]}}  # REVIEW: before a noun (un buen día, un gran poeta, el primer cliente)
 - id: lexeme:primo
   pos: NOUN
-  semantic: [sexed]
+  semantic: [sexed, mutual]
   chooses: [Gender]
   gloss: {en: cousin}
   notes: {en: 'Prima for a woman; los primos, cousins. A first cousin is a primo hermano.'}
@@ -4656,7 +4656,7 @@ lexemes:
   form: Varadero
 - id: lexeme:vecino
   pos: NOUN
-  semantic: [sexed]
+  semantic: [sexed, mutual]
   chooses: [Gender]
   gloss: {en: 'neighbour (vecina: a woman)'}
   notes: {en: 'La vecina de al lado: the next-door neighbour. With v, and c before i: vecino, vecina.'}

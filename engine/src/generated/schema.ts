@@ -1757,6 +1757,12 @@ export interface Bare {
    */
   readonly stands: readonly Slug[];
   /**
+   * The semantic classes whose words never stand bare with the values of `where` (es hermano, a relation each has to the other: somos hermanos, but soy su hermano, never soy hermano). Read by core `swapsAt`: a subject put in that would leave such a word so (nosotras somos hermanas: yo soy hermana) is refused, unless it stood so already.
+   *
+   * @minItems 1
+   */
+  readonly never?: readonly Slug[];
+  /**
    * Parts of speech whose words, directly beside it, may be one name with it (abuela Cachita, tía Marisol, don Pepe): a bare word there is given no other, since the words do not say which they are.
    *
    * @minItems 1

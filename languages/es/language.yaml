@@ -151,6 +151,7 @@ phrase:
       where: {Number: Sing}
       determined: [{rel: det, notSemantic: amount}, {rel: case, has: {Number: Sing}}]
       stands: [name, mass, language, weekday]
+      never: [mutual]  # REVIEW (#18): somos hermanos, but soy su hermano
       beside: [PROPN]
     notes: {en: 'A noun heads a third person''s phrase: as a subject its verb takes the third person and its number (el niño juega, los niños juegan). It stands before or after its verb, so its side is not stated. A noun said of the subject after ser or estar takes its number (nosotros somos hermanos), unless it names a group (semantic class `group`: somos familia; the owner on #453, 2026-12-20; REVIEW); a subject swapped remakes it (#318). Stated on its token (`xcomp` of the copula: a departure from UD, which makes the noun the head and ser its `cop`, as the phrase makes ser its subject''s head), and so far only where a pronoun subject says who (a sentence the composer swaps); a noun that names someone by sex takes the subject''s gender too (#12), any other keeps its own.'}
   PROPN:
@@ -306,6 +307,7 @@ semanticClasses:
   # Read by `phrase`'s NOUN: which nouns said of a subject take its gender (#12; REVIEW). Not cliente, poeta or turista, said of either.
   sexed: {gloss: {en: 'names someone by sex: its gender is theirs (hermano, hermana; abuela; mujer)'}}
   group: {gloss: {en: 'a group noun: said of several, it keeps its own number (somos familia, never somos familias)'}}
+  mutual: {gloss: {en: 'a relation each has to the other: bare only of several (somos hermanos; soy su hermano, never soy hermano)'}}
   # Which nouns stand with no determiner, and as what (`bare`, #588; the owner, 2026-12-23). Read off the course's own lines:
   # abuela, abuelo, mami and papi stand as a name does; tía only before a name, primo, asere, mi'jo and señora only as an
   # address, hermano, hijo and nieto never, so none of those is marked. No Spanish grammar is in the reference library.
