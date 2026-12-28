@@ -2148,7 +2148,10 @@ export interface ParadigmMerge {
  * bring values of its category's `dimensions` (language.yaml), merged onto it with no `on` refusing, no value brought
  * twice and nothing still to be met. Found from the bare base by filling what it still needs (`missing`), then from
  * each complete word by adding a lexeme that brings a value it has none of (a plural, a possessive, a negative) and
- * filling again. Lexemes that bring nothing (a clitic of its own) are left out: they make no cell. The words are
+ * filling again. Lexemes that bring nothing (a clitic of its own) are left out: they make no cell. A feature the base
+ * leaves to its tokens (`chooses`) is brought first as well as last, since what the base stores may hang on it (arb
+ * talib's plural ṭullāb is its masculine's), and a word that leaves it open is left out where another makes the choice
+ * and is otherwise the same (es doctor + pl beside doctor + masc + pl; hbo's dual, whose gender none brings, stays). The words are
  * in the order found; `truncated` where the search stopped at its budget.
  */
 export const paradigmMerges = (
@@ -2160,8 +2163,8 @@ export const paradigmMerges = (
   const baseLexeme = lang.lexemes.get(lexemeId(base));
   if (baseLexeme === undefined) return { merges: [], truncated: false };
   const pos = baseLexeme.pos;
-  // A lexical feature may be chosen separately for each token of this base.
-  const allowed = new Set([...dimensions, ...(baseLexeme.chooses ?? [])]);
+  const chooses = baseLexeme.chooses ?? [];
+  const allowed = new Set([...dimensions, ...chooses]);
   const pool = [...lang.lexemes.values()]
     .filter(
       (l) =>
@@ -2186,8 +2189,8 @@ export const paradigmMerges = (
     const { cell, missing } = word.value;
     const fits = (l: Lexeme): boolean => !chosen.includes(l) && Object.keys(l.realises ?? {}).every((f) => cell[f] === undefined);
     if (missing.length > 0) {
-      const feature = missing[0] as string;
-      for (const l of pool) if (l.realises?.[feature] !== undefined && fits(l)) visit([...chosen, l]);
+      const wanted = [missing[0] as string, ...chooses];
+      for (const l of pool) if (wanted.some((f) => l.realises?.[f] !== undefined) && fits(l)) visit([...chosen, l]);
       return;
     }
     if (chosen.length > 0 && !found.has(key)) {
@@ -2198,7 +2201,11 @@ export const paradigmMerges = (
     for (const l of pool) if (fits(l)) visit([...chosen, l]);
   };
   visit([]);
-  return { merges, truncated: left < 0 };
+  const chosenOtherwise = ({ cell }: ParadigmMerge): boolean => {
+    const open = chooses.filter((f) => cell[f] === undefined);
+    return open.length > 0 && merges.some((m) => open.every((f) => m.cell[f] !== undefined) && hasValues(m.cell, cell));
+  };
+  return { merges: merges.filter((m) => !chosenOtherwise(m)), truncated: left < 0 };
 };
 
 /** A stem choice tried first, then the choice it follows, where both name stem ids (a pattern's is its own). */

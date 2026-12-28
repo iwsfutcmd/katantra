@@ -17,19 +17,6 @@
         "lexeme": "lexeme:doctor"
        },
        {
-        "lexeme": "lexeme:pl"
-       }
-      ],
-      "realisation": {
-       "form": "doctor+es"
-      }
-     },
-     {
-      "lexemes": [
-       {
-        "lexeme": "lexeme:doctor"
-       },
-       {
         "lexeme": "lexeme:fem"
        },
        {
@@ -46,35 +33,6 @@
         "lexeme": "lexeme:doctor"
        },
        {
-        "lexeme": "lexeme:masc"
-       },
-       {
-        "lexeme": "lexeme:pl"
-       }
-      ],
-      "realisation": {
-       "form": "doctor+es"
-      }
-     },
-     {
-      "lexemes": [
-       {
-        "lexeme": "lexeme:doctor"
-       },
-       {
-        "lexeme": "lexeme:sg"
-       }
-      ],
-      "realisation": {
-       "form": "doctor"
-      }
-     },
-     {
-      "lexemes": [
-       {
-        "lexeme": "lexeme:doctor"
-       },
-       {
         "lexeme": "lexeme:fem"
        },
        {
@@ -83,6 +41,22 @@
       ],
       "realisation": {
        "form": "doctor+a"
+      }
+     },
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:doctor"
+       },
+       {
+        "lexeme": "lexeme:masc"
+       },
+       {
+        "lexeme": "lexeme:pl"
+       }
+      ],
+      "realisation": {
+       "form": "doctor+es"
       }
      },
      {
@@ -128,6 +102,1090 @@
      "kind": "attach",
      "lexeme": "lexeme:neut"
     }
+   }
+  },
+  {
+   "id": "words/es/don",
+   "op": "words",
+   "args": {
+    "lang": "es",
+    "lexeme": "don"
+   },
+   "expected": {
+    "truncated": false,
+    "words": [
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:don"
+       },
+       {
+        "lexeme": "lexeme:fem"
+       },
+       {
+        "lexeme": "lexeme:pl"
+       }
+      ],
+      "realisation": {
+       "form": "doñas"
+      }
+     },
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:don"
+       },
+       {
+        "lexeme": "lexeme:fem"
+       },
+       {
+        "lexeme": "lexeme:sg"
+       }
+      ],
+      "realisation": {
+       "form": "doña"
+      }
+     },
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:don"
+       },
+       {
+        "lexeme": "lexeme:masc"
+       },
+       {
+        "lexeme": "lexeme:pl"
+       }
+      ],
+      "realisation": {
+       "form": "don+es"
+      }
+     },
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:don"
+       },
+       {
+        "lexeme": "lexeme:masc"
+       },
+       {
+        "lexeme": "lexeme:sg"
+       }
+      ],
+      "realisation": {
+       "form": "don"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "words/arb/talib",
+   "op": "words",
+   "args": {
+    "lang": "arb",
+    "lexeme": "talib"
+   },
+   "expected": {
+    "truncated": false,
+    "words": [
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:al"
+       },
+       {
+        "lexeme": "lexeme:talib"
+       },
+       {
+        "lexeme": "lexeme:fem"
+       },
+       {
+        "lexeme": "lexeme:dual.nom"
+       }
+      ],
+      "realisation": {
+       "form": "اَل+طَّالِبَ+تَ+انِ"
+      }
+     },
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:al"
+       },
+       {
+        "lexeme": "lexeme:talib"
+       },
+       {
+        "lexeme": "lexeme:masc"
+       },
+       {
+        "lexeme": "lexeme:dual.nom"
+       }
+      ],
+      "realisation": {
+       "form": "اَل+طَّالِبَ+انِ"
+      }
+     },
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:talib"
+       },
+       {
+        "lexeme": "lexeme:fem"
+       },
+       {
+        "lexeme": "lexeme:dual.nom"
+       },
+       {
+        "lexeme": "lexeme:indef.0"
+       }
+      ],
+      "realisation": {
+       "form": "طَالِبَ+تَ+انِ"
+      }
+     },
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:talib"
+       },
+       {
+        "lexeme": "lexeme:masc"
+       },
+       {
+        "lexeme": "lexeme:dual.nom"
+       },
+       {
+        "lexeme": "lexeme:indef.0"
+       }
+      ],
+      "realisation": {
+       "form": "طَالِبَ+انِ"
+      }
+     },
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:talib"
+       },
+       {
+        "lexeme": "lexeme:fem"
+       },
+       {
+        "lexeme": "lexeme:dual.nom.cons"
+       }
+      ],
+      "realisation": {
+       "form": "طَالِبَ+تَ+ا"
+      }
+     },
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:talib"
+       },
+       {
+        "lexeme": "lexeme:masc"
+       },
+       {
+        "lexeme": "lexeme:dual.nom.cons"
+       }
+      ],
+      "realisation": {
+       "form": "طَالِبَ+ا"
+      }
+     },
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:al"
+       },
+       {
+        "lexeme": "lexeme:talib"
+       },
+       {
+        "lexeme": "lexeme:fem"
+       },
+       {
+        "lexeme": "lexeme:dual.obl"
+       }
+      ],
+      "realisation": {
+       "form": "اَل+طَّالِبَ+تَ+يْنِ"
+      }
+     },
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:al"
+       },
+       {
+        "lexeme": "lexeme:talib"
+       },
+       {
+        "lexeme": "lexeme:masc"
+       },
+       {
+        "lexeme": "lexeme:dual.obl"
+       }
+      ],
+      "realisation": {
+       "form": "اَل+طَّالِبَ+يْنِ"
+      }
+     },
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:talib"
+       },
+       {
+        "lexeme": "lexeme:fem"
+       },
+       {
+        "lexeme": "lexeme:dual.obl"
+       },
+       {
+        "lexeme": "lexeme:indef.0"
+       }
+      ],
+      "realisation": {
+       "form": "طَالِبَ+تَ+يْنِ"
+      }
+     },
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:talib"
+       },
+       {
+        "lexeme": "lexeme:masc"
+       },
+       {
+        "lexeme": "lexeme:dual.obl"
+       },
+       {
+        "lexeme": "lexeme:indef.0"
+       }
+      ],
+      "realisation": {
+       "form": "طَالِبَ+يْنِ"
+      }
+     },
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:talib"
+       },
+       {
+        "lexeme": "lexeme:fem"
+       },
+       {
+        "lexeme": "lexeme:dual.obl.cons"
+       }
+      ],
+      "realisation": {
+       "form": "طَالِبَ+تَ+يْ"
+      }
+     },
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:talib"
+       },
+       {
+        "lexeme": "lexeme:masc"
+       },
+       {
+        "lexeme": "lexeme:dual.obl.cons"
+       }
+      ],
+      "realisation": {
+       "form": "طَالِبَ+يْ"
+      }
+     },
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:al"
+       },
+       {
+        "lexeme": "lexeme:talib"
+       },
+       {
+        "lexeme": "lexeme:fem"
+       },
+       {
+        "lexeme": "lexeme:fpl-sound"
+       },
+       {
+        "lexeme": "lexeme:nom"
+       }
+      ],
+      "realisation": {
+       "form": "اَل+طَّالِبَ++اتُ"
+      }
+     },
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:talib"
+       },
+       {
+        "lexeme": "lexeme:fem"
+       },
+       {
+        "lexeme": "lexeme:fpl-sound"
+       },
+       {
+        "lexeme": "lexeme:nom"
+       },
+       {
+        "lexeme": "lexeme:cons"
+       }
+      ],
+      "realisation": {
+       "form": "طَالِبَ++اتُ"
+      }
+     },
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:talib"
+       },
+       {
+        "lexeme": "lexeme:fem"
+       },
+       {
+        "lexeme": "lexeme:fpl-sound"
+       },
+       {
+        "lexeme": "lexeme:nom"
+       },
+       {
+        "lexeme": "lexeme:indef"
+       }
+      ],
+      "realisation": {
+       "form": "طَالِبَ++اتٌ"
+      }
+     },
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:al"
+       },
+       {
+        "lexeme": "lexeme:talib"
+       },
+       {
+        "lexeme": "lexeme:fem"
+       },
+       {
+        "lexeme": "lexeme:fpl-sound"
+       },
+       {
+        "lexeme": "lexeme:obl"
+       }
+      ],
+      "realisation": {
+       "form": "اَل+طَّالِبَ++اتِ"
+      }
+     },
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:talib"
+       },
+       {
+        "lexeme": "lexeme:fem"
+       },
+       {
+        "lexeme": "lexeme:fpl-sound"
+       },
+       {
+        "lexeme": "lexeme:obl"
+       },
+       {
+        "lexeme": "lexeme:cons"
+       }
+      ],
+      "realisation": {
+       "form": "طَالِبَ++اتِ"
+      }
+     },
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:talib"
+       },
+       {
+        "lexeme": "lexeme:fem"
+       },
+       {
+        "lexeme": "lexeme:fpl-sound"
+       },
+       {
+        "lexeme": "lexeme:obl"
+       },
+       {
+        "lexeme": "lexeme:indef"
+       }
+      ],
+      "realisation": {
+       "form": "طَالِبَ++اتٍ"
+      }
+     },
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:al"
+       },
+       {
+        "lexeme": "lexeme:talib"
+       },
+       {
+        "lexeme": "lexeme:fem"
+       },
+       {
+        "lexeme": "lexeme:sing"
+       },
+       {
+        "lexeme": "lexeme:acc"
+       }
+      ],
+      "realisation": {
+       "form": "اَل+طَّالِبَ+ةَ"
+      }
+     },
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:talib"
+       },
+       {
+        "lexeme": "lexeme:fem"
+       },
+       {
+        "lexeme": "lexeme:sing"
+       },
+       {
+        "lexeme": "lexeme:acc"
+       },
+       {
+        "lexeme": "lexeme:cons"
+       }
+      ],
+      "realisation": {
+       "form": "طَالِبَ+ةَ"
+      }
+     },
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:talib"
+       },
+       {
+        "lexeme": "lexeme:fem"
+       },
+       {
+        "lexeme": "lexeme:sing"
+       },
+       {
+        "lexeme": "lexeme:acc"
+       },
+       {
+        "lexeme": "lexeme:indef"
+       }
+      ],
+      "realisation": {
+       "form": "طَالِبَ+ةً"
+      }
+     },
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:al"
+       },
+       {
+        "lexeme": "lexeme:talib"
+       },
+       {
+        "lexeme": "lexeme:fem"
+       },
+       {
+        "lexeme": "lexeme:sing"
+       },
+       {
+        "lexeme": "lexeme:gen"
+       }
+      ],
+      "realisation": {
+       "form": "اَل+طَّالِبَ+ةِ"
+      }
+     },
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:talib"
+       },
+       {
+        "lexeme": "lexeme:fem"
+       },
+       {
+        "lexeme": "lexeme:sing"
+       },
+       {
+        "lexeme": "lexeme:gen"
+       },
+       {
+        "lexeme": "lexeme:cons"
+       }
+      ],
+      "realisation": {
+       "form": "طَالِبَ+ةِ"
+      }
+     },
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:talib"
+       },
+       {
+        "lexeme": "lexeme:fem"
+       },
+       {
+        "lexeme": "lexeme:sing"
+       },
+       {
+        "lexeme": "lexeme:gen"
+       },
+       {
+        "lexeme": "lexeme:indef"
+       }
+      ],
+      "realisation": {
+       "form": "طَالِبَ+ةٍ"
+      }
+     },
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:al"
+       },
+       {
+        "lexeme": "lexeme:talib"
+       },
+       {
+        "lexeme": "lexeme:fem"
+       },
+       {
+        "lexeme": "lexeme:sing"
+       },
+       {
+        "lexeme": "lexeme:nom"
+       }
+      ],
+      "realisation": {
+       "form": "اَل+طَّالِبَ+ةُ"
+      }
+     },
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:talib"
+       },
+       {
+        "lexeme": "lexeme:fem"
+       },
+       {
+        "lexeme": "lexeme:sing"
+       },
+       {
+        "lexeme": "lexeme:nom"
+       },
+       {
+        "lexeme": "lexeme:cons"
+       }
+      ],
+      "realisation": {
+       "form": "طَالِبَ+ةُ"
+      }
+     },
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:talib"
+       },
+       {
+        "lexeme": "lexeme:fem"
+       },
+       {
+        "lexeme": "lexeme:sing"
+       },
+       {
+        "lexeme": "lexeme:nom"
+       },
+       {
+        "lexeme": "lexeme:indef"
+       }
+      ],
+      "realisation": {
+       "form": "طَالِبَ+ةٌ"
+      }
+     },
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:al"
+       },
+       {
+        "lexeme": "lexeme:talib"
+       },
+       {
+        "lexeme": "lexeme:masc"
+       },
+       {
+        "lexeme": "lexeme:pl"
+       },
+       {
+        "lexeme": "lexeme:acc"
+       }
+      ],
+      "realisation": {
+       "form": "اَل+طُّلَّابَ"
+      }
+     },
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:talib"
+       },
+       {
+        "lexeme": "lexeme:masc"
+       },
+       {
+        "lexeme": "lexeme:pl"
+       },
+       {
+        "lexeme": "lexeme:acc"
+       },
+       {
+        "lexeme": "lexeme:cons"
+       }
+      ],
+      "realisation": {
+       "form": "طُلَّابَ"
+      }
+     },
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:talib"
+       },
+       {
+        "lexeme": "lexeme:masc"
+       },
+       {
+        "lexeme": "lexeme:pl"
+       },
+       {
+        "lexeme": "lexeme:acc"
+       },
+       {
+        "lexeme": "lexeme:indef"
+       }
+      ],
+      "realisation": {
+       "form": "طُلَّابًا"
+      }
+     },
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:al"
+       },
+       {
+        "lexeme": "lexeme:talib"
+       },
+       {
+        "lexeme": "lexeme:masc"
+       },
+       {
+        "lexeme": "lexeme:pl"
+       },
+       {
+        "lexeme": "lexeme:gen"
+       }
+      ],
+      "realisation": {
+       "form": "اَل+طُّلَّابِ"
+      }
+     },
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:talib"
+       },
+       {
+        "lexeme": "lexeme:masc"
+       },
+       {
+        "lexeme": "lexeme:pl"
+       },
+       {
+        "lexeme": "lexeme:gen"
+       },
+       {
+        "lexeme": "lexeme:cons"
+       }
+      ],
+      "realisation": {
+       "form": "طُلَّابِ"
+      }
+     },
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:talib"
+       },
+       {
+        "lexeme": "lexeme:masc"
+       },
+       {
+        "lexeme": "lexeme:pl"
+       },
+       {
+        "lexeme": "lexeme:gen"
+       },
+       {
+        "lexeme": "lexeme:indef"
+       }
+      ],
+      "realisation": {
+       "form": "طُلَّابٍ"
+      }
+     },
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:al"
+       },
+       {
+        "lexeme": "lexeme:talib"
+       },
+       {
+        "lexeme": "lexeme:masc"
+       },
+       {
+        "lexeme": "lexeme:pl"
+       },
+       {
+        "lexeme": "lexeme:nom"
+       }
+      ],
+      "realisation": {
+       "form": "اَل+طُّلَّابُ"
+      }
+     },
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:talib"
+       },
+       {
+        "lexeme": "lexeme:masc"
+       },
+       {
+        "lexeme": "lexeme:pl"
+       },
+       {
+        "lexeme": "lexeme:nom"
+       },
+       {
+        "lexeme": "lexeme:cons"
+       }
+      ],
+      "realisation": {
+       "form": "طُلَّابُ"
+      }
+     },
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:talib"
+       },
+       {
+        "lexeme": "lexeme:masc"
+       },
+       {
+        "lexeme": "lexeme:pl"
+       },
+       {
+        "lexeme": "lexeme:nom"
+       },
+       {
+        "lexeme": "lexeme:indef"
+       }
+      ],
+      "realisation": {
+       "form": "طُلَّابٌ"
+      }
+     },
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:al"
+       },
+       {
+        "lexeme": "lexeme:talib"
+       },
+       {
+        "lexeme": "lexeme:masc"
+       },
+       {
+        "lexeme": "lexeme:sing"
+       },
+       {
+        "lexeme": "lexeme:acc"
+       }
+      ],
+      "realisation": {
+       "form": "اَل+طَّالِبَ"
+      }
+     },
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:talib"
+       },
+       {
+        "lexeme": "lexeme:masc"
+       },
+       {
+        "lexeme": "lexeme:sing"
+       },
+       {
+        "lexeme": "lexeme:acc"
+       },
+       {
+        "lexeme": "lexeme:cons"
+       }
+      ],
+      "realisation": {
+       "form": "طَالِبَ"
+      }
+     },
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:talib"
+       },
+       {
+        "lexeme": "lexeme:masc"
+       },
+       {
+        "lexeme": "lexeme:sing"
+       },
+       {
+        "lexeme": "lexeme:acc"
+       },
+       {
+        "lexeme": "lexeme:indef"
+       }
+      ],
+      "realisation": {
+       "form": "طَالِبًا"
+      }
+     },
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:al"
+       },
+       {
+        "lexeme": "lexeme:talib"
+       },
+       {
+        "lexeme": "lexeme:masc"
+       },
+       {
+        "lexeme": "lexeme:sing"
+       },
+       {
+        "lexeme": "lexeme:gen"
+       }
+      ],
+      "realisation": {
+       "form": "اَل+طَّالِبِ"
+      }
+     },
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:talib"
+       },
+       {
+        "lexeme": "lexeme:masc"
+       },
+       {
+        "lexeme": "lexeme:sing"
+       },
+       {
+        "lexeme": "lexeme:gen"
+       },
+       {
+        "lexeme": "lexeme:cons"
+       }
+      ],
+      "realisation": {
+       "form": "طَالِبِ"
+      }
+     },
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:talib"
+       },
+       {
+        "lexeme": "lexeme:masc"
+       },
+       {
+        "lexeme": "lexeme:sing"
+       },
+       {
+        "lexeme": "lexeme:gen"
+       },
+       {
+        "lexeme": "lexeme:indef"
+       }
+      ],
+      "realisation": {
+       "form": "طَالِبٍ"
+      }
+     },
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:al"
+       },
+       {
+        "lexeme": "lexeme:talib"
+       },
+       {
+        "lexeme": "lexeme:masc"
+       },
+       {
+        "lexeme": "lexeme:sing"
+       },
+       {
+        "lexeme": "lexeme:nom"
+       }
+      ],
+      "realisation": {
+       "form": "اَل+طَّالِبُ"
+      }
+     },
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:talib"
+       },
+       {
+        "lexeme": "lexeme:masc"
+       },
+       {
+        "lexeme": "lexeme:sing"
+       },
+       {
+        "lexeme": "lexeme:nom"
+       },
+       {
+        "lexeme": "lexeme:cons"
+       }
+      ],
+      "realisation": {
+       "form": "طَالِبُ"
+      }
+     },
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:talib"
+       },
+       {
+        "lexeme": "lexeme:masc"
+       },
+       {
+        "lexeme": "lexeme:sing"
+       },
+       {
+        "lexeme": "lexeme:nom"
+       },
+       {
+        "lexeme": "lexeme:indef"
+       }
+      ],
+      "realisation": {
+       "form": "طَالِبٌ"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "words/apc/m3allem",
+   "op": "words",
+   "args": {
+    "lang": "apc",
+    "lexeme": "m3allem"
+   },
+   "expected": {
+    "truncated": false,
+    "words": [
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:m3allem"
+       },
+       {
+        "lexeme": "lexeme:fs"
+       }
+      ],
+      "realisation": {
+       "form": "مْعَلّْمٜ+ة"
+      }
+     },
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:m3allem"
+       },
+       {
+        "lexeme": "lexeme:ms"
+       }
+      ],
+      "realisation": {
+       "form": "مْعَلِّم"
+      }
+     },
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:m3allem"
+       },
+       {
+        "lexeme": "lexeme:pl.sound"
+       }
+      ],
+      "realisation": {
+       "form": "مْعَلّْمِ+ين"
+      }
+     }
+    ]
    }
   }
  ]

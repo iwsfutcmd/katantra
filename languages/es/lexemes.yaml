@@ -1607,6 +1607,7 @@ lexemes:
   form: don
   forms:
   - {feats: {Gender: Fem, Number: Sing}, form: doña, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Gender: Fem, Number: Plur}, form: doñas, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}  # REVIEW: not the *dones that fem and pl would write on don
 - id: lexeme:donde
   pos: ADV
   feats: {PronType: Rel}
