@@ -1,0 +1,84 @@
+{
+ "$comment": "Complete paradigms with restricted cells or required features outside the category dimensions.",
+ "vectors": [
+  {
+   "id": "words/es/hay",
+   "op": "words",
+   "args": {
+    "lang": "es",
+    "lexeme": "hay"
+   },
+   "expected": {
+    "truncated": false,
+    "words": [
+     {
+      "realisation": {
+       "form": "habrá"
+      }
+     },
+     {
+      "realisation": {
+       "form": "había"
+      }
+     },
+     {
+      "realisation": {
+       "form": "hay"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "words/arb/ahmad",
+   "op": "words",
+   "args": {
+    "lang": "arb",
+    "lexeme": "ahmad"
+   },
+   "expected": {
+    "truncated": false,
+    "words": [
+     {
+      "realisation": {
+       "form": "ءَحْمَدُ"
+      }
+     },
+     {
+      "realisation": {
+       "form": "ءَحْمَدَ"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "words/hbo/mayim",
+   "op": "words",
+   "args": {
+    "lang": "hbo",
+    "lexeme": "mayim"
+   },
+   "expected": {
+    "truncated": false,
+    "words": [
+     {
+      "realisation": {
+       "form": "מַ֫יִם"
+      }
+     },
+     {
+      "realisation": {
+       "form": "הַ+מַּ֫יִם"
+      }
+     },
+     {
+      "realisation": {
+       "form": "מֵ֫י"
+      }
+     }
+    ]
+   }
+  }
+ ]
+}

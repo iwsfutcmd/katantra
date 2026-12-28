@@ -3,7 +3,7 @@
  * and nothing is cached outside the object `openGrammar` returns, so several versions of a grammar, or of the engine,
  * live beside each other in one program.
  */
-import { compileLanguage, paradigmMerges, realise, realiseToken, type CompiledLanguage, type Realisation, type RealiseError, type RealiseOptions, type WrittenLexeme } from "./lexicon/realise.ts";
+import { compileLanguage, baseRequires, paradigmMerges, realise, realiseToken, type CompiledLanguage, type Realisation, type RealiseError, type RealiseOptions, type WrittenLexeme } from "./lexicon/realise.ts";
 import { segmentSpelling } from "./lexicon/segment.ts";
 import { compileSpeller, spell, type Spelled, type Speller } from "./lexicon/spell.ts";
 import { compileReadingProjection, type ReadingProjection } from "./project/reading.ts";
@@ -160,7 +160,8 @@ export const openGrammar = (file: GrammarFile, overlay?: Overlay): Result<Gramma
     const entry = lang.lexemes.get(id);
     if (entry === undefined) throw new Error(`no lexeme ${id}`);
     const dimensions = entry.pos === undefined ? [] : ((lang.declared.dimensions as Readonly<Record<string, readonly string[]>>)[entry.pos] ?? []);
-    const { merges, truncated } = paradigmMerges(lang, id, dimensions, budget);
+    // A category may require a feature without listing it in dimensions (case on a name).
+    const { merges, truncated } = paradigmMerges(lang, id, [...dimensions, ...baseRequires(lang, entry)], budget);
     const out: CompleteWord[] = [];
     const add = (lexemes: readonly WrittenLexeme[], cell: UdFeatures): void => {
       const made = realiseToken(lang, lexemes, { strict: true, spellings: false });

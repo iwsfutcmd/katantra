@@ -2,7 +2,7 @@
 import assert from "node:assert/strict";
 import { readdirSync, readFileSync } from "node:fs";
 import { test } from "node:test";
-import { createHost, graphemes, openGrammar, type Grammar, type GrammarFile, type Overlay } from "../src/index.ts";
+import { createHost, graphemes, mergeable, openGrammar, type Grammar, type GrammarFile, type Overlay } from "../src/index.ts";
 import { grammarOf } from "../../tools/sources.ts";
 
 const open = (file: GrammarFile, overlay?: Overlay): Grammar => {
@@ -74,4 +74,11 @@ test("the engine's source depends on nothing but itself", () => {
   for (const f of files) {
     for (const [, from] of readFileSync(new URL(`../src/${f}`, import.meta.url), "utf8").matchAll(/^(?:import|export)\b[^;]*? from "([^"]+)"/gmu)) assert.match(from as string, /^\.\.?\//u, f);
   }
+});
+
+test("completing a defective verb can supply its required person later", () => {
+  const es = open(grammarOf("es"));
+  assert.ok(es.language);
+  assert.deepEqual(mergeable(es.language, "hay", {}, [], ["pres", "1sg", "3sg"]), ["pres", "3sg"]);
+  assert.equal(es.words("hay", 1).truncated, true);
 });
