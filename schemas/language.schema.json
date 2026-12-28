@@ -1129,6 +1129,10 @@
           "type": "integer",
           "minimum": 0
         },
+        "stored": {
+          "description": "It reads a sign that a stem's own form stores (uz's siŋĭl, whose vowel drops in singlim), which only one who knows the word knows: passed over with blocking off, as a class and a listed form are, so that what is built then is the form a learner builds by the rules alone (singilim).",
+          "type": "boolean"
+        },
         "when": {
           "description": "Where it holds only of some words: of a token whose base lexeme and cell this holds of (a realisation rule's `when`: pos, feats, class, ends, starts, endsIn).",
           "$ref": "#/$defs/Condition"

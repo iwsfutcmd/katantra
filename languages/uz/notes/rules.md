@@ -24,6 +24,32 @@ spelling, lemma, accept set or clip changed; the bundle changed by its lexicon a
   statements), realise-affixes.json 7 (the engine's new key on an invented language). The harnesses pass
   1,360 (TS) and 1,361 (Python).
 
+## One form an ending (ADR 0167, #9, 2026-12-28)
+
+This replaces what the sections below say of the affixes' allomorphs, the pronouns' stems and the class `vowel-drop`. No
+ending of uz was ever chosen by the lexeme beside it (`npm run neighbours`: none); what each chose by sound is now a rule
+over one form, as decided in ADR 0167 §8 (the owner, 2026-12-02). Nothing became a combo.
+
+| sign | what it is | |
+|---|---|---|
+| ĭ, ă in an ending | not said after a vowel (ă is then y) | -ĭm: uyim, otam; -ĭŋ, -ĭmiz, -ĭŋiz, -ĭb, -ĭsh; -ă: kela, ishlay; -ăylik |
+| ĭ, ă in a stem | not said where the consonant after it begins the next syllable | siŋĭl: singlim, but singilda; oʻgʻĭl; shahăr |
+| ṉ | said only before d and g | uṉ: unga, unda, undan, but uning, uni; buṉ (bular), shuṉ, oʻshaṉ |
+| ġ | k after k, q after q | -ġa, -ġacha: uyga, parkka, qishloqqa |
+| ḍ | t after a voiceless consonant | -ḍi, the third person: ichadi, uxlayapti |
+| ŋ | one sound, written ng | -niŋ, yaŋi, oʻŋ; Angliya is n + g |
+
+- men and sen write one n with -niŋ and -ni (`rule:uz-one-n`): mening, seni.
+- The past's -di has no ḍ: it is written so after every sound (ketdi, ichdi).
+- The possessive -i, -si stays two allomorphs by the sound before it (ADR 0167 §8 leaves it out of the ĭ endings); so do
+  necha's nech and edi's e.
+- shu and oʻsha now have the n the lexicon lacked: shunga, oʻshanda (they gave shuga, oʻshada). Before -chi, which stands on a
+  whole word, there is none (uchi).
+- A learner's singilim, oʻgʻilim was the class passed over (`regularised`); now it is the rule that reads the stem's sign
+  (`stored: true`, a new key of a rewrite). Listed still: singlisi (siŋli-), a question of ADR 0167 §8.
+- Checked by writing 16,031 words in both scripts (every base with every ending it takes) before and after: only those of shu
+  and oʻsha before d and g changed, and u and bu with a possessive, which no one says. REVIEW, every sign.
+
 ## The notation and the spellings
 
 - **Notation** (languages/uz/language.yaml): the 1995 Latin alphabet as the course writes it; oʻ, gʻ (U+02BB) and

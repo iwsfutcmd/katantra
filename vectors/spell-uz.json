@@ -442,6 +442,84 @@
     "alternatives": []
    },
    "note": "The course's yeyman: ye at the start, then й."
+  },
+  {
+   "id": "spell/uz-latn/signs",
+   "op": "spell",
+   "args": {
+    "orthography": "uz-Latn/standard",
+    "form": "kechir+ă+siz"
+   },
+   "expected": {
+    "spelling": "kechirasiz",
+    "alternatives": []
+   },
+   "note": "An ending's sign that no rule changed is its letter."
+  },
+  {
+   "id": "spell/uz-latn/sign-glide",
+   "op": "spell",
+   "args": {
+    "orthography": "uz-Latn/standard",
+    "form": "toʻy+ă+ḍi"
+   },
+   "expected": {
+    "spelling": "toʻyadi",
+    "alternatives": []
+   },
+   "note": "y and the sign ă are one letter in Cyrillic, as y and a are."
+  },
+  {
+   "id": "spell/uz-latn/eng",
+   "op": "spell",
+   "args": {
+    "orthography": "uz-Latn/standard",
+    "form": "yaŋi"
+   },
+   "expected": {
+    "spelling": "yangi",
+    "alternatives": []
+   },
+   "note": "ŋ is written ng."
+  },
+  {
+   "id": "spell/uz-cyrl/signs",
+   "op": "spell",
+   "args": {
+    "orthography": "uz-Cyrl/standard",
+    "form": "kechir+ă+siz"
+   },
+   "expected": {
+    "spelling": "кечирасиз",
+    "alternatives": []
+   },
+   "note": "An ending's sign that no rule changed is its letter."
+  },
+  {
+   "id": "spell/uz-cyrl/sign-glide",
+   "op": "spell",
+   "args": {
+    "orthography": "uz-Cyrl/standard",
+    "form": "toʻy+ă+ḍi"
+   },
+   "expected": {
+    "spelling": "тўяди",
+    "alternatives": []
+   },
+   "note": "y and the sign ă are one letter in Cyrillic, as y and a are."
+  },
+  {
+   "id": "spell/uz-cyrl/eng",
+   "op": "spell",
+   "args": {
+    "orthography": "uz-Cyrl/standard",
+    "form": "yaŋi"
+   },
+   "expected": {
+    "spelling": "янги",
+    "alternatives": []
+   },
+   "note": "ŋ is written ng."
   }
  ]
 }

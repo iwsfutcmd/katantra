@@ -1,5 +1,5 @@
 {
- "$comment": "Realisation in uz (languages/uz/notes/rules.md; ADR 0158): uz merges lexemes, so a cell is realised through the lexemes that bring it (a finite verb's VerbForm=Fin and person, a nominal's case, the zeros nom, p3 and imp.sg among them) and a token as the course lists its lexemes, with `spellings: false`; the steps are the rewrites that ran (vowel drop, voicing), never a merge. One vector or more per affix and allomorph condition, each a form the course writes but where a note says otherwise (a lexeme of the lexicon, or one given with uz's affixes, where no word of the course has it); then tokens as the course lists their lexemes.",
+ "$comment": "Realisation in uz (languages/uz/notes/rules.md; ADR 0158): uz merges lexemes, so a cell is realised through the lexemes that bring it (a finite verb's VerbForm=Fin and person, a nominal's case, the zeros nom, p3 and imp.sg among them) and a token as the course lists its lexemes, with `spellings: false`; the steps are the rewrites that ran (fleeting vowels and n, one n, hard g and d, voicing), never a merge. One vector or more per affix and allomorph condition, each a form the course writes but where a note says otherwise (a lexeme of the lexicon, or one given with uz's affixes, where no word of the course has it); then tokens as the course lists their lexemes.",
  "vectors": [
   {
    "id": "realise/uz/verb/neg",
@@ -21,7 +21,12 @@
     "value": {
      "form": "bil+ma+y+man",
      "status": "given",
-     "steps": [],
+     "steps": [
+      {
+       "rule": "rule:uz-linking-vowel",
+       "branch": "y"
+      }
+     ],
      "feats": {
       "Polarity": "Neg",
       "Tense": "Pres",
@@ -104,7 +109,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "ich+a+di",
+     "form": "ich+ă+ḍi",
      "status": "given",
      "steps": [],
      "feats": {
@@ -136,7 +141,12 @@
     "value": {
      "form": "ishla+y+man",
      "status": "given",
-     "steps": [],
+     "steps": [
+      {
+       "rule": "rule:uz-linking-vowel",
+       "branch": "y"
+      }
+     ],
      "feats": {
       "Tense": "Pres",
       "VerbForm": "Fin",
@@ -289,7 +299,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "qayt+di+ngiz",
+     "form": "qayt+di+ŋiz",
      "status": "given",
      "steps": [],
      "feats": {
@@ -320,7 +330,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "ich+ing",
+     "form": "ich+ĭŋ",
      "status": "given",
      "steps": [],
      "feats": {
@@ -351,9 +361,14 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "ye+ng",
+     "form": "ye+ŋ",
      "status": "given",
-     "steps": [],
+     "steps": [
+      {
+       "rule": "rule:uz-linking-vowel",
+       "branch": "drop"
+      }
+     ],
      "feats": {
       "Mood": "Imp",
       "Person": "2",
@@ -382,7 +397,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "bor+a+miz",
+     "form": "bor+ă+miz",
      "status": "given",
      "steps": [],
      "feats": {
@@ -413,7 +428,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "kechir+a+siz",
+     "form": "kechir+ă+siz",
      "status": "given",
      "steps": [],
      "feats": {
@@ -445,7 +460,12 @@
     "value": {
      "form": "uxla+yap+ti",
      "status": "given",
-     "steps": [],
+     "steps": [
+      {
+       "rule": "rule:uz-hard-d",
+       "branch": "t"
+      }
+     ],
      "feats": {
       "Aspect": "Prog",
       "VerbForm": "Fin",
@@ -474,7 +494,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "bor+di+ngiz+lar",
+     "form": "bor+di+ŋiz+lar",
      "status": "given",
      "steps": [],
      "feats": {
@@ -570,7 +590,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "aka+lar+im",
+     "form": "aka+lar+ĭm",
      "status": "given",
      "steps": [],
      "feats": {
@@ -602,7 +622,12 @@
     "value": {
      "form": "ona+m",
      "status": "given",
-     "steps": [],
+     "steps": [
+      {
+       "rule": "rule:uz-linking-vowel",
+       "branch": "drop"
+      }
+     ],
      "feats": {
       "Number[psor]": "Sing",
       "Person[psor]": "1",
@@ -629,7 +654,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "kitob+im",
+     "form": "kitob+ĭm",
      "status": "given",
      "steps": [],
      "feats": {
@@ -660,7 +685,12 @@
     "value": {
      "form": "oila+miz",
      "status": "given",
-     "steps": [],
+     "steps": [
+      {
+       "rule": "rule:uz-linking-vowel",
+       "branch": "drop"
+      }
+     ],
      "feats": {
       "Number[psor]": "Plur",
       "Person[psor]": "1",
@@ -687,7 +717,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "uy+imiz",
+     "form": "uy+ĭmiz",
      "status": "given",
      "steps": [],
      "feats": {
@@ -716,9 +746,14 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "ota+ngiz",
+     "form": "ota+ŋiz",
      "status": "given",
-     "steps": [],
+     "steps": [
+      {
+       "rule": "rule:uz-linking-vowel",
+       "branch": "drop"
+      }
+     ],
      "feats": {
       "Person[psor]": "2",
       "Polite[psor]": "Form",
@@ -745,7 +780,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "bilet+ingiz",
+     "form": "bilet+ĭŋiz",
      "status": "given",
      "steps": [],
      "feats": {
@@ -826,7 +861,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "olma+ning",
+     "form": "olma+niŋ",
      "status": "given",
      "steps": [],
      "feats": {
@@ -851,7 +886,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "bozor+ga",
+     "form": "bozor+ġa",
      "status": "given",
      "steps": [],
      "feats": {
@@ -878,7 +913,12 @@
     "value": {
      "form": "park+ka",
      "status": "given",
-     "steps": [],
+     "steps": [
+      {
+       "rule": "rule:uz-hard-g",
+       "branch": "k"
+      }
+     ],
      "feats": {
       "Case": "Dat"
      },
@@ -976,7 +1016,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "uy+gacha",
+     "form": "uy+ġacha",
      "status": "given",
      "steps": [],
      "feats": {
@@ -1030,7 +1070,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "choy+ingiz+ni",
+     "form": "choy+ĭŋiz+ni",
      "status": "given",
      "steps": [],
      "feats": {
@@ -1082,7 +1122,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "oʻng+ga",
+     "form": "oʻŋ+ġa",
      "status": "given",
      "steps": [],
      "feats": {
@@ -1109,7 +1149,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "doʻst+im",
+     "form": "doʻst+ĭm",
      "status": "given",
      "steps": [],
      "feats": {
@@ -1188,7 +1228,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "singl+im",
+     "form": "siŋl+ĭm",
      "status": "given",
      "steps": [
       {
@@ -1255,7 +1295,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "singil+lar+im",
+     "form": "siŋĭl+lar+ĭm",
      "status": "given",
      "steps": [],
      "feats": {
@@ -1283,7 +1323,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "singil+da",
+     "form": "siŋĭl+da",
      "status": "given",
      "steps": [],
      "feats": {
@@ -1311,7 +1351,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "singil+im",
+     "form": "siŋĭl+ĭm",
      "status": "given",
      "steps": [],
      "feats": {
@@ -1322,7 +1362,7 @@
      "inflected": true
     }
    },
-   "note": "Blocking off passes the class over: singilim, the form a learner may build."
+   "note": "Blocking off passes over the rule that reads the stem's own sign (`stored`): singilim, the form a learner may build."
   },
   {
    "id": "realise/uz/listed/singlisi",
@@ -1339,10 +1379,10 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "singli+si",
+     "form": "siŋli+si",
      "status": "listed",
      "steps": [],
-     "listed": "lexeme:singil|stem:singli",
+     "listed": "lexeme:singil|stem:siŋli",
      "feats": {
       "Person[psor]": "3",
       "Case": "Nom"
@@ -2985,7 +3025,12 @@
     "value": {
      "form": "mushuk+ka",
      "status": "given",
-     "steps": [],
+     "steps": [
+      {
+       "rule": "rule:uz-hard-g",
+       "branch": "k"
+      }
+     ],
      "feats": {
       "Case": "Dat"
      },
@@ -4559,7 +4604,12 @@
     "value": {
      "form": "park+kacha",
      "status": "given",
-     "steps": [],
+     "steps": [
+      {
+       "rule": "rule:uz-hard-g",
+       "branch": "k"
+      }
+     ],
      "feats": {
       "Case": "Ter"
      },
@@ -4587,9 +4637,14 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "men+ing",
+     "form": "men+iŋ",
      "status": "given",
-     "steps": [],
+     "steps": [
+      {
+       "rule": "rule:uz-one-n",
+       "branch": "drop"
+      }
+     ],
      "feats": {
       "PronType": "Prs",
       "Case": "Gen"
@@ -4618,9 +4673,14 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "u+ning",
+     "form": "u+niŋ",
      "status": "given",
-     "steps": [],
+     "steps": [
+      {
+       "rule": "rule:uz-fleeting-n",
+       "branch": "drop"
+      }
+     ],
      "feats": {
       "PronType": "Prs",
       "Case": "Gen"
@@ -4783,7 +4843,12 @@
     "value": {
      "form": "pishir+yap+ti",
      "status": "given",
-     "steps": [],
+     "steps": [
+      {
+       "rule": "rule:uz-hard-d",
+       "branch": "t"
+      }
+     ],
      "feats": {
       "Aspect": "Prog",
       "VerbForm": "Fin",
@@ -4876,11 +4941,8 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "uy+ga",
-     "steps": [],
-     "allomorphs": [
-      "lexeme:dat|else"
-     ]
+     "form": "uy+ġa",
+     "steps": []
     }
    },
    "note": "ADR 0172's atoms: uyga, the dative's -ga, the allomorph used where no condition holds (`else`)."
@@ -4905,9 +4967,11 @@
     "ok": true,
     "value": {
      "form": "park+ka",
-     "steps": [],
-     "allomorphs": [
-      "lexeme:dat|after.endsIn=k"
+     "steps": [
+      {
+       "rule": "rule:uz-hard-g",
+       "branch": "k"
+      }
      ]
     }
    },
@@ -4933,9 +4997,11 @@
     "ok": true,
     "value": {
      "form": "qishloq+qa",
-     "steps": [],
-     "allomorphs": [
-      "lexeme:dat|after.endsIn=q"
+     "steps": [
+      {
+       "rule": "rule:uz-hard-g",
+       "branch": "q"
+      }
      ]
     }
    },
@@ -4961,9 +5027,11 @@
     "ok": true,
     "value": {
      "form": "men+i",
-     "steps": [],
-     "allomorphs": [
-      "lexeme:acc|after.endsIn=#[ms]en"
+     "steps": [
+      {
+       "rule": "rule:uz-one-n",
+       "branch": "drop"
+      }
      ]
     }
    },
@@ -4991,19 +5059,205 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "singl+im",
+     "form": "siŋl+ĭm",
      "steps": [
       {
        "rule": "rule:uz-vowel-drop",
        "branch": "drop"
       }
-     ],
-     "allomorphs": [
-      "lexeme:poss-1sg|else"
      ]
     }
    },
    "note": "Singlim: an allomorph chosen (poss-1sg's -im, not -m after a vowel) and a rewrite taken (vowel drop); the zero nom, with one allomorph, chooses nothing."
+  },
+  {
+   "id": "realise/uz/fleeting-n/dat",
+   "op": "realise-token",
+   "args": {
+    "lang": "uz",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:shu",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:dat"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "shun+ġa",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:uz-fleeting-n",
+       "branch": "n"
+      }
+     ]
+    }
+   },
+   "note": "shunga: the n of shu is said before the dative (ADR 0167, the owner; Sjoberg pp. 91-92); shuga before."
+  },
+  {
+   "id": "realise/uz/fleeting-n/loc",
+   "op": "realise-token",
+   "args": {
+    "lang": "uz",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:osha",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:loc"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "oʻshan+da",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:uz-fleeting-n",
+       "branch": "n"
+      }
+     ]
+    }
+   },
+   "note": "oʻshanda, as shunga."
+  },
+  {
+   "id": "realise/uz/fleeting-n/pl",
+   "op": "realise-token",
+   "args": {
+    "lang": "uz",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:osha",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:pl"
+     },
+     {
+      "lexeme": "lexeme:abl"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "oʻsha+lar+dan",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:uz-fleeting-n",
+       "branch": "drop"
+      }
+     ]
+    }
+   },
+   "note": "oʻshalardan: no n before l."
+  },
+  {
+   "id": "realise/uz/fleeting-n/bare",
+   "op": "realise-token",
+   "args": {
+    "lang": "uz",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:bu",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:nom"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "bu",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:uz-fleeting-n",
+       "branch": "drop"
+      }
+     ]
+    }
+   },
+   "note": "bu: no n at the end."
+  },
+  {
+   "id": "realise/uz/linking-vowel/vn",
+   "op": "realise-token",
+   "args": {
+    "lang": "uz",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:oqimoq",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:vn"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "oʻqi+sh",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:uz-linking-vowel",
+       "branch": "drop"
+      }
+     ]
+    }
+   },
+   "note": "oʻqish: -ish after a vowel."
+  },
+  {
+   "id": "realise/uz/linking-vowel/opt",
+   "op": "realise-token",
+   "args": {
+    "lang": "uz",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:ishlamoq",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:opt-1pl"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "ishla+ylik",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:uz-linking-vowel",
+       "branch": "drop"
+      }
+     ]
+    }
+   },
+   "note": "ishlaylik: -aylik after a vowel, one y."
   }
  ]
 }

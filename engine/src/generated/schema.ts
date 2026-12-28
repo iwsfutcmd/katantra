@@ -1649,6 +1649,10 @@ export interface Rewrite {
    * Where it holds only of a span whose first letter is the nucleus this many syllables before the stressed one (0 the stressed, 1 the pretonic, 2 the propretonic), as the notation's `stress` reads it: after the stress rule (`accent: stress`) has placed it. A span whose first letter is no nucleus (a shewa's: hbo לְ) stands one syllable before the next nucleus.
    */
   readonly beforeStress?: number;
+  /**
+   * It reads a sign that a stem's own form stores (uz's siŋĭl, whose vowel drops in singlim), which only one who knows the word knows: passed over with blocking off, as a class and a listed form are, so that what is built then is the form a learner builds by the rules alone (singilim).
+   */
+  readonly stored?: boolean;
   readonly when?: Condition1;
   readonly notes?: {
     readonly [k: string]: string;

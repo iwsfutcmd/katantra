@@ -29,6 +29,11 @@ contrasts:
 # which the spelling does not tell apart; it is no second spelling of a sound, so nothing a statement could trade.
 sound: { from: spelling }
 correspondences: []
-# How a lexical form is written (spec/rules.md; notes/rules.md): uz's notation is this
-# orthography's letters (languages/uz/language.yaml), so a form is written as it is, its boundaries dropped.
-spell: { from: lexical, rules: [] }
+# How a lexical form is written (spec/rules.md; notes/rules.md): uz's notation is this orthography's letters
+# (languages/uz/language.yaml) and a few signs, each said as its letter where no rule changed it; ŋ is written ng.
+spell:
+  from: lexical
+  rules:
+    - { find: "[ăĭġḍ]", map: { ă: a, ĭ: i, ġ: g, ḍ: d } }
+    - { find: "ŋ", to: ng }
+    - { find: "ṉ", to: "" }

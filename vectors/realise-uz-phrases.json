@@ -118,7 +118,7 @@
        "lexeme:past-1sg"
       ],
       "realisation": {
-       "form": "kel+di+ng"
+       "form": "kel+di+ŋ"
       }
      }
     ]
@@ -182,7 +182,7 @@
        "lexeme:past-1sg"
       ],
       "realisation": {
-       "form": "kel+di+ngiz"
+       "form": "kel+di+ŋiz"
       }
      }
     ]
@@ -250,7 +250,7 @@
        "lexeme:past-1sg"
       ],
       "realisation": {
-       "form": "kel+di+ngiz+lar"
+       "form": "kel+di+ŋiz+lar"
       }
      }
     ]
@@ -635,7 +635,7 @@
       "added": [],
       "removed": [],
       "realisation": {
-       "form": "bor+a+man"
+       "form": "bor+ă+man"
       }
      }
     ]
@@ -699,7 +699,7 @@
        "lexeme:cop-1sg"
       ],
       "realisation": {
-       "form": "bor+a+san"
+       "form": "bor+ă+san"
       }
      }
     ]
@@ -763,7 +763,7 @@
        "lexeme:cop-1sg"
       ],
       "realisation": {
-       "form": "bor+a+siz"
+       "form": "bor+ă+siz"
       }
      }
     ]
@@ -831,7 +831,7 @@
        "lexeme:cop-1sg"
       ],
       "realisation": {
-       "form": "bor+a+siz+lar"
+       "form": "bor+ă+siz+lar"
       }
      }
     ]
@@ -895,7 +895,7 @@
        "lexeme:cop-1sg"
       ],
       "realisation": {
-       "form": "bor+a+miz"
+       "form": "bor+ă+miz"
       }
      }
     ]
@@ -959,7 +959,7 @@
        "lexeme:cop-1sg"
       ],
       "realisation": {
-       "form": "bor+a+di"
+       "form": "bor+ă+ḍi"
       }
      }
     ]
@@ -1024,7 +1024,7 @@
        "lexeme:cop-1sg"
       ],
       "realisation": {
-       "form": "bor+a+di+lar"
+       "form": "bor+ă+ḍi+lar"
       }
      }
     ]
@@ -1088,7 +1088,7 @@
        "lexeme:cop-1sg"
       ],
       "realisation": {
-       "form": "bor+a+di"
+       "form": "bor+ă+ḍi"
       }
      }
     ]
@@ -1156,7 +1156,7 @@
        "lexeme:cop-1sg"
       ],
       "realisation": {
-       "form": "bor+a+di+lar"
+       "form": "bor+ă+ḍi+lar"
       }
      }
     ]
@@ -1783,7 +1783,7 @@
       "added": [],
       "removed": [],
       "realisation": {
-       "form": "men+ing"
+       "form": "men+iŋ"
       }
      },
      {
@@ -1791,7 +1791,7 @@
       "added": [],
       "removed": [],
       "realisation": {
-       "form": "kitob+im"
+       "form": "kitob+ĭm"
       }
      }
     ]
@@ -1843,7 +1843,7 @@
       "added": [],
       "removed": [],
       "realisation": {
-       "form": "sen+ing"
+       "form": "sen+iŋ"
       }
      },
      {
@@ -1855,7 +1855,7 @@
        "lexeme:poss-1sg"
       ],
       "realisation": {
-       "form": "kitob+ing"
+       "form": "kitob+ĭŋ"
       }
      }
     ]
@@ -1907,7 +1907,7 @@
       "added": [],
       "removed": [],
       "realisation": {
-       "form": "siz+ning"
+       "form": "siz+niŋ"
       }
      },
      {
@@ -1919,7 +1919,7 @@
        "lexeme:poss-1sg"
       ],
       "realisation": {
-       "form": "kitob+ingiz"
+       "form": "kitob+ĭŋiz"
       }
      }
     ]
@@ -1974,7 +1974,7 @@
       "added": [],
       "removed": [],
       "realisation": {
-       "form": "siz+lar+ning"
+       "form": "siz+lar+niŋ"
       }
      },
      {
@@ -1986,7 +1986,7 @@
        "lexeme:poss-1sg"
       ],
       "realisation": {
-       "form": "kitob+ingiz"
+       "form": "kitob+ĭŋiz"
       }
      }
     ]
@@ -2038,7 +2038,7 @@
       "added": [],
       "removed": [],
       "realisation": {
-       "form": "biz+ning"
+       "form": "biz+niŋ"
       }
      },
      {
@@ -2050,7 +2050,7 @@
        "lexeme:poss-1sg"
       ],
       "realisation": {
-       "form": "kitob+imiz"
+       "form": "kitob+ĭmiz"
       }
      }
     ]
@@ -2102,7 +2102,7 @@
       "added": [],
       "removed": [],
       "realisation": {
-       "form": "u+ning"
+       "form": "u+niŋ"
       }
      },
      {
@@ -2166,7 +2166,7 @@
       "added": [],
       "removed": [],
       "realisation": {
-       "form": "ular+ning"
+       "form": "ular+niŋ"
       }
      },
      {
@@ -2230,7 +2230,7 @@
       "added": [],
       "removed": [],
       "realisation": {
-       "form": "ota+ning"
+       "form": "ota+niŋ"
       }
      },
      {
@@ -2297,7 +2297,7 @@
       "added": [],
       "removed": [],
       "realisation": {
-       "form": "ota+lar+ning"
+       "form": "ota+lar+niŋ"
       }
      },
      {
@@ -3722,7 +3722,7 @@
        {
         "n": 2,
         "realisation": {
-         "form": "kitob+im"
+         "form": "kitob+ĭm"
         }
        }
       ]
@@ -3993,7 +3993,7 @@
         "added": [],
         "removed": [],
         "realisation": {
-         "form": "ich+ing"
+         "form": "ich+ĭŋ"
         }
        }
       ]
@@ -4015,7 +4015,7 @@
         "added": [],
         "removed": [],
         "realisation": {
-         "form": "ich+ing"
+         "form": "ich+ĭŋ"
         }
        }
       ]
@@ -4093,7 +4093,7 @@
         "added": [],
         "removed": [],
         "realisation": {
-         "form": "singil"
+         "form": "siŋĭl"
         }
        },
        {
@@ -4194,7 +4194,7 @@
         "added": [],
         "removed": [],
         "realisation": {
-         "form": "yogʻ+a+di"
+         "form": "yogʻ+ă+ḍi"
         }
        }
       ]
@@ -4224,7 +4224,7 @@
         "added": [],
         "removed": [],
         "realisation": {
-         "form": "yogʻ+a+di"
+         "form": "yogʻ+ă+ḍi"
         }
        }
       ]
@@ -4323,7 +4323,7 @@
         "added": [],
         "removed": [],
         "realisation": {
-         "form": "ona+ga"
+         "form": "ona+ġa"
         }
        },
        {
@@ -4361,7 +4361,7 @@
         "added": [],
         "removed": [],
         "realisation": {
-         "form": "stol+ga"
+         "form": "stol+ġa"
         }
        },
        {

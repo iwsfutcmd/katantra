@@ -48,6 +48,9 @@ A rewrite (`find`, then `to` or `map`; `after`, `before`, `at`, `when`) is appli
 to right, and do not overlap; every condition is judged on the form as it was before the rewrite. At a place the
 longest match whose conditions hold is taken.
 
+One with `stored: true` reads a sign a stem's own form stores (uz siŋĭl, singlim). Asked for a form with `blocking: false`, the
+engine passes it over, as it does a class and a listed form: singilim, which a learner builds who does not know the word.
+
 `to` writes the span again. Its *n*th set, `.` or `+?` is what the *n*th of `find` matched. Marks on a copied letter
 replace its vowel slot and leave its other marks; `∅` empties the slot. `map` changes letters and leaves marks.
 

@@ -47,16 +47,20 @@ spell:
     # y and e as one letter: е at a word's start and after a vowel (ер, поезд, қаер); after a consonant
     # Cyrillic has no such letter, and йе is written (none in the course).
     - { find: "[yY]e", at: start, map: { ye: е, Ye: Е } }
-    - { find: "[yY]e", after: "([aeiouAEIOU]|[oO]ʻ)", map: { ye: е, Ye: Е } }
+    - { find: "[yY]e", after: "([aeiouăĭAEIOU]|[oO]ʻ)", map: { ye: е, Ye: Е } }
     # e alone at a word's start and after a vowel is э (эрта, эди, эмас); after a consonant е (кеча).
     - { find: "[eE]", at: start, map: { e: э, E: Э } }
-    - { find: "[eE]", after: "([aeiouAEIOU]|[oO]ʻ)", map: { e: э, E: Э } }
+    - { find: "[eE]", after: "([aeiouăĭAEIOU]|[oO]ʻ)", map: { e: э, E: Э } }
     # The letters written with a sign or two letters in Latin: oʻ ў, gʻ ғ (first: yoʻl is й + ў), sh ш, ch ч;
     # then y with a, o, u as one letter (я, ё, ю: тайёр, самолёт); the tutuq belgisi ъ.
     - { find: "[oOgG]ʻ", map: { "oʻ": ў, "Oʻ": Ў, "gʻ": ғ, "Gʻ": Ғ } }
     - { find: "([sScC]h|SH|CH)", map: { sh: ш, Sh: Ш, SH: Ш, ch: ч, Ch: Ч, CH: Ч } }
-    - { find: "[yY][aouAOU]", map: { ya: я, yo: ё, yu: ю, Ya: Я, Yo: Ё, Yu: Ю, YA: Я, YO: Ё, YU: Ю } }
+    - { find: "[yY][aăouAOU]", map: { ya: я, yă: я, yo: ё, yu: ю, Ya: Я, Yo: Ё, Yu: Ю, YA: Я, YO: Ё, YU: Ю } }
     - { find: "ʼ", to: ъ }
+    # The notation's signs (languages/uz/language.yaml), each said as its letter where no rule changed it; ŋ is нг.
+    - { find: "[ăĭġḍ]", map: { ă: а, ĭ: и, ġ: г, ḍ: д } }
+    - { find: "ŋ", to: нг }
+    - { find: "ṉ", to: "" }
     # Then each letter: h is ҳ, x х, q қ, j ж.
     - find: "[a-zA-Z]"
       map: { a: а, b: б, d: д, e: е, f: ф, g: г, h: ҳ, i: и, j: ж, k: к, l: л, m: м, n: н, o: о, p: п, q: қ, r: р, s: с, t: т, u: у, v: в, x: х, y: й, z: з,

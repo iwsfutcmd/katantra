@@ -16,8 +16,7 @@ lexemes:
   gloss: {en: '-ni: the (definite object)'}
   notes: {en: 'Choyingizni iching: drink your tea. An object that is not definite takes nothing: choy iching.'}
   allomorphs:
-  - {form: ni, spelled: {uz-Latn/standard: [ni], uz-Cyrl/standard: [ни]}}
-  - {form: i, after: {endsIn: "#[ms]en"}, spelled: {uz-Latn/standard: [i], uz-Cyrl/standard: [и]}}  # REVIEW: Sjoberg p. 89: meni, seni (as mening)
+  - {form: ni}  # men, sen + ni: one n, meni (Sjoberg p. 89)
 - id: lexeme:agar
   pos: SCONJ
   gloss: {en: 'if'}
@@ -196,9 +195,7 @@ lexemes:
   pos: PRON
   feats: {Deixis: Prox, PronType: Dem}
   gloss: {en: this}
-  form: "bu"
-  allomorphs:
-  - {form: bun, before: {startsIn: "[dg]"}, spelled: {uz-Latn/standard: [bun], uz-Cyrl/standard: [бун]}}  # REVIEW: Sjoberg p. 90: bunga, bunda, bundan (buning, buni)
+  form: "buṉ"  # REVIEW: as uṉ (Sjoberg pp. 91-92)
 - id: lexeme:bugun
   pos: ADV
   gloss: {en: today}
@@ -313,16 +310,14 @@ lexemes:
   gloss: {en: '-a, -y: doing (before ol-, can; ber-, boshla-)'}
   notes: {en: 'Sjoberg 112-113, 129-131. REVIEW (closed-first track).'}
   allomorphs:
-  - {form: y, after: {endsIn: "{V}"}, spelled: {uz-Latn/standard: [y], uz-Cyrl/standard: [й]}}
-  - {form: a, spelled: {uz-Latn/standard: [a], uz-Cyrl/standard: [а]}}
+  - {form: ă}
 - id: lexeme:cvb-b
   realises: {VerbForm: Conv}
   'on': {at: after, pos: [VERB, AUX], outside: [Polarity]}
   gloss: {en: '-(i)b: and (then), having done'}
   notes: {en: 'Sjoberg 113-115. REVIEW (closed-first track).'}
   allomorphs:
-  - {form: b, after: {endsIn: "{V}"}, spelled: {uz-Latn/standard: [b], uz-Cyrl/standard: [б]}}
-  - {form: ib, spelled: {uz-Latn/standard: [ib], uz-Cyrl/standard: [иб]}}
+  - {form: ĭb}
 - id: lexeme:dam
   pos: NOUN
   semantic: [event]  # REVIEW
@@ -335,9 +330,7 @@ lexemes:
   gloss: {en: '-ga: to, toward; for'}
   notes: {en: '-ka after k (parkka), -qa after q (qishloqqa). Men + -ga = menga: to me.'}
   allomorphs:
-  - {form: ga, spelled: {uz-Latn/standard: [ga], uz-Cyrl/standard: [га]}}
-  - {form: ka, after: {endsIn: k}, spelled: {uz-Latn/standard: [ka], uz-Cyrl/standard: [ка]}}  # after k (HP p. 59)
-  - {form: qa, after: {endsIn: q}}  # after q: qishloqqa (HP p. 59)
+  - {form: ġa}  # ga; ka after k, qa after q (HP p. 59): rule:uz-hard-g
 - id: lexeme:demoq
   pos: VERB
   frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person]}}  # REVIEW (ADR 0186)
@@ -398,7 +391,7 @@ lexemes:
   pos: ADV
   gloss: {en: 'most (eng yaxshi, the best)'}
   notes: {en: 'HP 84; Sjoberg 62. REVIEW (closed-first track).'}
-  form: "eng"
+  form: "eŋ"
 - id: lexeme:erta
   pos: ADV
   gloss: {en: early}
@@ -438,8 +431,7 @@ lexemes:
   gloss: {en: '-(n)ing: of, ''s'}
   notes: {en: men + -ning is written mening.}
   allomorphs:
-  - {form: ing, after: {endsIn: "#[ms]en"}, spelled: {uz-Latn/standard: [ing], uz-Cyrl/standard: [инг]}}  # men, sen: mening (Sjoberg p. 89; HP p. 57)
-  - {form: ning, spelled: {uz-Latn/standard: [ning], uz-Cyrl/standard: [нинг]}}
+  - {form: niŋ}  # men, sen + niŋ: one n, mening (Sjoberg p. 89; HP p. 57): rule:uz-one-n
 - id: lexeme:gosht
   pos: NOUN
   semantic: [food]  # REVIEW
@@ -516,8 +508,7 @@ lexemes:
   gloss: {en: '-(i)ng: please do (polite imperative)'}
   notes: {en: '-ing after a consonant (iching, oling), -ng after a vowel (yeng).'}
   allomorphs:
-  - {form: ing, spelled: {uz-Latn/standard: [ing], uz-Cyrl/standard: [инг]}}
-  - {form: ng, after: {endsIn: "{V}"}, spelled: {uz-Latn/standard: [ng], uz-Cyrl/standard: [нг]}}
+  - {form: ĭŋ}
 - id: lexeme:imp.sg
   realises: {Mood: Imp, Number: Sing, Person: '2', VerbForm: Fin}
   'on': {at: after, pos: [VERB], outside: [Polarity]}
@@ -769,7 +760,7 @@ lexemes:
   pos: NUM
   feats: {NumType: Card}
   gloss: {en: thousand}
-  form: "ming"
+  form: "miŋ"
 - id: lexeme:mumkin
   pos: ADJ
   gloss: {en: 'possible; may'}
@@ -834,12 +825,9 @@ lexemes:
 - id: lexeme:ogil
   pos: NOUN
   semantic: [person]  # REVIEW
-  classes: [vowel-drop]  # REVIEW: oʻgʻlimiz (Sjoberg p. 52)
   gloss: {en: son}
   notes: {en: 'The second i drops before a vowel: oʻgʻil + -i = oʻgʻli.'}
-  form: "oʻgʻil"
-  allomorphs:
-  - {spelled: {uz-Latn/standard: [oʻgʻl], uz-Cyrl/standard: [ўғл]}}  # its stem before a vowel: rule:uz-vowel-drop
+  form: "oʻgʻĭl"  # REVIEW: oʻgʻlimiz (Sjoberg p. 52)
 - id: lexeme:oila
   pos: NOUN
   semantic: [person]  # REVIEW
@@ -886,7 +874,7 @@ lexemes:
 - id: lexeme:ong
   pos: NOUN
   gloss: {en: right (side)}
-  form: "oʻng"
+  form: "oʻŋ"
   citation: {Case: Dat}  # the course's lemma is this cell's form, not the bare word (for the owner)
   allomorphs:
   - {spelled: {uz-Latn/standard: [oʻng], uz-Cyrl/standard: [ўнг]}}  # its lexical form
@@ -901,8 +889,7 @@ lexemes:
   gloss: {en: '-(a)ylik: let us'}
   notes: {en: 'Sjoberg 118-119. REVIEW (closed-first track).'}
   allomorphs:
-  - {form: ylik, after: {endsIn: "{V}"}, spelled: {uz-Latn/standard: [ylik], uz-Cyrl/standard: [йлик]}}
-  - {form: aylik, spelled: {uz-Latn/standard: [aylik], uz-Cyrl/standard: [айлик]}}
+  - {form: ăylik}
 - id: lexeme:opt-3
   realises: {Mood: Opt, Person: '3', VerbForm: Fin}
   'on': {at: after, pos: [VERB, AUX], outside: [Polarity]}
@@ -938,7 +925,7 @@ lexemes:
   feats: {Deixis: Remt, PronType: Dem}
   gloss: {en: 'that (one known to both)'}
   notes: {en: 'Sjoberg 91-92. REVIEW (closed-first track).'}
-  form: "oʻsha"
+  form: "oʻshaṉ"  # REVIEW: as uṉ (ADR 0167 §8, the owner)
 - id: lexeme:oshxona
   pos: NOUN
   semantic: [place]  # REVIEW
@@ -1024,14 +1011,14 @@ lexemes:
   gloss: {en: '-ngiz: you (past tense, polite)'}
   notes: {en: 'Keldingiz: you came.'}
   allomorphs:
-  - {form: ngiz, spelled: {uz-Latn/standard: [ngiz], uz-Cyrl/standard: [нгиз]}}
+  - {form: ŋiz}
 - id: lexeme:past-2sg
   realises: {Number: Sing, Person: '2'}
   'on': {at: after, pos: [VERB, AUX], has: {Tense: Past}, or: [{pos: [VERB, AUX], has: {Mood: Cnd}}]}
   gloss: {en: '-ng: you (past or if, to one person, familiar)'}
   notes: {en: 'HP 48. REVIEW (closed-first track).'}
   allomorphs:
-  - {form: ng, spelled: {uz-Latn/standard: [ng], uz-Cyrl/standard: [нг]}}
+  - {form: ŋ}
 - id: lexeme:payshanba
   pos: PROPN
   semantic: [time]  # REVIEW
@@ -1078,30 +1065,26 @@ lexemes:
   gloss: {en: '-(i)miz: our'}
   notes: {en: '-imiz after a consonant (uyimiz), -miz after a vowel (oilamiz).'}
   allomorphs:
-  - {form: imiz, spelled: {uz-Latn/standard: [imiz], uz-Cyrl/standard: [имиз]}}
-  - {form: miz, after: {endsIn: "{V}"}, spelled: {uz-Latn/standard: [miz], uz-Cyrl/standard: [миз]}}
+  - {form: ĭmiz}
 - id: lexeme:poss-1sg
   realises: {'Number[psor]': Sing, 'Person[psor]': '1'}
   'on': {at: after, pos: [NOUN, PROPN, ADJ], outside: ['lexeme:pl', Degree], or: [{pos: [PRON], has: {PronType: Tot}}, {pos: [PRON], has: {Reflex: 'Yes'}}]}
   gloss: {en: '-(i)m: my'}
   allomorphs:
-  - {form: m, after: {endsIn: "{V}"}, spelled: {uz-Latn/standard: [m], uz-Cyrl/standard: [м]}}
-  - {form: im, spelled: {uz-Latn/standard: [im], uz-Cyrl/standard: [им]}}
+  - {form: ĭm}
 - id: lexeme:poss-2
   realises: {'Person[psor]': '2', 'Polite[psor]': Form}
   'on': {at: after, pos: [NOUN, PROPN, ADJ], outside: ['lexeme:pl', Degree], or: [{pos: [PRON], has: {PronType: Tot}}, {pos: [PRON], has: {Reflex: 'Yes'}}]}
   gloss: {en: '-(i)ngiz: your (polite)'}
   allomorphs:
-  - {form: ingiz, spelled: {uz-Latn/standard: [ingiz], uz-Cyrl/standard: [ингиз]}}
-  - {form: ngiz, after: {endsIn: "{V}"}, spelled: {uz-Latn/standard: [ngiz], uz-Cyrl/standard: [нгиз]}}
+  - {form: ĭŋiz}
 - id: lexeme:poss-2sg
   realises: {'Number[psor]': Sing, 'Person[psor]': '2'}
   'on': {at: after, pos: [NOUN, PROPN, ADJ], outside: ['lexeme:pl', Degree], or: [{pos: [PRON], has: {PronType: Tot}}, {pos: [PRON], has: {Reflex: 'Yes'}}]}
   gloss: {en: '-(i)ng: your (to one person, familiar)'}
   notes: {en: 'HP 23. REVIEW (closed-first track).'}
   allomorphs:
-  - {form: ng, after: {endsIn: "{V}"}, spelled: {uz-Latn/standard: [ng], uz-Cyrl/standard: [нг]}}
-  - {form: ing, spelled: {uz-Latn/standard: [ing], uz-Cyrl/standard: [инг]}}
+  - {form: ĭŋ}
 - id: lexeme:poss-3
   realises: {'Person[psor]': '3'}
   'on': {at: after, pos: [NOUN, PROPN, ADJ], outside: ['lexeme:pl', Degree], or: [{pos: [PRON], has: {PronType: Tot}}, {pos: [PRON], has: {Reflex: 'Yes'}}]}
@@ -1122,16 +1105,14 @@ lexemes:
   gloss: {en: '-a / -y: present-future tense'}
   notes: {en: '-a after a consonant (ichaman), -y after a vowel (yeyman, ishlayman), then a person ending: -man I, -siz you, -di he/she, -miz we.'}
   allomorphs:
-  - {form: a, spelled: {uz-Latn/standard: [a], uz-Cyrl/standard: [а]}}
-  - {form: y, after: {endsIn: "{V}"}, spelled: {uz-Latn/standard: [y], uz-Cyrl/standard: [й]}}
+  - {form: ă}
 - id: lexeme:pres-3sg
   realises: {Person: '3'}
   'on': {at: after, pos: [VERB, AUX], has: {Tense: Pres}, or: [{pos: [VERB, AUX], has: {Aspect: Prog}}]}
   gloss: {en: '-di: he, she, it (present tense)'}
   notes: {en: 'Ichadi: he/she drinks. After -yap it is -ti: uxlayapti.'}
   allomorphs:
-  - {form: di, spelled: {uz-Latn/standard: [di], uz-Cyrl/standard: [ди]}}
-  - {form: ti, after: {endsIn: yap}, spelled: {uz-Latn/standard: [ti], uz-Cyrl/standard: [ти]}}  # REVIEW: after -yap (uxlayapti): the course
+  - {form: ḍi}  # di; ti after -yap (rule:uz-hard-d). The past's -di is written so after every sound (ketdi)
 - id: lexeme:prog
   realises: {Aspect: Prog, VerbForm: Fin}
   'on': {at: after, pos: [VERB, AUX], outside: [Polarity]}
@@ -1335,9 +1316,8 @@ lexemes:
 - id: lexeme:shahar
   pos: NOUN
   semantic: [place]  # REVIEW
-  classes: [vowel-drop]  # REVIEW: shahrim (Sjoberg p. 52; HP p. 63)
   gloss: {en: 'city, town'}
-  form: "shahar"
+  form: "shahăr"  # REVIEW: shahrim (Sjoberg p. 52)
 - id: lexeme:shakar
   pos: NOUN
   semantic: [food]  # REVIEW
@@ -1358,19 +1338,16 @@ lexemes:
   feats: {Deixis: Med, PronType: Dem}
   gloss: {en: 'this, that (just mentioned)'}
   notes: {en: 'Sjoberg 58, 91-92. REVIEW (closed-first track).'}
-  form: "shu"
+  form: "shuṉ"  # REVIEW: as uṉ (ADR 0167 §8, the owner)
 - id: lexeme:singil
   pos: NOUN
   semantic: [person]  # REVIEW
-  classes: [vowel-drop]  # REVIEW: singlim (Sjoberg p. 52)
   gloss: {en: younger sister}
   notes: {en: 'The second i drops before a vowel: singil + -im = singlim.'}
-  form: "singil"
+  form: "siŋĭl"  # REVIEW: singlim (Sjoberg p. 52)
   citation: {Case: Nom, 'Number[psor]': Sing, 'Person[psor]': '1'}  # the course's lemma is this cell's form, not the bare word (for the owner)
   forms:
-  - {feats: {'Person[psor]': '3'}, stem: "singli", status: listed, statement: {author: 'llm:claude@rules-uz', status: draft}}  # REVIEW: singlisi, also singili (HP p. 63-64); oʻgʻli, burni drop the vowel alone
-  allomorphs:
-  - {spelled: {uz-Latn/standard: [singl], uz-Cyrl/standard: [сингл]}}  # its stem before a vowel: rule:uz-vowel-drop
+  - {feats: {'Person[psor]': '3'}, stem: "siŋli", status: listed, statement: {author: 'llm:claude@rules-uz', status: draft}}  # REVIEW: singlisi, also singili (HP p. 63-64); oʻgʻli, burni drop the vowel alone
 - id: lexeme:siz
   pos: PRON
   feats: {Person: '2', Polite: Form, PronType: Prs}  # the person and number its verb's and predicate's endings mark (#93; REVIEW)
@@ -1440,9 +1417,7 @@ lexemes:
   gloss: {en: '-gacha: until, up to, as far as'}
   notes: {en: 'Toʻqqizdan beshgacha: from nine to five.'}
   allomorphs:
-  - {form: gacha, spelled: {uz-Latn/standard: [gacha], uz-Cyrl/standard: [гача]}}
-  - {form: kacha, after: {endsIn: k}}  # REVIEW: as the dative (HP p. 59)
-  - {form: qacha, after: {endsIn: q}}  # REVIEW: as the dative
+  - {form: ġacha}  # as the dative (HP p. 59)
 - id: lexeme:togri
   pos: ADV
   gloss: {en: 'straight; right, correct'}
@@ -1505,9 +1480,7 @@ lexemes:
   feats: {Number: Sing, Person: '3', PronType: Prs}  # the person and number its verb's and predicate's endings mark (#93; REVIEW)
   gloss: {en: 'he, she, it; that'}
   notes: {en: 'Uzbek has one third-person pronoun for he, she and it.'}
-  form: "u"
-  allomorphs:
-  - {form: un, before: {startsIn: "[dg]"}, spelled: {uz-Latn/standard: [un], uz-Cyrl/standard: [ун]}}  # REVIEW: Sjoberg pp. 88-89: unga, unda, undan (uning, uni)
+  form: "uṉ"  # REVIEW: unga, unda, undan, but uning, uni, ular (Sjoberg pp. 88-89)
 - id: lexeme:uch
   pos: NUM
   feats: {NumType: Card}
@@ -1580,8 +1553,7 @@ lexemes:
   gloss: {en: '-(i)sh: doing, to do (the verbal noun: borish kerak)'}
   notes: {en: 'HP 79-81; Sjoberg 120. REVIEW (closed-first track).'}
   allomorphs:
-  - {form: sh, after: {endsIn: "{V}"}, spelled: {uz-Latn/standard: [sh], uz-Cyrl/standard: [ш]}}
-  - {form: ish, spelled: {uz-Latn/standard: [ish], uz-Cyrl/standard: [иш]}}
+  - {form: ĭsh}
 - id: lexeme:want
   realises: {Mood: Des, VerbForm: Fin}
   'on': {at: after, pos: [VERB, AUX], outside: [Polarity]}
@@ -1629,7 +1601,7 @@ lexemes:
 - id: lexeme:yangi
   pos: ADJ
   gloss: {en: new; fresh}
-  form: "yangi"
+  form: "yaŋi"
 - id: lexeme:yaqin
   pos: ADJ
   frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person, animal, body, food, drink, place, nature, time, vehicle, clothing, artefact, text, event]}}  # REVIEW (ADR 0186)

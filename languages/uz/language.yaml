@@ -155,6 +155,21 @@ rules:
 - id: 'rule:uz-vowel-drop'
   name: {en: "a word's last vowel before an ending"}
   branches: {drop: {en: "before an ending that begins with a vowel (singil, singlim; shahar, shahri)"}}
+- id: 'rule:uz-linking-vowel'
+  name: {en: "an ending's first vowel after a vowel"}
+  branches: {drop: {en: "not said (uy, uyim; ota, otam)"}, y: {en: "y (kel, kela; ishla, ishlay)"}}
+- id: 'rule:uz-fleeting-n'
+  name: {en: "the n of u, bu, shu and oʻsha"}
+  branches: {n: {en: "said before d and g (unda, unga)"}, drop: {en: "not said elsewhere (uning, ular)"}}
+- id: 'rule:uz-one-n'
+  name: {en: "men and sen before -ning and -ni"}
+  branches: {drop: {en: "one n (mening, meni)"}}
+- id: 'rule:uz-hard-g'
+  name: {en: "-ga and -gacha after k and q"}
+  branches: {k: {en: "k after k (parkka)"}, q: {en: "q after q (qishloqqa)"}}
+- id: 'rule:uz-hard-d'
+  name: {en: "-di after a voiceless consonant"}
+  branches: {t: {en: "-ti (oʻqiyapti)"}}
 - id: 'rule:uz-voicing'
   name: {en: "a noun's last k or q before the possessive"}
   branches: {k: {en: "k written g (mushuk, mushugi)"}, q: {en: "q written gʻ (qishloq, qishlogʻi)"}}
@@ -213,26 +228,44 @@ labels:
 # and gʻ, and the tutuq belgisi, are counted with them).
 notation:
   sets:
-    V: "[aeiouAEIOU]"
-    C: "[bcdfghjklmnpqrstvxyzBCDFGHJKLMNPQRSTVXYZʻʼ]"
+    # Signs of the notation no orthography writes as they are (ADR 0167; notes/rules.md): ă, ĭ a vowel that drops, ṉ an n
+    # that drops, ġ and ḍ a g and a d that harden, ŋ the one sound the alphabet writes ng (n + g is Angliya).
+    V: "[aeiouăĭAEIOU]"
+    C: "[bcdfghjklmnpqrstvxyzŋṉġḍBCDFGHJKLMNPQRSTVXYZʻʼ]"
+    VL: "[ptkqsfxh]"  # voiceless, sh and ch by their h
 # Rules in a lexicon (spec/rules.md; notes/rules.md). uz merges lexemes (ADR 0158, 2026-11-28): the
 # course writes an inflected word as its lexemes (bor + past + past-1sg), each affix says what it merges onto
 # (lexemes.yaml `on`: stem + plural + possessive + case; a verb's negative, then one tense or mood, then its
 # person), and a cell is realised through the lexemes that bring it. The realisation rules that wrote those
 # lexemes in a cell are gone (each branch is now an affix's `realises`; the infinitive's -moq is lexeme:inf).
-# Each affix's allomorphs are still chosen by what they follow (`after`); the rewrites below run over the merged
-# word. Sources: Hancock-Parmer (HP), Uzbek Language Manual, by printed page; Sjoberg (1963), Uzbek Structural
+# An affix has one form (ADR 0167 §8, 2026-12-28), but the third person's possessive (-i, -si) by the sound before it;
+# the rewrites below run over the merged word. Sources: Hancock-Parmer (HP), Uzbek Language Manual, by printed page; Sjoberg (1963), Uzbek Structural
 # Grammar, by page. REVIEW, every one.
 phonology:  # in order, each once over the whole form
-# The stem's last vowel, after one or two consonants (three units where the first vowel is oʻ: oʻgʻil), never
-# an ending's (singillarim): singil + im, singlim; oʻgʻil + i, oʻgʻli (Sjoberg pp. 51-52).
-- {id: 'rule:uz-vowel-drop', branch: drop, when: {class: vowel-drop}, find: "[aiu]{C}+", after: ["{V}{C}", "{V}{C}{C}", "{V}{C}{C}{C}"], before: "{V}", to: "{C}+"}
+# The pronouns' fleeting n is said only before d and g: unga, unda, undan, but uning, uni, ular, u (Sjoberg pp. 88-92).
+- {id: 'rule:uz-fleeting-n', branch: n, find: "ṉ", before: "+[dġ]", to: "n"}
+- {id: 'rule:uz-fleeting-n', branch: drop, find: "ṉ", to: ""}
+# An ending's first vowel is not said after a vowel: uy+im but ota+m, kel+ing but ishla+ng, kel+ish but oʻqi+sh; the
+# present's and the converb's is then y: kel+a, ishla+y, ishla+ylik (HP pp. 22, 39-41; Sjoberg pp. 83, 118-119).
+- {id: 'rule:uz-linking-vowel', branch: drop, find: "ĭ", after: "{V}+", to: ""}
+- {id: 'rule:uz-linking-vowel', branch: drop, find: "ăy", after: "{V}+", to: "y"}
+- {id: 'rule:uz-linking-vowel', branch: y, find: "ă", after: "{V}+", to: "y"}
+# A stem's fleeting vowel is not said where the consonant after it begins the next syllable: siŋĭl + ĭm, singlim; oʻgʻĭl + i,
+# oʻgʻli (Sjoberg pp. 51-52); a stable one needs no sign (qalam, qalami), and a cluster that never breaks has none (ism).
+- {id: 'rule:uz-vowel-drop', branch: drop, stored: true, find: "[ăĭ]", before: "{C}+{V}", to: ""}
+# men and sen write one n with -ning and -ni: mening, seni (Sjoberg p. 89; HP p. 57).
+- {id: 'rule:uz-one-n', branch: drop, find: "n+n", after: "#[ms]e", to: "n+"}
+# The dative's and -gacha's g is k after k and q after q (parkka, qishloqqa: HP p. 59); the third person's d is t after a
+# voiceless consonant (-yapti). The past's -di is written so after every sound (ketdi), so it has no such d.
+- {id: 'rule:uz-hard-g', branch: k, find: "ġ", after: "k+", to: "k"}
+- {id: 'rule:uz-hard-g', branch: q, find: "ġ", after: "q+", to: "q"}
+- {id: 'rule:uz-hard-d', branch: t, find: "ḍ", after: "{VL}+", to: "t"}
 # REVIEW: a noun of more than one syllable writes its last k as g, its last q as gʻ, before the possessive's i
 # (uzuk, uzugim; yongʻoq, yongʻogʻing: HP p. 10-11; Sjoberg p. 45-46 has it as voicing before any voiced sound,
 # which the spelling does not write in verbs: yoqadi). A word of one syllable keeps it (park, parkim): the
 # 1995 spelling rules, not in the library. No token of the course has it: a paradigm's forms do (mushugi).
-- {id: 'rule:uz-voicing', branch: k, when: {pos: NOUN}, find: "k+", after: ["{V}{C}{V}", "{V}{C}{C}{V}", "{V}{C}{C}{C}{V}"], before: "i", to: "g+"}
-- {id: 'rule:uz-voicing', branch: q, when: {pos: NOUN}, find: "q+", after: ["{V}{C}{V}", "{V}{C}{C}{V}", "{V}{C}{C}{C}{V}"], before: "i", to: "gʻ+"}
+- {id: 'rule:uz-voicing', branch: k, when: {pos: NOUN}, find: "k+", after: ["{V}{C}{V}", "{V}{C}{C}{V}", "{V}{C}{C}{C}{V}"], before: "[iĭ]", to: "g+"}
+- {id: 'rule:uz-voicing', branch: q, when: {pos: NOUN}, find: "q+", after: ["{V}{C}{V}", "{V}{C}{C}{V}", "{V}{C}{C}{C}{V}"], before: "[iĭ]", to: "gʻ+"}
 # Not written (no word of the course needs them): gʻ and the dative written qq (togʻ, toqqa: HP p. 11); -lar
 # after a verb's third person; the second person singular (-san, -ding, -ng); the conditional -sa; the
 # participle -gan; bir + -ta written bitta (HP p. 28).

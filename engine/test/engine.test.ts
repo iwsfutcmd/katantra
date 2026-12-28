@@ -16,7 +16,7 @@ const tree: Overlay = { lexemes: [{ id: "lexeme:daraxt", pos: "NOUN", gloss: { e
 test("a program's own word is inflected and spelled by the grammar's rules", () => {
   const g = open(uz, tree);
   const forms = g.words("daraxt").words.map((w) => w.realisation.form);
-  assert.ok(forms.includes("daraxt+lar+im+da"));
+  assert.ok(forms.includes("daraxt+lar+ĭm+da"));
   assert.equal(g.spell("uz-Cyrl/standard", "daraxt+lar+im+da").spelling, "дарахтларимда");
 });
 

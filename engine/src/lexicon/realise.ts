@@ -248,7 +248,7 @@ export interface CompiledLanguage {
   /** Each lexeme's own values (`Condition.own`): what its entry stores, else what a default gives. */
   readonly own: ReadonlyMap<string, UdFeatures>;
   /** The rewrite rules, in order, each with the condition on the token's base it holds of (`when`); an accent rule has `accent` in place of `rewrite`. */
-  readonly phonology: readonly { readonly rewrite?: CompiledRewrite; readonly accent?: { readonly id: RuleId; readonly branch: string | undefined; readonly mode: AccentMode | StressMode }; readonly when: Condition | undefined }[];
+  readonly phonology: readonly { readonly rewrite?: CompiledRewrite; readonly accent?: { readonly id: RuleId; readonly branch: string | undefined; readonly mode: AccentMode | StressMode }; readonly when: Condition | undefined; readonly stored?: true }[];
   /** The notation's prosody, where it declares one (accent rules read it). */
   readonly prosody?: CompiledProsody;
   /** The notation's stress, where it declares one (the stress rule reads it). */
@@ -550,7 +550,7 @@ export const compileLanguage = (declared: LanguageDeclaration, lexicon: Lexicon)
     ruleIds.add(r.source.id);
   }
 
-  const phonology: { rewrite?: CompiledRewrite; accent?: { id: RuleId; branch: string | undefined; mode: AccentMode | StressMode }; when: Condition | undefined }[] = [];
+  const phonology: { rewrite?: CompiledRewrite; accent?: { id: RuleId; branch: string | undefined; mode: AccentMode | StressMode }; when: Condition | undefined; stored?: true }[] = [];
   (declared.phonology ?? []).forEach((rw, n) => {
     const where = `phonology[${n}] ${rw.id}${rw.branch === undefined ? "" : `|${rw.branch}`}`;
     if (rw.accent !== undefined) {
@@ -573,7 +573,7 @@ export const compileLanguage = (declared: LanguageDeclaration, lexicon: Lexicon)
     const compiled: CompiledRewrite = { id: rw.id, branch: rw.branch, find, to, map: rw.map, before: contexts(rw.before), after: contexts(rw.after), at: rw.at, ...(rw.beforeStress !== undefined && { beforeStress: rw.beforeStress }), ...(rw.unstress === true && { unstress: true }) };
     errors.push(...checkRewrite(compiled).map((e) => `${where}: ${e}`));
     conditionPatterns(where, rw.when);
-    phonology.push({ rewrite: compiled, when: rw.when });
+    phonology.push({ rewrite: compiled, when: rw.when, ...(rw.stored === true && { stored: true as const }) });
   });
 
   for (const lexeme of lexicon.lexemes) {
@@ -1115,11 +1115,12 @@ const firstLetter = (units: readonly Unit[], i: number): number => {
   return k;
 };
 
-/** The language's rewrite rules, in order, each once over the whole form: those whose `when` holds of the base lexeme in its cell. */
+/** The language's rewrite rules, in order, each once over the whole form: those whose `when` holds of the base lexeme in its cell (with blocking off, none that reads what a stem stores). */
 const rewrite = (lang: CompiledLanguage, units: readonly Unit[], base: Lexeme, cell: UdFeatures, blocking: boolean, context: readonly string[] = [], present?: ReadonlySet<string>): { readonly units: readonly Unit[]; readonly steps: readonly Step[] } => {
   let current = units;
   const steps: Step[] = [];
-  for (const { rewrite: rw, accent, when } of lang.phonology) {
+  for (const { rewrite: rw, accent, when, stored } of lang.phonology) {
+    if (stored === true && !blocking) continue;
     if (when !== undefined && !conditionHolds(lang, when, base, cell, blocking, context, present)) continue;
     if (accent !== undefined) {
       const placed = isStressMode(accent.mode) ? (lang.stress === undefined ? undefined : STRESS_RULES[accent.mode](current, lang.stress)) : lang.prosody === undefined ? undefined : accentuate(current, accent.mode, lang.prosody);
