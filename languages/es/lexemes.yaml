@@ -5,127 +5,39 @@ provenance: {author: 'llm:claude@1ebc6e7db77a', status: draft}
 lexemes:
 - id: lexeme:1pl
   realises: {Number: Plur, Person: '1'}
-  'on': {at: after, pos: [VERB, AUX], has: {VerbForm: Fin}, outside: [Polarity]}
+  'on': {at: after, pos: [VERB, AUX], has: {Mood: Ind, Tense: 'Imp,Pres'}, or: [{pos: [VERB, AUX], has: {Mood: 'Cnd,Sub'}}]}
   gloss: {en: 'we (nosotros): the verb''s ending'}
-  notes: {en: 'Always -mos: hablamos, hablábamos, hablaremos.'}
+  notes: {en: 'Always -mos: hablamos, hablábamos, hablaríamos.'}
   allomorphs:
-  - {form: amos, after: {feats: {Mood: Ind, Tense: Pres}}, base: {ends: ar}}  # REVIEW: rule:es-ar|pres-1pl
-  - {form: emos, after: {feats: {Mood: Ind, Tense: Pres}}, base: {ends: er}}  # REVIEW: rule:es-er|pres-1pl
-  - {form: imos, after: {feats: {Mood: Ind, Tense: Pres}}, base: {endsIn: '[ií]r'}}  # REVIEW: rule:es-ir|pres-1pl
-  - {form: ábamos, after: {feats: {Mood: Ind, Tense: Imp}}, base: {ends: ar}}  # REVIEW: rule:es-ar|impf-1pl
-  - {form: íamos, after: {feats: {Mood: Ind, Tense: Imp}}, base: {endsIn: '[eií]r'}}  # REVIEW: rule:es-er|impf-1pl, rule:es-ir|impf-1pl
-  - {form: imos, after: {class: strong, feats: {Mood: Ind, Tense: Past}}}  # REVIEW: rule:es-strong-preterite|1pl
-  - {form: amos, after: {feats: {Mood: Ind, Tense: Past}}, base: {ends: ar}}  # REVIEW: rule:es-ar|pret-1pl
-  - {form: imos, after: {feats: {Mood: Ind, Tense: Past}}, base: {endsIn: '[eií]r'}}  # REVIEW: rule:es-er|pret-1pl, rule:es-ir|pret-1pl
-  - {form: emos, after: {feats: {Mood: Ind, Tense: Fut}}, base: {endsIn: '[aeií]r'}}  # REVIEW: rule:es-ar|fut-1pl, rule:es-er|fut-1pl, rule:es-ir|fut-1pl
-  - {form: íamos, after: {feats: {Mood: Cnd}}, base: {endsIn: '[aeií]r'}}  # REVIEW: rule:es-ar|cond-1pl, rule:es-er|cond-1pl, rule:es-ir|cond-1pl
-  - {form: emos, after: {feats: {Mood: Sub, Tense: Pres}}, base: {ends: ar}}  # REVIEW: rule:es-ar|subj-1pl
-  - {form: amos, after: {feats: {Mood: Sub, Tense: Pres}}, base: {endsIn: '[eií]r'}}  # REVIEW: rule:es-er|subj-1pl, rule:es-ir|subj-1pl
-  - {form: iéramos, after: {class: strong, feats: {Mood: Sub, Tense: Imp}}}  # REVIEW: rule:es-strong-subjunctive|1pl
-  - {form: áramos, after: {feats: {Mood: Sub, Tense: Imp}}, base: {ends: ar}}  # REVIEW: rule:es-ar|subj-impf-1pl
-  - {form: iéramos, after: {feats: {Mood: Sub, Tense: Imp}}, base: {endsIn: '[eií]r'}}  # REVIEW: rule:es-er|subj-impf-1pl, rule:es-ir|subj-impf-1pl
-  - {form: emos, after: {feats: {Mood: Imp}}, base: {ends: ar}}  # REVIEW: rule:es-ar|imp-1pl
-  - {form: amos, after: {feats: {Mood: Imp}}, base: {endsIn: '[eií]r'}}  # REVIEW: rule:es-er|imp-1pl, rule:es-ir|imp-1pl
-- id: lexeme:1sg
-  realises: {Number: Sing, Person: '1'}
-  'on': {at: after, pos: [VERB, AUX], has: {VerbForm: Fin}, outside: [Polarity]}
-  gloss: {en: 'I (yo): the verb''s ending'}
-  notes: {en: 'Hablo, hablé, hablaré: the ending says the tense too. Where I and he or she are said alike (hablaba, hablaría, que hable, hablara) the verb takes sg.verb.'}
-  allomorphs:
-  - {form: o, after: {feats: {Mood: Ind, Tense: Pres}}, base: {endsIn: '[aeií]r'}}  # REVIEW: rule:es-ar|pres-1sg, rule:es-er|pres-1sg, rule:es-ir|pres-1sg
-  - {form: e, after: {class: strong, feats: {Mood: Ind, Tense: Past}}}  # REVIEW: rule:es-strong-preterite|1sg
-  - {form: é, after: {feats: {Mood: Ind, Tense: Past}}, base: {ends: ar}}  # REVIEW: rule:es-ar|pret-1sg
-  - {form: í, after: {feats: {Mood: Ind, Tense: Past}}, base: {endsIn: '[eií]r'}}  # REVIEW: rule:es-er|pret-1sg, rule:es-ir|pret-1sg
-  - {form: é, after: {feats: {Mood: Ind, Tense: Fut}}, base: {endsIn: '[aeií]r'}}  # REVIEW: rule:es-ar|fut-1sg, rule:es-er|fut-1sg, rule:es-ir|fut-1sg
-  - {none: true, after: {feats: {Mood: Imp}}, base: {endsIn: '[aeií]r'}}  # REVIEW: rule:es-ar: none, rule:es-er: none, rule:es-ir: none
+  - {form: mos}
 - id: lexeme:2pl
   realises: {Number: Plur, Person: '2'}
-  'on': {at: after, pos: [VERB, AUX], has: {VerbForm: Fin}, outside: [Polarity]}
-  gloss: {en: 'you all (vosotros): the verb''s ending'}
-  notes: {en: 'Spain''s: habláis, hablasteis. In Cuba ustedes takes the they form: ustedes hablan.'}
+  'on': {at: after, pos: [VERB, AUX], has: {Mood: Ind, Tense: 'Imp,Pres'}, or: [{pos: [VERB, AUX], has: {Mood: 'Cnd,Sub'}}]}
+  gloss: {en: 'you (vosotros): the verb''s ending'}
+  notes: {en: '-is: habláis, hablabais. Said in Spain; Cubans say ustedes hablan.'}
   allomorphs:
-  - {form: áis, after: {feats: {Mood: Ind, Tense: Pres}}, base: {ends: ar}}  # REVIEW: rule:es-ar|pres-2pl
-  - {form: éis, after: {feats: {Mood: Ind, Tense: Pres}}, base: {ends: er}}  # REVIEW: rule:es-er|pres-2pl
-  - {form: ís, after: {feats: {Mood: Ind, Tense: Pres}}, base: {endsIn: '[ií]r'}}  # REVIEW: rule:es-ir|pres-2pl
-  - {form: abais, after: {feats: {Mood: Ind, Tense: Imp}}, base: {ends: ar}}  # REVIEW: rule:es-ar|impf-2pl
-  - {form: íais, after: {feats: {Mood: Ind, Tense: Imp}}, base: {endsIn: '[eií]r'}}  # REVIEW: rule:es-er|impf-2pl, rule:es-ir|impf-2pl
-  - {form: isteis, after: {class: strong, feats: {Mood: Ind, Tense: Past}}}  # REVIEW: rule:es-strong-preterite|2pl
-  - {form: asteis, after: {feats: {Mood: Ind, Tense: Past}}, base: {ends: ar}}  # REVIEW: rule:es-ar|pret-2pl
-  - {form: isteis, after: {feats: {Mood: Ind, Tense: Past}}, base: {endsIn: '[eií]r'}}  # REVIEW: rule:es-er|pret-2pl, rule:es-ir|pret-2pl
-  - {form: éis, after: {feats: {Mood: Ind, Tense: Fut}}, base: {endsIn: '[aeií]r'}}  # REVIEW: rule:es-ar|fut-2pl, rule:es-er|fut-2pl, rule:es-ir|fut-2pl
-  - {form: íais, after: {feats: {Mood: Cnd}}, base: {endsIn: '[aeií]r'}}  # REVIEW: rule:es-ar|cond-2pl, rule:es-er|cond-2pl, rule:es-ir|cond-2pl
-  - {form: éis, after: {feats: {Mood: Sub, Tense: Pres}}, base: {ends: ar}}  # REVIEW: rule:es-ar|subj-2pl
-  - {form: áis, after: {feats: {Mood: Sub, Tense: Pres}}, base: {endsIn: '[eií]r'}}  # REVIEW: rule:es-er|subj-2pl, rule:es-ir|subj-2pl
-  - {form: ierais, after: {class: strong, feats: {Mood: Sub, Tense: Imp}}}  # REVIEW: rule:es-strong-subjunctive|2pl
-  - {form: arais, after: {feats: {Mood: Sub, Tense: Imp}}, base: {ends: ar}}  # REVIEW: rule:es-ar|subj-impf-2pl
-  - {form: ierais, after: {feats: {Mood: Sub, Tense: Imp}}, base: {endsIn: '[eií]r'}}  # REVIEW: rule:es-er|subj-impf-2pl, rule:es-ir|subj-impf-2pl
-  - {form: e, after: {feats: {Mood: Imp, Polarity: Neg}}, base: {ends: ar}}  # REVIEW: rule:es-ar|imp-neg
-  - {form: a, after: {feats: {Mood: Imp, Polarity: Neg}}, base: {endsIn: '[eií]r'}}  # REVIEW: rule:es-er|imp-neg, rule:es-ir|imp-neg
-  - {none: true, after: {feats: {Mood: Imp}}, base: {endsIn: '[aeií]r'}}  # REVIEW: rule:es-ar: none, rule:es-er: none, rule:es-ir: none
+  - {form: is}
 - id: lexeme:2sg
   realises: {Number: Sing, Person: '2'}
-  'on': {at: after, pos: [VERB, AUX], has: {VerbForm: Fin}, outside: [Polarity]}
+  'on': {at: after, pos: [VERB, AUX], has: {Mood: Ind, Tense: 'Imp,Pres,Fut'}, or: [{pos: [VERB, AUX], has: {Mood: 'Cnd,Sub'}}]}
   gloss: {en: 'you (tú): the verb''s ending'}
-  notes: {en: 'Almost always -s: hablas, hablabas, hablarás; but hablaste, and the command ¡habla!'}
+  notes: {en: '-s, but in the preterite and a command: hablas, comías, hablarás; hablaste, habla.'}
   allomorphs:
-  - {form: as, after: {feats: {Mood: Ind, Tense: Pres}}, base: {ends: ar}}  # REVIEW: rule:es-ar|pres-2sg
-  - {form: es, after: {feats: {Mood: Ind, Tense: Pres}}, base: {endsIn: '[eií]r'}}  # REVIEW: rule:es-er|pres-2sg, rule:es-ir|pres-2sg
-  - {form: abas, after: {feats: {Mood: Ind, Tense: Imp}}, base: {ends: ar}}  # REVIEW: rule:es-ar|impf-2sg
-  - {form: ías, after: {feats: {Mood: Ind, Tense: Imp}}, base: {endsIn: '[eií]r'}}  # REVIEW: rule:es-er|impf-2sg, rule:es-ir|impf-2sg
-  - {form: iste, after: {class: strong, feats: {Mood: Ind, Tense: Past}}}  # REVIEW: rule:es-strong-preterite|2sg
-  - {form: aste, after: {feats: {Mood: Ind, Tense: Past}}, base: {ends: ar}}  # REVIEW: rule:es-ar|pret-2sg
-  - {form: iste, after: {feats: {Mood: Ind, Tense: Past}}, base: {endsIn: '[eií]r'}}  # REVIEW: rule:es-er|pret-2sg, rule:es-ir|pret-2sg
-  - {form: ás, after: {feats: {Mood: Ind, Tense: Fut}}, base: {endsIn: '[aeií]r'}}  # REVIEW: rule:es-ar|fut-2sg, rule:es-er|fut-2sg, rule:es-ir|fut-2sg
-  - {form: ías, after: {feats: {Mood: Cnd}}, base: {endsIn: '[aeií]r'}}  # REVIEW: rule:es-ar|cond-2sg, rule:es-er|cond-2sg, rule:es-ir|cond-2sg
-  - {form: es, after: {feats: {Mood: Sub, Tense: Pres}}, base: {ends: ar}}  # REVIEW: rule:es-ar|subj-2sg
-  - {form: as, after: {feats: {Mood: Sub, Tense: Pres}}, base: {endsIn: '[eií]r'}}  # REVIEW: rule:es-er|subj-2sg, rule:es-ir|subj-2sg
-  - {form: ieras, after: {class: strong, feats: {Mood: Sub, Tense: Imp}}}  # REVIEW: rule:es-strong-subjunctive|2sg
-  - {form: aras, after: {feats: {Mood: Sub, Tense: Imp}}, base: {ends: ar}}  # REVIEW: rule:es-ar|subj-impf-2sg
-  - {form: ieras, after: {feats: {Mood: Sub, Tense: Imp}}, base: {endsIn: '[eií]r'}}  # REVIEW: rule:es-er|subj-impf-2sg, rule:es-ir|subj-impf-2sg
-  - {form: es, after: {feats: {Mood: Imp, Polarity: Neg}}, base: {ends: ar}}  # REVIEW: rule:es-ar|imp-neg-2sg
-  - {form: as, after: {feats: {Mood: Imp, Polarity: Neg}}, base: {endsIn: '[eií]r'}}  # REVIEW: rule:es-er|imp-neg-2sg, rule:es-ir|imp-neg-2sg
-  - {form: a, after: {feats: {Mood: Imp}}, base: {ends: ar}}  # REVIEW: rule:es-ar|imp-2sg
-  - {form: e, after: {feats: {Mood: Imp}}, base: {endsIn: '[eií]r'}}  # REVIEW: rule:es-er|imp-2sg, rule:es-ir|imp-2sg
+  - {form: s}
 - id: lexeme:3pl
   realises: {Number: Plur, Person: '3'}
-  'on': {at: after, pos: [VERB, AUX], has: {VerbForm: Fin}, outside: [Polarity]}
+  'on': {at: after, pos: [VERB, AUX], has: {Mood: Ind, Tense: 'Imp,Pres,Fut'}, or: [{pos: [VERB, AUX], has: {Mood: 'Cnd,Sub'}}]}
   gloss: {en: 'they, you all (ellos, ustedes): the verb''s ending'}
-  notes: {en: 'Always -n: hablan, hablaron, hablarán.'}
+  notes: {en: '-n, but in the preterite: hablan, hablaban, hablarán; hablaron.'}
   allomorphs:
-  - {form: an, after: {feats: {Mood: Ind, Tense: Pres}}, base: {ends: ar}}  # REVIEW: rule:es-ar|pres-3pl
-  - {form: en, after: {feats: {Mood: Ind, Tense: Pres}}, base: {endsIn: '[eií]r'}}  # REVIEW: rule:es-er|pres-3pl, rule:es-ir|pres-3pl
-  - {form: aban, after: {feats: {Mood: Ind, Tense: Imp}}, base: {ends: ar}}  # REVIEW: rule:es-ar|impf-3pl
-  - {form: ían, after: {feats: {Mood: Ind, Tense: Imp}}, base: {endsIn: '[eií]r'}}  # REVIEW: rule:es-er|impf-3pl, rule:es-ir|impf-3pl
-  - {form: ieron, after: {class: strong, feats: {Mood: Ind, Tense: Past}}}  # REVIEW: rule:es-strong-preterite|3pl
-  - {form: aron, after: {feats: {Mood: Ind, Tense: Past}}, base: {ends: ar}}  # REVIEW: rule:es-ar|pret-3pl
-  - {form: ieron, after: {feats: {Mood: Ind, Tense: Past}}, base: {endsIn: '[eií]r'}}  # REVIEW: rule:es-er|pret-3pl, rule:es-ir|pret-3pl
-  - {form: án, after: {feats: {Mood: Ind, Tense: Fut}}, base: {endsIn: '[aeií]r'}}  # REVIEW: rule:es-ar|fut-3pl, rule:es-er|fut-3pl, rule:es-ir|fut-3pl
-  - {form: ían, after: {feats: {Mood: Cnd}}, base: {endsIn: '[aeií]r'}}  # REVIEW: rule:es-ar|cond-3pl, rule:es-er|cond-3pl, rule:es-ir|cond-3pl
-  - {form: en, after: {feats: {Mood: Sub, Tense: Pres}}, base: {ends: ar}}  # REVIEW: rule:es-ar|subj-3pl
-  - {form: an, after: {feats: {Mood: Sub, Tense: Pres}}, base: {endsIn: '[eií]r'}}  # REVIEW: rule:es-er|subj-3pl, rule:es-ir|subj-3pl
-  - {form: ieran, after: {class: strong, feats: {Mood: Sub, Tense: Imp}}}  # REVIEW: rule:es-strong-subjunctive|3pl
-  - {form: aran, after: {feats: {Mood: Sub, Tense: Imp}}, base: {ends: ar}}  # REVIEW: rule:es-ar|subj-impf-3pl
-  - {form: ieran, after: {feats: {Mood: Sub, Tense: Imp}}, base: {endsIn: '[eií]r'}}  # REVIEW: rule:es-er|subj-impf-3pl, rule:es-ir|subj-impf-3pl
-  - {form: en, after: {feats: {Mood: Imp}}, base: {ends: ar}}  # REVIEW: rule:es-ar|imp-3pl
-  - {form: an, after: {feats: {Mood: Imp}}, base: {endsIn: '[eií]r'}}  # REVIEW: rule:es-er|imp-3pl, rule:es-ir|imp-3pl
+  - {form: n}
 - id: lexeme:3sg
   realises: {Number: Sing, Person: '3'}
-  'on': {at: after, pos: [VERB, AUX], has: {VerbForm: Fin}, outside: [Polarity]}
-  gloss: {en: 'he, she, it, you (usted): the verb''s ending'}
-  notes: {en: 'Habla, habló, hablará: no ending of its own in the present, but the vowel.'}
+  'on': {at: after, pos: [VERB, AUX], has: {Mood: Ind, Tense: 'Fut,Pres'}, or: [{pos: [VERB, AUX], has: {Mood: Sub, Tense: Pres}}]}
+  gloss: {en: 'he, she, it, you (usted): no ending'}
+  notes: {en: 'Habla, hablará, hable: nothing after the tense.'}
   allomorphs:
-  - {form: a, after: {feats: {Mood: Ind, Tense: Pres}}, base: {ends: ar}}  # REVIEW: rule:es-ar|pres-3sg
-  - {form: e, after: {feats: {Mood: Ind, Tense: Pres}}, base: {endsIn: '[eií]r'}}  # REVIEW: rule:es-er|pres-3sg, rule:es-ir|pres-3sg
-  - {form: o, after: {class: strong, feats: {Mood: Ind, Tense: Past}}}  # REVIEW: rule:es-strong-preterite|3sg
-  - {form: ó, after: {feats: {Mood: Ind, Tense: Past}}, base: {ends: ar}}  # REVIEW: rule:es-ar|pret-3sg
-  - {form: ió, after: {feats: {Mood: Ind, Tense: Past}}, base: {endsIn: '[eií]r'}}  # REVIEW: rule:es-er|pret-3sg, rule:es-ir|pret-3sg
-  - {form: á, after: {feats: {Mood: Ind, Tense: Fut}}, base: {endsIn: '[aeií]r'}}  # REVIEW: rule:es-ar|fut-3sg, rule:es-er|fut-3sg, rule:es-ir|fut-3sg
-  - {form: e, after: {feats: {Mood: Sub, Tense: Pres}}, base: {ends: ar}}  # REVIEW: rule:es-ar|subj-sg
-  - {form: a, after: {feats: {Mood: Sub, Tense: Pres}}, base: {endsIn: '[eií]r'}}  # REVIEW: rule:es-er|subj-sg, rule:es-ir|subj-sg
-  - {form: e, after: {feats: {Mood: Imp}}, base: {ends: ar}}  # REVIEW: rule:es-ar|imp-3sg
-  - {form: a, after: {feats: {Mood: Imp}}, base: {endsIn: '[eií]r'}}  # REVIEW: rule:es-er|imp-3sg, rule:es-ir|imp-3sg
-  - {none: true, base: {endsIn: '[aeií]r'}}  # every other cell: the imperfect and the conditional take sg.verb (comía, never a bare comer)
-  - {form: '', after: {pos: VERB}}  # REVIEW: rule:es-impersonal: nothing (hay)
+  - {form: ''}
 - id: lexeme:a
   pos: ADP
   gloss: {en: to; at}
@@ -150,7 +62,7 @@ lexemes:
   notes: {en: 'Abre (tú), abra (usted), no abras. Never open an olla de presión until it stops hissing.'}
   form: abrir
   forms:
-  - {feats: {Tense: Past, VerbForm: Part}, stem: abiert, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Tense: Past, VerbForm: Part}, form: abierto, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
 - id: lexeme:abuela
   pos: NOUN
   semantic: [name, sexed, person]  # REVIEW
@@ -1198,10 +1110,10 @@ lexemes:
   realises: {Mood: Cnd, VerbForm: Fin}
   'on': {at: after, pos: [VERB, AUX]}
   requires: [Number]
-  gloss: {en: 'the conditional: would (hablaría, podría)'}
-  notes: {en: '-ía on the whole infinitive: hablaría, comería, viviría.'}
+  gloss: {en: 'would: hablaría, comería'}
+  notes: {en: '-ía on the whole infinitive, then who: hablarías, hablarían.'}
   allomorphs:
-  - {form: ''}  # REVIEW: no ending of its own: the person's ending says it
+  - {form: ía, base: {endsIn: '[aeií]r'}}  # REVIEW: hablaría
 - id: lexeme:conexión
   pos: NOUN
   semantic: [artefact]  # REVIEW
@@ -1471,22 +1383,19 @@ lexemes:
   notes: {en: 'Doy, das, da; di, dio, without accents. Dé, with one, is the subjunctive: que te dé. ¡Dale!: OK, go ahead, let''s go (Cuba and Miami). Dar muela: to talk someone''s ear off.'}
   form: dar
   forms:
-  - {feats: {Mood: Ind, Number: Sing, Person: '1', Tense: Past}, form: di, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Ind, Number: Sing, Person: '2', Tense: Past}, form: diste, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Ind, Number: Sing, Person: '3', Tense: Past}, form: dio, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Ind, Number: Plur, Person: '1', Tense: Past}, form: dimos, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Ind, Number: Plur, Person: '2', Tense: Past}, form: disteis, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Ind, Number: Plur, Person: '3', Tense: Past}, form: dieron, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Sub, Number: Sing, Tense: Pres}, form: dé, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Sub, Number: Sing, Person: '2', Tense: Pres}, form: des, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Sub, Number: Sing, Tense: Imp}, form: diera, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Sub, Number: Sing, Person: '2', Tense: Imp}, form: dieras, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Sub, Number: Plur, Person: '1', Tense: Imp}, form: diéramos, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Sub, Number: Plur, Person: '2', Tense: Imp}, form: dierais, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Sub, Number: Plur, Person: '3', Tense: Imp}, form: dieran, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Imp, Number: Sing, Person: '3'}, form: dé, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Imp, Number: Sing, Polarity: Neg}, form: dé, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Imp, Number: Sing, Person: '2', Polarity: Neg}, form: des, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Mood: Ind, Number: Sing, Person: '1', Tense: Past, VerbForm: Fin}, form: di, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Mood: Ind, Number: Sing, Person: '2', Tense: Past, VerbForm: Fin}, form: diste, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Mood: Ind, Number: Sing, Person: '3', Tense: Past, VerbForm: Fin}, form: dio, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Mood: Ind, Number: Plur, Person: '1', Tense: Past, VerbForm: Fin}, form: dimos, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Mood: Ind, Number: Plur, Person: '2', Tense: Past, VerbForm: Fin}, form: disteis, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Mood: Ind, Number: Plur, Person: '3', Tense: Past, VerbForm: Fin}, form: dieron, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Mood: Sub, Number: Sing, Tense: Pres, VerbForm: Fin}, form: dé, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Mood: Sub, Number: Sing, Person: '2', Tense: Pres, VerbForm: Fin}, form: des, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Mood: Sub, Number: Sing, Tense: Imp, VerbForm: Fin}, form: diera, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Mood: Sub, Number: Sing, Person: '2', Tense: Imp, VerbForm: Fin}, form: dieras, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Mood: Sub, Number: Plur, Person: '1', Tense: Imp, VerbForm: Fin}, form: diéramos, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Mood: Sub, Number: Plur, Person: '2', Tense: Imp, VerbForm: Fin}, form: dierais, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Mood: Sub, Number: Plur, Person: '3', Tense: Imp, VerbForm: Fin}, form: dieran, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
 - id: lexeme:data
   pos: NOUN
   semantic: [artefact]  # REVIEW
@@ -1516,13 +1425,12 @@ lexemes:
   notes: {en: 'Me dijo que…: he told me that… No i after the j: dijeron, not dijieron; dijiste, not dijistes.'}
   form: decir
   forms:
-  - {feats: {Mood: Imp, Number: Sing, Person: '2'}, form: di, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Mood: Imp, Number: Sing, Person: '2', VerbForm: Fin}, form: di, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
   - {feats: {Mood: Ind, Tense: Past}, stem: dij, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
   - {feats: {Mood: Sub, Tense: Imp}, stem: dij, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
   - {feats: {Mood: Ind, Tense: Fut}, stem: dir, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
   - {feats: {Mood: Cnd}, stem: dir, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Tense: Past, VerbForm: Part}, stem: dich, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Imp, Number: Sing, Person: '2', Polarity: Neg}, stem: dig, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Tense: Past, VerbForm: Part}, form: dicho, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
 - id: lexeme:dejar
   pos: VERB
   frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:a', 'lexeme:al'], bare: {notSemantic: name}, alone: true}}  # REVIEW (katantra#8)
@@ -1569,7 +1477,7 @@ lexemes:
   - {feats: {Mood: Sub, Tense: Imp}, stem: deshiz, status: listed, statement: {author: 'llm:claude@es-gates-v1', status: draft}}
   - {feats: {Mood: Ind, Tense: Fut}, stem: deshar, status: listed, statement: {author: 'llm:claude@es-gates-v1', status: draft}}
   - {feats: {Mood: Cnd}, stem: deshar, status: listed, statement: {author: 'llm:claude@es-gates-v1', status: draft}}
-  - {feats: {Tense: Past, VerbForm: Part}, stem: deshech, status: listed, statement: {author: 'llm:claude@es-gates-v1', status: draft}}
+  - {feats: {Tense: Past, VerbForm: Part}, form: deshecho, status: listed, statement: {author: 'llm:claude@es-gates-v1', status: draft}}
 - id: lexeme:después
   pos: ADV
   gloss: {en: after; afterwards; then; later}
@@ -1583,7 +1491,7 @@ lexemes:
   notes: {en: 'Devolver un libro: to return a book. Devolver la llamada: to call back (te devuelvo la llamada). O becomes ue: devuelvo, devuelve; the participle is devuelto. Llamar para atrás is English call back, word for word.'}
   form: devolver
   forms:
-  - {feats: {Tense: Past, VerbForm: Part}, stem: devuelt, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Tense: Past, VerbForm: Part}, form: devuelto, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
 - id: lexeme:diablo
   pos: NOUN
   semantic: [person]  # REVIEW
@@ -1919,7 +1827,7 @@ lexemes:
   notes: {en: 'Escribirle a alguien: to text or write to someone. Textear is Miami Spanglish. Escribió (he wrote) has its accent; escribo (I write) has none.'}
   form: escribir
   forms:
-  - {feats: {Tense: Past, VerbForm: Part}, stem: escrit, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Tense: Past, VerbForm: Part}, form: escrito, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
 - id: lexeme:escuela
   pos: NOUN
   semantic: [place]  # REVIEW
@@ -2065,13 +1973,12 @@ lexemes:
   gloss: {en: 'feminine: -a (buena, la, una, cubana)'}
   notes: {en: 'A noun is masculine or feminine (la casa, el carro), and the words that go with it take its gender: la casa blanca, una amiga cubana. Words that look the same in both (grande, feliz, mi) go with it too: in mi casa, mi is feminine.'}
   allomorphs:
-  - {form: '', after: {class: article, feats: {Number: Sing}}, before: {pos: NOUN, class: stressed-a}}  # REVIEW: el agua, un alma (the class article's note)
-  - {form: a, after: {feats: {VerbForm: Part}}}  # REVIEW: rule:es-participle|fem-sg, |fem-pl
-  - {form: a, after: {class: short-masculine}}  # REVIEW: rule:es-short-masculine|fem
-  - {form: '', after: {class: comparative}}  # REVIEW: rule:es-comparative: no feminine ending (una vida mejor)
-  - {form: a, base: {ends: o}}  # REVIEW: rule:es-o|fem (its -o gives way: rule:es-final-vowel)
-  - {form: a, base: {ends: or}}  # REVIEW: rule:es-or|fem
-  - {form: ''}  # REVIEW: rule:es-nominal: the same as the masculine (grande, feliz, mi)
+  - {form: '', after: {class: article}, before: {pos: NOUN, class: stressed-a}}  # REVIEW: el agua, un alma (the class article's note); las aguas, where an s stands between
+  - {form: a, after: {class: short-masculine}}  # REVIEW: esta, una
+  - {form: '', after: {class: comparative}}  # REVIEW: no feminine ending (una vida mejor)
+  - {form: a, after: {endsIn: o}}  # REVIEW: buena, hablada (the -o gives way: rule:es-final-vowel)
+  - {form: a, base: {ends: or}}  # REVIEW: doctora
+  - {form: ''}  # REVIEW: the same as the masculine (grande, feliz, mi)
 - id: lexeme:ficha
   pos: NOUN
   semantic: [artefact]  # REVIEW
@@ -2154,10 +2061,31 @@ lexemes:
   realises: {Mood: Ind, Tense: Fut, VerbForm: Fin}
   'on': {at: after, pos: [VERB, AUX]}
   requires: [Number, Person]
-  gloss: {en: 'the future: will (hablaré, comerá)'}
-  notes: {en: 'Its endings stand on the whole infinitive: hablaré, comerás, vivirá.'}
+  gloss: {en: 'the future: hablará, será'}
+  notes: {en: 'On the whole infinitive: hablarás, hablará, hablarán. For I and we the vowel is another: hablaré, hablaremos.'}
   allomorphs:
-  - {form: ''}  # REVIEW: no ending of its own: the person's ending says it
+  - {form: á, base: {endsIn: '[aeií]r'}}  # REVIEW: hablará
+- id: lexeme:fut.1pl
+  realises: {Mood: Ind, Number: Plur, Person: '1', Tense: Fut, VerbForm: Fin}
+  'on': {at: after, pos: [VERB, AUX]}
+  gloss: {en: 'we (nosotros), in the future: -emos'}
+  notes: {en: 'Hablaremos, comeremos, viviremos: the one future ending with no accent.'}
+  allomorphs:
+  - {form: emos, base: {endsIn: '[aeií]r'}}  # REVIEW: hablaremos, beside hablarán
+- id: lexeme:fut.1sg
+  realises: {Mood: Ind, Number: Sing, Person: '1', Tense: Fut, VerbForm: Fin}
+  'on': {at: after, pos: [VERB, AUX]}
+  gloss: {en: 'I (yo), in the future: -é'}
+  notes: {en: 'Hablaré, comeré, viviré: always with its accent.'}
+  allomorphs:
+  - {form: é, base: {endsIn: '[aeií]r'}}  # REVIEW: hablaré, beside hablará
+- id: lexeme:fut.2pl
+  realises: {Mood: Ind, Number: Plur, Person: '2', Tense: Fut, VerbForm: Fin}
+  'on': {at: after, pos: [VERB, AUX]}
+  gloss: {en: 'you (vosotros), in the future: -éis'}
+  notes: {en: 'Hablaréis: said in Spain.'}
+  allomorphs:
+  - {form: éis, base: {endsIn: '[aeií]r'}}  # REVIEW: hablaréis, beside hablarás
 - id: lexeme:futuro
   pos: NOUN
   semantic: [time]  # REVIEW
@@ -2280,11 +2208,11 @@ lexemes:
   notes: {en: 'Hay (there is) is a form of haber. Va a haber fiesta: there''s going to be a party. Haber sounds just like a ver (let''s see), which is two words: A ver, ¿qué hay?'}
   form: haber
   forms:
-  - {feats: {Mood: Ind, Number: Sing, Person: '1', Tense: Pres}, form: he, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Ind, Number: Sing, Person: '2', Tense: Pres}, form: has, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Ind, Number: Sing, Person: '3', Tense: Pres}, form: ha, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Ind, Number: Plur, Person: '1', Tense: Pres}, form: hemos, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Ind, Number: Plur, Person: '3', Tense: Pres}, form: han, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Mood: Ind, Number: Sing, Person: '1', Tense: Pres, VerbForm: Fin}, form: he, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Mood: Ind, Number: Sing, Person: '2', Tense: Pres, VerbForm: Fin}, form: has, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Mood: Ind, Number: Sing, Person: '3', Tense: Pres, VerbForm: Fin}, form: ha, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Mood: Ind, Number: Plur, Person: '1', Tense: Pres, VerbForm: Fin}, form: hemos, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Mood: Ind, Number: Plur, Person: '3', Tense: Pres, VerbForm: Fin}, form: han, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
   - {feats: {Mood: Sub, Tense: Pres}, stem: hay, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
   - {feats: {Mood: Ind, Tense: Past}, stem: hub, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
   - {feats: {Mood: Sub, Tense: Imp}, stem: hub, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
@@ -2306,7 +2234,7 @@ lexemes:
   - {feats: {Mood: Sub, Tense: Imp}, stem: hiz, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
   - {feats: {Mood: Ind, Tense: Fut}, stem: har, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
   - {feats: {Mood: Cnd}, stem: har, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Tense: Past, VerbForm: Part}, stem: hech, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Tense: Past, VerbForm: Part}, form: hecho, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
 - id: lexeme:hache
   pos: NOUN
   semantic: [saying]  # REVIEW
@@ -2340,8 +2268,8 @@ lexemes:
   notes: {en: 'One form for both: hay un ventilador, hay dos cuartos. It sounds like ay (oh!), and close to ahí (there): three spellings to keep apart.'}
   form: hay
   forms:
-  - {feats: {Mood: Ind, Number: Sing, Tense: Imp}, form: había, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Ind, Number: Sing, Person: '3', Tense: Fut}, form: habrá, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Mood: Ind, Number: Sing, Tense: Imp, VerbForm: Fin}, form: había, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Mood: Ind, Number: Sing, Person: '3', Tense: Fut, VerbForm: Fin}, form: habrá, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
 - id: lexeme:hecho
   pos: INTJ
   gloss: {en: 'done; a fact; ¡hecho!: deal!'}
@@ -2441,22 +2369,23 @@ lexemes:
   gloss: {en: image; picture}
   notes: {en: 'Feminine: la imagen. No accent in the singular, but the plural has one: imágenes, as exámenes and jóvenes, because the stress stays on the a.'}
   form: imagen
-- id: lexeme:imp
-  realises: {Mood: Imp, VerbForm: Fin}
+- id: lexeme:imp.2sg
+  realises: {Mood: Imp, Number: Sing, Person: '2', VerbForm: Fin}
   'on': {at: after, pos: [VERB, AUX]}
-  requires: [Number]
-  gloss: {en: 'a command (¡habla!, ¡hable!)'}
-  notes: {en: 'To tú the he form of the present (¡habla!); to usted and ustedes the subjunctive''s (¡hable!, ¡hablen!).'}
+  gloss: {en: 'a command for one person (tú): ¡habla!, ¡come!'}
+  notes: {en: 'Like the él form of the present: habla, come. Irregular: ven, pon, haz, di, sal, ten, ve. With no it is another form: no hables.'}
   allomorphs:
-  - {form: ''}  # REVIEW: no ending of its own: the person's ending says it
+  - {form: a, base: {ends: ar}}  # REVIEW: habla
+  - {form: e, base: {endsIn: '[eií]r'}}  # REVIEW: come; ten, pon (rule:es-short-imperative)
 - id: lexeme:impf
   realises: {Mood: Ind, Tense: Imp, VerbForm: Fin}
   'on': {at: after, pos: [VERB, AUX]}
   requires: [Number]
-  gloss: {en: 'the imperfect: was …ing, used to (hablaba, comía)'}
-  notes: {en: '-aba for -ar verbs, -ía for -er and -ir verbs, in the person''s ending: hablaba, hablábamos; comía, comíamos.'}
+  gloss: {en: 'the imperfect: hablaba, comía'}
+  notes: {en: 'What used to happen or was going on: -aba for -ar verbs, -ía for the others, then who (hablabas, hablaban).'}
   allomorphs:
-  - {form: ''}  # REVIEW: no ending of its own: the person's ending says it
+  - {form: aba, base: {ends: ar}}  # REVIEW: hablaba
+  - {form: ía, base: {endsIn: '[eií]r'}}  # REVIEW: comía
 - id: lexeme:importante
   pos: ADJ
   gloss: {en: important}
@@ -2508,34 +2437,31 @@ lexemes:
   notes: {en: 'Irregular: voy, vas, va, vamos, van. ¡Voy! also answers a call: Coming!'}
   form: ir
   forms:
-  - {feats: {Mood: Ind, Number: Sing, Person: '1', Tense: Pres}, form: voy, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Ind, Number: Sing, Person: '2', Tense: Pres}, form: vas, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Ind, Number: Sing, Person: '3', Tense: Pres}, form: va, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Ind, Number: Plur, Person: '1', Tense: Pres}, form: vamos, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Ind, Number: Plur, Person: '2', Tense: Pres}, form: vais, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Ind, Number: Plur, Person: '3', Tense: Pres}, form: van, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Ind, Number: Sing, Tense: Imp}, form: iba, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Ind, Number: Sing, Person: '2', Tense: Imp}, form: ibas, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Ind, Number: Plur, Person: '1', Tense: Imp}, form: íbamos, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Ind, Number: Plur, Person: '2', Tense: Imp}, form: ibais, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Ind, Number: Plur, Person: '3', Tense: Imp}, form: iban, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Ind, Number: Sing, Person: '1', Tense: Past}, form: fui, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Ind, Number: Sing, Person: '2', Tense: Past}, form: fuiste, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Ind, Number: Sing, Person: '3', Tense: Past}, form: fue, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Ind, Number: Plur, Person: '1', Tense: Past}, form: fuimos, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Ind, Number: Plur, Person: '2', Tense: Past}, form: fuisteis, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Ind, Number: Plur, Person: '3', Tense: Past}, form: fueron, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Sub, Number: Sing, Tense: Imp}, form: fuera, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Sub, Number: Sing, Person: '2', Tense: Imp}, form: fueras, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Sub, Number: Plur, Person: '1', Tense: Imp}, form: fuéramos, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Sub, Number: Plur, Person: '2', Tense: Imp}, form: fuerais, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Sub, Number: Plur, Person: '3', Tense: Imp}, form: fueran, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Imp, Number: Sing, Person: '2'}, form: ve, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Mood: Ind, Number: Sing, Person: '1', Tense: Pres, VerbForm: Fin}, form: voy, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Mood: Ind, Number: Sing, Person: '2', Tense: Pres, VerbForm: Fin}, form: vas, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Mood: Ind, Number: Sing, Person: '3', Tense: Pres, VerbForm: Fin}, form: va, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Mood: Ind, Number: Plur, Person: '1', Tense: Pres, VerbForm: Fin}, form: vamos, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Mood: Ind, Number: Plur, Person: '2', Tense: Pres, VerbForm: Fin}, form: vais, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Mood: Ind, Number: Plur, Person: '3', Tense: Pres, VerbForm: Fin}, form: van, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Mood: Ind, Number: Sing, Tense: Imp, VerbForm: Fin}, form: iba, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Mood: Ind, Number: Sing, Person: '2', Tense: Imp, VerbForm: Fin}, form: ibas, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Mood: Ind, Number: Plur, Person: '1', Tense: Imp, VerbForm: Fin}, form: íbamos, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Mood: Ind, Number: Plur, Person: '2', Tense: Imp, VerbForm: Fin}, form: ibais, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Mood: Ind, Number: Plur, Person: '3', Tense: Imp, VerbForm: Fin}, form: iban, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Mood: Ind, Number: Sing, Person: '1', Tense: Past, VerbForm: Fin}, form: fui, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Mood: Ind, Number: Sing, Person: '2', Tense: Past, VerbForm: Fin}, form: fuiste, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Mood: Ind, Number: Sing, Person: '3', Tense: Past, VerbForm: Fin}, form: fue, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Mood: Ind, Number: Plur, Person: '1', Tense: Past, VerbForm: Fin}, form: fuimos, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Mood: Ind, Number: Plur, Person: '2', Tense: Past, VerbForm: Fin}, form: fuisteis, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Mood: Ind, Number: Plur, Person: '3', Tense: Past, VerbForm: Fin}, form: fueron, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Mood: Sub, Number: Sing, Tense: Imp, VerbForm: Fin}, form: fuera, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Mood: Sub, Number: Sing, Person: '2', Tense: Imp, VerbForm: Fin}, form: fueras, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Mood: Sub, Number: Plur, Person: '1', Tense: Imp, VerbForm: Fin}, form: fuéramos, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Mood: Sub, Number: Plur, Person: '2', Tense: Imp, VerbForm: Fin}, form: fuerais, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Mood: Sub, Number: Plur, Person: '3', Tense: Imp, VerbForm: Fin}, form: fueran, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Mood: Imp, Number: Sing, Person: '2', VerbForm: Fin}, form: ve, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
   - {feats: {VerbForm: Ger}, form: yendo, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
   - {feats: {Mood: Sub, Tense: Pres}, stem: vay, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Imp, Number: Sing, Person: '2', Polarity: Neg}, stem: vay, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Imp, Person: '3'}, stem: vay, status: listed, free: true, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Imp, Polarity: Neg}, stem: vay, status: listed, free: true, statement: {author: 'llm:claude@rules-es', status: draft}}
 - id: lexeme:irse
   pos: VERB
   frame: {'expl:pv': {pos: [PRON], required: true}, nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person, animal, vehicle]}, obl: {at: after, pos: [NOUN, PROPN], case: ['lexeme:a', 'lexeme:al', 'lexeme:para', 'lexeme:hasta', 'lexeme:hacia'], alone: true, expects: [place, nature, event]}}  # REVIEW (katantra#8)
@@ -2543,34 +2469,31 @@ lexemes:
   notes: {en: 'Ir is to go somewhere; irse is to go away: me voy, I''m off; se fueron de Cuba, they left Cuba. Of someone who left the island for good, Cubans say just se fue.'}
   form: ir+se
   forms:
-  - {feats: {Mood: Ind, Number: Sing, Person: '1', Tense: Pres}, form: voy, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Ind, Number: Sing, Person: '2', Tense: Pres}, form: vas, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Ind, Number: Sing, Person: '3', Tense: Pres}, form: va, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Ind, Number: Plur, Person: '1', Tense: Pres}, form: vamos, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Ind, Number: Plur, Person: '2', Tense: Pres}, form: vais, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Ind, Number: Plur, Person: '3', Tense: Pres}, form: van, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Ind, Number: Sing, Tense: Imp}, form: iba, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Ind, Number: Sing, Person: '2', Tense: Imp}, form: ibas, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Ind, Number: Plur, Person: '1', Tense: Imp}, form: íbamos, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Ind, Number: Plur, Person: '2', Tense: Imp}, form: ibais, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Ind, Number: Plur, Person: '3', Tense: Imp}, form: iban, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Ind, Number: Sing, Person: '1', Tense: Past}, form: fui, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Ind, Number: Sing, Person: '2', Tense: Past}, form: fuiste, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Ind, Number: Sing, Person: '3', Tense: Past}, form: fue, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Ind, Number: Plur, Person: '1', Tense: Past}, form: fuimos, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Ind, Number: Plur, Person: '2', Tense: Past}, form: fuisteis, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Ind, Number: Plur, Person: '3', Tense: Past}, form: fueron, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Sub, Number: Sing, Tense: Imp}, form: fuera, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Sub, Number: Sing, Person: '2', Tense: Imp}, form: fueras, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Sub, Number: Plur, Person: '1', Tense: Imp}, form: fuéramos, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Sub, Number: Plur, Person: '2', Tense: Imp}, form: fuerais, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Sub, Number: Plur, Person: '3', Tense: Imp}, form: fueran, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Imp, Number: Sing, Person: '2'}, form: ve, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Mood: Ind, Number: Sing, Person: '1', Tense: Pres, VerbForm: Fin}, form: voy, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Mood: Ind, Number: Sing, Person: '2', Tense: Pres, VerbForm: Fin}, form: vas, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Mood: Ind, Number: Sing, Person: '3', Tense: Pres, VerbForm: Fin}, form: va, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Mood: Ind, Number: Plur, Person: '1', Tense: Pres, VerbForm: Fin}, form: vamos, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Mood: Ind, Number: Plur, Person: '2', Tense: Pres, VerbForm: Fin}, form: vais, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Mood: Ind, Number: Plur, Person: '3', Tense: Pres, VerbForm: Fin}, form: van, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Mood: Ind, Number: Sing, Tense: Imp, VerbForm: Fin}, form: iba, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Mood: Ind, Number: Sing, Person: '2', Tense: Imp, VerbForm: Fin}, form: ibas, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Mood: Ind, Number: Plur, Person: '1', Tense: Imp, VerbForm: Fin}, form: íbamos, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Mood: Ind, Number: Plur, Person: '2', Tense: Imp, VerbForm: Fin}, form: ibais, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Mood: Ind, Number: Plur, Person: '3', Tense: Imp, VerbForm: Fin}, form: iban, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Mood: Ind, Number: Sing, Person: '1', Tense: Past, VerbForm: Fin}, form: fui, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Mood: Ind, Number: Sing, Person: '2', Tense: Past, VerbForm: Fin}, form: fuiste, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Mood: Ind, Number: Sing, Person: '3', Tense: Past, VerbForm: Fin}, form: fue, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Mood: Ind, Number: Plur, Person: '1', Tense: Past, VerbForm: Fin}, form: fuimos, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Mood: Ind, Number: Plur, Person: '2', Tense: Past, VerbForm: Fin}, form: fuisteis, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Mood: Ind, Number: Plur, Person: '3', Tense: Past, VerbForm: Fin}, form: fueron, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Mood: Sub, Number: Sing, Tense: Imp, VerbForm: Fin}, form: fuera, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Mood: Sub, Number: Sing, Person: '2', Tense: Imp, VerbForm: Fin}, form: fueras, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Mood: Sub, Number: Plur, Person: '1', Tense: Imp, VerbForm: Fin}, form: fuéramos, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Mood: Sub, Number: Plur, Person: '2', Tense: Imp, VerbForm: Fin}, form: fuerais, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Mood: Sub, Number: Plur, Person: '3', Tense: Imp, VerbForm: Fin}, form: fueran, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Mood: Imp, Number: Sing, Person: '2', VerbForm: Fin}, form: ve, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
   - {feats: {VerbForm: Ger}, form: yendo, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
   - {feats: {Mood: Sub, Tense: Pres}, stem: vay, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Imp, Number: Sing, Person: '2', Polarity: Neg}, stem: vay, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Imp, Person: '3'}, stem: vay, status: listed, free: true, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Imp, Polarity: Neg}, stem: vay, status: listed, free: true, statement: {author: 'llm:claude@rules-es', status: draft}}
 - id: lexeme:izquierda
   pos: NOUN
   gloss: {en: left (side)}
@@ -2657,7 +2580,7 @@ lexemes:
   form: lancha
 - id: lexeme:le
   pos: PRON
-  'on': {at: after, pos: [VERB, AUX], complete: true, has: {VerbForm: Inf}, or: [{pos: [VERB, AUX], complete: true, has: {VerbForm: Ger}}, {pos: [VERB, AUX], complete: true, has: {Mood: Imp}}]}  # REVIEW: ADR 0166; joined after an infinitive, a gerund or a command (RAE, Ortografía 2010)
+  'on': {at: after, pos: [VERB, AUX], complete: true, has: {VerbForm: Inf}, or: [{pos: [VERB, AUX], complete: true, has: {VerbForm: Ger}}, {pos: [VERB, AUX], complete: true, has: {Mood: Imp}}, {pos: [VERB, AUX], complete: true, has: {Mood: Sub, Tense: Pres}}]}  # REVIEW: ADR 0166; joined after an infinitive, a gerund or a command (RAE, Ortografía 2010)
   feats: {Case: Dat, PronType: Prs}
   gloss: {en: '(to) him; (to) her; (to) you (usted); les: (to) them, (to) you all'}
   notes: {en: 'Le escribo a mi tía: Spanish keeps le even when a mi tía follows. Les for more than one person, though in speech many Cubans say le for both.'}
@@ -2778,7 +2701,7 @@ lexemes:
   form: llover
 - id: lexeme:lo
   pos: PRON
-  'on': {at: after, pos: [VERB, AUX], complete: true, has: {VerbForm: Inf}, or: [{pos: [VERB, AUX], complete: true, has: {VerbForm: Ger}}, {pos: [VERB, AUX], complete: true, has: {Mood: Imp}}]}  # REVIEW: ADR 0166; joined after an infinitive, a gerund or a command (RAE, Ortografía 2010)
+  'on': {at: after, pos: [VERB, AUX], complete: true, has: {VerbForm: Inf}, or: [{pos: [VERB, AUX], complete: true, has: {VerbForm: Ger}}, {pos: [VERB, AUX], complete: true, has: {Mood: Imp}}, {pos: [VERB, AUX], complete: true, has: {Mood: Sub, Tense: Pres}}]}  # REVIEW: ADR 0166; joined after an infinitive, a gerund or a command (RAE, Ortografía 2010)
   feats: {Case: Acc, PronType: Prs}
   gloss: {en: 'him; it (la: her, it; los, las: them)'}
   notes: {en: 'Lo for a man or a masculine word, la for a woman or a feminine one: la arregló (the máquina). It goes before the verb: todos lo miraron, everyone looked at him.'}
@@ -2989,9 +2912,8 @@ lexemes:
   gloss: {en: 'masculine: no ending of its own (bueno, el, un, cubano)'}
   notes: {en: 'The word as it is cited: bueno, cubano, este. A masculine plural also covers men and women together: mis padres, los cubanos.'}
   allomorphs:
-  - {form: o, after: {feats: {VerbForm: Part}}}  # REVIEW: rule:es-participle|masc-pl, |masc-sg
-  - {form: o, after: {class: short-masculine, feats: {Number: Plur}}}  # REVIEW: rule:es-short-masculine|masc-pl (estos, unos)
-  - {form: ''}  # REVIEW: the cited form's own ending
+  - {form: o, after: {class: short-masculine}, before: {startsIn: s}}  # REVIEW: estos, unos: the o before the plural's s
+  - {form: ''}  # REVIEW: bueno, hablado: the word's own -o
 - id: lexeme:mata
   pos: NOUN
   semantic: [nature]  # REVIEW
@@ -3018,7 +2940,7 @@ lexemes:
   form: mañana
 - id: lexeme:me
   pos: PRON
-  'on': {at: after, pos: [VERB, AUX], complete: true, has: {VerbForm: Inf}, or: [{pos: [VERB, AUX], complete: true, has: {VerbForm: Ger}}, {pos: [VERB, AUX], complete: true, has: {Mood: Imp}}]}  # REVIEW: ADR 0166; joined after an infinitive, a gerund or a command (RAE, Ortografía 2010)
+  'on': {at: after, pos: [VERB, AUX], complete: true, has: {VerbForm: Inf}, or: [{pos: [VERB, AUX], complete: true, has: {VerbForm: Ger}}, {pos: [VERB, AUX], complete: true, has: {Mood: Imp}}, {pos: [VERB, AUX], complete: true, has: {Mood: Sub, Tense: Pres}}]}  # REVIEW: ADR 0166; joined after an infinitive, a gerund or a command (RAE, Ortografía 2010)
   feats: {Number: Sing, Person: '1', PronType: Prs}
   gloss: {en: me; myself}
   form: me
@@ -3181,7 +3103,7 @@ lexemes:
   notes: {en: 'O becomes ue (muere, mueren) or u (murió, murieron, muriendo); the participle is muerto. Morir is the word of history books and of things (Martí murió en Dos Ríos; las flores mueren sin agua); for a death in the family Cubans say morirse: se murió anoche.'}
   form: morir
   forms:
-  - {feats: {Tense: Past, VerbForm: Part}, stem: muert, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Tense: Past, VerbForm: Part}, form: muerto, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
 # REVIEW (#365, the owner 2026-12-20): morirse as a lexeme of its own, as dormirse is.
 - id: lexeme:morirse
   pos: VERB
@@ -3190,7 +3112,7 @@ lexemes:
   notes: {en: 'The everyday word for a death: se murió anoche, my grandmother passed away. Me muero de hambre: I''m starving. Martí''s verse has it too: y antes de morirme quiero. Like morir, the o becomes ue (se muere) and u (se murió, se murieron); the participle is muerto.'}
   form: morir+se
   forms:
-  - {feats: {Tense: Past, VerbForm: Part}, stem: muert, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Tense: Past, VerbForm: Part}, form: muerto, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
   frame: {'expl:pv': {pos: [PRON], required: true}}
 - id: lexeme:morro
   pos: PROPN
@@ -3332,13 +3254,6 @@ lexemes:
   gloss: {en: to need}
   notes: {en: 'A regular -ar verb: necesito, necesitas, necesita, necesitamos, necesitan.'}
   form: necesitar
-- id: lexeme:neg
-  realises: {Polarity: Neg}
-  'on': {at: after, pos: [VERB], has: {Mood: Imp}}
-  gloss: {en: 'a command not to (¡no hables!): the subjunctive''s ending'}
-  notes: {en: 'No is a word of its own; the command takes the subjunctive''s ending with it: habla, no hables; come, no comas.'}
-  allomorphs:
-  - {form: ''}  # REVIEW: no ending of its own: the person's ending says it (rule:es-ar|imp-neg-2sg)
 - id: lexeme:negocio
   pos: NOUN
   semantic: [event]  # REVIEW
@@ -3406,7 +3321,7 @@ lexemes:
   form: Nochebuena
 - id: lexeme:nos
   pos: PRON
-  'on': {at: after, pos: [VERB, AUX], complete: true, has: {VerbForm: Inf}, or: [{pos: [VERB, AUX], complete: true, has: {VerbForm: Ger}}, {pos: [VERB, AUX], complete: true, has: {Mood: Imp}}]}  # REVIEW: ADR 0166; joined after an infinitive, a gerund or a command (RAE, Ortografía 2010)
+  'on': {at: after, pos: [VERB, AUX], complete: true, has: {VerbForm: Inf}, or: [{pos: [VERB, AUX], complete: true, has: {VerbForm: Ger}}, {pos: [VERB, AUX], complete: true, has: {Mood: Imp}}, {pos: [VERB, AUX], complete: true, has: {Mood: Sub, Tense: Pres}}]}  # REVIEW: ADR 0166; joined after an infinitive, a gerund or a command (RAE, Ortografía 2010)
   feats: {Number: Plur, Person: '1', PronType: Prs}
   gloss: {en: us; ourselves; each other}
   notes: {en: 'Nos bañábamos: we bathed (ourselves). Abuelo nos hacía papalotes: Grandpa made kites for us.'}
@@ -3652,8 +3567,8 @@ lexemes:
   gloss: {en: 'the past participle: -ado, -ido (hablado, comido)'}
   notes: {en: '-ado for -ar verbs, -ido for -er and -ir verbs: jugado, comido, vivido. After haber it never changes: Lili ha jugado. Irregular: visto, hecho, dicho, puesto.'}
   allomorphs:
-  - {form: '', after: {feats: {Gender: 'Fem,Masc,Neut'}}}  # REVIEW: rule:es-participle: where it agrees, the gender's ending (agradecida, hechos)
-  - {form: o}  # REVIEW: rule:es-participle|masc-sg; -ad-, -id- from the infinitive are rule:es-participle's rewrites
+  - {form: ado, base: {ends: ar}}  # REVIEW: hablado
+  - {form: ido, base: {endsIn: '[eií]r'}}  # REVIEW: comido, vivido
 - id: lexeme:pasaporte
   pos: NOUN
   semantic: [text]  # REVIEW
@@ -3926,7 +3841,7 @@ lexemes:
   forms:
   - {feats: {Mood: Ind, Tense: Past}, stem: pus, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
   - {feats: {Mood: Sub, Tense: Imp}, stem: pus, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Tense: Past, VerbForm: Part}, stem: puest, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Tense: Past, VerbForm: Part}, form: puesto, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
 - id: lexeme:por
   pos: ADP
   gloss: {en: 'by; through; for (por la mañana: in the morning)'}
@@ -3995,23 +3910,79 @@ lexemes:
   realises: {Mood: Ind, Tense: Pres, VerbForm: Fin}
   'on': {at: after, pos: [VERB, AUX]}
   requires: [Number, Person]
-  gloss: {en: 'the present: no ending of its own (hablo, hablas)'}
-  notes: {en: 'The person''s ending says it: hablo, hablas, habla.'}
+  gloss: {en: 'the present: hablas, comes, vives'}
+  notes: {en: 'The verb''s own vowel, a, e or i, then who does it: habl-a-s, com-e-mos, viv-i-mos. For I it is -o alone (hablo).'}
   allomorphs:
-  - {form: ''}  # REVIEW: no ending of its own: the person's ending says it
+  - {form: a, base: {ends: ar}}  # REVIEW: habla
+  - {form: e, base: {ends: er}}  # REVIEW: come
+  - {form: i, base: {endsIn: '[ií]r'}}  # REVIEW: vivimos; e where it is not stressed (rule:es-theme: vives)
+  - {form: '', after: {pos: VERB}}  # REVIEW: hay
+- id: lexeme:pres.1sg
+  realises: {Mood: Ind, Number: Sing, Person: '1', Tense: Pres, VerbForm: Fin}
+  'on': {at: after, pos: [VERB, AUX]}
+  gloss: {en: 'I (yo), in the present: -o'}
+  notes: {en: 'Hablo, como, vivo. Irregular: soy, estoy, voy, doy, sé, he.'}
+  allomorphs:
+  - {form: o, base: {endsIn: '[aeií]r'}}  # REVIEW: hablo: it takes the place of the verb's vowel, which stands before every other person (hablas)
 - id: lexeme:presión
   pos: NOUN
   gloss: {en: pressure; blood pressure}
   notes: {en: 'Short for la presión arterial. Tener la presión alta: to have high blood pressure. The doctor''s next question is about el azúcar: tener azúcar, or tener el azúcar alta, is how Cubans say diabetes.'}
   form: presión
-- id: lexeme:pret
-  realises: {Mood: Ind, Tense: Past, VerbForm: Fin}
+- id: lexeme:pret.1pl
+  realises: {Mood: Ind, Number: Plur, Person: '1', Tense: Past, VerbForm: Fin}
   'on': {at: after, pos: [VERB, AUX]}
-  requires: [Number, Person]
-  gloss: {en: 'the past (preterite): hablé, comí'}
-  notes: {en: 'The person''s ending says it: hablé, hablaste, habló; comí, comiste, comió.'}
+  gloss: {en: 'we (nosotros), in the past (preterite): -amos, -imos'}
+  notes: {en: 'Hablamos, comimos: for -ar and -ir verbs the same as the present.'}
   allomorphs:
-  - {form: ''}  # REVIEW: no ending of its own: the person's ending says it
+  - {form: imos, after: {class: strong}}  # REVIEW: a strong past: hic-, tuv-
+  - {form: amos, base: {ends: ar}}
+  - {form: imos, base: {endsIn: '[eií]r'}}
+- id: lexeme:pret.1sg
+  realises: {Mood: Ind, Number: Sing, Person: '1', Tense: Past, VerbForm: Fin}
+  'on': {at: after, pos: [VERB, AUX]}
+  gloss: {en: 'I (yo), in the past (preterite): -é, -í'}
+  notes: {en: 'Hablé, comí: the accent matters (hablé, I spoke; hable, speak!). Irregular and with no accent: hice, tuve.'}
+  allomorphs:
+  - {form: e, after: {class: strong}}  # REVIEW: a strong past: hic-, tuv-
+  - {form: é, base: {ends: ar}}
+  - {form: í, base: {endsIn: '[eií]r'}}
+- id: lexeme:pret.2pl
+  realises: {Mood: Ind, Number: Plur, Person: '2', Tense: Past, VerbForm: Fin}
+  'on': {at: after, pos: [VERB, AUX]}
+  gloss: {en: 'you (vosotros), in the past (preterite): -asteis, -isteis'}
+  notes: {en: 'Hablasteis, comisteis: said in Spain.'}
+  allomorphs:
+  - {form: isteis, after: {class: strong}}  # REVIEW: a strong past: hic-, tuv-
+  - {form: asteis, base: {ends: ar}}
+  - {form: isteis, base: {endsIn: '[eií]r'}}
+- id: lexeme:pret.2sg
+  realises: {Mood: Ind, Number: Sing, Person: '2', Tense: Past, VerbForm: Fin}
+  'on': {at: after, pos: [VERB, AUX]}
+  gloss: {en: 'you (tú), in the past (preterite): -aste, -iste'}
+  notes: {en: 'Hablaste, comiste. Many Cubans say hablastes, with an s; it is written without one.'}
+  allomorphs:
+  - {form: iste, after: {class: strong}}  # REVIEW: a strong past: hic-, tuv-
+  - {form: aste, base: {ends: ar}}
+  - {form: iste, base: {endsIn: '[eií]r'}}
+- id: lexeme:pret.3pl
+  realises: {Mood: Ind, Number: Plur, Person: '3', Tense: Past, VerbForm: Fin}
+  'on': {at: after, pos: [VERB, AUX]}
+  gloss: {en: 'they, you all (ellos, ustedes), in the past (preterite): -aron, -ieron'}
+  notes: {en: 'Hablaron, comieron.'}
+  allomorphs:
+  - {form: ieron, after: {class: strong}}  # REVIEW: a strong past: hic-, tuv-
+  - {form: aron, base: {ends: ar}}
+  - {form: ieron, base: {endsIn: '[eií]r'}}
+- id: lexeme:pret.3sg
+  realises: {Mood: Ind, Number: Sing, Person: '3', Tense: Past, VerbForm: Fin}
+  'on': {at: after, pos: [VERB, AUX]}
+  gloss: {en: 'he, she, it, you (usted), in the past (preterite): -ó, -ió'}
+  notes: {en: 'Habló, comió: without its accent habló is hablo, I speak. Irregular and with no accent: hizo, tuvo.'}
+  allomorphs:
+  - {form: o, after: {class: strong}}  # REVIEW: a strong past: hic-, tuv-
+  - {form: ó, base: {ends: ar}}
+  - {form: ió, base: {endsIn: '[eií]r'}}
 - id: lexeme:primero
   pos: ADJ
   feats: {NumType: Ord}
@@ -4233,7 +4204,7 @@ lexemes:
   notes: {en: 'Revuelve, no revuelvas: the o becomes ue when stressed. Cubans never stir the rice once the pot is covered. Revólver, with an accent, is a gun.'}
   form: revolver
   forms:
-  - {feats: {Tense: Past, VerbForm: Part}, stem: revuelt, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Tense: Past, VerbForm: Part}, form: revuelto, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
 - id: lexeme:rey
   pos: NOUN
   semantic: [sexed, person]  # REVIEW
@@ -4271,7 +4242,7 @@ lexemes:
   notes: {en: 'La máquina se rompió: the car broke down. Cubans also say se descompuso. Without se, romper is to break something: rompí el vaso.'}
   form: romper+se
   forms:
-  - {feats: {Tense: Past, VerbForm: Part}, stem: rot, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Tense: Past, VerbForm: Part}, form: roto, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
 - id: lexeme:ropa
   pos: NOUN
   semantic: [mass, clothing]  # REVIEW
@@ -4311,10 +4282,8 @@ lexemes:
   notes: {en: 'Sé (I know) has an accent, to tell it from se (himself, herself: se llama). Sabes, sabe, sabemos, saben. Knowing a person or a place is conocer.'}
   form: saber
   forms:
-  - {feats: {Mood: Ind, Number: Sing, Person: '1', Tense: Pres}, form: sé, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Mood: Ind, Number: Sing, Person: '1', Tense: Pres, VerbForm: Fin}, form: sé, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
   - {feats: {Mood: Sub, Tense: Pres}, stem: sep, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Imp, Person: '3'}, stem: sep, status: listed, free: true, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Imp, Polarity: Neg}, stem: sep, status: listed, free: true, statement: {author: 'llm:claude@rules-es', status: draft}}
   - {feats: {Mood: Ind, Tense: Past}, stem: sup, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
   - {feats: {Mood: Sub, Tense: Imp}, stem: sup, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
 - id: lexeme:sacar
@@ -4362,7 +4331,7 @@ lexemes:
   form: salud
 - id: lexeme:se
   pos: PRON
-  'on': {at: after, pos: [VERB, AUX], complete: true, has: {VerbForm: Inf}, or: [{pos: [VERB, AUX], complete: true, has: {VerbForm: Ger}}, {pos: [VERB, AUX], complete: true, has: {Mood: Imp}}]}  # REVIEW: ADR 0166; joined after an infinitive, a gerund or a command (RAE, Ortografía 2010)
+  'on': {at: after, pos: [VERB, AUX], complete: true, has: {VerbForm: Inf}, or: [{pos: [VERB, AUX], complete: true, has: {VerbForm: Ger}}, {pos: [VERB, AUX], complete: true, has: {Mood: Imp}}, {pos: [VERB, AUX], complete: true, has: {Mood: Sub, Tense: Pres}}]}  # REVIEW: ADR 0166; joined after an infinitive, a gerund or a command (RAE, Ortografía 2010)
   feats: {Person: '3', PronType: Prs, Reflex: 'Yes'}
   gloss: {en: 'himself, herself, yourself (usted), themselves'}
   notes: {en: 'Se llama: his or her name is. Sé with an accent is I know.'}
@@ -4453,33 +4422,30 @@ lexemes:
   notes: {en: 'Soy, eres, es: I am, you are, he or she is.'}
   form: ser
   forms:
-  - {feats: {Mood: Ind, Number: Sing, Person: '1', Tense: Pres}, form: soy, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Ind, Number: Sing, Person: '2', Tense: Pres}, form: eres, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Ind, Number: Sing, Person: '3', Tense: Pres}, form: es, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Ind, Number: Plur, Person: '1', Tense: Pres}, form: somos, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Ind, Number: Plur, Person: '2', Tense: Pres}, form: sois, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Ind, Number: Plur, Person: '3', Tense: Pres}, form: son, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Ind, Number: Sing, Tense: Imp}, form: era, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Ind, Number: Sing, Person: '2', Tense: Imp}, form: eras, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Ind, Number: Plur, Person: '1', Tense: Imp}, form: éramos, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Ind, Number: Plur, Person: '2', Tense: Imp}, form: erais, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Ind, Number: Plur, Person: '3', Tense: Imp}, form: eran, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Ind, Number: Sing, Person: '1', Tense: Past}, form: fui, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Ind, Number: Sing, Person: '2', Tense: Past}, form: fuiste, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Ind, Number: Sing, Person: '3', Tense: Past}, form: fue, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Ind, Number: Plur, Person: '1', Tense: Past}, form: fuimos, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Ind, Number: Plur, Person: '2', Tense: Past}, form: fuisteis, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Ind, Number: Plur, Person: '3', Tense: Past}, form: fueron, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Sub, Number: Sing, Tense: Imp}, form: fuera, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Sub, Number: Sing, Person: '2', Tense: Imp}, form: fueras, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Sub, Number: Plur, Person: '1', Tense: Imp}, form: fuéramos, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Sub, Number: Plur, Person: '2', Tense: Imp}, form: fuerais, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Sub, Number: Plur, Person: '3', Tense: Imp}, form: fueran, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Imp, Number: Sing, Person: '2'}, form: sé, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Mood: Ind, Number: Sing, Person: '1', Tense: Pres, VerbForm: Fin}, form: soy, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Mood: Ind, Number: Sing, Person: '2', Tense: Pres, VerbForm: Fin}, form: eres, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Mood: Ind, Number: Sing, Person: '3', Tense: Pres, VerbForm: Fin}, form: es, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Mood: Ind, Number: Plur, Person: '1', Tense: Pres, VerbForm: Fin}, form: somos, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Mood: Ind, Number: Plur, Person: '2', Tense: Pres, VerbForm: Fin}, form: sois, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Mood: Ind, Number: Plur, Person: '3', Tense: Pres, VerbForm: Fin}, form: son, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Mood: Ind, Number: Sing, Tense: Imp, VerbForm: Fin}, form: era, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Mood: Ind, Number: Sing, Person: '2', Tense: Imp, VerbForm: Fin}, form: eras, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Mood: Ind, Number: Plur, Person: '1', Tense: Imp, VerbForm: Fin}, form: éramos, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Mood: Ind, Number: Plur, Person: '2', Tense: Imp, VerbForm: Fin}, form: erais, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Mood: Ind, Number: Plur, Person: '3', Tense: Imp, VerbForm: Fin}, form: eran, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Mood: Ind, Number: Sing, Person: '1', Tense: Past, VerbForm: Fin}, form: fui, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Mood: Ind, Number: Sing, Person: '2', Tense: Past, VerbForm: Fin}, form: fuiste, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Mood: Ind, Number: Sing, Person: '3', Tense: Past, VerbForm: Fin}, form: fue, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Mood: Ind, Number: Plur, Person: '1', Tense: Past, VerbForm: Fin}, form: fuimos, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Mood: Ind, Number: Plur, Person: '2', Tense: Past, VerbForm: Fin}, form: fuisteis, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Mood: Ind, Number: Plur, Person: '3', Tense: Past, VerbForm: Fin}, form: fueron, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Mood: Sub, Number: Sing, Tense: Imp, VerbForm: Fin}, form: fuera, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Mood: Sub, Number: Sing, Person: '2', Tense: Imp, VerbForm: Fin}, form: fueras, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Mood: Sub, Number: Plur, Person: '1', Tense: Imp, VerbForm: Fin}, form: fuéramos, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Mood: Sub, Number: Plur, Person: '2', Tense: Imp, VerbForm: Fin}, form: fuerais, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Mood: Sub, Number: Plur, Person: '3', Tense: Imp, VerbForm: Fin}, form: fueran, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Mood: Imp, Number: Sing, Person: '2', VerbForm: Fin}, form: sé, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
   - {feats: {Mood: Sub, Tense: Pres}, stem: se, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Imp, Number: Sing, Person: '2', Polarity: Neg}, stem: se, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Imp, Person: '3'}, stem: se, status: listed, free: true, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Imp, Polarity: Neg}, stem: se, status: listed, free: true, statement: {author: 'llm:claude@rules-es', status: draft}}
 - id: lexeme:serio
   pos: ADJ
   gloss: {en: 'serious; reliable, responsible'}
@@ -4525,25 +4491,11 @@ lexemes:
   - {form: ''}  # REVIEW: no ending of its own
 - id: lexeme:sg.verb
   realises: {Number: Sing}
-  'on': {at: after, pos: [VERB, AUX], has: {VerbForm: Fin}, outside: [Polarity]}
-  gloss: {en: 'one person, I or he, she or you (usted): the verb''s ending'}
-  notes: {en: 'Where I and he or she are said alike: hablaba, hablaría, que hable, si hablara.'}
+  'on': {at: after, pos: [VERB, AUX], has: {Mood: Ind, Tense: Imp}, or: [{pos: [VERB, AUX], has: {Mood: 'Cnd,Sub'}}]}
+  gloss: {en: 'I, he, she, it, you (usted): no ending'}
+  notes: {en: 'Hablaba, hablaría, hable: I and he or she are said alike, and yo, él or the sentence says who.'}
   allomorphs:
-  - {none: true, after: {feats: {Mood: Ind, Tense: Pres}}, base: {endsIn: '[aeií]r'}}  # REVIEW: rule:es-ar: none, rule:es-er: none, rule:es-ir: none
-  - {form: aba, after: {feats: {Mood: Ind, Tense: Imp}}, base: {ends: ar}}  # REVIEW: rule:es-ar|impf-sg
-  - {form: ía, after: {feats: {Mood: Ind, Tense: Imp}}, base: {endsIn: '[eií]r'}}  # REVIEW: rule:es-er|impf-sg, rule:es-ir|impf-sg
-  - {none: true, after: {class: strong, feats: {Mood: Ind, Tense: Past}}}  # REVIEW: rule:es-strong-preterite: none
-  - {none: true, after: {feats: {Mood: Ind, Tense: Past}}, base: {endsIn: '[aeií]r'}}  # REVIEW: rule:es-ar: none, rule:es-er: none, rule:es-ir: none
-  - {none: true, after: {feats: {Mood: Ind, Tense: Fut}}, base: {endsIn: '[aeií]r'}}  # REVIEW: rule:es-ar: none, rule:es-er: none, rule:es-ir: none
-  - {form: ía, after: {feats: {Mood: Cnd}}, base: {endsIn: '[aeií]r'}}  # REVIEW: rule:es-ar|cond-sg, rule:es-er|cond-sg, rule:es-ir|cond-sg
-  - {form: e, after: {feats: {Mood: Sub, Tense: Pres}}, base: {ends: ar}}  # REVIEW: rule:es-ar|subj-sg
-  - {form: a, after: {feats: {Mood: Sub, Tense: Pres}}, base: {endsIn: '[eií]r'}}  # REVIEW: rule:es-er|subj-sg, rule:es-ir|subj-sg
-  - {form: iera, after: {class: strong, feats: {Mood: Sub, Tense: Imp}}}  # REVIEW: rule:es-strong-subjunctive|sg
-  - {form: ara, after: {feats: {Mood: Sub, Tense: Imp}}, base: {ends: ar}}  # REVIEW: rule:es-ar|subj-impf-sg
-  - {form: iera, after: {feats: {Mood: Sub, Tense: Imp}}, base: {endsIn: '[eií]r'}}  # REVIEW: rule:es-er|subj-impf-sg, rule:es-ir|subj-impf-sg
-  - {form: e, after: {feats: {Mood: Imp, Polarity: Neg}}, base: {ends: ar}}  # REVIEW: rule:es-ar|imp-neg
-  - {form: a, after: {feats: {Mood: Imp, Polarity: Neg}}, base: {endsIn: '[eií]r'}}  # REVIEW: rule:es-er|imp-neg, rule:es-ir|imp-neg
-  - {none: true, after: {feats: {Mood: Imp}}, base: {endsIn: '[aeií]r'}}  # REVIEW: rule:es-ar: none, rule:es-er: none, rule:es-ir: none
+  - {form: ''}
 - id: lexeme:shopping
   pos: NOUN
   semantic: [place]  # REVIEW
@@ -4658,18 +4610,21 @@ lexemes:
   realises: {Mood: Sub, Tense: Pres, VerbForm: Fin}
   'on': {at: after, pos: [VERB, AUX]}
   requires: [Number]
-  gloss: {en: 'the present subjunctive (que hable, que coma)'}
-  notes: {en: 'The vowel swaps: -ar verbs take e (hable), -er and -ir verbs take a (coma, viva).'}
+  gloss: {en: 'the present subjunctive: que hable, que coma'}
+  notes: {en: 'The verb swaps its vowel: -ar verbs take e, the others a. Also the command for usted and ustedes (hable, coman), and every command with no (no hables).'}
   allomorphs:
-  - {form: ''}  # REVIEW: no ending of its own: the person's ending says it
+  - {form: e, base: {ends: ar}}  # REVIEW: hable
+  - {form: a, base: {endsIn: '[eií]r'}}  # REVIEW: coma
 - id: lexeme:subj.impf
   realises: {Mood: Sub, Tense: Imp, VerbForm: Fin}
   'on': {at: after, pos: [VERB, AUX]}
   requires: [Number]
-  gloss: {en: 'the imperfect subjunctive (si hablara, si tuviera)'}
-  notes: {en: '-ara for -ar verbs, -iera for -er and -ir verbs: hablara, comiera, viviera; quisiera.'}
+  gloss: {en: 'the imperfect subjunctive: si hablara, si comiera'}
+  notes: {en: '-ara for -ar verbs, -iera for the others, then who: hablaras, comieran.'}
   allomorphs:
-  - {form: ''}  # REVIEW: no ending of its own: the person's ending says it
+  - {form: iera, after: {class: strong}}  # REVIEW: tuviera, estuviera
+  - {form: ara, base: {ends: ar}}  # REVIEW: hablara
+  - {form: iera, base: {endsIn: '[eií]r'}}  # REVIEW: comiera
 - id: lexeme:suerte
   pos: NOUN
   feats: {Gender: Fem}
@@ -4744,7 +4699,7 @@ lexemes:
   form: tarde
 - id: lexeme:te
   pos: PRON
-  'on': {at: after, pos: [VERB, AUX], complete: true, has: {VerbForm: Inf}, or: [{pos: [VERB, AUX], complete: true, has: {VerbForm: Ger}}, {pos: [VERB, AUX], complete: true, has: {Mood: Imp}}]}  # REVIEW: ADR 0166; joined after an infinitive, a gerund or a command (RAE, Ortografía 2010)
+  'on': {at: after, pos: [VERB, AUX], complete: true, has: {VerbForm: Inf}, or: [{pos: [VERB, AUX], complete: true, has: {VerbForm: Ger}}, {pos: [VERB, AUX], complete: true, has: {Mood: Imp}}, {pos: [VERB, AUX], complete: true, has: {Mood: Sub, Tense: Pres}}]}  # REVIEW: ADR 0166; joined after an infinitive, a gerund or a command (RAE, Ortografía 2010)
   feats: {Number: Sing, Person: '2', PronType: Prs}
   gloss: {en: you; yourself (tú)}
   notes: {en: Té with an accent is tea.}
@@ -5123,9 +5078,7 @@ lexemes:
   - {feats: {Mood: Ind, Number: Sing, Person: '1', Tense: Pres}, stem: ve, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
   - {feats: {Mood: Ind, Tense: Imp}, stem: ve, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
   - {feats: {Mood: Sub, Tense: Pres}, stem: ve, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Imp, Person: '3'}, stem: ve, status: listed, free: true, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Mood: Imp, Polarity: Neg}, stem: ve, status: listed, free: true, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Tense: Past, VerbForm: Part}, stem: vist, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Tense: Past, VerbForm: Part}, form: visto, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
 - id: lexeme:verano
   pos: NOUN
   semantic: [time]  # REVIEW
@@ -5229,7 +5182,7 @@ lexemes:
   notes: {en: 'Vuelvo, vuelves, vuelve (o becomes ue); the participle is vuelto. Regresar means the same. Volver a + infinitive: to do again (volver a jugar, to play again).'}
   form: volver
   forms:
-  - {feats: {Tense: Past, VerbForm: Part}, stem: vuelt, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
+  - {feats: {Tense: Past, VerbForm: Part}, form: vuelto, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
 - id: lexeme:whatsapp
   pos: PROPN
   semantic: [artefact]  # REVIEW

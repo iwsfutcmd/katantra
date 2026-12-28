@@ -19,7 +19,7 @@ merges onto its head's phrase as a lexeme merges onto its word, by its part of s
   (`agrees`). A predicative adjective (la casa es blanca) takes the subject's (below).
 
 To try one, open Nabu's phrase explorer in debug mode (the course's Data pages link it), or write the phrase in this page's
-shorthand into its address: `#/es/es-Latn/standard/phrases/w=yo>2:nsubj *hablar,pres,1sg` (words apart by spaces, each
+shorthand into its address: `#/es/es-Latn/standard/phrases/w=yo>2:nsubj *hablar,pres.1sg` (words apart by spaces, each
 its lexemes apart by commas, the base marked *, then `>head:rel`).
 
 ## Set phrases, names, como
@@ -39,65 +39,65 @@ its lexemes apart by commas, the base marked *, then `>head:rel`).
 
 | subject | | the phrase | the verb |
 |---|---|---|---|
-| yo | I | <bdi lang="es-Latn-CU">yo hablo</bdi> | **hablar** + pres + 1sg |
-| tú | you (one, familiar) | <bdi lang="es-Latn-CU">tú hablas</bdi> | **hablar** + pres + 2sg (in place of 1sg) |
-| usted | you (one, polite) | <bdi lang="es-Latn-CU">usted habla</bdi> | **hablar** + pres + 3sg (in place of 1sg) |
-| él | he | <bdi lang="es-Latn-CU">él habla</bdi> | **hablar** + pres + 3sg (in place of 1sg) |
-| ella | she | <bdi lang="es-Latn-CU">ella habla</bdi> | **hablar** + pres + 3sg (in place of 1sg) |
-| nosotros | we | <bdi lang="es-Latn-CU">nosotros hablamos</bdi> | **hablar** + pres + 1pl (in place of 1sg) |
-| ustedes | you (several) | <bdi lang="es-Latn-CU">ustedes hablan</bdi> | **hablar** + pres + 3pl (in place of 1sg) |
-| ellos | they | <bdi lang="es-Latn-CU">ellos hablan</bdi> | **hablar** + pres + 3pl (in place of 1sg) |
-| el niño | the boy | <bdi lang="es-Latn-CU">el niño habla</bdi> | **hablar** + pres + 3sg (in place of 1sg) |
-| los niños | the children | <bdi lang="es-Latn-CU">los niños hablan</bdi> | **hablar** + pres + 3pl (in place of 1sg) |
-| Marisol | Marisol | <bdi lang="es-Latn-CU">Marisol habla</bdi> | **hablar** + pres + 3sg (in place of 1sg) |
+| yo | I | <bdi lang="es-Latn-CU">yo hablo</bdi> | **hablar** + pres.1sg |
+| tú | you (one, familiar) | <bdi lang="es-Latn-CU">tú hablas</bdi> | **hablar** + pres + 2sg (in place of pres.1sg) |
+| usted | you (one, polite) | <bdi lang="es-Latn-CU">usted habla</bdi> | **hablar** + pres + 3sg (in place of pres.1sg) |
+| él | he | <bdi lang="es-Latn-CU">él habla</bdi> | **hablar** + pres + 3sg (in place of pres.1sg) |
+| ella | she | <bdi lang="es-Latn-CU">ella habla</bdi> | **hablar** + pres + 3sg (in place of pres.1sg) |
+| nosotros | we | <bdi lang="es-Latn-CU">nosotros hablamos</bdi> | **hablar** + pres + 1pl (in place of pres.1sg) |
+| ustedes | you (several) | <bdi lang="es-Latn-CU">ustedes hablan</bdi> | **hablar** + pres + 3pl (in place of pres.1sg) |
+| ellos | they | <bdi lang="es-Latn-CU">ellos hablan</bdi> | **hablar** + pres + 3pl (in place of pres.1sg) |
+| el niño | the boy | <bdi lang="es-Latn-CU">el niño habla</bdi> | **hablar** + pres + 3sg (in place of pres.1sg) |
+| los niños | the children | <bdi lang="es-Latn-CU">los niños hablan</bdi> | **hablar** + pres + 3pl (in place of pres.1sg) |
+| Marisol | Marisol | <bdi lang="es-Latn-CU">Marisol habla</bdi> | **hablar** + pres + 3sg (in place of pres.1sg) |
 
 ## soy, eres, es: ser (to be)
 
 | subject | | the phrase | the verb |
 |---|---|---|---|
-| yo | I | <bdi lang="es-Latn-CU">yo soy</bdi> | **ser** + pres + 1sg |
-| tú | you (one, familiar) | <bdi lang="es-Latn-CU">tú eres</bdi> | **ser** + pres + 2sg (in place of 1sg) |
-| usted | you (one, polite) | <bdi lang="es-Latn-CU">usted es</bdi> | **ser** + pres + 3sg (in place of 1sg) |
-| él | he | <bdi lang="es-Latn-CU">él es</bdi> | **ser** + pres + 3sg (in place of 1sg) |
-| ella | she | <bdi lang="es-Latn-CU">ella es</bdi> | **ser** + pres + 3sg (in place of 1sg) |
-| nosotros | we | <bdi lang="es-Latn-CU">nosotros somos</bdi> | **ser** + pres + 1pl (in place of 1sg) |
-| ustedes | you (several) | <bdi lang="es-Latn-CU">ustedes son</bdi> | **ser** + pres + 3pl (in place of 1sg) |
-| ellos | they | <bdi lang="es-Latn-CU">ellos son</bdi> | **ser** + pres + 3pl (in place of 1sg) |
-| el niño | the boy | <bdi lang="es-Latn-CU">el niño es</bdi> | **ser** + pres + 3sg (in place of 1sg) |
-| los niños | the children | <bdi lang="es-Latn-CU">los niños son</bdi> | **ser** + pres + 3pl (in place of 1sg) |
-| Marisol | Marisol | <bdi lang="es-Latn-CU">Marisol es</bdi> | **ser** + pres + 3sg (in place of 1sg) |
+| yo | I | <bdi lang="es-Latn-CU">yo soy</bdi> | **ser** + pres.1sg |
+| tú | you (one, familiar) | <bdi lang="es-Latn-CU">tú eres</bdi> | **ser** + pres + 2sg (in place of pres.1sg) |
+| usted | you (one, polite) | <bdi lang="es-Latn-CU">usted es</bdi> | **ser** + pres + 3sg (in place of pres.1sg) |
+| él | he | <bdi lang="es-Latn-CU">él es</bdi> | **ser** + pres + 3sg (in place of pres.1sg) |
+| ella | she | <bdi lang="es-Latn-CU">ella es</bdi> | **ser** + pres + 3sg (in place of pres.1sg) |
+| nosotros | we | <bdi lang="es-Latn-CU">nosotros somos</bdi> | **ser** + pres + 1pl (in place of pres.1sg) |
+| ustedes | you (several) | <bdi lang="es-Latn-CU">ustedes son</bdi> | **ser** + pres + 3pl (in place of pres.1sg) |
+| ellos | they | <bdi lang="es-Latn-CU">ellos son</bdi> | **ser** + pres + 3pl (in place of pres.1sg) |
+| el niño | the boy | <bdi lang="es-Latn-CU">el niño es</bdi> | **ser** + pres + 3sg (in place of pres.1sg) |
+| los niños | the children | <bdi lang="es-Latn-CU">los niños son</bdi> | **ser** + pres + 3pl (in place of pres.1sg) |
+| Marisol | Marisol | <bdi lang="es-Latn-CU">Marisol es</bdi> | **ser** + pres + 3sg (in place of pres.1sg) |
 
 ## tengo, tienes, tiene: tener (to have)
 
 | subject | | the phrase | the verb |
 |---|---|---|---|
-| yo | I | <bdi lang="es-Latn-CU">yo tengo</bdi> | **tener** + pres + 1sg |
-| tú | you (one, familiar) | <bdi lang="es-Latn-CU">tú tienes</bdi> | **tener** + pres + 2sg (in place of 1sg) |
-| usted | you (one, polite) | <bdi lang="es-Latn-CU">usted tiene</bdi> | **tener** + pres + 3sg (in place of 1sg) |
-| él | he | <bdi lang="es-Latn-CU">él tiene</bdi> | **tener** + pres + 3sg (in place of 1sg) |
-| ella | she | <bdi lang="es-Latn-CU">ella tiene</bdi> | **tener** + pres + 3sg (in place of 1sg) |
-| nosotros | we | <bdi lang="es-Latn-CU">nosotros tenemos</bdi> | **tener** + pres + 1pl (in place of 1sg) |
-| ustedes | you (several) | <bdi lang="es-Latn-CU">ustedes tienen</bdi> | **tener** + pres + 3pl (in place of 1sg) |
-| ellos | they | <bdi lang="es-Latn-CU">ellos tienen</bdi> | **tener** + pres + 3pl (in place of 1sg) |
-| el niño | the boy | <bdi lang="es-Latn-CU">el niño tiene</bdi> | **tener** + pres + 3sg (in place of 1sg) |
-| los niños | the children | <bdi lang="es-Latn-CU">los niños tienen</bdi> | **tener** + pres + 3pl (in place of 1sg) |
-| Marisol | Marisol | <bdi lang="es-Latn-CU">Marisol tiene</bdi> | **tener** + pres + 3sg (in place of 1sg) |
+| yo | I | <bdi lang="es-Latn-CU">yo tengo</bdi> | **tener** + pres.1sg |
+| tú | you (one, familiar) | <bdi lang="es-Latn-CU">tú tienes</bdi> | **tener** + pres + 2sg (in place of pres.1sg) |
+| usted | you (one, polite) | <bdi lang="es-Latn-CU">usted tiene</bdi> | **tener** + pres + 3sg (in place of pres.1sg) |
+| él | he | <bdi lang="es-Latn-CU">él tiene</bdi> | **tener** + pres + 3sg (in place of pres.1sg) |
+| ella | she | <bdi lang="es-Latn-CU">ella tiene</bdi> | **tener** + pres + 3sg (in place of pres.1sg) |
+| nosotros | we | <bdi lang="es-Latn-CU">nosotros tenemos</bdi> | **tener** + pres + 1pl (in place of pres.1sg) |
+| ustedes | you (several) | <bdi lang="es-Latn-CU">ustedes tienen</bdi> | **tener** + pres + 3pl (in place of pres.1sg) |
+| ellos | they | <bdi lang="es-Latn-CU">ellos tienen</bdi> | **tener** + pres + 3pl (in place of pres.1sg) |
+| el niño | the boy | <bdi lang="es-Latn-CU">el niño tiene</bdi> | **tener** + pres + 3sg (in place of pres.1sg) |
+| los niños | the children | <bdi lang="es-Latn-CU">los niños tienen</bdi> | **tener** + pres + 3pl (in place of pres.1sg) |
+| Marisol | Marisol | <bdi lang="es-Latn-CU">Marisol tiene</bdi> | **tener** + pres + 3sg (in place of pres.1sg) |
 
 ## hablé, hablaste, habló: hablar's preterite
 
 | subject | | the phrase | the verb |
 |---|---|---|---|
-| yo | I | <bdi lang="es-Latn-CU">yo hablé</bdi> | **hablar** + pret + 1sg |
-| tú | you (one, familiar) | <bdi lang="es-Latn-CU">tú hablaste</bdi> | **hablar** + pret + 2sg (in place of 1sg) |
-| usted | you (one, polite) | <bdi lang="es-Latn-CU">usted habló</bdi> | **hablar** + pret + 3sg (in place of 1sg) |
-| él | he | <bdi lang="es-Latn-CU">él habló</bdi> | **hablar** + pret + 3sg (in place of 1sg) |
-| ella | she | <bdi lang="es-Latn-CU">ella habló</bdi> | **hablar** + pret + 3sg (in place of 1sg) |
-| nosotros | we | <bdi lang="es-Latn-CU">nosotros hablamos</bdi> | **hablar** + pret + 1pl (in place of 1sg) |
-| ustedes | you (several) | <bdi lang="es-Latn-CU">ustedes hablaron</bdi> | **hablar** + pret + 3pl (in place of 1sg) |
-| ellos | they | <bdi lang="es-Latn-CU">ellos hablaron</bdi> | **hablar** + pret + 3pl (in place of 1sg) |
-| el niño | the boy | <bdi lang="es-Latn-CU">el niño habló</bdi> | **hablar** + pret + 3sg (in place of 1sg) |
-| los niños | the children | <bdi lang="es-Latn-CU">los niños hablaron</bdi> | **hablar** + pret + 3pl (in place of 1sg) |
-| Marisol | Marisol | <bdi lang="es-Latn-CU">Marisol habló</bdi> | **hablar** + pret + 3sg (in place of 1sg) |
+| yo | I | <bdi lang="es-Latn-CU">yo hablé</bdi> | **hablar** + pret.1sg |
+| tú | you (one, familiar) | <bdi lang="es-Latn-CU">tú hablaste</bdi> | **hablar** + pret.2sg (in place of pret.1sg) |
+| usted | you (one, polite) | <bdi lang="es-Latn-CU">usted habló</bdi> | **hablar** + pret.3sg (in place of pret.1sg) |
+| él | he | <bdi lang="es-Latn-CU">él habló</bdi> | **hablar** + pret.3sg (in place of pret.1sg) |
+| ella | she | <bdi lang="es-Latn-CU">ella habló</bdi> | **hablar** + pret.3sg (in place of pret.1sg) |
+| nosotros | we | <bdi lang="es-Latn-CU">nosotros hablamos</bdi> | **hablar** + pret.1pl (in place of pret.1sg) |
+| ustedes | you (several) | <bdi lang="es-Latn-CU">ustedes hablaron</bdi> | **hablar** + pret.3pl (in place of pret.1sg) |
+| ellos | they | <bdi lang="es-Latn-CU">ellos hablaron</bdi> | **hablar** + pret.3pl (in place of pret.1sg) |
+| el niño | the boy | <bdi lang="es-Latn-CU">el niño habló</bdi> | **hablar** + pret.3sg (in place of pret.1sg) |
+| los niños | the children | <bdi lang="es-Latn-CU">los niños hablaron</bdi> | **hablar** + pret.3pl (in place of pret.1sg) |
+| Marisol | Marisol | <bdi lang="es-Latn-CU">Marisol habló</bdi> | **hablar** + pret.3sg (in place of pret.1sg) |
 
 ## The noun phrase: the determiner and the adjective take the noun's values
 

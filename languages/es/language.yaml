@@ -6,7 +6,7 @@ provenance: {author: 'llm:claude@220c9909f93c', status: draft}
 varieties: [es-CU]
 registers: [formal, neutral, colloquial]
 dimensions:
-  VERB: [Mood, Tense, Person, Number, VerbForm, Gender, Polarity]
+  VERB: [Mood, Tense, Person, Number, VerbForm, Gender]
   AUX: [Mood, Tense, Person, Number, VerbForm]
   NOUN: [Number]
   ADJ: [Gender, Number]
@@ -35,12 +35,12 @@ bare:
 # every bound lexeme (the endings), and the words counted with them as the other courses' are: tener and the verbs
 # that take an infinitive (ir a, poder, querer, saber, deber, tener que), hay, gustar's pattern, hacer, the
 # pronominal adverbs (where, when, how, here, there, so) and the words of time, degree and focus.
-# Not 2pl: Spain's vosotros ending (habláis), which a Cuban course does not teach (ustedes hablan).
+# Not 2pl, fut.2pl or pret.2pl: Spain's vosotros endings (habláis, hablaréis, hablasteis), which a Cuban course does not teach (ustedes hablan).
 # Nabu's docs/rules/es-closed.md lists them with the unit that teaches each. REVIEW.
 closed:
   pos: [ADP, AUX, CCONJ, DET, NUM, PART, PRON, SCONJ]
   also: ['lexeme:ahora', 'lexeme:ahí', 'lexeme:allá', 'lexeme:anoche', 'lexeme:antes', 'lexeme:aquí', 'lexeme:así', 'lexeme:ayer', 'lexeme:bien', 'lexeme:cerca', 'lexeme:cuándo', 'lexeme:cuánto.adv', 'lexeme:cómo', 'lexeme:deber', 'lexeme:después', 'lexeme:donde', 'lexeme:dónde', 'lexeme:entonces', 'lexeme:gustar', 'lexeme:hacer', 'lexeme:hay', 'lexeme:hoy', 'lexeme:ir', 'lexeme:lejos', 'lexeme:mal', 'lexeme:mañana', 'lexeme:menos', 'lexeme:muy', 'lexeme:más', 'lexeme:mucho.adv', 'lexeme:no', 'lexeme:nunca', 'lexeme:poder', 'lexeme:pronto', 'lexeme:querer', 'lexeme:saber', 'lexeme:siempre', 'lexeme:también', 'lexeme:tampoco', 'lexeme:tan', 'lexeme:tarde', 'lexeme:temprano', 'lexeme:tener', 'lexeme:tener-que', 'lexeme:todavía', 'lexeme:ya']
-  except: ['lexeme:2pl', 'lexeme:bolá', 'lexeme:lo.art', 'lexeme:tanto']  # bolá, lo (the article) and tanto: said only in qué bolá, lo que and por lo tanto (phrases, ADR 0170)
+  except: ['lexeme:2pl', 'lexeme:fut.2pl', 'lexeme:pret.2pl', 'lexeme:bolá', 'lexeme:lo.art', 'lexeme:tanto']  # bolá, lo (the article) and tanto: said only in qué bolá, lo que and por lo tanto (phrases, ADR 0170)
 # What a word requires before it is whole (ADR 0158; notes/rules.md): a verb or an auxiliary its form (a tense or
 # mood, the command, the participle, the gerund, the infinitive), a tense or mood then a number, and in the present,
 # the preterite and the future a person (the imperfect, the conditional and the subjunctive leave it out where I and
@@ -237,9 +237,9 @@ rules:
 - id: 'rule:es-reflexive'
   name: {en: "a reflexive verb's se"}
   branches: {apart: {en: "se is its own word beside the verb's forms (levantarse, me levanto)"}}
-- id: 'rule:es-participle'
-  name: {en: "the past participle"}
-  branches: {ad: {en: "-ar becomes -ad- (hablar, hablado)"}, id: {en: "-er and -ir become -id- (comer, comido; vivir, vivido)"}}
+- id: 'rule:es-theme'
+  name: {en: "the vowel of an -ir verb"}
+  branches: {i-e: {en: "i is e where it is not stressed (vivimos, vive, vives)"}, ii: {en: "two i's are one (vivís)"}}
 - id: 'rule:es-stem'
   name: {en: "a verb's stem"}
   branches: {drop: {en: "the infinitive without -ar, -er or -ir (hablar, habl-o)"}, future: {en: "-ír loses its accent before the future's endings (oír, oiré)"}}
@@ -284,7 +284,7 @@ rules:
   branches: {ii: {en: "two i's are one (freír, frió)"}, j: {en: "no i after j (decir, dijeron)"}}
 - id: 'rule:es-accent'
   name: {en: "the written accent"}
-  branches: {hiatus: {en: "í after a vowel (leer, leímos)"}, monosyllable: {en: "no accent on a word of one syllable (ver, vi, vio)"}, enclitic: {en: "an accent once a pronoun is joined on (echa, échale)"}}
+  branches: {hiatus: {en: "í after a vowel (leer, leímos)"}, we: {en: "an accent on the third syllable from the end (hablábamos, comiéramos)"}, vosotros: {en: "an accent before -is (habláis, coméis)"}, monosyllable: {en: "no accent on a word of one syllable (ver, vi, vio)"}, enclitic: {en: "an accent once a pronoun is joined on (echa, échale)"}}
 labels:
 - {feats: {Mood: Ind, Number: Sing, Person: '1', Tense: Pres, VerbForm: Fin}, gloss: {en: 'present tense: I (yo)'}, notes: {en: 'Estoy, soy, me llamo: I am, I''m called.'}, was: 'form:pres-1s'}
 - {feats: {Mood: Ind, Number: Sing, Person: '2', Tense: Pres, VerbForm: Fin}, gloss: {en: 'present tense: you (tú)'}, notes: {en: '¿Cómo estás? ¿Tú eres de Cuba?'}, was: 'form:pres-2s'}
@@ -304,14 +304,11 @@ labels:
 - {feats: {Mood: Ind, Number: Plur, Person: '3', Tense: Past, VerbForm: Fin}, gloss: {en: 'past tense (preterite): they, you all (ellos, ustedes)'}, notes: {en: '-aron, -ieron: compraron, comieron. Irregular: fueron, hicieron, tuvieron, vieron.'}, was: 'form:pret-3p'}
 - {feats: {Mood: Ind, Tense: Imp, VerbForm: Fin}, gloss: {en: 'imperfect: was …ing, used to (hablaba, comía, era, iba)'}, notes: {en: 'For what used to happen or was going on, and to describe the past: cuando era niño, vivía en Hialeah. -aba for -ar verbs (jugaba; the we form writes an accent: jugábamos), -ía for -er and -ir verbs (tenía, vivía: always an accent on the í). Only three are irregular: era (ser), iba (ir), veía (ver). Hay becomes había, there was or there were. Many say habían muchos niños; it is written había, singular.'}, was: 'form:impf'}
 - {feats: {Mood: Imp, Number: Sing, Person: '2', VerbForm: Fin}, gloss: {en: 'command, tú (¡habla!, ¡come!, ¡ven!)'}, notes: {en: 'Like the él form of the present: pica, echa, revuelve, fríe. Irregular: ven, pon, haz, di, sal, ten, ve. With a pronoun on the end it takes a written accent: échale, cómelos. Haz (do!) is not has (you have).'}, was: 'form:imp-tu'}
-- {feats: {Mood: Imp, Person: '3', VerbForm: Fin}, gloss: {en: 'command, usted or ustedes (¡hable!, ¡coman!)'}, notes: {en: '-ar verbs take e, -er and -ir verbs take a: pique, eche; coma, abra. Ustedes adds n: coman, vengan. Irregular: venga, ponga, haga. For elders and strangers (doña Ofelia), and for more than one person.'}, was: 'form:imp-ud'}
-- {feats: {Mood: Imp, Polarity: Neg, VerbForm: Fin}, gloss: {en: 'negative command (¡no hables!, ¡no coma!)'}, notes: {en: 'Tú: no eches, no abras, no revuelvas (the vowel swaps and an s is added). Usted: no eche, no abra. Spelling changes: no piques (c to qu), no pongas, no hagas.'}, was: 'form:imp-neg'}
 - {feats: {Tense: Past, VerbForm: Part}, gloss: {en: 'past participle (hablado, comido, hecho; he hablado)'}, notes: {en: '-ado for -ar verbs, -ido for -er and -ir verbs: jugado, comido, vivido. Cubans often drop the d (jugao, comío, ponchao); it is always written. Irregular: visto, hecho, dicho, vuelto, puesto, escrito. Hecho (done) has an h; echo (I throw) has none. After haber it never changes: Lili ha jugado, ellas han jugado.'}, was: 'form:part'}
 - {feats: {Mood: Cnd, VerbForm: Fin}, gloss: {en: 'conditional: would (hablaría, podría)'}, notes: {en: 'The infinitive plus -ía, always with its accent: hablaría, comería, iría. Some stems shorten as in the future: podría, tendría, haría, vendría. Me gustaría, ¿podría…? and ¿sería posible…? are the polite way to ask.'}, was: 'form:cond'}
 - {feats: {Mood: Sub, Tense: Imp, VerbForm: Fin}, gloss: {en: 'imperfect subjunctive (si hablara, si tuviera)'}, notes: {en: 'Here only quisiera, I would like: the politest way to ask (quisiera una cita). Units 27 and 28 teach the rest.'}, was: 'form:subj-past'}
 - {feats: {Mood: Ind, Tense: Fut, VerbForm: Fin}, gloss: {en: 'future: will (hablará, será)'}, notes: {en: 'Endings on the whole infinitive: hablaré, hablarás, hablará, hablaremos, hablarán. All but -emos carry an accent, and hablara without it is another tense. Some stems shorten: tendré, vendré, haré, podré; hay becomes habrá. In everyday Cuban speech voy a + infinitive is more common, and the future also guesses: ¿Qué hora será? I wonder what time it is.'}, was: 'form:fut'}
 - {feats: {Mood: Sub, Tense: Pres, VerbForm: Fin}, gloss: {en: 'present subjunctive (que hable, que coma)'}, notes: {en: 'After a wish, a hope, advice or a purpose aimed at someone else (quiero que, espero que, ojalá, te aconsejo que, es importante que, para que), the verb swaps its vowel: -ar verbs take e (hable, hables, hablen), -er and -ir verbs take a (coma, viva). The stem is the yo form''s: tengo, tenga; hago, haga; digo, diga; vengo, venga. Sea, esté, vaya and sepa are irregular. Spelling keeps the sound: llegue, saque. Heritage speakers often keep the present (quiero que tú vienes); written Spanish needs quiero que vengas. With one subject there is no que: quiero ir.'}, was: 'form:subj'}
-- {feats: {Mood: Imp, Number: Sing, Person: '2', Polarity: Neg, VerbForm: Fin}, gloss: {en: 'negative command (¡no hables!, ¡no coma!)'}, notes: {en: 'Tú: no eches, no abras, no revuelvas (the vowel swaps and an s is added). Usted: no eche, no abra. Spelling changes: no piques (c to qu), no pongas, no hagas.'}, was: 'form:imp-neg'}
 - {feats: {Gender: Fem, Number: Plur, Tense: Past, VerbForm: Part}, gloss: {en: 'past participle (hablado, comido, hecho; he hablado)'}, notes: {en: '-ado for -ar verbs, -ido for -er and -ir verbs: jugado, comido, vivido. Cubans often drop the d (jugao, comío, ponchao); it is always written. Irregular: visto, hecho, dicho, vuelto, puesto, escrito. Hecho (done) has an h; echo (I throw) has none. After haber it never changes: Lili ha jugado, ellas han jugado.'}, was: 'form:part'}
 - {feats: {Gender: Masc, Number: Plur, Tense: Past, VerbForm: Part}, gloss: {en: 'past participle (hablado, comido, hecho; he hablado)'}, notes: {en: '-ado for -ar verbs, -ido for -er and -ir verbs: jugado, comido, vivido. Cubans often drop the d (jugao, comío, ponchao); it is always written. Irregular: visto, hecho, dicho, vuelto, puesto, escrito. Hecho (done) has an h; echo (I throw) has none. After haber it never changes: Lili ha jugado, ellas han jugado.'}, was: 'form:part'}
 - {feats: {Gender: Fem, Number: Sing, Tense: Past, VerbForm: Part}, gloss: {en: 'past participle (hablado, comido, hecho; he hablado)'}, notes: {en: '-ado for -ar verbs, -ido for -er and -ir verbs: jugado, comido, vivido. Cubans often drop the d (jugao, comío, ponchao); it is always written. Irregular: visto, hecho, dicho, vuelto, puesto, escrito. Hecho (done) has an h; echo (I throw) has none. After haber it never changes: Lili ha jugado, ellas han jugado.'}, was: 'form:part'}
@@ -381,7 +378,8 @@ classes:
 # of them in NFC), with + a boundary the form stores: a reflexive verb's se (levantar+se), its citation's clitic,
 # written as a word of its own beside a finite form. es-Latn/standard's `spell` is the identity. Sets: C a consonant
 # letter (y too, as the plural counts it: rey, reyes), NGQ one other than g and q (after which u is no vowel), V the
-# vowel an ending after a stressed stem has (a, e, o), U an unaccented vowel, AV any vowel.
+# vowel an ending after a stressed stem has (a, e, o), U an unaccented vowel, AV any vowel,
+# P the consonant of me, te and se.
 notation:
   sets:
     C: "[bcdfghjklmnñpqrstvwxyz]"
@@ -389,26 +387,29 @@ notation:
     V: "[aeo]"
     U: "[aeiou]"
     AV: "[aeiouáéíóúü]"
-# Rules in a lexicon (spec/rules.md; notes/rules.md): es's words are made by merging lexemes (ADR 0158): a
-# verb's tense or mood (a zero: pres, impf, pret, fut, cond, subj, subj.impf, imp), then its person's ending (1sg …
-# 3pl, or sg.verb where the course leaves the person out: hablaba, hablaría), each allomorph chosen by the tense the
-# word has, the lemma's -ar, -er or -ir, and a strong past's class; ger, part, inf; a noun's number (sg, pl), an
-# agreeing word's gender then number (masc, fem, neut). They were the realisation rules (2026-11-25), written as
-# allomorphs rule by rule in the order the rules were tried; each names the rule and branch it was. Every branch and
-# rewrite is REVIEW until the owner signs it off. Sources: the standard paradigms of the RAE and ASALE (Nueva
-# gramática, 2009, chapters 3-4; Ortografía, 2010, chapter 3 for the accents): no Spanish grammar is in the reference
-# library, so no page is cited; the course's own forms where it writes them.
+    P: "[mts]"
+# Rules in a lexicon (spec/rules.md; notes/rules.md): es's words are made by merging lexemes (ADR 0158), and no ending is
+# chosen by another (ADR 0167): a tense or mood with its own vowel (pres, impf, fut, cond, subj, subj.impf: habl-a-,
+# habl-aba-), then its person's one ending (2sg -s, 1pl -mos, 3pl -n; 3sg and sg.verb none); and where the two are one
+# ending that no sound explains, one lexeme (pres.1sg -o, fut.1sg -é, fut.1pl -emos, the whole preterite, imp.2sg). An
+# ending varies only by the lemma's -ar, -er or -ir and a strong past's class; ger, part, inf; a noun's number (sg, pl), an
+# agreeing word's gender then number (masc, fem, neut). Every branch and rewrite is REVIEW until the owner signs it off.
+# Sources: the standard paradigms of the RAE and ASALE (Nueva gramática, 2009, chapters 3-4; Ortografía, 2010, chapter 3
+# for the accents): no Spanish grammar is in the reference library, so no page is cited; the course's own forms where it
+# writes them.
 # The rewrites, in order, each once over the whole form. The contexts of a stressed stem: its last vowel before one to
 # three consonants and an ending of one syllable (-o, -a, -e, -as, -es, -an, -en): Spanish stresses a word that ends
 # in a vowel, n or s on its next-to-last syllable (the RAE's rule; orthographies/es-Latn.standard.yaml `stress`).
 phonology:
 - {id: 'rule:es-reflexive', branch: apart, find: "+se+", to: "+"}  # a verb cited with se writes it as a word of its own beside its forms (me levanto; mudarme)
-- {id: 'rule:es-participle', branch: id, when: {feats: {VerbForm: Part}}, find: "[eií]r+", to: "+id+"}  # comido, vivido, oído (first: -ad- would leave esperar's er+ for it)
-- {id: 'rule:es-participle', branch: ad, when: {feats: {VerbForm: Part}}, find: "ar+", to: "+ad+"}  # hablado
 # The infinitive's -ar, -er or -ir gives way to the ending, but where the future and the conditional stand on it.
 - {id: 'rule:es-stem', branch: drop, when: {feats: {Mood: 'Ind,Sub', Tense: 'Imp,Past,Pres'}}, find: "[aeií]r+", to: "+"}
 - {id: 'rule:es-stem', branch: drop, when: {feats: {Mood: Imp}}, find: "[aeií]r+", to: "+"}
-- {id: 'rule:es-stem', branch: drop, when: {feats: {VerbForm: Ger}}, find: "[aeií]r+", to: "+"}
+- {id: 'rule:es-stem', branch: drop, when: {feats: {VerbForm: 'Ger,Part'}}, find: "[aeií]r+", to: "+"}
+# An -ir verb's vowel is i under the stress (vivimos) and e in an unstressed last syllable (vive, vives, viven); vosotros's -is
+# and the vowel are one í (vivís).
+- {id: 'rule:es-theme', branch: i-e, when: {endsIn: "[ií]r", feats: {Mood: Ind, Tense: Pres}}, find: "+i", before: ["#", "+s#", "+n#"], to: "+e"}
+- {id: 'rule:es-theme', branch: ii, when: {endsIn: "[ií]r", feats: {Mood: Ind, Tense: Pres}}, find: "+i+i", before: "s#", to: "+í"}
 - {id: 'rule:es-stem', branch: future, when: {feats: {Tense: Fut}}, find: "ír+", to: "ir+"}  # oír, oiré: the infinitive's accent goes
 - {id: 'rule:es-stem', branch: future, when: {feats: {Mood: Cnd}}, find: "ír+", to: "ir+"}  # oiría
 # The future's and the conditional's stems of two classes (the NGLE): the infinitive's e or i is d (tener+é,
@@ -419,29 +420,25 @@ phonology:
 - {id: 'rule:es-future-stem', branch: syncope, when: {class: fut-syncope, feats: {Mood: Cnd}}, find: "er+", to: "r+"}  # podría
 # estar: -oy for I, and the ending stressed (an ending of one vowel, alone or before s or n, takes its accent).
 - {id: 'rule:es-oy', branch: oy, when: {class: oy, feats: {Mood: Ind, Tense: Pres, Person: '1', Number: Sing}}, find: "+o", at: end, to: "+oy"}  # estoy
-- {id: 'rule:es-end-stress', branch: a, when: {class: end-stress, feats: {Tense: Pres}}, find: "+a", before: ["#", "s#", "n#"], to: "+á"}  # estás, está, están
-- {id: 'rule:es-end-stress', branch: e, when: {class: end-stress, feats: {Tense: Pres}}, find: "+e", before: ["#", "s#", "n#"], to: "+é"}  # esté, estés, estén
-- {id: 'rule:es-end-stress', branch: a, when: {class: end-stress, feats: {Mood: Imp}}, find: "+a", before: ["#", "s#", "n#"], to: "+á"}  # ¡está quieto!
-- {id: 'rule:es-end-stress', branch: e, when: {class: end-stress, feats: {Mood: Imp}}, find: "+e", before: ["#", "s#", "n#"], to: "+é"}  # no estés, esté usted
+- {id: 'rule:es-end-stress', branch: a, when: {class: end-stress, feats: {Tense: Pres}}, find: "+a", before: ["#", "+s#", "+n#"], to: "+á"}  # estás, está, están
+- {id: 'rule:es-end-stress', branch: e, when: {class: end-stress, feats: {Tense: Pres}}, find: "+e", before: ["#", "+s#", "+n#"], to: "+é"}  # esté, estés, estén
+- {id: 'rule:es-end-stress', branch: a, when: {class: end-stress, feats: {Mood: Imp}}, find: "+a", before: ["#", "+s#", "+n#"], to: "+á"}  # ¡está quieto!
 - {id: 'rule:es-short-imperative', branch: drop, when: {class: short-imperative, feats: {Mood: Imp, Person: '2', Number: Sing}}, find: "+e", before: ["#", "+"], to: ""}  # ten, pon, ven, sal
 - {id: 'rule:es-short-imperative', branch: z, when: {class: short-imperative, feats: {Mood: Imp, Person: '2', Number: Sing}}, find: "c", at: end, to: "z"}  # haz: a final c's sound is written z
 # -go: in the present (indicative and subjunctive) and the commands, before an ending in a or o (not the strong past's vino).
 - {id: 'rule:es-go', branch: g, when: {class: go, feats: {Tense: Pres}}, find: "+", after: "[ln]", before: "[aoá]", to: "+g"}  # tengo, salgo, tenga
-- {id: 'rule:es-go', branch: g, when: {class: go, feats: {Mood: Imp}}, find: "+", after: "[ln]", before: "[aoá]", to: "+g"}  # venga, no salgas
 - {id: 'rule:es-go', branch: c, when: {class: go, feats: {Tense: Pres}}, find: "c+", before: "[aoá]", to: "g+"}  # hago, digo
-- {id: 'rule:es-go', branch: c, when: {class: go, feats: {Mood: Imp}}, find: "c+", before: "[aoá]", to: "g+"}  # haga, díganme
 - {id: 'rule:es-go', branch: ig, when: {class: go, feats: {Tense: Pres}}, find: "+", after: "[aeo]", before: "[aoá]", to: "+ig"}  # traigo, caigo, oigo
-- {id: 'rule:es-go', branch: ig, when: {class: go, feats: {Mood: Imp}}, find: "+", after: "[aeo]", before: "[aoá]", to: "+ig"}  # oigan
-- {id: 'rule:es-stem-change', branch: e-ie, when: {class: e-ie}, find: "e", before: ["{C}+{V}#", "{C}+{V}s#", "{C}+{V}n#", "{C}{C}+{V}#", "{C}{C}+{V}s#", "{C}{C}+{V}n#", "{C}{C}{C}+{V}#", "{C}{C}{C}+{V}s#", "{C}{C}{C}+{V}n#", "{C}+{V}+", "{C}+{V}s+", "{C}+{V}n+", "{C}{C}+{V}+", "{C}{C}+{V}s+", "{C}{C}+{V}n+", "{C}{C}{C}+{V}+", "{C}{C}{C}+{V}s+", "{C}{C}{C}+{V}n+"], to: "ie"}  # pienso, quieres, tienen
-- {id: 'rule:es-stem-change', branch: o-ue, when: {class: o-ue}, find: "o", before: ["{C}+{V}#", "{C}+{V}s#", "{C}+{V}n#", "{C}{C}+{V}#", "{C}{C}+{V}s#", "{C}{C}+{V}n#", "{C}{C}{C}+{V}#", "{C}{C}{C}+{V}s#", "{C}{C}{C}+{V}n#", "{C}+{V}+", "{C}+{V}s+", "{C}+{V}n+", "{C}{C}+{V}+", "{C}{C}+{V}s+", "{C}{C}+{V}n+", "{C}{C}{C}+{V}+", "{C}{C}{C}+{V}s+", "{C}{C}{C}+{V}n+"], to: "ue"}  # puedo, vuelve, encuentres
-- {id: 'rule:es-stem-change', branch: u-ue, when: {class: u-ue}, find: "u", before: ["{C}+{V}#", "{C}+{V}s#", "{C}+{V}n#", "{C}{C}+{V}#", "{C}{C}+{V}s#", "{C}{C}+{V}n#", "{C}+{V}+", "{C}+{V}s+", "{C}+{V}n+", "{C}{C}+{V}+", "{C}{C}+{V}s+", "{C}{C}+{V}n+"], to: "ue"}  # juego
-- {id: 'rule:es-stem-change', branch: e-i, when: {class: e-i}, find: "e", before: ["+{V}#", "+{V}s#", "+{V}n#", "{C}+{V}#", "{C}+{V}s#", "{C}+{V}n#", "{C}{C}+{V}#", "{C}{C}+{V}s#", "{C}{C}+{V}n#", "{C}u+{V}#", "{C}u+{V}s#", "{C}u+{V}n#", "+{V}+", "+{V}s+", "+{V}n+", "{C}+{V}+", "{C}+{V}s+", "{C}+{V}n+", "{C}{C}+{V}+", "{C}{C}+{V}s+", "{C}{C}+{V}n+", "{C}u+{V}+", "{C}u+{V}s+", "{C}u+{V}n+"], to: "i"}  # pido, dice, consigue, fríe
-- {id: 'rule:es-stem-change', branch: hiatus, when: {class: hiatus, feats: {Mood: 'Imp,Ind,Sub'}}, find: "[iu]", before: ["+{V}#", "+{V}s#", "+{V}n#", "{C}+{V}#", "{C}+{V}s#", "{C}+{V}n#", "+{V}+", "+{V}s+", "+{V}n+", "{C}+{V}+", "{C}+{V}s+", "{C}+{V}n+"], map: {i: "í", u: "ú"}}  # reúne, envío
+- {id: 'rule:es-stem-change', branch: e-ie, when: {class: e-ie}, find: "e", before: ["{C}+{V}#", "{C}+{V}+s#", "{C}+{V}+n#", "{C}+{V}+n+", "{C}+{V}+l", "{C}+{V}+{P}e", "{C}+{V}+nos", "{C}{C}+{V}#", "{C}{C}+{V}+s#", "{C}{C}+{V}+n#", "{C}{C}+{V}+n+", "{C}{C}+{V}+l", "{C}{C}+{V}+{P}e", "{C}{C}+{V}+nos", "{C}{C}{C}+{V}#", "{C}{C}{C}+{V}+s#", "{C}{C}{C}+{V}+n#", "{C}{C}{C}+{V}+n+", "{C}{C}{C}+{V}+l", "{C}{C}{C}+{V}+{P}e", "{C}{C}{C}+{V}+nos"], to: "ie"}  # pienso, quieres, tienen
+- {id: 'rule:es-stem-change', branch: o-ue, when: {class: o-ue}, find: "o", before: ["{C}+{V}#", "{C}+{V}+s#", "{C}+{V}+n#", "{C}+{V}+n+", "{C}+{V}+l", "{C}+{V}+{P}e", "{C}+{V}+nos", "{C}{C}+{V}#", "{C}{C}+{V}+s#", "{C}{C}+{V}+n#", "{C}{C}+{V}+n+", "{C}{C}+{V}+l", "{C}{C}+{V}+{P}e", "{C}{C}+{V}+nos", "{C}{C}{C}+{V}#", "{C}{C}{C}+{V}+s#", "{C}{C}{C}+{V}+n#", "{C}{C}{C}+{V}+n+", "{C}{C}{C}+{V}+l", "{C}{C}{C}+{V}+{P}e", "{C}{C}{C}+{V}+nos"], to: "ue"}  # puedo, vuelve, encuentres
+- {id: 'rule:es-stem-change', branch: u-ue, when: {class: u-ue}, find: "u", before: ["{C}+{V}#", "{C}+{V}+s#", "{C}+{V}+n#", "{C}+{V}+n+", "{C}+{V}+l", "{C}+{V}+{P}e", "{C}+{V}+nos", "{C}{C}+{V}#", "{C}{C}+{V}+s#", "{C}{C}+{V}+n#", "{C}{C}+{V}+n+", "{C}{C}+{V}+l", "{C}{C}+{V}+{P}e", "{C}{C}+{V}+nos"], to: "ue"}  # juego
+- {id: 'rule:es-stem-change', branch: e-i, when: {class: e-i}, find: "e", before: ["+{V}#", "+{V}+s#", "+{V}+n#", "+{V}+n+", "+{V}+l", "+{V}+{P}e", "+{V}+nos", "{C}+{V}#", "{C}+{V}+s#", "{C}+{V}+n#", "{C}+{V}+n+", "{C}+{V}+l", "{C}+{V}+{P}e", "{C}+{V}+nos", "{C}{C}+{V}#", "{C}{C}+{V}+s#", "{C}{C}+{V}+n#", "{C}{C}+{V}+n+", "{C}{C}+{V}+l", "{C}{C}+{V}+{P}e", "{C}{C}+{V}+nos", "{C}u+{V}#", "{C}u+{V}+s#", "{C}u+{V}+n#", "{C}u+{V}+n+", "{C}u+{V}+l", "{C}u+{V}+{P}e", "{C}u+{V}+nos"], to: "i"}  # pido, dice, consigue, fríe
+- {id: 'rule:es-stem-change', branch: hiatus, when: {class: hiatus, feats: {Mood: 'Imp,Ind,Sub'}}, find: "[iu]", before: ["+{V}#", "+{V}+s#", "+{V}+n#", "+{V}+n+", "+{V}+l", "+{V}+{P}e", "+{V}+nos", "{C}+{V}#", "{C}+{V}+s#", "{C}+{V}+n#", "{C}+{V}+n+", "{C}+{V}+l", "{C}+{V}+{P}e", "{C}+{V}+nos"], map: {i: "í", u: "ú"}}  # reúne, envío
 # A pronoun joined to a command leaves its stress where it was (dígame, cuéntame): each context also stands before one.
 # -ir verbs raise a stem's e or o before an ending in a (unstressed), ie or ió: pidió, sintió, durmiendo, sintamos.
-- {id: 'rule:es-raising', branch: e-i, when: {class: e-i}, find: "e", before: ["+am", "+á", "+ie", "+ió", "{C}+am", "{C}+á", "{C}+ie", "{C}+ió", "{C}{C}+am", "{C}{C}+á", "{C}{C}+ie", "{C}{C}+ió", "{C}u+am", "{C}u+á", "{C}u+ie", "{C}u+ió", "+ié", "{C}+ié", "{C}{C}+ié", "{C}u+ié"], to: "i"}
-- {id: 'rule:es-raising', branch: e-i, when: {class: e-ie, endsIn: "[ií]r"}, find: "e", before: ["{C}+am", "{C}+á", "{C}+ie", "{C}+ió", "{C}{C}+am", "{C}{C}+á", "{C}{C}+ie", "{C}{C}+ió", "{C}+ié", "{C}{C}+ié"], to: "i"}
-- {id: 'rule:es-raising', branch: o-u, when: {class: o-ue, endsIn: "[ií]r"}, find: "o", before: ["{C}+am", "{C}+á", "{C}+ie", "{C}+ió", "{C}{C}+am", "{C}{C}+á", "{C}{C}+ie", "{C}{C}+ió", "{C}+ié", "{C}{C}+ié"], to: "u"}
+- {id: 'rule:es-raising', branch: e-i, when: {class: e-i}, find: "e", before: ["+a+mo", "+a+i", "+ie", "+ió", "{C}+a+mo", "{C}+a+i", "{C}+ie", "{C}+ió", "{C}{C}+a+mo", "{C}{C}+a+i", "{C}{C}+ie", "{C}{C}+ió", "{C}u+a+mo", "{C}u+a+i", "{C}u+ie", "{C}u+ió", "+ié", "{C}+ié", "{C}{C}+ié", "{C}u+ié"], to: "i"}
+- {id: 'rule:es-raising', branch: e-i, when: {class: e-ie, endsIn: "[ií]r"}, find: "e", before: ["{C}+a+mo", "{C}+a+i", "{C}+ie", "{C}+ió", "{C}{C}+a+mo", "{C}{C}+a+i", "{C}{C}+ie", "{C}{C}+ió", "{C}+ié", "{C}{C}+ié"], to: "i"}
+- {id: 'rule:es-raising', branch: o-u, when: {class: o-ue, endsIn: "[ií]r"}, find: "o", before: ["{C}+a+mo", "{C}+a+i", "{C}+ie", "{C}+ió", "{C}{C}+a+mo", "{C}{C}+a+i", "{C}{C}+ie", "{C}{C}+ió", "{C}+ié", "{C}{C}+ié"], to: "u"}
 - {id: 'rule:es-zco', branch: zc, when: {class: zco}, find: "c+", before: "[aoá]", to: "zc+"}  # conozco, agradezca
 # The plural: -s after a vowel and after a consonant other than d l j n r s x y z ch (a loan: shoppings); -es after those; nothing on a word whose last syllable is unstressed and ends in s
 # or x (los jueves); -es after a stressed í or ú (ajíes: the RAE also takes ajís; REVIEW). With it the stress stays where
@@ -471,7 +468,12 @@ phonology:
 - {id: 'rule:es-merge', branch: j, when: {class: strong}, find: "j+i", before: "[eé]", to: "j+"}  # dijeron, trajera, dijéramos
 # Accents (the Ortografía, chapter 3): an i stressed beside a vowel (leímos, oído, freímos, fríe); a monosyllable none
 # (vi, vio, frio, crie); an imperative's stressed vowel where a pronoun is joined to it (échale).
-- {id: 'rule:es-accent', branch: hiatus, find: "+i", after: "[aeo]", before: ["mos", "ste", "d", "s#"], to: "+í"}
-- {id: 'rule:es-accent', branch: hiatus, when: {class: e-i}, find: "i", before: ["+{V}#", "+{V}s#", "+{V}n#"], map: {i: "í"}}
+- {id: 'rule:es-accent', branch: hiatus, find: "+i", after: "[aeo]", before: ["mos", "+mos", "ste", "d"], to: "+í"}
+- {id: 'rule:es-accent', branch: hiatus, when: {class: e-i}, find: "i", before: ["+{V}#", "+{V}+s#", "+{V}+n#"], map: {i: "í"}}
 - {id: 'rule:es-accent', branch: monosyllable, find: "[íóé]", at: end, after: ["#{C}+", "#{C}+i", "#{C}i+", "#{C}{C}i+"], map: {"í": i, "ó": o, "é": e}}
-- {id: 'rule:es-accent', branch: enclitic, when: {feats: {Mood: Imp}}, find: "{U}", before: ["{C}+{V}+.", "{C}{C}+{V}+.", "{C}{C}{C}+{V}+.", "{C}+{V}n+.", "{C}{C}+{V}n+.", "{C}{C}{C}+{V}n+."], map: {a: "á", e: "é", i: "í", o: "ó", u: "ú"}}
+- {id: 'rule:es-accent', branch: enclitic, when: {feats: {Mood: 'Imp,Sub'}}, find: "{U}", before: ["{C}+{V}+n+", "{C}+{V}+l", "{C}+{V}+{P}e", "{C}+{V}+nos", "{C}{C}+{V}+n+", "{C}{C}+{V}+l", "{C}{C}+{V}+{P}e", "{C}{C}+{V}+nos", "{C}{C}{C}+{V}+n+", "{C}{C}{C}+{V}+l", "{C}{C}{C}+{V}+{P}e", "{C}{C}{C}+{V}+nos"], map: {a: "á", e: "é", i: "í", o: "ó", u: "ú"}}
+# The stress stays on the vowel after the stem before -mos and -is: written on the third syllable from the end (hablábamos,
+# comiéramos) and before a final -is (habláis, coméis).
+- {id: 'rule:es-accent', branch: we, when: {feats: {Number: Plur, Person: '1'}}, find: "a", after: "+", before: ["ba+mos#", "ra+mos#"], to: "á"}
+- {id: 'rule:es-accent', branch: we, when: {feats: {Number: Plur, Person: '1'}}, find: "e", after: ["+", "+i", "+y"], before: "ra+mos#", to: "é"}
+- {id: 'rule:es-accent', branch: vosotros, when: {feats: {Number: Plur, Person: '2'}}, find: "[ae]", after: ["+", "+g", "+ig"], before: "+is#", map: {a: "á", e: "é"}}

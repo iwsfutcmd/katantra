@@ -61,6 +61,46 @@ status draft) until the owner signs it off.
 - A reflexive verb's form is `levantar+se`: spelled `levantarse` (its lemma); the rules read `levantar` (engine
   change 1) and `rule:es-reflexive` drops `+se` before an ending or a joined pronoun (me levanto; mudarme).
 
+## No ending chosen by its neighbour (ADR 0167, #9, 2026-12-28)
+
+This replaces what the sections below say of the verb's endings, the negative and polite commands and the participle.
+105 allomorphs read another lexeme of their word (the person's endings read the tense); now none does (`npm run neighbours`).
+
+| | -ar | -er | -ir | then |
+|---|---|---|---|---|
+| `pres` | a | e | i | 2sg -s, 3sg nothing, 1pl -mos, 2pl -is, 3pl -n |
+| `impf` | aba | ía | ía | sg.verb nothing, the rest as above |
+| `subj` | e | a | a | the same |
+| `subj.impf` | ara | iera | iera | the same (-iera after every strong stem) |
+| `cond` | ía | ía | ía | the same, on the infinitive |
+| `fut` | á | á | á | 2sg, 3sg, 3pl, on the infinitive |
+
+**One lexeme for tense and person, and why sound does not explain it** (the owner's condition, 2026-12-22):
+
+- `pres.1sg` -o. It stands where the others have the verb's vowel: *hablo*, not *habla* and an ending. A word may end in
+  that vowel with nothing after it (*habla* itself), so no sound turns it into -o.
+- `fut.1sg` -é, `fut.1pl` -emos (and `fut.2pl` -éis): *hablaré* and *hablará* both end the word after a person that writes
+  nothing, yet their vowels differ; *hablaremos* stands beside *hablábamos*, whose a stays before the same -mos.
+- `pret.1sg` … `pret.3pl`: nothing is shared by -é, -aste, -ó, -amos, -aron that a tense could own, and none of the persons is
+  the ending it is elsewhere (-ste, never -s; -ron, never -n alone).
+- `imp.2sg`: *habla*, *come* are the present's third person in sound, but the short ones (*ten*, *pon*, *haz*) are not, and
+  a person of its own (2sg -s) is what it lacks.
+
+**Sound, so one lexeme still:** -ir's i is e in an unstressed last syllable (`rule:es-theme|i-e`: *vivimos*, *vive*, *vives*),
+and with -is one í (`|ii`: *vivís*); the accents of *hablábamos*, *comiéramos* (`rule:es-accent|we`) and *habláis*
+(`|vosotros`) are where the stress falls. The o of *estos*, *unos* stands before the plural's s, and the article is *el*
+before *agua* only where no s stands between (*las aguas*): both read what is beside them as written, not its number.
+
+**Gone:** `1sg` (no word is left that writes it: the persons it had are the three above, and where I and he are said alike the
+verb takes `sg.verb`, which says neither), `pret`, `imp`, `neg`. A command with *no*, and any for usted, ustedes or nosotros,
+is the present subjunctive (*no hables*, *hable*, *coman*): `subj` and its person; so me, te, se, lo, le and nos join it too
+(*díganme*). The participle is -ado, -ido in every cell, `masc` nothing, `fem` its -o become -a, as *bueno*; an irregular one is
+listed whole (*escrito*, on which *escrita* and *escritos* are made).
+
+Checked by writing all 15,472 cells (every verb in every tense and person, its commands with a pronoun joined, every
+agreeing word) before and after: 213 differ, each wrong before and right now (*no habléis* for *hable*, *vayamos* for *amos*, *hayan*
+for *haban*, *no estés* where there was none). REVIEW, every cut.
+
 ## Rules named, on two words (#47, 2026-12-18)
 
 Every rewrite has a branch (es-reflexive `apart`, es-stem `drop`, es-oy `oy`, es-short-imperative `drop`,

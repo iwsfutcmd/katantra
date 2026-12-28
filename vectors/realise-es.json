@@ -13,10 +13,7 @@
       "base": true
      },
      {
-      "lexeme": "imp"
-     },
-     {
-      "lexeme": "2sg"
+      "lexeme": "imp.2sg"
      },
      {
       "lexeme": "le"
@@ -81,6 +78,10 @@
        "branch": "drop"
       },
       {
+       "rule": "rule:es-theme",
+       "branch": "i-e"
+      },
+      {
        "rule": "rule:es-stem-change",
        "branch": "e-i"
       },
@@ -113,10 +114,7 @@
       "base": true
      },
      {
-      "lexeme": "pret"
-     },
-     {
-      "lexeme": "1sg"
+      "lexeme": "pret.1sg"
      }
     ],
     "next": "el"
@@ -160,10 +158,7 @@
       "base": true
      },
      {
-      "lexeme": "pret"
-     },
-     {
-      "lexeme": "1sg"
+      "lexeme": "pret.1sg"
      }
     ]
    },
@@ -206,10 +201,7 @@
       "base": true
      },
      {
-      "lexeme": "pret"
-     },
-     {
-      "lexeme": "3sg"
+      "lexeme": "pret.3sg"
      }
     ]
    },
@@ -262,7 +254,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "hablar+íamos",
+     "form": "hablar+ía+mos",
      "status": "given",
      "steps": [],
      "feats": {
@@ -298,7 +290,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "hablar+íais",
+     "form": "hablar+ía+is",
      "status": "given",
      "steps": [],
      "feats": {
@@ -334,7 +326,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "hablar+ías",
+     "form": "hablar+ía+s",
      "status": "given",
      "steps": [],
      "feats": {
@@ -371,7 +363,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "llamar+ían",
+     "form": "llamar+ía+n",
      "status": "given",
      "steps": [],
      "feats": {
@@ -433,10 +425,7 @@
       "base": true
      },
      {
-      "lexeme": "fut"
-     },
-     {
-      "lexeme": "1pl"
+      "lexeme": "fut.1pl"
      }
     ],
     "next": "el"
@@ -471,10 +460,7 @@
       "base": true
      },
      {
-      "lexeme": "fut"
-     },
-     {
-      "lexeme": "1sg"
+      "lexeme": "fut.1sg"
      }
     ],
     "next": "el"
@@ -509,10 +495,7 @@
       "base": true
      },
      {
-      "lexeme": "fut"
-     },
-     {
-      "lexeme": "2pl"
+      "lexeme": "fut.2pl"
      }
     ]
    },
@@ -557,7 +540,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "comprar+ás",
+     "form": "comprar+á+s",
      "status": "given",
      "steps": [],
      "feats": {
@@ -595,7 +578,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "asar+án",
+     "form": "asar+á+n",
      "status": "given",
      "steps": [],
      "feats": {
@@ -695,7 +678,7 @@
       "base": true
      },
      {
-      "lexeme": "imp"
+      "lexeme": "subj"
      },
      {
       "lexeme": "1pl"
@@ -705,7 +688,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "habl+emos",
+     "form": "habl+e+mos",
      "status": "given",
      "steps": [
       {
@@ -714,7 +697,7 @@
       }
      ],
      "feats": {
-      "Mood": "Imp",
+      "Mood": "Sub",
       "VerbForm": "Fin",
       "Number": "Plur",
       "Person": "1"
@@ -736,10 +719,7 @@
       "base": true
      },
      {
-      "lexeme": "imp"
-     },
-     {
-      "lexeme": "2sg"
+      "lexeme": "imp.2sg"
      }
     ],
     "next": "este"
@@ -778,7 +758,7 @@
       "base": true
      },
      {
-      "lexeme": "imp"
+      "lexeme": "subj"
      },
      {
       "lexeme": "3pl"
@@ -792,7 +772,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "llám+en+me",
+     "form": "llám+e+n+me",
      "status": "given",
      "steps": [
       {
@@ -805,7 +785,7 @@
       }
      ],
      "feats": {
-      "Mood": "Imp",
+      "Mood": "Sub",
       "VerbForm": "Fin",
       "Number": "Plur",
       "Person": "3"
@@ -827,7 +807,7 @@
       "base": true
      },
      {
-      "lexeme": "imp"
+      "lexeme": "subj"
      },
      {
       "lexeme": "3sg"
@@ -847,7 +827,7 @@
       }
      ],
      "feats": {
-      "Mood": "Imp",
+      "Mood": "Sub",
       "VerbForm": "Fin",
       "Number": "Sing",
       "Person": "3"
@@ -869,10 +849,7 @@
       "base": true
      },
      {
-      "lexeme": "imp"
-     },
-     {
-      "lexeme": "neg"
+      "lexeme": "subj"
      },
      {
       "lexeme": "sg.verb"
@@ -891,9 +868,8 @@
       }
      ],
      "feats": {
-      "Mood": "Imp",
+      "Mood": "Sub",
       "VerbForm": "Fin",
-      "Polarity": "Neg",
       "Number": "Sing"
      },
      "inflected": true
@@ -913,10 +889,7 @@
       "base": true
      },
      {
-      "lexeme": "imp"
-     },
-     {
-      "lexeme": "neg"
+      "lexeme": "subj"
      },
      {
       "lexeme": "2sg"
@@ -927,7 +900,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "ech+es",
+     "form": "ech+e+s",
      "status": "given",
      "steps": [
       {
@@ -936,9 +909,8 @@
       }
      ],
      "feats": {
-      "Mood": "Imp",
+      "Mood": "Sub",
       "VerbForm": "Fin",
-      "Polarity": "Neg",
       "Number": "Sing",
       "Person": "2"
      },
@@ -970,12 +942,16 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "mont+ábamos",
+     "form": "mont+ába+mos",
      "status": "given",
      "steps": [
       {
        "rule": "rule:es-stem",
        "branch": "drop"
+      },
+      {
+       "rule": "rule:es-accent",
+       "branch": "we"
       }
      ],
      "feats": {
@@ -1012,7 +988,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "habl+abais",
+     "form": "habl+aba+is",
      "status": "given",
      "steps": [
       {
@@ -1055,7 +1031,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "empin+abas",
+     "form": "empin+aba+s",
      "status": "given",
      "steps": [
       {
@@ -1098,7 +1074,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "jug+aban",
+     "form": "jug+aba+n",
      "status": "given",
      "steps": [
       {
@@ -1183,7 +1159,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "tom+amos",
+     "form": "tom+a+mos",
      "status": "given",
      "steps": [
       {
@@ -1215,10 +1191,7 @@
       "base": true
      },
      {
-      "lexeme": "pres"
-     },
-     {
-      "lexeme": "1sg"
+      "lexeme": "pres.1sg"
      }
     ],
     "next": "daniel"
@@ -1272,12 +1245,16 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "habl+áis",
+     "form": "habl+á+is",
      "status": "given",
      "steps": [
       {
        "rule": "rule:es-stem",
        "branch": "drop"
+      },
+      {
+       "rule": "rule:es-accent",
+       "branch": "vosotros"
       }
      ],
      "feats": {
@@ -1314,7 +1291,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "llam+as",
+     "form": "llam+a+s",
      "status": "given",
      "steps": [
       {
@@ -1361,7 +1338,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "gust+an",
+     "form": "gust+a+n",
      "status": "given",
      "steps": [
       {
@@ -1440,10 +1417,7 @@
       "base": true
      },
      {
-      "lexeme": "pret"
-     },
-     {
-      "lexeme": "1pl"
+      "lexeme": "pret.1pl"
      }
     ],
     "next": "dominó"
@@ -1483,10 +1457,7 @@
       "base": true
      },
      {
-      "lexeme": "pret"
-     },
-     {
-      "lexeme": "1sg"
+      "lexeme": "pret.1sg"
      }
     ],
     "next": "un"
@@ -1526,10 +1497,7 @@
       "base": true
      },
      {
-      "lexeme": "pret"
-     },
-     {
-      "lexeme": "2pl"
+      "lexeme": "pret.2pl"
      }
     ]
    },
@@ -1568,10 +1536,7 @@
       "base": true
      },
      {
-      "lexeme": "pret"
-     },
-     {
-      "lexeme": "2sg"
+      "lexeme": "pret.2sg"
      }
     ],
     "next": "el"
@@ -1611,10 +1576,7 @@
       "base": true
      },
      {
-      "lexeme": "pret"
-     },
-     {
-      "lexeme": "3pl"
+      "lexeme": "pret.3pl"
      }
     ],
     "next": "dominó"
@@ -1654,10 +1616,7 @@
       "base": true
      },
      {
-      "lexeme": "pret"
-     },
-     {
-      "lexeme": "3sg"
+      "lexeme": "pret.3sg"
      }
     ],
     "next": "mango"
@@ -1708,7 +1667,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "est+emos",
+     "form": "est+e+mos",
      "status": "given",
      "steps": [
       {
@@ -1750,12 +1709,16 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "habl+éis",
+     "form": "habl+é+is",
      "status": "given",
      "steps": [
       {
        "rule": "rule:es-stem",
        "branch": "drop"
+      },
+      {
+       "rule": "rule:es-accent",
+       "branch": "vosotros"
       }
      ],
      "feats": {
@@ -1793,7 +1756,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "llam+es",
+     "form": "llam+e+s",
      "status": "given",
      "steps": [
       {
@@ -1835,7 +1798,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "pele+en",
+     "form": "pele+e+n",
      "status": "given",
      "steps": [
       {
@@ -1877,12 +1840,16 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "perdon+áramos",
+     "form": "perdon+ára+mos",
      "status": "given",
      "steps": [
       {
        "rule": "rule:es-stem",
        "branch": "drop"
+      },
+      {
+       "rule": "rule:es-accent",
+       "branch": "we"
       }
      ],
      "feats": {
@@ -1919,7 +1886,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "habl+arais",
+     "form": "habl+ara+is",
      "status": "given",
      "steps": [
       {
@@ -1962,7 +1929,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "gan+aras",
+     "form": "gan+ara+s",
      "status": "given",
      "steps": [
       {
@@ -2005,7 +1972,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "habl+aran",
+     "form": "habl+ara+n",
      "status": "given",
      "steps": [
       {
@@ -2171,7 +2138,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "traer+íamos",
+     "form": "traer+ía+mos",
      "status": "given",
      "steps": [],
      "feats": {
@@ -2207,7 +2174,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "comer+íais",
+     "form": "comer+ía+is",
      "status": "given",
      "steps": [],
      "feats": {
@@ -2244,7 +2211,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "podr+ías",
+     "form": "podr+ía+s",
      "status": "given",
      "steps": [
       {
@@ -2286,7 +2253,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "podr+ían",
+     "form": "podr+ía+n",
      "status": "given",
      "steps": [
       {
@@ -2358,10 +2325,7 @@
       "base": true
      },
      {
-      "lexeme": "fut"
-     },
-     {
-      "lexeme": "1pl"
+      "lexeme": "fut.1pl"
      }
     ],
     "next": "lechón"
@@ -2396,10 +2360,7 @@
       "base": true
      },
      {
-      "lexeme": "fut"
-     },
-     {
-      "lexeme": "1sg"
+      "lexeme": "fut.1sg"
      }
     ]
    },
@@ -2433,10 +2394,7 @@
       "base": true
      },
      {
-      "lexeme": "fut"
-     },
-     {
-      "lexeme": "2pl"
+      "lexeme": "fut.2pl"
      }
     ]
    },
@@ -2480,7 +2438,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "comer+ás",
+     "form": "comer+á+s",
      "status": "given",
      "steps": [],
      "feats": {
@@ -2517,7 +2475,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "comer+án",
+     "form": "comer+á+n",
      "status": "given",
      "steps": [],
      "feats": {
@@ -2617,7 +2575,7 @@
       "base": true
      },
      {
-      "lexeme": "imp"
+      "lexeme": "subj"
      },
      {
       "lexeme": "1pl"
@@ -2627,7 +2585,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "com+amos",
+     "form": "com+a+mos",
      "status": "given",
      "steps": [
       {
@@ -2636,7 +2594,7 @@
       }
      ],
      "feats": {
-      "Mood": "Imp",
+      "Mood": "Sub",
       "VerbForm": "Fin",
       "Number": "Plur",
       "Person": "1"
@@ -2658,10 +2616,7 @@
       "base": true
      },
      {
-      "lexeme": "imp"
-     },
-     {
-      "lexeme": "2sg"
+      "lexeme": "imp.2sg"
      }
     ],
     "next": "el"
@@ -2704,7 +2659,7 @@
       "base": true
      },
      {
-      "lexeme": "imp"
+      "lexeme": "subj"
      },
      {
       "lexeme": "3pl"
@@ -2714,7 +2669,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "com+an",
+     "form": "com+a+n",
      "status": "given",
      "steps": [
       {
@@ -2723,7 +2678,7 @@
       }
      ],
      "feats": {
-      "Mood": "Imp",
+      "Mood": "Sub",
       "VerbForm": "Fin",
       "Number": "Plur",
       "Person": "3"
@@ -2745,7 +2700,7 @@
       "base": true
      },
      {
-      "lexeme": "imp"
+      "lexeme": "subj"
      },
      {
       "lexeme": "3sg"
@@ -2765,7 +2720,7 @@
       }
      ],
      "feats": {
-      "Mood": "Imp",
+      "Mood": "Sub",
       "VerbForm": "Fin",
       "Number": "Sing",
       "Person": "3"
@@ -2787,10 +2742,7 @@
       "base": true
      },
      {
-      "lexeme": "imp"
-     },
-     {
-      "lexeme": "neg"
+      "lexeme": "subj"
      },
      {
       "lexeme": "sg.verb"
@@ -2809,9 +2761,8 @@
       }
      ],
      "feats": {
-      "Mood": "Imp",
+      "Mood": "Sub",
       "VerbForm": "Fin",
-      "Polarity": "Neg",
       "Number": "Sing"
      },
      "inflected": true
@@ -2831,10 +2782,7 @@
       "base": true
      },
      {
-      "lexeme": "imp"
-     },
-     {
-      "lexeme": "neg"
+      "lexeme": "subj"
      },
      {
       "lexeme": "2sg"
@@ -2845,7 +2793,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "revuelv+as",
+     "form": "revuelv+a+s",
      "status": "given",
      "steps": [
       {
@@ -2858,9 +2806,8 @@
       }
      ],
      "feats": {
-      "Mood": "Imp",
+      "Mood": "Sub",
       "VerbForm": "Fin",
-      "Polarity": "Neg",
       "Number": "Sing",
       "Person": "2"
      },
@@ -2892,7 +2839,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "ve+íamos",
+     "form": "ve+ía+mos",
      "status": "listed",
      "steps": [],
      "listed": "lexeme:ver|stem:ve",
@@ -2930,7 +2877,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "com+íais",
+     "form": "com+ía+is",
      "status": "given",
      "steps": [
       {
@@ -2973,7 +2920,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "ten+ías",
+     "form": "ten+ía+s",
      "status": "given",
      "steps": [
       {
@@ -3016,7 +2963,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "ten+ían",
+     "form": "ten+ía+n",
      "status": "given",
      "steps": [
       {
@@ -3101,7 +3048,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "ten+emos",
+     "form": "ten+e+mos",
      "status": "given",
      "steps": [
       {
@@ -3133,10 +3080,7 @@
       "base": true
      },
      {
-      "lexeme": "pres"
-     },
-     {
-      "lexeme": "1sg"
+      "lexeme": "pres.1sg"
      }
     ],
     "next": "un"
@@ -3190,12 +3134,16 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "com+éis",
+     "form": "com+é+is",
      "status": "given",
      "steps": [
       {
        "rule": "rule:es-stem",
        "branch": "drop"
+      },
+      {
+       "rule": "rule:es-accent",
+       "branch": "vosotros"
       }
      ],
      "feats": {
@@ -3233,7 +3181,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "tien+es",
+     "form": "tien+e+s",
      "status": "given",
      "steps": [
       {
@@ -3280,7 +3228,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "tien+en",
+     "form": "tien+e+n",
      "status": "given",
      "steps": [
       {
@@ -3363,10 +3311,7 @@
       "base": true
      },
      {
-      "lexeme": "pret"
-     },
-     {
-      "lexeme": "1pl"
+      "lexeme": "pret.1pl"
      }
     ],
     "next": "el"
@@ -3406,10 +3351,7 @@
       "base": true
      },
      {
-      "lexeme": "pret"
-     },
-     {
-      "lexeme": "1sg"
+      "lexeme": "pret.1sg"
      }
     ],
     "next": "el"
@@ -3453,10 +3395,7 @@
       "base": true
      },
      {
-      "lexeme": "pret"
-     },
-     {
-      "lexeme": "2pl"
+      "lexeme": "pret.2pl"
      }
     ]
    },
@@ -3495,10 +3434,7 @@
       "base": true
      },
      {
-      "lexeme": "pret"
-     },
-     {
-      "lexeme": "2sg"
+      "lexeme": "pret.2sg"
      }
     ],
     "next": "a"
@@ -3538,10 +3474,7 @@
       "base": true
      },
      {
-      "lexeme": "pret"
-     },
-     {
-      "lexeme": "3pl"
+      "lexeme": "pret.3pl"
      }
     ],
     "next": "el"
@@ -3581,10 +3514,7 @@
       "base": true
      },
      {
-      "lexeme": "pret"
-     },
-     {
-      "lexeme": "3sg"
+      "lexeme": "pret.3sg"
      }
     ],
     "next": "el"
@@ -3639,7 +3569,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "pod+amos",
+     "form": "pod+a+mos",
      "status": "given",
      "steps": [
       {
@@ -3681,12 +3611,16 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "com+áis",
+     "form": "com+á+is",
      "status": "given",
      "steps": [
       {
        "rule": "rule:es-stem",
        "branch": "drop"
+      },
+      {
+       "rule": "rule:es-accent",
+       "branch": "vosotros"
       }
      ],
      "feats": {
@@ -3724,7 +3658,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "com+as",
+     "form": "com+a+s",
      "status": "given",
      "steps": [
       {
@@ -3767,7 +3701,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "com+an",
+     "form": "com+a+n",
      "status": "given",
      "steps": [
       {
@@ -3809,12 +3743,16 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "com+iéramos",
+     "form": "com+iéra+mos",
      "status": "given",
      "steps": [
       {
        "rule": "rule:es-stem",
        "branch": "drop"
+      },
+      {
+       "rule": "rule:es-accent",
+       "branch": "we"
       }
      ],
      "feats": {
@@ -3851,7 +3789,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "com+ierais",
+     "form": "com+iera+is",
      "status": "given",
      "steps": [
       {
@@ -3893,7 +3831,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "com+ieras",
+     "form": "com+iera+s",
      "status": "given",
      "steps": [
       {
@@ -3935,7 +3873,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "com+ieran",
+     "form": "com+iera+n",
      "status": "given",
      "steps": [
       {
@@ -4101,7 +4039,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "dig+as",
+     "form": "dig+a+s",
      "status": "given",
      "steps": [
       {
@@ -4141,10 +4079,7 @@
       "base": true
      },
      {
-      "lexeme": "pres"
-     },
-     {
-      "lexeme": "1sg"
+      "lexeme": "pres.1sg"
      }
     ],
     "next": "un"
@@ -4188,10 +4123,7 @@
       "base": true
      },
      {
-      "lexeme": "pres"
-     },
-     {
-      "lexeme": "1sg"
+      "lexeme": "pres.1sg"
      }
     ],
     "next": "bien"
@@ -4272,10 +4204,7 @@
       "base": true
      },
      {
-      "lexeme": "pres"
-     },
-     {
-      "lexeme": "1sg"
+      "lexeme": "pres.1sg"
      }
     ]
    },
@@ -4461,7 +4390,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "abrir+íamos",
+     "form": "abrir+ía+mos",
      "status": "given",
      "steps": [],
      "feats": {
@@ -4497,7 +4426,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "vivir+íais",
+     "form": "vivir+ía+is",
      "status": "given",
      "steps": [],
      "feats": {
@@ -4533,7 +4462,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "vivir+ías",
+     "form": "vivir+ía+s",
      "status": "given",
      "steps": [],
      "feats": {
@@ -4569,7 +4498,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "vendr+ían",
+     "form": "vendr+ía+n",
      "status": "given",
      "steps": [
       {
@@ -4636,10 +4565,7 @@
       "base": true
      },
      {
-      "lexeme": "fut"
-     },
-     {
-      "lexeme": "1pl"
+      "lexeme": "fut.1pl"
      }
     ]
    },
@@ -4673,10 +4599,7 @@
       "base": true
      },
      {
-      "lexeme": "fut"
-     },
-     {
-      "lexeme": "1sg"
+      "lexeme": "fut.1sg"
      }
     ],
     "next": "quién"
@@ -4712,10 +4635,7 @@
       "base": true
      },
      {
-      "lexeme": "fut"
-     },
-     {
-      "lexeme": "2pl"
+      "lexeme": "fut.2pl"
      }
     ]
    },
@@ -4760,7 +4680,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "vendr+ás",
+     "form": "vendr+á+s",
      "status": "given",
      "steps": [
       {
@@ -4802,7 +4722,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "vivir+án",
+     "form": "vivir+á+n",
      "status": "given",
      "steps": [],
      "feats": {
@@ -4911,7 +4831,7 @@
       "base": true
      },
      {
-      "lexeme": "imp"
+      "lexeme": "subj"
      },
      {
       "lexeme": "1pl"
@@ -4921,7 +4841,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "viv+amos",
+     "form": "viv+a+mos",
      "status": "given",
      "steps": [
       {
@@ -4930,7 +4850,7 @@
       }
      ],
      "feats": {
-      "Mood": "Imp",
+      "Mood": "Sub",
       "VerbForm": "Fin",
       "Number": "Plur",
       "Person": "1"
@@ -4952,10 +4872,7 @@
       "base": true
      },
      {
-      "lexeme": "imp"
-     },
-     {
-      "lexeme": "2sg"
+      "lexeme": "imp.2sg"
      }
     ],
     "next": "a"
@@ -4998,7 +4915,7 @@
       "base": true
      },
      {
-      "lexeme": "imp"
+      "lexeme": "subj"
      },
      {
       "lexeme": "3pl"
@@ -5009,7 +4926,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "ven+gan",
+     "form": "ven+ga+n",
      "status": "given",
      "steps": [
       {
@@ -5022,7 +4939,7 @@
       }
      ],
      "feats": {
-      "Mood": "Imp",
+      "Mood": "Sub",
       "VerbForm": "Fin",
       "Number": "Plur",
       "Person": "3"
@@ -5044,7 +4961,7 @@
       "base": true
      },
      {
-      "lexeme": "imp"
+      "lexeme": "subj"
      },
      {
       "lexeme": "3sg"
@@ -5067,7 +4984,7 @@
       }
      ],
      "feats": {
-      "Mood": "Imp",
+      "Mood": "Sub",
       "VerbForm": "Fin",
       "Number": "Sing",
       "Person": "3"
@@ -5089,10 +5006,7 @@
       "base": true
      },
      {
-      "lexeme": "imp"
-     },
-     {
-      "lexeme": "neg"
+      "lexeme": "subj"
      },
      {
       "lexeme": "sg.verb"
@@ -5112,9 +5026,8 @@
       }
      ],
      "feats": {
-      "Mood": "Imp",
+      "Mood": "Sub",
       "VerbForm": "Fin",
-      "Polarity": "Neg",
       "Number": "Sing"
      },
      "inflected": true
@@ -5134,10 +5047,7 @@
       "base": true
      },
      {
-      "lexeme": "imp"
-     },
-     {
-      "lexeme": "neg"
+      "lexeme": "subj"
      },
      {
       "lexeme": "2sg"
@@ -5148,7 +5058,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "abr+as",
+     "form": "abr+a+s",
      "status": "given",
      "steps": [
       {
@@ -5157,9 +5067,8 @@
       }
      ],
      "feats": {
-      "Mood": "Imp",
+      "Mood": "Sub",
       "VerbForm": "Fin",
-      "Polarity": "Neg",
       "Number": "Sing",
       "Person": "2"
      },
@@ -5190,7 +5099,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "viv+íamos",
+     "form": "viv+ía+mos",
      "status": "given",
      "steps": [
       {
@@ -5232,7 +5141,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "viv+íais",
+     "form": "viv+ía+is",
      "status": "given",
      "steps": [
       {
@@ -5275,7 +5184,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "viv+ías",
+     "form": "viv+ía+s",
      "status": "given",
      "steps": [
       {
@@ -5318,7 +5227,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "viv+ían",
+     "form": "viv+ía+n",
      "status": "given",
      "steps": [
       {
@@ -5403,7 +5312,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "viv+imos",
+     "form": "viv+i+mos",
      "status": "given",
      "steps": [
       {
@@ -5435,10 +5344,7 @@
       "base": true
      },
      {
-      "lexeme": "pres"
-     },
-     {
-      "lexeme": "1sg"
+      "lexeme": "pres.1sg"
      }
     ],
     "next": "en"
@@ -5494,6 +5400,10 @@
       {
        "rule": "rule:es-stem",
        "branch": "drop"
+      },
+      {
+       "rule": "rule:es-theme",
+       "branch": "ii"
       }
      ],
      "feats": {
@@ -5531,12 +5441,16 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "viv+es",
+     "form": "viv+e+s",
      "status": "given",
      "steps": [
       {
        "rule": "rule:es-stem",
        "branch": "drop"
+      },
+      {
+       "rule": "rule:es-theme",
+       "branch": "i-e"
       }
      ],
      "feats": {
@@ -5574,12 +5488,16 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "duerm+en",
+     "form": "duerm+e+n",
      "status": "given",
      "steps": [
       {
        "rule": "rule:es-stem",
        "branch": "drop"
+      },
+      {
+       "rule": "rule:es-theme",
+       "branch": "i-e"
       },
       {
        "rule": "rule:es-stem-change",
@@ -5627,6 +5545,10 @@
       {
        "rule": "rule:es-stem",
        "branch": "drop"
+      },
+      {
+       "rule": "rule:es-theme",
+       "branch": "i-e"
       }
      ],
      "feats": {
@@ -5653,10 +5575,7 @@
       "base": true
      },
      {
-      "lexeme": "pret"
-     },
-     {
-      "lexeme": "1pl"
+      "lexeme": "pret.1pl"
      }
     ]
    },
@@ -5695,10 +5614,7 @@
       "base": true
      },
      {
-      "lexeme": "pret"
-     },
-     {
-      "lexeme": "1sg"
+      "lexeme": "pret.1sg"
      }
     ]
    },
@@ -5737,10 +5653,7 @@
       "base": true
      },
      {
-      "lexeme": "pret"
-     },
-     {
-      "lexeme": "2pl"
+      "lexeme": "pret.2pl"
      }
     ]
    },
@@ -5779,10 +5692,7 @@
       "base": true
      },
      {
-      "lexeme": "pret"
-     },
-     {
-      "lexeme": "2sg"
+      "lexeme": "pret.2sg"
      }
     ],
     "next": "de"
@@ -5822,10 +5732,7 @@
       "base": true
      },
      {
-      "lexeme": "pret"
-     },
-     {
-      "lexeme": "3pl"
+      "lexeme": "pret.3pl"
      }
     ],
     "next": "en"
@@ -5865,10 +5772,7 @@
       "base": true
      },
      {
-      "lexeme": "pret"
-     },
-     {
-      "lexeme": "3sg"
+      "lexeme": "pret.3sg"
      }
     ],
     "next": "anoche"
@@ -5918,7 +5822,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "viv+amos",
+     "form": "viv+a+mos",
      "status": "given",
      "steps": [
       {
@@ -5960,12 +5864,16 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "viv+áis",
+     "form": "viv+á+is",
      "status": "given",
      "steps": [
       {
        "rule": "rule:es-stem",
        "branch": "drop"
+      },
+      {
+       "rule": "rule:es-accent",
+       "branch": "vosotros"
       }
      ],
      "feats": {
@@ -6003,7 +5911,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "sufr+as",
+     "form": "sufr+a+s",
      "status": "given",
      "steps": [
       {
@@ -6046,7 +5954,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "ven+gan",
+     "form": "ven+ga+n",
      "status": "given",
      "steps": [
       {
@@ -6093,12 +6001,16 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "abr+iéramos",
+     "form": "abr+iéra+mos",
      "status": "given",
      "steps": [
       {
        "rule": "rule:es-stem",
        "branch": "drop"
+      },
+      {
+       "rule": "rule:es-accent",
+       "branch": "we"
       }
      ],
      "feats": {
@@ -6135,7 +6047,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "viv+ierais",
+     "form": "viv+iera+is",
      "status": "given",
      "steps": [
       {
@@ -6178,7 +6090,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "viv+ieras",
+     "form": "viv+iera+s",
      "status": "given",
      "steps": [
       {
@@ -6220,7 +6132,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "viv+ieran",
+     "form": "viv+iera+n",
      "status": "given",
      "steps": [
       {
@@ -6332,10 +6244,7 @@
       "base": true
      },
      {
-      "lexeme": "pret"
-     },
-     {
-      "lexeme": "3sg"
+      "lexeme": "pret.3sg"
      }
     ]
    },
@@ -6386,10 +6295,7 @@
       "base": true
      },
      {
-      "lexeme": "pret"
-     },
-     {
-      "lexeme": "3pl"
+      "lexeme": "pret.3pl"
      }
     ],
     "next": "que"
@@ -6619,12 +6525,12 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "jug+ad+o",
+     "form": "jug+ado",
      "status": "given",
      "steps": [
       {
-       "rule": "rule:es-participle",
-       "branch": "ad"
+       "rule": "rule:es-stem",
+       "branch": "drop"
       }
      ],
      "feats": {
@@ -6666,8 +6572,12 @@
      "status": "given",
      "steps": [
       {
-       "rule": "rule:es-participle",
-       "branch": "ad"
+       "rule": "rule:es-stem",
+       "branch": "drop"
+      },
+      {
+       "rule": "rule:es-final-vowel",
+       "branch": "gender"
       }
      ],
      "feats": {
@@ -6711,8 +6621,12 @@
      "status": "given",
      "steps": [
       {
-       "rule": "rule:es-participle",
-       "branch": "id"
+       "rule": "rule:es-stem",
+       "branch": "drop"
+      },
+      {
+       "rule": "rule:es-final-vowel",
+       "branch": "gender"
       }
      ],
      "feats": {
@@ -6746,12 +6660,12 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "perd+id+o",
+     "form": "perd+ido",
      "status": "given",
      "steps": [
       {
-       "rule": "rule:es-participle",
-       "branch": "id"
+       "rule": "rule:es-stem",
+       "branch": "drop"
       }
      ],
      "feats": {
@@ -6789,10 +6703,10 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "hech+o+s",
+     "form": "hecho+s",
      "status": "listed",
      "steps": [],
-     "listed": "lexeme:hacer|stem:hech",
+     "listed": "lexeme:hacer|form:Tense=Past;VerbForm=Part",
      "feats": {
       "Tense": "Past",
       "VerbForm": "Part",
@@ -6824,12 +6738,12 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "jug+ad+o",
+     "form": "jug+ado",
      "status": "given",
      "steps": [
       {
-       "rule": "rule:es-participle",
-       "branch": "ad"
+       "rule": "rule:es-stem",
+       "branch": "drop"
       }
      ],
      "feats": {
@@ -7045,10 +6959,7 @@
       "base": true
      },
      {
-      "lexeme": "pret"
-     },
-     {
-      "lexeme": "3sg"
+      "lexeme": "pret.3sg"
      }
     ],
     "next": "que"
@@ -7131,10 +7042,7 @@
       "base": true
      },
      {
-      "lexeme": "pres"
-     },
-     {
-      "lexeme": "1sg"
+      "lexeme": "pres.1sg"
      }
     ],
     "next": "daniel"
@@ -7178,10 +7086,7 @@
       "base": true
      },
      {
-      "lexeme": "imp"
-     },
-     {
-      "lexeme": "2sg"
+      "lexeme": "imp.2sg"
      }
     ],
     "next": "a"
@@ -7224,10 +7129,7 @@
       "base": true
      },
      {
-      "lexeme": "imp"
-     },
-     {
-      "lexeme": "2sg"
+      "lexeme": "imp.2sg"
      }
     ],
     "next": "el"
@@ -7425,10 +7327,7 @@
       "base": true
      },
      {
-      "lexeme": "pret"
-     },
-     {
-      "lexeme": "1sg"
+      "lexeme": "pret.1sg"
      }
     ],
     "next": "para"
@@ -7472,10 +7371,7 @@
       "base": true
      },
      {
-      "lexeme": "pret"
-     },
-     {
-      "lexeme": "1sg"
+      "lexeme": "pret.1sg"
      }
     ],
     "next": "diez"
@@ -7519,10 +7415,7 @@
       "base": true
      },
      {
-      "lexeme": "pres"
-     },
-     {
-      "lexeme": "1sg"
+      "lexeme": "pres.1sg"
      }
     ],
     "next": "el"
@@ -7566,10 +7459,7 @@
       "base": true
      },
      {
-      "lexeme": "pres"
-     },
-     {
-      "lexeme": "1sg"
+      "lexeme": "pres.1sg"
      }
     ]
    },
@@ -7616,10 +7506,7 @@
       "base": true
      },
      {
-      "lexeme": "pret"
-     },
-     {
-      "lexeme": "2sg"
+      "lexeme": "pret.2sg"
      }
     ],
     "next": "ayer"
@@ -7679,6 +7566,10 @@
        "branch": "drop"
       },
       {
+       "rule": "rule:es-theme",
+       "branch": "i-e"
+      },
+      {
        "rule": "rule:es-stem-change",
        "branch": "e-i"
       },
@@ -7722,7 +7613,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "tien+es",
+     "form": "tien+e+s",
      "status": "given",
      "steps": [
       {
@@ -7781,6 +7672,10 @@
        "branch": "drop"
       },
       {
+       "rule": "rule:es-theme",
+       "branch": "i-e"
+      },
+      {
        "rule": "rule:es-stem-change",
        "branch": "hiatus"
       }
@@ -7809,10 +7704,7 @@
       "base": true
      },
      {
-      "lexeme": "pres"
-     },
-     {
-      "lexeme": "1sg"
+      "lexeme": "pres.1sg"
      }
     ],
     "next": "tarde"
@@ -7871,7 +7763,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "jueg+as",
+     "form": "jueg+a+s",
      "status": "given",
      "steps": [
       {
@@ -7907,10 +7799,7 @@
       "base": true
      },
      {
-      "lexeme": "fut"
-     },
-     {
-      "lexeme": "1sg"
+      "lexeme": "fut.1sg"
      }
     ]
    },
@@ -7949,10 +7838,7 @@
       "base": true
      },
      {
-      "lexeme": "pres"
-     },
-     {
-      "lexeme": "1sg"
+      "lexeme": "pres.1sg"
      }
     ],
     "next": "daniel"
@@ -7996,10 +7882,7 @@
       "base": true
      },
      {
-      "lexeme": "pret"
-     },
-     {
-      "lexeme": "1pl"
+      "lexeme": "pret.1pl"
      }
     ],
     "next": "a"
@@ -8035,10 +7918,7 @@
       "base": true
      },
      {
-      "lexeme": "pret"
-     },
-     {
-      "lexeme": "1sg"
+      "lexeme": "pret.1sg"
      }
     ],
     "next": "suerte"
@@ -8074,10 +7954,7 @@
       "base": true
      },
      {
-      "lexeme": "pret"
-     },
-     {
-      "lexeme": "2pl"
+      "lexeme": "pret.2pl"
      }
     ]
    },
@@ -8112,10 +7989,7 @@
       "base": true
      },
      {
-      "lexeme": "pret"
-     },
-     {
-      "lexeme": "2sg"
+      "lexeme": "pret.2sg"
      }
     ],
     "next": "ayer"
@@ -8156,10 +8030,7 @@
       "base": true
      },
      {
-      "lexeme": "pret"
-     },
-     {
-      "lexeme": "3pl"
+      "lexeme": "pret.3pl"
      }
     ],
     "next": "ellos"
@@ -8200,10 +8071,7 @@
       "base": true
      },
      {
-      "lexeme": "pret"
-     },
-     {
-      "lexeme": "3sg"
+      "lexeme": "pret.3sg"
      }
     ],
     "next": "café"
@@ -8249,9 +8117,14 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "tuv+iéramos",
+     "form": "tuv+iéra+mos",
      "status": "listed",
-     "steps": [],
+     "steps": [
+      {
+       "rule": "rule:es-accent",
+       "branch": "we"
+      }
+     ],
      "listed": "lexeme:tener|stem:tuv",
      "feats": {
       "Mood": "Sub",
@@ -8287,7 +8160,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "tuv+ierais",
+     "form": "tuv+iera+is",
      "status": "listed",
      "steps": [],
      "listed": "lexeme:tener|stem:tuv",
@@ -8325,7 +8198,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "tuv+ieras",
+     "form": "tuv+iera+s",
      "status": "listed",
      "steps": [],
      "listed": "lexeme:tener|stem:tuv",
@@ -8363,7 +8236,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "pud+ieran",
+     "form": "pud+iera+n",
      "status": "listed",
      "steps": [],
      "listed": "lexeme:poder|stem:pud",
@@ -8429,10 +8302,7 @@
       "base": true
      },
      {
-      "lexeme": "pret"
-     },
-     {
-      "lexeme": "3sg"
+      "lexeme": "pret.3sg"
      }
     ],
     "next": "el"
@@ -8490,12 +8360,16 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "oy+es",
+     "form": "oy+e+s",
      "status": "given",
      "steps": [
       {
        "rule": "rule:es-stem",
        "branch": "drop"
+      },
+      {
+       "rule": "rule:es-theme",
+       "branch": "i-e"
       },
       {
        "rule": "rule:es-y",
@@ -8526,10 +8400,7 @@
       "base": true
      },
      {
-      "lexeme": "pres"
-     },
-     {
-      "lexeme": "1sg"
+      "lexeme": "pres.1sg"
      }
     ]
    },
@@ -8572,10 +8443,7 @@
       "base": true
      },
      {
-      "lexeme": "pres"
-     },
-     {
-      "lexeme": "1sg"
+      "lexeme": "pres.1sg"
      }
     ],
     "next": "a"
@@ -8680,7 +8548,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "tien+es que",
+     "form": "tien+e+s que",
      "status": "given"
     }
    },
@@ -8709,7 +8577,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "tien+es",
+     "form": "tien+e+s",
      "status": "given"
     }
    },
@@ -8750,10 +8618,7 @@
       "base": true
      },
      {
-      "lexeme": "pret"
-     },
-     {
-      "lexeme": "3sg"
+      "lexeme": "pret.3sg"
      }
     ],
     "word": 0
@@ -8779,10 +8644,7 @@
       "base": true
      },
      {
-      "lexeme": "pres"
-     },
-     {
-      "lexeme": "1sg"
+      "lexeme": "pres.1sg"
      }
     ],
     "next": "bien"
@@ -8837,7 +8699,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "est+ás",
+     "form": "est+á+s",
      "status": "given",
      "steps": [
       {
@@ -8931,7 +8793,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "est+án",
+     "form": "est+á+n",
      "status": "given",
      "steps": [
       {
@@ -8978,7 +8840,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "est+amos",
+     "form": "est+a+mos",
      "status": "given",
      "steps": [
       {
@@ -9067,7 +8929,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "est+és",
+     "form": "est+é+s",
      "status": "given",
      "steps": [
       {
@@ -9200,7 +9062,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "vendr+ían",
+     "form": "vendr+ía+n",
      "status": "given",
      "steps": [
       {
@@ -9475,7 +9337,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:imp"
+      "lexeme": "lexeme:subj"
      },
      {
       "lexeme": "lexeme:3pl"
@@ -9488,7 +9350,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "llám+en+me",
+     "form": "llám+e+n+me",
      "status": "given",
      "steps": [
       {
@@ -9501,7 +9363,7 @@
       }
      ],
      "feats": {
-      "Mood": "Imp",
+      "Mood": "Sub",
       "VerbForm": "Fin",
       "Number": "Plur",
       "Person": "3"

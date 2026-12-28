@@ -160,10 +160,7 @@
          "base": true
         },
         {
-         "lexeme": "lexeme:pret"
-        },
-        {
-         "lexeme": "lexeme:1sg"
+         "lexeme": "lexeme:pret.1sg"
         }
        ]
       },
@@ -216,7 +213,7 @@
          }
         ],
         "added": [
-         "lexeme:3sg"
+         "lexeme:pret.3sg"
         ],
         "variants": [
          {
@@ -246,7 +243,7 @@
          }
         ],
         "added": [
-         "lexeme:3pl"
+         "lexeme:pret.3pl"
         ],
         "variants": [
          {
@@ -276,7 +273,7 @@
          }
         ],
         "added": [
-         "lexeme:3pl"
+         "lexeme:pret.3pl"
         ],
         "variants": [
          {
@@ -306,7 +303,7 @@
          }
         ],
         "added": [
-         "lexeme:1pl"
+         "lexeme:pret.1pl"
         ],
         "variants": [
          {
@@ -336,7 +333,7 @@
          }
         ],
         "added": [
-         "lexeme:1pl"
+         "lexeme:pret.1pl"
         ],
         "variants": [
          {
@@ -366,7 +363,7 @@
          }
         ],
         "added": [
-         "lexeme:2sg"
+         "lexeme:pret.2sg"
         ],
         "variants": [
          {
@@ -396,7 +393,7 @@
          }
         ],
         "added": [
-         "lexeme:3sg"
+         "lexeme:pret.3sg"
         ],
         "variants": [
          {
@@ -426,7 +423,7 @@
          }
         ],
         "added": [
-         "lexeme:3pl"
+         "lexeme:pret.3pl"
         ],
         "variants": [
          {
@@ -456,7 +453,7 @@
          }
         ],
         "added": [
-         "lexeme:3sg"
+         "lexeme:pret.3sg"
         ],
         "variants": [
          {
@@ -517,10 +514,7 @@
          "base": true
         },
         {
-         "lexeme": "lexeme:pret"
-        },
-        {
-         "lexeme": "lexeme:1sg"
+         "lexeme": "lexeme:pret.1sg"
         }
        ]
       },
@@ -1100,7 +1094,9 @@
        },
        {
         "lexeme": "lexeme:on",
-        "chosen": { "Number": "Plur" },
+        "chosen": {
+         "Number": "Plur"
+        },
         "text": "Oni sú tu.",
         "words": [
          {
@@ -1138,7 +1134,9 @@
        },
        {
         "lexeme": "lexeme:on",
-        "chosen": { "Number": "Sing" },
+        "chosen": {
+         "Number": "Sing"
+        },
         "text": "On je tu.",
         "words": [
          {
@@ -1558,10 +1556,7 @@
          "base": true
         },
         {
-         "lexeme": "lexeme:pres"
-        },
-        {
-         "lexeme": "lexeme:1sg"
+         "lexeme": "lexeme:pres.1sg"
         }
        ]
       },
@@ -1600,6 +1595,7 @@
          }
         ],
         "added": [
+         "lexeme:pres",
          "lexeme:3sg"
         ],
         "variants": [
@@ -1633,10 +1629,11 @@
          {
           "n": 4,
           "text": "pagan",
-          "form": "pag+an"
+          "form": "pag+a+n"
          }
         ],
         "added": [
+         "lexeme:pres",
          "lexeme:3pl"
         ],
         "variants": [
@@ -1670,10 +1667,11 @@
          {
           "n": 4,
           "text": "pagan",
-          "form": "pag+an"
+          "form": "pag+a+n"
          }
         ],
         "added": [
+         "lexeme:pres",
          "lexeme:3pl"
         ],
         "variants": [
@@ -1707,10 +1705,11 @@
          {
           "n": 4,
           "text": "pagamos",
-          "form": "pag+amos"
+          "form": "pag+a+mos"
          }
         ],
         "added": [
+         "lexeme:pres",
          "lexeme:1pl"
         ],
         "variants": [
@@ -1744,10 +1743,11 @@
          {
           "n": 4,
           "text": "pagamos",
-          "form": "pag+amos"
+          "form": "pag+a+mos"
          }
         ],
         "added": [
+         "lexeme:pres",
          "lexeme:1pl"
         ],
         "variants": [
@@ -1781,10 +1781,11 @@
          {
           "n": 4,
           "text": "pagas",
-          "form": "pag+as"
+          "form": "pag+a+s"
          }
         ],
         "added": [
+         "lexeme:pres",
          "lexeme:2sg"
         ],
         "variants": [
@@ -1822,6 +1823,7 @@
          }
         ],
         "added": [
+         "lexeme:pres",
          "lexeme:3sg"
         ],
         "variants": [
@@ -1855,10 +1857,11 @@
          {
           "n": 4,
           "text": "pagan",
-          "form": "pag+an"
+          "form": "pag+a+n"
          }
         ],
         "added": [
+         "lexeme:pres",
          "lexeme:3pl"
         ],
         "variants": [
@@ -1896,6 +1899,7 @@
          }
         ],
         "added": [
+         "lexeme:pres",
          "lexeme:3sg"
         ],
         "variants": [
@@ -2887,10 +2891,7 @@
          "base": true
         },
         {
-         "lexeme": "lexeme:pret"
-        },
-        {
-         "lexeme": "lexeme:1sg"
+         "lexeme": "lexeme:pret.1sg"
         }
        ]
       },
@@ -3044,10 +3045,7 @@
          "base": true
         },
         {
-         "lexeme": "lexeme:pret"
-        },
-        {
-         "lexeme": "lexeme:1sg"
+         "lexeme": "lexeme:pret.1sg"
         }
        ]
       },
@@ -3120,10 +3118,7 @@
          "base": true
         },
         {
-         "lexeme": "lexeme:pret"
-        },
-        {
-         "lexeme": "lexeme:1sg"
+         "lexeme": "lexeme:pret.1sg"
         }
        ]
       },

@@ -673,7 +673,12 @@ export const realisePhrase = (lang: CompiledLanguage, words: readonly PhraseWord
         continue;
       }
       const all = [...found.before, ...found.after];
-      const stray = listed.find((id) => !all.includes(id));
+      // A lexeme it lists goes where one found for what the word marks says all that it said (es: él habla, `pres` and
+      // `3sg`; yo hablo, `pres.1sg` alone).
+      const taker = all.filter((id) => !listed.includes(id)).map((id) => lang.lexemes.get(id)?.realises ?? {}).filter((r) => Object.keys(r).some((f) => targets.has(f)));
+      const taking = (id: string): boolean => marking && taker.some((r) => Object.entries(lang.lexemes.get(id)?.realises ?? {}).every(([f, v]) => (r as Readonly<Record<string, string>>)[f] === v));
+      const swallowed = listed.filter((id) => !all.includes(id) && taking(id));
+      const stray = listed.find((id) => !all.includes(id) && !swallowed.includes(id));
       if (stray !== undefined) {
         const f = Object.keys(lang.lexemes.get(stray)?.realises ?? {})[0] ?? "";
         last = { kind: "word", n, error: { kind: "twice", feature: f, lexemes: [stray, lexemeId(headId)] } };
@@ -698,7 +703,7 @@ export const realisePhrase = (lang: CompiledLanguage, words: readonly PhraseWord
         continue;
       }
       const added = [...(baseSwap === undefined ? [] : [baseSwap.added]), ...all.filter((id) => !listed.includes(id) && !removed.some((w) => lexemeId(w.lexeme) === id))];
-      const taken = [...(baseSwap === undefined ? [] : [baseSwap.removed]), ...removed.map((w) => lexemeId(w.lexeme)).filter((id) => !all.includes(id))];
+      const taken = [...(baseSwap === undefined ? [] : [baseSwap.removed]), ...swallowed, ...removed.map((w) => lexemeId(w.lexeme)).filter((id) => !all.includes(id))];
       return ok({ n, lexemes: written, added, removed: taken, ...(host.value !== undefined && host.value.framed !== true && { host: host.value.index }), agrees: [...agrees, ...subset, ...honoured], phrase: [], realisation: realised.value });
     }
     return err(last);

@@ -90,10 +90,10 @@ const SUBJECTS = [
   ["*marisol", "Marisol", "Marisol"],
 ] as const;
 const HEADS = [
-  ["hablar", "hablo, hablas, habla: a regular verb (hablar, to speak)", "*hablar,pres,1sg"],
-  ["ser", "soy, eres, es: ser (to be)", "*ser,pres,1sg"],
-  ["tener", "tengo, tienes, tiene: tener (to have)", "*tener,pres,1sg"],
-  ["pret", "hablé, hablaste, habló: hablar's preterite", "*hablar,pret,1sg"],
+  ["hablar", "hablo, hablas, habla: a regular verb (hablar, to speak)", "*hablar,pres.1sg"],
+  ["ser", "soy, eres, es: ser (to be)", "*ser,pres.1sg"],
+  ["tener", "tengo, tienes, tiene: tener (to have)", "*tener,pres.1sg"],
+  ["pret", "hablé, hablaste, habló: hablar's preterite", "*hablar,pret.1sg"],
 ] as const;
 
 let out = `# es phrases: agreement across words (generated)
@@ -117,7 +117,7 @@ merges onto its head's phrase as a lexeme merges onto its word, by its part of s
   (\`agrees\`). A predicative adjective (la casa es blanca) takes the subject's (below).
 
 To try one, open Nabu's phrase explorer in debug mode (the course's Data pages link it), or write the phrase in this page's
-shorthand into its address: \`#/es/es-Latn/standard/phrases/w=yo>2:nsubj *hablar,pres,1sg\` (words apart by spaces, each
+shorthand into its address: \`#/es/es-Latn/standard/phrases/w=yo>2:nsubj *hablar,pres.1sg\` (words apart by spaces, each
 its lexemes apart by commas, the base marked *, then \`>head:rel\`).
 `;
 const SET = [
@@ -128,7 +128,7 @@ const SET = [
   ["mi-vida", "*cantar,pres,2sg *mi,fem,sg>3:det *vida,sg>1:vocative", "someone addressed by what someone dear is called"],
   ["daniel-cantas", "daniel>2:vocative *cantar,pres,2sg", "someone called by name (nabu#715)"],
   ["una-casa-con-patio", "*un,fem,sg>2:det *casa,sg con>4:case *patio,sg>2:nmod", "one noun said of another, by a preposition (nabu#715)"],
-  ["yo-te-levanto", "yo>3:nsubj te>3:expl:pv *levantarse,pres,1sg", "a reflexive pronoun of another person is no reflexive"],
+  ["yo-te-levanto", "yo>3:nsubj te>3:expl:pv *levantarse,pres.1sg", "a reflexive pronoun of another person is no reflexive"],
 ] as const;
 out += `\n## Set phrases, names, como\n\n| | the phrase |\n|---|---|\n`;
 for (const [id, spec, why] of SET) out += `| ${why} (#13) | ${phrase(id, spec).text} |\n`;
@@ -162,7 +162,7 @@ const PREDICATES = [
   ["nosotros-familia", "nosotros>2:nsubj *ser,pres,1pl *familia,sg>2:xcomp", "a group noun keeps its own number"],
   ["ella-cubana", "ella>2:nsubj *ser,pres,3sg *cubano,fem,sg>2:xcomp", "an adjective in its subject's gender"],
   ["nosotras-cubanas", "nosotras>2:nsubj *ser,pres,1pl *cubano,fem,pl>2:xcomp", "and its number"],
-  ["yo-cubana", "yo>2:nsubj *ser,pres,1sg *cubano,fem,sg>2:xcomp", "yo has no gender: the adjective keeps its own"],
+  ["yo-cubana", "yo>2:nsubj *ser,pres.1sg *cubano,fem,sg>2:xcomp", "yo has no gender: the adjective keeps its own"],
   ["ella-hermana", "ella>2:nsubj *ser,pres,3sg *mi,fem,sg>4:det *hermano,fem,sg>2:xcomp", "a noun that names someone by sex (class `sexed`)"],
   ["él-molestia", "él>2:nsubj *ser,pres,3sg *un,fem,sg>4:det *molestia,sg>2:xcomp", "any other noun keeps its own gender"],
   ["la-casa-blanca", "*el,fem,sg>2:det *casa,sg>3:nsubj *ser,pres,3sg *blanco,fem,sg>3:xcomp", "said of a noun"],
@@ -190,7 +190,7 @@ const refused = [
   ["gender", "*el,fem,sg>2:det *libro,sg", "A feminine article before a masculine noun: the article takes its noun's gender."],
   ["number", "*el,masc,sg>2:det *libro,pl", "A singular article before a plural noun."],
   ["adj-gender", "*casa,sg *blanco,masc,sg>1:amod", "A masculine adjective after a feminine noun."],
-  ["two-subjects", "yo>3:nsubj tú>3:nsubj *hablar,pres,1sg", "Two subjects marking two persons on one verb: the person is marked twice."],
+  ["two-subjects", "yo>3:nsubj tú>3:nsubj *hablar,pres.1sg", "Two subjects marking two persons on one verb: the person is marked twice."],
 ] as const;
 for (const [key, spec, why] of refused) out += `| ${phrase(`refused/${key}`, spec).text} | ${why} |\n`;
 
@@ -212,19 +212,19 @@ a course sentence's tokens.
 const FOUND = [
   ["s.cf01.8", "él *ser,pres,3sg *cubano,masc,sg", "a pronoun before its verb"],
   ["s.u18.13", "*ir,pres,3sg con>3:case él", "a pronoun with a preposition is no subject (#560)"],
-  ["s.u19.29", "yo *ir,cond,sg.verb *trabajar,pres,1sg", "a subject of two verbs, one of which does not say its person: neither (#560)"],
+  ["s.u19.29", "yo *ir,cond,sg.verb *trabajar,pres.1sg", "a subject of two verbs, one of which does not say its person: neither (#560)"],
   ["s.cf05.10", "Qué tú *saber,pres,2sg", "a pronoun after its verb, in a Cuban question"],
-  ["s.u10.49", "yo *querer,pres,1sg *ir,inf pero no *poder,pres,1sg", "a subject two verbs could take: its own clause's (#472)"],
+  ["s.u10.49", "yo *querer,pres.1sg *ir,inf pero no *poder,pres.1sg", "a subject two verbs could take: its own clause's (#472)"],
   ["s.cf08.33", "él *saber,pres,3sg que ella *estar,pres,3sg aquí", "que begins a clause with a subject of its own (#472)"],
   ["s.cf07.22", "él se *llamarse,pres,3sg pepe", "a reflexive verb's pronoun is its verb's (`frame`, #13)"],
-  ["s.u07.6", "me *levantarse,pres,1sg me *bañarse,pres,1sg y *desayunar,pres,1sg", "each under the nearest such verb (#13)"],
-  ["s.u22.9", "te *congelarse,pret,2sg no te *ver,pres,1sg", "the second te is ver's object, no pronoun of congelarse (#13)"],
+  ["s.u07.6", "me *levantarse,pres.1sg me *bañarse,pres.1sg y *desayunar,pres.1sg", "each under the nearest such verb (#13)"],
+  ["s.u22.9", "te *congelarse,pret.2sg no te *ver,pres.1sg", "the second te is ver's object, no pronoun of congelarse (#13)"],
   ["s.u23.4", "camarón que se *dormirse,pres,3sg se lo *llevarse,pres,3sg", "each its own (#13)"],
   ["me-duele", "me *doler,pres,3sg", "no reflexive verb: none (#13)"],
   ["frame-obj", "*lili *ver,pres,3sg *el,fem,sg *foto,sg", "the subject before, the object after: Lili ve la foto"],
-  ["frame-person", "*yo *ver,pres,1sg a *lili", "a person's name is an object with a"],
-  ["frame-title", "*yo *ir,pres,1sg con *don,fem,sg *ofelia", "a name after a noun stands under its preposition too"],
-  ["frame-list", "*yo *hacer,pres,1sg *sofrito,sg con *ajo,sg y *cebolla,sg", "so does a list"],
+  ["frame-person", "*yo *ver,pres.1sg a *lili", "a person's name is an object with a"],
+  ["frame-title", "*yo *ir,pres.1sg con *don,fem,sg *ofelia", "a name after a noun stands under its preposition too"],
+  ["frame-list", "*yo *hacer,pres.1sg *sofrito,sg con *ajo,sg y *cebolla,sg", "so does a list"],
 ] as const;
 for (const [id, spec, why] of FOUND) {
   const words = parsePhrase(spec.replace("Qué ", "qué "));
@@ -259,17 +259,17 @@ adds the variants to the accept sets.
 |---|---|
 `;
 const VARIANTS = [
-  ["yo-before", "yo>2:nsubj *hablar,pres,1sg", "yo before its verb: left out"],
+  ["yo-before", "yo>2:nsubj *hablar,pres.1sg", "yo before its verb: left out"],
   ["tú-after", "qué *querer,pres,2sg tú>2:nsubj", "tú after its verb: left out"],
   ["ella", "ella>2:nsubj *ser,pres,3sg", "ella: left out"],
   ["noun", "el>2:det *niño,masc,sg>3:nsubj *hablar,pres,3sg", "a noun subject: stays"],
-  ["yo-en-la-casa", "yo>2:nsubj *vivir,pres,1sg en>5:case *el,fem,sg>5:det *casa,sg", "a line with a preposition: yo left out (#560)"],
+  ["yo-en-la-casa", "yo>2:nsubj *vivir,pres.1sg en>5:case *el,fem,sg>5:det *casa,sg", "a line with a preposition: yo left out (#560)"],
   ["yo-cond", "yo>2:nsubj *ir,cond,sg.verb", "yo beside a verb that does not say its person: stays (#560)"],
   ["y-ella", "y>2:cc ella>3:nsubj *vivir,pres,3sg", "y ella, set against an earlier subject: stays (#560)"],
-  ["yo-mismo", "yo>3:nsubj *mismo,masc,sg>1:det *hacer,pret,1sg", "yo with mismo of its own: stays"],
+  ["yo-mismo", "yo>3:nsubj *mismo,masc,sg>1:det *hacer,pret.1sg", "yo with mismo of its own: stays"],
   ["s.cf08.33", "él>2:nsubj *saber,pres,3sg que ella>5:nsubj *estar,pres,3sg aquí", "ella stays: él would be taken for the one who is here (#472); él may go"],
-  ["s.u10.49/yo", "yo>2:nsubj *querer,pres,1sg *ir,inf pero yo>6:nsubj *poder,pres,1sg", "the same person twice: either yo may go (#472)"],
-  ["yo-me-levanto", "yo>3:nsubj me>3:expl:pv *levantarse,pres,1sg", "a reflexive verb: yo goes, me stays (#13)"],
+  ["s.u10.49/yo", "yo>2:nsubj *querer,pres.1sg *ir,inf pero yo>6:nsubj *poder,pres.1sg", "the same person twice: either yo may go (#472)"],
+  ["yo-me-levanto", "yo>3:nsubj me>3:expl:pv *levantarse,pres.1sg", "a reflexive verb: yo goes, me stays (#13)"],
 ] as const;
 for (const [id, spec, why] of VARIANTS) {
   const words = parsePhrase(spec);
@@ -300,26 +300,26 @@ A value a token chose is kept only where the new lexeme \`chooses\` it too (#478
 |---|---|
 `;
 const SWAPS = [
-  ["yo", "yo>2:nsubj *volver,pret,1sg", "yo before its verb"],
+  ["yo", "yo>2:nsubj *volver,pret.1sg", "yo before its verb"],
   ["nosotros", "nosotros>2:nsubj *hablar,pres,1pl", "nosotros: never nos"],
-  ["yo-en-la-casa", "yo>2:nsubj *vivir,pres,1sg en>5:case *el,fem,sg>5:det *casa,sg", "a line with a preposition (#560)"],
+  ["yo-en-la-casa", "yo>2:nsubj *vivir,pres.1sg en>5:case *el,fem,sg>5:det *casa,sg", "a line with a preposition (#560)"],
   ["yo-cond", "yo>2:nsubj *ir,cond,sg.verb", "the conditional: a verb that says one person, not which (#560)"],
-  ["yo-cubano", "yo>2:nsubj *ser,pres,1sg *cubano,masc,sg>2:xcomp", "an adjective said of the subject takes its number"],
-  ["yo-cubana", "yo>2:nsubj *ser,pres,1sg *cubano,fem,sg>2:xcomp", "and its gender, where the new subject has one (#12)"],
+  ["yo-cubano", "yo>2:nsubj *ser,pres.1sg *cubano,masc,sg>2:xcomp", "an adjective said of the subject takes its number"],
+  ["yo-cubana", "yo>2:nsubj *ser,pres.1sg *cubano,fem,sg>2:xcomp", "and its gender, where the new subject has one (#12)"],
   ["él-cubano", "él>2:nsubj *ser,pres,3sg *cubano,masc,sg>2:xcomp", "él and ella, where the predicate says which"],
   ["él-hablar", "él>2:nsubj *hablar,pres,3sg", "never ella for él where nothing else is written otherwise"],
   ["ella-abuela", "ella>2:nsubj *ser,pres,3sg *mi,fem,sg>4:det *abuela,sg>2:xcomp", "a noun of one gender: no subject of the other"],
-  ["yo-hermano", "yo>2:nsubj *ser,pres,1sg *mi,masc,sg>4:det *hermano,masc,sg>2:xcomp", "a noun said of the subject, and its possessive"],
+  ["yo-hermano", "yo>2:nsubj *ser,pres.1sg *mi,masc,sg>4:det *hermano,masc,sg>2:xcomp", "a noun said of the subject, and its possessive"],
   ["él-mi-hermano", "él>2:nsubj *ser,pres,3sg *mi,masc,sg>4:det *hermano,masc,sg>2:xcomp", "never yo or nosotros: no one is one's own brother (#17)"],
   ["él-tu-hermano", "él>2:nsubj *ser,pres,3sg *tu,masc,sg>4:det *hermano,masc,sg>2:xcomp", "never tú; ustedes may be others (#17)"],
   ["ellos-su-hermano", "ellos>2:nsubj *ser,pres,3pl *su,masc,pl>4:det *hermano,masc,pl>2:xcomp", "su: a third person names anyone"],
   ["ellos-primos", "ellos>2:nsubj *ser,pres,3pl *primo,masc,pl>2:xcomp", "a relation each has to the other, bare only of several: never él es primo (#18)"],
   ["él-mi-vida", "él>2:nsubj *ser,pres,3sg *mi,fem,sg>4:det *vida,sg>2:xcomp", "nor with any other noun said of the subject"],
   ["él-en-mi-casa", "él>2:nsubj *vivir,pres,3sg en>5:case *mi,fem,sg>5:det *casa,sg", "a possessive elsewhere is nothing said of the subject"],
-  ["yo-ultimo", "yo>2:nsubj *ser,pres,1sg *el,masc,sg>4:det *último,masc,sg>2:xcomp", "el último: the article on an adjective"],
-  ["yo-familia", "yo>2:nsubj *ser,pres,1sg *mi,fem,sg>4:det *familia,sg>2:xcomp", "a group noun keeps its own number"],
+  ["yo-ultimo", "yo>2:nsubj *ser,pres.1sg *el,masc,sg>4:det *último,masc,sg>2:xcomp", "el último: the article on an adjective"],
+  ["yo-familia", "yo>2:nsubj *ser,pres.1sg *mi,fem,sg>4:det *familia,sg>2:xcomp", "a group noun keeps its own number"],
   ["nosotros-number", "nosotros@Number=Plur>2:nsubj *ser,pres,1pl *hermano,masc,pl>2:xcomp", "a value the token chose of what its lexeme has is not the new one's (#478)"],
-  ["yo-me-levanto", "yo>3:nsubj me>3:expl:pv *levantarse,pres,1sg", "a reflexive verb's pronoun is its subject's (#13)"],
+  ["yo-me-levanto", "yo>3:nsubj me>3:expl:pv *levantarse,pres.1sg", "a reflexive verb's pronoun is its subject's (#13)"],
   ["él-se-levanta", "él>3:nsubj se>3:expl:pv *levantarse,pres,3sg", "and from se (#13)"],
   ["nosotros-nos-reímos", "nosotros>3:nsubj nos@Number=Plur>3:expl:pv *reírse,pres,1pl", "from nos (#13)"],
   ["ella-ducharse", "ella>2:nsubj *querer,pres,3sg *ducharse,inf", "never where its se is in the word: yo quiero ducharme (#13)"],
@@ -361,13 +361,13 @@ const PUTS = [
   ["del-abuelo", "de>3:case *el,fem,sg>3:det *casa,sg del>5:case *abuelo,sg", 5, ["carro", "libro", "daniel"], "del holds the article"],
   ["name", "daniel *hablar,pres,3sg *inglés,sg", 1, ["yasiel", "abuelo", "libro", "miami"], "a name: another, or a noun standing as one"],
   ["place", "*vivir,pres,3sg en>3:case miami", 3, ["daniel", "hialeah", "abuelo"], "a place's name is of no class: not swapped"],
-  ["title", "*abuelo,sg pepe *tener,pret,3sg *suerte,sg", 1, ["papi", "daniel"], "beside a name: not swapped"],
+  ["title", "*abuelo,sg pepe *tener,pret.3sg *suerte,sg", 1, ["papi", "daniel"], "beside a name: not swapped"],
   ["titled", "*tío,fem,sg marisol *venir,pres,3sg", 2, ["lili", "abuela"], "a name after a title: not swapped"],
   ["mass", "tú *tomar,pres,2sg *café,sg con>5:case *leche,sg", 3, ["sillón", "arroz", "papi"], "a substance: another substance"],
   ["mucho", "*mucho,masc,sg>2:det *café,sg", 2, ["sillón", "arroz"], "mucho says how much, not which: still a substance"],
-  ["mass-plural", "*comprar,pret,3sg *regalo,pl", 2, ["libro"], "a bare plural: any noun"],
+  ["mass-plural", "*comprar,pret.3sg *regalo,pl", 2, ["libro"], "a bare plural: any noun"],
   ["set", "*tener,pres,3sg *hambre,sg", 2, ["agua", "casa"], "of no class: not swapped"],
-  ["language", "*hablar,pres,1sg *español,sg", 2, ["libro", "inglés"], "a language: another"],
+  ["language", "*hablar,pres.1sg *español,sg", 2, ["libro", "inglés"], "a language: another"],
 ] as const;
 for (const [id, spec, n, offered, why] of PUTS) {
   const words = parsePhrase(spec);
