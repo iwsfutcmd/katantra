@@ -95,6 +95,8 @@ order the rules read them, each with its condition.
   Pandharipande's example (46), p. 781, leaves it out, as does an adult's question in
   Dhongade & Wali's Appendix B (p. 305). So the course writes -स always and an answer may leave it out beside तू
   (`unmarked`: तू आंबा खाल्ला), never where तू is left out too.
+  तुम्ही's -त stands in the same place and is optional by its source (`2pl.subj`, #5; Berntsen & Nimbkar 1975, p. 97: तुम्ही खूप
+  मदत केलीत), after the ending the object asks for: खाल्लात, खाल्लीत, खाल्लेत. Both ways are taken. REVIEW.
 - **The past's classes** (D&W p. 81, `pst`'s allomorphs, all REVIEW): `past-it` -इतल- (सांगणे, सांगितला),
   `past-t` -तल- (घेणे, घेतला), `past-a` -आल- (निघणे, निघाला; मिळणे, मिळाला), `past-i` -इल- (पाहणे, पाहिला;
   राहणे, राहिला: D&W's -i- is optional; the course writes it). Class `helping-i` puts an i after a stem's h before

@@ -84,10 +84,10 @@ features:
   NumType: [Card, Ord]
   Number: [Sing, Plur]
   Number[psor]: [Sing, Plur]
-  Number[subj]: [Sing]  # the doer's number on a past verb that agrees with its object (2sg.subj)
+  Number[subj]: [Sing, Plur]  # the doer's number on a past verb that agrees with its object (2sg.subj, 2pl.subj)
   Person: ['1', '2', '3']
   Person[psor]: ['1', '2', '3']
-  Person[subj]: ['2']  # the doer's person there: only तू has an ending of its own (#458)
+  Person[subj]: ['2']  # the doer's person there: only तू and तुम्ही have an ending of their own (#458, #5)
   Polarity: [Neg]
   Poss: ['Yes']
   PronType: [Prs, Dem, Int, Ind, Tot, Neg]
@@ -160,6 +160,15 @@ phrase:
         # source states it as a choice (#458). REVIEW.
         unmarked:
         - {leave: [Person, Number], where: {Person: '2', Number: Sing}, beside: true}
+      # तुम्ही's -त, which is optional (Berntsen & Nimbkar 1975, p. 97): the course's bare line stands by a host below. REVIEW (#5)
+      - rel: nsubj
+        pos: [VERB]
+        has: {Tense: Past, Subcat: Tran, 'Person[subj]': '2', 'Number[subj]': Plur}
+        as: {Case: Nom, Person: '2', Number: Plur}
+        marks: {Person: 'Person[subj]', Number: 'Number[subj]'}
+        drop: true
+        unmarked:
+        - {leave: [Person, Number], where: {Person: '2', Number: Plur}, beside: true}
       - rel: nsubj
         pos: [VERB]
         has: {Tense: Past, Subcat: Tran}
@@ -321,6 +330,7 @@ labels:
 - {feats: {VerbForm: Sup}, gloss: {en: 'supine (-आयला): to …, in order to'}, notes: {en: 'After a verb of going or beginning, or आवडते: खायला, जायला, शिकायला. मला वाचायला आवडते: I like to read.'}}
 - {feats: {Number: Sing, Person: '1', VerbForm: Fin}, gloss: {en: 'I (मी)'}, notes: {en: '-ओ for a man and -ए for a woman in the present and the past (मी बोलतो, मी बोलते), -एन in the future (मी बोलेन).'}}
 - {feats: {Number: Sing, Person: '2', VerbForm: Fin}, gloss: {en: 'you (तू)'}, notes: {en: '-ओस, -एस in the present (तू बोलतोस, बोलतेस), -आस, -ईस in the past (बोललास, बोललीस), -शील in the future.'}}
+- {feats: {'Number[subj]': Plur, 'Person[subj]': '2'}, gloss: {en: 'you (तुम्ही), the doer: -त in the past of a verb with an object'}, notes: {en: 'It may be left out: तुम्ही आंबा खाल्लात or तुम्ही आंबा खाल्ला.'}}
 - {feats: {'Number[subj]': Sing, 'Person[subj]': '2'}, gloss: {en: 'you (तू), the doer: -स in the past of a verb with an object'}, notes: {en: 'The verb agrees with the object and then takes -स for तू: तू आंबा खाल्लास, तू पोळी खाल्लीस, तू काय केलेस?'}}
 - {feats: {Number: Sing, Person: '3', VerbForm: Fin}, gloss: {en: 'he, she, it'}, notes: {en: '-ओ, -ए in the present (तो बोलतो, ती बोलते), -आ, -ई, -ए in the past (बोलला, बोलली, बोलले), -एल in the future.'}}
 - {feats: {Number: Plur, Person: '1', VerbForm: Fin}, gloss: {en: 'we (आम्ही, आपण)'}, notes: {en: '-ओ (आम्ही बोलतो, बोललो), -ऊ in the future (बोलू).'}}

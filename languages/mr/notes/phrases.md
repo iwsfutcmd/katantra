@@ -12,7 +12,7 @@ object takes -ला (an animate or definite one, in the oblique) or is left uns
 neutral, the neuter third person singular (त्याने मुलाला पाहिले, मी खाल्ले: Dhongade & Wali 2009, pp. 179-182), so a
 -ला object (`obj` in the oblique) merges only onto a neutral verb.
 
-Of the doers, तू alone is marked on such a past verb as well: after the agreement with the object, or the neutral ending,
+Of the doers, तू and तुम्ही alone are marked on such a past verb as well: after the agreement with the object, or the neutral ending,
 stands -स (`2sg.subj`, UD's [subj] layer: तू आंबा खाल्लास, तू पोळी खाल्लीस, तू मुलाला पाहिलेस: Dhongade & Wali
 2009, pp. 182-185, whose n. 2 finds it in every aspect and context; Masica 1991, p. 261; Pandharipande 2007, p. 775;
 #458). The course writes it always; an answer may leave it out while तू itself stands (`unmarked`, `beside`: तू आंबा
@@ -20,7 +20,11 @@ stands -स (`2sg.subj`, UD's [subj] layer: तू आंबा खाल्ल�
 is read from an adult's question in Dhongade & Wali's Appendix B (p. 305); Pandharipande's example (46), p. 781, has तू
 with an unmarked verb, and Navalkar (1894, § 222) gives no -स with तूं's older form त्वां; no source states it as a
 choice. A child's line there (p. 317) says little: the appendix finds her person endings not yet right (p. 323). In a negative
-नाही carries it (केले नाहीस: Dhongade & Wali, p. 228). तुम्ही stands as it did: its -त there is not modelled yet (#577).
+नाही carries it (केले नाहीस: Dhongade & Wali, p. 228). For तुम्ही the
+verb takes -त in the same place (`2pl.subj`: तुम्ही आंबा खाल्लात, तुम्ही पोळी खाल्लीत), and there the sources do say that it is
+optional: "a t is optionally added" (Berntsen & Nimbkar 1975, p. 97, with a feminine object, केलीत). So both are right, and an
+answer may have either where the line has -त. Its form follows from the ending it is put after, as -स's does: -āt after a
+masculine thing, with Masica (1991, p. 261: kelā-t), against Pandharipande's kele-t (2007, p. 775). REVIEW (#5).
 
 An adjective in -ā, a possessive or a determiner before its noun takes its gender, number and case (`agrees`: मोठा घोडा,
 मोठ्या घरात, माझी बहीण). A noun or a name heads a third person's phrase. Dhongade & Wali (2009), pp. 91-93; Pandharipande
@@ -122,6 +126,10 @@ each its lexemes apart by commas, the base marked *, then `>head:rel`).
 | you ate bananas | <bdi lang="mr-Deva">तू केळी खाल्लीस</bdi> | **tu** + dir · **kele** + dir.pl · **kha** + n + pst + 3pl + 2sg.subj (in place of m, 3sg) |
 | you saw the boy (his -ला: neutral, then -स) | <bdi lang="mr-Deva">तू मुलाला पाहिलेस</bdi> | **tu** + dir · **mulga** + obl.sg + la · **pah** + n + pst + 3sg + 2sg.subj |
 | you ate (its object unsaid) | <bdi lang="mr-Deva">तू खाल्लेस</bdi> | **tu** + dir · **kha** + n + pst + 3sg + 2sg.subj |
+| you (several, or polite) ate a mango: -त | <bdi lang="mr-Deva">तुम्ही आंबा खाल्लात</bdi> | **tumhi** + dir · **amba** + dir.sg · **kha** + m + pst + 3sg + 2pl.subj |
+| you ate a chapati: -त | <bdi lang="mr-Deva">तुम्ही पोळी खाल्लीत</bdi> | **tumhi** + dir · **poli** + dir.sg · **kha** + f + pst + 3sg + 2pl.subj (in place of m) |
+| you ate a banana: -त | <bdi lang="mr-Deva">तुम्ही केळे खाल्लेत</bdi> | **tumhi** + dir · **kele** + dir.sg · **kha** + n + pst + 3sg + 2pl.subj (in place of m) |
+| the same without it: right too | <bdi lang="mr-Deva">तुम्ही आंबा खाल्ला</bdi> | **tumhi** + dir · **amba** + dir.sg · **kha** + m + pst + 3sg |
 | you did not eat (नाही says तू, the verb does not) | <bdi lang="mr-Deva">तू खाल्ले नाहीस</bdi> | **tu** + dir · **kha** + pst + n + 3sg · **nahi** + prs + 2sg |
 
 ## khāto, eats: in the present a verb with an object agrees with its subject
@@ -157,6 +165,8 @@ each its lexemes apart by commas, the base marked *, then `>head:rel`).
 | ✗ twice Case (dir, kha) | तू with a past verb written without its -स (तू आंबा खाल्ला): a course line writes it; only an answer may leave it out (Left out, below). |
 | ✗ twice Case (dir, pah) | The same where the verb is neutral (तू मुलाला पाहिले). |
 | ✗ twice Person (mi, kha) | -स with another subject (मी आंबा खाल्लास). |
+| ✗ twice Person (mi, kha) | -त with another subject (मी आंबा खाल्लात). |
+| ✗ twice Number (tu, kha) | तुम्ही's -त with तू (तू आंबा खाल्लात). |
 | ✗ twice Case (obl, kha) | -स with a doer in -ने (त्याने आंबा खाल्लास). |
 | ✗ incomplete Mood | The same with a name (राहुलने आंबा खाल्लास). |
 | ✗ twice Case (dir, kha) | A third person doer without -ने (तो आंबा खाल्ला). |
@@ -196,6 +206,7 @@ Nabu's `nabu variants ../courses/mr --write` adds them to the accept sets. Every
 | <bdi lang="mr-Deva">मी आंबा खातो</bdi>: the ending says I, an object beside it | <bdi lang="mr-Deva">आंबा खातो</bdi> |
 | <bdi lang="mr-Deva">तू आंबा खाल्लास</bdi>: -स says you; beside तू it may be left out | <bdi lang="mr-Deva">तू आंबा खाल्ला</bdi><br><bdi lang="mr-Deva">आंबा खाल्लास</bdi> |
 | <bdi lang="mr-Deva">तू मुलाला पाहिलेस</bdi>: -स says you, the verb neutral | <bdi lang="mr-Deva">तू मुलाला पाहिले</bdi><br><bdi lang="mr-Deva">मुलाला पाहिलेस</bdi> |
+| <bdi lang="mr-Deva">तुम्ही आंबा खाल्लात</bdi>: -त says you; beside तुम्ही it may be left out | <bdi lang="mr-Deva">तुम्ही आंबा खाल्ला</bdi><br><bdi lang="mr-Deva">आंबा खाल्लात</bdi> |
 | <bdi lang="mr-Deva">आंबा खाल्लास</bdi>: without तू, only -स says you: it stays | none |
 | <bdi lang="mr-Deva">मी आंबा खाल्ला</bdi>: the verb says the mango, not I | none |
 | <bdi lang="mr-Deva">हा राहुल आहे</bdi>: this one: the proximal stays | none |
