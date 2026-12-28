@@ -46,6 +46,7 @@ Each answer has:
 | Key | |
 | --- | --- |
 | `lexeme` | what was put in |
+| `chosen` | the values it chooses there, where it is put in once for each: Slovak *on* with one number and with the other (*on je*, *oni sú*) |
 | `text` | the sentence |
 | `words` | the words not written as before: `n`, `text`, `uncapitalised` (its text without the capital its place gave it, where it gave one), `lexemes`, `form`, and `readings` in each of the schemes asked for |
 | `added` | lexemes the merge brought to other words |

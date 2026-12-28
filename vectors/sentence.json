@@ -1100,6 +1100,7 @@
        },
        {
         "lexeme": "lexeme:on",
+        "chosen": { "Number": "Plur" },
         "text": "Oni sú tu.",
         "words": [
          {
@@ -1137,6 +1138,7 @@
        },
        {
         "lexeme": "lexeme:on",
+        "chosen": { "Number": "Sing" },
         "text": "On je tu.",
         "words": [
          {

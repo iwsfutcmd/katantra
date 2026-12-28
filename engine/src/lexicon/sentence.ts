@@ -91,6 +91,8 @@ export interface SentenceVariant {
 export interface SwappedSentence {
   /** The lexeme put in. */
   readonly lexeme: string;
+  /** The values it chooses there, where it was put in once for each (`PhraseSwap.chosen`). */
+  readonly chosen?: Readonly<Record<string, string>>;
   readonly text: string;
   readonly words: readonly ChangedWord[];
   /** The other lexemes the merge brought. */
@@ -565,6 +567,7 @@ export const openBody = (scribe: Scribe, sentences: readonly Sentence[]): Body =
     if (bare !== text && !variants.some((v) => v.text === bare)) variants.push({ text: bare, words: [...plain].sort(([a], [b]) => a - b).map(([k, word]) => ({ n: k, text: word })) });
     return ok({
       lexeme: swap.lexeme,
+      ...(swap.chosen !== undefined && { chosen: swap.chosen }),
       text,
       words: [...chosen].sort(([a], [b]) => a - b).map(([k, way]) => {
         const w = byNumber.get(k) as PhraseRealisedWord;
