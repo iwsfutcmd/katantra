@@ -1,0 +1,122 @@
+{
+ "$comment": "The dual on two singular stems and a noun without a singular.",
+ "vectors": [
+  {
+   "id": "words/apc/sa3a",
+   "op": "words",
+   "args": {
+    "lang": "apc",
+    "lexeme": "sa3a"
+   },
+   "expected": {
+    "truncated": false,
+    "words": [
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:sa3a"
+       },
+       {
+        "lexeme": "lexeme:dual"
+       }
+      ],
+      "realisation": {
+       "form": "سَاعْتٜ+ين"
+      }
+     },
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:sa3a"
+       },
+       {
+        "lexeme": "lexeme:sg"
+       }
+      ],
+      "realisation": {
+       "form": "سَاعَة"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "words/apc/mefte7",
+   "op": "words",
+   "args": {
+    "lang": "apc",
+    "lexeme": "mefte7"
+   },
+   "expected": {
+    "truncated": false,
+    "words": [
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:mefte7"
+       },
+       {
+        "lexeme": "lexeme:dual"
+       }
+      ],
+      "realisation": {
+       "form": "مِفْتٜاحٜ+ين"
+      }
+     },
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:mefte7"
+       },
+       {
+        "lexeme": "lexeme:pl.noun"
+       }
+      ],
+      "realisation": {
+       "form": "مْفٜاتِيح"
+      }
+     },
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:mefte7"
+       },
+       {
+        "lexeme": "lexeme:sg"
+       }
+      ],
+      "realisation": {
+       "form": "مِفْتٜاح"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "words/apc/wlad",
+   "op": "words",
+   "args": {
+    "lang": "apc",
+    "lexeme": "wlad"
+   },
+   "expected": {
+    "truncated": false,
+    "words": [
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:wlad"
+       },
+       {
+        "lexeme": "lexeme:pl.noun"
+       }
+      ],
+      "realisation": {
+       "form": "وْلَاد"
+      }
+     }
+    ]
+   }
+  }
+ ]
+}

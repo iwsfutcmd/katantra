@@ -132,7 +132,9 @@ endings' rule steps are gone (merging a lexeme is no rule; the rewrites remain).
 - The demonstratives (hayde) and the phrase interjections (kell-sene, 3a-albak, shu-bak: 22) still choose values on
   their base. A personal pronoun's gender and number are its own, stored in the lexicon (enti, hiyye, ento, henne,
   nehna; the owner, 2026-12-08): apc pronouns have no case to merge.
-- The dual's tokens (yom + -en: 18) choose `Number: Sing` on the base beside `dual`, which writes its own letters.
+- The dual's tokens (yom + -en: 18) choose `Number: Sing` on the base. The ending `dual` brings `Number: Dual`
+  to the word. It follows a noun and uses the singular stem (sa3ten, mefte7en). REVIEW whether the same ending
+  can be offered on every noun outside the plural-only class. See the dual examples in `vectors/realise-apc.json`.
 - el- states no side: the course writes it before a noun and after a preposition (3al). The rules explorer places it
   where the course writes it more often.
 

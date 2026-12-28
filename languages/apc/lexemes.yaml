@@ -807,9 +807,11 @@ lexemes:
   form: "د\u065dولَار"
 - id: lexeme:dual
   realises: {Number: Dual}
+  'on': {at: after, pos: [NOUN]}
   gloss: {en: '-en: two (on a noun)'}
   notes: {en: 'yom becomes yomen, two days; sa3a becomes sa3ten, two hours. Arabic script: ين (يومين; ساعتين, with the ة as ت).'}
   allomorphs:
+  - {none: true, after: {class: plural-only}}  # REVIEW as for sg
   - {form: "ـ\u065cين", spelled: {apc-Arab/standard: [ين], apc-Latn/arabizi: [en]}}  # -en (Kline p. 19-20: dolaren, sinten)
 - id: lexeme:ebn
   pos: NOUN
