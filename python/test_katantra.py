@@ -51,6 +51,13 @@ class TablesTest(unittest.TestCase):
 
 
 class VendorTest(unittest.TestCase):
+    def test_character_and_schema_notices(self) -> None:
+        for part, licences in [("characters", ["LICENSE-UNICODE", "LICENSE-CC-BY"]), ("schemas", ["LICENSE-CC-BY"])]:
+            with self.subTest(part=part), tempfile.TemporaryDirectory() as folder:
+                vendor.main(["add", "--from", str(DIST), "--to", folder, "--parts", part])
+                for licence in licences:
+                    self.assertEqual((Path(folder) / licence).read_bytes(), (DIST / licence).read_bytes())
+
     def test_add_check_update(self) -> None:
         with tempfile.TemporaryDirectory() as folder:
             to = Path(folder) / "vendor/katantra"
@@ -80,6 +87,27 @@ class VendorTest(unittest.TestCase):
             self.assertEqual(run.returncode, 0)
             self.assertEqual((to / "vendor.py").read_bytes(), (DIST / "vendor.py").read_bytes())
             self.assertEqual(vendor.main(["check", str(to)]), 0)
+
+    def test_save_preserves_edits_to_a_renamed_source(self) -> None:
+        with tempfile.TemporaryDirectory() as folder:
+            home, to = Path(folder) / "checkout", Path(folder) / "copy"
+            name = "languages/uz/lexemes.yaml"
+            original = home / name
+            original.parent.mkdir(parents=True)
+            original.write_bytes(b"# original\n")
+            git = ["git", "-C", str(home), "-c", "user.name=t", "-c", "user.email=t@t.invalid"]
+            for args in (["init", "-q"], ["add", name], ["commit", "-qm", "base"]):
+                subprocess.run([*git, *args], check=True)
+            base = subprocess.check_output([*git, "rev-parse", "HEAD"], text=True).strip()
+            lock = {"commit": base, "files": {name: vendor.digest(original.read_bytes())}}
+            mine = to / name
+            mine.parent.mkdir(parents=True)
+            mine.write_bytes(b"# edited\n")
+            renamed = original.rename(original.with_name("renamed.yaml"))
+            self.assertEqual(vendor.save(to, lock, home), 1)
+            self.assertFalse(original.exists())
+            self.assertEqual(renamed.read_bytes(), b"# original\n")
+            self.assertEqual(mine.read_bytes(), b"# edited\n")
 
     def test_save_merges_edits_into_a_checkout(self) -> None:
         def git(*args: str) -> None:

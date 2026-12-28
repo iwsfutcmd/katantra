@@ -54,7 +54,7 @@ PARTS = {
 #: The parts whose files are Katantra's sources, unchanged.
 SOURCES = ("languages/", "schemes/", "keyboards/", "characters/", "numbers/", "words/", "vectors/")
 #: The licences that go with each part.
-LICENCES = {"tables": ["LICENSE-CC-BY"], "grammar": ["LICENSE-CC-BY"], "lexicons": ["LICENSE-CC-BY"], "orthographies": ["LICENSE-CC-BY"], "schemes": ["LICENSE-CC-BY"], "keyboards": ["LICENSE-CC-BY"], "characters": ["LICENSE-APACHE"], "numbers": ["LICENSE-CC-BY-SA", "LICENSE-UNICODE"], "transforms": ["LICENSE-UNICODE"], "words": ["LICENSE-CC-BY", "LICENSE-CC-BY-SA"], "notes": ["LICENSE-CC-BY"], "vectors": ["LICENSE-CC-BY"]}
+LICENCES = {"tables": ["LICENSE-CC-BY"], "grammar": ["LICENSE-CC-BY"], "lexicons": ["LICENSE-CC-BY"], "orthographies": ["LICENSE-CC-BY"], "schemes": ["LICENSE-CC-BY"], "keyboards": ["LICENSE-CC-BY"], "characters": ["LICENSE-APACHE", "LICENSE-UNICODE", "LICENSE-CC-BY"], "schemas": ["LICENSE-CC-BY"], "numbers": ["LICENSE-CC-BY-SA", "LICENSE-UNICODE"], "transforms": ["LICENSE-UNICODE"], "words": ["LICENSE-CC-BY", "LICENSE-CC-BY-SA"], "notes": ["LICENSE-CC-BY"], "vectors": ["LICENSE-CC-BY"]}
 CODE = ["LICENSE-MIT", "LICENSE-APACHE"]
 #: This script, which goes with every copy: a project checks and updates itself with it.
 SELF = "vendor.py"
@@ -194,7 +194,11 @@ def save(root: Path, lock: dict[str, Any], checkout: Path) -> int:
         if found.returncode != 0:
             raise SystemExit(f"{checkout} does not know the commit the copy is of ({lock['commit'][:10]}): git fetch there")
         base, mine, theirs = found.stdout, safe(root, name).read_bytes(), safe(checkout, name)
-        if theirs.is_file() and theirs.read_bytes() != base:
+        if not theirs.is_file():
+            conflicts += 1
+            print(f"{name}: CONFLICT, missing or renamed in {checkout}. Your edit is still in {root}.")
+            continue
+        if theirs.read_bytes() != base:
             with tempfile.TemporaryDirectory() as tmp:
                 paths = [Path(tmp) / x for x in ("mine", "base")]
                 for path, data in zip(paths, (mine, base), strict=True):
@@ -209,11 +213,12 @@ def save(root: Path, lock: dict[str, Any], checkout: Path) -> int:
             safe(root, name).write_bytes(theirs.read_bytes())
             print(f"{name}: merged")
         else:
-            theirs.parent.mkdir(parents=True, exist_ok=True)
             theirs.write_bytes(mine)
             print(f"{name}: saved")
-    more = " --discard-edits (they are in the files you mended)" if conflicts else ""
-    print(f"next, in {checkout}: npm test, commit and push; then here: vendor.py update --from {checkout}{more}")
+    if conflicts:
+        print(f"Resolve conflicts in {checkout} and check that all edits in {root} are accounted for before updating.")
+    else:
+        print(f"next, in {checkout}: npm test, commit and push; then here: vendor.py update --from {checkout}")
     return conflicts
 
 
