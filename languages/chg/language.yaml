@@ -61,6 +61,26 @@ features:
   Tense: [Fut, Past, Pres]
   VerbForm: [Fin, Conv, Part]
   Voice: [Pass]
+# Classes of meaning (ADR 0186): what a verb or an adjective expects of the words in its frame's slots. They mark a line
+# absurd and never refuse one (the owner: absurd is fine, ungrammatical is not); a noun of several may stand where any
+# of them may. Which noun is which, and which classes a slot expects, is REVIEW (katantra#8).
+semanticClasses:
+  person: {gloss: {en: 'people, by name, role, kin or nation'}}
+  animal: {gloss: {en: 'animals'}}
+  body: {gloss: {en: 'parts of the body'}}
+  food: {gloss: {en: 'things eaten'}}
+  drink: {gloss: {en: 'things drunk'}}
+  place: {gloss: {en: 'places, buildings, rooms, towns, countries'}}
+  nature: {gloss: {en: 'earth, sky, water, light, plants, fire'}}
+  weather: {gloss: {en: 'the weather, wind, rain, snow'}}
+  time: {gloss: {en: 'days, seasons, hours, moments'}}
+  vehicle: {gloss: {en: 'vehicles one rides'}}
+  clothing: {gloss: {en: 'things worn'}}
+  artefact: {gloss: {en: 'made things: furniture, tools, weapons, phones'}}
+  text: {gloss: {en: 'things read or written: books, letters, lessons'}}
+  money: {gloss: {en: 'money and prices'}}
+  saying: {gloss: {en: 'what is said, sung or told: a word, a name, a language'}}
+  event: {gloss: {en: 'what is done or happens: work, a journey, a meal'}}
 # What the paradigms call each form (the gloss dialog, the Data page): a label for each cell, named with
 # Schluessel's terms (2018: 3.3 the cases, 4 the possessives, 5-13 the verb). REVIEW, every one.
 # What a word does in a phrase (ADR 0158 carried to phrases: one merge; notes/phrases.md). A subject marks

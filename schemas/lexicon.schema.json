@@ -88,13 +88,23 @@
           }
         },
         "bare": {
-          "description": "It may also stand without an adposition `case` states: true, any word; or one with none of its values against these (hbo {Definite: Ind}: an object with no אֵת is indefinite).",
+          "description": "It may also stand without an adposition `case` states: true, any word; or one with none of its values against these (hbo {Definite: Ind}: an object with no אֵת is indefinite); or one not of a semantic class (es {notSemantic: name}: veo a Lili, a person's name as object always with a).",
           "oneOf": [
             {
               "const": true
             },
             {
               "$ref": "common.schema.json#/$defs/UdFeatures"
+            },
+            {
+              "type": "object",
+              "required": ["notSemantic"],
+              "additionalProperties": false,
+              "properties": {
+                "notSemantic": {
+                  "$ref": "common.schema.json#/$defs/Slug"
+                }
+              }
             }
           ]
         },
@@ -103,8 +113,8 @@
           "const": true
         },
         "beside": {
-          "description": "Values as written with which it stands next to its head, no other noun, name or pronoun between them (uz an object with no ending: otam choy ichadi, where otam is no object).",
-          "$ref": "common.schema.json#/$defs/UdFeatures"
+          "description": "Values as written with which it stands next to its head, no other noun, name or pronoun between them (uz an object with no ending: otam choy ichadi, where otam is no object); true, where it has no adposition `case` states (fa an object with no را: علی چای خواست).",
+          "oneOf": [{ "const": true }, { "$ref": "common.schema.json#/$defs/UdFeatures" }]
         },
         "required": {
           "description": "The clause is ungrammatical without it (*The man sent.).",

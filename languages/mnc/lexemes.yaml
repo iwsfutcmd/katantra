@@ -9,10 +9,12 @@ provenance: {author: 'llm:claude@mnc-draft-v1', status: draft}
 lexemes:
 - id: lexeme:abalambi
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person]}}  # REVIEW (katantra#8)
   gloss: {en: to hunt}
   form: abala
 - id: lexeme:abka
   pos: NOUN
+  semantic: [nature]  # REVIEW
   gloss: {en: 'sky, heaven'}
   form: abka
 - id: lexeme:absi
@@ -39,21 +41,25 @@ lexemes:
   form: adarame
 - id: lexeme:aga
   pos: NOUN
+  semantic: [nature, weather]  # REVIEW
   gloss: {en: rain}
   form: aga
 - id: lexeme:agambi
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [nature, weather]}}  # REVIEW (katantra#8)
   gloss: {en: to rain}
   notes: {en: 'aga agambi: it rains. REVIEW.'}
   form: aga
 - id: lexeme:aha
   pos: NOUN
+  semantic: [person]  # REVIEW
   classes: [pl-si]
   gloss: {en: 'slave, servant'}
   notes: {en: 'Plural ahasi: Gorelova (2002) p. 135. REVIEW.'}
   form: aha
 - id: lexeme:ahūn
   pos: NOUN
+  semantic: [person]  # REVIEW
   classes: [pl-ta]
   gloss: {en: elder brother}
   form: ahūn
@@ -91,14 +97,17 @@ lexemes:
   form: ainu
 - id: lexeme:aisilambi
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person]}, iobj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:de'], expects: [person]}}  # REVIEW (katantra#8)
   gloss: {en: to help}
   form: aisila
 - id: lexeme:aisin
   pos: PROPN
+  semantic: [person]  # REVIEW
   gloss: {en: 'Aisin (gold: in Aisin Gioro, the imperial clan)'}
   form: Aisin
 - id: lexeme:ajige
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person, animal, body, food, place, nature, time, vehicle, clothing, artefact, text, money, saying, event]}}  # REVIEW (katantra#8)
   gloss: {en: 'small, little; young'}
   form: ajige
 - id: lexeme:akū
@@ -109,19 +118,23 @@ lexemes:
   form: akū
 - id: lexeme:alambi
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:be.acc'], bare: true, beside: true, alone: true, expects: [text, saying, event]}, iobj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:de'], expects: [person]}}  # REVIEW (katantra#8)
   gloss: {en: to tell}
   notes: {en: Gorelova (2002) p. 95. REVIEW.}
   form: ala
 - id: lexeme:alin
   pos: NOUN
+  semantic: [place, nature]  # REVIEW
   gloss: {en: mountain}
   form: alin
 - id: lexeme:aliyambi
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person, animal]}, obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:be.acc'], bare: true, beside: true, alone: true, expects: [person, animal, time, vehicle, event]}}  # REVIEW (katantra#8)
   gloss: {en: to wait (for)}
   form: aliya
 - id: lexeme:ama
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: father}
   form: ama
 - id: lexeme:amala
@@ -135,10 +148,12 @@ lexemes:
   form: amargi
 - id: lexeme:amba
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person, animal, body, food, place, nature, time, vehicle, clothing, artefact, text, money, saying, event]}}  # REVIEW (katantra#8)
   gloss: {en: 'big, great'}
   form: amba
 - id: lexeme:amban
   pos: NOUN
+  semantic: [person]  # REVIEW
   classes: [pl-sa]
   gloss: {en: 'high official, minister'}
   form: amban
@@ -149,23 +164,28 @@ lexemes:
   form: ambula
 - id: lexeme:amgambi
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: to sleep}
   form: amga
 - id: lexeme:angga
   pos: NOUN
+  semantic: [body]  # REVIEW
   gloss: {en: mouth}
   form: angga
 - id: lexeme:aniya
   pos: NOUN
+  semantic: [time]  # REVIEW
   gloss: {en: year}
   form: aniya
 - id: lexeme:arambi
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:be.acc'], bare: true, beside: true, alone: true, expects: [food, artefact, text, saying]}}  # REVIEW (katantra#8)
   gloss: {en: to write; to make}
   notes: {en: Gorelova (2002) p. 270. REVIEW.}
   form: ara
 - id: lexeme:asihan
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: young}
   form: asihan
 - id: lexeme:atanggi
@@ -176,10 +196,12 @@ lexemes:
   form: atanggi
 - id: lexeme:ba
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: place; land}
   form: ba
 - id: lexeme:bahambi
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person, animal]}, obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:be.acc'], bare: true, beside: true, alone: true}}  # REVIEW (katantra#8)
   gloss: {en: 'to get, to obtain'}
   notes: {en: Gorelova (2002) p. 324. REVIEW.}
   form: baha
@@ -187,12 +209,14 @@ lexemes:
   - {feats: {Aspect: Perf, VerbForm: Part}, form: baha, status: listed, statement: {author: 'llm:claude@mnc-draft-v1', status: draft}}
 - id: lexeme:baimbi
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person, animal]}, obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:be.acc'], bare: true, beside: true, alone: true}}  # REVIEW (katantra#8)
   classes: [imp-su]
   gloss: {en: 'to look for, to seek; to ask for'}
   notes: {en: Gorelova (2002) p. 298. REVIEW.}
   form: bai
 - id: lexeme:baita
   pos: NOUN
+  semantic: [event]  # REVIEW
   gloss: {en: 'matter, affair, business'}
   form: baita
 - id: lexeme:banjimbi
@@ -206,6 +230,7 @@ lexemes:
   form: baru
 - id: lexeme:bayan
   pos: PROPN
+  semantic: [person]  # REVIEW
   gloss: {en: 'Bayan (a man''s name: rich)'}
   form: Bayan
 - id: lexeme:be
@@ -229,23 +254,28 @@ lexemes:
   - {form: be}
 - id: lexeme:beile
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: 'prince, lord (beile)'}
   form: beile
 - id: lexeme:bele
   pos: NOUN
+  semantic: [food]  # REVIEW
   gloss: {en: rice (hulled grain)}
   form: bele
 - id: lexeme:benembi
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person, animal, vehicle]}, obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:be.acc'], bare: true, beside: true, alone: true, expects: [person, animal, food, drink, nature, vehicle, clothing, artefact, text, money]}}  # REVIEW (katantra#8)
   classes: [e]
   gloss: {en: 'to take (there), to send'}
   form: bene
 - id: lexeme:beri
   pos: NOUN
+  semantic: [artefact]  # REVIEW
   gloss: {en: bow}
   form: beri
 - id: lexeme:beye
   pos: NOUN
+  semantic: [body]  # REVIEW
   gloss: {en: body; self}
   notes: {en: 'ini beye: he himself. REVIEW.'}
   form: beye
@@ -261,6 +291,7 @@ lexemes:
   - {feats: {Case: Nom}, form: bi, status: listed, statement: {author: 'llm:claude@mnc-draft-v1', status: draft}}  # Gorelova p. 216: the nominative bi beside min-, the stem every case word takes (the owner, 2026-12-08)
 - id: lexeme:bi.ex
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true}, obl: {at: before, pos: [NOUN, PROPN], case: ['lexeme:de'], expects: [body, place, nature, time, vehicle, artefact, text, event]}}  # REVIEW (katantra#8)
   feats: {Aspect: Imp, VerbForm: Fin}
   gloss: {en: 'is, there is; is at (the present of bimbi)'}
   notes: {en: 'boo de bi: he is at home; jiha bi: there is money; minde morin bi: I have a horse (to me there is a horse); jeme bi: he is eating. The present of bimbi, a word of its own: bimbi itself is
@@ -268,6 +299,7 @@ lexemes:
   form: bi
 - id: lexeme:bimbi
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true}, obl: {at: before, pos: [NOUN, PROPN], case: ['lexeme:de'], expects: [body, place, nature, time, vehicle, artefact, text, event]}}  # REVIEW (katantra#8)
   classes: [e, imp-su]
   gloss: {en: 'to be, to exist; there is'}
   notes: {en: 'Its present is a word of its own, bi (lexeme bi.ex): boo de bi, he is at home. Its other forms are its own: bihe, he was; bisire, being; bisu, stay! Gorelova (2002) pp. 232, 255, 298.'}
@@ -276,67 +308,82 @@ lexemes:
   - {feats: {Aspect: Imp, VerbForm: Part}, stem: bisi, status: listed, statement: {author: 'llm:claude@mnc-draft-v1', status: draft}}
 - id: lexeme:bira
   pos: NOUN
+  semantic: [place, nature]  # REVIEW
   gloss: {en: river}
   form: bira
 - id: lexeme:bithe
   pos: NOUN
+  semantic: [text]  # REVIEW
   gloss: {en: book; letter; writing}
   form: bithe
 - id: lexeme:biya
   pos: NOUN
+  semantic: [nature, time]  # REVIEW
   gloss: {en: moon; month}
   form: biya
 - id: lexeme:bodombi
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:be.acc'], bare: true, beside: true, alone: true}}  # REVIEW (katantra#8)
   classes: [o]
   gloss: {en: 'to reckon, to think over'}
   form: bodo
 - id: lexeme:bolgo
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person, animal, body, food, drink, place, nature, weather, time, vehicle, clothing, artefact]}}  # REVIEW (katantra#8)
   gloss: {en: 'clean, pure'}
   form: bolgo
 - id: lexeme:boo
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: 'house, home; family'}
   form: boo
 - id: lexeme:bucembi
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person, animal]}}  # REVIEW (katantra#8)
   classes: [e]
   gloss: {en: to die}
   form: buce
 - id: lexeme:buda
   pos: NOUN
+  semantic: [food, event]  # REVIEW
   gloss: {en: 'food, meal; cooked rice'}
   form: buda
 - id: lexeme:buhū
   pos: NOUN
+  semantic: [animal]  # REVIEW
   gloss: {en: deer}
   form: buhū
 - id: lexeme:bujan
   pos: NOUN
+  semantic: [place, nature]  # REVIEW
   gloss: {en: 'forest, wood'}
   form: bujan
 - id: lexeme:bukūri
   pos: PROPN
+  semantic: [person]  # REVIEW
   gloss: {en: Bukūri (a mountain east of Changbaishan)}
   form: Bukūri
 - id: lexeme:bulhūri
   pos: PROPN
+  semantic: [person]  # REVIEW
   gloss: {en: Bulhūri (the lake on Mount Bukūri)}
   form: Bulhūri
 - id: lexeme:bumbi
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:be.acc'], bare: true, beside: true, alone: true, expects: [animal, food, drink, nature, vehicle, clothing, artefact, text, money]}, iobj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:de'], expects: [person, animal]}}  # REVIEW (katantra#8)
   classes: [e]
   gloss: {en: to give}
   notes: {en: Gorelova (2002) p. 96. REVIEW.}
   form: bu
 - id: lexeme:buyembi
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person, animal]}, obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:be.acc'], bare: true, beside: true, alone: true}}  # REVIEW (katantra#8)
   classes: [e]
   gloss: {en: 'to love, to like'}
   form: buye
 - id: lexeme:cai
   pos: NOUN
+  semantic: [drink]  # REVIEW
   gloss: {en: tea}
   form: cai
 - id: lexeme:cananggi
@@ -373,6 +420,7 @@ lexemes:
   - {form: ci}
 - id: lexeme:cuwan
   pos: NOUN
+  semantic: [vehicle]  # REVIEW
   gloss: {en: 'boat, ship'}
   form: cuwan
 - id: lexeme:cvb.impf
@@ -418,6 +466,7 @@ lexemes:
   - {form: de}
 - id: lexeme:dedumbi
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person, animal]}}  # REVIEW (katantra#8)
   classes: [e]
   gloss: {en: 'to lie down, to go to bed'}
   form: dedu
@@ -434,6 +483,7 @@ lexemes:
   form: dele
 - id: lexeme:deo
   pos: NOUN
+  semantic: [person]  # REVIEW
   classes: [pl-te]
   gloss: {en: younger brother}
   form: deo
@@ -453,16 +503,19 @@ lexemes:
   form: deri
 - id: lexeme:deribumbi
   pos: VERB
+  frame: {obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:be.acc'], bare: true, beside: true, alone: true}}  # REVIEW (katantra#8)
   classes: [e]
   gloss: {en: to begin}
   form: deribu
 - id: lexeme:deyembi
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [animal]}}  # REVIEW (katantra#8)
   classes: [e]
   gloss: {en: to fly}
   form: deye
 - id: lexeme:dobori
   pos: NOUN
+  semantic: [time]  # REVIEW
   gloss: {en: night}
   form: dobori
 - id: lexeme:dolo
@@ -472,6 +525,7 @@ lexemes:
   form: dolo
 - id: lexeme:donjimbi
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person, animal]}, obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:be.acc'], bare: true, beside: true, alone: true, expects: [person, saying, event]}}  # REVIEW (katantra#8)
   gloss: {en: 'to hear, to listen'}
   notes: {en: Gorelova (2002) p. 96. REVIEW.}
   form: donji
@@ -482,14 +536,17 @@ lexemes:
   form: dorgi
 - id: lexeme:dorgon
   pos: PROPN
+  semantic: [person]  # REVIEW
   gloss: {en: 'Dorgon (a man''s name: badger)'}
   form: Dorgon
 - id: lexeme:doro
   pos: NOUN
+  semantic: [saying]  # REVIEW
   gloss: {en: 'way, principle; rite'}
   form: doro
 - id: lexeme:dosimbi
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person, animal]}, obl: {at: before, pos: [NOUN, PROPN], case: ['lexeme:de', 'lexeme:baru'], expects: [place, nature, event]}}  # REVIEW (katantra#8)
   classes: [ka]
   gloss: {en: 'to go in, to enter'}
   form: dosi
@@ -512,6 +569,7 @@ lexemes:
   form: dule
 - id: lexeme:dulembi
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person, animal, time, vehicle]}}  # REVIEW (katantra#8)
   classes: [e, ke]
   gloss: {en: 'to pass, to go past'}
   notes: {en: Gorelova (2002) p. 256. REVIEW.}
@@ -522,24 +580,29 @@ lexemes:
   form: dulimba
 - id: lexeme:ebišembi
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person, animal]}}  # REVIEW (katantra#8)
   classes: [e]
   gloss: {en: to bathe}
   form: ebiše
 - id: lexeme:edun
   pos: NOUN
+  semantic: [nature, weather]  # REVIEW
   gloss: {en: wind}
   form: edun
 - id: lexeme:efen
   pos: NOUN
+  semantic: [food]  # REVIEW
   gloss: {en: 'bread, cake (of steamed dough)'}
   form: efen
 - id: lexeme:efimbi
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person, animal]}}  # REVIEW (katantra#8)
   classes: [e]
   gloss: {en: to play}
   form: efi
 - id: lexeme:ehe
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true}}  # REVIEW (katantra#8)
   gloss: {en: 'bad, evil'}
   form: ehe
 - id: lexeme:eiten
@@ -549,10 +612,12 @@ lexemes:
   form: eiten
 - id: lexeme:ejen
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: 'master, lord, ruler'}
   form: ejen
 - id: lexeme:eldembi
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [nature]}}  # REVIEW (katantra#8)
   classes: [e]
   gloss: {en: to shine}
   form: elde
@@ -563,6 +628,7 @@ lexemes:
   form: ele
 - id: lexeme:elhe
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person, body, place]}}  # REVIEW (katantra#8)
   gloss: {en: 'peaceful, at ease; slow'}
   form: elhe
 - id: lexeme:emdubei
@@ -571,6 +637,7 @@ lexemes:
   form: emdubei
 - id: lexeme:eme
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: mother}
   form: eme
 - id: lexeme:ememu
@@ -595,6 +662,7 @@ lexemes:
   form: encu
 - id: lexeme:enduri
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: 'spirit, deity'}
   form: enduri
 - id: lexeme:enenggi
@@ -604,6 +672,7 @@ lexemes:
   form: enenggi
 - id: lexeme:enggulen
   pos: PROPN
+  semantic: [person]  # REVIEW
   gloss: {en: Enggulen (the eldest of the three maidens)}
   form: Enggulen
 - id: lexeme:ere
@@ -617,6 +686,7 @@ lexemes:
   - {feats: {Case: Dat}, form: ede, status: listed, free: true, statement: {author: 'llm:claude@mnc-draft-v1', status: draft}}
 - id: lexeme:erin
   pos: NOUN
+  semantic: [time]  # REVIEW
   gloss: {en: 'time, season; hour'}
   form: erin
 - id: lexeme:ese
@@ -627,15 +697,18 @@ lexemes:
   form: ese
 - id: lexeme:etuku
   pos: NOUN
+  semantic: [clothing]  # REVIEW
   gloss: {en: 'clothes, garment'}
   form: etuku
 - id: lexeme:eyun
   pos: NOUN
+  semantic: [person]  # REVIEW
   classes: [pl-te]
   gloss: {en: elder sister}
   form: eyun
 - id: lexeme:fe
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [place, time, vehicle, clothing, artefact, text, event]}}  # REVIEW (katantra#8)
   gloss: {en: old (of things)}
   form: fe
 - id: lexeme:fejergi
@@ -645,49 +718,60 @@ lexemes:
   form: fejergi
 - id: lexeme:feksimbi
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person, animal]}}  # REVIEW (katantra#8)
   classes: [e]
   gloss: {en: to run}
   form: feksi
 - id: lexeme:fekulen
   pos: PROPN
+  semantic: [person]  # REVIEW
   gloss: {en: Fekulen (the youngest of the three maidens)}
   form: Fekulen
 - id: lexeme:ferguwecuke
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true}}  # REVIEW (katantra#8)
   gloss: {en: 'wondrous, marvellous'}
   form: ferguwecuke
 - id: lexeme:fi
   pos: NOUN
+  semantic: [artefact]  # REVIEW
   gloss: {en: brush (for writing)}
   form: fi
 - id: lexeme:fiyanggū
   pos: PROPN
+  semantic: [person]  # REVIEW
   gloss: {en: 'Fiyanggū (a man''s name: the youngest son)'}
   form: Fiyanggū
 - id: lexeme:foholon
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [body, place, nature, time, clothing, artefact, text, event]}}  # REVIEW (katantra#8)
   gloss: {en: short}
   form: foholon
 - id: lexeme:fonjimbi
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:be.acc'], bare: true, beside: true, alone: true, expects: [text, saying, event]}}  # REVIEW (katantra#8)
   gloss: {en: to ask}
   form: fonji
 - id: lexeme:fulgiyan
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [animal, body, food, drink, place, nature, vehicle, clothing, artefact]}}  # REVIEW (katantra#8)
   gloss: {en: red}
   form: fulgiyan
 - id: lexeme:gabtambi
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person]}}  # REVIEW (katantra#8)
   gloss: {en: to shoot (with a bow)}
   form: gabta
 - id: lexeme:gaimbi
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:be.acc'], bare: true, beside: true, alone: true, expects: [person, animal, food, drink, nature, vehicle, clothing, artefact, text, money]}}  # REVIEW (katantra#8)
   classes: [imp-su]
   gloss: {en: to take; to get}
   notes: {en: Gorelova (2002) p. 298. REVIEW.}
   form: gai
 - id: lexeme:gajimbi
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person, animal, vehicle]}, obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:be.acc'], bare: true, beside: true, alone: true, expects: [person, animal, food, drink, nature, vehicle, clothing, artefact, text, money]}}  # REVIEW (katantra#8)
   gloss: {en: to bring (here)}
   notes: {en: Norman (1978) p. 101. REVIEW.}
   form: gaji
@@ -695,18 +779,22 @@ lexemes:
   - {feats: {Mood: Imp, VerbForm: Fin}, form: gaju, status: listed, statement: {author: 'llm:claude@mnc-draft-v1', status: draft}}
 - id: lexeme:gala
   pos: NOUN
+  semantic: [body]  # REVIEW
   gloss: {en: 'hand, arm'}
   form: gala
 - id: lexeme:gasha
   pos: NOUN
+  semantic: [animal]  # REVIEW
   gloss: {en: bird}
   form: gasha
 - id: lexeme:gebu
   pos: NOUN
+  semantic: [saying]  # REVIEW
   gloss: {en: name}
   form: gebu
 - id: lexeme:gelembi
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person, animal]}}  # REVIEW (katantra#8)
   classes: [e]
   gloss: {en: 'to be afraid, to fear'}
   form: gele
@@ -722,11 +810,13 @@ lexemes:
   form: gemu
 - id: lexeme:gemun
   pos: PROPN
+  semantic: [place]  # REVIEW
   gloss: {en: the capital (Beijing)}
   notes: {en: 'Gemun hecen: the capital. REVIEW.'}
   form: Gemun
 - id: lexeme:genembi
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person, animal, vehicle]}, obl: {at: before, pos: [NOUN, PROPN], case: ['lexeme:de', 'lexeme:baru'], expects: [place, nature, event]}}  # REVIEW (katantra#8)
   classes: [e]
   gloss: {en: to go}
   form: gene
@@ -741,35 +831,43 @@ lexemes:
   form: gese
 - id: lexeme:gioro
   pos: PROPN
+  semantic: [person]  # REVIEW
   gloss: {en: 'Gioro (in Aisin Gioro, the imperial clan)'}
   form: Gioro
 - id: lexeme:gisun
   pos: NOUN
+  semantic: [saying]  # REVIEW
   gloss: {en: word; speech; language}
   form: gisun
 - id: lexeme:gisurembi
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person]}}  # REVIEW (katantra#8)
   classes: [e]
   gloss: {en: 'to speak, to talk'}
   form: gisure
 - id: lexeme:golmin
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [body, place, nature, time, clothing, artefact, text, event]}}  # REVIEW (katantra#8)
   gloss: {en: long}
   form: golmin
 - id: lexeme:goro
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [place, nature, time]}}  # REVIEW (katantra#8)
   gloss: {en: 'far, distant'}
   form: goro
 - id: lexeme:gucu
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: friend}
   form: gucu
 - id: lexeme:gurun
   pos: NOUN
+  semantic: [person, place]  # REVIEW
   gloss: {en: 'country, state, nation; people'}
   form: gurun
 - id: lexeme:gūnimbi
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person, animal]}, obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:be.acc'], bare: true, beside: true, alone: true}}  # REVIEW (katantra#8)
   gloss: {en: to think}
   form: gūni
 - id: lexeme:gūsin
@@ -784,6 +882,7 @@ lexemes:
   form: gūwa
 - id: lexeme:haha
   pos: NOUN
+  semantic: [person]  # REVIEW
   classes: [pl-si]
   gloss: {en: 'man, male'}
   form: haha
@@ -793,42 +892,51 @@ lexemes:
   form: hala
 - id: lexeme:halambi
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person, animal]}, obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:be.acc'], bare: true, beside: true, alone: true}}  # REVIEW (katantra#8)
   gloss: {en: to change}
   form: hala
 - id: lexeme:halhūn
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person, animal, body, food, drink, place, nature, weather, time, vehicle, clothing, artefact]}}  # REVIEW (katantra#8)
   gloss: {en: hot}
   form: halhūn
 - id: lexeme:han
   pos: NOUN
+  semantic: [person]  # REVIEW
   classes: [pl-sa]
   gloss: {en: 'khan, emperor'}
   form: han
 - id: lexeme:hanci
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [place, nature, time]}}  # REVIEW (katantra#8)
   gloss: {en: 'near, close'}
   form: hanci
 - id: lexeme:hecen
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: 'city, town (walled)'}
   form: hecen
 - id: lexeme:hehe
   pos: NOUN
+  semantic: [person]  # REVIEW
   classes: [pl-si]
   gloss: {en: woman}
   form: hehe
 - id: lexeme:hendumbi
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:be.acc'], bare: true, beside: true, alone: true, expects: [saying]}, iobj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:de', 'lexeme:baru'], expects: [person]}}  # REVIEW (katantra#8)
   classes: [e]
   gloss: {en: 'to say, to speak'}
   notes: {en: Gorelova (2002) p. 271. REVIEW.}
   form: hendu
 - id: lexeme:hergen
   pos: NOUN
+  semantic: [text]  # REVIEW
   gloss: {en: 'letter, character (of writing)'}
   form: hergen
 - id: lexeme:honin
   pos: NOUN
+  semantic: [animal]  # REVIEW
   gloss: {en: sheep}
   form: honin
 - id: lexeme:hono
@@ -838,22 +946,27 @@ lexemes:
   form: hono
 - id: lexeme:hoošan
   pos: NOUN
+  semantic: [artefact]  # REVIEW
   gloss: {en: paper}
   form: hoošan
 - id: lexeme:hūdun
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person, animal, vehicle]}}  # REVIEW (katantra#8)
   gloss: {en: 'quick, fast'}
   form: hūdun
 - id: lexeme:hūlambi
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:be.acc'], bare: true, beside: true, alone: true, expects: [person, text]}}  # REVIEW (katantra#8)
   gloss: {en: to read (aloud); to call}
   form: hūla
 - id: lexeme:hūturi
   pos: PROPN
+  semantic: [person]  # REVIEW
   gloss: {en: 'Hūturi (a woman''s name: blessing)'}
   form: Hūturi
 - id: lexeme:hūwašambi
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person, animal, nature]}}  # REVIEW (katantra#8)
   gloss: {en: to grow up}
   form: hūwaša
 - id: lexeme:i
@@ -874,10 +987,12 @@ lexemes:
   - {form: i}
 - id: lexeme:ice
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [place, time, vehicle, clothing, artefact, text, event]}}  # REVIEW (katantra#8)
   gloss: {en: new}
   form: ice
 - id: lexeme:ihan
   pos: NOUN
+  semantic: [animal]  # REVIEW
   gloss: {en: 'ox, cow'}
   form: ihan
 - id: lexeme:ilaci
@@ -888,6 +1003,7 @@ lexemes:
   form: ilaci
 - id: lexeme:ilambi
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [nature]}}  # REVIEW (katantra#8)
   classes: [ka]
   gloss: {en: 'to bloom, to blossom'}
   form: ila
@@ -899,14 +1015,17 @@ lexemes:
   form: ilan
 - id: lexeme:ilha
   pos: NOUN
+  semantic: [nature]  # REVIEW
   gloss: {en: flower}
   form: ilha
 - id: lexeme:ilhangga
   pos: PROPN
+  semantic: [person]  # REVIEW
   gloss: {en: 'Ilhangga (a woman''s name: flowery)'}
   form: Ilhangga
 - id: lexeme:ilimbi
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person, animal]}}  # REVIEW (katantra#8)
   classes: [e]
   gloss: {en: to stand; to stop}
   notes: {en: 'REVIEW: ilihe, as Gorelova''s neutral stems (p. 96) take -he; ilire.'}
@@ -937,14 +1056,17 @@ lexemes:
   - {form: mbihe}
 - id: lexeme:indahūn
   pos: NOUN
+  semantic: [animal]  # REVIEW
   gloss: {en: dog}
   form: indahūn
 - id: lexeme:inenggi
   pos: NOUN
+  semantic: [time]  # REVIEW
   gloss: {en: day}
   form: inenggi
 - id: lexeme:injembi
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person, animal]}}  # REVIEW (katantra#8)
   classes: [e]
   gloss: {en: 'to laugh, to smile'}
   form: inje
@@ -965,23 +1087,28 @@ lexemes:
   - {form: ra}
 - id: lexeme:isinambi
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person, animal, vehicle]}, obl: {at: before, pos: [NOUN, PROPN], case: ['lexeme:de', 'lexeme:baru'], expects: [place, nature, event]}}  # REVIEW (katantra#8)
   gloss: {en: 'to arrive (there), to reach'}
   notes: {en: Gorelova (2002) p. 96. REVIEW.}
   form: isina
 - id: lexeme:isinjimbi
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person, animal, weather, time, vehicle, text]}, obl: {at: before, pos: [NOUN, PROPN], case: ['lexeme:de', 'lexeme:baru'], expects: [place, nature, event]}}  # REVIEW (katantra#8)
   gloss: {en: to arrive (here)}
   form: isinji
 - id: lexeme:ja
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [nature, artefact, text, saying, event]}}  # REVIEW (katantra#8)
   gloss: {en: easy; cheap}
   form: ja
 - id: lexeme:jabumbi
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person]}}  # REVIEW (katantra#8)
   gloss: {en: to answer}
   form: jabu
 - id: lexeme:jafambi
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person, animal]}, obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:be.acc'], bare: true, beside: true, alone: true, expects: [person, animal, food, drink, nature, clothing, artefact, text, money]}}  # REVIEW (katantra#8)
   gloss: {en: 'to take hold of, to catch'}
   form: jafa
 - id: lexeme:jai
@@ -1011,6 +1138,7 @@ lexemes:
   form: je
 - id: lexeme:jembi
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person, animal]}, obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:be.acc'], bare: true, beside: true, alone: true, expects: [food]}}  # REVIEW (katantra#8)
   classes: [e, ke]
   gloss: {en: to eat}
   notes: {en: 'Gorelova (2002) pp. 255, 298. REVIEW.'}
@@ -1020,14 +1148,17 @@ lexemes:
   - {feats: {Mood: Imp, VerbForm: Fin}, form: jefu, status: listed, statement: {author: 'llm:claude@mnc-draft-v1', status: draft}}
 - id: lexeme:jenggulen
   pos: PROPN
+  semantic: [person]  # REVIEW
   gloss: {en: Jenggulen (the second of the three maidens)}
   form: Jenggulen
 - id: lexeme:jiha
   pos: NOUN
+  semantic: [money]  # REVIEW
   gloss: {en: 'money, coin'}
   form: jiha
 - id: lexeme:jimbi
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person, animal, weather, time, vehicle, text]}, obl: {at: before, pos: [NOUN, PROPN], case: ['lexeme:de', 'lexeme:baru'], expects: [place, nature, event]}}  # REVIEW (katantra#8)
   classes: [e]
   gloss: {en: to come}
   notes: {en: 'Gorelova (2002) pp. 255, 299. REVIEW.'}
@@ -1037,10 +1168,12 @@ lexemes:
   - {feats: {Mood: Imp, VerbForm: Fin}, form: jio, status: listed, statement: {author: 'llm:claude@mnc-draft-v1', status: draft}}
 - id: lexeme:jugūn
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: 'road, way'}
   form: jugūn
 - id: lexeme:jui
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: child; son}
   form: jui
 - id: lexeme:julergi
@@ -1082,6 +1215,7 @@ lexemes:
   form: kemuni
 - id: lexeme:kesike
   pos: NOUN
+  semantic: [animal]  # REVIEW
   gloss: {en: cat}
   form: kesike
 - id: lexeme:komso
@@ -1090,6 +1224,7 @@ lexemes:
   form: komso
 - id: lexeme:kooli
   pos: NOUN
+  semantic: [saying]  # REVIEW
   gloss: {en: 'rule, custom, law'}
   form: kooli
 - id: lexeme:labdu
@@ -1098,39 +1233,48 @@ lexemes:
   form: labdu
 - id: lexeme:lamun
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [animal, body, food, drink, place, nature, vehicle, clothing, artefact]}}  # REVIEW (katantra#8)
   gloss: {en: blue}
   form: lamun
 - id: lexeme:mafa
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: grandfather; ancestor}
   form: mafa
 - id: lexeme:mahala
   pos: NOUN
+  semantic: [clothing]  # REVIEW
   gloss: {en: 'hat, cap'}
   form: mahala
 - id: lexeme:mama
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: grandmother}
   form: mama
 - id: lexeme:mangga
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [nature, artefact, text, saying, event]}}  # REVIEW (katantra#8)
   gloss: {en: 'hard, difficult; good at'}
   form: mangga
 - id: lexeme:manju
   pos: PROPN
+  semantic: [person, saying]  # REVIEW
   gloss: {en: 'Manchu (the people, their land)'}
   form: Manju
 - id: lexeme:marimbi
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person, animal, vehicle]}, obl: {at: before, pos: [NOUN, PROPN], case: ['lexeme:de', 'lexeme:baru'], expects: [place, nature, event]}}  # REVIEW (katantra#8)
   gloss: {en: 'to go back, to return'}
   notes: {en: Gorelova (2002) p. 96. REVIEW.}
   form: mari
 - id: lexeme:mederi
   pos: NOUN
+  semantic: [place, nature]  # REVIEW
   gloss: {en: sea}
   form: mederi
 - id: lexeme:mergen
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person]}}  # REVIEW (katantra#8)
   gloss: {en: wise; skilled (a skilled hunter or archer)}
   form: mergen
 - id: lexeme:minggan
@@ -1141,22 +1285,27 @@ lexemes:
   form: minggan
 - id: lexeme:monggo
   pos: PROPN
+  semantic: [person]  # REVIEW
   gloss: {en: Mongol}
   form: Monggo
 - id: lexeme:moo
   pos: NOUN
+  semantic: [nature, artefact]  # REVIEW
   gloss: {en: tree; wood}
   form: moo
 - id: lexeme:morin
   pos: NOUN
+  semantic: [animal, vehicle]  # REVIEW
   gloss: {en: horse}
   form: morin
 - id: lexeme:mujilen
   pos: NOUN
+  semantic: [body]  # REVIEW
   gloss: {en: 'heart, mind'}
   form: mujilen
 - id: lexeme:muke
   pos: NOUN
+  semantic: [drink, nature]  # REVIEW
   gloss: {en: water}
   form: muke
 - id: lexeme:muse
@@ -1167,11 +1316,13 @@ lexemes:
   form: muse
 - id: lexeme:mutembi
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person, animal]}}  # REVIEW (katantra#8)
   classes: [e]
   gloss: {en: 'to be able, can'}
   form: mute
 - id: lexeme:na
   pos: NOUN
+  semantic: [place, nature]  # REVIEW
   gloss: {en: 'earth, ground, land'}
   form: na
 - id: lexeme:nadan
@@ -1204,18 +1355,22 @@ lexemes:
   form: ni
 - id: lexeme:nikan
   pos: PROPN
+  semantic: [person]  # REVIEW
   gloss: {en: Chinese (Han Chinese)}
   form: Nikan
 - id: lexeme:nimaha
   pos: NOUN
+  semantic: [animal, food]  # REVIEW
   gloss: {en: fish}
   form: nimaha
 - id: lexeme:nimanggi
   pos: NOUN
+  semantic: [nature, weather]  # REVIEW
   gloss: {en: snow}
   form: nimanggi
 - id: lexeme:nimarambi
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [nature, weather]}}  # REVIEW (katantra#8)
   gloss: {en: to snow}
   notes: {en: 'nimanggi nimarambi: it snows. REVIEW.'}
   form: nimara
@@ -1238,19 +1393,23 @@ lexemes:
   form: nio
 - id: lexeme:niowanggiyan
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [animal, body, food, drink, place, nature, vehicle, clothing, artefact]}}  # REVIEW (katantra#8)
   gloss: {en: green}
   form: niowanggiyan
 - id: lexeme:niru
   pos: NOUN
+  semantic: [person, artefact]  # REVIEW
   gloss: {en: arrow; company (of a banner)}
   form: niru
 - id: lexeme:niyalma
   pos: NOUN
+  semantic: [person]  # REVIEW
   classes: [pl-sa]
   gloss: {en: 'person, man; people'}
   form: niyalma
 - id: lexeme:niyamniyambi
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person]}}  # REVIEW (katantra#8)
   gloss: {en: to shoot from horseback}
   form: niyamniya
 - id: lexeme:nom
@@ -1262,19 +1421,23 @@ lexemes:
   - {form: ''}  # the pronoun's listed nominative holds the case
 - id: lexeme:non
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: younger sister}
   form: non
 - id: lexeme:nunggembi
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person, animal]}, obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:be.acc'], bare: true, beside: true, alone: true, expects: [food, drink]}}  # REVIEW (katantra#8)
   classes: [e]
   gloss: {en: to swallow}
   form: nungge
 - id: lexeme:nure
   pos: NOUN
+  semantic: [drink]  # REVIEW
   gloss: {en: 'wine, liquor'}
   form: nure
 - id: lexeme:nurgaci
   pos: PROPN
+  semantic: [person]  # REVIEW
   gloss: {en: Nurhaci (the founder of the Qing)}
   form: Nurgaci
 - id: lexeme:o
@@ -1288,6 +1451,7 @@ lexemes:
   - {form: o}
 - id: lexeme:ombi
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true}}  # REVIEW (katantra#8)
   classes: [o, imp-su]
   gloss: {en: 'to become, to be; to be possible, may'}
   notes: {en: 'geneci ombi: you may go. ojorakū: it won''t do, you mustn''t. Gorelova (2002) pp. 255, 298. REVIEW.'}
@@ -1296,11 +1460,13 @@ lexemes:
   - {feats: {Aspect: Imp, VerbForm: Part}, stem: ojo, status: listed, statement: {author: 'llm:claude@mnc-draft-v1', status: draft}}
 - id: lexeme:omimbi
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person, animal]}, obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:be.acc'], bare: true, beside: true, alone: true, expects: [drink]}}  # REVIEW (katantra#8)
   gloss: {en: to drink}
   notes: {en: Gorelova (2002) p. 96. REVIEW.}
   form: omi
 - id: lexeme:omo
   pos: NOUN
+  semantic: [place, nature]  # REVIEW
   gloss: {en: 'lake, pond'}
   form: omo
 - id: lexeme:onggolo
@@ -1323,6 +1489,7 @@ lexemes:
   form: orin
 - id: lexeme:osohon
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person, animal, body, food, place, nature, time, vehicle, clothing, artefact, text, money, saying, event]}}  # REVIEW (katantra#8)
   gloss: {en: 'small (of a kind), young (the youngest)'}
   form: osohon
 - id: lexeme:pl
@@ -1350,18 +1517,22 @@ lexemes:
   - {form: ha}
 - id: lexeme:sabumbi
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person, animal]}, obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:be.acc'], bare: true, beside: true, alone: true}}  # REVIEW (katantra#8)
   gloss: {en: to see}
   form: sabu
 - id: lexeme:sahaliyan
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [animal, body, food, drink, place, nature, vehicle, clothing, artefact]}}  # REVIEW (katantra#8)
   gloss: {en: black}
   form: sahaliyan
 - id: lexeme:saikan
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true}}  # REVIEW (katantra#8)
   gloss: {en: 'beautiful, pretty'}
   form: saikan
 - id: lexeme:sain
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true}}  # REVIEW (katantra#8)
   gloss: {en: 'good, well; fine'}
   form: sain
 - id: lexeme:saiyūn
@@ -1371,19 +1542,23 @@ lexemes:
   form: saiyūn
 - id: lexeme:sakda
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: old (of people)}
   form: sakda
 - id: lexeme:saksaha
   pos: NOUN
+  semantic: [animal]  # REVIEW
   gloss: {en: magpie}
   form: saksaha
 - id: lexeme:sambi
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person, animal]}, obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:be.acc'], bare: true, beside: true, alone: true}}  # REVIEW (katantra#8)
   gloss: {en: to know (a thing)}
   notes: {en: Gorelova (2002) p. 270. REVIEW.}
   form: sa
 - id: lexeme:sargan
   pos: NOUN
+  semantic: [person]  # REVIEW
   classes: [pl-ta]
   gloss: {en: 'wife, woman'}
   notes: {en: 'sargan jui: a girl, a daughter. REVIEW.'}
@@ -1395,14 +1570,17 @@ lexemes:
   form: se
 - id: lexeme:sefu
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: 'teacher, master'}
   form: sefu
 - id: lexeme:sejen
   pos: NOUN
+  semantic: [vehicle]  # REVIEW
   gloss: {en: 'cart, carriage'}
   form: sejen
 - id: lexeme:sembi
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:be.acc'], bare: true, beside: true, alone: true, expects: [saying]}, iobj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:de', 'lexeme:baru'], expects: [person]}}  # REVIEW (katantra#8)
   classes: [e]
   gloss: {en: 'to say; to call, to be called'}
   notes: {en: 'X seme: saying X, that X. geneki sembi: he wants to go. Manju sembi: it is called Manchu. Norman (1978) p. 236. REVIEW.'}
@@ -1421,21 +1599,25 @@ lexemes:
   form: sikse
 - id: lexeme:sindambi
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:be.acc'], bare: true, beside: true, alone: true, expects: [person, animal, food, drink, nature, clothing, artefact, text, money]}}  # REVIEW (katantra#8)
   gloss: {en: 'to put, to place'}
   notes: {en: Gorelova (2002) p. 96. REVIEW.}
   form: sinda
 - id: lexeme:solho
   pos: PROPN
+  semantic: [person, place]  # REVIEW
   gloss: {en: 'Korean, Korea'}
   form: Solho
 - id: lexeme:songgombi
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person, animal]}}  # REVIEW (katantra#8)
   classes: [o]
   gloss: {en: 'to cry, to weep'}
   notes: {en: Gorelova (2002) p. 324. REVIEW.}
   form: songgo
 - id: lexeme:sun
   pos: NOUN
+  semantic: [drink]  # REVIEW
   gloss: {en: milk}
   form: sun
 - id: lexeme:sunja
@@ -1452,6 +1634,7 @@ lexemes:
   form: susai
 - id: lexeme:suwayan
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [animal, body, food, drink, place, nature, vehicle, clothing, artefact]}}  # REVIEW (katantra#8)
   gloss: {en: yellow}
   form: suwayan
 - id: lexeme:suwe
@@ -1463,15 +1646,18 @@ lexemes:
   form: suwen
 - id: lexeme:tacibumbi
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:be.acc'], bare: true, beside: true, alone: true, expects: [text, saying, event]}}  # REVIEW (katantra#8)
   gloss: {en: to teach}
   form: tacibu
 - id: lexeme:tacimbi
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:be.acc'], bare: true, beside: true, alone: true, expects: [text, saying, event]}}  # REVIEW (katantra#8)
   gloss: {en: 'to learn, to study'}
   notes: {en: Gorelova (2002) p. 96. REVIEW.}
   form: taci
 - id: lexeme:takambi
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person, animal]}, obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:be.acc'], bare: true, beside: true, alone: true}}  # REVIEW (katantra#8)
   classes: [imp-su]
   gloss: {en: 'to know (someone), to recognize'}
   notes: {en: Gorelova (2002) p. 298. REVIEW.}
@@ -1484,6 +1670,7 @@ lexemes:
   form: tanggū
 - id: lexeme:tasha
   pos: NOUN
+  semantic: [animal]  # REVIEW
   gloss: {en: tiger}
   form: tasha
 - id: lexeme:te
@@ -1493,6 +1680,7 @@ lexemes:
   form: te
 - id: lexeme:tebumbi
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:be.acc'], bare: true, beside: true, alone: true, expects: [person, animal, food, drink, nature, clothing, artefact, text, money]}}  # REVIEW (katantra#8)
   classes: [e]
   gloss: {en: to seat; to put (in)}
   form: tebu
@@ -1503,6 +1691,7 @@ lexemes:
   form: teile
 - id: lexeme:tembi
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person, animal]}, obl: {at: before, pos: [NOUN, PROPN], case: ['lexeme:de'], expects: [place, nature, artefact]}}  # REVIEW (katantra#8)
   classes: [e]
   gloss: {en: to sit; to live (somewhere)}
   form: te
@@ -1527,15 +1716,18 @@ lexemes:
   form: tese
 - id: lexeme:teyembi
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person, animal]}}  # REVIEW (katantra#8)
   classes: [e]
   gloss: {en: to rest}
   form: teye
 - id: lexeme:tokso
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: village}
   form: tokso
 - id: lexeme:tomombi
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person, animal]}, obl: {at: before, pos: [NOUN, PROPN], case: ['lexeme:de'], expects: [place, nature, artefact]}}  # REVIEW (katantra#8)
   classes: [o]
   gloss: {en: 'to nest, to dwell'}
   form: tomo
@@ -1547,16 +1739,19 @@ lexemes:
   form: tuba
 - id: lexeme:tubihe
   pos: NOUN
+  semantic: [food]  # REVIEW
   gloss: {en: fruit}
   form: tubihe
 - id: lexeme:tucimbi
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person, animal, nature]}}  # REVIEW (katantra#8)
   classes: [ke]
   gloss: {en: 'to go out, to come out'}
   notes: {en: Gorelova (2002) p. 271. REVIEW.}
   form: tuci
 - id: lexeme:tuhembi
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true}}  # REVIEW (katantra#8)
   classes: [e, ke]
   gloss: {en: to fall}
   form: tuhe
@@ -1572,10 +1767,12 @@ lexemes:
   form: tuttu
 - id: lexeme:tuwa
   pos: NOUN
+  semantic: [nature]  # REVIEW
   gloss: {en: fire}
   form: tuwa
 - id: lexeme:tuwambi
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person, animal]}, obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:be.acc'], bare: true, beside: true, alone: true}}  # REVIEW (katantra#8)
   gloss: {en: 'to look, to look at, to watch'}
   notes: {en: Gorelova (2002) p. 96. REVIEW.}
   form: tuwa
@@ -1587,15 +1784,18 @@ lexemes:
   form: uba
 - id: lexeme:ucarambi
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person, animal]}, obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:be.acc'], bare: true, beside: true, alone: true}}  # REVIEW (katantra#8)
   gloss: {en: 'to meet (by chance), to come across'}
   form: ucara
 - id: lexeme:uculembi
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person]}}  # REVIEW (katantra#8)
   classes: [e]
   gloss: {en: to sing}
   form: ucule
 - id: lexeme:udambi
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:be.acc'], bare: true, beside: true, alone: true, expects: [animal, food, drink, nature, vehicle, clothing, artefact, text, money]}}  # REVIEW (katantra#8)
   gloss: {en: to buy}
   form: uda
 - id: lexeme:udu
@@ -1606,20 +1806,24 @@ lexemes:
   form: udu
 - id: lexeme:ujen
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person, animal, food, drink, nature, vehicle, clothing, artefact, text, money]}}  # REVIEW (katantra#8)
   gloss: {en: heavy; serious}
   form: ujen
 - id: lexeme:ujimbi
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:be.acc'], bare: true, beside: true, alone: true, expects: [person, animal]}}  # REVIEW (katantra#8)
   classes: [e]
   gloss: {en: 'to raise, to bring up'}
   notes: {en: 'REVIEW: ujihe (a neutral stem: Gorelova p. 96).'}
   form: uji
 - id: lexeme:uju
   pos: NOUN
+  semantic: [body]  # REVIEW
   gloss: {en: head}
   form: uju
 - id: lexeme:ulhimbi
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:be.acc'], bare: true, beside: true, alone: true, expects: [person, text, saying, event]}}  # REVIEW (katantra#8)
   classes: [e]
   gloss: {en: to understand}
   notes: {en: Gorelova (2002) p. 96. REVIEW.}
@@ -1637,18 +1841,22 @@ lexemes:
   form: umesi
 - id: lexeme:uncambi
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:be.acc'], bare: true, beside: true, alone: true, expects: [animal, food, drink, nature, vehicle, clothing, artefact, text, money]}}  # REVIEW (katantra#8)
   gloss: {en: to sell}
   form: unca
 - id: lexeme:urgun
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: 'happy, glad'}
   form: urgun
 - id: lexeme:usiha
   pos: NOUN
+  semantic: [nature]  # REVIEW
   gloss: {en: star}
   form: usiha
 - id: lexeme:usin
   pos: NOUN
+  semantic: [place, nature]  # REVIEW
   gloss: {en: field (farmed)}
   form: usin
 - id: lexeme:uthai
@@ -1669,6 +1877,7 @@ lexemes:
   form: uyun
 - id: lexeme:wajimbi
   pos: VERB
+  frame: {obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:be.acc'], bare: true, beside: true, alone: true}}  # REVIEW (katantra#8)
   gloss: {en: 'to finish, to end'}
   form: waji
 - id: lexeme:waka
@@ -1680,6 +1889,7 @@ lexemes:
   form: waka
 - id: lexeme:waliyambi
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:be.acc'], bare: true, beside: true, alone: true, expects: [animal, food, drink, nature, clothing, artefact, text, money]}}  # REVIEW (katantra#8)
   gloss: {en: 'to throw away, to drop'}
   form: waliya
 - id: lexeme:wargi
@@ -1688,6 +1898,7 @@ lexemes:
   form: wargi
 - id: lexeme:wasimbi
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person, animal, nature, weather]}, obl: {at: before, pos: [NOUN, PROPN], case: ['lexeme:de', 'lexeme:baru'], expects: [place, nature, event]}}  # REVIEW (katantra#8)
   classes: [ka]
   gloss: {en: 'to come down, to fall'}
   form: wasi
@@ -1699,23 +1910,28 @@ lexemes:
   form: we
 - id: lexeme:wehe
   pos: NOUN
+  semantic: [nature]  # REVIEW
   gloss: {en: 'stone, rock'}
   form: wehe
 - id: lexeme:weihuken
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person, animal, food, drink, nature, vehicle, clothing, artefact, text, money]}}  # REVIEW (katantra#8)
   gloss: {en: light (in weight)}
   form: weihuken
 - id: lexeme:weile
   pos: NOUN
+  semantic: [event]  # REVIEW
   gloss: {en: 'work, matter; crime'}
   form: weile
 - id: lexeme:weilembi
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person]}}  # REVIEW (katantra#8)
   classes: [e]
   gloss: {en: to work}
   form: weile
 - id: lexeme:wesimbi
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person, animal, nature, weather]}, obl: {at: before, pos: [NOUN, PROPN], case: ['lexeme:de', 'lexeme:baru'], expects: [place, nature, event]}}  # REVIEW (katantra#8)
   classes: [ke]
   gloss: {en: 'to go up, to rise'}
   form: wesi
@@ -1727,27 +1943,33 @@ lexemes:
   form: ya
 - id: lexeme:yabumbi
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person]}}  # REVIEW (katantra#8)
   gloss: {en: 'to walk, to go; to act'}
   notes: {en: Gorelova (2002) p. 96. REVIEW.}
   form: yabu
 - id: lexeme:yali
   pos: NOUN
+  semantic: [food]  # REVIEW
   gloss: {en: meat; flesh}
   form: yali
 - id: lexeme:yalumbi
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:be.acc'], bare: true, beside: true, alone: true, expects: [animal, vehicle]}}  # REVIEW (katantra#8)
   gloss: {en: to ride}
   form: yalu
 - id: lexeme:yargiyan
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [text, saying, event]}}  # REVIEW (katantra#8)
   gloss: {en: 'true, real'}
   form: yargiyan
 - id: lexeme:yasa
   pos: NOUN
+  semantic: [body]  # REVIEW
   gloss: {en: eye}
   form: yasa
 - id: lexeme:yongšon
   pos: PROPN
+  semantic: [person]  # REVIEW
   gloss: {en: 'Yongšon (in Bukūri Yongšon, the ancestor of the Aisin Gioro)'}
   form: Yongšon
 - id: lexeme:yooni
@@ -1757,17 +1979,21 @@ lexemes:
   form: yooni
 - id: lexeme:šabi
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: 'pupil, student'}
   form: šabi
 - id: lexeme:šahūrun
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person, animal, body, food, drink, place, nature, weather, time, vehicle, clothing, artefact]}}  # REVIEW (katantra#8)
   gloss: {en: cold}
   form: šahūrun
 - id: lexeme:šanyan
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [animal, body, food, drink, place, nature, vehicle, clothing, artefact]}}  # REVIEW (katantra#8)
   gloss: {en: white}
   form: šanyan
 - id: lexeme:šun
   pos: NOUN
+  semantic: [nature]  # REVIEW
   gloss: {en: sun}
   form: šun

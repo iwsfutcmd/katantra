@@ -67,6 +67,26 @@ features:
   VerbForm: [Fin, Inf, Part]
 defaults:
 - {id: noun-inanimate, when: {pos: NOUN}, gives: {Animacy: Inan}}
+# Classes of meaning (ADR 0186): what a verb or an adjective expects of the words in its frame's slots. They mark a line
+# absurd and never refuse one (the owner: absurd is fine, ungrammatical is not); a noun of several may stand where any
+# of them may. Which noun is which, and which classes a slot expects, is REVIEW (katantra#8).
+semanticClasses:
+  person: {gloss: {en: 'people, by name, role, kin or nation'}}
+  animal: {gloss: {en: 'animals'}}
+  body: {gloss: {en: 'parts of the body'}}
+  food: {gloss: {en: 'things eaten'}}
+  drink: {gloss: {en: 'things drunk'}}
+  place: {gloss: {en: 'places, buildings, rooms, towns, countries'}}
+  nature: {gloss: {en: 'earth, sky, water, light, plants, fire'}}
+  weather: {gloss: {en: 'the weather, wind, rain, snow'}}
+  time: {gloss: {en: 'days, seasons, hours, moments'}}
+  vehicle: {gloss: {en: 'vehicles one rides'}}
+  clothing: {gloss: {en: 'things worn'}}
+  artefact: {gloss: {en: 'made things: furniture, tools, weapons, phones'}}
+  text: {gloss: {en: 'things read or written: books, letters, lessons'}}
+  money: {gloss: {en: 'money and prices'}}
+  saying: {gloss: {en: 'what is said, sung or told: a word, a name, a language'}}
+  event: {gloss: {en: 'what is done or happens: work, a journey, a meal'}}
 # The phrase merge (ADR 0158 carried to phrases; notes/phrases.md), drafted 2026-12-16 (#53), every ruling
 # REVIEW. A subject stands before its verb or copula and marks its person and number there (Yousef 2018 section 11.4,
 # p. 178); a subject pronoun may be left out, since the ending says its person. An inanimate plural subject may take a
@@ -88,6 +108,8 @@ phrase:
       marks: {Person: Person, Number: Number}
       unmarked:
       - {leave: [Number], where: {Animacy: Inan, Number: Plur}, beside: true}
+      or:
+      - {rel: 'nmod:poss', at: after, pos: [NOUN, PROPN, ADJ], has: {Ezafe: 'Yes'}}  # whose or which (کتابِ علی). REVIEW
     realises: {Person: '3'}
     default: {Number: Sing}
     notes: {en: 'A noun heads a third person''s phrase: as a subject it marks the third person and its number on its verb (بچه‌ها آمدند); with no plural ending it is singular (بچه آمد). An inanimate plural may take a singular verb (کتاب‌ها روی میز است), which Yousef (p. 178) calls the preferred one; a plural verb is not wrong.'}
@@ -97,9 +119,20 @@ phrase:
       at: before
       pos: [VERB, AUX, NOUN, PROPN, ADJ, ADV, PRON, NUM]
       marks: {Person: Person, Number: Number}
+      or:
+      - {rel: 'nmod:poss', at: after, pos: [NOUN, PROPN, ADJ], has: {Ezafe: 'Yes'}}  # whose or which (کتابِ علی). REVIEW
     realises: {Person: '3'}
-    default: {Number: Sing}
+    default: {Number: Sing, Definite: Def}  # a name is definite, so an object with را
     notes: {en: 'A name, as a noun: علی آمد.'}
+  ADJ:
+    'on': {rel: amod, at: after, pos: [NOUN, PROPN, ADJ], has: {Ezafe: 'Yes'}}
+    notes: {en: 'An adjective follows its noun, which has the ezafe (خانهٔ بزرگ). REVIEW.'}
+  ADP:
+    'on': {rel: case, at: before, pos: [NOUN, PROPN, PRON, DET, NUM]}
+    notes: {en: 'A preposition stands before its noun (به تهران), which is then no subject, nor an object. REVIEW.'}
+  PART:
+    'on': {rel: case, at: after, among: ['lexeme:ra'], pos: [NOUN, PROPN, PRON, DET]}
+    notes: {en: 'را follows a definite object (کتاب را خواندم) and marks it, as an adposition does (UD case). REVIEW.'}
 rules:
 - {id: 'rule:past', gloss: {en: 'the simple past: past stem + ending (رفتم, I went)'}, notes: {en: 'Each verb has a past stem: رفت- (go), آمد- (come), خورد- (eat), کرد- (do), خرید- (buy), دید- (see). He/she has no ending: رفت, he went. The negative adds na-: نرفتم.'}, was: 'construction:past'}
 - {id: 'rule:subjunctive', gloss: {en: 'the subjunctive: be- + present stem + ending after ''want'' and ''can'''}, notes: {en: "می\u200cخواهم یک کتاب بخرم: I want to buy a book. می\u200cتوانم ببینم؟ Can I see?"}, was: 'construction:subjunctive'}

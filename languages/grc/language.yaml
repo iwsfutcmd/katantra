@@ -165,6 +165,20 @@ roles:
 # (Ξανθίππη ἡ Σωκράτους γυνή ἐστιν), else the noun with the article (ὁ παῖς Ἕλλην ἐστίν). Order says nothing, since a
 # predicate may stand first. REVIEW.
 predication: {subject: [{pos: [PROPN]}, {with: {rel: det}}]}
+# Classes of meaning (ADR 0186): what a verb or an adjective expects of the words in its frame's slots. They mark a line
+# absurd and never refuse one (the owner: absurd is fine, ungrammatical is not); a noun of several may stand where any
+# of them may. Which noun is which, and which classes a slot expects, is REVIEW (katantra#8).
+semanticClasses:
+  person: {gloss: {en: 'people, by name, role, kin or nation'}}
+  animal: {gloss: {en: 'animals'}}
+  body: {gloss: {en: 'parts of the body'}}
+  place: {gloss: {en: 'places, buildings, rooms, towns, countries'}}
+  nature: {gloss: {en: 'earth, sky, water, light, plants, fire'}}
+  time: {gloss: {en: 'days, seasons, hours, moments'}}
+  artefact: {gloss: {en: 'made things: furniture, tools, weapons, phones'}}
+  text: {gloss: {en: 'things read or written: books, letters, lessons'}}
+  saying: {gloss: {en: 'what is said, sung or told: a word, a name, a language'}}
+  event: {gloss: {en: 'what is done or happens: work, a journey, a meal'}}
 # Merging across words (ADR 0158 carried to phrases; notes/phrases.md): a word merges onto its head's phrase
 # by its part of speech's `on`. Drafted 2026-12-18 (#59) from CGCG chapters 26-27 and 31; every ruling REVIEW.
 phrase:

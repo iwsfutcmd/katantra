@@ -12,6 +12,7 @@ lexemes:
   spelled: {tok-Qaap/sitelen-pona: [󱤀]}
 - id: lexeme:akesi
   pos: NOUN
+  semantic: [animal]  # REVIEW
   gloss: {en: 'reptile, amphibian: lizard, frog, snake, turtle'}
   form: "akesi"
   spelled: {tok-Qaap/sitelen-pona: [󱤁]}
@@ -24,6 +25,7 @@ lexemes:
   spelled: {tok-Qaap/sitelen-pona: [󱤂]}
 - id: lexeme:alasa
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person, animal]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:e'], alone: true}}  # REVIEW (katantra#8)
   gloss: {en: 'hunt, gather, forage; try to (before a verb)'}
   notes: {en: 'mi alasa e kili: I pick fruit. Before another verb it means try: mi alasa pali, I try to work.'}
   form: "alasa"
@@ -55,6 +57,7 @@ lexemes:
   spelled: {tok-Qaap/sitelen-pona: [󱤇]}
 - id: lexeme:awen
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true}}  # REVIEW (katantra#8)
   gloss: {en: 'stay, wait, remain; keep; still'}
   notes: {en: 'As a preverb it means still or keep doing: ona li awen lape, she''s still asleep. With e it is keep: mi awen e moku.'}
   form: "awen"
@@ -73,6 +76,7 @@ lexemes:
   spelled: {tok-Qaap/sitelen-pona: [󱤊]}
 - id: lexeme:esun
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: 'market, shop, store; trade, buy, sell'}
   notes: {en: mi esun e kili can be buying or selling fruit. jan esun is a shopkeeper or a seller.}
   form: "esun"
@@ -89,6 +93,7 @@ lexemes:
   spelled: {tok-Qaap/sitelen-pona: [󱤍]}
 - id: lexeme:ilo
   pos: NOUN
+  semantic: [vehicle, artefact]  # REVIEW
   gloss: {en: 'tool, device, machine'}
   form: "ilo"
   spelled: {tok-Qaap/sitelen-pona: [󱤎]}
@@ -106,6 +111,7 @@ lexemes:
   spelled: {tok-Qaap/sitelen-pona: [󱤐]}
 - id: lexeme:jan
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: 'person, someone, people; human'}
   notes: {en: 'Names follow jan: jan Lina is a person called Lina.'}
   form: "jan"
@@ -117,39 +123,46 @@ lexemes:
   spelled: {tok-Qaap/sitelen-pona: [󱤒]}
 - id: lexeme:jo
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:e'], alone: true}}  # REVIEW (katantra#8)
   gloss: {en: 'have, own, hold, carry'}
   form: "jo"
   spelled: {tok-Qaap/sitelen-pona: [󱤓]}
 - id: lexeme:kala
   pos: NOUN
+  semantic: [animal, food]  # REVIEW
   gloss: {en: fish; sea creature}
   form: "kala"
   spelled: {tok-Qaap/sitelen-pona: [󱤔]}
 - id: lexeme:kalama
   pos: NOUN
+  semantic: [saying]  # REVIEW
   gloss: {en: 'sound, noise; make a sound; play (music)'}
   notes: {en: kalama musi is music.}
   form: "kalama"
   spelled: {tok-Qaap/sitelen-pona: [󱤕]}
 - id: lexeme:kama
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true}, obl: {at: after, pos: [NOUN, PROPN], case: ['lexeme:tan'], expects: [person, place, event]}}  # REVIEW (katantra#8)
   gloss: {en: 'come, arrive; become'}
   notes: {en: kama pona! is Welcome!}
   form: "kama"
   spelled: {tok-Qaap/sitelen-pona: [󱤖]}
 - id: lexeme:kanata
   pos: PROPN
+  semantic: [place]  # REVIEW
   gloss: {en: Kanata (Canada; a place name)}
   notes: {en: 'ma Kanata is Canada. In sitelen pona: kasi, alasa, nasin, awen, telo, a give K, a, n, a, t, a.'}
   form: "Kanata"
   spelled: {tok-Qaap/sitelen-pona: [󱦐󱤗󱤃󱤿󱤈󱥪󱤀󱦑]}
 - id: lexeme:kasi
   pos: NOUN
+  semantic: [food, nature]  # REVIEW
   gloss: {en: 'plant, tree, grass; leaf'}
   form: "kasi"
   spelled: {tok-Qaap/sitelen-pona: [󱤗]}
 - id: lexeme:ken
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true}}  # REVIEW (katantra#8)
   gloss: {en: 'can, may, be able; possible; chance'}
   notes: {en: 'Before a verb, with no e: mi ken toki, I can talk. ken la at the start of a sentence is maybe.'}
   form: "ken"
@@ -162,6 +175,7 @@ lexemes:
   spelled: {tok-Qaap/sitelen-pona: [󱤙]}
 - id: lexeme:kili
   pos: NOUN
+  semantic: [food]  # REVIEW
   gloss: {en: 'fruit, vegetable; mushroom'}
   form: "kili"
   spelled: {tok-Qaap/sitelen-pona: [󱤚]}
@@ -173,17 +187,20 @@ lexemes:
   spelled: {tok-Qaap/sitelen-pona: [󱥹]}
 - id: lexeme:kiwen
   pos: NOUN
+  semantic: [nature, artefact]  # REVIEW
   gloss: {en: 'stone, rock; hard, solid; metal'}
   form: "kiwen"
   spelled: {tok-Qaap/sitelen-pona: [󱤛]}
 - id: lexeme:ko
   pos: NOUN
+  semantic: [nature]  # REVIEW
   gloss: {en: 'paste, powder, dough, sand, mud; goo'}
   notes: {en: 'ko is anything soft or crumbly, between a solid and a liquid.'}
   form: "ko"
   spelled: {tok-Qaap/sitelen-pona: [󱤜]}
 - id: lexeme:kon
   pos: NOUN
+  semantic: [nature]  # REVIEW
   gloss: {en: 'air, wind, breath; spirit, soul; essence'}
   notes: {en: 'kon li tawa: the air moves, the wind is blowing.'}
   form: "kon"
@@ -196,12 +213,14 @@ lexemes:
   spelled: {tok-Qaap/sitelen-pona: [󱤞]}
 - id: lexeme:kulupu
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: 'group, community, team; society'}
   notes: {en: kulupu pi toki pona is the Toki Pona community.}
   form: "kulupu"
   spelled: {tok-Qaap/sitelen-pona: [󱤟]}
 - id: lexeme:kute
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person, animal]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:e'], alone: true, expects: [person, animal, nature, saying, event]}}  # REVIEW (katantra#8)
   gloss: {en: 'hear, listen; ear; obey'}
   notes: {en: 'kute e is listen to: mi kute e sina, I''m listening to you.'}
   form: "kute"
@@ -214,6 +233,7 @@ lexemes:
   spelled: {tok-Qaap/sitelen-pona: [󱤡]}
 - id: lexeme:lape
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true}}  # REVIEW (katantra#8)
   gloss: {en: 'sleep, rest'}
   form: "lape"
   spelled: {tok-Qaap/sitelen-pona: [󱤢]}
@@ -225,12 +245,14 @@ lexemes:
   spelled: {tok-Qaap/sitelen-pona: [󱤣]}
 - id: lexeme:lawa
   pos: NOUN
+  semantic: [body]  # REVIEW
   gloss: {en: 'head, mind; main, leading; lead, control'}
   notes: {en: jan lawa is a leader; ona li lawa e kulupu is she leads the group.}
   form: "lawa"
   spelled: {tok-Qaap/sitelen-pona: [󱤤]}
 - id: lexeme:len
   pos: NOUN
+  semantic: [clothing]  # REVIEW
   gloss: {en: 'clothes, cloth, fabric; cover; privacy'}
   form: "len"
   spelled: {tok-Qaap/sitelen-pona: [󱤥]}
@@ -252,18 +274,21 @@ lexemes:
   spelled: {tok-Qaap/sitelen-pona: [󱤨]}
 - id: lexeme:lina
   pos: PROPN
+  semantic: [person]  # REVIEW
   gloss: {en: Lina (a name)}
   notes: {en: 'In sitelen pona a name is a cartouche: linja, ilo, nasin, a give L, i, n, a.'}
   form: "Lina"
   spelled: {tok-Qaap/sitelen-pona: [󱦐󱤩󱤎󱤿󱤀󱦑]}
 - id: lexeme:linja
   pos: NOUN
+  semantic: [artefact]  # REVIEW
   gloss: {en: 'string, rope, thread, line; hair'}
   notes: {en: linja lawa is the hair on your head.}
   form: "linja"
   spelled: {tok-Qaap/sitelen-pona: [󱤩]}
 - id: lexeme:lipu
   pos: NOUN
+  semantic: [artefact, text]  # REVIEW
   gloss: {en: 'book, paper, page; document, card'}
   form: "lipu"
   spelled: {tok-Qaap/sitelen-pona: [󱤪]}
@@ -280,41 +305,48 @@ lexemes:
   spelled: {tok-Qaap/sitelen-pona: [󱤬]}
 - id: lexeme:luka
   pos: NOUN
+  semantic: [body]  # REVIEW
   gloss: {en: 'hand, arm; five'}
   notes: {en: 'As a number luka is five: soweli luka is five animals.'}
   form: "luka"
   spelled: {tok-Qaap/sitelen-pona: [󱤭]}
 - id: lexeme:lukin
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person, animal]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:e'], alone: true}}  # REVIEW (katantra#8)
   gloss: {en: 'see, look at, watch; eye; read'}
   notes: {en: lukin e lipu is reading.}
   form: "lukin"
   spelled: {tok-Qaap/sitelen-pona: [󱤮]}
 - id: lexeme:lupa
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: 'door, window, hole; opening'}
   notes: {en: lupa is any hole or opening. lupa tomo is a door.}
   form: "lupa"
   spelled: {tok-Qaap/sitelen-pona: [󱤯]}
 - id: lexeme:ma
   pos: NOUN
+  semantic: [place, nature]  # REVIEW
   gloss: {en: 'land, country, ground; place; outdoors'}
   notes: {en: ma Kanata is Canada. ma tomo (a land of houses) is a town or city.}
   form: "ma"
   spelled: {tok-Qaap/sitelen-pona: [󱤰]}
 - id: lexeme:mama
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: 'parent, mother, father; caretaker'}
   notes: {en: 'mama is a parent of either kind. mama meli is a mother, mama mije a father.'}
   form: "mama"
   spelled: {tok-Qaap/sitelen-pona: [󱤱]}
 - id: lexeme:mani
   pos: NOUN
+  semantic: [money]  # REVIEW
   gloss: {en: 'money, cash; savings, wealth'}
   form: "mani"
   spelled: {tok-Qaap/sitelen-pona: [󱤲]}
 - id: lexeme:meli
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: 'woman, female; feminine'}
   notes: {en: meli or jan meli is a woman.}
   form: "meli"
@@ -328,29 +360,34 @@ lexemes:
   spelled: {tok-Qaap/sitelen-pona: [󱤴]}
 - id: lexeme:mije
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: 'man, male; masculine'}
   notes: {en: mije or jan mije is a man.}
   form: "mije"
   spelled: {tok-Qaap/sitelen-pona: [󱤵]}
 - id: lexeme:mila
   pos: PROPN
+  semantic: [person]  # REVIEW
   gloss: {en: Mila (a name)}
   notes: {en: 'In sitelen pona: mama, ilo, lipu, a give M, i, l, a.'}
   form: "Mila"
   spelled: {tok-Qaap/sitelen-pona: [󱦐󱤱󱤎󱤪󱤀󱦑]}
 - id: lexeme:moku
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person, animal]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:e'], alone: true, expects: [food, drink]}}  # REVIEW (katantra#8)
   gloss: {en: 'eat, drink; food'}
   form: "moku"
   spelled: {tok-Qaap/sitelen-pona: [󱤶]}
 - id: lexeme:moli
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true}}  # REVIEW (katantra#8)
   gloss: {en: 'die, dead; death; kill'}
   notes: {en: 'With e it means kill: o moli ala e pipi! (don''t kill the bug!)'}
   form: "moli"
   spelled: {tok-Qaap/sitelen-pona: [󱤷]}
 - id: lexeme:monsi
   pos: NOUN
+  semantic: [body]  # REVIEW
   gloss: {en: 'back, behind, rear'}
   notes: {en: 'lon monsi tomo: behind the house.'}
   form: "monsi"
@@ -363,6 +400,7 @@ lexemes:
   spelled: {tok-Qaap/sitelen-pona: [󱤹]}
 - id: lexeme:mun
   pos: NOUN
+  semantic: [nature, time]  # REVIEW
   gloss: {en: 'moon, star; light in the night sky'}
   notes: {en: 'mun is any light in the night sky: mun mute, many stars.'}
   form: "mun"
@@ -380,6 +418,7 @@ lexemes:
   spelled: {tok-Qaap/sitelen-pona: [󱤼]}
 - id: lexeme:nanpa
   pos: NOUN
+  semantic: [saying]  # REVIEW
   gloss: {en: 'number; -th (nanpa wan: first)'}
   notes: {en: 'nanpa before a number gives the order: jan nanpa wan is the first person, lipu nanpa tu is the second page.'}
   form: "nanpa"
@@ -391,12 +430,14 @@ lexemes:
   spelled: {tok-Qaap/sitelen-pona: [󱤾]}
 - id: lexeme:nasin
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: 'road, path, way; method, custom'}
   notes: {en: 'nasin is a road and a way of doing things: nasin pona, a good way.'}
   form: "nasin"
   spelled: {tok-Qaap/sitelen-pona: [󱤿]}
 - id: lexeme:nena
   pos: NOUN
+  semantic: [place, nature]  # REVIEW
   gloss: {en: 'hill, mountain; bump, button; nose'}
   notes: {en: 'Any bump sticking out: a hill, a button, or the nose on your face.'}
   form: "nena"
@@ -410,12 +451,14 @@ lexemes:
   spelled: {tok-Qaap/sitelen-pona: [󱥁]}
 - id: lexeme:nimi
   pos: NOUN
+  semantic: [text, saying]  # REVIEW
   gloss: {en: name; word}
   notes: {en: 'nimi mi li Lina: my name is Lina. nimi sina li seme? asks someone''s name.'}
   form: "nimi"
   spelled: {tok-Qaap/sitelen-pona: [󱥂]}
 - id: lexeme:noka
   pos: NOUN
+  semantic: [body]  # REVIEW
   gloss: {en: 'foot, leg; bottom, lower part'}
   form: "noka"
   spelled: {tok-Qaap/sitelen-pona: [󱥃]}
@@ -427,6 +470,7 @@ lexemes:
   spelled: {tok-Qaap/sitelen-pona: [󱥄]}
 - id: lexeme:olin
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person, animal]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:e'], alone: true}}  # REVIEW (katantra#8)
   gloss: {en: 'love; care for, respect'}
   form: "olin"
   spelled: {tok-Qaap/sitelen-pona: [󱥅]}
@@ -439,34 +483,40 @@ lexemes:
   spelled: {tok-Qaap/sitelen-pona: [󱥆]}
 - id: lexeme:open
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:e'], alone: true}}  # REVIEW (katantra#8)
   gloss: {en: 'open; begin, start'}
   notes: {en: 'mi open e lupa: I open the door. As a preverb: mi open pali, I start working.'}
   form: "open"
   spelled: {tok-Qaap/sitelen-pona: [󱥇]}
 - id: lexeme:pakala
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:e'], alone: true}}  # REVIEW (katantra#8)
   gloss: {en: 'break, damage, mess up; broken; oops!'}
   notes: {en: pakala! on its own is what you say when something goes wrong.}
   form: "pakala"
   spelled: {tok-Qaap/sitelen-pona: [󱥈]}
 - id: lexeme:pali
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person, animal]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:e'], alone: true}}  # REVIEW (katantra#8)
   gloss: {en: 'do, make, build; work'}
   notes: {en: pali e moku is cooking.}
   form: "pali"
   spelled: {tok-Qaap/sitelen-pona: [󱥉]}
 - id: lexeme:palisa
   pos: NOUN
+  semantic: [artefact]  # REVIEW
   gloss: {en: 'stick, rod, pole; long hard thing'}
   form: "palisa"
   spelled: {tok-Qaap/sitelen-pona: [󱥊]}
 - id: lexeme:pan
   pos: NOUN
+  semantic: [food]  # REVIEW
   gloss: {en: 'bread, grain; rice, pasta, cereal'}
   form: "pan"
   spelled: {tok-Qaap/sitelen-pona: [󱥋]}
 - id: lexeme:pana
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person, animal]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:e'], alone: true}, iobj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:tawa'], expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: 'give, send, hand over; emit, release'}
   notes: {en: 'Who gets it follows tawa: o pana e telo tawa mi! (give me water!)'}
   form: "pana"
@@ -479,6 +529,7 @@ lexemes:
   spelled: {tok-Qaap/sitelen-pona: [󱥍]}
 - id: lexeme:pilin
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true}}  # REVIEW (katantra#8)
   gloss: {en: feel; feeling; heart}
   notes: {en: 'mi pilin pona: I feel good. mi pilin ike: I feel bad.'}
   form: "pilin"
@@ -491,17 +542,20 @@ lexemes:
   spelled: {tok-Qaap/sitelen-pona: [󱥏]}
 - id: lexeme:pini
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:e'], alone: true}}  # REVIEW (katantra#8)
   gloss: {en: 'end, finish, stop; done; past'}
   notes: {en: 'As a preverb: mi pini moku, I''ve finished eating. tenpo pini is the past.'}
   form: "pini"
   spelled: {tok-Qaap/sitelen-pona: [󱥐]}
 - id: lexeme:pipi
   pos: NOUN
+  semantic: [animal]  # REVIEW
   gloss: {en: 'bug, insect, spider'}
   form: "pipi"
   spelled: {tok-Qaap/sitelen-pona: [󱥑]}
 - id: lexeme:pita
   pos: PROPN
+  semantic: [person]  # REVIEW
   gloss: {en: Pita (a name)}
   notes: {en: 'In sitelen pona: pipi, ilo, tomo, a give P, i, t, a.'}
   form: "Pita"
@@ -514,6 +568,7 @@ lexemes:
   spelled: {tok-Qaap/sitelen-pona: [󱥒]}
 - id: lexeme:poki
   pos: NOUN
+  semantic: [artefact]  # REVIEW
   gloss: {en: 'box, cup, bag, bowl; container'}
   notes: {en: poki is anything that holds things.}
   form: "poki"
@@ -525,6 +580,7 @@ lexemes:
   spelled: {tok-Qaap/sitelen-pona: [󱥔]}
 - id: lexeme:pu
   pos: NOUN
+  semantic: [text]  # REVIEW
   gloss: {en: the official book of Toki Pona; read or use pu}
   notes: {en: 'pu is jan Sonja''s book Toki Pona: The Language of Good. mi pu is I''m reading pu; the book itself is lipu pu.'}
   form: "pu"
@@ -542,6 +598,7 @@ lexemes:
   spelled: {tok-Qaap/sitelen-pona: [󱥗]}
 - id: lexeme:selo
   pos: NOUN
+  semantic: [body]  # REVIEW
   gloss: {en: 'skin, outside, surface; peel, shell, bark'}
   form: "selo"
   spelled: {tok-Qaap/sitelen-pona: [󱥘]}
@@ -560,12 +617,14 @@ lexemes:
   spelled: {tok-Qaap/sitelen-pona: [󱥚]}
 - id: lexeme:sijelo
   pos: NOUN
+  semantic: [body]  # REVIEW
   gloss: {en: body; physical state; torso}
   notes: {en: 'sijelo mi li pilin ike: I feel sick (my body feels bad).'}
   form: "sijelo"
   spelled: {tok-Qaap/sitelen-pona: [󱥛]}
 - id: lexeme:sike
   pos: NOUN
+  semantic: [artefact]  # REVIEW
   gloss: {en: 'circle, ball, wheel; round; cycle'}
   notes: {en: 'tenpo sike is a year: one round of the seasons. tenpo sike kama is next year.'}
   form: "sike"
@@ -585,30 +644,35 @@ lexemes:
   spelled: {tok-Qaap/sitelen-pona: [󱥞]}
 - id: lexeme:sinpin
   pos: NOUN
+  semantic: [body]  # REVIEW
   gloss: {en: 'front, face; wall'}
   notes: {en: 'lon sinpin tomo: in front of the house. sinpin is also a wall.'}
   form: "sinpin"
   spelled: {tok-Qaap/sitelen-pona: [󱥟]}
 - id: lexeme:sitelen
   pos: NOUN
+  semantic: [artefact, text]  # REVIEW
   gloss: {en: 'picture, image, drawing; writing, sign; draw, write'}
   notes: {en: 'sitelen pona is Toki Pona''s own writing: one sign for each word.'}
   form: "sitelen"
   spelled: {tok-Qaap/sitelen-pona: [󱥠]}
 - id: lexeme:sona
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person, animal]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:e'], alone: true}}  # REVIEW (katantra#8)
   gloss: {en: know; knowledge; know how to}
   notes: {en: 'sona e is knowing something: mi sona e toki pona.'}
   form: "sona"
   spelled: {tok-Qaap/sitelen-pona: [󱥡]}
 - id: lexeme:sonja
   pos: PROPN
+  semantic: [person]  # REVIEW
   gloss: {en: Sonja (a name)}
   notes: {en: 'jan Sonja (Sonja Lang) made Toki Pona in 2001 and wrote pu. In sitelen pona: sona, olin, nasin, jan, a give S, o, n, j, a.'}
   form: "Sonja"
   spelled: {tok-Qaap/sitelen-pona: [󱦐󱥡󱥅󱤿󱤑󱤀󱦑]}
 - id: lexeme:soweli
   pos: NOUN
+  semantic: [animal, food]  # REVIEW
   gloss: {en: 'animal, land mammal'}
   notes: {en: 'soweli is any furry four-legged animal: a cat, a dog, a sheep, a bear.'}
   form: "soweli"
@@ -620,12 +684,14 @@ lexemes:
   spelled: {tok-Qaap/sitelen-pona: [󱥣]}
 - id: lexeme:suno
   pos: NOUN
+  semantic: [nature, time]  # REVIEW
   gloss: {en: 'sun; light; shine, bright'}
   notes: {en: 'tenpo suno is a day: tenpo suno ni is today, tenpo suno kama tomorrow, tenpo suno pini yesterday.'}
   form: "suno"
   spelled: {tok-Qaap/sitelen-pona: [󱥤]}
 - id: lexeme:supa
   pos: NOUN
+  semantic: [artefact]  # REVIEW
   gloss: {en: 'table, surface; furniture'}
   notes: {en: Anything flat to put things on or sit on. supa lape (a sleeping surface) is a bed.}
   form: "supa"
@@ -656,29 +722,34 @@ lexemes:
   spelled: {tok-Qaap/sitelen-pona: [󱥩]}
 - id: lexeme:telo
   pos: NOUN
+  semantic: [drink, nature]  # REVIEW
   gloss: {en: 'water; liquid, drink; wash'}
   form: "telo"
   spelled: {tok-Qaap/sitelen-pona: [󱥪]}
 - id: lexeme:tenpo
   pos: NOUN
+  semantic: [time]  # REVIEW
   gloss: {en: 'time; moment, period'}
   notes: {en: 'tenpo ni is now (this time), tenpo pini the past, tenpo kama the future. tenpo seme? asks when.'}
   form: "tenpo"
   spelled: {tok-Qaap/sitelen-pona: [󱥫]}
 - id: lexeme:toki
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person]}}  # REVIEW (katantra#8)
   gloss: {en: 'hello; talk, speak, say; language'}
   notes: {en: 'toki! is hello. toki pona is the language: good talk, simple talk.'}
   form: "toki"
   spelled: {tok-Qaap/sitelen-pona: [󱥬]}
 - id: lexeme:tomasi
   pos: PROPN
+  semantic: [person]  # REVIEW
   gloss: {en: Tomasi (a name)}
   notes: {en: 'In sitelen pona: tomo, olin, mani, awen, sona, ilo give T, o, m, a, s, i.'}
   form: "Tomasi"
   spelled: {tok-Qaap/sitelen-pona: [󱦐󱥭󱥅󱤲󱤈󱥡󱤎󱦑]}
 - id: lexeme:tomo
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: 'house, home, room, building'}
   form: "tomo"
   spelled: {tok-Qaap/sitelen-pona: [󱥭]}
@@ -691,11 +762,13 @@ lexemes:
   spelled: {tok-Qaap/sitelen-pona: [󱥮]}
 - id: lexeme:uta
   pos: NOUN
+  semantic: [body]  # REVIEW
   gloss: {en: 'mouth, lips'}
   form: "uta"
   spelled: {tok-Qaap/sitelen-pona: [󱥰]}
 - id: lexeme:utala
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person, animal]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:e'], alone: true}}  # REVIEW (katantra#8)
   gloss: {en: 'fight, battle, war; compete; challenge'}
   form: "utala"
   spelled: {tok-Qaap/sitelen-pona: [󱥱]}
@@ -713,6 +786,7 @@ lexemes:
   spelled: {tok-Qaap/sitelen-pona: [󱥳]}
 - id: lexeme:waso
   pos: NOUN
+  semantic: [animal]  # REVIEW
   gloss: {en: bird; flying animal}
   form: "waso"
   spelled: {tok-Qaap/sitelen-pona: [󱥴]}
@@ -729,6 +803,7 @@ lexemes:
   spelled: {tok-Qaap/sitelen-pona: [󱥶]}
 - id: lexeme:wile
   pos: VERB
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true}}  # REVIEW (katantra#8)
   gloss: {en: 'want, need; want to; wish'}
   notes: {en: 'Before another verb wile means want to, with no e: mi wile moku, I want to eat.'}
   form: "wile"

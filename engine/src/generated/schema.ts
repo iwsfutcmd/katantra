@@ -423,10 +423,6 @@ export type ThetaRole1 =
   | "source"
   | "goal";
 /**
- * A word's lexical features as Universal Dependencies spells them, feature name to value (ADR 0132): NounType Clf for a classifier, PronType Dem, PartType Mod. Inflection is not here: it is the token's form signature. A word question offers only words with the answer's features, exactly.
- */
-export type UdFeatures16 = Readonly<Record<string, string>>;
-/**
  * The letter right after it is one of these (never at the word's end).
  */
 export type UnicodeSetPattern = string;
@@ -2275,14 +2271,22 @@ export interface FrameSlot {
    */
   readonly case?: readonly LexemeId[];
   /**
-   * It may also stand without an adposition `case` states: true, any word; or one with none of its values against these (hbo {Definite: Ind}: an object with no אֵת is indefinite).
+   * It may also stand without an adposition `case` states: true, any word; or one with none of its values against these (hbo {Definite: Ind}: an object with no אֵת is indefinite); or one not of a semantic class (es {notSemantic: name}: veo a Lili, a person's name as object always with a).
    */
-  readonly bare?: true | UdFeatures;
+  readonly bare?:
+    | true
+    | UdFeatures
+    | {
+        readonly notSemantic: Slug;
+      };
   /**
    * The slot is evidence enough that a word fitting it is its head's, though the word's own part of speech states a host by that relation and the head marks nothing for it (uz Olma qimmat: a third person predicate shows no person). Unstated, such a word is attached only by what its head marks.
    */
   readonly alone?: true;
-  readonly beside?: UdFeatures16;
+  /**
+   * Values as written with which it stands next to its head, no other noun, name or pronoun between them (uz an object with no ending: otam choy ichadi, where otam is no object); true, where it has no adposition `case` states (fa an object with no را: علی چای خواست).
+   */
+  readonly beside?: true | UdFeatures;
   /**
    * The clause is ungrammatical without it (*The man sent.).
    */

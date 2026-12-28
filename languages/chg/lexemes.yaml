@@ -13,6 +13,7 @@ lexemes:
   - {form: "\u00B7din", free: true}  # REVIEW: after a half-space, as the course writes it
 - id: lexeme:abu
   pos: PROPN
+  semantic: [person]  # REVIEW
   gloss: {en: 'Abu ("father of", in names)'}
   form: "Abū"
   readings: {schluessel: Abū}
@@ -28,11 +29,13 @@ lexemes:
   - {form: "\u00B7n", after: {endsIn: "{I}*"}, free: true}  # REVIEW: after a half-space, as the course writes it
 - id: lexeme:acciq
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [food, drink, nature]}}  # REVIEW (katantra#8)
   gloss: {en: 'bitter; spicy, hot (of pepper)'}
   form: "ačči\u0329q"
   readings: {schluessel: aččiq}
 - id: lexeme:ach
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], as: {Case: 'Nom,Acc'}, beside: {Case: Nom}, expects: [food, place, artefact, text]}}  # REVIEW (katantra#8)
   gloss: {en: 'to open'}
   notes: {en: 'Schluessel Gl. 188. REVIEW (closed-first track).'}
   form: "ač-"
@@ -41,21 +44,25 @@ lexemes:
   - {form: "ač", before: {startsIn: "{L}*"}, spelled: {chg-Arab/standard: ["اچ"]}}  # REVIEW: the stem before a suffix, its citation hyphen not written
 - id: lexeme:adam
   pos: PROPN
+  semantic: [person]  # REVIEW
   gloss: {en: 'Adam (the first man); man, person'}
   form: "Ādam"
   readings: {schluessel: Ādam}
 - id: lexeme:adi
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: giant (one of the people of ʿĀd)}
   form: "ʿādī"
   readings: {schluessel: ʿādī}
 - id: lexeme:afsus
   pos: PROPN
+  semantic: [place]  # REVIEW
   gloss: {en: Ephesus}
   form: "Afsūs"
   readings: {schluessel: Afsūs}
 - id: lexeme:aftab
   pos: NOUN
+  semantic: [nature]  # REVIEW
   gloss: {en: sun (Persian)}
   form: "āftāb"
   readings: {schluessel: āftāb}
@@ -75,17 +82,20 @@ lexemes:
   - {form: "ägärčä", free: true, spelled: {chg-Arab/standard: ["اکرچه"]}}  # REVIEW: a scribe's other spelling, or the course's other reading of it
 - id: lexeme:ahangar
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: 'smith, blacksmith (Persian āhangar)'}
   notes: {en: ahangirlik "smithing"; the Turkic word is tömürči.}
   form: "ahangir"
   readings: {schluessel: ahangir}
 - id: lexeme:ahangarlik
+  semantic: [event]  # REVIEW
   gloss: {en: 'blacksmithing, the smith''s craft'}
   lexemes: [lexeme:ahangar, lexeme:liq]
   form: "ahangirli\u0329k"
   readings: {schluessel: ahangirlik}
 - id: lexeme:aj
   pos: PROPN
+  semantic: [person]  # REVIEW
   gloss: {en: 'ʿĀj (ʿŪj), a giant of the time before the Flood'}
   form: "ʿĀj"
   readings: {schluessel: ʿĀj}
@@ -99,6 +109,7 @@ lexemes:
   readings: {schluessel: ʿajab}
 - id: lexeme:al
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], as: {Case: 'Nom,Acc'}, beside: {Case: Nom}, expects: [person, animal, food, drink, nature, vehicle, clothing, artefact, text, money]}}  # REVIEW (katantra#8)
   gloss: {en: 'to take; to buy, get'}
   form: "al-"
   readings: {schluessel: al}
@@ -106,6 +117,7 @@ lexemes:
   - {form: "al", before: {startsIn: "{L}*"}, spelled: {chg-Arab/standard: ["ال"]}}  # REVIEW: the stem before a suffix, its citation hyphen not written
 - id: lexeme:alam
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: the world}
   form: "ʿālam"
   readings: {schluessel: ʿālam}
@@ -117,6 +129,7 @@ lexemes:
   readings: {schluessel: ald}
 - id: lexeme:alim
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: 'scholar, learned man'}
   form: "ʿālim"
   readings: {schluessel: ʿālim}
@@ -131,11 +144,13 @@ lexemes:
   - {form: "äll\u0329i\u0329k", free: true, spelled: {chg-Arab/standard: ["اللیک"]}}  # REVIEW: a scribe's other spelling, or the course's other reading of it
 - id: lexeme:alma
   pos: NOUN
+  semantic: [food]  # REVIEW
   gloss: {en: 'apple'}
   notes: {en: 'Schluessel Gl. 191. REVIEW (closed-first track).'}
   form: "alma"
 - id: lexeme:alqat
   pos: NOUN
+  semantic: [nature]  # REVIEW
   gloss: {en: 'scrub, bushes'}
   form: "a\u0334lqa\u0329t"
   readings: {schluessel: alqat}
@@ -154,11 +169,13 @@ lexemes:
   readings: {schluessel: altä}
 - id: lexeme:altun
   pos: NOUN
+  semantic: [nature, money]  # REVIEW
   gloss: {en: gold; golden}
   form: "altun"
   readings: {schluessel: altun}
 - id: lexeme:amanat
   pos: NOUN
+  semantic: [artefact]  # REVIEW
   gloss: {en: 'a thing held in trust, a deposit'}
   form: "amānat"
   readings: {schluessel: amānat}
@@ -169,11 +186,13 @@ lexemes:
   readings: {schluessel: ammā}
 - id: lexeme:amr
   pos: NOUN
+  semantic: [saying]  # REVIEW
   gloss: {en: 'command, order'}
   form: "amr"
   readings: {schluessel: amr}
 - id: lexeme:ana
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: mother}
   form: "ana\u0329"
   readings: {schluessel: ana}
@@ -186,11 +205,13 @@ lexemes:
   readings: {schluessel: andaq}
 - id: lexeme:andijan
   pos: PROPN
+  semantic: [place]  # REVIEW
   gloss: {en: Andijan (the capital of Ferghana)}
   form: "Andijān"
   readings: {schluessel: Andijān}
 - id: lexeme:anuq
   pos: PROPN
+  semantic: [person]  # REVIEW
   gloss: {en: 'ʿAnūq, a daughter of Adam and Eve, ʿĀj''s mother'}
   form: "ʿAnūq"
   readings: {schluessel: ʿAnūq}
@@ -218,11 +239,13 @@ lexemes:
   - {form: "Ar", free: true}
 - id: lexeme:aq
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [animal, body, food, drink, place, nature, vehicle, clothing, artefact]}}  # REVIEW (katantra#8)
   gloss: {en: white}
   form: "aq"
   readings: {schluessel: aq}
 - id: lexeme:aq.flow
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [body, drink, nature]}}  # REVIEW (katantra#8)
   gloss: {en: to flow}
   notes: {en: 'aqar su "flowing water, running water": the aorist as an adjective. Spelled as aq "white".'}
   form: "aq-"
@@ -237,6 +260,7 @@ lexemes:
   readings: {schluessel: ara}
 - id: lexeme:ardawil
   pos: PROPN
+  semantic: [place]  # REVIEW
   gloss: {en: Erdabil (a town of the Tadhkira)}
   form: "Ardawīl"
   readings: {schluessel: Ardawīl}
@@ -247,36 +271,43 @@ lexemes:
   form: "āri"
 - id: lexeme:arta
   pos: NOUN
+  semantic: [time]  # REVIEW
   gloss: {en: early morning; the next day}
   notes: {en: ärtäsi "the next morning".}
   form: "ärtä"
   readings: {schluessel: ärtä}
 - id: lexeme:arzan
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [animal, food, drink, place, nature, vehicle, clothing, artefact, text, money, event]}}  # REVIEW (katantra#8)
   gloss: {en: cheap}
   form: "ärza\u0329n"
   readings: {schluessel: ärzan}
 - id: lexeme:asan
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [text, saying, event]}}  # REVIEW (katantra#8)
   gloss: {en: easy}
   form: "asān"
   readings: {schluessel: asān}
 - id: lexeme:ash
   pos: NOUN
+  semantic: [food]  # REVIEW
   gloss: {en: 'food; rice, pilaf'}
   form: "aš"
   readings: {schluessel: aš}
 - id: lexeme:ashab
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: companions}
   form: "aṣḥāb"
   readings: {schluessel: aṣḥāb}
 - id: lexeme:ashab-kahf
   pos: PROPN
+  semantic: [person]  # REVIEW
   gloss: {en: 'the Companions of the Cave (the Seven Sleepers)'}
   lexemes: [lexeme:ashab, lexeme:nom, lexeme:ezafe, lexeme:kahf]  # a phrase (ADR 0170): a set ezafe phrase, its first word whole (the ezafe after its nominative), its last taking the case
 - id: lexeme:ashligh
   pos: NOUN
+  semantic: [food, nature]  # REVIEW
   gloss: {en: 'grain, food crops'}
   form: "ašli\u0329ǧ"
   readings: {schluessel: ašliǧ}
@@ -288,11 +319,13 @@ lexemes:
   readings: {schluessel: ast}
 - id: lexeme:at
   pos: NOUN
+  semantic: [animal, vehicle]  # REVIEW
   gloss: {en: horse}
   form: "a\u0334ṭ"
   readings: {schluessel: aṭ}
 - id: lexeme:at.name
   pos: NOUN
+  semantic: [saying]  # REVIEW
   gloss: {en: name}
   notes: {en: 'at "name" is spelled آت, aṭ "horse" آط: Chaghatay keeps the Arabic letters to tell words apart (Schluessel, xxi).'}
   form: "a\u0334t"
@@ -301,6 +334,7 @@ lexemes:
   - {form: "at", free: true, spelled: {chg-Arab/standard: ["ات"]}}  # REVIEW: a scribe's other spelling, or the course's other reading of it
 - id: lexeme:at.shoot
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person, time]}}  # REVIEW (katantra#8)
   gloss: {en: to shoot; (of the dawn) to break}
   notes: {en: taŋ at- "dawn breaks".}
   form: "at-"
@@ -309,6 +343,7 @@ lexemes:
   - {form: "at", before: {startsIn: "{L}*"}, spelled: {chg-Arab/standard: ["ات"]}}  # REVIEW: the stem before a suffix, its citation hyphen not written
 - id: lexeme:ata
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: father}
   form: "ata\u0329"
   readings: {schluessel: ata}
@@ -322,23 +357,27 @@ lexemes:
   - {form: "atli\u0329ǧ", free: true, spelled: {chg-Arab/standard: ["اتلیغ"]}}  # REVIEW: a scribe's other spelling, or the course's other reading of it
 - id: lexeme:aw
   pos: NOUN
+  semantic: [event]  # REVIEW
   gloss: {en: 'the hunt, hunting'}
   notes: {en: awǧa bar- "to go hunting"; awla- "to hunt".}
   form: "a\u0334w"
   readings: {schluessel: aw}
 - id: lexeme:awaz
   pos: NOUN
+  semantic: [saying]  # REVIEW
   gloss: {en: 'sound, voice'}
   notes: {en: āwāz-i ḫoš "a pleasant voice".}
   form: "āwāz"
   readings: {schluessel: āwāz}
 - id: lexeme:awi
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [animal]}}  # REVIEW (katantra#8)
   gloss: {en: 'for hunting, game (of birds)'}
   notes: {en: 'Spelled as öy "house": the context tells them apart.'}
   form: "awī"
   readings: {schluessel: awī}
 - id: lexeme:awla
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], as: {Case: 'Nom,Acc'}, beside: {Case: Nom}, expects: [animal]}}  # REVIEW (katantra#8)
   gloss: {en: to hunt}
   lexemes: [lexeme:aw, lexeme:la]
   form: "a\u0334wla\u0329-"
@@ -348,6 +387,7 @@ lexemes:
   - {form: "awla\u0329", free: true, spelled: {chg-Arab/standard: ["اولا"]}}  # REVIEW: a scribe's other spelling, or the course's other reading of it
 - id: lexeme:ay.month
   pos: NOUN
+  semantic: [nature, time]  # REVIEW
   gloss: {en: month; moon}
   form: "a\u0334y"
   readings: {schluessel: ay}
@@ -361,6 +401,7 @@ lexemes:
   readings: {schluessel: ay}
 - id: lexeme:ayaq
   pos: NOUN
+  semantic: [body]  # REVIEW
   gloss: {en: 'foot; bottom, foot (of a hill)'}
   form: "aya\u0329q"
   readings: {schluessel: ayaq}
@@ -368,6 +409,7 @@ lexemes:
   - {form: "aya\u0329ǧ", free: true, spelled: {chg-Arab/standard: ["ایاغ"]}}  # REVIEW: a scribe's other spelling, or the course's other reading of it
 - id: lexeme:aywan
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: 'portico, porch'}
   form: "aywān"
   readings: {schluessel: aywān}
@@ -379,6 +421,7 @@ lexemes:
   readings: {schluessel: aywānliq}
 - id: lexeme:azan
   pos: NOUN
+  semantic: [saying]  # REVIEW
   gloss: {en: the call to prayer}
   notes: {en: azān oqu- "to give the call to prayer".}
   form: "azān"
@@ -396,15 +439,18 @@ lexemes:
   readings: {schluessel: ʿazm}
 - id: lexeme:azm-qil
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: 'to set out (for); to resolve'}
   lexemes: [lexeme:azm, lexeme:qil]  # a phrase (ADR 0170): a light verb, its forms qïl-'s
 - id: lexeme:bagh
   pos: NOUN
+  semantic: [place, nature]  # REVIEW
   gloss: {en: 'garden, orchard'}
   form: "bāǧ"
   readings: {schluessel: bāǧ}
 - id: lexeme:bagla
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], as: {Case: 'Nom,Acc'}, beside: {Case: Nom}, expects: [animal, body, artefact]}}  # REVIEW (katantra#8)
   gloss: {en: 'to tie, bind; to clasp'}
   form: "ba\u0329ǧla\u0329-"
   readings: {schluessel: baǧla}
@@ -412,16 +458,19 @@ lexemes:
   - {form: "ba\u0329ǧla\u0329", before: {startsIn: "{L}*"}, spelled: {chg-Arab/standard: ["باغلا"]}}  # REVIEW: the stem before a suffix, its citation hyphen not written
 - id: lexeme:bahar
   pos: NOUN
+  semantic: [time]  # REVIEW
   gloss: {en: spring (the season)}
   form: "bahār"
   readings: {schluessel: bahār}
 - id: lexeme:bala
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: child}
   form: "bala\u0329"
   readings: {schluessel: bala}
 - id: lexeme:baliq
   pos: NOUN
+  semantic: [animal, food]  # REVIEW
   gloss: {en: fish}
   form: "ba\u0329li\u0329q"
   readings: {schluessel: baliq}
@@ -433,6 +482,7 @@ lexemes:
   readings: {schluessel: balke}
 - id: lexeme:baqish
   pos: NOUN
+  semantic: [artefact]  # REVIEW
   gloss: {en: 'frame, structure (of a tent)'}
   form: "ba\u0329qiš"
   readings: {schluessel: baqiš}
@@ -444,6 +494,7 @@ lexemes:
   readings: {schluessel: bar}
 - id: lexeme:bar.give
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], as: {Case: 'Nom,Acc'}, beside: {Case: Nom}, expects: [person, animal, food, drink, nature, vehicle, clothing, artefact, text, money, saying]}, iobj: {at: before, pos: [NOUN, PROPN], as: {Case: Dat}, expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: 'to give; after -p, for someone (saqlap bär- "keep for someone")'}
   notes: {en: bär- and ber- are one verb; the -p converb before it does something for someone.}
   form: "bä\u032Fr-"
@@ -453,6 +504,7 @@ lexemes:
   - {form: "bär", free: true, spelled: {chg-Arab/standard: ["بر"]}}  # REVIEW: a scribe's other spelling, or the course's other reading of it
 - id: lexeme:bar.go
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person, animal, weather, vehicle, text, saying]}, obl: {at: before, pos: [NOUN, PROPN], as: {Case: Dat}, expects: [person, place, nature, event]}}  # REVIEW (katantra#8)
   gloss: {en: to go}
   form: "ba\u0329r-"
   readings: {schluessel: bar}
@@ -488,21 +540,25 @@ lexemes:
   - {form: "bä\u032Fši\u0329nč\u0324i", free: true, spelled: {chg-Arab/standard: ["بیشینجی"]}}  # REVIEW: a scribe's other spelling, or the course's other reading of it
 - id: lexeme:bayan
   pos: NOUN
+  semantic: [saying]  # REVIEW
   gloss: {en: 'explanation, account'}
   notes: {en: 'bayān qil- "to explain, tell".'}
   form: "bayān"
   readings: {schluessel: bayān}
 - id: lexeme:bayan-qil
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], as: {Case: 'Nom,Acc'}, beside: {Case: Nom}, expects: [text, saying, event]}}  # REVIEW (katantra#8)
   gloss: {en: 'to explain, tell'}
   lexemes: [lexeme:bayan, lexeme:qil]  # a phrase (ADR 0170): a light verb, its forms qïl-'s
 - id: lexeme:bazar
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: 'market, bazaar'}
   form: "bazār"
   readings: {schluessel: bazār}
 - id: lexeme:bazari
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: 'market person, man of the bazaar'}
   lexemes: [lexeme:bazar, lexeme:nisba]
   form: "bāzārī"
@@ -527,11 +583,13 @@ lexemes:
   readings: {schluessel: besyār}
 - id: lexeme:bibi
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: 'Mrs., lady (after a woman''s name)'}
   form: "bi\u0329bi"
   readings: {schluessel: bibi}
 - id: lexeme:bil
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], as: {Case: 'Nom,Acc'}, beside: {Case: Nom}}}  # REVIEW (katantra#8)
   gloss: {en: to know}
   form: "bi\u0329l-"
   readings: {schluessel: bil}
@@ -550,6 +608,7 @@ lexemes:
   - {form: "b\u0324illä", free: true, spelled: {chg-Arab/standard: ["پله"]}}  # REVIEW: a scribe's other spelling, or the course's other reading of it
 - id: lexeme:binafsha
   pos: NOUN
+  semantic: [nature]  # REVIEW
   gloss: {en: violet (the flower)}
   form: "binafša"
   readings: {schluessel: binafša}
@@ -595,12 +654,14 @@ lexemes:
   - {form: "bizl\u00e4\u0329r", free: true, spelled: {chg-Arab/standard: ["بزلار"]}}  # REVIEW: a scribe's other spelling (the Tadhkira: بزلارکه), as biz's بز
 - id: lexeme:boghuz
   pos: NOUN
+  semantic: [body]  # REVIEW
   gloss: {en: 'throat'}
   notes: {en: 'boǧuz loses its second vowel before a vowel: boǧzi "his throat" (Eckmann 1966, § 11, pp. 39-40). REVIEW.'}
   form: "boǧ\u016Dz"
   readings: {schluessel: boǧuz}
 - id: lexeme:bol
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true}}  # REVIEW (katantra#8)
   gloss: {en: 'to be, to become; to be found, grow'}
   form: "bol-"
   readings: {schluessel: bol}
@@ -608,11 +669,13 @@ lexemes:
   - {form: "bol", before: {startsIn: "{L}*"}, spelled: {chg-Arab/standard: ["بول"]}}  # REVIEW: the stem before a suffix, its citation hyphen not written
 - id: lexeme:bolghasun
   pos: PROPN
+  semantic: [place]  # REVIEW
   gloss: {en: Balasaghun (a town in what is now Kyrgyzstan)}
   form: "Bolǧa\u0329sun"
   readings: {schluessel: Bolǧasun}
 - id: lexeme:boyun
   pos: NOUN
+  semantic: [body]  # REVIEW
   gloss: {en: 'neck'}
   notes: {en: 'boyun loses its second vowel before a vowel: boyni "his neck" (Eckmann 1966, § 11, pp. 39-40). REVIEW.'}
   form: "boy\u016Dn"
@@ -627,6 +690,7 @@ lexemes:
   - {form: "mu\u1e49", before: {startsIn: "{L}*"}}  # REVIEW (ADR 0167): the oblique stem, its n fleeting as ul's (rule:chg-fleeting-n): muni, muniŋ, muŋa, munda, mundin, munča
 - id: lexeme:bukhara
   pos: PROPN
+  semantic: [place]  # REVIEW
   gloss: {en: Bukhara}
   form: "Bu\u0326ḫārā"
   readings: {schluessel: Buḫārā}
@@ -638,12 +702,14 @@ lexemes:
   readings: {schluessel: Buḫārālik}
 - id: lexeme:burun
   pos: NOUN
+  semantic: [body]  # REVIEW
   gloss: {en: 'nose'}
   notes: {en: 'burun loses its second vowel before a vowel: burni "his nose" (Eckmann 1966, § 11, pp. 39-40). REVIEW.'}
   form: "bur\u016Dn"
   readings: {schluessel: burun}
 - id: lexeme:buyru
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], as: {Case: 'Nom,Acc'}, beside: {Case: Nom}, expects: [saying, event]}}  # REVIEW (katantra#8)
   gloss: {en: 'to order, command'}
   form: "buyru-"
   readings: {schluessel: buyru}
@@ -664,6 +730,7 @@ lexemes:
   readings: {schluessel: čand}
 - id: lexeme:chapan
   pos: PROPN
+  semantic: [place]  # REVIEW
   gloss: {en: 'Chapan (in Čaṗan Bašin, a place in the Ili valley)'}
   form: "Ča\u0329pa\u0329n"
   spelled: {chg-Arab/standard: [چاپان, چافان]}
@@ -672,11 +739,13 @@ lexemes:
   - {form: "Ča\u0329ṗa\u0329n", free: true, spelled: {chg-Arab/standard: ["چافان"]}}  # REVIEW: a scribe's other spelling, or the course's other reading of it
 - id: lexeme:chay
   pos: NOUN
+  semantic: [drink]  # REVIEW
   gloss: {en: tea}
   form: "ča\u0329y"
   readings: {schluessel: čay}
 - id: lexeme:chiq
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person, animal, nature, weather, saying]}, obl: {at: before, pos: [NOUN, PROPN], as: {Case: 'Dat,Abl'}, expects: [person, place, nature, event]}}  # REVIEW (katantra#8)
   gloss: {en: 'to go out, come out; to climb'}
   form: "čï\u0329q-"
   readings: {schluessel: čiq}
@@ -685,6 +754,7 @@ lexemes:
   - {form: "č\u0324ïq", free: true, spelled: {chg-Arab/standard: ["جق"]}}  # REVIEW: a scribe's other spelling, or the course's other reading of it
 - id: lexeme:chiqar
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], as: {Case: 'Nom,Acc'}, beside: {Case: Nom}, expects: [person, animal, food, drink, nature, vehicle, clothing, artefact, text, money]}}  # REVIEW (katantra#8)
   gloss: {en: 'to take out, bring out'}
   notes: {en: 'čiq- "to go out" with the causative -ar: "to make go out".'}
   form: "či\u0329qa\u0329r-"
@@ -694,6 +764,7 @@ lexemes:
   - {form: "č\u0324i\u0329qa\u0329r", free: true, spelled: {chg-Arab/standard: ["جیقار"]}}  # REVIEW: a scribe's other spelling, or the course's other reading of it
 - id: lexeme:chong
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person, animal, body, food, place, nature, time, vehicle, clothing, artefact, text, money, saying, event]}}  # REVIEW (katantra#8)
   gloss: {en: 'big, large; great'}
   form: "čoŋ"
   readings: {schluessel: čoŋ}
@@ -814,6 +885,7 @@ lexemes:
   - {form: "\u012Dp\u0324"}  # REVIEW: -ip, یب
 - id: lexeme:daban
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: mountain pass}
   notes: {en: 'Taš Daban "the Stone Pass", a place in the Ili valley.'}
   form: "da\u0329ba\u0329n"
@@ -837,11 +909,13 @@ lexemes:
   - {form: "DAq"}  # REVIEW: the similative -daq/-däk (Old Turkic -tag/-täg) on a demonstrative's oblique stem
 - id: lexeme:daqyanus
   pos: PROPN
+  semantic: [person]  # REVIEW
   gloss: {en: 'Decius (Roman emperor, 249-251)'}
   form: "Daqyānūs"
   readings: {schluessel: Daqyānūs}
 - id: lexeme:dargah
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: court; presence (of a king or of God)}
   notes: {en: dargāh-i ḥaqq "the presence of God".}
   form: "dargāh"
@@ -857,11 +931,13 @@ lexemes:
   readings: {schluessel: darḥāl}
 - id: lexeme:darwaza
   pos: NOUN
+  semantic: [artefact]  # REVIEW
   gloss: {en: gate}
   form: "darwāza\u0364"
   readings: {schluessel: darwāza}
 - id: lexeme:darya
   pos: NOUN
+  semantic: [place, nature]  # REVIEW
   gloss: {en: river}
   form: "daryā"
   readings: {schluessel: daryā}
@@ -879,11 +955,13 @@ lexemes:
   - {form: "\u00B7gA", free: true}  # REVIEW: after a half-space, as the course writes it
 - id: lexeme:dawud
   pos: PROPN
+  semantic: [person]  # REVIEW
   gloss: {en: Dawud (the prophet David)}
   form: "Dāwu\u0326d"
   readings: {schluessel: Dāwud}
 - id: lexeme:de
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], as: {Case: 'Nom,Acc'}, beside: {Case: Nom}, expects: [saying]}, iobj: {at: before, pos: [NOUN, PROPN], as: {Case: Dat}, expects: [person]}}  # REVIEW (katantra#8)
   gloss: {en: to say; to call (a name)}
   notes: {en: 'de- ends a quotation, as English "he said": "…" dedi. With a name: Atini Toḫta derlär "they call him Tokhta".'}
   form: "de\u0329-"
@@ -893,6 +971,7 @@ lexemes:
   - {form: "te\u0329", free: true, spelled: {chg-Arab/standard: ["تی"]}}  # REVIEW: a scribe's other spelling, or the course's other reading of it
 - id: lexeme:diram
   pos: NOUN
+  semantic: [money]  # REVIEW
   gloss: {en: 'silver coin, dirham'}
   form: "di\u0329ra\u0329m"
   readings: {schluessel: diram}
@@ -911,11 +990,13 @@ lexemes:
   - {form: "\u00B7tur", after: {endsIn: "{VL}*"}, free: true}  # REVIEW: after a half-space, as the course writes it
 - id: lexeme:el
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: 'people, nation; the people of a place'}
   form: "el"
   readings: {schluessel: el}
 - id: lexeme:elt
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], as: {Case: 'Nom,Acc'}, beside: {Case: Nom}, expects: [person, animal, food, drink, nature, vehicle, clothing, artefact, text, money]}}  # REVIEW (katantra#8)
   gloss: {en: 'to take (someone), lead'}
   form: "e\u0326lt-"
   readings: {schluessel: elt}
@@ -942,6 +1023,7 @@ lexemes:
   - {form: "e\u0363r", free: true, spelled: {chg-Arab/standard: ["ایر"]}}  # REVIEW: a scribe's other spelling, or the course's other reading of it
 - id: lexeme:et
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], as: {Case: 'Nom,Acc'}, beside: {Case: Nom}, expects: [food, place, artefact, saying, event]}}  # REVIEW (katantra#8)
   gloss: {en: 'to make, do; to set up'}
   notes: {en: ettür- "to have made" is its causative.}
   form: "e\u0326t-"
@@ -950,6 +1032,7 @@ lexemes:
   - {form: "e\u0326t", before: {startsIn: "{L}*"}, spelled: {chg-Arab/standard: ["ات"]}}  # REVIEW: the stem before a suffix, its citation hyphen not written
 - id: lexeme:ettur
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], as: {Case: 'Nom,Acc'}, beside: {Case: Nom}, expects: [food, place, artefact, saying, event]}}  # REVIEW (katantra#8)
   gloss: {en: to have (something) made}
   notes: {en: 'et- "to do, make" with the causative -tür: "to make (someone) make".'}
   form: "ettür-"
@@ -958,6 +1041,7 @@ lexemes:
   - {form: "ettür", before: {startsIn: "{L}*"}, spelled: {chg-Arab/standard: ["ایتور"]}}  # REVIEW: the stem before a suffix, its citation hyphen not written
 - id: lexeme:eyt
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], as: {Case: 'Nom,Acc'}, beside: {Case: Nom}, expects: [saying]}, iobj: {at: before, pos: [NOUN, PROPN], as: {Case: Dat}, expects: [person]}}  # REVIEW (katantra#8)
   gloss: {en: 'to say, tell'}
   form: "e\u0326\u0363yt-"
   readings: {schluessel: eyt}
@@ -976,6 +1060,7 @@ lexemes:
   - {form: "-i\u0326"}  # REVIEW: S 10.4 (p. 77): unwritten (after a final he, its hamza is the stem's: šajarahʾ, شجرهٔ)
 - id: lexeme:faqir
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: poor man; the humble one}
   form: "faqīr"
   readings: {schluessel: faqīr}
@@ -986,28 +1071,33 @@ lexemes:
   readings: {schluessel: farāwān}
 - id: lexeme:farghana
   pos: PROPN
+  semantic: [place]  # REVIEW
   gloss: {en: Ferghana (the valley and country of Babur)}
   form: "Farǧāna"
   readings: {schluessel: Farǧāna}
 - id: lexeme:farman
   pos: NOUN
+  semantic: [saying]  # REVIEW
   gloss: {en: 'order, command'}
   notes: {en: farmān boldi "an order was given".}
   form: "farmān"
   readings: {schluessel: farmān}
 - id: lexeme:farsi
   pos: PROPN
+  semantic: [saying]  # REVIEW
   gloss: {en: Persian (the language)}
   form: "Fārsī"
   readings: {schluessel: Fārsī}
 - id: lexeme:fikir
   pos: NOUN
+  semantic: [saying]  # REVIEW
   gloss: {en: thought; idea}
   notes: {en: 'fikir qil- "to think, consider".'}
   form: "fikir"
   readings: {schluessel: fikir}
 - id: lexeme:fikir-qil
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: 'to think, consider'}
   lexemes: [lexeme:fikir, lexeme:qil]  # a phrase (ADR 0170): a light verb, its forms qïl-'s
 - id: lexeme:gac
@@ -1042,16 +1132,19 @@ lexemes:
   - {form: "\u00B7niŋ", free: true}  # REVIEW: after a half-space, as the course writes it
 - id: lexeme:ghalaba
   pos: NOUN
+  semantic: [event]  # REVIEW
   gloss: {en: victory}
   notes: {en: ǧalaba qil- "to win".}
   form: "ǧalaba"
   readings: {schluessel: ǧalaba}
 - id: lexeme:ghalaba-qil
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: 'to win, defeat'}
   lexemes: [lexeme:ghalaba, lexeme:qil]  # a phrase (ADR 0170): a light verb, its forms qïl-'s
 - id: lexeme:ghar
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: cave}
   form: "ǧār"
   readings: {schluessel: ǧār}
@@ -1068,17 +1161,20 @@ lexemes:
   readings: {schluessel: ǧurra}
 - id: lexeme:ghurraliq
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [animal, body, food, drink, place, nature, vehicle, clothing, artefact]}}  # REVIEW (katantra#8)
   gloss: {en: spotted}
   lexemes: [lexeme:ghurra, lexeme:liq]
   form: "ǧu\u0326rra+liq"
   readings: {schluessel: ǧurra·liq}
 - id: lexeme:gosht
   pos: NOUN
+  semantic: [food]  # REVIEW
   gloss: {en: meat}
   form: "göšt"
   readings: {schluessel: göšt}
 - id: lexeme:gunbad
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: dome; domed shrine}
   form: "gu\u0326nbad"
   readings: {schluessel: gunbad}
@@ -1089,6 +1185,7 @@ lexemes:
   readings: {schluessel: ḥāl}
 - id: lexeme:halak
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: 'destroyed, perished'}
   notes: {en: 'halāk bol- "to perish, be killed".'}
   form: "halāk"
@@ -1107,6 +1204,7 @@ lexemes:
   form: "hämmä"
 - id: lexeme:haqq
   pos: PROPN
+  semantic: [person]  # REVIEW
   gloss: {en: 'God (the Truth); truth, right'}
   form: "ḥa\u0364qq"
   readings: {schluessel: ḥaqq}
@@ -1119,16 +1217,19 @@ lexemes:
   readings: {schluessel: här}
 - id: lexeme:hawa
   pos: NOUN
+  semantic: [weather]  # REVIEW
   gloss: {en: 'air; weather, climate'}
   form: "hawā"
   readings: {schluessel: hawā}
 - id: lexeme:hayran
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: 'amazed, astonished'}
   form: "ḥayrān"
   readings: {schluessel: ḥayrān}
 - id: lexeme:hazrat
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: 'His Holiness, the great (before the name of a prophet or saint)'}
   notes: {en: 'With the ezafe: ḥażrat-i Ādam "the great Adam". Translations usually leave it out.'}
   form: "ḥażrat"
@@ -1142,17 +1243,20 @@ lexemes:
   readings: {schluessel: heč}
 - id: lexeme:hujra
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: room; pavilion}
   form: "ḥu\u0326jra"
   readings: {schluessel: ḥujra}
 - id: lexeme:ibn
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: 'son (of), in names'}
   notes: {en: 'ʿĀj ibn-i ʿAnūq "ʿĀj, son of ʿAnūq".'}
   form: "i\u0326bn"
   readings: {schluessel: ibn}
 - id: lexeme:ich
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person, animal]}, obj: {at: before, pos: [NOUN, PROPN], as: {Case: 'Nom,Acc'}, beside: {Case: Nom}, expects: [drink]}}  # REVIEW (katantra#8)
   gloss: {en: to drink}
   form: "ič-"
   readings: {schluessel: ič}
@@ -1219,21 +1323,25 @@ lexemes:
   - {form: ""}  # REVIEW: S 12.4 (p. 109): the bare stem
 - id: lexeme:ini
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: 'younger brother'}
   notes: {en: 'Schluessel Gl. 197. REVIEW (closed-first track).'}
   form: "ini"
 - id: lexeme:iqlim
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: clime (one of the seven zones of the earth)}
   form: "i\u0326qlīm"
   readings: {schluessel: iqlīm}
 - id: lexeme:ishik
   pos: NOUN
+  semantic: [artefact]  # REVIEW
   gloss: {en: door; mouth (of a cave)}
   form: "iši\u0329k"
   readings: {schluessel: išik}
 - id: lexeme:ishit
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], as: {Case: 'Nom,Acc'}, beside: {Case: Nom}, expects: [saying, event]}}  # REVIEW (katantra#8)
   gloss: {en: to hear}
   form: "iši\u0329t-"
   readings: {schluessel: išit}
@@ -1242,16 +1350,19 @@ lexemes:
   - {form: "i\u0326šiti\u0326", free: true, spelled: {chg-Arab/standard: ["اشت"]}}  # REVIEW: a scribe's other spelling, or the course's other reading of it
 - id: lexeme:ishkina
   pos: NOUN
+  semantic: [food]  # REVIEW
   gloss: {en: 'stew, soup (Persian eškene)'}
   form: "i\u0326škina"
   readings: {schluessel: iškina}
 - id: lexeme:issiq
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person, animal, body, food, drink, place, nature, weather, time, vehicle, clothing, artefact]}}  # REVIEW (katantra#8)
   gloss: {en: 'hot, warm'}
   form: "issi\u0329q"
   readings: {schluessel: issiq}
 - id: lexeme:ista
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], as: {Case: 'Nom,Acc'}, beside: {Case: Nom}}}  # REVIEW (katantra#8)
   gloss: {en: 'to want; to look for, seek'}
   form: "istä\u0329-"
   readings: {schluessel: istä}
@@ -1259,6 +1370,7 @@ lexemes:
   - {form: "istä\u0329", before: {startsIn: "{L}*"}, spelled: {chg-Arab/standard: ["ایستا"]}}  # REVIEW: the stem before a suffix, its citation hyphen not written
 - id: lexeme:it
   pos: NOUN
+  semantic: [animal]  # REVIEW
   gloss: {en: dog}
   form: "it"
   readings: {schluessel: it}
@@ -1270,6 +1382,7 @@ lexemes:
   readings: {schluessel: iʿtimād}
 - id: lexeme:jabbar
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person]}}  # REVIEW (katantra#8)
   gloss: {en: tyrannical; mighty}
   form: "jabbār"
   readings: {schluessel: jabbār}
@@ -1277,6 +1390,7 @@ lexemes:
   - {form: "jabb\u0359ār", free: true, spelled: {chg-Arab/standard: ["جب\u0651ار"]}}  # REVIEW: a scribe's other spelling, or the course's other reading of it
 - id: lexeme:jangal
   pos: NOUN
+  semantic: [place, nature]  # REVIEW
   gloss: {en: 'wilderness, scrubland'}
   form: "ja\u0329ŋga\u0329l"
   readings: {schluessel: jaŋgal}
@@ -1294,6 +1408,7 @@ lexemes:
   readings: {schluessel: jānib}
 - id: lexeme:jannat
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: Paradise}
   form: "janna\u0364t"
   readings: {schluessel: jannat}
@@ -1309,6 +1424,7 @@ lexemes:
   readings: {schluessel: janūbī}
 - id: lexeme:jawab
   pos: NOUN
+  semantic: [saying]  # REVIEW
   gloss: {en: 'answer, reply'}
   form: "jawāb"
   readings: {schluessel: jawāb}
@@ -1316,6 +1432,7 @@ lexemes:
   - {form: "jawābi\u0326", free: true, spelled: {chg-Arab/standard: ["جواب"]}}  # REVIEW: a scribe's other spelling, or the course's other reading of it
 - id: lexeme:jibrail
   pos: PROPN
+  semantic: [person]  # REVIEW
   gloss: {en: Jibrāʾīl (the archangel Gabriel)}
   form: "Jibrāʾīl"
   readings: {schluessel: Jibrāʾīl}
@@ -1328,17 +1445,20 @@ lexemes:
   - {form: "sun"}  # REVIEW: -sun
 - id: lexeme:kafir
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: 'unbeliever, infidel'}
   form: "kāfir"
   readings: {schluessel: kāfir}
 - id: lexeme:kahf
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: cave (Arabic)}
   notes: {en: 'aṣḥāb-i kahf "the Companions of the Cave", the Seven Sleepers of Ephesus (Qur''ān 18).'}
   form: "kahf"
   readings: {schluessel: kahf}
 - id: lexeme:kal
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person, animal, weather, time, vehicle, text, saying]}, obl: {at: before, pos: [NOUN, PROPN], as: {Case: Dat}, expects: [person, place, nature, event]}}  # REVIEW (katantra#8)
   gloss: {en: to come}
   form: "käl-"
   readings: {schluessel: käl}
@@ -1352,26 +1472,31 @@ lexemes:
   readings: {schluessel: kanāra}
 - id: lexeme:kanj
   pos: NOUN
+  semantic: [artefact]  # REVIEW
   gloss: {en: treasure (Persian ganj)}
   form: "kanj"
   readings: {schluessel: kanj}
 - id: lexeme:kar
   pos: NOUN
+  semantic: [event]  # REVIEW
   gloss: {en: 'work, task; craft'}
   form: "kār"
   readings: {schluessel: kār}
 - id: lexeme:kasb
   pos: NOUN
+  semantic: [event]  # REVIEW
   gloss: {en: 'craft, trade, profession'}
   form: "kasb"
   readings: {schluessel: kasb}
 - id: lexeme:kashghar
   pos: PROPN
+  semantic: [place]  # REVIEW
   gloss: {en: Kashgar}
   form: "Ka\u0329šǧar"
   readings: {schluessel: Kašǧar}
 - id: lexeme:kat
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person, animal, time, vehicle]}, obl: {at: before, pos: [NOUN, PROPN], as: {Case: Dat}, expects: [person, place, nature, event]}}  # REVIEW (katantra#8)
   gloss: {en: 'to leave, go away'}
   notes: {en: 'Schluessel Gl. 233. REVIEW (closed-first track).'}
   form: "kät-"
@@ -1388,6 +1513,7 @@ lexemes:
   - {form: "ke"}  # REVIEW: S 7.5, 12.19.2: ke written onto the verb
 - id: lexeme:kecha
   pos: NOUN
+  semantic: [time]  # REVIEW
   gloss: {en: night}
   form: "ke\u0329čä"
   spelled: {chg-Arab/standard: [کیچه, کجه]}
@@ -1396,10 +1522,12 @@ lexemes:
   - {form: "keč\u0324ä", free: true, spelled: {chg-Arab/standard: ["کجه"]}}  # REVIEW: a scribe's other spelling, or the course's other reading of it
 - id: lexeme:kema
   pos: NOUN
+  semantic: [vehicle]  # REVIEW
   gloss: {en: boat; ferry}
   form: "ke\u0329mä"
   readings: {schluessel: kemä}
 - id: lexeme:kemachi
+  semantic: [person]  # REVIEW
   gloss: {en: 'boatman, ferryman'}
   lexemes: [lexeme:kema, lexeme:ci]
   readings: {schluessel: kemä·či}
@@ -1407,11 +1535,13 @@ lexemes:
   - {form: "ke\u0329mä+č\u0324i", free: true, spelled: {chg-Arab/standard: ["کیمه\u200Cجی"]}}  # REVIEW: ج for č
 - id: lexeme:keng
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [place, nature, clothing, artefact]}}  # REVIEW (katantra#8)
   gloss: {en: 'wide, broad'}
   form: "ke\u0329ŋ"
   readings: {schluessel: keŋ}
 - id: lexeme:kes
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], as: {Case: 'Nom,Acc'}, beside: {Case: Nom}, expects: [body, food, nature, artefact]}}  # REVIEW (katantra#8)
   gloss: {en: to cut}
   form: "kes-"
   readings: {schluessel: kes}
@@ -1428,37 +1558,44 @@ lexemes:
   - {form: "keyin", free: true, spelled: {chg-Arab/standard: ["کین"]}}  # REVIEW: a scribe's other spelling, or the course's other reading of it
 - id: lexeme:khabar
   pos: NOUN
+  semantic: [saying]  # REVIEW
   gloss: {en: 'news, word'}
   notes: {en: ḫabar käldi "news came"; ḫabar bär- "to send word".}
   form: "ḫabar"
   readings: {schluessel: ḫabar}
 - id: lexeme:khalayiq
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: 'people, creatures (Arabic plural)'}
   form: "ḫalāyiq"
   readings: {schluessel: ḫalāyiq}
 - id: lexeme:khalq
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: 'people, the folk'}
   form: "ḫalq"
   readings: {schluessel: ḫalq}
 - id: lexeme:khan
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: khan (a ruler's title)}
   form: "ḫa\u0329n"
   readings: {schluessel: ḫan}
 - id: lexeme:khanqa
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: Sufi lodge}
   form: "ḫānqa"
   readings: {schluessel: ḫānqa}
 - id: lexeme:khat
   pos: NOUN
+  semantic: [text]  # REVIEW
   gloss: {en: letter; writing}
   form: "ḫaṭ"
   readings: {schluessel: ḫaṭ}
 - id: lexeme:khorak
   pos: NOUN
+  semantic: [food]  # REVIEW
   gloss: {en: food}
   form: "ḫorāk"
   readings: {schluessel: ḫorāk}
@@ -1474,11 +1611,13 @@ lexemes:
   readings: {schluessel: ḫūb}
 - id: lexeme:khuma
   pos: PROPN
+  semantic: [person]  # REVIEW
   gloss: {en: Huma (a woman's name)}
   form: "Ḫu\u0326mā"
   readings: {schluessel: Ḫumā}
 - id: lexeme:kichik
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person, animal, body, food, place, nature, time, vehicle, clothing, artefact, text, money, saying, event]}}  # REVIEW (katantra#8)
   gloss: {en: 'small, little; young'}
   form: "kiči\u0329k"
   readings: {schluessel: kičik}
@@ -1499,16 +1638,19 @@ lexemes:
   - {form: "kim", free: true, spelled: {chg-Arab/standard: ["کم"]}}  # REVIEW: a scribe's other spelling, or the course's other reading of it
 - id: lexeme:kimarsa
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: 'someone, a person'}
   form: "kimärsä"
   readings: {schluessel: kimärsä}
 - id: lexeme:kindik
   pos: NOUN
+  semantic: [body]  # REVIEW
   gloss: {en: navel; navel cord}
   form: "kindi\u0329k"
   readings: {schluessel: kindik}
 - id: lexeme:kir
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person, animal]}, obl: {at: before, pos: [NOUN, PROPN], as: {Case: Dat}, expects: [person, place, nature, event]}}  # REVIEW (katantra#8)
   gloss: {en: 'to go in, enter'}
   form: "ki\u0329r-"
   readings: {schluessel: kir}
@@ -1517,6 +1659,7 @@ lexemes:
   - {form: "kir", free: true, spelled: {chg-Arab/standard: ["کر"]}}  # REVIEW: a scribe's other spelling, or the course's other reading of it
 - id: lexeme:kishi
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: person; someone}
   form: "kiši"
   spelled: {chg-Arab/standard: [کشی, کیشی]}
@@ -1525,22 +1668,26 @@ lexemes:
   - {form: "ki\u0329ši", free: true, spelled: {chg-Arab/standard: ["کیشی"]}}  # REVIEW: a scribe's other spelling, or the course's other reading of it
 - id: lexeme:kitab
   pos: NOUN
+  semantic: [text]  # REVIEW
   gloss: {en: book}
   form: "kitāb"
   readings: {schluessel: kitāb}
 - id: lexeme:kok
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [animal, body, food, drink, place, nature, vehicle, clothing, artefact]}}  # REVIEW (katantra#8)
   gloss: {en: blue; green}
   form: "kök"
   readings: {schluessel: kök}
 - id: lexeme:kol
   pos: NOUN
+  semantic: [place, nature]  # REVIEW
   gloss: {en: lake}
   notes: {en: Ay Köl "Moon Lake".}
   form: "köl"
   readings: {schluessel: köl}
 - id: lexeme:kongul
   pos: NOUN
+  semantic: [body]  # REVIEW
   gloss: {en: 'heart, mind'}
   notes: {en: 'köŋül loses its second vowel before a vowel: köŋli "his heart".'}
   form: "köŋü\u0306l"
@@ -1552,6 +1699,7 @@ lexemes:
   readings: {schluessel: köp}
 - id: lexeme:kor
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person, animal]}, obj: {at: before, pos: [NOUN, PROPN], as: {Case: 'Nom,Acc'}, beside: {Case: Nom}}}  # REVIEW (katantra#8)
   gloss: {en: to see}
   form: "kör-"
   readings: {schluessel: kör}
@@ -1559,11 +1707,13 @@ lexemes:
   - {form: "kör", before: {startsIn: "{L}*"}, spelled: {chg-Arab/standard: ["کور"]}}  # REVIEW: the stem before a suffix, its citation hyphen not written
 - id: lexeme:koz
   pos: NOUN
+  semantic: [body]  # REVIEW
   gloss: {en: 'eye'}
   notes: {en: 'Schluessel Gl. 235. REVIEW (closed-first track).'}
   form: "köz"
 - id: lexeme:kul
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: 'to laugh'}
   notes: {en: 'Schluessel Gl. 235. REVIEW (closed-first track).'}
   form: "kül-"
@@ -1572,6 +1722,7 @@ lexemes:
   - {form: "kül", before: {startsIn: "{L}*"}, spelled: {chg-Arab/standard: ["کول"]}}  # REVIEW: the stem before a suffix, its citation hyphen not written
 - id: lexeme:kun
   pos: NOUN
+  semantic: [nature, time]  # REVIEW
   gloss: {en: day; sun}
   form: "kün"
   readings: {schluessel: kün}
@@ -1583,6 +1734,7 @@ lexemes:
   readings: {schluessel: künčülük}
 - id: lexeme:kursi
   pos: NOUN
+  semantic: [artefact]  # REVIEW
   gloss: {en: chair; throne}
   form: "ku\u0326rsī"
   readings: {schluessel: kursī}
@@ -1594,11 +1746,13 @@ lexemes:
   - {form: "lA\u0329"}  # REVIEW: S 15.18: the denominative -la/-lä
 - id: lexeme:lafaz
   pos: NOUN
+  semantic: [saying]  # REVIEW
   gloss: {en: 'word, speech'}
   form: "lafaẓ"
   readings: {schluessel: lafaẓ}
 - id: lexeme:lashkar
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: army; soldiers}
   form: "laškar"
   readings: {schluessel: laškar}
@@ -1648,37 +1802,44 @@ lexemes:
   - {form: "\u00B7dA\u0329", free: true}  # REVIEW: after a half-space, as the course writes it
 - id: lexeme:mabad
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: 'place of worship, shrine'}
   form: "maʿbad"
   readings: {schluessel: maʿbad}
 - id: lexeme:madfun
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person, place, artefact, money]}}  # REVIEW (katantra#8)
   gloss: {en: buried}
   form: "madfūn"
   readings: {schluessel: madfūn}
 - id: lexeme:mahallat
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: 'quarters, suburbs (of a town)'}
   form: "maḥallāt"
   readings: {schluessel: maḥallāt}
 - id: lexeme:mahmud
   pos: PROPN
+  semantic: [person]  # REVIEW
   gloss: {en: Mahmud (a man's name)}
   form: "Maḥmūd"
   readings: {schluessel: Maḥmūd}
 - id: lexeme:majara
   pos: NOUN
+  semantic: [event]  # REVIEW
   gloss: {en: 'event, adventure; trouble'}
   notes: {en: köp mājarādin soŋra "after much ado".}
   form: "mājarā"
   readings: {schluessel: mājarā}
 - id: lexeme:malik
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: king}
   form: "malik"
   readings: {schluessel: malik}
 - id: lexeme:mama
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: old woman; grandmother}
   form: "ma\u0329ma\u0329"
   readings: {schluessel: mama}
@@ -1700,11 +1861,13 @@ lexemes:
   readings: {schluessel: maqṣūd}
 - id: lexeme:mard
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: 'man, fellow (Persian)'}
   form: "mard"
   readings: {schluessel: mard}
 - id: lexeme:mawlana
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: 'the Master, our master (a title of a Sufi saint)'}
   form: "Mawlānā"
   readings: {schluessel: Mawlānā}
@@ -1715,6 +1878,7 @@ lexemes:
   readings: {schluessel: mawzūn}
 - id: lexeme:mewa
   pos: NOUN
+  semantic: [food]  # REVIEW
   gloss: {en: fruit}
   form: "me\u0329wä"
   readings: {schluessel: mewä}
@@ -1737,11 +1901,13 @@ lexemes:
   - {form: "miš"}  # REVIEW: -miš
 - id: lexeme:mithl
   pos: NOUN
+  semantic: [saying]  # REVIEW
   gloss: {en: 'proverb, saying; likeness'}
   form: "mis\u0331l"
   readings: {schluessel: mis̱l}
 - id: lexeme:moghulistan
   pos: PROPN
+  semantic: [place]  # REVIEW
   gloss: {en: Moghulistan (the land of the eastern Chaghatay khans)}
   form: "Moǧulistān"
   readings: {schluessel: Moǧulistān}
@@ -1761,28 +1927,33 @@ lexemes:
   readings: {schluessel: muḫtaṣar}
 - id: lexeme:mulk
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: 'kingdom, realm'}
   notes: {en: 'Spelled as malik "king": the vowels are not written.'}
   form: "mu\u0326lk"
   readings: {schluessel: mulk}
 - id: lexeme:mulla
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: 'mullah, a learned man'}
   form: "mu\u0326llā"
   readings: {schluessel: mullā}
 - id: lexeme:munadagar
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: 'herald, crier (one who calls out)'}
   form: "mu\u0326nādà\u00B7ga\u0364r"
   readings: {schluessel: munādà·gar}
 - id: lexeme:munajat
   pos: NOUN
+  semantic: [saying]  # REVIEW
   gloss: {en: prayer (to God)}
   notes: {en: munājāt qil- "to pray".}
   form: "mu\u0326nājāt"
   readings: {schluessel: munājāt}
 - id: lexeme:munajat-qil
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: 'to pray (to God)'}
   lexemes: [lexeme:munajat, lexeme:qil]  # a phrase (ADR 0170): a light verb, its forms qïl-'s
 - id: lexeme:munasib
@@ -1792,27 +1963,32 @@ lexemes:
   readings: {schluessel: munāsib}
 - id: lexeme:murataba
   pos: NOUN
+  semantic: [time]  # REVIEW
   gloss: {en: 'time, occasion (Arabic marātib)'}
   notes: {en: ikkinči murātaba "a second time".}
   form: "mu\u0326rātaba"
   readings: {schluessel: murātaba}
 - id: lexeme:murtafi
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [place, nature]}}  # REVIEW (katantra#8)
   gloss: {en: 'high, lofty'}
   form: "mu\u0326rtafiʿ"
   readings: {schluessel: murtafiʿ}
 - id: lexeme:mushkil
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [text, saying, event]}}  # REVIEW (katantra#8)
   gloss: {en: 'difficult, hard'}
   form: "mu\u0326škil"
   readings: {schluessel: muškil}
 - id: lexeme:musulman
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: Muslim}
   form: "mu\u0326su\u0326lmā\u0364n"
   readings: {schluessel: musulmān}
 - id: lexeme:mutahayyir
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: 'bewildered, astonished'}
   form: "mu\u0326taḥayyir"
   readings: {schluessel: mutaḥayyir}
@@ -1829,11 +2005,13 @@ lexemes:
   - {form: "näčč\u0324ändä", free: true, spelled: {chg-Arab/standard: ["نجنده"]}}  # REVIEW: a scribe's other spelling, or the course's other reading of it
 - id: lexeme:namaz
   pos: NOUN
+  semantic: [event]  # REVIEW
   gloss: {en: the prayer (salat)}
   form: "namāz"
   readings: {schluessel: namāz}
 - id: lexeme:nan
   pos: NOUN
+  semantic: [food]  # REVIEW
   gloss: {en: bread}
   form: "na\u0329n"
   readings: {schluessel: nan}
@@ -1853,6 +2031,7 @@ lexemes:
   - {form: "\u012Dp\u0324+tur", after: {with: ['lexeme:p2s']}, free: true}  # REVIEW: kiriptursän (cv07), boluptursän (cf10): -tur kept before another person, as Uzbek -ibdursan; the present-future's -dur cannot stand there (a second person)
 - id: lexeme:nashpati
   pos: NOUN
+  semantic: [food]  # REVIEW
   gloss: {en: 'pear, pears'}
   form: "na\u0329špa\u0329ti"
   readings: {schluessel: našpati}
@@ -1884,6 +2063,7 @@ lexemes:
   readings: {schluessel: nemä}
 - id: lexeme:nilkha
   pos: PROPN
+  semantic: [place]  # REVIEW
   gloss: {en: Nilkha (a town in the Ili valley)}
   form: "Ni\u0329lḫa"
   readings: {schluessel: Nilḫa}
@@ -1902,17 +2082,20 @@ lexemes:
   - {form: ""}  # REVIEW: S 3.3.6 (p. 17): 'It is unmarked in Chaghatay'
 - id: lexeme:oghul
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: son; boy}
   notes: {en: 'oǧul loses its second vowel before a vowel: oǧli "his son", oǧlum "my son".'}
   form: "oǧ\u016Dl"
   readings: {schluessel: oǧul}
 - id: lexeme:oksuz
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: orphan}
   form: "öksüz"
   readings: {schluessel: öksüz}
 - id: lexeme:oltur
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: 'to sit; to stay, live'}
   form: "oltur-"
   readings: {schluessel: oltur}
@@ -1931,6 +2114,7 @@ lexemes:
   readings: {schluessel: oŋ}
 - id: lexeme:oqu
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], as: {Case: 'Nom,Acc'}, beside: {Case: Nom}, expects: [text, saying, event]}}  # REVIEW (katantra#8)
   gloss: {en: to read; to recite}
   form: "oqu-"
   readings: {schluessel: oqu}
@@ -1947,17 +2131,20 @@ lexemes:
   - {form: "inč\u0324i", free: true}
 - id: lexeme:orun
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: 'place, seat'}
   notes: {en: 'orun loses its second vowel before a vowel: orni "his place" (Eckmann 1966, § 11, pp. 39-40). REVIEW.'}
   form: "or\u016Dn"
   readings: {schluessel: orun}
 - id: lexeme:osh
   pos: PROPN
+  semantic: [place]  # REVIEW
   gloss: {en: 'Osh (a town of Ferghana, now in Kyrgyzstan)'}
   form: "Oš"
   readings: {schluessel: Oš}
 - id: lexeme:ota
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], as: {Case: 'Nom,Acc'}, beside: {Case: Nom}, expects: [event]}}  # REVIEW (katantra#8)
   gloss: {en: 'to perform, fulfil (a duty)'}
   form: "ötä\u0329-"
   readings: {schluessel: ötä}
@@ -1971,11 +2158,13 @@ lexemes:
   readings: {schluessel: ottuz}
 - id: lexeme:oy
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: house; room}
   form: "öy"
   readings: {schluessel: öy}
 - id: lexeme:oyghan
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: to wake up}
   form: "oyǧa\u0329n-"
   readings: {schluessel: oyǧan}
@@ -1983,11 +2172,13 @@ lexemes:
   - {form: "oyǧa\u0329n", before: {startsIn: "{L}*"}, spelled: {chg-Arab/standard: ["اویغان"]}}  # REVIEW: the stem before a suffix, its citation hyphen not written
 - id: lexeme:oyqu
   pos: NOUN
+  semantic: [event]  # REVIEW
   gloss: {en: sleep}
   form: "oyqu"
   readings: {schluessel: oyqu}
 - id: lexeme:oyu
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: to sleep}
   form: "oyu-"
   readings: {schluessel: oyu}
@@ -2076,6 +2267,7 @@ lexemes:
   - {form: "\u00B7lAr", free: true}  # REVIEW: after a half-space, as the course writes it
 - id: lexeme:padishah
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: 'king, ruler, emperor'}
   notes: {en: 'The scribes write p as پ, ب or ف: پادشاه, بادشاه, فادشاه are one word. Schluessel writes the ف one ṗādišāh.'}
   form: "pādišāh"
@@ -2087,6 +2279,7 @@ lexemes:
   - {form: "p\u0324ādišāh", free: true, spelled: {chg-Arab/standard: ["بادشاه"]}}  # REVIEW: a scribe's other spelling, or the course's other reading of it
 - id: lexeme:pahlawan
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: 'champion, hero, warrior'}
   form: "pahlawān"
   readings: {schluessel: pahlawān}
@@ -2101,6 +2294,7 @@ lexemes:
   readings: {schluessel: pāra}
 - id: lexeme:parwardigar
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: 'the Lord, the Sustainer (God)'}
   form: "parwardig\u0324ār"
   readings: {schluessel: parwardigār}
@@ -2139,6 +2333,7 @@ lexemes:
   - {form: "\u00B7du", free: true}  # REVIEW: after a half-space, as the course writes it
 - id: lexeme:paytakht
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: capital city}
   form: "pāy\u00B7taḫt"
   readings: {schluessel: pāy·taḫt}
@@ -2152,11 +2347,13 @@ lexemes:
   - {form: "kAn", free: true}  # REVIEW: ک after a back stem, read k (yaratkan)
 - id: lexeme:pichaq
   pos: NOUN
+  semantic: [artefact]  # REVIEW
   gloss: {en: 'knife'}
   notes: {en: 'Schluessel Gl. 203. REVIEW (closed-first track).'}
   form: "piča\u0329q"
 - id: lexeme:pishur
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], as: {Case: 'Nom,Acc'}, beside: {Case: Nom}, expects: [food]}}  # REVIEW (katantra#8)
   gloss: {en: to cook}
   form: "pi\u0329šür-"
   readings: {schluessel: pišür}
@@ -2275,6 +2472,7 @@ lexemes:
   - {form: "mu"}  # REVIEW: S 4.2, 5.2.3: -mu
 - id: lexeme:qach
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: 'to flee, run away'}
   form: "qa\u0329č-"
   readings: {schluessel: qač}
@@ -2288,11 +2486,13 @@ lexemes:
   form: "qača\u0329n"
 - id: lexeme:qalam
   pos: NOUN
+  semantic: [artefact]  # REVIEW
   gloss: {en: pen; writing}
   form: "qalam"
   readings: {schluessel: qalam}
 - id: lexeme:qalmaq
   pos: PROPN
+  semantic: [person]  # REVIEW
   gloss: {en: 'Kalmyk, a western Mongol'}
   form: "Qa\u0329lma\u0329q"
   readings: {schluessel: Qalmaq}
@@ -2304,6 +2504,7 @@ lexemes:
   form: "qa\u0329nčä"
 - id: lexeme:qand
   pos: NOUN
+  semantic: [food]  # REVIEW
   gloss: {en: sugar}
   form: "qand"
   readings: {schluessel: qand}
@@ -2321,16 +2522,19 @@ lexemes:
   form: "qäni"
 - id: lexeme:qara
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [animal, body, food, drink, place, nature, vehicle, clothing, artefact]}}  # REVIEW (katantra#8)
   gloss: {en: black}
   form: "qara\u0329"
   readings: {schluessel: qara}
 - id: lexeme:qasaba
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: town; fortress town}
   form: "qaṣaba"
   readings: {schluessel: qaṣaba}
 - id: lexeme:qash
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: to flee (a spelling of qač-)}
   notes: {en: 'Qasim Beg writes qač- "to flee" as qaš-: qašti "they fled".'}
   form: "qa\u0329š-"
@@ -2365,6 +2569,7 @@ lexemes:
   form: "qa\u0329ysi"
 - id: lexeme:qil
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], as: {Case: 'Nom,Acc'}, beside: {Case: Nom}, expects: [food, place, artefact, saying, event]}}  # REVIEW (katantra#8)
   gloss: {en: to do; to make}
   form: "qï\u0329l-"
   readings: {schluessel: qil}
@@ -2373,11 +2578,13 @@ lexemes:
   - {form: "qïl", free: true, spelled: {chg-Arab/standard: ["قل"]}}  # REVIEW: a scribe's other spelling, or the course's other reading of it
 - id: lexeme:qimmat
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [animal, food, drink, place, nature, vehicle, clothing, artefact, text, money, event]}}  # REVIEW (katantra#8)
   gloss: {en: 'expensive, dear'}
   form: "qi\u0329mmät"
   readings: {schluessel: qimmät}
 - id: lexeme:qirghawul
   pos: NOUN
+  semantic: [animal]  # REVIEW
   gloss: {en: pheasant}
   form: "qi\u0329rǧa\u0329wu\u0326l"
   readings: {schluessel: qirǧawul}
@@ -2389,16 +2596,19 @@ lexemes:
   readings: {schluessel: qirq}
 - id: lexeme:qisqa
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [body, place, nature, time, clothing, artefact, text, event]}}  # REVIEW (katantra#8)
   gloss: {en: 'short'}
   notes: {en: 'Schluessel Gl. 231. REVIEW (closed-first track).'}
   form: "qisqa"
 - id: lexeme:qiz
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: girl; daughter}
   form: "qï\u0329z"
   readings: {schluessel: qiz}
 - id: lexeme:qizil
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [animal, body, food, drink, place, nature, vehicle, clothing, artefact]}}  # REVIEW (katantra#8)
   gloss: {en: red}
   form: "qizil"
   spelled: {chg-Arab/standard: [قزل, قزیل]}
@@ -2407,12 +2617,14 @@ lexemes:
   - {form: "qizi\u0329l", free: true, spelled: {chg-Arab/standard: ["قزیل"]}}  # REVIEW: a scribe's other spelling, or the course's other reading of it
 - id: lexeme:qol
   pos: NOUN
+  semantic: [body]  # REVIEW
   gloss: {en: hand; arm}
   notes: {en: qol baǧla- "to clasp one's hands" (standing to serve).}
   form: "qol"
   readings: {schluessel: qol}
 - id: lexeme:qon
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: 'to stop for the night, camp'}
   form: "qon-"
   readings: {schluessel: qon}
@@ -2420,6 +2632,7 @@ lexemes:
   - {form: "qon", before: {startsIn: "{L}*"}, spelled: {chg-Arab/standard: ["قون"]}}  # REVIEW: the stem before a suffix, its citation hyphen not written
 - id: lexeme:qop
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: 'to get up, rise'}
   form: "qop-"
   readings: {schluessel: qop}
@@ -2428,6 +2641,7 @@ lexemes:
   - {form: "qoṗ", free: true, spelled: {chg-Arab/standard: ["قوف"]}}  # REVIEW: a scribe's other spelling, or the course's other reading of it
 - id: lexeme:qoshul
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person]}, obl: {at: before, pos: [NOUN, PROPN], as: {Case: Dat}, expects: [person, place, nature, event]}}  # REVIEW (katantra#8)
   gloss: {en: to join (with -ǧa)}
   form: "qošul-"
   readings: {schluessel: qošul}
@@ -2435,11 +2649,13 @@ lexemes:
   - {form: "qošul", before: {startsIn: "{L}*"}, spelled: {chg-Arab/standard: ["قوشول"]}}  # REVIEW: the stem before a suffix, its citation hyphen not written
 - id: lexeme:qoy
   pos: NOUN
+  semantic: [animal]  # REVIEW
   gloss: {en: sheep}
   form: "qoy"
   readings: {schluessel: qoy}
 - id: lexeme:qoy.put
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], as: {Case: 'Nom,Acc'}, beside: {Case: Nom}}}  # REVIEW (katantra#8)
   gloss: {en: 'to put, place; to give (a name)'}
   notes: {en: 'at qoy- "to name": "Šajara-i Türk" tep at qoyduq "we named it the Genealogy of the Turks".'}
   form: "qoy-"
@@ -2447,47 +2663,56 @@ lexemes:
   allomorphs:
   - {form: "qoy", before: {startsIn: "{L}*"}, spelled: {chg-Arab/standard: ["قوی"]}}  # REVIEW: the stem before a suffix, its citation hyphen not written
 - id: lexeme:qoychi
+  semantic: [person]  # REVIEW
   gloss: {en: shepherd}
   lexemes: [lexeme:qoy, lexeme:ci]
   form: "qoyči"
   readings: {schluessel: qoyči}
 - id: lexeme:qubays
   pos: PROPN
+  semantic: [place]  # REVIEW
   gloss: {en: Qubays (in the name Abū Qubays)}
   form: "Qu\u0326bays"
   readings: {schluessel: Qubays}
 - id: lexeme:qulaq
   pos: NOUN
+  semantic: [body]  # REVIEW
   gloss: {en: ear}
   form: "qula\u0329q"
   readings: {schluessel: qulaq}
 - id: lexeme:qulla
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: 'peak, summit'}
   form: "qu\u0326lla"
   readings: {schluessel: qulla}
 - id: lexeme:qurghan
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: 'fortress, castle'}
   form: "qurǧa\u0329n"
   readings: {schluessel: qurǧan}
 - id: lexeme:qush
   pos: NOUN
+  semantic: [animal]  # REVIEW
   gloss: {en: bird}
   form: "quš"
   readings: {schluessel: quš}
 - id: lexeme:rafiq
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: 'companion, friend'}
   form: "rafīq"
   readings: {schluessel: rafīq}
 - id: lexeme:ramzan
   pos: PROPN
+  semantic: [time]  # REVIEW
   gloss: {en: Ramadan (the ninth month)}
   form: "Ramżān"
   readings: {schluessel: Ramżān}
 - id: lexeme:raqim
   pos: PROPN
+  semantic: [place]  # REVIEW
   gloss: {en: Raqim (the cave of the Sleepers)}
   form: "Raqīm"
   readings: {schluessel: Raqīm}
@@ -2498,21 +2723,25 @@ lexemes:
   readings: {schluessel: rāst}
 - id: lexeme:rikabdar
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: stirrup-holder (a khan's attendant)}
   form: "rikābdār"
   readings: {schluessel: rikābdār}
 - id: lexeme:riwayat
   pos: NOUN
+  semantic: [saying]  # REVIEW
   gloss: {en: 'story, account'}
   notes: {en: 'riwāyat qil- "to tell, relate".'}
   form: "riwāyat"
   readings: {schluessel: riwāyat}
 - id: lexeme:riwayat-qil
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], as: {Case: 'Nom,Acc'}, beside: {Case: Nom}, expects: [text, saying, event]}}  # REVIEW (katantra#8)
   gloss: {en: 'to tell, relate'}
   lexemes: [lexeme:riwayat, lexeme:qil]  # a phrase (ADR 0170): a light verb, its forms qïl-'s
 - id: lexeme:roza
   pos: NOUN
+  semantic: [event]  # REVIEW
   gloss: {en: the fast (of Ramadan)}
   form: "roza"
   readings: {schluessel: roza}
@@ -2524,6 +2753,7 @@ lexemes:
   readings: {schluessel: rū-ba-rū}
 - id: lexeme:ruy
   pos: NOUN
+  semantic: [body]  # REVIEW
   gloss: {en: face (Persian)}
   notes: {en: rūy-i ʿālam "the face of the world".}
   form: "rūy"
@@ -2534,6 +2764,7 @@ lexemes:
   lexemes: [lexeme:ruy, lexeme:nom, lexeme:ezafe, lexeme:alam]  # a phrase (ADR 0170): a set ezafe phrase, its first word whole (the ezafe after its nominative), its last taking the case
 - id: lexeme:saat
   pos: NOUN
+  semantic: [time]  # REVIEW
   gloss: {en: hour; moment}
   form: "sāʿa\u0364t"
   readings: {schluessel: sāʿat}
@@ -2545,16 +2776,19 @@ lexemes:
   readings: {schluessel: sabab}
 - id: lexeme:safar
   pos: NOUN
+  semantic: [event]  # REVIEW
   gloss: {en: journey}
   form: "safa\u0364r"
   readings: {schluessel: safar}
 - id: lexeme:sajdat
   pos: NOUN
+  semantic: [event]  # REVIEW
   gloss: {en: prostrations (in prayer)}
   form: "sajdāt"
   readings: {schluessel: sajdāt}
 - id: lexeme:sajdat-shukr
   pos: NOUN
+  semantic: [event]  # REVIEW
   gloss: {en: 'prostrations of thanks'}
   lexemes: [lexeme:sajdat, lexeme:nom, lexeme:ezafe, lexeme:shukr]  # a phrase (ADR 0170): a set ezafe phrase, its first word whole (the ezafe after its nominative), its last taking the case
 - id: lexeme:sakkiz
@@ -2574,6 +2808,7 @@ lexemes:
   form: "säksä\u0329n"
 - id: lexeme:sal
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], as: {Case: 'Nom,Acc'}, beside: {Case: Nom}}}  # REVIEW (katantra#8)
   gloss: {en: 'to put, throw; to build, set up'}
   form: "sa\u0329l-"
   readings: {schluessel: sal}
@@ -2583,6 +2818,7 @@ lexemes:
   - {spelled: {chg-Arab/standard: [سالیب]}}  # REVIEW: the course's segmentation of a token the rules write otherwise (notes/rules.md)
 - id: lexeme:samarqand
   pos: PROPN
+  semantic: [place]  # REVIEW
   gloss: {en: Samarkand}
   form: "Samarqand"
   readings: {schluessel: Samarqand}
@@ -2605,11 +2841,13 @@ lexemes:
   - {form: "se\u0329\u1e49", free: true}  # REVIEW: a scribe's other spelling, or the course's other reading of it
 - id: lexeme:sanduq
   pos: NOUN
+  semantic: [artefact]  # REVIEW
   gloss: {en: 'box, chest'}
   form: "ṣandūq"
   readings: {schluessel: ṣandūq}
 - id: lexeme:saqla
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], as: {Case: 'Nom,Acc'}, beside: {Case: Nom}}}  # REVIEW (katantra#8)
   gloss: {en: 'to keep, save, guard; to wait'}
   form: "sa\u0329qla\u0329-"
   readings: {schluessel: saqla}
@@ -2617,31 +2855,37 @@ lexemes:
   - {form: "sa\u0329qla\u0329", before: {startsIn: "{L}*"}, spelled: {chg-Arab/standard: ["ساقلا"]}}  # REVIEW: the stem before a suffix, its citation hyphen not written
 - id: lexeme:sawuq
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person, animal, body, food, drink, place, nature, weather, time, vehicle, clothing, artefact]}}  # REVIEW (katantra#8)
   gloss: {en: cold}
   form: "sa\u0329wu\u0326q"
   readings: {schluessel: sawuq}
 - id: lexeme:sayhun
   pos: PROPN
+  semantic: [place]  # REVIEW
   gloss: {en: 'the Sayhun, the Jaxartes (the Syr Darya)'}
   form: "Sayḥūn"
   readings: {schluessel: Sayḥūn}
 - id: lexeme:sayr
   pos: NOUN
+  semantic: [event]  # REVIEW
   gloss: {en: 'travel, journey'}
   notes: {en: sayr qil- "to travel".}
   form: "sayr"
   readings: {schluessel: sayr}
 - id: lexeme:sayr-qil
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: 'to travel'}
   lexemes: [lexeme:sayr, lexeme:qil]  # a phrase (ADR 0170): a light verb, its forms qïl-'s
 - id: lexeme:semiz
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: fat}
   form: "se\u0329mi\u0329z"
   readings: {schluessel: semiz}
 - id: lexeme:shah
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: 'shah, king'}
   form: "šāh"
   readings: {schluessel: šāh}
@@ -2649,11 +2893,13 @@ lexemes:
   - {form: "ša\u0329h", free: true, spelled: {chg-Arab/standard: ["شاه"]}}  # REVIEW: a scribe's other spelling, or the course's other reading of it
 - id: lexeme:shahab
   pos: PROPN
+  semantic: [person]  # REVIEW
   gloss: {en: 'Shahab (in Šahāb ud-Dīn, a companion of Jalāl ud-Dīn)'}
   form: "Šahāb"
   readings: {schluessel: Šahāb}
 - id: lexeme:shahar
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: 'city, town'}
   form: "šaha\u0364r"
   readings: {schluessel: šahar}
@@ -2662,12 +2908,14 @@ lexemes:
   - {form: "šahar", free: true, spelled: {chg-Arab/standard: ["شهر"]}}  # REVIEW: a scribe's other spelling, or the course's other reading of it
 - id: lexeme:shahari
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: 'city person, townsman'}
   lexemes: [lexeme:shahar, lexeme:nisba]
   form: "šaharī"
   readings: {schluessel: šaharī}
 - id: lexeme:shajara
   pos: NOUN
+  semantic: [nature, text]  # REVIEW
   gloss: {en: 'tree; family tree, genealogy'}
   form: "šajara"
   readings: {schluessel: šajara}
@@ -2676,10 +2924,12 @@ lexemes:
   - {form: "šajarahʾ\u0338", before: {startsIn: "+?-*"}, spelled: {chg-Arab/standard: ["شجره\u0654"]}}  # REVIEW: before the ezafe: šajarah-i, its hamza on the he (S 10.4, p. 77)
 - id: lexeme:shajara-turk
   pos: PROPN
+  semantic: [text]  # REVIEW
   gloss: {en: 'Shajara-i Turk, the Genealogy of the Turks (Abu ''l-Ghazi''s history)'}
   lexemes: [lexeme:shajara, lexeme:nom, lexeme:ezafe, lexeme:turk]  # a phrase (ADR 0170): a set ezafe phrase, its first word whole (the ezafe after its nominative), its last taking the case
 - id: lexeme:sharab
   pos: NOUN
+  semantic: [drink]  # REVIEW
   gloss: {en: wine}
   form: "šarāb"
   readings: {schluessel: šarāb}
@@ -2696,6 +2946,7 @@ lexemes:
   readings: {schluessel: šarr}
 - id: lexeme:shaykh
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: 'shaykh, sheikh (a Sufi master)'}
   form: "šayḫ"
   readings: {schluessel: šayḫ}
@@ -2706,6 +2957,7 @@ lexemes:
   readings: {schluessel: šimāl}
 - id: lexeme:shirin
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [food, drink, nature]}}  # REVIEW (katantra#8)
   gloss: {en: sweet}
   form: "ši\u0329ri\u0329n"
   readings: {schluessel: širin}
@@ -2723,12 +2975,14 @@ lexemes:
   readings: {schluessel: šubu}
 - id: lexeme:shukr
   pos: NOUN
+  semantic: [saying]  # REVIEW
   gloss: {en: 'thanks, gratitude'}
   notes: {en: sajdāt-i šukr "prostrations of thanks".}
   form: "šu\u0326kr"
   readings: {schluessel: šukr}
 - id: lexeme:shukr-qil
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: 'to give thanks'}
   lexemes: [lexeme:shukr, lexeme:qil]  # a phrase (ADR 0170): a light verb, its forms qïl-'s
 - id: lexeme:shul
@@ -2740,6 +2994,7 @@ lexemes:
   readings: {schluessel: šul}
 - id: lexeme:singil
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: 'younger sister'}
   notes: {en: 'Schluessel Gl. 220. siŋil loses its second vowel before a vowel: siŋli "his younger sister" (Eckmann 1966, § 11, p. 40). REVIEW (closed-first track).'}
   form: "siŋi\u032El"
@@ -2771,6 +3026,7 @@ lexemes:
   - {form: "soŋra\u0329", free: true, spelled: {chg-Arab/standard: ["سونکرا"]}}  # REVIEW: a scribe's other spelling, or the course's other reading of it
 - id: lexeme:sor
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], as: {Case: 'Nom,Acc'}, beside: {Case: Nom}, expects: [person, saying, event]}}  # REVIEW (katantra#8)
   gloss: {en: to ask}
   notes: {en: söz sor- "to ask (something)".}
   form: "sor-"
@@ -2779,11 +3035,13 @@ lexemes:
   - {form: "sor", before: {startsIn: "{L}*"}, spelled: {chg-Arab/standard: ["سور"]}}  # REVIEW: the stem before a suffix, its citation hyphen not written
 - id: lexeme:soz
   pos: NOUN
+  semantic: [saying]  # REVIEW
   gloss: {en: 'word; speech, something to say'}
   form: "söz"
   readings: {schluessel: söz}
 - id: lexeme:sozla
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: 'to speak, talk'}
   form: "sözlä\u0329-"
   readings: {schluessel: sözlä}
@@ -2791,6 +3049,7 @@ lexemes:
   - {form: "sözlä\u0329", before: {startsIn: "{L}*"}, spelled: {chg-Arab/standard: ["سوزلا"]}}  # REVIEW: the stem before a suffix, its citation hyphen not written
 - id: lexeme:su
   pos: NOUN
+  semantic: [drink, nature]  # REVIEW
   gloss: {en: water}
   notes: {en: 'With "its" it is suyi (سویی), or süyi.'}
   form: "su\u1E8F"  # REVIEW (ADR 0167): its y is fleeting (ẏ, rule:chg-fleeting-y): said before a vowel, suyi, not at the end or before a consonant, su, suǧa
@@ -2800,11 +3059,13 @@ lexemes:
   - {form: "sü\u035B\u1E8F", free: true}  # REVIEW: the same written with its damma (سُوی)
 - id: lexeme:sultan
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: sultan}
   form: "su\u0326lṭān"
   readings: {schluessel: sulṭān}
 - id: lexeme:sut
   pos: NOUN
+  semantic: [drink]  # REVIEW
   gloss: {en: milk}
   form: "süt"
   readings: {schluessel: süt}
@@ -2815,11 +3076,13 @@ lexemes:
   readings: {schluessel: taʿālà}
 - id: lexeme:taam
   pos: NOUN
+  semantic: [food]  # REVIEW
   gloss: {en: food (Arabic)}
   form: "ṭaʿām"
   readings: {schluessel: ṭaʿām}
 - id: lexeme:tagh
   pos: NOUN
+  semantic: [place, nature]  # REVIEW
   gloss: {en: mountain}
   form: "ta\u0329ǧ"
   readings: {schluessel: taǧ}
@@ -2831,21 +3094,25 @@ lexemes:
   readings: {schluessel: tamām}
 - id: lexeme:tamlikha
   pos: PROPN
+  semantic: [person]  # REVIEW
   gloss: {en: Tamlikha (one of the Seven Sleepers)}
   form: "Tamlīḫā"
   readings: {schluessel: Tamlīḫā}
 - id: lexeme:tang
   pos: NOUN
+  semantic: [time]  # REVIEW
   gloss: {en: dawn}
   form: "ta\u0329ŋ"
   readings: {schluessel: taŋ}
 - id: lexeme:tangri
   pos: PROPN
+  semantic: [person]  # REVIEW
   gloss: {en: God}
   form: "Täŋri"
   readings: {schluessel: Täŋri}
 - id: lexeme:tap
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person, animal]}, obj: {at: before, pos: [NOUN, PROPN], as: {Case: 'Nom,Acc'}, beside: {Case: Nom}}}  # REVIEW (katantra#8)
   gloss: {en: to find}
   form: "ta\u0329p-"
   readings: {schluessel: tap}
@@ -2860,6 +3127,7 @@ lexemes:
   readings: {schluessel: taqi}
 - id: lexeme:tara
   pos: PROPN
+  semantic: [place]  # REVIEW
   gloss: {en: 'Tara (in Toqquz Tara, a place in the Ili valley)'}
   form: "Tara\u0329"
   readings: {schluessel: Tara}
@@ -2870,32 +3138,38 @@ lexemes:
   readings: {schluessel: ṭaraf}
 - id: lexeme:tarikh
   pos: NOUN
+  semantic: [time, text]  # REVIEW
   gloss: {en: 'date, year (of an era); history'}
   notes: {en: 'tārīḫ-i 899 "the year 899", with the ezafe. Dates count the years of the Hijra (899 is 1494 CE).'}
   form: "tārīḫ"
   readings: {schluessel: tārīḫ}
 - id: lexeme:tash
   pos: NOUN
+  semantic: [nature, artefact]  # REVIEW
   gloss: {en: stone}
   form: "ta\u0329š"
   readings: {schluessel: taš}
 - id: lexeme:taygan
   pos: NOUN
+  semantic: [animal]  # REVIEW
   gloss: {en: 'hunting dog, greyhound'}
   form: "ta\u0329yǧa\u0329n"
   readings: {schluessel: tayǧan}
 - id: lexeme:temur
   pos: PROPN
+  semantic: [person]  # REVIEW
   gloss: {en: Temür (a name; "iron")}
   form: "Temür"
   readings: {schluessel: Temür}
 - id: lexeme:til
   pos: NOUN
+  semantic: [body, saying]  # REVIEW
   gloss: {en: language; tongue}
   form: "ti\u0329l"
   readings: {schluessel: til}
 - id: lexeme:tila
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], as: {Case: 'Nom,Acc'}, beside: {Case: Nom}}}  # REVIEW (katantra#8)
   gloss: {en: 'to ask for, want'}
   notes: {en: 'Schluessel Gl. 208. REVIEW (closed-first track).'}
   form: "ti\u0329lä\u0329-"
@@ -2904,6 +3178,7 @@ lexemes:
   - {form: "ti\u0329lä\u0329", before: {startsIn: "{L}*"}, spelled: {chg-Arab/standard: ["تیلا"]}}  # REVIEW: the stem before a suffix, its citation hyphen not written
 - id: lexeme:tiz
   pos: NOUN
+  semantic: [body]  # REVIEW
   gloss: {en: knee}
   form: "ti\u0329z"
   readings: {schluessel: tiz}
@@ -2911,6 +3186,7 @@ lexemes:
   - {form: "tï\u0329z", free: true, spelled: {chg-Arab/standard: ["تیز"]}}  # REVIEW: a scribe's other spelling, or the course's other reading of it
 - id: lexeme:tokhta
   pos: PROPN
+  semantic: [person]  # REVIEW
   gloss: {en: Tokhta (a man's name)}
   form: "Toḫta"
   readings: {schluessel: Toḫta}
@@ -2935,6 +3211,7 @@ lexemes:
   readings: {schluessel: toqsan}
 - id: lexeme:tora
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: 'lord, ruler (a title: the Tora)'}
   form: "törä\u0329"
   readings: {schluessel: törä}
@@ -2955,11 +3232,13 @@ lexemes:
   - {form: "törtünč\u0324i", free: true, spelled: {chg-Arab/standard: ["تورتونجی"]}}  # REVIEW: a scribe's other spelling, or the course's other reading of it
 - id: lexeme:tufan
   pos: NOUN
+  semantic: [nature, weather]  # REVIEW
   gloss: {en: the Flood (of Noah); a flood}
   form: "ṭūfān"
   readings: {schluessel: ṭūfān}
 - id: lexeme:tugat
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], as: {Case: 'Nom,Acc'}, beside: {Case: Nom}, expects: [food, text, saying, event]}}  # REVIEW (katantra#8)
   gloss: {en: 'to finish, use up'}
   form: "tügä\u0329t-"
   readings: {schluessel: tügät}
@@ -2967,11 +3246,13 @@ lexemes:
   - {form: "tügä\u0329t", before: {startsIn: "{L}*"}, spelled: {chg-Arab/standard: ["توکات"]}}  # REVIEW: the stem before a suffix, its citation hyphen not written
 - id: lexeme:tughluq
   pos: PROPN
+  semantic: [person]  # REVIEW
   gloss: {en: 'Tughluq (in Tughluq Temür Khan, a khan of Moghulistan, died 1363)'}
   form: "Tuǧluq"
   readings: {schluessel: Tuǧluq}
 - id: lexeme:turk
   pos: PROPN
+  semantic: [person]  # REVIEW
   gloss: {en: 'Turk, Turkic; the Turks'}
   form: "Türk"
   spelled: {chg-Arab/standard: [تورک, ترک]}
@@ -2980,6 +3261,7 @@ lexemes:
   - {form: "Tü\u0326rk", free: true, spelled: {chg-Arab/standard: ["ترک"]}}  # REVIEW: a scribe's other spelling, or the course's other reading of it
 - id: lexeme:turki
   pos: PROPN
+  semantic: [saying]  # REVIEW
   gloss: {en: 'Turki, the Turkic language'}
   form: "Tu\u0326rkī"
   readings: {schluessel: Turkī}
@@ -2995,6 +3277,7 @@ lexemes:
   - {form: "tu\u0326rur", free: true, spelled: {chg-Arab/standard: ["ترور"]}}  # REVIEW: a scribe's other spelling, or the course's other reading of it
 - id: lexeme:tush
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person, animal, nature, weather, artefact]}, obl: {at: before, pos: [NOUN, PROPN], as: {Case: Dat}, expects: [person, place, nature, event]}}  # REVIEW (katantra#8)
   gloss: {en: 'to fall; to dismount; to lie, be situated'}
   notes: {en: 'Babur: taǧ tüšüptur "a mountain lies there".'}
   form: "tüš-"
@@ -3003,6 +3286,7 @@ lexemes:
   - {form: "tüš", before: {startsIn: "{L}*"}, spelled: {chg-Arab/standard: ["توش"]}}  # REVIEW: the stem before a suffix, its citation hyphen not written
 - id: lexeme:tut
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person, animal]}, obj: {at: before, pos: [NOUN, PROPN], as: {Case: 'Nom,Acc'}, beside: {Case: Nom}}}  # REVIEW (katantra#8)
   gloss: {en: 'to hold, keep; to catch'}
   form: "tut-"
   readings: {schluessel: tut}
@@ -3010,6 +3294,7 @@ lexemes:
   - {form: "tut", before: {startsIn: "{L}*"}, spelled: {chg-Arab/standard: ["توت"]}}  # REVIEW: the stem before a suffix, its citation hyphen not written
 - id: lexeme:tuz
   pos: NOUN
+  semantic: [food]  # REVIEW
   gloss: {en: salt}
   form: "tuz"
   readings: {schluessel: tuz}
@@ -3021,6 +3306,7 @@ lexemes:
   readings: {schluessel: üč}
 - id: lexeme:uchra
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person, animal]}, obl: {at: before, pos: [NOUN, PROPN], as: {Case: Dat}, expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: 'to meet, come upon (with -ǧa)'}
   form: "učra\u0329-"
   readings: {schluessel: učra}
@@ -3062,17 +3348,20 @@ lexemes:
   - {form: "ala\u0329r", free: true, spelled: {chg-Arab/standard: ["الار"]}}  # REVIEW: a scribe's other spelling, or the course's other reading of it
 - id: lexeme:ulugh
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person, animal, body, food, place, nature, time, vehicle, clothing, artefact, text, money, saying, event]}}  # REVIEW (katantra#8)
   gloss: {en: 'great, big'}
   form: "uluǧ"
   readings: {schluessel: uluǧ}
 - id: lexeme:umr
   pos: NOUN
+  semantic: [time]  # REVIEW
   gloss: {en: 'life, lifetime'}
   notes: {en: 'Schluessel Gl. (ch. 12): ʿumr N. life.'}
   form: "ʿu\u0326mr"
   readings: {schluessel: ʿumr}
 - id: lexeme:uratur
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], as: {Case: 'Nom,Acc'}, beside: {Case: Nom}, expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: 'to make (someone) stop, hold back'}
   notes: {en: urat- "to halt" with the causative -tur.}
   form: "ura\u0329tur-"
@@ -3081,12 +3370,14 @@ lexemes:
   - {form: "ura\u0329tur", before: {startsIn: "{L}*"}, spelled: {chg-Arab/standard: ["اوراتور"]}}  # REVIEW: the stem before a suffix, its citation hyphen not written
 - id: lexeme:urush
   pos: NOUN
+  semantic: [event]  # REVIEW
   gloss: {en: 'battle, fighting'}
   notes: {en: uruš qil- "to fight".}
   form: "uruš"
   readings: {schluessel: uruš}
 - id: lexeme:urush-qil
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: 'to fight'}
   lexemes: [lexeme:urush, lexeme:qil]  # a phrase (ADR 0170): a light verb, its forms qïl-'s
 - id: lexeme:ushbu
@@ -3097,16 +3388,19 @@ lexemes:
   form: "ušbu"
 - id: lexeme:ustikhwan
   pos: NOUN
+  semantic: [body]  # REVIEW
   gloss: {en: bone; skeleton}
   form: "ustiḫwān"
   readings: {schluessel: ustiḫwān}
 - id: lexeme:uzum
   pos: NOUN
+  semantic: [food]  # REVIEW
   gloss: {en: 'grape, grapes'}
   form: "üzüm"
   readings: {schluessel: üzüm}
 - id: lexeme:uzun
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [body, place, nature, time, clothing, artefact, text, event]}}  # REVIEW (katantra#8)
   gloss: {en: long}
   form: "uzun"
   readings: {schluessel: uzun}
@@ -3141,6 +3435,7 @@ lexemes:
   readings: {schluessel: wāqiʿ}
 - id: lexeme:wilayat
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: 'country, province, land'}
   form: "wilāya\u0364t"
   readings: {schluessel: wilāyat}
@@ -3150,6 +3445,7 @@ lexemes:
   form: "yaǧa\u0329č"
   readings: {schluessel: yaǧač}
 - id: lexeme:yaghachchi
+  semantic: [person]  # REVIEW
   gloss: {en: carpenter}
   lexemes: [lexeme:yaghach, lexeme:ci]
   form: "yaǧa\u0329čč\u0329i"
@@ -3157,6 +3453,7 @@ lexemes:
   allomorphs:
   - {form: "yaǧa\u0329čči", free: true, spelled: {chg-Arab/standard: ["یغاچی"]}}  # REVIEW: a scribe's other spelling, or the course's other reading of it
 - id: lexeme:yaghachchilik
+  semantic: [event]  # REVIEW
   gloss: {en: carpentry}
   lexemes: [lexeme:yaghachchi, lexeme:liq]
   form: "yaǧa\u0329čč\u0329i\u0329li\u0329k"
@@ -3195,6 +3492,7 @@ lexemes:
   readings: {schluessel: yaqa}
 - id: lexeme:yar
   pos: NOUN
+  semantic: [place, nature]  # REVIEW
   gloss: {en: 'place; land, earth'}
   form: "yär"
   readings: {schluessel: yär}
@@ -3202,6 +3500,7 @@ lexemes:
   - {form: "yer", free: true, spelled: {chg-Arab/standard: ["یر"]}}  # REVIEW: a scribe's other spelling, or the course's other reading of it
 - id: lexeme:yarat
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], as: {Case: 'Nom,Acc'}, beside: {Case: Nom}}}  # REVIEW (katantra#8)
   gloss: {en: to create}
   form: "yara\u0329t-"
   readings: {schluessel: yarat}
@@ -3215,6 +3514,7 @@ lexemes:
   readings: {schluessel: yärlik}
 - id: lexeme:yaru
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [place, nature, time]}}  # REVIEW (katantra#8)
   gloss: {en: 'to grow light, shine'}
   form: "ya\u0329ru-"
   readings: {schluessel: yaru}
@@ -3222,6 +3522,7 @@ lexemes:
   - {form: "ya\u0329ru", before: {startsIn: "{L}*"}, spelled: {chg-Arab/standard: ["یارو"]}}  # REVIEW: the stem before a suffix, its citation hyphen not written
 - id: lexeme:yasa
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], as: {Case: 'Nom,Acc'}, beside: {Case: Nom}, expects: [place, vehicle, artefact]}}  # REVIEW (katantra#8)
   gloss: {en: 'to make, build'}
   form: "ya\u0329sa\u0329-"
   readings: {schluessel: yasa}
@@ -3229,12 +3530,14 @@ lexemes:
   - {form: "ya\u0329sa\u0329", before: {startsIn: "{L}*"}, spelled: {chg-Arab/standard: ["یاسا"]}}  # REVIEW: the stem before a suffix, its citation hyphen not written
 - id: lexeme:yash
   pos: NOUN
+  semantic: [time]  # REVIEW
   gloss: {en: year of age; young}
   notes: {en: on ikki yašta "at twelve years of age".}
   form: "ya\u0329š"
   readings: {schluessel: yaš}
 - id: lexeme:yat
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person, animal, weather, vehicle, text, saying]}, obl: {at: before, pos: [NOUN, PROPN], as: {Case: Dat}, expects: [person, place, nature, event]}}  # REVIEW (katantra#8)
   gloss: {en: 'to reach, arrive'}
   notes: {en: 'With the dative: tizigä yätmädi "did not reach his knees".'}
   form: "yät-"
@@ -3243,6 +3546,7 @@ lexemes:
   - {form: "yät", before: {startsIn: "{L}*"}, spelled: {chg-Arab/standard: ["یت"]}}  # REVIEW: the stem before a suffix, its citation hyphen not written
 - id: lexeme:yat.lie
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: to lie (down)}
   notes: {en: yatar erdi "he was lying". Spelled as yät- "to reach".}
   form: "yat-"
@@ -3268,6 +3572,7 @@ lexemes:
   - {form: "yä\u032Ftti", free: true, spelled: {chg-Arab/standard: ["ییتی"]}}  # REVIEW: a scribe's other spelling, or the course's other reading of it
 - id: lexeme:yaz
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], as: {Case: 'Nom,Acc'}, beside: {Case: Nom}, expects: [text, saying]}}  # REVIEW (katantra#8)
   gloss: {en: to write}
   form: "ya\u0329z-"
   readings: {schluessel: yaz}
@@ -3275,6 +3580,7 @@ lexemes:
   - {form: "ya\u0329z", before: {startsIn: "{L}*"}, spelled: {chg-Arab/standard: ["یاز"]}}  # REVIEW: the stem before a suffix, its citation hyphen not written
 - id: lexeme:ye
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person, animal]}, obj: {at: before, pos: [NOUN, PROPN], as: {Case: 'Nom,Acc'}, beside: {Case: Nom}, expects: [food]}}  # REVIEW (katantra#8)
   gloss: {en: to eat}
   form: "ye\u0329-"
   readings: {schluessel: ye}
@@ -3283,6 +3589,7 @@ lexemes:
   - {form: "yä\u0326", free: true, spelled: {chg-Arab/standard: ["ی"]}}  # REVIEW: a scribe's other spelling, or the course's other reading of it
 - id: lexeme:yebar
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], as: {Case: 'Nom,Acc'}, beside: {Case: Nom}, expects: [person, animal, food, drink, nature, vehicle, clothing, artefact, text, money, saying]}, iobj: {at: before, pos: [NOUN, PROPN], as: {Case: Dat}, expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: to send}
   form: "yeba\u0329\u0364r-"
   readings: {schluessel: yebar}
@@ -3301,6 +3608,7 @@ lexemes:
   readings: {schluessel: yigirmä}
 - id: lexeme:yigit
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: young man}
   form: "yigi\u0329t"
   readings: {schluessel: yigit}
@@ -3308,6 +3616,7 @@ lexemes:
   - {form: "yigit", free: true, spelled: {chg-Arab/standard: ["یکت"]}}  # REVIEW: a scribe's other spelling, or the course's other reading of it
 - id: lexeme:yigla
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: 'to weep, cry'}
   form: "yiǧla\u0329-"
   readings: {schluessel: yiǧla}
@@ -3315,6 +3624,7 @@ lexemes:
   - {form: "yiǧla\u0329", before: {startsIn: "{L}*"}, spelled: {chg-Arab/standard: ["یغلا"]}}  # REVIEW: the stem before a suffix, its citation hyphen not written
 - id: lexeme:yil
   pos: NOUN
+  semantic: [time]  # REVIEW
   gloss: {en: year}
   form: "yi\u0329l"
   spelled: {chg-Arab/standard: [ییل, یل]}
@@ -3323,6 +3633,7 @@ lexemes:
   - {form: "yil", free: true, spelled: {chg-Arab/standard: ["یل"]}}  # REVIEW: a scribe's other spelling, or the course's other reading of it
 - id: lexeme:yol
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: 'road, way; journey'}
   form: "yol"
   readings: {schluessel: yol}
@@ -3337,6 +3648,7 @@ lexemes:
   readings: {schluessel: yoq}
 - id: lexeme:yot
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person, animal]}, obj: {at: before, pos: [NOUN, PROPN], as: {Case: 'Nom,Acc'}, beside: {Case: Nom}, expects: [food, drink, artefact]}}  # REVIEW (katantra#8)
   gloss: {en: to swallow}
   form: "yöt-"
   readings: {schluessel: yöt}
@@ -3344,6 +3656,7 @@ lexemes:
   - {form: "yöt", before: {startsIn: "{L}*"}, spelled: {chg-Arab/standard: ["یوت"]}}  # REVIEW: the stem before a suffix, its citation hyphen not written
 - id: lexeme:yu
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], as: {Case: 'Nom,Acc'}, beside: {Case: Nom}, expects: [body, food, artefact]}}  # REVIEW (katantra#8)
   gloss: {en: 'to wash'}
   notes: {en: 'Schluessel Gl. 247. REVIEW (closed-first track).'}
   form: "yu-"
@@ -3352,6 +3665,7 @@ lexemes:
   - {form: "yu", before: {startsIn: "{L}*"}, spelled: {chg-Arab/standard: ["یو"]}}  # REVIEW: the stem before a suffix, its citation hyphen not written
 - id: lexeme:yumsha
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [body, food, nature]}}  # REVIEW (katantra#8)
   gloss: {en: to soften}
   form: "yumša\u0329-"
   readings: {schluessel: yumša}
@@ -3359,11 +3673,13 @@ lexemes:
   - {form: "yumša\u0329", before: {startsIn: "{L}*"}, spelled: {chg-Arab/standard: ["یومشا"]}}  # REVIEW: the stem before a suffix, its citation hyphen not written
 - id: lexeme:yunan
   pos: PROPN
+  semantic: [place]  # REVIEW
   gloss: {en: Greece; the Greeks}
   form: "Yūnān"
   readings: {schluessel: Yūnān}
 - id: lexeme:yur
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: 'to walk, go about'}
   form: "yür-"
   readings: {schluessel: yür}
@@ -3377,12 +3693,14 @@ lexemes:
   readings: {schluessel: yüz}
 - id: lexeme:yuz.face
   pos: NOUN
+  semantic: [body]  # REVIEW
   gloss: {en: face; surface}
   notes: {en: yer yüzi "the face of the earth". Spelled as yüz "hundred".}
   form: "yüz"
   readings: {schluessel: yüz}
 - id: lexeme:ziwar
   pos: PROPN
+  semantic: [person]  # REVIEW
   gloss: {en: 'Ziwar (Zīwar Šāh, a king of the Tadhkira)'}
   form: "Zīwar"
   readings: {schluessel: Zīwar}

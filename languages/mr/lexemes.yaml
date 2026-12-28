@@ -84,14 +84,15 @@ lexemes:
   - {form: o}
 - id: lexeme:ai
   pos: NOUN
+  semantic: [animate, person]  # REVIEW
   feats: {Gender: Fem}
   classes: [invariable]
   gloss: {en: mother}
-  semantic: [animate]
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
   form: āī
 - id: lexeme:aik
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:ne'], bare: true, alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:la'], bare: {notSemantic: animate}, beside: true, alone: true, expects: [person, saying, event]}}  # REVIEW (katantra#8)
   feats: {Subcat: Tran}
   gloss: {en: 'to hear, to listen'}
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
@@ -115,17 +116,17 @@ lexemes:
   form: ājārī
 - id: lexeme:aji
   pos: NOUN
+  semantic: [animate, person]  # REVIEW
   feats: {Gender: Fem}
   gloss: {en: grandmother}
-  semantic: [animate]
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
   form: ājī
 - id: lexeme:ajoba
   pos: NOUN
+  semantic: [animate, person]  # REVIEW
   feats: {Gender: Masc}
   classes: [invariable]
   gloss: {en: grandfather}
-  semantic: [animate]
   notes: {en: 'Spoken of with respect, in the plural: आजोबा येतात, आजोबांना. Deshpande & Salpekar (1991). REVIEW.'}
   form: ājobā
 - id: lexeme:ajun
@@ -135,6 +136,7 @@ lexemes:
   form: ajūn
 - id: lexeme:amba
   pos: NOUN
+  semantic: [food]  # REVIEW
   feats: {Gender: Masc}
   gloss: {en: mango}
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
@@ -155,13 +157,14 @@ lexemes:
   - {feats: {Case: Obl}, form: ām_hā, status: listed, statement: {author: 'llm:claude@mr-draft-v1', status: draft}}
 - id: lexeme:amit
   pos: PROPN
+  semantic: [animate, person]  # REVIEW
   feats: {Gender: Masc}
   gloss: {en: Amit (a man's name)}
-  semantic: [animate]
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
   form: amit
 - id: lexeme:an
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:ne'], bare: true, alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:la'], bare: {notSemantic: animate}, beside: true, alone: true, expects: [person, animal, food, drink, nature, clothing, artefact, text, money]}}  # REVIEW (katantra#8)
   feats: {Subcat: Tran}
   gloss: {en: to bring}
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
@@ -174,6 +177,7 @@ lexemes:
   form: ānaṁdī
 - id: lexeme:ande
   pos: NOUN
+  semantic: [food]  # REVIEW
   feats: {Gender: Neut}
   gloss: {en: egg}
   notes: {en: 'अंडे, plural अंडी: a neuter in -e, as केळे. Added 2026-12-19 (#82) for the gates: taught in the plural, asked in the singular (a word in -e no lesson writes in it). REVIEW.'}
@@ -239,6 +243,7 @@ lexemes:
   form: āṭh
 - id: lexeme:auto
   pos: NOUN
+  semantic: [vehicle]  # REVIEW
   feats: {Gender: Fem}
   classes: [invariable]
   gloss: {en: 'autorickshaw, auto'}
@@ -246,33 +251,36 @@ lexemes:
   form: ôṭo
 - id: lexeme:avad
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:ne'], bare: true, alone: true}, iobj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:la'], alone: true, expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: 'to be liked (मला … आवडतो: I like …)'}
   notes: {en: 'The thing liked is the subject and the verb agrees with it; the one who likes takes -ला: मला चहा आवडतो, मला पोळी आवडते. Deshpande & Salpekar (1991). REVIEW.'}
   form: āvaḍ
 - id: lexeme:baba
   pos: NOUN
+  semantic: [animate, person]  # REVIEW
   feats: {Gender: Masc}
   classes: [invariable]
   gloss: {en: father}
-  semantic: [animate]
   notes: {en: 'Spoken of with respect, in the plural: बाबा आले (father came), बाबांना. Deshpande & Salpekar (1991). REVIEW.'}
   form: bābā
 - id: lexeme:bag
   pos: NOUN
+  semantic: [place]  # REVIEW
   feats: {Gender: Fem}
   gloss: {en: 'garden, park'}
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
   form: bāg
 - id: lexeme:bahin
   pos: NOUN
+  semantic: [animate, person]  # REVIEW
   feats: {Gender: Fem}
   classes: [i-plural, shortens]
   gloss: {en: sister}
-  semantic: [animate]
   notes: {en: Plural बहिणी; बहिणीला. Deshpande & Salpekar (1991). REVIEW.}
   form: bahīṇ
 - id: lexeme:bajar
   pos: NOUN
+  semantic: [place]  # REVIEW
   feats: {Gender: Masc}
   gloss: {en: market}
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
@@ -292,23 +300,27 @@ lexemes:
   spelled: {mr-Deva/standard: []}  # never written alone
 - id: lexeme:bas
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:ne'], bare: true, alone: true, expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: to sit}
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
   form: bas
 - id: lexeme:bas.bus
   pos: NOUN
+  semantic: [vehicle]  # REVIEW
   feats: {Gender: Fem}
   gloss: {en: bus}
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
   form: bas
 - id: lexeme:bhaji
   pos: NOUN
+  semantic: [food]  # REVIEW
   feats: {Gender: Fem}
   gloss: {en: vegetable; a vegetable dish}
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
   form: bhājī
 - id: lexeme:bharat
   pos: PROPN
+  semantic: [place]  # REVIEW
   feats: {Gender: Masc}
   classes: [place]
   gloss: {en: India}
@@ -316,12 +328,14 @@ lexemes:
   form: bhārat
 - id: lexeme:bhasha
   pos: NOUN
+  semantic: [saying]  # REVIEW
   feats: {Gender: Fem}
   gloss: {en: language}
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
   form: bhāṣā
 - id: lexeme:bhat
   pos: NOUN
+  semantic: [food]  # REVIEW
   feats: {Gender: Masc}
   classes: [mass]
   gloss: {en: rice (cooked)}
@@ -329,13 +343,14 @@ lexemes:
   form: bhāt
 - id: lexeme:bhau
   pos: NOUN
+  semantic: [animate, person]  # REVIEW
   feats: {Gender: Masc}
   gloss: {en: brother}
-  semantic: [animate]
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
   form: bhāū
 - id: lexeme:bhet
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:ne'], bare: true, alone: true, expects: [person]}}  # REVIEW (katantra#8)
   gloss: {en: to meet}
   notes: {en: 'आपण उद्या भेटू: let''s meet tomorrow. Deshpande & Salpekar (1991). REVIEW.'}
   form: bheṭ
@@ -353,6 +368,7 @@ lexemes:
   lexemes: [lexeme:bhuk, lexeme:lag]
 - id: lexeme:bol
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:ne'], bare: true, alone: true, expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: 'to speak, to talk'}
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
   form: bol
@@ -374,6 +390,7 @@ lexemes:
   - {feats: {Case: Obl}, form: c_yā, status: listed, statement: {author: 'llm:claude@mr-draft-v1', status: draft}}
 - id: lexeme:caha
   pos: NOUN
+  semantic: [drink]  # REVIEW
   feats: {Gender: Masc}
   classes: [invariable, mass]
   gloss: {en: tea}
@@ -381,6 +398,7 @@ lexemes:
   form: cahā
 - id: lexeme:cal
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:ne'], bare: true, alone: true, expects: [person, animal, vehicle]}}  # REVIEW (katantra#8)
   gloss: {en: to walk; to go (of a vehicle)}
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
   form: cāl
@@ -403,6 +421,7 @@ lexemes:
   form: chān
 - id: lexeme:chitrapat
   pos: NOUN
+  semantic: [text, event]  # REVIEW
   feats: {Gender: Masc}
   gloss: {en: film}
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
@@ -427,6 +446,7 @@ lexemes:
   form: dahā
 - id: lexeme:dahi
   pos: NOUN
+  semantic: [food]  # REVIEW
   feats: {Gender: Neut}
   classes: [mass]
   gloss: {en: 'yogurt, curd'}
@@ -434,20 +454,22 @@ lexemes:
   form: dahī
 - id: lexeme:daktar
   pos: NOUN
+  semantic: [animate, person]  # REVIEW
   feats: {Gender: Masc}
   classes: [invariable]
   gloss: {en: doctor}
-  semantic: [animate]
   notes: {en: 'तो डॉक्टर आहे: he is a doctor. From English, so invariable before a postposition (डॉक्टरला, डॉक्टरांना with respect), as ऑफिस. Added 2026-12-18 (#79) as a second word with ॉ after a consonant (beside कॉफी). REVIEW.'}
   form: ḍôk_ṭar
 - id: lexeme:dar
   pos: NOUN
+  semantic: [artefact]  # REVIEW
   feats: {Gender: Neut}
   gloss: {en: door}
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
   form: dār
 - id: lexeme:de
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:ne'], bare: true, alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [animal, food, drink, nature, vehicle, clothing, artefact, text, money]}, iobj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:la'], alone: true, expects: [person, animal]}}  # REVIEW (katantra#8)
   feats: {Subcat: Tran}
   gloss: {en: to give}
   notes: {en: 'दिला: gave. Deshpande & Salpekar (1991). REVIEW.'}
@@ -456,6 +478,7 @@ lexemes:
   - {feats: {Tense: Past}, stem: di, status: listed, statement: {author: 'llm:claude@mr-draft-v1', status: draft}}
 - id: lexeme:deul
   pos: NOUN
+  semantic: [place]  # REVIEW
   feats: {Gender: Neut}
   gloss: {en: temple}
   notes: {en: 'The everyday word beside मंदिर. Its oblique stem is देवळ- (देवळात, देवळाला), as पाऊस, पावसात (Dhongade & Wali 2009, p. 28), and so is its plural, देवळे (Navalkar 1894, §40.9(c); #376). Added 2026-12-18 (#79) as a second word for u becoming v between a vowel and a consonant. REVIEW.'}
@@ -467,6 +490,7 @@ lexemes:
   form: dhan_yavād
 - id: lexeme:dhu
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:ne'], bare: true, alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:la'], bare: {notSemantic: animate}, beside: true, alone: true, expects: [body, food, vehicle, clothing, artefact]}}  # REVIEW (katantra#8)
   feats: {Subcat: Tran}
   classes: [past-t]
   quirks: ['rule:mr-vowels|uv']  # no other common verb ends in u (REVIEW: the owner's ruling of 2026-12-24, for the owner to check)
@@ -527,18 +551,21 @@ lexemes:
   - {form: ''}
 - id: lexeme:diva
   pos: NOUN
+  semantic: [artefact]  # REVIEW
   feats: {Gender: Masc}
   gloss: {en: lamp}
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
   form: divā
 - id: lexeme:divali
   pos: NOUN
+  semantic: [time, event]  # REVIEW
   feats: {Gender: Fem}
   gloss: {en: Diwali}
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
   form: divāḷī
 - id: lexeme:divas
   pos: NOUN
+  semantic: [time]  # REVIEW
   feats: {Gender: Masc}
   gloss: {en: day}
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
@@ -551,6 +578,7 @@ lexemes:
   form: don
 - id: lexeme:dudh
   pos: NOUN
+  semantic: [drink]  # REVIEW
   feats: {Gender: Neut}
   classes: [shortens, mass]
   gloss: {en: milk}
@@ -558,6 +586,7 @@ lexemes:
   form: dūdh
 - id: lexeme:dukan
   pos: NOUN
+  semantic: [place]  # REVIEW
   feats: {Gender: Neut}
   gloss: {en: shop}
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
@@ -602,18 +631,21 @@ lexemes:
   - {form: ''}
 - id: lexeme:gadi
   pos: NOUN
+  semantic: [vehicle]  # REVIEW
   feats: {Gender: Fem}
   gloss: {en: car; train; vehicle}
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
   form: gāḍī
 - id: lexeme:gane
   pos: NOUN
+  semantic: [saying]  # REVIEW
   feats: {Gender: Neut}
   gloss: {en: song}
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
   form: gāṇe
 - id: lexeme:ganpati
   pos: NOUN
+  semantic: [person]  # REVIEW
   feats: {Gender: Masc}
   classes: [invariable]
   gloss: {en: 'Ganpati, Ganesh'}
@@ -627,19 +659,21 @@ lexemes:
   form: garam
 - id: lexeme:gav
   pos: NOUN
+  semantic: [place]  # REVIEW
   feats: {Gender: Neut}
   gloss: {en: village; home town}
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
   form: gāv
 - id: lexeme:gavayya
   pos: NOUN
+  semantic: [animate, person]  # REVIEW
   feats: {Gender: Masc}
   gloss: {en: 'singer (of classical music)'}
-  semantic: [animate]
   notes: {en: 'गवय्याचे गाणे: the glide of -या is not written twice after its y, as in रुपया (रुपयांना). Added 2026-12-19 (#228) as a second word for that rule. REVIEW.'}
   form: gavay_yā
 - id: lexeme:ghar
   pos: NOUN
+  semantic: [place]  # REVIEW
   feats: {Gender: Neut}
   gloss: {en: 'house, home'}
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
@@ -651,6 +685,7 @@ lexemes:
   form: gharī
 - id: lexeme:ghe
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:ne'], bare: true, alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:la'], bare: {notSemantic: animate}, beside: true, alone: true, expects: [animal, food, drink, nature, vehicle, clothing, artefact, text, money]}}  # REVIEW (katantra#8)
   feats: {Subcat: Tran}
   classes: [past-t]
   gloss: {en: to take; to buy (विकत घेणे)}
@@ -737,6 +772,7 @@ lexemes:
   - {form: ṇe}
 - id: lexeme:ingraji
   pos: PROPN
+  semantic: [saying]  # REVIEW
   feats: {Gender: Fem}
   gloss: {en: English (the language)}
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
@@ -756,6 +792,7 @@ lexemes:
   form: ithe
 - id: lexeme:ja
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:ne'], bare: true, alone: true, expects: [person, animal, vehicle]}, obl: {at: before, pos: [NOUN, PROPN], case: ['lexeme:ta', 'lexeme:la'], alone: true, expects: [place, event]}}  # REVIEW (katantra#8)
   gloss: {en: to go}
   notes: {en: 'गेला: went. Deshpande & Salpekar (1991). REVIEW.'}
   form: jā
@@ -786,28 +823,33 @@ lexemes:
   form: javaḷcā
 - id: lexeme:jev
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:ne'], bare: true, alone: true, expects: [person]}}  # REVIEW (katantra#8)
   gloss: {en: 'to eat a meal, to dine'}
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
   form: jev
 - id: lexeme:jevan
   pos: NOUN
+  semantic: [food, event]  # REVIEW
   feats: {Gender: Neut}
   gloss: {en: 'meal, food'}
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
   form: jevaṇ
 - id: lexeme:jevan-kar
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:ne'], bare: true, alone: true, expects: [person]}}  # REVIEW (katantra#8)
   gloss: {en: "to eat a meal, to have lunch or dinner"}
   notes: {en: "a phrase (ADR 0170): जेवण करणे, a light verb; the verb is करणे's. REVIEW."}
   lexemes: [lexeme:jevan, lexeme:kar]
 - id: lexeme:jhad
   pos: NOUN
+  semantic: [nature]  # REVIEW
   feats: {Gender: Neut}
   gloss: {en: tree}
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
   form: jhāḍ
 - id: lexeme:jhop
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:ne'], bare: true, alone: true, expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: to sleep}
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
   form: jhop
@@ -847,10 +889,10 @@ lexemes:
   form: kāhī
 - id: lexeme:kaka
   pos: NOUN
+  semantic: [animate, person]  # REVIEW
   feats: {Gender: Masc}
   classes: [invariable]
   gloss: {en: uncle (father's brother)}
-  semantic: [animate]
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
   form: kākā
 - id: lexeme:kal
@@ -865,23 +907,27 @@ lexemes:
   form: kāḷā
 - id: lexeme:kam
   pos: NOUN
+  semantic: [event]  # REVIEW
   feats: {Gender: Neut}
   gloss: {en: 'work, job'}
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
   form: kām
 - id: lexeme:kam-kar
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:ne'], bare: true, alone: true, expects: [person]}}  # REVIEW (katantra#8)
   gloss: {en: "to work"}
   notes: {en: "a phrase (ADR 0170): काम करणे, a light verb; the verb is करणे's. Deshpande & Salpekar (1991). REVIEW."}
   lexemes: [lexeme:kam, lexeme:kar]
 - id: lexeme:kapda
   pos: NOUN
+  semantic: [clothing, artefact]  # REVIEW
   feats: {Gender: Masc}
   gloss: {en: cloth; (plural) clothes}
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
   form: kapḍā
 - id: lexeme:kar
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:ne'], bare: true, alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:la'], bare: {notSemantic: animate}, beside: true, alone: true, expects: [event]}}  # REVIEW (katantra#8)
   feats: {Subcat: Tran}
   gloss: {en: 'to do, to make'}
   notes: {en: 'केला: did. Deshpande & Salpekar (1991). REVIEW.'}
@@ -907,12 +953,14 @@ lexemes:
   form: kāy
 - id: lexeme:kele
   pos: NOUN
+  semantic: [food]  # REVIEW
   feats: {Gender: Neut}
   gloss: {en: banana}
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
   form: keḷe
 - id: lexeme:kha
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:ne'], bare: true, alone: true, expects: [person, animal]}, obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:la'], bare: {notSemantic: animate}, beside: true, alone: true, expects: [food]}}  # REVIEW (katantra#8)
   feats: {Subcat: Tran}
   gloss: {en: to eat}
   notes: {en: 'खाल्ला: ate. Deshpande & Salpekar (1991). REVIEW.'}
@@ -929,11 +977,13 @@ lexemes:
   spelled: {mr-Deva/standard: []}  # never written alone
 - id: lexeme:khel
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:ne'], bare: true, alone: true, expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: to play}
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
   form: kheḷ
 - id: lexeme:kholi
   pos: NOUN
+  semantic: [place]  # REVIEW
   feats: {Gender: Fem}
   gloss: {en: room}
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
@@ -945,6 +995,7 @@ lexemes:
   form: khūp
 - id: lexeme:khurci
   pos: NOUN
+  semantic: [artefact]  # REVIEW
   feats: {Gender: Fem}
   gloss: {en: chair}
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
@@ -980,6 +1031,7 @@ lexemes:
   form: koṇtā
 - id: lexeme:kophi
   pos: NOUN
+  semantic: [drink]  # REVIEW
   feats: {Gender: Fem}
   classes: [mass]
   gloss: {en: coffee}
@@ -992,13 +1044,14 @@ lexemes:
   form: kuṭhe
 - id: lexeme:kutra
   pos: NOUN
+  semantic: [animate, animal]  # REVIEW
   feats: {Gender: Masc}
   gloss: {en: dog}
-  semantic: [animate]
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
   form: kut_rā
 - id: lexeme:kutumb
   pos: NOUN
+  semantic: [person]  # REVIEW
   feats: {Gender: Neut}
   gloss: {en: family}
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
@@ -1016,6 +1069,7 @@ lexemes:
   - {form: lā}
 - id: lexeme:ladu
   pos: NOUN
+  semantic: [food]  # REVIEW
   feats: {Gender: Masc}
   gloss: {en: ladoo (a round sweet)}
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
@@ -1050,6 +1104,7 @@ lexemes:
   form: lāṁb
 - id: lexeme:lav
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:ne'], bare: true, alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:la'], bare: {notSemantic: animate}, beside: true, alone: true, expects: [nature, artefact]}}  # REVIEW (katantra#8)
   feats: {Subcat: Tran}
   gloss: {en: 'to light (a lamp); to put up, to put on'}
   notes: {en: 'दिवा लावणे: to light a lamp. Deshpande & Salpekar (1991). REVIEW.'}
@@ -1061,6 +1116,7 @@ lexemes:
   form: lavkar
 - id: lexeme:lih
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:ne'], bare: true, alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:la'], bare: {notSemantic: animate}, beside: true, alone: true, expects: [text, saying]}}  # REVIEW (katantra#8)
   feats: {Subcat: Tran}
   classes: [helping-i]
   quirks: ['rule:mr-helping-i|i']  # the class's one verb (REVIEW: the owner's ruling of 2026-12-24, for the owner to check)
@@ -1074,13 +1130,14 @@ lexemes:
   - {feats: {Number: Sing, Person: '3', Tense: Fut, VerbForm: Fin}, form: lihīl, status: listed, statement: {author: 'llm:claude@mr-draft-v1', status: draft}}
 - id: lexeme:lok
   pos: NOUN
+  semantic: [animate, person]  # REVIEW
   feats: {Gender: Masc}
   gloss: {en: people (plural)}
-  semantic: [animate]
   notes: {en: 'लोक is plural: खूप लोक आले. Deshpande & Salpekar (1991). REVIEW.'}
   form: lok
 - id: lexeme:loni
   pos: NOUN
+  semantic: [food]  # REVIEW
   feats: {Gender: Neut}
   classes: [mass]
   gloss: {en: 'butter (fresh, white)'}
@@ -1103,6 +1160,7 @@ lexemes:
   spelled: {mr-Deva/standard: []}  # never written alone
 - id: lexeme:mag
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:ne'], bare: true, alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:la'], bare: {notSemantic: animate}, beside: true, alone: true, expects: [animal, food, drink, nature, clothing, artefact, text, money]}}  # REVIEW (katantra#8)
   feats: {Subcat: Tran}
   classes: [past-it]
   gloss: {en: 'to ask for'}
@@ -1124,6 +1182,7 @@ lexemes:
   form: mahāg
 - id: lexeme:maharashtra
   pos: PROPN
+  semantic: [place]  # REVIEW
   feats: {Gender: Masc}
   classes: [place]
   gloss: {en: Maharashtra}
@@ -1137,41 +1196,44 @@ lexemes:
   form: māhīt
 - id: lexeme:maitrin
   pos: NOUN
+  semantic: [animate, person]  # REVIEW
   feats: {Gender: Fem}
   classes: [i-plural, shortens]
   gloss: {en: friend (a woman or girl)}
-  semantic: [animate]
   notes: {en: 'Plural मैत्रिणी: the ī before the last letter is short once an ending follows. Deshpande & Salpekar (1991). REVIEW.'}
   form: mait_rīṇ
 - id: lexeme:mali
   pos: NOUN
+  semantic: [animate, person]  # REVIEW
   feats: {Gender: Masc}
   gloss: {en: gardener}
-  semantic: [animate]
   notes: {en: 'माळी, plural माळी: a masculine in a consonant and -ī, as विद्यार्थी, शेतकरी. Added 2026-12-19 (#82) for the gates: taught in the singular, asked in the plural. REVIEW.'}
   form: māḷī
 - id: lexeme:mandir
   pos: NOUN
+  semantic: [place]  # REVIEW
   feats: {Gender: Neut}
   gloss: {en: temple}
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
   form: maṁdir
 - id: lexeme:manjar
   pos: NOUN
+  semantic: [animate, animal]  # REVIEW
   feats: {Gender: Fem}
   classes: [i-plural]
   gloss: {en: cat}
-  semantic: [animate]
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
   form: māṁjar
 - id: lexeme:marathi
   pos: PROPN
+  semantic: [saying]  # REVIEW
   feats: {Gender: Fem}
   gloss: {en: Marathi (the language)}
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
   form: marāṭhī
 - id: lexeme:masa
   pos: NOUN
+  semantic: [animal, food]  # REVIEW
   feats: {Gender: Masc}
   gloss: {en: fish}
   notes: {en: 'Its oblique is माशा- (माशाला, माशाचा), as पैसा, पैशाला (Dhongade & Wali 2009, p. 53). Added 2026-12-18 (#79) on the main track as a second word for s becoming ś before the oblique. REVIEW.'}
@@ -1184,6 +1246,7 @@ lexemes:
   form: mājhā
 - id: lexeme:mhan
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:ne'], bare: true, alone: true, expects: [person]}}  # REVIEW (katantra#8)
   feats: {Subcat: Tran}
   gloss: {en: to say; to call}
   notes: {en: 'म्हटले: said. Deshpande & Salpekar (1991). REVIEW.'}
@@ -1205,19 +1268,21 @@ lexemes:
   - {feats: {Case: Obl}, form: ma, status: listed, statement: {author: 'llm:claude@mr-draft-v1', status: draft}}
 - id: lexeme:mil
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:ne'], bare: true, alone: true}, iobj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:la'], alone: true, expects: [person, animal]}}  # REVIEW (katantra#8)
   classes: [past-a]
   gloss: {en: 'to be got, to be found (मला … मिळाले: I got …)'}
   notes: {en: 'मिळाला: was got. Deshpande & Salpekar (1991). REVIEW.'}
   form: miḷ
 - id: lexeme:mitra
   pos: NOUN
+  semantic: [animate, person]  # REVIEW
   feats: {Gender: Masc}
   gloss: {en: friend (a man or boy)}
-  semantic: [animate]
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
   form: mit_ra
 - id: lexeme:modak
   pos: NOUN
+  semantic: [food]  # REVIEW
   feats: {Gender: Masc}
   gloss: {en: 'modak (a sweet dumpling, Ganesh''s favourite)'}
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
@@ -1229,17 +1294,17 @@ lexemes:
   form: moṭhā
 - id: lexeme:mul
   pos: NOUN
+  semantic: [animate, person]  # REVIEW
   classes: [shortens]
   feats: {Gender: Neut}
   gloss: {en: child}
-  semantic: [animate]
   notes: {en: 'मुले (children), मुलाला, मुलांना. Deshpande & Salpekar (1991). REVIEW.'}
   form: mūl
 - id: lexeme:mulga
   pos: NOUN
+  semantic: [animate, person]  # REVIEW
   feats: {Gender: Masc}
   gloss: {en: boy; son}
-  semantic: [animate]
   notes: {en: 'मुलाला (to the boy), मुलगे (boys). Deshpande & Salpekar (1991). REVIEW.'}
   form: mulgā
   forms:
@@ -1248,9 +1313,9 @@ lexemes:
   - {feats: {Case: Obl, Number: Plur}, form: mulāṁ, status: listed, statement: {author: 'llm:claude@mr-draft-v1', status: draft}}
 - id: lexeme:mulgi
   pos: NOUN
+  semantic: [animate, person]  # REVIEW
   feats: {Gender: Fem}
   gloss: {en: girl; daughter}
-  semantic: [animate]
   notes: {en: 'मुली (girls), मुलीला. Deshpande & Salpekar (1991). REVIEW.'}
   form: mulgī
   forms:
@@ -1259,6 +1324,7 @@ lexemes:
   - {feats: {Case: Obl, Number: Plur}, form: mulīṁ, status: listed, statement: {author: 'llm:claude@mr-draft-v1', status: draft}}
 - id: lexeme:mumbai
   pos: PROPN
+  semantic: [place]  # REVIEW
   feats: {Gender: Fem}
   gloss: {en: Mumbai}
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
@@ -1292,6 +1358,7 @@ lexemes:
   form: nāhī
 - id: lexeme:nako
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:ne'], bare: true, alone: true}, iobj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:la'], alone: true, expects: [person, animal]}}  # REVIEW (katantra#8)
   requires: []
   gloss: {en: 'is not wanted (मला … नको: I don''t want …); don''t'}
   notes: {en: 'मला चहा नको: I don''t want tea. Deshpande & Salpekar (1991). REVIEW.'}
@@ -1314,6 +1381,7 @@ lexemes:
   form: naū
 - id: lexeme:nav
   pos: NOUN
+  semantic: [saying]  # REVIEW
   feats: {Gender: Neut}
   gloss: {en: name}
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
@@ -1336,15 +1404,16 @@ lexemes:
   - {form: ne}
 - id: lexeme:ne.take
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:ne'], bare: true, alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:la'], bare: {notSemantic: animate}, beside: true, alone: true, expects: [person, animal, food, drink, nature, clothing, artefact, text, money]}}  # REVIEW (katantra#8)
   feats: {Subcat: Tran}
   gloss: {en: to take (away)}
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
   form: ne
 - id: lexeme:neha
   pos: PROPN
+  semantic: [animate, person]  # REVIEW
   feats: {Gender: Fem}
   gloss: {en: Neha (a woman's name)}
-  semantic: [animate]
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
   form: nehā
 - id: lexeme:nehmi
@@ -1354,6 +1423,7 @@ lexemes:
   form: nehmī
 - id: lexeme:nigh
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:ne'], bare: true, alone: true, expects: [person, animal, vehicle]}, obl: {at: before, pos: [NOUN, PROPN], case: ['lexeme:ta', 'lexeme:la'], alone: true, expects: [place, event]}}  # REVIEW (katantra#8)
   classes: [past-a]
   gloss: {en: 'to set out, to leave'}
   notes: {en: 'निघाला: set out. Deshpande & Salpekar (1991). REVIEW.'}
@@ -1408,6 +1478,7 @@ lexemes:
   - {form: ā}
 - id: lexeme:ophis
   pos: NOUN
+  semantic: [place]  # REVIEW
   feats: {Gender: Neut}
   classes: [invariable]
   gloss: {en: office}
@@ -1421,11 +1492,13 @@ lexemes:
   form: pāc
 - id: lexeme:pad
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:ne'], bare: true, alone: true, expects: [person, animal, nature, weather, artefact]}}  # REVIEW (katantra#8)
   gloss: {en: to fall}
   notes: {en: 'पाऊस पडतो: it rains. Deshpande & Salpekar (1991). REVIEW.'}
   form: paḍ
 - id: lexeme:pah
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:ne'], bare: true, alone: true, expects: [person, animal]}, obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:la'], bare: {notSemantic: animate}, beside: true, alone: true}}  # REVIEW (katantra#8)
   feats: {Subcat: Tran}
   classes: [past-i]
   gloss: {en: 'to see, to watch, to look'}
@@ -1437,18 +1510,21 @@ lexemes:
   - {feats: {Number: Sing, Person: '3', Tense: Fut, VerbForm: Fin}, form: pāhīl, status: listed, statement: {author: 'llm:claude@mr-draft-v1', status: draft}}
 - id: lexeme:pahije
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:ne'], bare: true, alone: true}, iobj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:la'], alone: true, expects: [person, animal]}}  # REVIEW (katantra#8)
   requires: []
   gloss: {en: 'is wanted, is needed (मला … पाहिजे: I want …, I need …)'}
   notes: {en: 'मला चहा पाहिजे: I want tea. The thing wanted is the subject; the one who wants takes -ला. Deshpande & Salpekar (1991). REVIEW.'}
   form: pāhije
 - id: lexeme:paisa
   pos: NOUN
+  semantic: [money]  # REVIEW
   feats: {Gender: Masc}
   gloss: {en: paisa; (plural) money}
   notes: {en: 'पैसे: money. Deshpande & Salpekar (1991). REVIEW.'}
   form: paisā
 - id: lexeme:pal
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:ne'], bare: true, alone: true, expects: [person, animal]}}  # REVIEW (katantra#8)
   classes: [past-a]
   gloss: {en: to run}
   notes: {en: 'पळाला: ran (Dhongade & Wali 2009, p. 81: nigh, miḷ, pәḷ, uḍ). Added 2026-12-19 (#82) for the gates: taught in the present, asked in the past. REVIEW.'}
@@ -1465,6 +1541,7 @@ lexemes:
   form: pāṁḍhrā
 - id: lexeme:pani
   pos: NOUN
+  semantic: [drink, nature]  # REVIEW
   feats: {Gender: Neut}
   classes: [mass]
   gloss: {en: water}
@@ -1493,12 +1570,14 @@ lexemes:
   spelled: {mr-Deva/standard: []}  # never written alone
 - id: lexeme:patra
   pos: NOUN
+  semantic: [text]  # REVIEW
   feats: {Gender: Neut}
   gloss: {en: letter}
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
   form: pat_ra
 - id: lexeme:paus
   pos: NOUN
+  semantic: [weather]  # REVIEW
   feats: {Gender: Masc}
   gloss: {en: rain}
   notes: {en: 'पाऊस पडतो: it rains. Its oblique stem is पावस- (पावसात, पावसाला). Deshpande & Salpekar (1991). REVIEW.'}
@@ -1521,12 +1600,14 @@ lexemes:
   form: phak_ta
 - id: lexeme:phon
   pos: NOUN
+  semantic: [artefact, event]  # REVIEW
   feats: {Gender: Masc}
   gloss: {en: 'telephone, phone call'}
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
   form: phon
 - id: lexeme:phul
   pos: NOUN
+  semantic: [nature]  # REVIEW
   classes: [shortens]
   feats: {Gender: Neut}
   gloss: {en: flower}
@@ -1534,6 +1615,7 @@ lexemes:
   form: phūl
 - id: lexeme:pi
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:ne'], bare: true, alone: true, expects: [person, animal]}, obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:la'], bare: {notSemantic: animate}, beside: true, alone: true, expects: [drink]}}  # REVIEW (katantra#8)
   gloss: {en: to drink}
   notes: {en: 'प्यायला: drank; पीत: drinking. Deshpande & Salpekar (1991). REVIEW.'}
   form: pi
@@ -1543,6 +1625,7 @@ lexemes:
   - {feats: {Mood: Imp, Number: Sing, Person: '2', VerbForm: Fin}, form: pī, status: listed, statement: {author: 'llm:claude@mr-draft-v1', status: draft}}
 - id: lexeme:pith
   pos: NOUN
+  semantic: [food]  # REVIEW
   feats: {Gender: Neut}
   classes: [shortens, mass]
   gloss: {en: flour}
@@ -1555,20 +1638,22 @@ lexemes:
   form: pivḷā
 - id: lexeme:pohoc
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:ne'], bare: true, alone: true, expects: [person, animal, vehicle]}, obl: {at: before, pos: [NOUN, PROPN], case: ['lexeme:ta', 'lexeme:la'], alone: true, expects: [place, event]}}  # REVIEW (katantra#8)
   gloss: {en: 'to reach, to arrive'}
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
   form: pohoc
 - id: lexeme:poli
   pos: NOUN
+  semantic: [food]  # REVIEW
   feats: {Gender: Fem}
   gloss: {en: 'chapati, flatbread'}
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
   form: poḷī
 - id: lexeme:priya
   pos: PROPN
+  semantic: [animate, person]  # REVIEW
   feats: {Gender: Fem}
   gloss: {en: Priya (a woman's name)}
-  semantic: [animate]
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
   form: p_riyā
 - id: lexeme:prs
@@ -1595,24 +1680,28 @@ lexemes:
   - {form: l}
 - id: lexeme:puja
   pos: NOUN
+  semantic: [event]  # REVIEW
   feats: {Gender: Fem}
   gloss: {en: 'worship, puja'}
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
   form: pūjā
 - id: lexeme:pune
   pos: PROPN
+  semantic: [place]  # REVIEW
   feats: {Gender: Neut}
   gloss: {en: Pune}
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
   form: puṇe
 - id: lexeme:pustak
   pos: NOUN
+  semantic: [text]  # REVIEW
   feats: {Gender: Neut}
   gloss: {en: book}
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
   form: pus_tak
 - id: lexeme:rah
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:ne'], bare: true, alone: true, expects: [person, animal]}}  # REVIEW (katantra#8)
   classes: [past-i]
   gloss: {en: 'to live, to stay'}
   notes: {en: 'राहिला: stayed. Deshpande & Salpekar (1991). REVIEW.'}
@@ -1623,9 +1712,9 @@ lexemes:
   - {feats: {Number: Sing, Person: '3', Tense: Fut, VerbForm: Fin}, form: rāhīl, status: listed, statement: {author: 'llm:claude@mr-draft-v1', status: draft}}
 - id: lexeme:rahul
   pos: PROPN
+  semantic: [animate, person]  # REVIEW
   feats: {Gender: Masc}
   gloss: {en: Rahul (a man's name)}
-  semantic: [animate]
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
   form: rāhul
 - id: lexeme:rang
@@ -1636,6 +1725,7 @@ lexemes:
   form: raṁg
 - id: lexeme:rasta
   pos: NOUN
+  semantic: [place]  # REVIEW
   feats: {Gender: Masc}
   gloss: {en: 'road, street'}
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
@@ -1657,6 +1747,7 @@ lexemes:
   form: roj
 - id: lexeme:rupaya
   pos: NOUN
+  semantic: [money]  # REVIEW
   feats: {Gender: Masc}
   gloss: {en: rupee}
   notes: {en: 'दहा रुपये, शंभर रुपये. Deshpande & Salpekar (1991). REVIEW.'}
@@ -1688,12 +1779,14 @@ lexemes:
   spelled: {mr-Deva/standard: []}  # never written alone
 - id: lexeme:samudra
   pos: NOUN
+  semantic: [place, nature]  # REVIEW
   feats: {Gender: Masc}
   gloss: {en: sea}
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
   form: samud_ra
 - id: lexeme:san
   pos: NOUN
+  semantic: [time, event]  # REVIEW
   feats: {Gender: Masc}
   gloss: {en: festival}
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
@@ -1705,6 +1798,7 @@ lexemes:
   form: saṁdh_yākāḷī
 - id: lexeme:sang
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:ne'], bare: true, alone: true, expects: [person]}}  # REVIEW (katantra#8)
   feats: {Subcat: Tran}
   classes: [past-it]
   gloss: {en: 'to tell, to say'}
@@ -1726,12 +1820,14 @@ lexemes:
   spelled: {mr-Deva/standard: []}  # never written alone
 - id: lexeme:shahar
   pos: NOUN
+  semantic: [place]  # REVIEW
   feats: {Gender: Neut}
   gloss: {en: 'city, town'}
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
   form: śahar
 - id: lexeme:shala
   pos: NOUN
+  semantic: [place]  # REVIEW
   feats: {Gender: Fem}
   gloss: {en: school}
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
@@ -1744,45 +1840,48 @@ lexemes:
   form: śaṁbhar
 - id: lexeme:shetkari
   pos: NOUN
+  semantic: [animate, person]  # REVIEW
   feats: {Gender: Masc}
   gloss: {en: farmer}
-  semantic: [animate]
   notes: {en: 'शेतकरी, plural शेतकरी, oblique शेतकऱ्या-: a masculine in a consonant and -ī, as विद्यार्थी. Added 2026-12-19 (#228) as a second word for that plural. REVIEW.'}
   form: śetkarī
 - id: lexeme:shik
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:ne'], bare: true, alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:la'], bare: {notSemantic: animate}, beside: true, alone: true, expects: [text, saying, event]}}  # REVIEW (katantra#8)
   gloss: {en: to learn}
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
   form: śik
 - id: lexeme:shikav
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:ne'], bare: true, alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:la'], bare: {notSemantic: animate}, beside: true, alone: true, expects: [text, saying, event]}}  # REVIEW (katantra#8)
   feats: {Subcat: Tran}
   gloss: {en: to teach}
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
   form: śikav
 - id: lexeme:shikshak
   pos: NOUN
+  semantic: [animate, person]  # REVIEW
   feats: {Gender: Masc}
   gloss: {en: teacher (a man)}
-  semantic: [animate]
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
   form: śik_ṣak
 - id: lexeme:shikshika
   pos: NOUN
+  semantic: [animate, person]  # REVIEW
   feats: {Gender: Fem}
   gloss: {en: teacher (a woman)}
-  semantic: [animate]
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
   form: śik_ṣikā
 - id: lexeme:sima
   pos: PROPN
+  semantic: [animate, person]  # REVIEW
   feats: {Gender: Fem}
   gloss: {en: Seema (a woman's name)}
-  semantic: [animate]
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
   form: sīmā
 - id: lexeme:station
   pos: NOUN
+  semantic: [place]  # REVIEW
   feats: {Gender: Neut}
   classes: [invariable]
   gloss: {en: station}
@@ -1801,9 +1900,9 @@ lexemes:
   form: suṁdar
 - id: lexeme:sunil
   pos: PROPN
+  semantic: [animate, person]  # REVIEW
   feats: {Gender: Masc}
   gloss: {en: Sunil (a man's name)}
-  semantic: [animate]
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
   form: sunīl
 - id: lexeme:sup
@@ -1852,12 +1951,14 @@ lexemes:
   form: tayār
 - id: lexeme:tebal
   pos: NOUN
+  semantic: [artefact]  # REVIEW
   feats: {Gender: Neut}
   gloss: {en: table}
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
   form: ṭebal
 - id: lexeme:thamb
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:ne'], bare: true, alone: true, expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: to wait; to stop}
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
   form: thāṁb
@@ -1869,6 +1970,7 @@ lexemes:
   form: thaṁḍ
 - id: lexeme:thandi
   pos: NOUN
+  semantic: [weather]  # REVIEW
   feats: {Gender: Fem}
   classes: [mass]
   gloss: {en: 'cold weather, the cold'}
@@ -1956,6 +2058,7 @@ lexemes:
   form: ud_yā
 - id: lexeme:ughad
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:ne'], bare: true, alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:la'], bare: {notSemantic: animate}, beside: true, alone: true, expects: [place, artefact, text]}}  # REVIEW (katantra#8)
   feats: {Subcat: Tran}
   gloss: {en: to open}
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
@@ -1967,11 +2070,13 @@ lexemes:
   form: uśirā
 - id: lexeme:uth
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:ne'], bare: true, alone: true, expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: 'to get up, to rise'}
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
   form: uṭh
 - id: lexeme:vac
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:ne'], bare: true, alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:la'], bare: {notSemantic: animate}, beside: true, alone: true, expects: [text]}}  # REVIEW (katantra#8)
   feats: {Subcat: Tran}
   gloss: {en: to read}
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
@@ -1992,32 +2097,35 @@ lexemes:
   spelled: {mr-Deva/standard: []}  # never written alone
 - id: lexeme:vat
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:ne'], bare: true, alone: true}, iobj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:la'], alone: true, expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: 'to seem, to feel (मला … वाटते: I feel, I think)'}
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
   form: vāṭ
 - id: lexeme:vel
   pos: NOUN
+  semantic: [time]  # REVIEW
   feats: {Gender: Fem}
   gloss: {en: time (a while; an occasion)}
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
   form: veḷ
 - id: lexeme:vidyarthi
   pos: NOUN
+  semantic: [animate, person]  # REVIEW
   feats: {Gender: Masc}
   gloss: {en: student (a man or boy)}
-  semantic: [animate]
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
   form: vid_yār_thī
 - id: lexeme:vidyarthini
   pos: NOUN
+  semantic: [animate, person]  # REVIEW
   feats: {Gender: Fem}
   classes: [invariable]
   gloss: {en: student (a woman or girl)}
-  semantic: [animate]
   notes: {en: 'Plural विद्यार्थिनी: a word from Sanskrit in -इनी keeps its ending. Deshpande & Salpekar (1991). REVIEW.'}
   form: vid_yār_thinī
 - id: lexeme:vik
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:ne'], bare: true, alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:la'], bare: {notSemantic: animate}, beside: true, alone: true, expects: [animal, food, drink, nature, vehicle, clothing, artefact, text, money]}}  # REVIEW (katantra#8)
   feats: {Subcat: Tran}
   gloss: {en: to sell}
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
@@ -2035,6 +2143,7 @@ lexemes:
   form: vīs
 - id: lexeme:ye
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:ne'], bare: true, alone: true, expects: [person, animal, vehicle]}, obl: {at: before, pos: [NOUN, PROPN], case: ['lexeme:ta', 'lexeme:la'], alone: true, expects: [place, event]}}  # REVIEW (katantra#8)
   gloss: {en: to come}
   notes: {en: 'आला: came. Deshpande & Salpekar (1991). REVIEW.'}
   form: ye

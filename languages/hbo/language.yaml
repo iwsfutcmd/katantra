@@ -47,7 +47,7 @@ features:
   Deixis: [Prox, Remt]
   Aspect: [Imp, Perf]
   Case: [Lat]
-  Definite: [Cons]
+  Definite: [Cons, Def, Ind]
   Gender: [Fem, Masc]
   Mood: [Imp, Ind, Jus, Opt]
   NumType: [Card]

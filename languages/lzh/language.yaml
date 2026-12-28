@@ -22,6 +22,49 @@ features:
   Poss: ['Yes']
   PronType: [Dem, Ind, Int, Neg, Prs]
   Reflex: ['Yes']
+# Classes of meaning (ADR 0186): what a verb or an adjective expects of the words in its frame's slots. They mark a line
+# absurd and never refuse one (the owner: absurd is fine, ungrammatical is not); a noun of several may stand where any
+# of them may. Which noun is which, and which classes a slot expects, is REVIEW (katantra#8).
+semanticClasses:
+  person: {gloss: {en: 'people, by name, role, kin or nation'}}
+  animal: {gloss: {en: 'animals'}}
+  body: {gloss: {en: 'parts of the body'}}
+  food: {gloss: {en: 'things eaten'}}
+  drink: {gloss: {en: 'things drunk'}}
+  place: {gloss: {en: 'places, buildings, rooms, towns, countries'}}
+  nature: {gloss: {en: 'earth, sky, water, light, plants, fire'}}
+  weather: {gloss: {en: 'the weather, wind, rain, snow'}}
+  time: {gloss: {en: 'days, seasons, hours, moments'}}
+  vehicle: {gloss: {en: 'vehicles one rides'}}
+  clothing: {gloss: {en: 'things worn'}}
+  artefact: {gloss: {en: 'made things: furniture, tools, weapons, phones'}}
+  text: {gloss: {en: 'things read or written: books, letters, lessons'}}
+  money: {gloss: {en: 'money and prices'}}
+  saying: {gloss: {en: 'what is said, sung or told: a word, a name, a language'}}
+  event: {gloss: {en: 'what is done or happens: work, a journey, a meal'}}
+phrase:
+  # What stands with a noun, which tells its place in the clause (katantra#8). Nothing here agrees or marks. REVIEW.
+  NOUN:
+    'on': {rel: nmod, at: before, pos: [NOUN]}
+    notes: {en: 'A noun stands before the noun it says more of (江雪).'}
+  PROPN:
+    'on': {rel: nmod, at: before, pos: [NOUN]}
+    notes: {en: 'A name, as a noun (魯人).'}
+  ADJ:
+    'on': {rel: amod, at: before, pos: [NOUN]}
+    notes: {en: 'An adjective stands before its noun (小人).'}
+  ADP:
+    'on':
+      rel: case
+      at: before
+      among: ['lexeme:于', 'lexeme:以', 'lexeme:從.from', 'lexeme:於', 'lexeme:用', 'lexeme:自']
+      pos: [NOUN, PROPN, PRON]
+      or:
+      - {rel: case, at: after, among: ['lexeme:上', 'lexeme:下', 'lexeme:中', 'lexeme:前'], pos: [NOUN, PROPN, PRON]}
+    notes: {en: 'A preposition stands before its noun (以義), a word of place after it (江中).'}
+  PART:
+    'on': {rel: case, at: after, among: ['lexeme:之.de'], pos: [NOUN, PROPN, PRON]}
+    notes: {en: '之 stands after a noun that says more of the next one (君子之道), and marks it, as an adposition does (UD case).'}
 rules:
 - {id: 'rule:buyi-hu', gloss: {en: '不亦…乎: “isn’t it …?”, a question that expects “yes”'}, was: 'construction:buyi-hu'}
 - {id: 'rule:neg-pronoun', gloss: {en: '不我知: after a negative, a pronoun object comes before the verb, “does not know me”'}, notes: {en: 'Classical prose puts 我, 吾, 汝 or 爾 between the negative and the verb: 王不我知 “the king does not know me”. After 不 the object 之 is usually left out (人不知 “others do not know [it]”); after 莫 and 未 it comes before the verb (莫之能知 “no one can know it”). A pronoun after a negated verb (王不知我) is rarer, and emphatic.'}, was: 'construction:neg-pronoun'}

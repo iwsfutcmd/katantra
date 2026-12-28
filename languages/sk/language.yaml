@@ -213,6 +213,22 @@ semanticClasses:
   # vodič or elektrikár, said of a woman too.
   sexed: {gloss: {en: 'names someone by sex: its gender is theirs (brat, sestra; Slovák, Slovenka; pán, pani)'}}
   group: {gloss: {en: 'a group noun: said of several, it keeps its own number (sme rodina, never sme rodiny)'}}
+  person: {gloss: {en: 'people, by name, role, kin or nation'}}
+  animal: {gloss: {en: 'animals'}}
+  body: {gloss: {en: 'parts of the body'}}
+  food: {gloss: {en: 'things eaten'}}
+  drink: {gloss: {en: 'things drunk'}}
+  place: {gloss: {en: 'places, buildings, rooms, towns, countries'}}
+  nature: {gloss: {en: 'earth, sky, water, light, plants, fire'}}
+  weather: {gloss: {en: 'the weather, wind, rain, snow'}}
+  time: {gloss: {en: 'days, seasons, hours, moments'}}
+  vehicle: {gloss: {en: 'vehicles one rides'}}
+  clothing: {gloss: {en: 'things worn'}}
+  artefact: {gloss: {en: 'made things: furniture, tools, weapons, phones'}}
+  text: {gloss: {en: 'things read or written: books, letters, lessons'}}
+  money: {gloss: {en: 'money and prices'}}
+  saying: {gloss: {en: 'what is said, sung or told: a word, a name, a language'}}
+  event: {gloss: {en: 'what is done or happens: work, a journey, a meal'}}
 # Classes a rule reads and no form gives (ADR 0148: stated, never counted; each a part to learn, ADR 0146). A
 # lexeme's gender and animacy, and the ending of its lemma, choose its declension; a class only where they do not.
 # Every class is REVIEW: Mistrík (1988), by page.
@@ -287,6 +303,10 @@ roles:
 # Which of two nominatives on either side of byť is described, its subject (ADR 0190): the one that refers more plainly,
 # a name, else the first. Slovak has no article to say which noun is definite. REVIEW.
 predication: {across: true, subject: [{pos: [PROPN]}, {before: true}]}
+# A frame as its head is written (`alternations`; REVIEW): an infinitive has no subject of its own beside it
+# (Simona musí piť: Simona is who must).
+alternations:
+- {has: {VerbForm: Inf}, drops: [nsubj]}
 # Merging across words (ADR 0158 carried to phrases; notes/phrases.md): what a word of each part of speech
 # does in its phrase. Every ruling REVIEW (drafted 2026-12-18, #85), from Mistrík (1988).
 phrase:
