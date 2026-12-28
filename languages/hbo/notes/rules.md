@@ -196,7 +196,7 @@ sections as above); every form, spelling, reading, pointing, context and clip is
 - **Agreement** (JM § 89): `fs` -â (the active participle's -et is its stem, ptc-fs), `mp` -îm, `fp` -ôṯ, `ms` ∅, onto
   an adjective, a noun that takes either gender (עִבְרִי, רָעָה) or a verb as its participle; `pass` (∅) after them
   chooses the passive participle's stem (ptcp in the masculine singular, else ptcp-v).
-- **A noun's number and state**: `sg` ∅; `pl`, `du` and `cons` have no form of their own, the noun storing its plural,
+- **A noun's number and state** (since 2026-12-28 one ending for both: "No noun ending chosen by its neighbour", below): `sg` ∅; `pl`, `du` and `cons` have no form of their own, the noun storing its plural,
   dual and construct as before (a bare -îm would ship a wrong plural for most nouns); `cons` is a zero after a noun of
   the class construct-same, whose construct singular rule:hbo-construct, now a stem rule, gives. עַם, חֶרֶב and
   שֶׁקֶר joined that class (JM § 92: a monosyllable whose vowel does not reduce, segolates).
@@ -944,3 +944,27 @@ left of the first is pausal. Each form below is a vector; JM is Joüon–Muraoka
 - **יְהוֹשִׁיעַ** is a free form now: the regular יוֹשִׁיעַ is the commoner, and the only one with a suffix.
 - **Still missed:** לִשְׁמָרְךָ and אֲכָלְךָ, qtol for qotl before -ḵā (§ 65c, now and then); לִקְרָאתוֹ, which is its own word; -eḵā in mid-verse
   (קוּמֶךָ); נִטְעוּ, a nun kept.
+
+## No noun ending chosen by its neighbour (ADR 0167, #9, 2026-12-28)
+
+What the owner decided for hbo on 2026-12-02, built for nouns, prepositions and the prefixes and endings of verbs. The 70,132
+words of the course and the paradigms were written before and after. No spelling of a token of the course moved but one, and
+that one was wrong: הִנֵּה אַב הַמֶּלֶךְ is now אֲבִי. The bound אַב is Abraham's name's alone (Gn 17:4-5), a free form.
+
+- **A noun's number and state are one ending.** `sg`, `pl`, `du` are the free (absolute) forms; `sg.cons`, `pl.cons`,
+  `du.cons` those before an owner, a noun or a pronoun; `cons` is gone. No sound makes -îm into -ê: *yāmîm* 'days' and *yəmê*
+  stand before the same words, and -îm keeps its m before a pronoun nowhere.
+- **-ay is one ending by sound** (`rule:hbo-ay`, `rule:hbo-construct|plural`): -ê at the end of a word, -ê- before -nû, -kem,
+  -hem, -e- before -ḵā and -hā, -āw with 'his', -ayiḵ with a woman's 'your', -ay with 'my'. After a feminine's -ôṯ the word's end loses it
+  (מַעַרְכוֹת, but דּוֹרוֹתֵיהֶם). The prepositions אֶל, עַל, אַחַר, תַּחַת and שְׁנַיִם have a stem in the same -ay before a pronoun.
+- **A pronoun has one series.** It goes onto the bound state, and after -ay or -î has the form it has after any vowel:
+  אָבִיךָ, אָבִיו, אֲבִיהֶם; so the plural's own series (-êḵā, -āw …) is gone. A possessed noun takes no second owner.
+- **Father and brother** are bound with -î (`sg.cons` by the class construct-i: אֲבִי, אֲחִי; JM § 98); אֱלֹהִים, a plural by its form, with -ay.
+- **They, of women**: `impf-3fp` t- with -nâ, apart from `impf-3` y- (the owner's list).
+- **By sound now**: the stress of -tî and -tā after the converting vav (`rule:hbo-weqatal`), what a pronoun is after the energic
+  nun, אֹת- and אֶתְ-, the stems of מִן, אֵין, הִנֵּה. בָּם, אֹתָם, אֶתְכֶם, כֻּלָּנוּ are by class (`suffix-am`, `suffix-khem`, `suffix-anu`).
+- **Forms that were wrong and are not now**: bound אֲבִי, אֲחֵי, בְּנֵי, אַנְשֵׁי, יְמֵי from their own lexemes; a feminine's plural before a
+  pronoun (*בהמהותי, now בהמותי); the stress of -ḵem, -hem on a dual (עֵינֵיכֶם); 'him', 'her' after a verb's -î (-îhû, -îhā). REVIEW
+- **Left as they were**: verbs, as decided. A pronoun on a verb still reads the verb for its vowel (perfect -anî, imperfect
+  -ēnî: 55 allomorphs), and the participle's feminine its voice (2). It is a linking vowel (JM § 61d), so a later step can give
+  it to the verb's stem.

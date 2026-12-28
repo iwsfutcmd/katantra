@@ -3424,10 +3424,7 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:sg"
-       },
-       {
-        "lexeme": "lexeme:cons"
+        "lexeme": "lexeme:sg.cons"
        }
       ]
      },
@@ -3795,10 +3792,7 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:sg"
-       },
-       {
-        "lexeme": "lexeme:cons"
+        "lexeme": "lexeme:sg.cons"
        }
       ]
      },
@@ -3885,7 +3879,7 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:sg"
+        "lexeme": "lexeme:sg.cons"
        },
        {
         "lexeme": "lexeme:sfx-2ms"

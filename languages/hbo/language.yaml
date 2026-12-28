@@ -177,6 +177,7 @@ phrase:
         at: after
         pos: [NOUN]
         has: {Definite: Cons}
+        lacks: ['lexeme:sfx-1cp', 'lexeme:sfx-1cs', 'lexeme:sfx-2fs', 'lexeme:sfx-2mp', 'lexeme:sfx-2ms', 'lexeme:sfx-3fs', 'lexeme:sfx-3mp', 'lexeme:sfx-3ms']  # a pronoun is its owner already
     realises: {Person: '3'}
     notes: {en: 'A noun heads a third person''s phrase: as a subject its verb takes the third person and its gender and number (הָאִשָּׁה אָמְרָה, הָאֲנָשִׁים הָלְכוּ; JM § 150); a participle or adjective its gender and number (הָאוֹר טוֹב).'}
   PROPN:
@@ -195,6 +196,7 @@ phrase:
         at: after
         pos: [NOUN]
         has: {Definite: Cons}
+        lacks: ['lexeme:sfx-1cp', 'lexeme:sfx-1cs', 'lexeme:sfx-2fs', 'lexeme:sfx-2mp', 'lexeme:sfx-2ms', 'lexeme:sfx-3fs', 'lexeme:sfx-3mp', 'lexeme:sfx-3ms']  # a pronoun is its owner already
     realises: {Person: '3'}
     default: {Definite: Def, Number: Sing}  # one, and definite with no article (JM § 137b): it is no object without אֵת. REVIEW
     notes: {en: 'A name, as a noun: וַיֹּאמֶר מֹשֶׁה, שָׂרָה אָמְרָה.'}
@@ -230,12 +232,15 @@ rules:
 - id: 'rule:hbo-assimilation'
   name: {en: "the verb nāṯan, to give"}
   branches: {nun: {en: "its last n going into -tî and -tā"}}
+- id: 'rule:hbo-ay'
+  name: {en: "the ending -ay of a plural or dual before a pronoun"}
+  branches: {im: {en: "in place of a stored plural's -îm"}, once: {en: "written once with the -î of 'my'"}, segol: {en: "before -ḵā and -hā"}, tsere: {en: "before -nû, -ḵem and -hem"}, qamets: {en: "before the -w of 'his'"}, hireq: {en: "before the -ḵ said to a woman"}, ot: {en: "after a feminine's -ôṯ, at the end of a word"}}
 - id: 'rule:hbo-conjunction'
   name: {en: "the conjunction wə- (and)"}
   branches: {he: {en: "before hĕ or a he with shewa"}, yod: {en: "before yə"}, shureq: {en: "before b, m, p or a shewa"}, hataf: {en: "before a guttural with a short vowel"}, reduced: {en: "before a syllable a reduction closed"}, before-pretonic: {en: "before an infinitive with lā-"}}
 - id: 'rule:hbo-construct'
   name: {en: "a noun bound to the next (the construct)"}
-  branches: {plural: {en: "in the masculine plural"}, dual: {en: "in the dual"}, feminine: {en: "in the feminine singular in -â"}, diphthong: {en: "in a noun with -ay- or -āwe-"}, eh: {en: "in a noun in -eh"}, closed: {en: "in its last syllable"}, pretonic: {en: "before its last syllable"}, shewa: {en: "where two shewas would begin it"}, hataf: {en: "after a guttural at its start"}, same: {en: "in a noun whose bound form is its own"}}
+  branches: {plural: {en: "in the plural and the dual, -ê at the end"}, feminine: {en: "in the feminine singular in -â"}, diphthong: {en: "in a noun with -ay- or -āwe-"}, eh: {en: "in a noun in -eh"}, closed: {en: "in its last syllable"}, pretonic: {en: "before its last syllable"}, shewa: {en: "where two shewas would begin it"}, hataf: {en: "after a guttural at its start"}, same: {en: "in a noun whose bound form is its own"}}
 - id: 'rule:hbo-dagesh-lene'
   name: {en: "b, g, d, k, p, t after a closed syllable"}
   branches: {closed: {en: "after a syllable that ends in a consonant"}}
@@ -290,9 +295,6 @@ rules:
 - id: 'rule:hbo-pause'
   name: {en: "a word at a pause in the verse"}
   branches: {akh: {en: "in a one-letter preposition before -ḵā"}, ekha-verb: {en: "in a verb before -ḵā"}, ekha: {en: "before -ḵā"}, alef-verb: {en: "in a verb whose first letter is alef"}, hithpael: {en: "in the hithpael"}, retract: {en: "in the pronouns attā and ānōḵî"}, lengthening: {en: "on a stressed patah"}, segolate: {en: "in a word stressed on its first syllable"}, a: {en: "in the verbs that keep a in pause"}}
-- id: 'rule:hbo-plural-suffix'
-  name: {en: "the plural before a suffix"}
-  branches: {plural: {en: "in the plural"}, dual: {en: "in the dual"}}
 - id: 'rule:hbo-perfect-suffix'
   name: {en: "the perfect's ending before a suffix"}
   branches: {at: {en: "she: -at, not -â"}, tu: {en: "you (pl.): -tû, not -tem"}}
@@ -326,6 +328,9 @@ rules:
 - id: 'rule:hbo-stress'
   name: {en: "a word's stress"}
   branches: {stress: {en: "in every word"}}
+- id: 'rule:hbo-weqatal'
+  name: {en: "the stress of -tî and -tā after the converting wə-"}
+  branches: {stress: {en: "on the ending"}}
 - id: 'rule:hbo-undoubled'
   name: {en: "a letter with shewa that loses its doubling"}
   branches: {nun: {en: "after a verb's prefix, where an n went into it"}}
@@ -412,6 +417,7 @@ notation:
     # The vowel on the yod of the plural noun's suffix series, where it has one (-ayiḵ; the pause's -āya).
     YV: "[{\u05B4} {\u05B7}]"
     # A patah carrying the stress mark (שְׁנַ֫יִם).
+    SEGS: "[{\u05B6\u05AB} {\u05B6\u05BC\u05AB} {\u05B6\u05C1\u05AB} {\u05B6\u05C2\u05AB} {\u05B6\u05BC\u05C1\u05AB} {\u05B6\u05BC\u05C2\u05AB}]"
     PATS: "[{\u05B7\u05AB} {\u05B7\u05BC\u05AB}]"
     # A segol or patah (a segolate's vowels).
     SP: "[{\u05B6} {\u05B6\u05BC} {\u05B6\u05C1} {\u05B6\u05C2} {\u05B6\u05BC\u05C1} {\u05B6\u05BC\u05C2} {\u05B7} {\u05B7\u05BC} {\u05B7\u05C1} {\u05B7\u05C2} {\u05B7\u05BC\u05C1} {\u05B7\u05BC\u05C2}]"
@@ -431,6 +437,9 @@ classes:
 - {id: alef-quiescent, pos: NOUN, notes: {en: 'REVIEW: אֱלֹהִים after בְּ, כְּ, לְ, וְ: its alef quiescent, the prefix with tsere (לֵאלֹהִים, וֵאלֹהֵי: JM § 103b); אָדוֹן with its vowel reduced, the prefix with patah (לַאדֹנִי, Gen 24:36).'}}
 - {id: alef-quiescent-verb, pos: VERB, notes: {en: 'REVIEW: אָמַר''s infinitive after לְ: לֵאמֹר (JM § 73f).'}}
 - {id: suffix-plene, pos: ADV, notes: {en: 'REVIEW: the course writes this word with the 2ms suffix''s plene ketiv -ḵâ (אַיֶּכָּה, Gn 3:9: JM § 94h n. 4).'}}
+- {id: suffix-am, pos: ADP, notes: {en: 'REVIEW: takes the 3mp suffix as -ām, with no he: בָּם, beside בָּהֶם (JM § 103b); אֹתָם (JM § 103k).'}}
+- {id: suffix-anu, pos: NOUN, notes: {en: 'REVIEW: takes the 1cp suffix as -ānû, as the light prepositions do: כֻּלָּנוּ (Is 53:6).'}}
+- {id: suffix-khem, pos: ADP, notes: {en: 'REVIEW: takes the 2mp suffix on its bare stem: אֶתְכֶם, never -āḵem (JM § 103k).'}}
 - {id: light-prep, pos: ADP, notes: {en: 'REVIEW: the prepositions written on their word (בְּ, לְ): before a suffix, the singular noun''s series on the bare letter: -î (בִּי, לִי), -ḵā (לְךָ), -ô (לוֹ), and qamets before the others (לָךְ, לָהּ, לָנוּ, לָכֶם, לָהֶם): JM § 103b, P1.'}}
 - {id: plural-series, pos: ADP, notes: {en: 'REVIEW: a preposition that takes the suffixes of the plural noun (אֵלַי, אֵלֶיךָ, אֵלָיו, עָלֶיהָ, אֲלֵיהֶם: JM § 103m, P1).'}}
 - {id: geminate-prep, pos: ADP, notes: {en: 'REVIEW: a preposition of a root whose last two radicals are alike (עִם < עמם): its last letter doubled before a suffix (עִמִּי, עִמְּךָ, עִמָּהֶם: JM § 103i).'}}
@@ -1155,6 +1164,7 @@ phonology:
 - {id: 'rule:hbo-iii-he-noun', branch: apparent-plural, when: {pos: NOUN, feats: {Number: Sing}}, find: "{L}{SEG}ה+ה{SEG}ם", to: "{L}\u05B5י+ה{SEG}ם"}
 # The feminine's -â gives way to the plural's -ôṯ (JM § 90; P5).
 - {id: 'rule:hbo-feminine-plural', branch: plural, when: {pos: NOUN}, find: ".{QAM}ה+ו\u05B9ת", at: end, to: ".∅+ו\u05B9ת"}
+- {id: 'rule:hbo-feminine-plural', branch: plural, when: {pos: NOUN}, find: ".{QAM}ה+ו\u05B9ת\u05B7י", to: ".∅+ו\u05B9ת\u05B7י"}
 - {id: 'rule:hbo-feminine-plural', branch: plural, when: {pos: ADJ}, find: ".{QAM}ה+ו\u05B9ת", at: end, to: ".∅+ו\u05B9ת"}
 # In pause, -ḵā after a shewa is -éḵā, its stress on the helping segol (עַבְדֶּ֫ךָ beside עַבְדְּךָ: JM § 32; REVIEW).
 # In pause a light preposition's -ḵā is -āḵ (לְךָ, לָ֑ךְ; אֹתְךָ, אֹתָ֑ךְ: JM § 103d, P20).
@@ -1173,34 +1183,47 @@ phonology:
 # dual's -ayim are -ê, a feminine's -â is -at; then (after the stress) a stressed qamets in a closed last syllable is
 # patah, the pretonic vowel reduces as the propretonic does, and two shewas at a word's start are hireq and a silent
 # shewa, a hataf before a shewa its full vowel (דִּבְרֵי, אַדְמַת). REVIEW.
-- {id: 'rule:hbo-construct', branch: plural, when: {pos: NOUN, feats: {Definite: Cons}}, find: "{L}{HIR}+ים", at: end, to: "{L}\u05B5+י"}
-- {id: 'rule:hbo-construct', branch: plural, when: {pos: NOUN, feats: {Definite: Cons}}, find: "{L}{HIR}ים", at: end, to: "{L}\u05B5י"}
-- {id: 'rule:hbo-construct', branch: dual, when: {pos: NOUN, feats: {Definite: Cons}}, find: "{L}{PAT}+י{HIR}ם", at: end, to: "{L}\u05B5+י"}
-- {id: 'rule:hbo-construct', branch: dual, when: {pos: NOUN, feats: {Definite: Cons}}, find: "{L}{PAT}י{HIR}ם", at: end, to: "{L}\u05B5י"}
+# The bound plural's -ay (and the dual's, a plural noun's of itself, the prepositions' אֲלֵי, עֲלֵי, אַחֲרֵי) before a pronoun:
+# one ending, its shapes sound's (JM § 94, P1; § 103m; ADR 0167). An -îm it stands on gives way to it. REVIEW.
+- {id: 'rule:hbo-ay', branch: im, when: {pos: NOUN, feats: {Definite: Cons}}, find: "{L}{HIR}ים{PAT}+י", to: "{L}\u05B7י"}
+- {id: 'rule:hbo-ay', branch: im, when: {pos: NOUN, feats: {Definite: Cons}}, find: "{L}{PATS}י{HIR}ם{PAT}+י", to: "{L}\u05B7י"}
+- {id: 'rule:hbo-ay', branch: segol, find: "{L}{PAT}+י+ך\u05B8", to: "{L}\u05B6+י+ך\u05B8"}
+- {id: 'rule:hbo-ay', branch: segol, find: "{L}{PAT}י+ך\u05B8", to: "{L}\u05B6י+ך\u05B8"}
+- {id: 'rule:hbo-ay', branch: segol, find: "{L}{PAT}+י+ה\u05B8", to: "{L}\u05B6+י+ה\u05B8"}
+- {id: 'rule:hbo-ay', branch: segol, find: "{L}{PAT}י+ה\u05B8", to: "{L}\u05B6י+ה\u05B8"}
+- {id: 'rule:hbo-ay', branch: tsere, find: "{L}{PAT}+י+נ", to: "{L}\u05B5+י+נ"}
+- {id: 'rule:hbo-ay', branch: tsere, find: "{L}{PAT}י+נ", to: "{L}\u05B5י+נ"}
+- {id: 'rule:hbo-ay', branch: tsere, find: "{L}{PAT}+י+כ\u05B6", to: "{L}\u05B5+י+כ\u05B6"}
+- {id: 'rule:hbo-ay', branch: tsere, find: "{L}{PAT}י+כ\u05B6", to: "{L}\u05B5י+כ\u05B6"}
+- {id: 'rule:hbo-ay', branch: tsere, find: "{L}{PAT}+י+ה\u05B6", to: "{L}\u05B5+י+ה\u05B6"}
+- {id: 'rule:hbo-ay', branch: tsere, find: "{L}{PAT}י+ה\u05B6", to: "{L}\u05B5י+ה\u05B6"}
+- {id: 'rule:hbo-ay', branch: qamets, find: "{L}{PAT}+י+ו", to: "{L}\u05B8\u05AB+י+ו"}
+- {id: 'rule:hbo-ay', branch: qamets, find: "{L}{PAT}י+ו", to: "{L}\u05B8\u05ABי+ו"}
+- {id: 'rule:hbo-ay', branch: hireq, find: "{L}{PAT}+י+ך", at: end, to: "{L}\u05B7\u05AB+י\u05B4+ך"}
+- {id: 'rule:hbo-ay', branch: once, find: "{L}{PAT}+י+י\u05B7", to: "{L}\u05B8+י\u05B7+"}
+- {id: 'rule:hbo-ay', branch: once, find: "{L}{PAT}+י+י", at: end, to: "{L}\u05B7+י+"}
+- {id: 'rule:hbo-ay', branch: hireq, find: "{L}{PAT}י+ך", at: end, to: "{L}\u05B7\u05ABי\u05B4+ך"}
+- {id: 'rule:hbo-ay', branch: once, find: "{L}{PAT}י+י\u05B7", to: "{L}\u05B8י\u05B7+"}
+- {id: 'rule:hbo-ay', branch: once, find: "{L}{PAT}י+י", at: end, to: "{L}\u05B7י+"}
+- {id: 'rule:hbo-ay', branch: once, when: {pos: NOUN}, find: "{L}{HIR}+י+י", at: end, to: "{L}\u05B4+י+"}
+- {id: 'rule:hbo-ay', branch: once, when: {pos: NOUN}, find: "{L}{HIR}י+י", at: end, to: "{L}\u05B4י+"}
+- {id: 'rule:hbo-ay', branch: ot, when: {pos: NOUN, feats: {Definite: Cons}}, find: "ו\u05B9ת\u05B7י", at: end, to: "ו\u05B9ת"}  # after -ôṯ it is not heard at the end of a word (מַעַרְכוֹת)
+- {id: 'rule:hbo-construct', branch: plural, when: {pos: NOUN, feats: {Definite: Cons}}, find: "{L}{PAT}+י", at: end, to: "{L}\u05B5+י"}
+- {id: 'rule:hbo-construct', branch: plural, when: {pos: NOUN, feats: {Definite: Cons}}, find: "{L}{PAT}י", at: end, to: "{L}\u05B5י"}
 - {id: 'rule:hbo-construct', branch: feminine, when: {pos: NOUN, feats: {Definite: Cons, Number: Sing, Gender: Fem}}, find: "{L}{QAM}ה", at: end, to: "{L}\u05B7ת"}
 # A diphthong contracts in the construct (class diphthong: בַּ֫יִת, בֵּית; תָּ֫וֶךְ, תּוֹךְ; JM § 96Af, Ag).
 - {id: 'rule:hbo-construct', branch: eh, when: {pos: NOUN, feats: {Definite: Cons, Number: Sing}}, find: "{L}{SEG}ה", at: end, to: "{L}\u05B5ה"}  # a noun in -eh: שְׂדֵה, מַעֲשֵׂה, מַטֵּה (JM § 96Bf). REVIEW
-- {id: 'rule:hbo-construct', branch: diphthong, when: {pos: NOUN, feats: {Definite: Cons}, class: diphthong}, find: "{L}\u05B7י\u05B4", to: "{L}\u05B5י"}
-- {id: 'rule:hbo-construct', branch: diphthong, when: {pos: NOUN, feats: {Definite: Cons}, class: diphthong}, find: "{L}\u05B7י\u05B0", to: "{L}\u05B5י"}
-- {id: 'rule:hbo-construct', branch: diphthong, when: {pos: NOUN, feats: {Definite: Cons}, class: diphthong}, find: "{L}\u05B8ו\u05B6", to: "{L}∅ו\u05B9\u05AB"}
-- {id: 'rule:hbo-construct', branch: diphthong, when: {pos: NOUN, feats: {Definite: Cons}, class: diphthong}, find: "{L}\u05B7\u05BCי\u05B4", to: "{L}\u05B5י"}  # doubled after מִ: מִבֵּית
-- {id: 'rule:hbo-construct', branch: diphthong, when: {pos: NOUN, feats: {Definite: Cons}, class: diphthong}, find: "{L}\u05B7\u05BCי\u05B0", to: "{L}\u05B5י"}
-- {id: 'rule:hbo-construct', branch: diphthong, when: {pos: NOUN, feats: {Definite: Cons}, class: diphthong}, find: "{L}\u05B8\u05BCו\u05B6", to: "{L}∅ו\u05B9\u05AB"}  # מִתּוֹךְ
+- {id: 'rule:hbo-construct', branch: diphthong, when: {pos: NOUN, notWith: &pronouns ['lexeme:sfx-1cp', 'lexeme:sfx-1cs', 'lexeme:sfx-2fs', 'lexeme:sfx-2mp', 'lexeme:sfx-2ms', 'lexeme:sfx-3fs', 'lexeme:sfx-3mp', 'lexeme:sfx-3ms'], feats: {Definite: Cons}, class: diphthong}, find: "{L}\u05B7י\u05B4", to: "{L}\u05B5י", unstress: true}
+- {id: 'rule:hbo-construct', branch: diphthong, when: {pos: NOUN, notWith: *pronouns, feats: {Definite: Cons}, class: diphthong}, find: "{L}\u05B7י\u05B0", to: "{L}\u05B5י", unstress: true}
+- {id: 'rule:hbo-construct', branch: diphthong, when: {pos: NOUN, notWith: *pronouns, feats: {Definite: Cons}, class: diphthong}, find: "{L}\u05B8ו\u05B6", to: "{L}∅ו\u05B9\u05AB"}
+- {id: 'rule:hbo-construct', branch: diphthong, when: {pos: NOUN, notWith: *pronouns, feats: {Definite: Cons}, class: diphthong}, find: "{L}\u05B7\u05BCי\u05B4", to: "{L}\u05B5י", unstress: true}  # doubled after מִ: מִבֵּית
+- {id: 'rule:hbo-construct', branch: diphthong, when: {pos: NOUN, notWith: *pronouns, feats: {Definite: Cons}, class: diphthong}, find: "{L}\u05B7\u05BCי\u05B0", to: "{L}\u05B5י", unstress: true}
+- {id: 'rule:hbo-construct', branch: diphthong, when: {pos: NOUN, notWith: *pronouns, feats: {Definite: Cons}, class: diphthong}, find: "{L}\u05B8\u05BCו\u05B6", to: "{L}∅ו\u05B9\u05AB"}  # מִתּוֹךְ
 # Before the plural noun's suffix series, a plural's -îm and a dual's -áyim, written in its stored form, give way to
 # it (בָּנִים, בָּנֶיךָ; אֱלֹהִים, אֱלֹהֵינוּ; רַגְלַיִם, רַגְלֶיךָ: JM § 94). The series' yod is the plural's own piece
 # (the owner, 2026-12-08: it is the plural marker), its vowel on the noun: גְּמַלָּ+י+ו camel-PL-3MS, the 1cs's -ay
 # its yod alone (גְּמַלַּ+י+: PL.1SG). A noun whose stored form is plural (אֱלֹהִים, God, singular) keeps the yod in its
 # stem: אֱלֹהֵי+נוּ. REVIEW.
-- {id: 'rule:hbo-plural-suffix', branch: plural, when: {pos: NOUN}, find: "{L}{HIR}+ים{ANYV}+י", to: "{L}{ANYV}+י+"}
-- {id: 'rule:hbo-plural-suffix', branch: plural, when: {pos: NOUN}, find: "{L}{HIR}+ים{ANYV}+י{YV}", to: "{L}{ANYV}+י{YV}+"}
-- {id: 'rule:hbo-plural-suffix', branch: plural, when: {pos: NOUN}, find: "{L}{HIR}ים{ANYV}+י", to: "{L}{ANYV}י+"}
-- {id: 'rule:hbo-plural-suffix', branch: plural, when: {pos: NOUN}, find: "{L}{HIR}ים{ANYV}+י{YV}", to: "{L}{ANYV}י{YV}+"}
-- {id: 'rule:hbo-plural-suffix', branch: dual, when: {pos: NOUN}, find: "{L}{PAT}+י{HIR}ם{ANYV}+י", to: "{L}{ANYV}+י+"}
-- {id: 'rule:hbo-plural-suffix', branch: dual, when: {pos: NOUN}, find: "{L}{PAT}+י{HIR}ם{ANYV}+י{YV}", to: "{L}{ANYV}+י{YV}+"}
-- {id: 'rule:hbo-plural-suffix', branch: dual, when: {pos: NOUN}, find: "{L}{PAT}י{HIR}ם{ANYV}+י", to: "{L}{ANYV}י+"}
-- {id: 'rule:hbo-plural-suffix', branch: dual, when: {pos: NOUN}, find: "{L}{PAT}י{HIR}ם{ANYV}+י{YV}", to: "{L}{ANYV}י{YV}+"}
-# The numeral two, dual of itself, as a noun (שְׁנֵיהֶם: JM § 100c), its stress mark on the patah.
-- {id: 'rule:hbo-plural-suffix', branch: dual, when: {pos: NUM}, find: "{L}{PATS}י{HIR}ם{ANYV}+", to: "{L}{ANYV}+"}
 # An adjective whose feminine is -eṯ (class fem-et: הָאַחֶ֫רֶת, 1 Kgs 3:22) makes a segolate of its last syllable, its tsere
 # (אַחֵר) or qamets (אֲדַמְדָּם, אֲדַמְדֶּ֫מֶת, Lv 13:24) segol and stressed, as the participle's יֹשֶׁ֫בֶת does: one ending, of the
 # nouns with a short a and with a short i (JM § 89g). REVIEW.
@@ -1238,6 +1261,11 @@ phonology:
 # pause (JM § 53c, p. 146). REVIEW.
 - {id: 'rule:hbo-pause', branch: hithpael, when: {context: pause-minor, pos: VERB}, find: "{L}{TSE}{L}", at: end, after: ["ת{SHV}{L}{PAT}"], to: "{L}\u05B7{L}"}
 - {id: 'rule:hbo-pause', branch: hithpael, when: {context: pause, pos: VERB}, find: "{L}{TSE}{L}", at: end, after: ["ת{SHV}{L}{PAT}"], to: "{L}\u05B8{L}"}
+# The converted perfect stresses -tî and -tā (וְשָׁמַרְתִּ֫י beside שָׁמַ֫רְתִּי: JM § 43b). REVIEW
+- {id: 'rule:hbo-weqatal', branch: stress, when: {pos: VERB, feats: {Tense: Fut}}, find: "ת\u05B4\u05BC\u05A4י", to: "ת\u05B4\u05BCי", unstress: true}
+- {id: 'rule:hbo-weqatal', branch: stress, when: {pos: VERB, feats: {Tense: Fut}}, find: "ת\u05B8\u05BC\u05A4", to: "ת\u05B8\u05BC", unstress: true}
+- {id: 'rule:hbo-weqatal', branch: stress, when: {pos: VERB, feats: {Tense: Fut}}, find: "ת\u05B4\u05A4י", to: "ת\u05B4י", unstress: true}
+- {id: 'rule:hbo-weqatal', branch: stress, when: {pos: VERB, feats: {Tense: Fut}}, find: "ת\u05B8\u05A4", to: "ת\u05B8", unstress: true}
 - {id: 'rule:hbo-stress', branch: stress, accent: stress}
 # לְ is לָ before an infinitive's stressed syllable (JM § 103b: לָשׁוּב, לָבוֹא, לָלֶ֫דֶת, לָטַ֫עַת; the owner, 2026-12-06:
 # a rule, never a free form).
@@ -1269,6 +1297,7 @@ phonology:
 # whose stress never moves (דָּבָר); a stem stored with its short vowel (עַל, the plural series' prepositions, whose
 # stress a suffix moves) takes it here, never a stored stem before its suffixes. REVIEW.
 - {id: 'rule:hbo-pretonic', branch: lengthening, beforeStress: 1, find: "{L}{PAT}", before: ".{FULLND}+", to: "{L}\u05B8"}
+- {id: 'rule:hbo-pretonic', branch: lengthening, when: {class: plural-series}, beforeStress: 1, find: "{L}{PAT}", before: [".{FULLND}י+", ".{FULLND}י{HIR}+"], to: "{L}\u05B8"}  # עָלָיו, עָלַיִךְ: their -ay
 # So the perfect's vowel before the 3cp's -û and the suffix -ô, whose vowel is a letter of its own, where a suffix has
 # reduced the first (שְׁלָחוֹ, 2 Kgs 19:4; עֲזָבוּנִי, 1 Kgs 11:33; שְׁמָרוּהוּ: JM § 62). REVIEW
 - {id: 'rule:hbo-pretonic', branch: lengthening, when: {pos: VERB}, beforeStress: 1, find: "{L}{PAT}", after: [".{SHV}", ".{HPA}"], before: [".+ו\u05BC", ".+ו\u05B9"], to: "{L}\u05B8"}
@@ -1317,21 +1346,21 @@ phonology:
 - {id: 'rule:hbo-reduction', branch: hataf, when: {pos: VERB}, find: "{G}{HPA}{L}{SHV}", after: ["#{L}*+", "#{L}*+{L}*+"], to: "{G}\u05B7{L}\u05B0"}  # a verb's prefix before it: וַיַּהַרְגֵהוּ, תַּעַזְבֵנִי (JM § 22b, 68)
 - {id: 'rule:hbo-reduction', branch: hataf, when: {pos: VERB}, find: "{G}{HSE}{L}{SHV}", after: ["#{L}*+", "#{L}*+{L}*+"], to: "{G}\u05B6{L}\u05B0"}  # the same of a hataf segol: אֶעֶשְׂךָ (JM § 22b)
 - {id: 'rule:hbo-construct', branch: closed, when: {pos: NOUN, feats: {Definite: Cons}}, beforeStress: 0, find: "{L}{QAM}{L}", at: end, to: "{L}\u05B7{L}"}
-- {id: 'rule:hbo-construct', branch: pretonic, when: {pos: NOUN, feats: {Definite: Cons}, notClass: qamets-kept}, beforeStress: 1, find: "{G}{QAM}", before: [".{FULL}", ".ו\u05B9", ".ו\u05BC", ".+ו\u05B9", ".+ו\u05BC"], to: "{G}\u05B2"}
-- {id: 'rule:hbo-construct', branch: pretonic, when: {pos: NOUN, feats: {Definite: Cons}, notClass: qamets-kept}, beforeStress: 1, find: "{NGU}{QAM}", before: [".{FULL}", ".ו\u05B9", ".ו\u05BC", ".+ו\u05B9", ".+ו\u05BC"], to: "{NGU}\u05B0"}
-- {id: 'rule:hbo-construct', branch: pretonic, when: {pos: NOUN, feats: {Definite: Cons}, notClass: qamets-kept}, beforeStress: 1, find: "{G}{TSE}", before: [".{FULL}", ".ו\u05B9", ".ו\u05BC", ".+ו\u05B9", ".+ו\u05BC"], to: "{G}\u05B2"}  # עֲצֵי (JM § 96Ab; a guttural takes hataf patah, as the plural-series prepositions do)
-- {id: 'rule:hbo-construct', branch: pretonic, when: {pos: NOUN, feats: {Definite: Cons}, notClass: qamets-kept}, beforeStress: 1, find: "{NGU}{TSE}", before: [".{FULL}", ".ו\u05B9", ".ו\u05BC", ".+ו\u05B9", ".+ו\u05BC"], to: "{NGU}\u05B0"}
+- {id: 'rule:hbo-construct', branch: pretonic, when: {pos: NOUN, notWith: *pronouns, feats: {Definite: Cons}, notClass: qamets-kept}, beforeStress: 1, find: "{G}{QAM}", before: [".{FULL}", ".ו\u05B9", ".ו\u05BC", ".+ו\u05B9", ".+ו\u05BC"], to: "{G}\u05B2"}
+- {id: 'rule:hbo-construct', branch: pretonic, when: {pos: NOUN, notWith: *pronouns, feats: {Definite: Cons}, notClass: qamets-kept}, beforeStress: 1, find: "{NGU}{QAM}", before: [".{FULL}", ".ו\u05B9", ".ו\u05BC", ".+ו\u05B9", ".+ו\u05BC"], to: "{NGU}\u05B0"}
+- {id: 'rule:hbo-construct', branch: pretonic, when: {pos: NOUN, notWith: *pronouns, feats: {Definite: Cons}, notClass: qamets-kept}, beforeStress: 1, find: "{G}{TSE}", before: [".{FULL}", ".ו\u05B9", ".ו\u05BC", ".+ו\u05B9", ".+ו\u05BC"], to: "{G}\u05B2"}  # עֲצֵי (JM § 96Ab; a guttural takes hataf patah, as the plural-series prepositions do)
+- {id: 'rule:hbo-construct', branch: pretonic, when: {pos: NOUN, notWith: *pronouns, feats: {Definite: Cons}, notClass: qamets-kept}, beforeStress: 1, find: "{NGU}{TSE}", before: [".{FULL}", ".ו\u05B9", ".ו\u05BC", ".+ו\u05B9", ".+ו\u05BC"], to: "{NGU}\u05B0"}
 # Two shewas at a word's start that a reduction left (the construct's, the heavy suffixes', a feminine's before a
 # suffix): a segolate's first is its old patah (מַלְכֵי, מַלְכֵיהֶם, נַעֲלֵי: JM § 96A, Lambdin § 92), elsewhere hireq
 # (בִּרְכָתוֹ, דִּבְרֵיהֶם: JM § 22, 97A). REVIEW.
 - {id: 'rule:hbo-reduction', branch: segolate, when: {pos: NOUN, class: segolate}, find: "{L}{SHV}{L}{SHV}", after: ["#", "#{L}*+"], to: "{L}\u05B7{L}\u05B0"}
 - {id: 'rule:hbo-reduction', branch: segolate, when: {pos: NOUN, class: segolate}, find: "{L}{SHV}{G}{HPA}", after: ["#", "#{L}*+"], to: "{L}\u05B7{G}\u05B2"}
-- {id: 'rule:hbo-construct', branch: shewa, when: {pos: NOUN, feats: {Definite: Cons}}, find: "{L}{SHV}{L}{SHV}", at: start, to: "{L}\u05B4{L}\u05B0"}
-- {id: 'rule:hbo-construct', branch: hataf, when: {pos: NOUN, feats: {Definite: Cons}}, find: "{G}{HPA}{L}{SHV}", to: "{G}\u05B7{L}\u05B0"}
+- {id: 'rule:hbo-construct', branch: shewa, when: {pos: NOUN, notWith: *pronouns, feats: {Definite: Cons}}, find: "{L}{SHV}{L}{SHV}", at: start, to: "{L}\u05B4{L}\u05B0"}
+- {id: 'rule:hbo-construct', branch: hataf, when: {pos: NOUN, notWith: *pronouns, feats: {Definite: Cons}}, find: "{G}{HPA}{L}{SHV}", to: "{G}\u05B7{L}\u05B0"}
 - {id: 'rule:hbo-reduction', branch: shewa, when: {pos: NOUN}, find: "{L}{SHV}{L}{SHV}", after: ["#", "#{L}*+"], to: "{L}\u05B4{L}\u05B0"}
 # A feminine's construct singular, its first syllable closed, has a begadkefat after it with dagesh lene (בִּרְכַּת, Gn 28:4;
 # JM § 97A); the plural's and a suffix's shewa after it is medial, no dagesh (דִּבְרֵי, בִּרְכָתוֹ, מַלְכֵי: JM § 19, 96A). REVIEW.
-- {id: 'rule:hbo-dagesh-lene', branch: closed, when: {pos: NOUN, feats: {Definite: Cons, Number: Sing, Gender: Fem}}, find: "{BGD}*", after: ".{SHORT}{L}{SHVND}", to: "{BGD}\u05BC"}
+- {id: 'rule:hbo-dagesh-lene', branch: closed, when: {pos: NOUN, notWith: *pronouns, feats: {Definite: Cons, Number: Sing, Gender: Fem}}, find: "{BGD}*", after: ".{SHORT}{L}{SHVND}", to: "{BGD}\u05BC"}
 # A prefix that took hireq or shureq before a stem's first shewa, where a reduction has since made that shewa hireq and
 # closed the syllable, has its shewa again (בְּבִרְכַּת, וְצִדְקַת, beside בִּבְרָכָה: JM § 103b, 104c); the conjunction
 # keeps its shureq before a labial (וּבִרְכַּת). REVIEW.

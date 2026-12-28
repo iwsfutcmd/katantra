@@ -1,5 +1,5 @@
 {
- "$comment": "Realisation for Biblical Hebrew (languages/hbo/notes/rules.md; spec/rules.md). realise/hbo-engine runs on zz, an invented fixture language given whole, for what the engine gained with hbo's rules: a lexeme's form that holds only before something in its token (`before`: a stem before a suffixed pronoun), a rewrite that holds only of a token in a context (`when: {context}`: bound by a maqaf, pause), and a cell's free forms realised in a token (`variant` takes one of `free`: ADR 0145, both accepted, the first shown). realise/hbo runs hbo's own rules and lexicon (languages/hbo/language.yaml, lexemes.yaml) with `spellings: false`, as the compiler's check of the tokens does: one vector or more per branch of every rule, each a form the course writes (its item in the note). Since hbo merges lexemes (ADR 0158, 2026-11-29), a token's verb form, person, number and gender, an adjective's agreement and a noun's number and state are the lexemes that bring them (qatal, weqatal, yiqtol, wayyiqtol, jus, coh, impv, inf, infabs, ptc, pass; perf-*, impf-*, *.verb; fs, mp, fp, ms; sg, pl, du, cons), and a constructed cell is realised through them: every expected form is unchanged; the realisation rules' steps are gone, merging a lexeme being no rule, and the rewrites' stay.",
+ "$comment": "Realisation for Biblical Hebrew (languages/hbo/notes/rules.md; spec/rules.md). realise/hbo-engine runs on zz, an invented fixture language given whole, for what the engine gained with hbo's rules: a lexeme's form that holds only before something in its token (`before`: a stem before a suffixed pronoun), a rewrite that holds only of a token in a context (`when: {context}`: bound by a maqaf, pause), and a cell's free forms realised in a token (`variant` takes one of `free`: ADR 0145, both accepted, the first shown). realise/hbo runs hbo's own rules and lexicon (languages/hbo/language.yaml, lexemes.yaml) with `spellings: false`, as the compiler's check of the tokens does: one vector or more per branch of every rule, each a form the course writes (its item in the note). Since hbo merges lexemes (ADR 0158, 2026-11-29), a token's verb form, person, number and gender, an adjective's agreement and a noun's number and state are the lexemes that bring them (qatal, weqatal, yiqtol, wayyiqtol, jus, coh, impv, inf, infabs, ptc, pass; perf-*, impf-*, *.verb; fs, mp, fp, ms; sg, pl, du; bound to the next noun or to a pronoun sg.cons, pl.cons, du.cons), and a constructed cell is realised through them: every expected form is unchanged; the realisation rules' steps are gone, merging a lexeme being no rule, and the rewrites' stay.",
  "vectors": [
   {
    "id": "realise/hbo-engine/before/holds",
@@ -6992,7 +6992,7 @@
       "lexeme": "lexeme:wayyiqtol"
      },
      {
-      "lexeme": "lexeme:impf-3"
+      "lexeme": "lexeme:impf-3fp"
      },
      {
       "lexeme": "lexeme:dibber",
@@ -7111,7 +7111,7 @@
       "lexeme": "lexeme:wayyiqtol"
      },
      {
-      "lexeme": "lexeme:impf-3"
+      "lexeme": "lexeme:impf-3fp"
      },
      {
       "lexeme": "lexeme:dibber",
@@ -7206,6 +7206,10 @@
       {
        "rule": "rule:hbo-dagesh-lene",
        "branch": "closed"
+      },
+      {
+       "rule": "rule:hbo-weqatal",
+       "branch": "stress"
       },
       {
        "rule": "rule:hbo-stress",
@@ -7312,6 +7316,10 @@
       {
        "rule": "rule:hbo-dagesh-lene",
        "branch": "closed"
+      },
+      {
+       "rule": "rule:hbo-weqatal",
+       "branch": "stress"
       },
       {
        "rule": "rule:hbo-stress",
@@ -7845,10 +7853,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:sg"
-     },
-     {
-      "lexeme": "lexeme:cons"
+      "lexeme": "lexeme:sg.cons"
      }
     ]
    },
@@ -8936,10 +8941,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:sg"
-     },
-     {
-      "lexeme": "lexeme:cons"
+      "lexeme": "lexeme:sg.cons"
      }
     ],
     "context": [
@@ -9456,6 +9458,10 @@
       {
        "rule": "rule:hbo-dagesh-lene",
        "branch": "closed"
+      },
+      {
+       "rule": "rule:hbo-weqatal",
+       "branch": "stress"
       },
       {
        "rule": "rule:hbo-stress",
@@ -10287,7 +10293,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:sg"
+      "lexeme": "lexeme:sg.cons"
      },
      {
       "lexeme": "lexeme:sfx-2ms"
@@ -10687,9 +10693,13 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "אֵלֶ֫+יךָ",
+     "form": "אֵלֶ֫י+ךָ",
      "status": "given",
      "steps": [
+      {
+       "rule": "rule:hbo-ay",
+       "branch": "segol"
+      },
       {
        "rule": "rule:hbo-stress",
        "branch": "stress"
@@ -10718,9 +10728,13 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "אֲלֵ+יהֶ֫ם",
+     "form": "אֲלֵי+הֶ֫ם",
      "status": "given",
      "steps": [
+      {
+       "rule": "rule:hbo-ay",
+       "branch": "tsere"
+      },
       {
        "rule": "rule:hbo-stress",
        "branch": "stress"
@@ -10753,9 +10767,13 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "עָלָ֫+יו",
+     "form": "עָלָ֫י+ו",
      "status": "given",
      "steps": [
+      {
+       "rule": "rule:hbo-ay",
+       "branch": "qamets"
+      },
       {
        "rule": "rule:hbo-pretonic",
        "branch": "lengthening"
@@ -10784,9 +10802,13 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "עָלַ֫+י",
+     "form": "עָלַ֫י+",
      "status": "given",
      "steps": [
+      {
+       "rule": "rule:hbo-ay",
+       "branch": "once"
+      },
       {
        "rule": "rule:hbo-stress",
        "branch": "stress"
@@ -10819,9 +10841,13 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "עֲלֵ+יהֶ֫ם",
+     "form": "עֲלֵי+הֶ֫ם",
      "status": "given",
      "steps": [
+      {
+       "rule": "rule:hbo-ay",
+       "branch": "tsere"
+      },
       {
        "rule": "rule:hbo-stress",
        "branch": "stress"
@@ -10885,12 +10911,16 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "אַחֲרָ֫+יִך",
+     "form": "אַחֲרָ֫יִ+ך",
      "status": "given",
      "free": [
       "אַחֲרֵי"
      ],
      "steps": [
+      {
+       "rule": "rule:hbo-ay",
+       "branch": "hireq"
+      },
       {
        "rule": "rule:hbo-pause",
        "branch": "lengthening"
@@ -10982,10 +11012,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:pl"
-     },
-     {
-      "lexeme": "lexeme:cons"
+      "lexeme": "lexeme:pl.cons"
      }
     ]
    },
@@ -11032,10 +11059,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:sg"
-     },
-     {
-      "lexeme": "lexeme:cons"
+      "lexeme": "lexeme:sg.cons"
      }
     ]
    },
@@ -11078,10 +11102,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:sg"
-     },
-     {
-      "lexeme": "lexeme:cons"
+      "lexeme": "lexeme:sg.cons"
      }
     ]
    },
@@ -11094,6 +11115,10 @@
       {
        "rule": "rule:hbo-construct",
        "branch": "diphthong"
+      },
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
       }
      ]
     }
@@ -11115,10 +11140,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:sg"
-     },
-     {
-      "lexeme": "lexeme:cons"
+      "lexeme": "lexeme:sg.cons"
      }
     ]
    },
@@ -11157,7 +11179,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:sg"
+      "lexeme": "lexeme:sg.cons"
      },
      {
       "lexeme": "lexeme:sfx-3fs"
@@ -11195,7 +11217,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:sg"
+      "lexeme": "lexeme:sg.cons"
      },
      {
       "lexeme": "lexeme:sfx-3ms"
@@ -11237,7 +11259,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:sg"
+      "lexeme": "lexeme:sg.cons"
      },
      {
       "lexeme": "lexeme:sfx-3ms"
@@ -11275,7 +11297,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:sg"
+      "lexeme": "lexeme:sg.cons"
      },
      {
       "lexeme": "lexeme:sfx-2ms"
@@ -11313,7 +11335,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:sg"
+      "lexeme": "lexeme:sg.cons"
      },
      {
       "lexeme": "lexeme:sfx-1cs"
@@ -11393,7 +11415,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:pl"
+      "lexeme": "lexeme:pl.cons"
      },
      {
       "lexeme": "lexeme:sfx-2ms"
@@ -11407,8 +11429,8 @@
      "status": "given",
      "steps": [
       {
-       "rule": "rule:hbo-plural-suffix",
-       "branch": "plural"
+       "rule": "rule:hbo-ay",
+       "branch": "segol"
       },
       {
        "rule": "rule:hbo-stress",
@@ -11435,7 +11457,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:sg"
+      "lexeme": "lexeme:sg.cons"
      },
      {
       "lexeme": "lexeme:sfx-1cp"
@@ -11449,8 +11471,12 @@
      "status": "given",
      "steps": [
       {
-       "rule": "rule:hbo-plural-suffix",
-       "branch": "plural"
+       "rule": "rule:hbo-ay",
+       "branch": "im"
+      },
+      {
+       "rule": "rule:hbo-ay",
+       "branch": "tsere"
       },
       {
        "rule": "rule:hbo-stress",
@@ -11473,7 +11499,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:pl"
+      "lexeme": "lexeme:pl.cons"
      },
      {
       "lexeme": "lexeme:sfx-2ms"
@@ -11487,8 +11513,12 @@
      "status": "listed",
      "steps": [
       {
-       "rule": "rule:hbo-plural-suffix",
-       "branch": "plural"
+       "rule": "rule:hbo-ay",
+       "branch": "im"
+      },
+      {
+       "rule": "rule:hbo-ay",
+       "branch": "segol"
       },
       {
        "rule": "rule:hbo-stress",
@@ -11512,7 +11542,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:du"
+      "lexeme": "lexeme:du.cons"
      },
      {
       "lexeme": "lexeme:sfx-2ms"
@@ -11526,8 +11556,8 @@
      "status": "given",
      "steps": [
       {
-       "rule": "rule:hbo-plural-suffix",
-       "branch": "dual"
+       "rule": "rule:hbo-ay",
+       "branch": "segol"
       },
       {
        "rule": "rule:hbo-segolate",
@@ -11554,7 +11584,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:sg"
+      "lexeme": "lexeme:sg.cons"
      },
      {
       "lexeme": "lexeme:sfx-1cs"
@@ -11571,8 +11601,12 @@
      "status": "given",
      "steps": [
       {
-       "rule": "rule:hbo-plural-suffix",
-       "branch": "plural"
+       "rule": "rule:hbo-ay",
+       "branch": "im"
+      },
+      {
+       "rule": "rule:hbo-ay",
+       "branch": "once"
       },
       {
        "rule": "rule:hbo-stress",
@@ -11599,7 +11633,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:sg"
+      "lexeme": "lexeme:sg.cons"
      },
      {
       "lexeme": "lexeme:sfx-2ms"
@@ -11644,7 +11678,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:sg"
+      "lexeme": "lexeme:sg.cons"
      },
      {
       "lexeme": "lexeme:sfx-1cs"
@@ -11682,7 +11716,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:sg"
+      "lexeme": "lexeme:sg.cons"
      },
      {
       "lexeme": "lexeme:sfx-2ms"
@@ -11759,7 +11793,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:pl"
+      "lexeme": "lexeme:pl.cons"
      },
      {
       "lexeme": "lexeme:sfx-2ms"
@@ -11773,8 +11807,8 @@
      "status": "given",
      "steps": [
       {
-       "rule": "rule:hbo-plural-suffix",
-       "branch": "plural"
+       "rule": "rule:hbo-ay",
+       "branch": "segol"
       },
       {
        "rule": "rule:hbo-segolate",
@@ -11832,7 +11866,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:sg"
+      "lexeme": "lexeme:sg.cons"
      },
      {
       "lexeme": "lexeme:sfx-2fs"
@@ -11874,7 +11908,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:sg"
+      "lexeme": "lexeme:sg.cons"
      },
      {
       "lexeme": "lexeme:sfx-3ms"
@@ -11912,7 +11946,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:du"
+      "lexeme": "lexeme:du.cons"
      },
      {
       "lexeme": "lexeme:sfx-3ms"
@@ -11926,8 +11960,8 @@
      "status": "given",
      "steps": [
       {
-       "rule": "rule:hbo-plural-suffix",
-       "branch": "dual"
+       "rule": "rule:hbo-ay",
+       "branch": "qamets"
       },
       {
        "rule": "rule:hbo-diphthong",
@@ -11950,7 +11984,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:sg"
+      "lexeme": "lexeme:sg.cons"
      },
      {
       "lexeme": "lexeme:sfx-1cs"
@@ -11963,6 +11997,10 @@
      "form": "בְןִ֫+י",
      "status": "given",
      "steps": [
+      {
+       "rule": "rule:hbo-construct",
+       "branch": "same"
+      },
       {
        "rule": "rule:hbo-short-tsere",
        "branch": "suffix"
@@ -11988,7 +12026,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:sg"
+      "lexeme": "lexeme:sg.cons"
      },
      {
       "lexeme": "lexeme:sfx-2ms"
@@ -12001,6 +12039,10 @@
      "form": "בִןְ+ךָ֫",
      "status": "given",
      "steps": [
+      {
+       "rule": "rule:hbo-construct",
+       "branch": "same"
+      },
       {
        "rule": "rule:hbo-short-tsere",
        "branch": "suffix"
@@ -12030,7 +12072,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:sg"
+      "lexeme": "lexeme:sg.cons"
      },
      {
       "lexeme": "lexeme:sfx-2ms"
@@ -12046,6 +12088,10 @@
      "form": "שְׁםֶ֫+ךָ",
      "status": "given",
      "steps": [
+      {
+       "rule": "rule:hbo-construct",
+       "branch": "same"
+      },
       {
        "rule": "rule:hbo-pause",
        "branch": "ekha"
@@ -12071,7 +12117,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:sg"
+      "lexeme": "lexeme:sg.cons"
      },
      {
       "lexeme": "lexeme:sfx-2ms"
@@ -12222,7 +12268,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:sg"
+      "lexeme": "lexeme:sg.cons"
      },
      {
       "lexeme": "lexeme:sfx-1cs"
@@ -12268,7 +12314,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:sg"
+      "lexeme": "lexeme:sg.cons"
      },
      {
       "lexeme": "lexeme:sfx-3ms"
@@ -13485,7 +13531,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:sg"
+      "lexeme": "lexeme:sg.cons"
      },
      {
       "lexeme": "lexeme:sfx-2fs"
@@ -13499,8 +13545,12 @@
      "status": "given",
      "steps": [
       {
-       "rule": "rule:hbo-plural-suffix",
-       "branch": "plural"
+       "rule": "rule:hbo-ay",
+       "branch": "im"
+      },
+      {
+       "rule": "rule:hbo-ay",
+       "branch": "hireq"
       }
      ]
     }
@@ -13962,6 +14012,10 @@
        "branch": "closed"
       },
       {
+       "rule": "rule:hbo-weqatal",
+       "branch": "stress"
+      },
+      {
        "rule": "rule:hbo-stress",
        "branch": "stress"
       }
@@ -14245,7 +14299,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:sg"
+      "lexeme": "lexeme:sg.cons"
      },
      {
       "lexeme": "lexeme:sfx-2ms"
@@ -14255,7 +14309,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "אָבִ֫+יךָ",
+     "form": "אָבִ֫+י+ךָ",
      "status": "given",
      "steps": [
       {
@@ -14741,12 +14795,16 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "שְׁנֵ֫+יהֶם",
+     "form": "שְׁנֵי+הֶ֫ם",
      "status": "given",
      "steps": [
       {
-       "rule": "rule:hbo-plural-suffix",
-       "branch": "dual"
+       "rule": "rule:hbo-ay",
+       "branch": "tsere"
+      },
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
       }
      ]
     }
@@ -15117,7 +15175,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:sg"
+      "lexeme": "lexeme:sg.cons"
      },
      {
       "lexeme": "lexeme:sfx-2ms"
@@ -15506,10 +15564,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:pl"
-     },
-     {
-      "lexeme": "lexeme:cons"
+      "lexeme": "lexeme:pl.cons"
      }
     ]
    },
@@ -15548,10 +15603,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:sg"
-     },
-     {
-      "lexeme": "lexeme:cons"
+      "lexeme": "lexeme:sg.cons"
      }
     ]
    },
@@ -15598,7 +15650,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:sg"
+      "lexeme": "lexeme:sg.cons"
      },
      {
       "lexeme": "lexeme:sfx-3ms"
@@ -15644,10 +15696,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:pl"
-     },
-     {
-      "lexeme": "lexeme:cons"
+      "lexeme": "lexeme:pl.cons"
      }
     ]
    },
@@ -15694,7 +15743,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:pl"
+      "lexeme": "lexeme:pl.cons"
      },
      {
       "lexeme": "lexeme:sfx-3mp"
@@ -15708,8 +15757,8 @@
      "status": "given",
      "steps": [
       {
-       "rule": "rule:hbo-plural-suffix",
-       "branch": "plural"
+       "rule": "rule:hbo-ay",
+       "branch": "tsere"
       },
       {
        "rule": "rule:hbo-segolate",
@@ -15744,7 +15793,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:pl"
+      "lexeme": "lexeme:pl.cons"
      },
      {
       "lexeme": "lexeme:sfx-3mp"
@@ -15758,8 +15807,8 @@
      "status": "given",
      "steps": [
       {
-       "rule": "rule:hbo-plural-suffix",
-       "branch": "plural"
+       "rule": "rule:hbo-ay",
+       "branch": "tsere"
       },
       {
        "rule": "rule:hbo-stress",
@@ -15794,7 +15843,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:pl"
+      "lexeme": "lexeme:pl.cons"
      },
      {
       "lexeme": "lexeme:sfx-3mp"
@@ -15808,8 +15857,12 @@
      "status": "listed",
      "steps": [
       {
-       "rule": "rule:hbo-plural-suffix",
-       "branch": "plural"
+       "rule": "rule:hbo-ay",
+       "branch": "im"
+      },
+      {
+       "rule": "rule:hbo-ay",
+       "branch": "tsere"
       },
       {
        "rule": "rule:hbo-stress",
@@ -15839,10 +15892,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:sg"
-     },
-     {
-      "lexeme": "lexeme:cons"
+      "lexeme": "lexeme:sg.cons"
      }
     ]
    },
@@ -15893,7 +15943,7 @@
     "spellings": false,
     "lexemes": [
      {
-      "lexeme": "lexeme:impf-3"
+      "lexeme": "lexeme:impf-3fp"
      },
      {
       "lexeme": "lexeme:halakh",
@@ -15933,7 +15983,7 @@
       "lexeme": "lexeme:wayyiqtol"
      },
      {
-      "lexeme": "lexeme:impf-3"
+      "lexeme": "lexeme:impf-3fp"
      },
      {
       "lexeme": "lexeme:halakh",
@@ -16017,7 +16067,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:sg"
+      "lexeme": "lexeme:sg.cons"
      },
      {
       "lexeme": "lexeme:sfx-3ms"
@@ -16412,7 +16462,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:du"
+      "lexeme": "lexeme:du.cons"
      },
      {
       "lexeme": "lexeme:sfx-3mp"
@@ -16422,9 +16472,13 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "יְדֵ+יהֶ֫ם",
+     "form": "יְדֵ+י+הֶ֫ם",
      "status": "given",
      "steps": [
+      {
+       "rule": "rule:hbo-ay",
+       "branch": "tsere"
+      },
       {
        "rule": "rule:hbo-stress",
        "branch": "stress"
@@ -17450,7 +17504,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:sg"
+      "lexeme": "lexeme:sg.cons"
      },
      {
       "lexeme": "lexeme:sfx-1cs"
@@ -17488,7 +17542,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:sg"
+      "lexeme": "lexeme:sg.cons"
      },
      {
       "lexeme": "lexeme:sfx-2ms"
@@ -17526,7 +17580,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:sg"
+      "lexeme": "lexeme:sg.cons"
      },
      {
       "lexeme": "lexeme:sfx-2ms"
@@ -17567,7 +17621,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:sg"
+      "lexeme": "lexeme:sg.cons"
      },
      {
       "lexeme": "lexeme:sfx-2fs"
@@ -17605,7 +17659,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:sg"
+      "lexeme": "lexeme:sg.cons"
      },
      {
       "lexeme": "lexeme:sfx-3ms"
@@ -17643,7 +17697,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:sg"
+      "lexeme": "lexeme:sg.cons"
      },
      {
       "lexeme": "lexeme:sfx-3fs"
@@ -17696,7 +17750,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:sg"
+      "lexeme": "lexeme:sg.cons"
      },
      {
       "lexeme": "lexeme:sfx-3fs"
@@ -17749,7 +17803,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:sg"
+      "lexeme": "lexeme:sg.cons"
      },
      {
       "lexeme": "lexeme:sfx-1cp"
@@ -17783,7 +17837,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:sg"
+      "lexeme": "lexeme:sg.cons"
      },
      {
       "lexeme": "lexeme:sfx-2mp"
@@ -17821,7 +17875,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:sg"
+      "lexeme": "lexeme:sg.cons"
      },
      {
       "lexeme": "lexeme:sfx-3ms"
@@ -17859,7 +17913,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:sg"
+      "lexeme": "lexeme:sg.cons"
      },
      {
       "lexeme": "lexeme:sfx-3mp"
@@ -17897,10 +17951,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:sg"
-     },
-     {
-      "lexeme": "lexeme:cons"
+      "lexeme": "lexeme:sg.cons"
      }
     ]
    },
@@ -17939,7 +17990,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:sg"
+      "lexeme": "lexeme:sg.cons"
      },
      {
       "lexeme": "lexeme:sfx-2ms"
@@ -17952,6 +18003,10 @@
      "form": "רוּחֲ+ךָ֫",
      "status": "given",
      "steps": [
+      {
+       "rule": "rule:hbo-construct",
+       "branch": "same"
+      },
       {
        "rule": "rule:hbo-hataf",
        "branch": "guttural"
@@ -17977,7 +18032,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:sg"
+      "lexeme": "lexeme:sg.cons"
      },
      {
       "lexeme": "lexeme:sfx-2mp"
@@ -17990,6 +18045,10 @@
      "form": "כֹחֲ+כֶ֫ם",
      "status": "given",
      "steps": [
+      {
+       "rule": "rule:hbo-construct",
+       "branch": "same"
+      },
       {
        "rule": "rule:hbo-hataf",
        "branch": "guttural"
@@ -18359,7 +18418,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:sg"
+      "lexeme": "lexeme:sg.cons"
      },
      {
       "lexeme": "lexeme:sfx-1cs"
@@ -18397,7 +18456,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:sg"
+      "lexeme": "lexeme:sg.cons"
      },
      {
       "lexeme": "lexeme:sfx-2ms"
@@ -18435,7 +18494,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:sg"
+      "lexeme": "lexeme:sg.cons"
      },
      {
       "lexeme": "lexeme:sfx-1cs"
@@ -18741,7 +18800,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:sg"
+      "lexeme": "lexeme:sg.cons"
      },
      {
       "lexeme": "lexeme:sfx-1cs"
@@ -18790,7 +18849,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:sg"
+      "lexeme": "lexeme:sg.cons"
      },
      {
       "lexeme": "lexeme:sfx-1cs"
@@ -18964,7 +19023,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:sg"
+      "lexeme": "lexeme:sg.cons"
      },
      {
       "lexeme": "lexeme:sfx-3mp"
@@ -18977,6 +19036,10 @@
      "form": "כֻלָּ֫+ם",
      "status": "given",
      "steps": [
+      {
+       "rule": "rule:hbo-construct",
+       "branch": "same"
+      },
       {
        "rule": "rule:hbo-geminate",
        "branch": "qubuts"
@@ -19006,7 +19069,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:sg"
+      "lexeme": "lexeme:sg.cons"
      },
      {
       "lexeme": "lexeme:sfx-1cp"
@@ -19019,6 +19082,10 @@
      "form": "כֻלָּ֫+נוּ",
      "status": "given",
      "steps": [
+      {
+       "rule": "rule:hbo-construct",
+       "branch": "same"
+      },
       {
        "rule": "rule:hbo-geminate",
        "branch": "qubuts"
@@ -19044,10 +19111,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:sg"
-     },
-     {
-      "lexeme": "lexeme:cons"
+      "lexeme": "lexeme:sg.cons"
      }
     ]
    },
@@ -19365,10 +19429,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:sg"
-     },
-     {
-      "lexeme": "lexeme:cons"
+      "lexeme": "lexeme:sg.cons"
      }
     ]
    },
@@ -19394,7 +19455,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:sg"
+      "lexeme": "lexeme:sg.cons"
      },
      {
       "lexeme": "lexeme:sfx-2ms"
@@ -20906,7 +20967,6 @@
       }
      ],
      "allomorphs": [
-      "lexeme:impf-3|else",
       "lexeme:mp.verb|form=ـוּ"
      ],
      "morphs": [
@@ -20975,7 +21035,6 @@
       }
      ],
      "allomorphs": [
-      "lexeme:impf-3|else",
       "lexeme:mp.verb|form=ـוּ"
      ],
      "morphs": [
@@ -21106,7 +21165,6 @@
       }
      ],
      "allomorphs": [
-      "lexeme:impf-3|else",
       "lexeme:mp.verb|form=ـוּ"
      ],
      "morphs": [
@@ -21183,7 +21241,6 @@
       }
      ],
      "allomorphs": [
-      "lexeme:impf-3|else",
       "lexeme:mp.verb|form=ـוּ"
      ],
      "morphs": [
@@ -21260,7 +21317,6 @@
       }
      ],
      "allomorphs": [
-      "lexeme:impf-3|else",
       "lexeme:mp.verb|form=ـוּ"
      ],
      "morphs": [
@@ -22585,9 +22641,6 @@
        "branch": "double"
       }
      ],
-     "allomorphs": [
-      "lexeme:impf-3|else"
-     ],
      "morphs": [
       {
        "lexeme": "lexeme:wayyiqtol",
@@ -22709,9 +22762,6 @@
      "form": "וַ+יְ+בָ֫רֶכ",
      "status": "given",
      "steps": [],
-     "allomorphs": [
-      "lexeme:impf-3|else"
-     ],
      "morphs": [
       {
        "lexeme": "lexeme:wayyiqtol",
@@ -23174,7 +23224,6 @@
       }
      ],
      "allomorphs": [
-      "lexeme:impf-3|else",
       "lexeme:mp.verb|form=ـוּ"
      ],
      "morphs": [
@@ -23243,7 +23292,6 @@
       }
      ],
      "allomorphs": [
-      "lexeme:impf-3|else",
       "lexeme:mp.verb|form=ـוּ"
      ],
      "morphs": [
@@ -23481,9 +23529,6 @@
        "branch": "stress"
       }
      ],
-     "allomorphs": [
-      "lexeme:impf-3|else"
-     ],
      "morphs": [
       {
        "lexeme": "lexeme:wayyiqtol",
@@ -23614,9 +23659,6 @@
        "branch": "stress"
       }
      ],
-     "allomorphs": [
-      "lexeme:impf-3|else"
-     ],
      "morphs": [
       {
        "lexeme": "lexeme:wayyiqtol",
@@ -23681,9 +23723,6 @@
        "rule": "rule:hbo-wayyiqtol",
        "branch": "double"
       }
-     ],
-     "allomorphs": [
-      "lexeme:impf-3|else"
      ],
      "morphs": [
       {
@@ -23750,9 +23789,6 @@
        "branch": "stress"
       }
      ],
-     "allomorphs": [
-      "lexeme:impf-3|else"
-     ],
      "morphs": [
       {
        "lexeme": "lexeme:impf-3",
@@ -23816,9 +23852,6 @@
        "rule": "rule:hbo-stress",
        "branch": "stress"
       }
-     ],
-     "allomorphs": [
-      "lexeme:impf-3|else"
      ],
      "morphs": [
       {
@@ -23885,7 +23918,6 @@
       }
      ],
      "allomorphs": [
-      "lexeme:impf-3|else",
       "lexeme:mp.verb|form=ـוּ"
      ],
      "morphs": [
@@ -24076,7 +24108,6 @@
       }
      ],
      "allomorphs": [
-      "lexeme:impf-3|else",
       "lexeme:mp.verb|form=ـוּ"
      ],
      "morphs": [
@@ -24207,9 +24238,8 @@
       }
      ],
      "allomorphs": [
-      "lexeme:impf-3|else",
       "lexeme:mp.verb|form=ـוּ",
-      "lexeme:sfx-2ms|else"
+      "lexeme:sfx-2ms|form=ךָ֤"
      ],
      "morphs": [
       {
@@ -24414,8 +24444,8 @@
       }
      ],
      "allomorphs": [
-      "lexeme:perf-1cs|form=תִי",
-      "lexeme:sfx-3ms|after.endsIn={L}{FULL}י"
+      "lexeme:perf-1cs|before.startsIn=[א-ת]",
+      "lexeme:sfx-3ms|form=ו"
      ],
      "morphs": [
       {
@@ -24476,13 +24506,17 @@
      "status": "given",
      "steps": [
       {
+       "rule": "rule:hbo-weqatal",
+       "branch": "stress"
+      },
+      {
        "rule": "rule:hbo-stress",
        "branch": "stress"
       }
      ],
      "allomorphs": [
-      "lexeme:perf-1cs|form=תִי",
-      "lexeme:sfx-2ms|else"
+      "lexeme:perf-1cs|else",
+      "lexeme:sfx-2ms|form=ךָ֤"
      ],
      "morphs": [
       {
@@ -24624,7 +24658,6 @@
       }
      ],
      "allomorphs": [
-      "lexeme:impf-3|else",
       "lexeme:mp.verb|form=ـוּ֤"
      ],
      "morphs": [
@@ -24690,9 +24723,6 @@
        "rule": "rule:hbo-wayyiqtol",
        "branch": "double"
       }
-     ],
-     "allomorphs": [
-      "lexeme:impf-3|else"
      ],
      "morphs": [
       {
@@ -24771,7 +24801,6 @@
       }
      ],
      "allomorphs": [
-      "lexeme:impf-3|else",
       "lexeme:mp.verb|form=ـוּ",
       "lexeme:sfx-3mp|else"
      ],
@@ -24810,6 +24839,431 @@
     }
    },
    "note": "וַיְבִיאוּם, 3 times"
+  },
+  {
+   "id": "realise/hbo/own/construct-i",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:av",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:sg.cons"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "אֲבִ֫+י",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      },
+      {
+       "rule": "rule:hbo-construct",
+       "branch": "pretonic"
+      }
+     ]
+    }
+   },
+   "note": "אֲבִי (Gn 9:18): the construct of 'father' is its own ending -î, brought by sg.cons (JM § 98b)."
+  },
+  {
+   "id": "realise/hbo/own/ay-stored-plural",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:ish",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:pl.cons"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "אַנְשֵׁ֫י",
+     "status": "listed",
+     "steps": [
+      {
+       "rule": "rule:hbo-ay",
+       "branch": "im"
+      },
+      {
+       "rule": "rule:hbo-construct",
+       "branch": "plural"
+      },
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      },
+      {
+       "rule": "rule:hbo-construct",
+       "branch": "pretonic"
+      },
+      {
+       "rule": "rule:hbo-construct",
+       "branch": "hataf"
+      }
+     ]
+    }
+   },
+   "note": "אַנְשֵׁי: a stored plural's -îm goes before pl.cons's -ay, which is -ê at the end of the word (JM § 92, 99)."
+  },
+  {
+   "id": "realise/hbo/own/ay-segol",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:davar",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:pl.cons"
+     },
+     {
+      "lexeme": "lexeme:sfx-3fs"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "דְבָרֶ֫+י+הָ",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-ay",
+       "branch": "segol"
+      },
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      },
+      {
+       "rule": "rule:hbo-reduction",
+       "branch": "propretonic"
+      }
+     ]
+    }
+   },
+   "note": "דְּבָרֶיהָ: -ay is -e- before -hā (JM § 94)."
+  },
+  {
+   "id": "realise/hbo/own/ay-ot",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:behemah",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:pl.cons"
+     },
+     {
+      "lexeme": "lexeme:sfx-2ms"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "בְהֵמ+וֹתֶ֫י+ךָ",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-feminine-plural",
+       "branch": "plural"
+      },
+      {
+       "rule": "rule:hbo-ay",
+       "branch": "segol"
+      },
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ]
+    }
+   },
+   "note": "בהמותיך: a feminine's plural before a pronoun is -ôṯay-, the same ending as the masculine's (JM § 94)."
+  },
+  {
+   "id": "realise/hbo/own/ay-gentilic",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:pelishti",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:pl.cons"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "פְלִשְׁתִּיֵּ֫+י",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-construct",
+       "branch": "plural"
+      },
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ]
+    }
+   },
+   "note": "פְּלִשְׁתִּיֵּי: the yod of -î doubled before pl.cons."
+  },
+  {
+   "id": "realise/hbo/own/dual",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:yad",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:du.cons"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "יְדֵ֫+י",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-construct",
+       "branch": "plural"
+      },
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      },
+      {
+       "rule": "rule:hbo-construct",
+       "branch": "pretonic"
+      }
+     ]
+    }
+   },
+   "note": "יְדֵי: du.cons has the plural's sounds (JM § 92)."
+  },
+  {
+   "id": "realise/hbo/own/impf-3fp",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:impf-3fp"
+     },
+     {
+      "lexeme": "lexeme:dibber",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:yiqtol"
+     },
+     {
+      "lexeme": "lexeme:fp.verb"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "תְ+דַבֵּ֫רְ+נָה",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ]
+    }
+   },
+   "note": "תְּדַבֵּרְנָה: 'they' said of women is t-, a lexeme of its own (JM § 44c)."
+  },
+  {
+   "id": "realise/hbo/own/impf-3-not-fp",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:impf-3"
+     },
+     {
+      "lexeme": "lexeme:dibber",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:yiqtol"
+     },
+     {
+      "lexeme": "lexeme:fp.verb"
+     }
+    ]
+   },
+   "expected": {
+    "ok": false,
+    "error": {
+     "kind": "attach",
+     "lexeme": "lexeme:impf-3",
+     "lacks": [
+      "Tense",
+      "lexeme:fp.verb"
+     ]
+    }
+   },
+   "note": "yi- does not stand with -nâ: that is impf-3fp's."
+  },
+  {
+   "id": "realise/hbo/own/absolute-pronoun",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:davar",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:sg"
+     },
+     {
+      "lexeme": "lexeme:sfx-2ms"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "דְבָרְ+ךָ֫",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      },
+      {
+       "rule": "rule:hbo-reduction",
+       "branch": "propretonic"
+      }
+     ],
+     "missing": [
+      "Definite"
+     ]
+    }
+   },
+   "note": "a pronoun goes onto the bound state: with the plain singular the word lacks its state (Definite)."
+  },
+  {
+   "id": "realise/hbo/own/article-bound",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:ha"
+     },
+     {
+      "lexeme": "lexeme:davar",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:pl.cons"
+     }
+    ]
+   },
+   "expected": {
+    "ok": false,
+    "error": {
+     "kind": "twice",
+     "feature": "Definite",
+     "lexemes": [
+      "lexeme:ha",
+      "lexeme:pl.cons"
+     ]
+    }
+   },
+   "note": "the article and the bound state do not meet: both say Definite (JM § 137b)."
+  },
+  {
+   "id": "realise/hbo/own/i-hu",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:impf-2"
+     },
+     {
+      "lexeme": "lexeme:shamar",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:yiqtol"
+     },
+     {
+      "lexeme": "lexeme:fs.verb"
+     },
+     {
+      "lexeme": "lexeme:sfx-3ms"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "תִ+שְׁמְרִ֫+י+הוּ",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ]
+    }
+   },
+   "note": "tišmərîhû: after the ending -î 'him' is -hû, as after -û (JM § 61-62)."
   }
  ]
 }

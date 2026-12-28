@@ -178,7 +178,7 @@ merges onto its head's phrase as a lexeme merges onto its word, by its part of s
   takes a plural adjective (JM § 148a).
 - A subordinating conjunction (כִּי, אֲשֶׁר) begins a clause of its own (\`clause\`).
 - The construct (government of the next noun, JM § 129) is not stated as a phrase yet: the construct is a lexeme of its
-  word (\`cons\`), and the noun after it agrees with nothing. ADR 0084's word-order variants stay listed by hand.
+  word (\`sg.cons\`, \`pl.cons\`), and the noun after it agrees with nothing. ADR 0084's word-order variants stay listed by hand.
 
 To try one, open Nabu's phrase explorer in debug mode (the course's Data pages link it), or write the phrase in this page's
 shorthand into its address: \`#/hbo/hbo-Hebr/tiberian/phrases/w=hu>2:nsubj *shamar,qatal,perf-3ms\` (words apart by
@@ -257,13 +257,13 @@ const FOUND = [
     "wayyiqtol,impf-3,*halakh,ms.verb avram ke,*asher *dibber,qatal,perf-3ms *el,sfx-3ms yhwh",
     "two clauses, two subjects, by the verbs' frames (ADR 0186); a preposition with a suffix takes no other noun",
   ],
-  ["s.02.32", "*ruach,sg,cons *elohim,sg *rachaf,ptc,fs", "a noun subject beside its participle"],
+  ["s.02.32", "*ruach,sg.cons *elohim,sg *rachaf,ptc,fs", "a noun subject beside its participle"],
   ["frame-et", "*bara,qatal,perf-3ms *elohim,sg et ha,*shamayim,pl", "what stands after אֵת is the object, so the other is the subject"],
   ["frame-definite", "wayyiqtol,impf-3,*matsa,ms.verb ha,*ish,sg", "a definite noun with no אֵת is no object"],
   ["frame-bare", "*natan,qatal,perf-3ms *lechem,sg le,ha,*sus,sg", "an indefinite object, and who is given it"],
   ["frame-suffix", "wayyiqtol,impf-3,*matsa,ms.verb,sfx-3ms *ish,sg", "the suffix is the object, so the noun is the subject"],
-  ["frame-construct", "ha,*am,sg *shama,qatal,perf-3ms et *qol,sg,cons ha,*melekh,sg", "a noun after a construct is its owner, no subject"],
-  ["frame-apposition", "weqatal,*ahav,perf-2ms et yhwh *elohim,sg,sfx-2ms", "a second noun beside the object says more of it: not found"],
+  ["frame-construct", "ha,*am,sg *shama,qatal,perf-3ms et *qol,sg.cons ha,*melekh,sg", "a noun after a construct is its owner, no subject"],
+  ["frame-apposition", "weqatal,*ahav,perf-2ms et yhwh *elohim,sg.cons,sfx-2ms", "a second noun beside the object says more of it: not found"],
   ["frame-infinitive", "wayyiqtol,impf-3,*qum,ms.verb yonah le,*barach,inf", "an infinitive has no subject of its own"],
   ["frame-time", "*mut,qatal,perf-3ms ha,*yom,sg", "a day does not die: no subject, the noun says when"],
   ["frame-either", "wayyiqtol,impf-3,*raah,ms.verb *elohim,sg", "the subject or the object: unsettled, so nothing is found"],

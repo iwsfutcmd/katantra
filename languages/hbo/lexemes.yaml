@@ -55,7 +55,7 @@ lexemes:
   forms:
   - {form: אַחֲרֵי, free: true, status: listed, statement: {author: 'llm:claude@provisional', status: draft}}  # the longer form of the preposition, as free as אַחַר (Ru 1:15; JM § 103a). REVIEW
   allomorphs:
-  - {form: אַחֲר, before: {startsIn: ".*"}}  # its stem before the suffixes, as אַחֲרֵי (JM § 103n)
+  - {form: "א\u05B7ח\u05B2ר\u05B7י", before: {startsIn: ".*"}}  # its stem before a pronoun, in -ay (אַחֲרַי; JM § 103m; rule:hbo-ay). REVIEW
   - {spelled: {hbo-Hebr/tiberian: [אַחֲרָיִ, אַחֲרֵי]}}
 - id: lexeme:ahav
   frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:et'], bare: {Definite: Ind}}}  # REVIEW (katantra#8)
@@ -93,6 +93,8 @@ lexemes:
   gloss: {en: 'on, upon; over; about, concerning'}
   classes: [plural-series]
   form: עַל
+  allomorphs:
+  - {form: "ע\u05B7ל\u05B7י", before: {startsIn: ".*"}}  # its stem before a pronoun, in -ay (עָלַי, עָלֶיךָ; JM § 103m; rule:hbo-ay). REVIEW
 - id: lexeme:al.neg
   pos: PART
   feats: {Polarity: Neg}
@@ -231,7 +233,7 @@ lexemes:
   form: אֵי
   classes: [suffix-plene]
   allomorphs:  # its stems before a suffix
-  - {form: "אַיֶּ\u05AB", before: {with: ['lexeme:sfx-2ms']}}  # JM § 102j: אַיֶּכָּה
+  - {form: "אַיֶּ\u05AB", before: {startsIn: ".*"}}  # JM § 102j: אַיֶּכָּה
 - id: lexeme:ayil
   pos: NOUN
   semantic: [animal]  # REVIEW
@@ -319,7 +321,7 @@ lexemes:
   'on': {at: before}
   gloss: {en: 'in; at; with, by (written joined to the next word)'}
   notes: {en: 'בְּ bə- is written on its noun; with the article it takes the article''s vowel: בַּיּוֹם bayyôm ''in the day''.'}
-  classes: [light-prep]
+  classes: [light-prep, suffix-am]
   form: בְ
   allomorphs:
   - {form: "ב", before: {startsIn: "ـ"}}  # bare before a suffix that brings its own vowel: בּוֹ (JM § 103b)
@@ -434,14 +436,6 @@ lexemes:
   allomorphs:
   - {form: '', after: {endsIn: ".{SEG}ה"}}  # a III-he verb's long form (JM § 79m)
   - {form: "ـ\u05B8ה"}
-- id: lexeme:cons
-  realises: {Definite: Cons}
-  'on': {at: after, pos: [NOUN], needs: [Number]}
-  gloss: {en: 'the construct state: X of …, the noun''s own stored form (JM § 92)'}
-  notes: {en: 'A zero after a noun whose construct singular is its absolute (construct-same: rule:hbo-construct); else no form of its own, the noun storing its construct (REVIEW).'}
-  allomorphs:
-  - {form: '', after: {class: construct-same}}
-  - {form: ''}  # the construct's own shape is the rules' (rule:hbo-construct: דְּבַר, דִּבְרֵי, אַדְמַת)
 - id: lexeme:dam
   pos: NOUN
   semantic: [body]  # REVIEW
@@ -491,13 +485,17 @@ lexemes:
 - id: lexeme:du
   realises: {Number: Dual}
   'on': {at: after, pos: [NOUN]}
-  gloss: {en: 'two of a pair (a noun): its dual is the noun''s own stored form (-áyim: JM § 91)'}
-  notes: {en: 'Stored as its noun''s own form, but a segolate''s: -áyim on its stem (רַגְלַיִם: JM § 91; REVIEW).'}
+  gloss: {en: 'two of a pair (a noun): -áyim (JM § 91)'}
+  notes: {en: 'On the noun''s stem, a segolate''s and a diphthong''s too (רַגְלַיִם, עֵינַיִם; REVIEW).'}
   allomorphs:
-  - {form: "ـ\u05B7\u05ABי\u05B4ם", after: {class: segolate}}
-  - {form: "ـ\u05B7\u05ABי\u05B4ם", after: {class: diphthong}}
-  - {form: "ـ\u05B7\u05ABי\u05B4ם", after: {pos: NOUN, notWith: ['lexeme:sfx-1cp', 'lexeme:sfx-1cs', 'lexeme:sfx-2fs', 'lexeme:sfx-2mp', 'lexeme:sfx-2ms', 'lexeme:sfx-3fs', 'lexeme:sfx-3mp', 'lexeme:sfx-3ms']}}  # יָדַ֫יִם, כַּפַּ֫יִם: the ending on the bare noun where it stores no dual; before a suffix the noun's own stem takes the plural series (יְדֵיהֶם: JM § 91b, 94). REVIEW
-  - {form: ''}
+  - {form: "ـ\u05B7\u05ABי\u05B4ם"}  # יָדַ֫יִם, כַּפַּ֫יִם
+- id: lexeme:du.cons
+  realises: {Definite: Cons, Number: Dual}
+  'on': {at: after, pos: [NOUN]}
+  gloss: {en: 'the two … of; my, your … two (a noun bound to the next, or with a pronoun): -ay-, at the end of the word -ê'}
+  notes: {en: 'JM § 92, 94: the dual before its owner, the same sounds as the plural''s (עֵינֵי, עֵינֶיךָ; REVIEW).'}
+  allomorphs:
+  - {form: "ـ\u05B7י"}
 - id: lexeme:ed
   pos: NOUN
   semantic: [person]  # REVIEW
@@ -532,6 +530,8 @@ lexemes:
   gloss: {en: 'to, toward (written אֶל־, joined to the next word)'}
   classes: [plural-series]
   form: אֵל
+  allomorphs:
+  - {form: "א\u05B5ל\u05B7י", before: {startsIn: ".*"}}  # its stem before a pronoun, in -ay (אֵלַי, אֵלֶיךָ; JM § 103m; rule:hbo-ay). REVIEW
 - id: lexeme:eli
   pos: PROPN
   semantic: [person]  # REVIEW
@@ -609,17 +609,11 @@ lexemes:
   pos: ADP
   gloss: {en: the mark of a definite direct object (not translated)}
   notes: {en: 'אֵת ʾēṯ, joined by maqaf אֶת־ ʾeṯ-, stands before a definite object: וַיַּרְא אֶת־הָאוֹר ''he saw the light''.'}
-  classes: [light-prep]
+  classes: [light-prep, suffix-am, suffix-khem]
   form: אֵת
   allomorphs:  # its stems before a suffix: אֹת- (אֹתִי, אֹתוֹ, אֹתָם), but אֶתְכֶם (JM § 103k)
-  - {form: "אֶת\u05B0", before: {with: ['lexeme:sfx-2mp']}}
-  - {form: אֹת, before: {with: ['lexeme:sfx-1cs']}}
-  - {form: אֹת, before: {with: ['lexeme:sfx-1cp']}}
-  - {form: אֹת, before: {with: ['lexeme:sfx-2fs']}}
-  - {form: אֹת, before: {with: ['lexeme:sfx-2ms']}}
-  - {form: אֹת, before: {with: ['lexeme:sfx-3fs']}}
-  - {form: אֹת, before: {with: ['lexeme:sfx-3mp']}}
-  - {form: אֹת, before: {with: ['lexeme:sfx-3ms']}}
+  - {form: "אֶת\u05B0", before: {startsIn: "כ*"}}
+  - {form: אֹת, before: {startsIn: "ـ*"}}
 - id: lexeme:et.time
   pos: NOUN
   semantic: [time]  # REVIEW
@@ -646,7 +640,7 @@ lexemes:
   forms:
   - {form: אֵין, status: listed, statement: {author: 'llm:claude@provisional', status: draft}, free: true}  # the bound form of אַיִן, used before a word (REVIEW)
   allomorphs:
-  - {form: אֵינ, before: {with: ['lexeme:energic']}}  # with suffixes, the energic nun: אֵינֶנּוּ (JM § 102k)
+  - {form: אֵינ, before: {startsIn: "ـ\u05B6\u05AB"}}  # with suffixes, the energic nun: אֵינֶנּוּ (JM § 102k)
   - {spelled: {hbo-Hebr/tiberian: [אֵינֶ]}}
 - id: lexeme:fp
   realises: {Gender: Fem, Number: Plur}
@@ -679,7 +673,7 @@ lexemes:
   selects: [impv-v, impv, impf-v, impf]
   gloss: {en: '-î: you, a woman (the imperfect, the imperative)'}
   allomorphs:
-  - {form: "ـ\u05B4י", before: {with: ['lexeme:par']}}  # stressed before the paragogic nun: -în (JM § 44e).
+  - {form: "ـ\u05B4י", before: {startsIn: "ן"}}  # stressed before the paragogic nun: -în (JM § 44e).
   - {form: "ـ\u05B4\u05A4י", after: {endsIn: "ו\u05BC."}}  # unstressed after a long vowel the stem keeps: תָּמוּתִי, הַגִּידִי (JM § 80, 54; REVIEW)
   - {form: "ـ\u05B4\u05A4י", after: {endsIn: "ו\u05B9."}}
   - {form: "ـ\u05B4\u05A4י", after: {endsIn: ".{HIR}י."}}
@@ -895,9 +889,9 @@ lexemes:
   notes: {en: 'הִנֵּה hinnēh points to something: ''here is'', ''look''. With ''me'': הִנֵּנִי hinnḗnî ''here I am'', the answer to a call.'}
   form: הִנֵּה
   allomorphs:  # JM § 102k: before -nî, הִנְנִי, in pause הִנֵּנִי (the owner, 2026-12-07: an allomorph by context); with the energic nun הִנֶּנִּי.
-  - {form: "הִנ\u05BC", before: {with: ['lexeme:energic']}}  # הִנֶּנִּי (Gn 22:7)
-  - {form: הִנֵּ, context: pause, before: {with: ['lexeme:sfx-1cs']}}
-  - {form: הִנְ, before: {with: ['lexeme:sfx-1cs']}}
+  - {form: "הִנ\u05BC", before: {startsIn: "ـ\u05B6\u05AB"}}  # הִנֶּנִּי (Gn 22:7)
+  - {form: הִנֵּ, context: pause, before: {startsIn: "נ*"}}
+  - {form: הִנְ, before: {startsIn: "נ*"}}
   - {spelled: {hbo-Hebr/tiberian: [הִנֶּנִּ]}}
 - id: lexeme:hippil
   frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:et'], bare: {Definite: Ind}}}  # REVIEW (katantra#8)
@@ -1001,13 +995,20 @@ lexemes:
   - {form: ת}
 - id: lexeme:impf-3
   realises: {Person: '3'}
-  'on': {at: before, pos: [VERB], has: {Aspect: Imp, Mood: 'Ind,Jus,Opt'}, lacks: [Tense], or: [{pos: [VERB], has: {Tense: Past}}]}
+  'on': {at: before, pos: [VERB], has: {Aspect: Imp, Mood: 'Ind,Jus,Opt'}, lacks: [Tense, 'lexeme:fp.verb'], or: [{pos: [VERB], has: {Tense: Past}, lacks: ['lexeme:fp.verb']}]}
   requires: [Number]
   selects: [wayy, impf]  # the short form after the wayyiqtol's vav (its templates name Tense=Past), else the imperfect
-  gloss: {en: 'yi-: he, they (the imperfect, the wayyiqtol); ti- with -nâ, they (women)'}
+  gloss: {en: 'yi-: he, they (the imperfect, the wayyiqtol)'}
   allomorphs:
-  - {form: ת, before: {feats: {Gender: Fem, Number: Plur}}}  # they, women: ti- before -nâ (JM § 44c; yi- is rare)
   - {form: י}
+- id: lexeme:impf-3fp
+  realises: {Person: '3'}
+  'on': {at: before, pos: [VERB], has: {Aspect: Imp, Mood: 'Ind,Jus,Opt', Gender: Fem, Number: Plur}, lacks: [Tense], or: [{pos: [VERB], has: {Tense: Past, Gender: Fem, Number: Plur}}]}
+  requires: [Number]
+  selects: [wayy, impf]  # the short form after the wayyiqtol's vav (its templates name Tense=Past), else the imperfect
+  gloss: {en: 'ti-: they, several women, with -nâ (the imperfect, the wayyiqtol)'}
+  allomorphs:
+  - {form: ת}  # JM § 44c; yi- with -nâ is rare
 - id: lexeme:impf-3fs
   realises: {Person: '3', Gender: Fem, Number: Sing}
   'on': {at: before, pos: [VERB], has: {Aspect: Imp, Mood: 'Ind,Jus,Opt'}, lacks: [Tense], or: [{pos: [VERB], has: {Tense: Past}}]}
@@ -1170,7 +1171,7 @@ lexemes:
   pos: NOUN
   gloss: {en: 'all, every; the whole (כָּל־, כֹּל)'}
   form: כֹל
-  classes: [construct-same, doubling]
+  classes: [construct-same, doubling, suffix-anu]
 - id: lexeme:labbah
   pos: NOUN
   semantic: [nature]  # REVIEW
@@ -1358,7 +1359,7 @@ lexemes:
   notes: {en: 'Written apart as מִן־ min-, or joined with the next letter doubled: מִפְּנֵי mippənê ''from before''. Before a guttural it is מֵ mē-.'}
   form: מִן
   allomorphs:
-  - {form: "מִמ\u05BC", before: {with: ['lexeme:energic']}}  # JM § 103d: מִמֶּנִּי, מִמֶּנּוּ, the stem doubled, with the energic nun
+  - {form: "מִמ\u05BC", before: {startsIn: "ـ\u05B6\u05AB"}}  # JM § 103d: מִמֶּנִּי, מִמֶּנּוּ, the stem doubled, with the energic nun
   - {form: "מ\u05B5", before: {startsIn: "{GR}*"}, spelled: {hbo-Hebr/tiberian: [מֵ]}}  # JM § 103c-d: before a guttural or ר
   - {form: "מ\u05B4", before: {startsIn: "{NG}*"}, spelled: {hbo-Hebr/tiberian: [מִ]}}  # joined, the next letter doubled (rule:hbo-min)
   - {spelled: {hbo-Hebr/tiberian: [מִמֶּ]}}
@@ -1434,8 +1435,7 @@ lexemes:
   selects: [impv-v, impv, impf-v, impf]
   gloss: {en: '-û: you, they, several (the imperfect, the imperative)'}
   allomorphs:
-  - {form: "ـו\u05BC", before: {with: ['lexeme:sfx-3mp']}}  # stressed too before the suffix -m, which closes its syllable: וַיְבִיאוּם. REVIEW (#29)
-  - {form: "ـו\u05BC", before: {with: ['lexeme:par']}}  # stressed before the paragogic nun: יַאֲרִכוּן (JM § 44e).
+  - {form: "ـו\u05BC", before: {startsIn: "[םן]"}}  # stressed where a consonant closes its syllable: the paragogic nun (יַאֲרִכוּן: JM § 44e), the suffix -m (וַיְבִיאוּם). REVIEW (#29)
   - {form: "ـו\u05BC\u05A4", after: {endsIn: "ו\u05BC."}}  # unstressed after a long vowel the stem keeps: קוּמוּ, וַיָּבִיאוּ (JM § 80, 54; REVIEW)
   - {form: "ـו\u05BC\u05A4", after: {endsIn: "ו\u05B9."}}
   - {form: "ـו\u05BC\u05A4", after: {endsIn: ".{HIR}י."}}
@@ -1619,8 +1619,7 @@ lexemes:
   gloss: {en: 'the paragogic nun: -n after the imperfect''s -û or -î (יַאֲרִכוּן ''may (your days) be long'')'}
   notes: {en: 'JM § 44e-f: the imperfect''s -û and -î may take a nun (-ûn, -în), the old indicative ending; no difference in meaning is clear. A lexeme of its own (the owner, 2026-12-08).'}
   allomorphs:
-  - {form: ן, after: {with: ['lexeme:mp.verb']}}
-  - {form: ן, after: {with: ['lexeme:fs.verb']}}
+  - {form: ן}
 - id: lexeme:par.bull
   pos: NOUN
   semantic: [animal]  # REVIEW
@@ -1661,7 +1660,6 @@ lexemes:
   selects: [perf-c, perf]
   gloss: {en: '-tî: I (the perfect)'}
   allomorphs:
-  - {form: "ת\u05B4י", after: {feats: {Tense: Fut}}}  # the weqatal stresses the ending (JM § 43b; REVIEW)
   - {form: "ת\u05B4י", before: {startsIn: "[א-ת]"}}  # before an object suffix the stress leaves the stem: שְׁמַרְתִּיו (JM § 62; REVIEW)
   - {form: "ת\u05B4\u05A4י"}
 - id: lexeme:perf-2fp
@@ -1691,7 +1689,6 @@ lexemes:
   selects: [perf-c, perf]
   gloss: {en: '-tā: you, a man (the perfect)'}
   allomorphs:
-  - {form: "ת\u05B8", after: {feats: {Tense: Fut}}}  # the weqatal stresses the ending (JM § 43b; REVIEW)
   - {form: "ת\u05B8\u05A4"}
 - id: lexeme:perf-3cp
   realises: {Person: '3', Number: Plur}
@@ -1725,6 +1722,17 @@ lexemes:
   - {form: "ـו\u05B9ת", after: {class: plural-ot}}
   - {form: "ـ\u05B4ים", after: {class: plural-im}}
   - {form: '', after: {class: plural-only}}
+- id: lexeme:pl.cons
+  realises: {Definite: Cons, Number: Plur}
+  'on': {at: after, pos: [NOUN]}
+  gloss: {en: 'the …s of; my, your …s (a noun bound to the next, or with a pronoun): -ay-, at the end of the word -ê; a feminine''s -ôṯ, -ôṯay-'}
+  notes: {en: 'JM § 92, 94: the plural before its owner. One ending, -ay: -ê at the end of a word and before a consonant (דִּבְרֵי, דְּבָרֵינוּ), -e- before -ḵā and -hā (rule:hbo-ay); after a feminine''s -ôṯ it is heard only before a pronoun (מַעַרְכוֹת, דּוֹרוֹתֵיהֶם). REVIEW'}
+  allomorphs:
+  - {form: "ـ\u05B7י", after: {endsIn: "{L}{HIR}ים"}}  # on a plural the noun stores or is of itself, its -îm giving way (אַנְשֵׁי, פְּנֵי)
+  - {form: "ـ\u05B7י", after: {endsIn: "{L}{PATS}י{HIR}ם"}}  # מֵי, שְׁמֵי
+  - {form: "ـ\u05B7\u05BCי", after: {class: gentilic}}  # on a gentilic's -î, its yod doubled
+  - {form: "ـו\u05B9ת\u05B7י", after: {class: plural-ot}}
+  - {form: "ـ\u05B7י", after: {class: plural-im}}
 - id: lexeme:po
   pos: ADV
   feats: {Deixis: Prox, PronType: Dem}
@@ -1909,20 +1917,17 @@ lexemes:
   form: סְנֶה
 - id: lexeme:sfx-1cp
   pos: PRON
-  'on': {at: after, complete: true}
+  'on': {at: after, complete: true, pos: [NOUN], has: {Definite: Cons}, or: [{pos: [VERB, AUX, ADP, ADV, INTJ, NUM, PRON, DET, ADJ, PART, SCONJ]}, {pos: [NOUN], has: {Number: Sing}, lacks: ['lexeme:sg']}]}
   feats: {Number: Plur, Person: '1', PronType: Prs}
   selects: [impf-s, inf-s, ptc-s, impv-s, perf-s]  # a verb's stem before a suffix that begins with a vowel where its conjugation has one, else the conjugation's own (JM § 61-62)
   gloss: {en: 'our; us (the suffix -ēnû, -nû)'}
   allomorphs:
-  - {form: "ـ\u05B4ינ\u05A4ו\u05BC", after: {class: construct-i, feats: {Number: Sing}}, spelled: {hbo-Hebr/tiberian: [ינו]}}  # אָבִינוּ (JM § 98, nos. 1-2).
-  - {form: "ـ\u05B5ינ\u05A4ו\u05BC", after: {class: plural-series}}  # עָלֵינוּ (the plural noun's series: JM § 103m, P1)
-  - {form: "ـ\u05B5ינ\u05A4ו\u05BC", after: {pos: NOUN, feats: {Number: 'Dual,Plur'}}}  # the plural noun's own series (JM § 94, P1: דְּבָרֶיךָ)
-  - {form: "ـ\u05B5ינ\u05A4ו\u05BC", after: {class: plural-only}}  # a noun plural of itself, as God (אֱלֹהֶיךָ)
+  - {form: "נ\u05A4ו\u05BC", after: {endsIn: "{L}{PAT}+?י"}}  # after -ay, a plural's or a preposition's (rule:hbo-ay: JM § 94, 103m)
   - {form: "ـ\u05B8\u05ABנו\u05BC", after: {class: light-prep}}  # לָנוּ (JM § 103b)
   - {form: "ـ\u05B8\u05ABנו\u05BC", after: {pos: VERB, endsIn: "{CLOSE}", with: ['lexeme:perf-3ms']}}  # the perfect's -ānû: שְׁלָחָנוּ, נְתָנָנוּ (JM § 61d)
   - {form: "ـ\u05B8\u05ABנו\u05BC", after: {pos: VERB, endsIn: "א", with: ['lexeme:perf-3ms']}}  # the same after a quiescent alef: בְּרָאָנוּ (Mal 2:10; JM § 78)
   - {form: "ـ\u05B5\u05ABנו\u05BC", after: {pos: VERB, endsIn: "א"}}  # and in the imperfect and imperative: תְּבִיאֵנוּ (JM § 78). REVIEW (#616)
-  - {form: "ـ\u05B8\u05ABנו\u05BC", after: {with: ['lexeme:kol']}}  # כֻּלָּנוּ (Is 53:6), as the prepositions' -ānû. REVIEW (#242)
+  - {form: "ـ\u05B8\u05ABנו\u05BC", after: {class: suffix-anu}}  # כֻּלָּנוּ (Is 53:6), as the prepositions' -ānû. REVIEW (#242)
   - {form: "ـ\u05B8\u05ABנו\u05BC", after: {pos: VERB, endsIn: "{NG}\u05BC", with: ['lexeme:perf-3ms']}}
   - {form: "ـ\u05B8\u05ABנו\u05BC", after: {pos: VERB, endsIn: ".{SHORT}ו\u05BC", with: ['lexeme:perf-3ms']}}
   - {form: "ـ\u05B8\u05ABנו\u05BC", after: {pos: VERB, endsIn: "{CLOSE}{SDOT}", with: ['lexeme:perf-3ms']}}
@@ -1938,23 +1943,23 @@ lexemes:
   - {form: "נ\u05A4ו\u05BC", spelled: {hbo-Hebr/tiberian: [נו]}}
 - id: lexeme:sfx-1cs
   pos: PRON
-  'on': {at: after, complete: true}
+  'on': {at: after, complete: true, pos: [NOUN], has: {Definite: Cons}, or: [{pos: [VERB, AUX, ADP, ADV, INTJ, NUM, PRON, DET, ADJ, PART, SCONJ]}, {pos: [NOUN], has: {Number: Sing}, lacks: ['lexeme:sg']}]}
   feats: {Number: Sing, Person: '1', PronType: Prs}
   selects: [perf-ani, impf-s, inf-s, ptc-s, impv-s, perf-s]  # a verb's stem before a suffix that begins with a vowel where its conjugation has one, else the conjugation's own (JM § 61-62)
   gloss: {en: 'my; me (the suffix -î, -nî)'}
   allomorphs:
   - {form: "ـ\u05B5נ\u05B4\u05A4י", context: object, after: {pos: VERB, feats: {VerbForm: Inf}}, spelled: {hbo-Hebr/tiberian: [ני]}}  # the infinitive's object: לַהֲמִיתֵנִי, לְהוֹשִׁיעֵנִי, beside the subject's -î (JM § 65a, p. 165). REVIEW (#29)
   - {form: "נ\u05B4י", after: {with: ['lexeme:perf-3fs']}}  # after her -at, which keeps the stress: אֲכָלַתְהוּ (rule:hbo-perfect-suffix; JM § 62). REVIEW (#1)
-  - {form: "נ\u05B4י", after: {with: ['lexeme:energic']}, spelled: {hbo-Hebr/tiberian: [ני]}}  # after the energic nun, which goes into it: -ennî (rule:hbo-energic; JM § 61f, 102k)
-  - {form: "ـ\u05B4י", after: {class: construct-i, feats: {Number: Sing}}}  # אָבִי, אָחִי: the -î- of father and brother (JM § 98, nos. 1-2).
+  - {form: "נ\u05B4י", after: {endsIn: ".{SEGS}+נ"}, spelled: {hbo-Hebr/tiberian: [ני]}}  # after the energic nun, which goes into it: -ennî (rule:hbo-energic; JM § 61f, 102k)
   - {form: "ـ\u05B7נ\u05B4\u05A4י", after: {pos: VERB, endsIn: "{CLOSE}", with: ['lexeme:perf-3ms']}, spelled: {hbo-Hebr/tiberian: [ני]}}  # the perfect's -anî after a consonant (JM § 61d, P2)
   - {form: "ـ\u05B7נ\u05B4\u05A4י", after: {pos: VERB, endsIn: "א", with: ['lexeme:perf-3ms']}, spelled: {hbo-Hebr/tiberian: [ני]}}  # the same after a quiescent alef (JM § 78: הִשִּׁיאַנִי)
   - {form: "ـ\u05B5נ\u05B4\u05A4י", after: {pos: VERB, endsIn: "{CLOSE}", feats: {VerbForm: Fin}}, spelled: {hbo-Hebr/tiberian: [ני]}}  # the imperfect's and the imperative's -ēnî (JM § 61d, P2)
   - {form: "ـ\u05B5נ\u05B4\u05A4י", after: {pos: VERB, endsIn: "{CLOSE}{SDOT}", feats: {VerbForm: Fin}, notWith: ['lexeme:perf-3ms']}, spelled: {hbo-Hebr/tiberian: [ני]}}  # the same after a final שׁ or שׂ: עָשֵׂנִי. REVIEW
   - {form: "ـ\u05B5נ\u05B4\u05A4י", after: {pos: VERB, endsIn: "א", feats: {VerbForm: Fin}}, spelled: {hbo-Hebr/tiberian: [ני]}}  # the same after a quiescent alef (JM § 78: הִשִּׁיאַנִי)
-  - {form: "ـ\u05B7י", after: {class: plural-series}}  # אֵלַי (the plural noun's series: JM § 103m, P1)
-  - {form: "ـ\u05B7י", after: {pos: NOUN, feats: {Number: 'Dual,Plur'}}}  # the plural noun's own series (JM § 94, P1: דְּבָרֶיךָ)
-  - {form: "ـ\u05B7י", after: {class: plural-only}}  # a noun plural of itself, as God (אֱלֹהֶיךָ)
+  - {form: "נ\u05B4\u05A4י", after: {pos: INTJ, endsIn: ".{TSE}ה"}, spelled: {hbo-Hebr/tiberian: [ני]}}  # הִנְנִי: on הִנֵּה, whose stem it then shortens (JM § 102k)
+  - {form: י, after: {pos: NOUN, endsIn: ".{HIR}+?י"}}  # after -î, one with it: אָבִי (rule:hbo-ay)
+  - {form: י, after: {endsIn: "{L}{PAT}+?י"}}  # after -ay, a plural's or a preposition's (rule:hbo-ay: JM § 94, 103m)
+  - {form: "י\u05B7\u05A4", after: {endsIn: "{L}{PAT}+?י"}, free: true}  # REVIEW: the pausal -āya (פָּנָיַ, Ex 20:3; Dt 5:7), where no condition says pause
   - {form: "ـ\u05B4י", after: {class: light-prep}}  # בִּי, לִי (JM § 103b)
   - {form: "ـ\u05B7נ\u05B4\u05A4י", after: {pos: VERB, endsIn: "{NG}\u05BC", with: ['lexeme:perf-3ms']}, spelled: {hbo-Hebr/tiberian: [ני]}}
   - {form: "ـ\u05B7נ\u05B4\u05A4י", after: {pos: VERB, endsIn: ".{SHORT}ו\u05BC", with: ['lexeme:perf-3ms']}, spelled: {hbo-Hebr/tiberian: [ני]}}
@@ -1978,41 +1983,33 @@ lexemes:
   - {form: "נ\u05B4\u05A4י", after: {endsIn: ".{HIR}י"}, spelled: {hbo-Hebr/tiberian: [ני]}}
   - {form: "נ\u05B4\u05A4י", after: {pos: VERB, endsIn: ".{HIR}+י"}, spelled: {hbo-Hebr/tiberian: [ני]}}  # after the ending -î (הַגְמִיאִינִי: JM § 61)
   - {form: "ـ\u05B4י", spelled: {hbo-Hebr/tiberian: [י]}}  # elsewhere the same -î: the one a stem that is itself chosen before a suffix is read beside (הִנְנִי, בִּתִּי). No word of the course ends on it
-  - {form: "ـ\u05B8י\u05B7\u05A4", after: {pos: NOUN, feats: {Number: 'Dual,Plur'}}, free: true}  # REVIEW: the pausal -āya (פָּנָיַ, Ex 20:3; Dt 5:7), where no condition says pause
-  - {form: "ـ\u05B8י\u05B7\u05A4", after: {class: plural-only}, free: true}
 - id: lexeme:sfx-2fs
   pos: PRON
-  'on': {at: after, complete: true}
+  'on': {at: after, complete: true, pos: [NOUN], has: {Definite: Cons}, or: [{pos: [VERB, AUX, ADP, ADV, INTJ, NUM, PRON, DET, ADJ, PART, SCONJ]}, {pos: [NOUN], has: {Number: Sing}, lacks: ['lexeme:sg']}]}
   feats: {Gender: Fem, Number: Sing, Person: '2', PronType: Prs}
   selects: [impf-s, inf-s, ptc-s, impv-s, perf-s]  # a verb's stem before a suffix that begins with a vowel where its conjugation has one, else the conjugation's own (JM § 61-62)
   gloss: {en: 'your; you (said to a woman: the suffix -ēḵ, -ḵ)'}
   allomorphs:
-  - {form: "ـ\u05B4יך", after: {class: construct-i, feats: {Number: Sing}}, spelled: {hbo-Hebr/tiberian: [יך]}}  # אָבִיךְ, אָחִיךְ (JM § 98, nos. 1-2).
   - {form: "ـ\u05B8ך", after: {pos: VERB, endsIn: "{NG}\u05BC", with: ['lexeme:perf-3ms']}}  # צ\u05B4ו\u05B8\u05BCך\u05B0 (1 Sm 13:13): the III-he perfect's -āḵ (JM § 79k)
   - {form: "ـ\u05B8ך", after: {pos: VERB, endsIn: ".{SHORT}ו\u05BC", with: ['lexeme:perf-3ms']}}  # צ\u05B4ו\u05B8\u05BCך\u05B0 (1 Sm 13:13): the III-he perfect's -āḵ (JM § 79k)
   - {form: "ـ\u05B5ך", after: {pos: VERB, endsIn: "{CLOSE}"}, spelled: {hbo-Hebr/tiberian: [ך]}}  # a verb's -ēḵ (JM § 61d)
   - {form: "ـ\u05B5ך", after: {pos: VERB, endsIn: "א"}, spelled: {hbo-Hebr/tiberian: [ך]}}  # the same after a quiescent alef (JM § 78: הִשִּׁיאַנִי)
-  - {form: "ـ\u05B7\u05ABי\u05B4ך", after: {class: plural-series}}  # אֵלַיִךְ (the plural noun's series: JM § 103m, P1)
-  - {form: "ـ\u05B7\u05ABי\u05B4ך", after: {pos: NOUN, feats: {Number: 'Dual,Plur'}}}  # the plural noun's own series (JM § 94, P1: דְּבָרֶיךָ)
-  - {form: "ـ\u05B7\u05ABי\u05B4ך", after: {class: plural-only}}  # a noun plural of itself, as God (אֱלֹהֶיךָ)
+  - {form: ך, after: {endsIn: "{L}{PAT}+?י"}}  # after -ay, a plural's or a preposition's (rule:hbo-ay: JM § 94, 103m)
   - {form: "ـ\u05B8ך", after: {class: light-prep}}  # לָךְ (JM § 103b)
   - {form: "ـ\u05B5ך", after: {endsIn: "{CLOSE}"}}  # after a bare final consonant: the singular noun's series, its vowel on the carrier (JM P1, pp. 618-619)
   - {form: "ـ\u05B5ך", after: {pos: NOUN, endsIn: "{L}{QAM}+?ה"}}  # after a feminine's -â, which is -āṯ- before it (rule:hbo-feminine-suffix: רָעָתָם; JM § 94, P5; REVIEW)
   - {form: "ـ\u05B5ך", after: {pos: NOUN, endsIn: "{L}{SEG}ה"}}  # after a noun in -eh, which goes before it (rule:hbo-iii-he-noun): שָׂדֵךְ (paradigm 20); JM § 96Bf, paradigm 20. REVIEW
   - {form: "ـ\u05B5ך", after: {endsIn: "{CLOSE}{SDOT}"}}  # REVIEW: the same after a final שׁ or שׂ
-  - {form: "ך", after: {pos: VERB, endsIn: ".{HIR}י"}}  # after -tî: נ\u05B0ת\u05B7ת\u05B4\u05BCיך\u05B0 (JM § 61d)
   - {form: "ך", spelled: {hbo-Hebr/tiberian: [ך]}}
 - id: lexeme:sfx-2mp
   pos: PRON
-  'on': {at: after, complete: true}
+  'on': {at: after, complete: true, pos: [NOUN], has: {Definite: Cons}, or: [{pos: [VERB, AUX, ADP, ADV, INTJ, NUM, PRON, DET, ADJ, PART, SCONJ]}, {pos: [NOUN], has: {Number: Sing}, lacks: ['lexeme:sg']}]}
   feats: {Gender: Masc, Number: Plur, Person: '2', PronType: Prs}
   selects: [inf-c, inf-s]  # the infinitive's stem before a suffix: שָׁמְעֲכֶם, צֵאתְכֶם (JM § 65)
   gloss: {en: 'your; you (said to several people: the suffix -ḵem)'}
   allomorphs:
-  - {form: "ـ\u05B5יכ\u05B6ם", after: {class: plural-series}}  # אֲלֵיכֶם (the plural noun's series: JM § 103m, P1)
-  - {form: "ـ\u05B5יכ\u05B6ם", after: {pos: NOUN, feats: {Number: 'Dual,Plur'}}}  # the plural noun's own series (JM § 94, P1: דְּבָרֶיךָ)
-  - {form: "ـ\u05B5יכ\u05B6ם", after: {class: plural-only}}  # a noun plural of itself, as God (אֱלֹהֶיךָ)
-  - {form: "כ\u05B6ם", after: {with: ['lexeme:et']}}  # אֶתְכֶם (JM § 103k)
+  - {form: "כ\u05B6ם", after: {endsIn: "{L}{PAT}+?י"}}  # after -ay, a plural's or a preposition's (rule:hbo-ay: JM § 94, 103m)
+  - {form: "כ\u05B6ם", after: {class: suffix-khem}}  # אֶתְכֶם (JM § 103k)
   - {form: "ـ\u05B8כ\u05B6ם", after: {class: light-prep}}  # לָכֶם (JM § 103b)
   - {form: "ـ\u05B0כ\u05B6ם", after: {endsIn: "א"}}  # ב\u05B9\u05BCא\u05B2כ\u05B6ם, נ\u05B0ב\u05B4יא\u05B2כ\u05B6ם (JM § 22b)
   - {form: "ـ\u05B0כ\u05B6ם", after: {endsIn: "{CLOSE}"}}  # after a bare final consonant: the singular noun's series, its vowel on the carrier (JM P1, pp. 618-619)
@@ -2022,16 +2019,13 @@ lexemes:
   - {form: "כ\u05B6ם", spelled: {hbo-Hebr/tiberian: [כם]}}
 - id: lexeme:sfx-2ms
   pos: PRON
-  'on': {at: after, complete: true}
+  'on': {at: after, complete: true, pos: [NOUN], has: {Definite: Cons}, or: [{pos: [VERB, AUX, ADP, ADV, INTJ, NUM, PRON, DET, ADJ, PART, SCONJ]}, {pos: [NOUN], has: {Number: Sing}, lacks: ['lexeme:sg']}]}
   feats: {Gender: Masc, Number: Sing, Person: '2', PronType: Prs}
   selects: [inf-c, inf-s, ptc-s, impf-c, perf-k, perf-s]  # the infinitive's, participle's and perfect's stem before a suffix where they have one (נְתָנְךָ), else the conjugation's own (JM § 61-62); the imperfect keeps its own before -ḵā (rule:hbo-heavy-suffix)
   gloss: {en: 'your; you (said to a man: the suffix -ḵā)'}
   allomorphs:
-  - {form: "ـ\u05B0ך\u05B8", after: {with: ['lexeme:energic']}}  # after the energic nun, which goes into it: -ekkā (rule:hbo-energic; JM § 61f)
-  - {form: "ـ\u05B4יך\u05B8\u05A4", after: {class: construct-i, feats: {Number: Sing}}, spelled: {hbo-Hebr/tiberian: [יך]}}  # אָבִיךָ, אָחִיךָ (JM § 98, nos. 1-2).
-  - {form: "ـ\u05B6יך\u05B8\u05A4", after: {class: plural-series}}  # אֵלֶיךָ (the plural noun's series: JM § 103m, P1)
-  - {form: "ـ\u05B6יך\u05B8\u05A4", after: {pos: NOUN, feats: {Number: 'Dual,Plur'}}}  # the plural noun's own series (JM § 94, P1: דְּבָרֶיךָ)
-  - {form: "ـ\u05B6יך\u05B8\u05A4", after: {class: plural-only}}  # a noun plural of itself, as God (אֱלֹהֶיךָ)
+  - {form: "ـ\u05B0ך\u05B8", after: {endsIn: ".{SEGS}+נ"}}  # after the energic nun, which goes into it: -ekkā (rule:hbo-energic; JM § 61f)
+  - {form: "ך\u05B8\u05A4", after: {endsIn: "{L}{PAT}+?י"}}  # after -ay, a plural's or a preposition's (rule:hbo-ay: JM § 94, 103m)
   - {form: "ـ\u05B0ך\u05B8", after: {endsIn: "א"}}
   - {form: "ـ\u05B0ך\u05B8", after: {pos: VERB, endsIn: "{NG}\u05BC"}}
   - {form: "ـ\u05B0ך\u05B8", after: {pos: VERB, endsIn: ".{SHORT}ו\u05BC"}}
@@ -2045,15 +2039,13 @@ lexemes:
   - {form: "ך\u05B8\u05A4", spelled: {hbo-Hebr/tiberian: [ך]}}
 - id: lexeme:sfx-3fs
   pos: PRON
-  'on': {at: after, complete: true}
+  'on': {at: after, complete: true, pos: [NOUN], has: {Definite: Cons}, or: [{pos: [VERB, AUX, ADP, ADV, INTJ, NUM, PRON, DET, ADJ, PART, SCONJ]}, {pos: [NOUN], has: {Number: Sing}, lacks: ['lexeme:sg']}]}
   feats: {Gender: Fem, Number: Sing, Person: '3', PronType: Prs}
   selects: [impf-s, inf-s, ptc-s, impv-s, perf-s]  # a verb's stem before a suffix that begins with a vowel where its conjugation has one, else the conjugation's own (JM § 61-62)
   gloss: {en: 'her; it (f.) (the suffix -āh, -hā)'}
   allomorphs:
-  - {form: "ה\u05BC", after: {with: ['lexeme:energic']}, spelled: {hbo-Hebr/tiberian: [ה]}}  # after the energic nun, which the he goes into: -ennāh (rule:hbo-energic; JM § 61f). REVIEW (#1)
-  - {form: "ـ\u05B6יה\u05B8\u05A4", after: {class: plural-series}}  # עָלֶיהָ (the plural noun's series: JM § 103m, P1)
-  - {form: "ـ\u05B6יה\u05B8\u05A4", after: {pos: NOUN, feats: {Number: 'Dual,Plur'}}}  # the plural noun's own series (JM § 94, P1: דְּבָרֶיךָ)
-  - {form: "ـ\u05B6יה\u05B8\u05A4", after: {class: plural-only}}  # a noun plural of itself, as God (אֱלֹהֶיךָ)
+  - {form: "ה\u05BC", after: {endsIn: ".{SEGS}+נ"}, spelled: {hbo-Hebr/tiberian: [ה]}}  # after the energic nun, which the he goes into: -ennāh (rule:hbo-energic; JM § 61f). REVIEW (#1)
+  - {form: "ה\u05B8\u05A4", after: {endsIn: "{L}{PAT}+?י"}}  # after -ay, a plural's or a preposition's (rule:hbo-ay: JM § 94, 103m)
   - {form: "ـ\u05B8ה\u05BC", after: {class: light-prep}}  # לָהּ, בָּהּ (JM § 103b)
   - {form: "ـ\u05B8ה\u05BC", after: {pos: VERB, endsIn: "א", with: ['lexeme:perf-3ms']}}  # the same after a quiescent alef: מְצָאָהּ (JM § 78)
   - {form: "ـ\u05B6ה\u05B8\u05A4", after: {pos: VERB, endsIn: "+{L}{SHVND}{CLOSE}", feats: {VerbForm: Fin}, notWith: ['lexeme:perf-3ms']}, spelled: {hbo-Hebr/tiberian: [ה]}}  # a III-he imperfect's -ehā, its he gone: וַיַּשְׁקֶהָ (JM § 79k). REVIEW
@@ -2076,21 +2068,19 @@ lexemes:
   - {form: "ـ\u05B6ה\u05B8\u05A4", after: {pos: NOUN, endsIn: "{L}{SEG}ה"}, spelled: {hbo-Hebr/tiberian: [ה]}}  # after a noun in -eh, which goes before it (rule:hbo-iii-he-noun): שָׂדֶהָ, מַרְאֶהָ (Lv 13:4, 13:20); JM § 96Bf (p. 281). REVIEW
   - {form: "ـ\u05B8ה\u05BC", after: {pos: NOUN, endsIn: "{L}{SEG}ה"}, free: true}  # beside it -āh, rare: שָׂדָהּ (2 Kgs 8:3); JM § 96Bf (p. 281). REVIEW
   - {form: "ـ\u05B8ה\u05BC", after: {endsIn: "{CLOSE}{SDOT}"}}  # REVIEW: the same after a final שׁ or שׂ
-  - {form: "ה\u05B8\u05A4", after: {pos: VERB, endsIn: ".{HIR}י"}, spelled: {hbo-Hebr/tiberian: [ה]}}
+  - {form: "ה\u05B8\u05A4", after: {endsIn: ".{HIR}+?י"}, spelled: {hbo-Hebr/tiberian: [ה]}}
   - {form: "ה\u05B8\u05A4", after: {pos: VERB, endsIn: "ו\u05BC"}, spelled: {hbo-Hebr/tiberian: [ה]}}  # after the ending -û: רָאוּהָ (Song 6:9), as -ûhû (JM § 61-62). REVIEW
   - {form: "ה\u05BC", spelled: {hbo-Hebr/tiberian: [ה]}}
 - id: lexeme:sfx-3mp
   pos: PRON
-  'on': {at: after, complete: true}
+  'on': {at: after, complete: true, pos: [NOUN], has: {Definite: Cons}, or: [{pos: [VERB, AUX, ADP, ADV, INTJ, NUM, PRON, DET, ADJ, PART, SCONJ]}, {pos: [NOUN], has: {Number: Sing}, lacks: ['lexeme:sg']}]}
   feats: {Gender: Masc, Number: Plur, Person: '3', PronType: Prs}
   selects: [impf-s, inf-s, ptc-s, impv-s, perf-s]  # a verb's stem before a suffix that begins with a vowel where its conjugation has one, else the conjugation's own (JM § 61-62)
   gloss: {en: 'their; them (the suffix -ām, -hem)'}
   allomorphs:
-  - {form: "ـ\u05B5יה\u05B6ם", after: {class: plural-series}}  # אֲלֵיהֶם (the plural noun's series: JM § 103m, P1)
-  - {form: "ـ\u05B5יה\u05B6ם", after: {pos: NOUN, feats: {Number: 'Dual,Plur'}}}  # the plural noun's own series (JM § 94, P1: דְּבָרֶיךָ)
-  - {form: "ـ\u05B5יה\u05B6ם", after: {class: plural-only}}  # a noun plural of itself, as God (אֱלֹהֶיךָ)
-  - {form: "ـ\u05B8ם", after: {class: light-prep, with: ['lexeme:et']}}  # אֹתָם (JM § 103k)
-  - {form: "ـ\u05B8ם", after: {class: light-prep, with: ['lexeme:be']}}  # בָּם, the course's (beside בָּהֶם: JM § 103b)
+  - {form: "ה\u05B6ם", after: {pos: NOUN, endsIn: ".{HIR}+?י"}}  # after -î: אֲבִיהֶם (JM § 98)
+  - {form: "ה\u05B6ם", after: {endsIn: "{L}{PAT}+?י"}}  # after -ay, a plural's or a preposition's (rule:hbo-ay: JM § 94, 103m)
+  - {form: "ـ\u05B8ם", after: {class: suffix-am}}  # אֹתָם (JM § 103k); בָּם, beside בָּהֶם (JM § 103b)
   - {form: "ـ\u05B8ה\u05B6ם", after: {class: light-prep}}  # לָהֶם (JM § 103b)
   - {form: "ـ\u05B8ם", after: {pos: VERB, endsIn: "א", with: ['lexeme:perf-3ms']}}  # the same after a quiescent alef: בְּרָאָם (JM § 78)
   - {form: "ـ\u05B5ם", after: {pos: VERB, endsIn: "{CLOSE}", feats: {VerbForm: Fin}, notWith: ['lexeme:perf-3ms']}}  # the imperfect's and the imperative's -ēm: וַיִּתְּנֵם, כָּתְבֵם (JM § 61d, P2)
@@ -2111,25 +2101,23 @@ lexemes:
   - {form: "ם", spelled: {hbo-Hebr/tiberian: [ם]}}
 - id: lexeme:sfx-3ms
   pos: PRON
-  'on': {at: after, complete: true}
+  'on': {at: after, complete: true, pos: [NOUN], has: {Definite: Cons}, or: [{pos: [VERB, AUX, ADP, ADV, INTJ, NUM, PRON, DET, ADJ, PART, SCONJ]}, {pos: [NOUN], has: {Number: Sing}, lacks: ['lexeme:sg']}]}
   feats: {Gender: Masc, Number: Sing, Person: '3', PronType: Prs}
   selects: [perf-hu, impf-s, inf-s, ptc-s, impv-s, perf-s]  # a verb's stem before a suffix that begins with a vowel where its conjugation has one, else the conjugation's own (JM § 61-62)
   gloss: {en: 'his; him (the suffix -ô, -w, -hû)'}
   allomorphs:
   - {form: "הו\u05BC", after: {with: ['lexeme:perf-3fs']}}  # after her -at, which keeps the stress: אֲכָלַתְהוּ (rule:hbo-perfect-suffix; JM § 62). REVIEW (#1)
-  - {form: "הו\u05BC", after: {with: ['lexeme:energic']}, spelled: {hbo-Hebr/tiberian: [הו]}}  # after the energic nun, which the he goes into: -ennû (rule:hbo-energic; JM § 61f)
-  - {form: "ـ\u05B4יו", after: {class: construct-i, feats: {Number: Sing}}, spelled: {hbo-Hebr/tiberian: [יו]}}  # אָבִיו, אָחִיו (JM § 98, nos. 1-2).
+  - {form: "הו\u05BC", after: {endsIn: ".{SEGS}+נ"}, spelled: {hbo-Hebr/tiberian: [הו]}}  # after the energic nun, which the he goes into: -ennû (rule:hbo-energic; JM § 61f)
   - {form: "ה\u05A4ו\u05BC", after: {pos: VERB, endsIn: ".{QAM}", with: ['lexeme:perf-3ms']}, spelled: {hbo-Hebr/tiberian: [הו]}}
   - {form: "ـו\u05B9", after: {pos: VERB, endsIn: "{CLOSE}", with: ['lexeme:perf-3ms']}, spelled: {hbo-Hebr/tiberian: [ו]}}  # the perfect's -ô (JM § 61d)
   - {form: "ـו\u05B9", after: {pos: VERB, endsIn: "א", with: ['lexeme:perf-3ms']}, spelled: {hbo-Hebr/tiberian: [ו]}}  # the same after a quiescent alef (JM § 78: הִשִּׁיאַנִי)
   - {form: "ـ\u05B5ה\u05A4ו\u05BC", after: {pos: VERB, endsIn: "{CLOSE}", feats: {VerbForm: Fin}}, spelled: {hbo-Hebr/tiberian: [הו]}}  # the imperfect's and the imperative's -ēhû (JM § 61d, P2)
   - {form: "ـ\u05B5ה\u05A4ו\u05BC", after: {pos: VERB, endsIn: "{CLOSE}{SDOT}", feats: {VerbForm: Fin}, notWith: ['lexeme:perf-3ms']}, spelled: {hbo-Hebr/tiberian: [הו]}}  # the same after a final שׁ or שׂ: וַיַּעֲשֵׂהוּ (2 Chr 24:14). REVIEW
   - {form: "ـ\u05B5ה\u05A4ו\u05BC", after: {pos: VERB, endsIn: "א", feats: {VerbForm: Fin}}, spelled: {hbo-Hebr/tiberian: [הו]}}  # the same after a quiescent alef (JM § 78: הִשִּׁיאַנִי)
-  - {form: "ـ\u05B8\u05ABיו", after: {class: plural-series}}  # אֵלָיו, עָלָיו (the plural noun's series: JM § 103m, P1)
-  - {form: "ـ\u05B8\u05ABיו", after: {pos: NOUN, feats: {Number: 'Dual,Plur'}}}  # the plural noun's own series (JM § 94, P1: דְּבָרֶיךָ)
-  - {form: "ـ\u05B8\u05ABיו", after: {class: plural-only}}  # a noun plural of itself, as God (אֱלֹהֶיךָ)
+  - {form: ו, after: {endsIn: "{L}{PAT}+?י"}}  # after -ay, a plural's or a preposition's (rule:hbo-ay: JM § 94, 103m)
   - {form: "ـ\u05B5ה\u05A4ו\u05BC", after: {pos: NOUN, endsIn: "{L}{SEG}ה"}, spelled: {hbo-Hebr/tiberian: [הו]}}  # after a noun in -eh, which goes before it (rule:hbo-iii-he-noun): שָׂדֵהוּ, מִקְנֵהוּ (JM § 96Bf, paradigm 20). REVIEW
-  - {form: "ו", after: {endsIn: "{L}{FULL}י"}, spelled: {hbo-Hebr/tiberian: [ו]}}
+  - {form: "ה\u05A4ו\u05BC", after: {pos: VERB, endsIn: ".{HIR}+י"}, spelled: {hbo-Hebr/tiberian: [הו]}}  # after the ending -î, as after -û (-îhû: JM § 61-62, P2). REVIEW
+  - {form: "ו", after: {endsIn: "{L}{FULL}+?י"}, spelled: {hbo-Hebr/tiberian: [ו]}}
   - {form: "ה\u05A4ו\u05BC", after: {endsIn: "ו\u05B9"}, spelled: {hbo-Hebr/tiberian: [הו]}}  # after -ô: כָּמוֹהוּ (JM § 103j). REVIEW
   - {form: "ـו\u05B9", after: {pos: VERB, endsIn: "{NG}\u05BC", with: ['lexeme:perf-3ms']}}
   - {form: "ـו\u05B9", after: {pos: VERB, endsIn: ".{SHORT}ו\u05BC", with: ['lexeme:perf-3ms']}}
@@ -2148,6 +2136,16 @@ lexemes:
   'on': {at: after, pos: [NOUN]}
   gloss: {en: 'one (a noun): no ending, a zero'}
   allomorphs:
+  - {form: ''}
+- id: lexeme:sg.cons
+  realises: {Definite: Cons, Number: Sing}
+  'on': {at: after, pos: [NOUN]}
+  gloss: {en: 'the … of; my, your … (one thing, bound to the next noun or with a pronoun): no ending of its own'}
+  notes: {en: 'JM § 92, 94: the singular before its owner, a zero; what the noun''s own vowels do is rule:hbo-construct''s (דְּבַר, תּוֹרַת). A noun plural of itself has the plural''s -ay (אֱלֹהֵי, אֱלֹהֶיךָ). REVIEW'}
+  allomorphs:
+  - {form: "ـ\u05B7י", after: {class: plural-only}}
+  - {form: "ـ\u05B4י", after: {class: construct-i}}  # father and brother: אֲבִי, אָבִיךָ (JM § 98, nos. 1-2)
+  - {form: '', after: {class: construct-i}, free: true}  # beside it אַב, in Abraham's name alone (Gn 17:4-5; JM § 98b). REVIEW
   - {form: ''}
 - id: lexeme:shaal
   frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:et'], bare: {Definite: Ind}, expects: [person, saying]}}  # REVIEW (katantra#8)
@@ -2262,6 +2260,7 @@ lexemes:
   forms:
   - {feats: {Gender: Fem}, form: "שְׁתַּ\u05ABיִם", status: listed, statement: {author: 'llm:claude@provisional', status: draft}}  # JM § 100c (p. 296): the feminine שְׁתַּיִם, its ת plosive after the shewa (REVIEW)
   allomorphs:
+  - {form: "ש\u05B0\u05C1נ\u05B7י", before: {startsIn: ".*"}}  # its stem before a pronoun, in -ay (שְׁנֵיהֶם: § 100c; JM § 103m; rule:hbo-ay). REVIEW
   - {spelled: {hbo-Hebr/tiberian: [שְׁנֵי]}}
   - {spelled: {hbo-Hebr/tiberian: [שְׁתַּיִם]}}
 - id: lexeme:shoqet
@@ -2310,7 +2309,7 @@ lexemes:
   form: "תַ\u05ABחַת"
   classes: [plural-series]  # תַּחְתַּי, תַּחְתֶּיךָ, תַּחְתָּיו, תַּחְתֵּיהֶם (JM § 103m)
   allomorphs:
-  - {form: "תַחְת", before: {startsIn: ".*"}}  # its stem before the suffixes (תַּחְתָּיו, Gn 22:13). REVIEW
+  - {form: "ת\u05B7ח\u05B0ת\u05B7י", before: {startsIn: ".*"}}  # its stem before a pronoun, in -ay (תַּחְתַּי, תַּחְתָּיו; JM § 103m; rule:hbo-ay). REVIEW
 - id: lexeme:tarshish
   pos: PROPN
   semantic: [place]  # REVIEW
