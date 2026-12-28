@@ -162,10 +162,16 @@ phrase:
       rel: nsubj
       pos: [VERB, AUX]
       marks: {Person: Person, Number: Number}
+      or:
+      # A name after its title (doña Ofelia, don Ernesto), UD's `flat`, stated on its token: one person's, so its title is
+      # never made plural (sk's rule, nabu#561). REVIEW (#8).
+      - rel: flat
+        pos: [NOUN]
+        has: {Number: Sing}
     realises: {Person: '3'}
     default: {Number: Sing}
     bare: {stands: [name], beside: [NOUN, PROPN]}  # REVIEW (#588): a person's name; a place's or a month's is of no class, so never swapped
-    notes: {en: 'A name, as a noun: Yunior trabaja.'}
+    notes: {en: 'A name, as a noun: Yunior trabaja. After its title it is `flat`, stated on its token (doña Ofelia), and the title is singular.'}
   DET:
     'on':
       rel: det
