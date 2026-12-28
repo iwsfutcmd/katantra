@@ -1070,8 +1070,16 @@ const searchHeads = (lang: CompiledLanguage, words: readonly PhraseWord[], optio
     return !words.slice(from, Math.max(i, j)).some((w, k) => nominal(w) && !joined(from + k - 1));
   };
   const clauses = clausesOf(lang, words);
+  // Of rivals for one head by one relation, one the head marks more of (a pronoun's person beside a noun's number: bar
+  // Sie isch Giulia, the name its predicate), or whose governed value is its alone (grc ἡ μήτηρ τὸ παιδίον ἐθήλασεν,
+  // the neuter's case Acc,Nom,Voc), is its dependent, and the others none of its. Or it proves a value the other has only by
+  // its part of speech (a pronoun's person beside a noun's third person: mr ती पोळी खाते), and the other proves none it has so.
+  interface Proof { readonly evidence: ReadonlySet<string>; readonly given: ReadonlySet<string> }
+  const outranks = (x: Proof, y: Proof): boolean =>
+    (x.evidence.size > y.evidence.size && [...y.evidence].every((f) => x.evidence.has(f))) || ([...x.evidence].some((f) => y.given.has(f)) && ![...y.evidence].some((f) => x.given.has(f)));
   // Two nouns a head marks alike, neither joined to the other, are not both its subject: where its frame proves a word by
   // the slot alone, the frame places them (mr मुलगा आंबा खातो, both masculine singular: the one next to the verb is eaten).
+  // Nor is a noun beside a pronoun that outranks it, which the frame may place too (mr मी चहा पितो: the tea is drunk).
   const contested = [...takes].filter(([n, [only, ...more]]) => {
     const at = words.findIndex((x) => x.n === n);
     if (only === undefined || more.length > 0 || !["NOUN", "PROPN"].includes(posOf(words[at] as PhraseWord) ?? "")) return false;
@@ -1079,7 +1087,9 @@ const searchHeads = (lang: CompiledLanguage, words: readonly PhraseWord[], optio
     if (head === undefined || frameAs(lang, head)?.[only.rel]?.alone !== true) return false;
     return [...takes].some(([m, [other, ...others]]) => {
       const to = words.findIndex((x) => x.n === m);
-      return m !== n && others.length === 0 && other?.head === only.head && other.rel === only.rel && ["NOUN", "PROPN"].includes(posOf(words[to] as PhraseWord) ?? "") && !words.slice(Math.min(at, to), Math.max(at, to)).some((x) => posOf(x) === "CCONJ");
+      if (m === n || others.length > 0 || other?.head !== only.head || other.rel !== only.rel) return false;
+      if (posOf(words[to] as PhraseWord) === "PRON") return outranks(other, only) && posOf(words[to + Math.sign(at - to)] as PhraseWord) !== "CCONJ";
+      return ["NOUN", "PROPN"].includes(posOf(words[to] as PhraseWord) ?? "") && !words.slice(Math.min(at, to), Math.max(at, to)).some((x) => posOf(x) === "CCONJ");
     });
   });
   for (const [n] of contested) takes.delete(n);
@@ -1197,20 +1207,9 @@ const searchHeads = (lang: CompiledLanguage, words: readonly PhraseWord[], optio
       givenOf.set(n, only.given);
     } else unsettled.push({ n, heads: heads.map(({ head, rel }) => ({ head, rel })) });
   }
-  // Of rivals for one head by one relation, one the head marks more of (a pronoun's person beside a noun's number: bar
-  // Sie isch Giulia, the name its predicate), or whose governed value is its alone (grc ἡ μήτηρ τὸ παιδίον ἐθήλασεν,
-  // the neuter's case Acc,Nom,Voc), is its dependent, and the others none of its.
-  const outranks = (a: number, b: number): boolean => {
-    const x = evidenceOf.get(a) ?? new Set<string>();
-    const y = evidenceOf.get(b) ?? new Set<string>();
-    if (x.size > y.size && [...y].every((f) => x.has(f))) return true;
-    // Or it proves a value the other has only by its part of speech (a pronoun's person beside a noun's third person:
-    // mr ती पोळी खाते), and the other proves none it has so.
-    const gx = givenOf.get(a) ?? new Set<string>();
-    const gy = givenOf.get(b) ?? new Set<string>();
-    return [...x].some((f) => gy.has(f)) && ![...y].some((f) => gx.has(f));
-  };
-  const outranked = new Set(single.filter((f) => single.some((o) => o !== f && o.head === f.head && o.rel === f.rel && outranks(o.n, f.n))).map((f) => f.n));
+  const none: ReadonlySet<string> = new Set();
+  const proofOf = (n: number): Proof => ({ evidence: evidenceOf.get(n) ?? none, given: givenOf.get(n) ?? none });
+  const outranked = new Set(single.filter((f) => single.some((o) => o !== f && o.head === f.head && o.rel === f.rel && outranks(proofOf(o.n), proofOf(f.n)))).map((f) => f.n));
   const ranked = single.filter((f) => !outranked.has(f.n));
   const found: FoundHead[] = [];
   const entryOf = (w: PhraseWord): Lexeme | undefined => {

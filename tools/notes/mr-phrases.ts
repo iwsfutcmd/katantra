@@ -252,6 +252,9 @@ const FOUND = [
   ["you-negative", "*tu,dir *kha,pst,n,3sg *nahi,prs,2sg", "तू by नाही's ending, never the past verb's"],
   ["two-verbs", "*mi,dir *caha,dir.sg *pi,prs,f,1sg ani *ja,prs,f,1sg", "a subject before two verbs: unsettled"],
   ["frame-obj", "*mulga,dir.sg *amba,dir.sg *kha,prs,m,3sg", "a thing in the direct case next to its verb is the object"],
+  ["frame-obj-pronoun", "*mi,dir *amba,dir.sg *kha,prs,m,1sg", "so too beside a pronoun (#23)"],
+  ["frame-obj-agreeing", "*to@Gender=Fem&Number=Sing,dir *poli,dir.sg *kha,prs,f,3sg", "a pronoun outranks a noun the verb agrees with as well: the noun is the object (#23)"],
+  ["frame-obj-drink", "*mi,dir *caha,dir.sg *pi,prs,m,1sg", "an object of a verb that marks its subject in every tense (#23)"],
   ["frame-dative", "*rahul,obl.sg,la *caha,dir.sg *avad,prs,m,3sg", "who likes it stands with -ला, and what is liked is the subject"],
   ["frame-where", "*mi,dir *bajar,obl.sg,ta *ja,prs,m,1sg", "where to, by its postposition"],
 ] as const;

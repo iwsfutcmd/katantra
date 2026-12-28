@@ -206,3 +206,12 @@ has it, no swap makes a first or second person the owner of a thing in its claus
 ## How far a demonstrative points (2026-12-27, Nabu #601)
 
 UD's `Deixis` says it: हा and इथे are near, तो and तिथे far; both हा and तो also say he, she and it (Berntsen & Nimbkar 1975, pp. 44-46), so English he takes both. REVIEW.
+
+## The object of a present or future verb (2026-12-28, #23)
+
+A present or future verb marks its subject alone, so nothing it writes proves its object: the verb's frame does. The frame now
+places a noun beside a pronoun too (*मी चहा पितो*, *ती पोळी खाते*, where the verb agrees with either word but the pronoun is
+the better proven), as it did beside a noun (*मुलगा आंबा खातो*). So a person or an animal is no plain object there: it takes
+-ला, and *मी काका पितो* is not made. पिणे and शिकणे, which mark the subject in the past as well (*मी चहा प्यायले*), take the
+same two objects in every tense (NOUN's and PROPN's `on`, `lacks: [Subcat]`). A pair joined by आणि (*भाजी आणि पोळी*) still has
+no head of its own. REVIEW.

@@ -185,8 +185,11 @@ only by its part of speech. Each row is a phrase as a course sentence writes it.
 | noun: a noun subject: its case and number are its own, which its part of speech requires (#249) | <bdi lang="mr-Deva">मुलगी आली</bdi> | 1 → 2 nsubj |  |
 | you-object: तू by its -स, the object by the verb's agreement | <bdi lang="mr-Deva">तू आंबा खाल्लास</bdi> | 1 → 3 nsubj, 2 → 3 obj |  |
 | you-negative: तू by नाही's ending, never the past verb's | <bdi lang="mr-Deva">तू खाल्ले नाहीस</bdi> | 1 → 3 nsubj |  |
-| two-verbs: a subject before two verbs: unsettled | <bdi lang="mr-Deva">मी चहा पिते आणि जाते</bdi> | none | 1: 3 nsubj or 5 nsubj |
+| two-verbs: a subject before two verbs: unsettled | <bdi lang="mr-Deva">मी चहा पिते आणि जाते</bdi> | 2 → 3 obj | 1: 3 nsubj or 5 nsubj |
 | frame-obj: a thing in the direct case next to its verb is the object | <bdi lang="mr-Deva">मुलगा आंबा खातो</bdi> | 1 → 3 nsubj, 2 → 3 obj |  |
+| frame-obj-pronoun: so too beside a pronoun (#23) | <bdi lang="mr-Deva">मी आंबा खातो</bdi> | 1 → 3 nsubj, 2 → 3 obj |  |
+| frame-obj-agreeing: a pronoun outranks a noun the verb agrees with as well: the noun is the object (#23) | <bdi lang="mr-Deva">ती पोळी खाते</bdi> | 1 → 3 nsubj, 2 → 3 obj |  |
+| frame-obj-drink: an object of a verb that marks its subject in every tense (#23) | <bdi lang="mr-Deva">मी चहा पितो</bdi> | 1 → 3 nsubj, 2 → 3 obj |  |
 | frame-dative: who likes it stands with -ला, and what is liked is the subject | <bdi lang="mr-Deva">राहुलला चहा आवडतो</bdi> | 1 → 3 iobj, 2 → 3 nsubj |  |
 | frame-where: where to, by its postposition | <bdi lang="mr-Deva">मी बाजारात जातो</bdi> | 1 → 3 nsubj, 2 → 3 obl |  |
 

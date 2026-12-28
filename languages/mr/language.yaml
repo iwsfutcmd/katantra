@@ -244,6 +244,9 @@ phrase:
       - {rel: obj, pos: [VERB], has: {Subcat: Tran, Tense: 'Pres,Fut'}, as: {Case: Obl}}
       - {rel: obj, pos: [VERB], has: {Subcat: Tran}, lacks: [Tense], as: {Case: Nom}, notSemantic: animate}
       - {rel: obj, pos: [VERB], has: {Subcat: Tran}, lacks: [Tense], as: {Case: Obl}}
+      # And of one that marks its subject in the past too (मी चहा प्यायले: pi, shik), found by its frame. REVIEW (#23)
+      - {rel: obj, pos: [VERB], lacks: [Subcat], as: {Case: Nom}, notSemantic: animate}
+      - {rel: obj, pos: [VERB], lacks: [Subcat], as: {Case: Obl}}
       - rel: obj
         pos: [VERB]
         has: {Tense: Past, Subcat: Tran, Gender: Neut, Number: Sing, Person: '3'}
@@ -285,6 +288,9 @@ phrase:
       - {rel: obj, pos: [VERB], has: {Subcat: Tran, Tense: 'Pres,Fut'}, as: {Case: Obl}}
       - {rel: obj, pos: [VERB], has: {Subcat: Tran}, lacks: [Tense], as: {Case: Nom}, notSemantic: animate}
       - {rel: obj, pos: [VERB], has: {Subcat: Tran}, lacks: [Tense], as: {Case: Obl}}
+      # And of one that marks its subject in the past too (मी चहा प्यायले: pi, shik), found by its frame. REVIEW (#23)
+      - {rel: obj, pos: [VERB], lacks: [Subcat], as: {Case: Nom}, notSemantic: animate}
+      - {rel: obj, pos: [VERB], lacks: [Subcat], as: {Case: Obl}}
       - rel: obj
         pos: [VERB]
         has: {Tense: Past, Subcat: Tran, Gender: Neut, Number: Sing, Person: '3'}
