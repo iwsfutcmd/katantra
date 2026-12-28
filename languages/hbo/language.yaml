@@ -1232,8 +1232,6 @@ phonology:
 # pause (JM § 53c, p. 146). REVIEW.
 - {id: 'rule:hbo-pause', branch: hithpael, when: {context: pause-minor, pos: VERB}, find: "{L}{TSE}{L}", at: end, after: ["ת{SHV}{L}{PAT}"], to: "{L}\u05B7{L}"}
 - {id: 'rule:hbo-pause', branch: hithpael, when: {context: pause, pos: VERB}, find: "{L}{TSE}{L}", at: end, after: ["ת{SHV}{L}{PAT}"], to: "{L}\u05B8{L}"}
-# The plural's -û, unstressed after a long vowel, takes the stress with the suffix -m that closes its syllable: וַיְבִיאוּם. REVIEW (#29)
-- {id: 'rule:hbo-suffix-stress', branch: plural, when: {pos: VERB}, find: "ו\u05BC+ם", at: end, to: "ו\u05BC+ם", unstress: true}
 - {id: 'rule:hbo-stress', branch: stress, accent: stress}
 # לְ is לָ before an infinitive's stressed syllable (JM § 103b: לָשׁוּב, לָבוֹא, לָלֶ֫דֶת, לָטַ֫עַת; the owner, 2026-12-06:
 # a rule, never a free form).

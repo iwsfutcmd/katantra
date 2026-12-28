@@ -85,6 +85,7 @@ lexemes:
   gloss: {en: to eat}
   lexemes: [lexeme:√אכל, lexeme:קל, lexeme:קל.perf-a.impf-a]
   classes: [wayy-a]
+  quirks: ['rule:hbo-hataf|kaf']  # no other verb's kaf (#29)
   forms:
   - {feats: {Gender: Masc, Number: Sing, VerbForm: Part, Voice: Pass}, form: אֻכָּל, status: listed, statement: {author: 'llm:claude@provisional', status: draft}}  # the qal passive participle, no mem (Ex 3:2; JM § 56c, p. 153; § 58b)
   - {feats: {VerbForm: Inf}, form: אֲכָל, free: true, status: listed, statement: {author: 'llm:claude@provisional', status: draft}}  # the infinitive with hatef patah, as the Codex writes it before maqaf (Gn 3:11) beside אֱכֹל. REVIEW
@@ -292,6 +293,7 @@ lexemes:
   gloss: {en: to bless (piel)}
   lexemes: [lexeme:√ברכ, lexeme:פיעל, lexeme:פיעל.perf-a]
   classes: [resh-hataf]
+  quirks: ['rule:hbo-hataf|resh']  # no other verb's resh (#29)
 - id: lexeme:barukh
   gloss: {en: blessed (a qal passive participle; the verb is piel בֵּרַךְ)}
   lexemes: [lexeme:√ברכ, lexeme:קל]
@@ -1434,6 +1436,7 @@ lexemes:
   selects: [impv-v, impv, impf-v, impf]
   gloss: {en: '-û: you, they, several (the imperfect, the imperative)'}
   allomorphs:
+  - {form: "ـו\u05BC", before: {with: ['lexeme:sfx-3mp']}}  # stressed too before the suffix -m, which closes its syllable: וַיְבִיאוּם. REVIEW (#29)
   - {form: "ـו\u05BC", before: {with: ['lexeme:par']}}  # stressed before the paragogic nun: יַאֲרִכוּן (JM § 44e).
   - {form: "ـו\u05BC\u05A4", after: {endsIn: "ו\u05BC."}}  # unstressed after a long vowel the stem keeps: קוּמוּ, וַיָּבִיאוּ (JM § 80, 54; REVIEW)
   - {form: "ـו\u05BC\u05A4", after: {endsIn: "ו\u05B9."}}

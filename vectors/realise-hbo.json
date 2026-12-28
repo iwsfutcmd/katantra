@@ -24247,95 +24247,6 @@
    "note": "יִירָאוּךָ, 3 times: JM § 62b"
   },
   {
-   "id": "realise/hbo/impf-s/hevi-3mp-3mp",
-   "op": "realise-token",
-   "args": {
-    "lang": "hbo",
-    "spellings": false,
-    "lexemes": [
-     {
-      "lexeme": "lexeme:wayyiqtol"
-     },
-     {
-      "lexeme": "lexeme:impf-3"
-     },
-     {
-      "lexeme": "lexeme:hevi",
-      "base": true
-     },
-     {
-      "lexeme": "lexeme:mp.verb"
-     },
-     {
-      "lexeme": "lexeme:sfx-3mp"
-     }
-    ]
-   },
-   "expected": {
-    "ok": true,
-    "value": {
-     "form": "וַ+יְ+בִיא+וּ֫+ם",
-     "status": "given",
-     "steps": [
-      {
-       "rule": "rule:hbo-wayyiqtol",
-       "branch": "double"
-      },
-      {
-       "rule": "rule:hbo-suffix-stress",
-       "branch": "plural"
-      },
-      {
-       "rule": "rule:hbo-stress",
-       "branch": "stress"
-      },
-      {
-       "rule": "rule:hbo-reduction",
-       "branch": "prefix"
-      }
-     ],
-     "allomorphs": [
-      "lexeme:impf-3|else",
-      "lexeme:mp.verb|form=ـוּ֤",
-      "lexeme:sfx-3mp|else"
-     ],
-     "morphs": [
-      {
-       "lexeme": "lexeme:wayyiqtol",
-       "written": true
-      },
-      {
-       "lexeme": "lexeme:impf-3",
-       "written": true
-      },
-      {
-       "lexeme": "lexeme:hevi",
-       "written": true
-      },
-      {
-       "lexeme": "lexeme:mp.verb",
-       "written": true
-      },
-      {
-       "lexeme": "lexeme:sfx-3mp",
-       "written": true
-      }
-     ],
-     "feats": {
-      "Aspect": "Perf",
-      "Tense": "Past",
-      "Mood": "Ind",
-      "VerbForm": "Fin",
-      "Person": "3",
-      "Gender": "Masc",
-      "Number": "Plur"
-     },
-     "inflected": true
-    }
-   },
-   "note": "וַיְבִיאוּם, 3 times"
-  },
-  {
    "id": "realise/hbo/inf-s/nasa",
    "op": "realise-token",
    "args": {
@@ -24814,6 +24725,91 @@
     }
    },
    "note": "וַיֹּאכַל, 21 times: JM § 73d"
+  },
+  {
+   "id": "realise/hbo/impf-s/hevi-3mp-3mp",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:wayyiqtol"
+     },
+     {
+      "lexeme": "lexeme:impf-3"
+     },
+     {
+      "lexeme": "lexeme:hevi",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:mp.verb"
+     },
+     {
+      "lexeme": "lexeme:sfx-3mp"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "וַ+יְ+בִיא+וּ֫+ם",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-wayyiqtol",
+       "branch": "double"
+      },
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      },
+      {
+       "rule": "rule:hbo-reduction",
+       "branch": "prefix"
+      }
+     ],
+     "allomorphs": [
+      "lexeme:impf-3|else",
+      "lexeme:mp.verb|form=ـוּ",
+      "lexeme:sfx-3mp|else"
+     ],
+     "morphs": [
+      {
+       "lexeme": "lexeme:wayyiqtol",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:impf-3",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:hevi",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:mp.verb",
+       "written": true
+      },
+      {
+       "lexeme": "lexeme:sfx-3mp",
+       "written": true
+      }
+     ],
+     "feats": {
+      "Aspect": "Perf",
+      "Tense": "Past",
+      "Mood": "Ind",
+      "VerbForm": "Fin",
+      "Person": "3",
+      "Gender": "Masc",
+      "Number": "Plur"
+     },
+     "inflected": true
+    }
+   },
+   "note": "וַיְבִיאוּם, 3 times"
   }
  ]
 }

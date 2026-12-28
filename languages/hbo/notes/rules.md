@@ -939,7 +939,7 @@ left of the first is pausal. Each form below is a vector; JM is Joüon–Muraoka
   No other verb's has (עָרְכוּ, חֵרְפוּ), so it is a class of that verb. אכל's kaf before the energic suffixes, תֹּאכֲלֶנָּה: 14 against 10.
 - **The infinitive's object** of the first person is -ēnî, לַהֲמִיתֵנִי, its subject -î (§ 65a). A token that means the object says so:
   `context: object`.
-- **Before a suffix**: יִירָאוּךָ, שְׂאֵתִי, שָׂאוּנִי, וַיְבִיאוּם (the -û takes the stress: `rule:hbo-suffix-stress`), and הֲבִיאֹתִיו with the linking ô,
+- **Before a suffix**: יִירָאוּךָ, שְׂאֵתִי, שָׂאוּנִי, וַיְבִיאוּם (the -û takes the stress, an allomorph of `lexeme:mp.verb`), and הֲבִיאֹתִיו with the linking ô,
   though הֵבֵאתִי has none (15 against 7 as הֲבֵאתִיהָ).
 - **יְהוֹשִׁיעַ** is a free form now: the regular יוֹשִׁיעַ is the commoner, and the only one with a suffix.
 - **Still missed:** לִשְׁמָרְךָ and אֲכָלְךָ, qtol for qotl before -ḵā (§ 65c, now and then); לִקְרָאתוֹ, which is its own word; -eḵā in mid-verse
