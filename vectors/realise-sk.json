@@ -1103,7 +1103,7 @@
      "form": "bud+e+m",
      "status": "listed",
      "steps": [],
-     "listed": "lexeme:byť|stem:bud",
+     "listed": "lexeme:byť|stem:bud+e",
      "feats": {
       "Aspect": "Imp",
       "Mood": "Ind",
@@ -1143,7 +1143,7 @@
      "form": "bud+e+š",
      "status": "listed",
      "steps": [],
-     "listed": "lexeme:byť|stem:bud",
+     "listed": "lexeme:byť|stem:bud+e",
      "feats": {
       "Aspect": "Imp",
       "Mood": "Ind",
@@ -1183,7 +1183,7 @@
      "form": "bud+e",
      "status": "listed",
      "steps": [],
-     "listed": "lexeme:byť|stem:bud",
+     "listed": "lexeme:byť|stem:bud+e",
      "feats": {
       "Aspect": "Imp",
       "Mood": "Ind",
@@ -1191,8 +1191,7 @@
       "VerbForm": "Fin",
       "Number": "Sing",
       "Person": "3"
-     },
-     "inflected": true
+     }
     }
    },
    "note": "s.u11.4: the course writes bude."
@@ -1223,7 +1222,7 @@
      "form": "bud+e+me",
      "status": "listed",
      "steps": [],
-     "listed": "lexeme:byť|stem:bud",
+     "listed": "lexeme:byť|stem:bud+e",
      "feats": {
       "Aspect": "Imp",
       "Mood": "Ind",
@@ -1263,7 +1262,7 @@
      "form": "bud+e+te",
      "status": "listed",
      "steps": [],
-     "listed": "lexeme:byť|stem:bud",
+     "listed": "lexeme:byť|stem:bud+e",
      "feats": {
       "Aspect": "Imp",
       "Mood": "Ind",
@@ -1308,7 +1307,7 @@
        "branch": "drop"
       }
      ],
-     "listed": "lexeme:byť|stem:bud",
+     "listed": "lexeme:byť|stem:bud+e",
      "feats": {
       "Aspect": "Imp",
       "Mood": "Ind",

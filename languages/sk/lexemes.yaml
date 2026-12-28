@@ -320,7 +320,7 @@ lexemes:
   - {feats: {Mood: Ind, Number: Plur, Person: '1', Tense: Pres}, form: sme, status: listed, statement: {author: 'llm:claude@sk-rules-v1', status: draft}}
   - {feats: {Mood: Ind, Number: Plur, Person: '2', Tense: Pres}, form: ste, status: listed, statement: {author: 'llm:claude@sk-rules-v1', status: draft}}
   - {feats: {Mood: Ind, Number: Plur, Person: '3', Tense: Pres}, form: sú, status: listed, statement: {author: 'llm:claude@sk-rules-v1', status: draft}}
-  - {feats: {Tense: Fut}, stem: bud, status: listed, statement: {author: 'llm:claude@sk-rules-v1', status: draft}}
+  - {feats: {Tense: Fut}, stem: bud+e, status: listed, statement: {author: 'llm:claude@sk-rules-v1', status: draft}}
   - {feats: {Tense: Past}, stem: bo, status: listed, statement: {author: 'llm:claude@sk-rules-v1', status: draft}}
   - {feats: {Mood: Imp}, stem: buď, status: listed, statement: {author: 'llm:claude@sk-rules-v1', status: draft}}
 - id: lexeme:báť
@@ -758,7 +758,7 @@ lexemes:
   gloss: {en: 'will (the future of byť and ísť): budem, pôjdem'}
   notes: {en: 'Budem doma: I will be at home. With an imperfective infinitive it makes the future: budem robiť. A perfective verb needs no budem: urobím, I will do.'}
   allomorphs:
-  - {form: e, after: {class: future}}  # REVIEW: byť and ísť alone, budem, pôjdem (Mistrík p. 88); their stems are listed
+  - {form: '', after: {class: future}}  # REVIEW: byť and ísť alone (Mistrík p. 88); their stems are listed with their vowel: bude-, pôjde-
 - id: lexeme:fľaša
   pos: NOUN
   semantic: [artefact]  # REVIEW
@@ -3735,7 +3735,7 @@ lexemes:
   forms:
   - {feats: {Tense: Pres}, stem: id, status: listed, statement: {author: 'llm:claude@sk-rules-v1', status: draft}}
   - {feats: {Polarity: Neg, Tense: Pres}, stem: jd, status: listed, statement: {author: 'llm:claude@sk-rules-v1', status: draft}}
-  - {feats: {Tense: Fut}, stem: pôjd, status: listed, statement: {author: 'llm:claude@sk-rules-v1', status: draft}}
+  - {feats: {Tense: Fut}, stem: pôjd+e, status: listed, statement: {author: 'llm:claude@sk-rules-v1', status: draft}}
   - {feats: {Mood: Imp}, stem: choď, status: listed, statement: {author: 'llm:claude@sk-rules-v1', status: draft}}
   - {feats: {Tense: Past}, stem: iš, status: listed, statement: {author: 'llm:claude@sk-rules-v1', status: draft}}
   - {feats: {Polarity: Neg, Tense: Past}, stem: š, status: listed, statement: {author: 'llm:claude@sk-rules-v1', status: draft}}

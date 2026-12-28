@@ -385,8 +385,9 @@ Before one word (*ani ja nechcem*) UD has it a particle; a lexeme takes one tag,
 
 ## The present's vowel is the present's (2026-12-28, #9, ADR 0167)
 - The six person endings each had 14 allomorphs, by paradigm and by `Tense=Pres`: *-em, -iem, -ím, -ám* for one *-m*. The
-  vowel says which verb it is and that it is present; the person does not choose it. So `pres` (and `fut`: bud-e-m)
-  writes it, by the verb's paradigm, and the persons are *-m, -š, -, -me, -te* in all of them (Mistrík p. 78-88).
+  vowel says which verb it is and that it is present; the person does not choose it. So `pres`
+  writes it, by the verb's paradigm (the two verbs with a future of their own list their stems with it: bude-, pôjde-, and `fut`
+  still writes nothing), and the persons are *-m, -š, -, -me, -te* in all of them (Mistrík p. 78-88).
 - They's ending is *-ia* after the í of robiť, vidieť, kričať and in the athematic verbs, *-jú* after the á of chytať and the
   ie of rozumieť, *-ú* elsewhere (triet, which has ie too, by its class: pozrú). Each reads what it follows in the written
   word or the verb's class, never another lexeme.
