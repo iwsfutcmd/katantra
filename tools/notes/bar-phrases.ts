@@ -10,7 +10,7 @@ import { readFileSync } from "node:fs";
 import { resolve } from "node:path";
 import type { LanguageDeclaration, Lexicon } from "../../engine/src/index.ts";
 import { parse } from "yaml";
-import { compileLanguage, compileSpeller, findHeads, phraseVariants, realisePhrase, spell, type PhraseRealisedWord, type PhraseWord } from "../../engine/src/index.ts";
+import { compileLanguage, compileSpeller, findHeads, phraseVariants, putsAt, realisePhrase, spell, type PhraseRealisedWord, type PhraseWord } from "../../engine/src/index.ts";
 import { readOrthography, writeNote, writeVectors } from "../sources.ts";
 
 const ROOT = resolve(import.meta.dirname, "../..");
@@ -277,10 +277,42 @@ for (const [id, spec, why] of VARIANTS) {
   out += `| ${self}: ${why} | ${text} |\n`;
 }
 
+out += `
+## Another noun in a noun's place
+
+A composed sentence may put another noun in a noun's place (core \`putsAt\`). A singular noun with no article takes only one
+of its own class (\`bare\`, #6; REVIEW): a substance for a substance, a day for a day, thirst for hunger, one relative spoken
+to for another. One of no class (Dialekt, Marende, Mittog) takes none. After an article, or a preposition that holds one
+(afn), any noun of its gender may stand, and a bare plural takes any plural.
+
+| phrase | offered | the puts |
+|---|---|---|
+`;
+const PUTS = [
+  ["mass", "*i,nom>2:nsubj *trinkn,pres,1sg *wosser,sg,acc", 3, ["bier", "haus", "kind", "montog"], "a substance: another substance, never i trink Haus"],
+  ["weekday", "heint *sein,pres,3sg *mittwoch,sg,nom", 3, ["montog", "tisch", "hunger"], "a day: another day"],
+  ["state", "*i,nom>2:nsubj *hobm,pres,1sg *hunger,sg,acc", 3, ["durscht", "kaffee", "hund"], "hunger: thirst"],
+  ["address", "danke *oma,sg,nom", 2, ["mamme", "kotz", "milch"], "spoken to: another relative"],
+  ["set", "*mir,nom>2:nsubj *essn,pres,1pl *marende,sg,acc", 3, ["frau", "suppe"], "of no class: not swapped"],
+  ["article", "*der,ms,nom>2:det *hund,sg,nom *trinkn,pres,3sg", 2, ["bua", "wein"], "with an article: any noun"],
+  ["fused", "*af,der,ms,dat>2:case *berg,sg,dat", 2, ["hof", "wein"], "afn holds the article: any noun"],
+  ["plural", "*er,nom>2:nsubj *essn,pres,3sg *knedl,pl,acc", 3, ["apfl"], "a bare plural: any noun"],
+] as const;
+for (const [id, spec, n, offered, why] of PUTS) {
+  const words = parsePhrase(spec);
+  const lexemes = offered.map((o) => `lexeme:${o}`);
+  const r = putsAt(lang.value, words, n, lexemes, { spellings: false });
+  const shown = r.ok ? r.value.map((x) => ({ lexeme: x.lexeme, words: x.words.map((w) => ({ n: w.n, lexemes: w.lexemes, added: w.added, removed: w.removed, realisation: { form: w.realisation.form } })) })) : [];
+  vectors.push({ id: `phrase-puts/bar/${id}`, op: "phrase-puts", args: { lang: "bar", words, n, lexemes, spellings: false }, expected: r.ok ? { ok: true, value: shown } : { ok: false, error: r.error }, note: `${spec}: ${why}.` });
+  const text = !r.ok ? `✗ ${r.error.kind}` : r.value.length === 0 ? "none" : r.value.map((x) => spelled(x.words)).join("<br>");
+  const made = realisePhrase(lang.value, words);
+  out += `| ${made.ok ? spelled(made.value) : "✗"}, word ${String(n)}: ${why} | ${offered.map((o) => `\`${o}\``).join(", ")} | ${text} |\n`;
+}
+
 writeNote("bar", "phrases", out);
 writeVectors("realise-bar-phrases", {
       $comment:
-        "South Tyrolean subjects marking their person and number on their verb, articles and adjectives agreeing with their noun, prepositions governing its case (merging across words: `marks`, `agrees`, `as`), heads found by the merge (`find-heads`), and the second person's pronoun left out after its verb (`phrase-variants`, `drop` with `where` and `at`); languages/bar/notes/phrases.md, written with these by tools/notes/bar-phrases.ts. Every form is REVIEW.",
+        "South Tyrolean subjects marking their person and number on their verb, articles and adjectives agreeing with their noun, prepositions governing its case (merging across words: `marks`, `agrees`, `as`), heads found by the merge (`find-heads`), and the second person's pronoun left out after its verb (`phrase-variants`, `drop` with `where` and `at`), and another noun in a noun's place, one with no article only within its class (`phrase-puts`, `bare`); languages/bar/notes/phrases.md, written with these by tools/notes/bar-phrases.ts. Every form is REVIEW.",
       vectors,
     });
 console.log(`${String(vectors.length)} vectors`);

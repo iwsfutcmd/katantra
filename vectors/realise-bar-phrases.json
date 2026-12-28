@@ -1,5 +1,5 @@
 {
- "$comment": "South Tyrolean subjects marking their person and number on their verb, articles and adjectives agreeing with their noun, prepositions governing its case (merging across words: `marks`, `agrees`, `as`), heads found by the merge (`find-heads`), and the second person's pronoun left out after its verb (`phrase-variants`, `drop` with `where` and `at`); languages/bar/notes/phrases.md, written with these by tools/notes/bar-phrases.ts. Every form is REVIEW.",
+ "$comment": "South Tyrolean subjects marking their person and number on their verb, articles and adjectives agreeing with their noun, prepositions governing its case (merging across words: `marks`, `agrees`, `as`), heads found by the merge (`find-heads`), and the second person's pronoun left out after its verb (`phrase-variants`, `drop` with `where` and `at`), and another noun in a noun's place, one with no article only within its class (`phrase-puts`, `bare`); languages/bar/notes/phrases.md, written with these by tools/notes/bar-phrases.ts. Every form is REVIEW.",
  "vectors": [
   {
    "id": "realise/bar/phrase/sein/i",
@@ -10758,6 +10758,1004 @@
     "value": []
    },
    "note": "*sein,pres,3sg *er,nom>1:nsubj miad: er after its verb: stays."
+  },
+  {
+   "id": "phrase-puts/bar/mass",
+   "op": "phrase-puts",
+   "args": {
+    "lang": "bar",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:i",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:nom"
+       }
+      ],
+      "head": 2,
+      "rel": "nsubj"
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:trinkn",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:pres"
+       },
+       {
+        "lexeme": "lexeme:1sg"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:wosser",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:sg"
+       },
+       {
+        "lexeme": "lexeme:acc"
+       }
+      ]
+     }
+    ],
+    "n": 3,
+    "lexemes": [
+     "lexeme:bier",
+     "lexeme:haus",
+     "lexeme:kind",
+     "lexeme:montog"
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": [
+     {
+      "lexeme": "lexeme:bier",
+      "words": [
+       {
+        "n": 1,
+        "lexemes": [
+         {
+          "lexeme": "lexeme:i",
+          "base": true
+         },
+         {
+          "lexeme": "lexeme:nom"
+         }
+        ],
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "i"
+        }
+       },
+       {
+        "n": 2,
+        "lexemes": [
+         {
+          "lexeme": "lexeme:trinkn",
+          "base": true
+         },
+         {
+          "lexeme": "lexeme:pres"
+         },
+         {
+          "lexeme": "lexeme:1sg"
+         }
+        ],
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "trink"
+        }
+       },
+       {
+        "n": 3,
+        "lexemes": [
+         {
+          "lexeme": "lexeme:bier",
+          "base": true
+         },
+         {
+          "lexeme": "lexeme:sg"
+         },
+         {
+          "lexeme": "lexeme:acc"
+         }
+        ],
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "Bier"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "note": "*i,nom>2:nsubj *trinkn,pres,1sg *wosser,sg,acc: a substance: another substance, never i trink Haus."
+  },
+  {
+   "id": "phrase-puts/bar/weekday",
+   "op": "phrase-puts",
+   "args": {
+    "lang": "bar",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:heint"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:sein",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:pres"
+       },
+       {
+        "lexeme": "lexeme:3sg"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:mittwoch",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:sg"
+       },
+       {
+        "lexeme": "lexeme:nom"
+       }
+      ]
+     }
+    ],
+    "n": 3,
+    "lexemes": [
+     "lexeme:montog",
+     "lexeme:tisch",
+     "lexeme:hunger"
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": [
+     {
+      "lexeme": "lexeme:montog",
+      "words": [
+       {
+        "n": 1,
+        "lexemes": [
+         {
+          "lexeme": "lexeme:heint"
+         }
+        ],
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "heint"
+        }
+       },
+       {
+        "n": 2,
+        "lexemes": [
+         {
+          "lexeme": "lexeme:sein",
+          "base": true
+         },
+         {
+          "lexeme": "lexeme:pres"
+         },
+         {
+          "lexeme": "lexeme:3sg"
+         }
+        ],
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "isch"
+        }
+       },
+       {
+        "n": 3,
+        "lexemes": [
+         {
+          "lexeme": "lexeme:montog",
+          "base": true
+         },
+         {
+          "lexeme": "lexeme:sg"
+         },
+         {
+          "lexeme": "lexeme:nom"
+         }
+        ],
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "Montog"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "note": "heint *sein,pres,3sg *mittwoch,sg,nom: a day: another day."
+  },
+  {
+   "id": "phrase-puts/bar/state",
+   "op": "phrase-puts",
+   "args": {
+    "lang": "bar",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:i",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:nom"
+       }
+      ],
+      "head": 2,
+      "rel": "nsubj"
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:hobm",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:pres"
+       },
+       {
+        "lexeme": "lexeme:1sg"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:hunger",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:sg"
+       },
+       {
+        "lexeme": "lexeme:acc"
+       }
+      ]
+     }
+    ],
+    "n": 3,
+    "lexemes": [
+     "lexeme:durscht",
+     "lexeme:kaffee",
+     "lexeme:hund"
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": [
+     {
+      "lexeme": "lexeme:durscht",
+      "words": [
+       {
+        "n": 1,
+        "lexemes": [
+         {
+          "lexeme": "lexeme:i",
+          "base": true
+         },
+         {
+          "lexeme": "lexeme:nom"
+         }
+        ],
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "i"
+        }
+       },
+       {
+        "n": 2,
+        "lexemes": [
+         {
+          "lexeme": "lexeme:hobm",
+          "base": true
+         },
+         {
+          "lexeme": "lexeme:pres"
+         },
+         {
+          "lexeme": "lexeme:1sg"
+         }
+        ],
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "hon"
+        }
+       },
+       {
+        "n": 3,
+        "lexemes": [
+         {
+          "lexeme": "lexeme:durscht",
+          "base": true
+         },
+         {
+          "lexeme": "lexeme:sg"
+         },
+         {
+          "lexeme": "lexeme:acc"
+         }
+        ],
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "Durscht"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "note": "*i,nom>2:nsubj *hobm,pres,1sg *hunger,sg,acc: hunger: thirst."
+  },
+  {
+   "id": "phrase-puts/bar/address",
+   "op": "phrase-puts",
+   "args": {
+    "lang": "bar",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:danke"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:oma",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:sg"
+       },
+       {
+        "lexeme": "lexeme:nom"
+       }
+      ]
+     }
+    ],
+    "n": 2,
+    "lexemes": [
+     "lexeme:mamme",
+     "lexeme:kotz",
+     "lexeme:milch"
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": [
+     {
+      "lexeme": "lexeme:mamme",
+      "words": [
+       {
+        "n": 1,
+        "lexemes": [
+         {
+          "lexeme": "lexeme:danke"
+         }
+        ],
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "danke"
+        }
+       },
+       {
+        "n": 2,
+        "lexemes": [
+         {
+          "lexeme": "lexeme:mamme",
+          "base": true
+         },
+         {
+          "lexeme": "lexeme:sg"
+         },
+         {
+          "lexeme": "lexeme:nom"
+         }
+        ],
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "Mamme"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "note": "danke *oma,sg,nom: spoken to: another relative."
+  },
+  {
+   "id": "phrase-puts/bar/set",
+   "op": "phrase-puts",
+   "args": {
+    "lang": "bar",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:mir",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:nom"
+       }
+      ],
+      "head": 2,
+      "rel": "nsubj"
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:essn",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:pres"
+       },
+       {
+        "lexeme": "lexeme:1pl"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:marende",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:sg"
+       },
+       {
+        "lexeme": "lexeme:acc"
+       }
+      ]
+     }
+    ],
+    "n": 3,
+    "lexemes": [
+     "lexeme:frau",
+     "lexeme:suppe"
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": []
+   },
+   "note": "*mir,nom>2:nsubj *essn,pres,1pl *marende,sg,acc: of no class: not swapped."
+  },
+  {
+   "id": "phrase-puts/bar/article",
+   "op": "phrase-puts",
+   "args": {
+    "lang": "bar",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:der",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:ms"
+       },
+       {
+        "lexeme": "lexeme:nom"
+       }
+      ],
+      "head": 2,
+      "rel": "det"
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:hund",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:sg"
+       },
+       {
+        "lexeme": "lexeme:nom"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:trinkn",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:pres"
+       },
+       {
+        "lexeme": "lexeme:3sg"
+       }
+      ]
+     }
+    ],
+    "n": 2,
+    "lexemes": [
+     "lexeme:bua",
+     "lexeme:wein"
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": [
+     {
+      "lexeme": "lexeme:bua",
+      "words": [
+       {
+        "n": 1,
+        "lexemes": [
+         {
+          "lexeme": "lexeme:der",
+          "base": true
+         },
+         {
+          "lexeme": "lexeme:ms"
+         },
+         {
+          "lexeme": "lexeme:nom"
+         }
+        ],
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "der"
+        }
+       },
+       {
+        "n": 2,
+        "lexemes": [
+         {
+          "lexeme": "lexeme:bua",
+          "base": true
+         },
+         {
+          "lexeme": "lexeme:sg"
+         },
+         {
+          "lexeme": "lexeme:nom"
+         }
+        ],
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "Bua"
+        }
+       },
+       {
+        "n": 3,
+        "lexemes": [
+         {
+          "lexeme": "lexeme:trinkn",
+          "base": true
+         },
+         {
+          "lexeme": "lexeme:pres"
+         },
+         {
+          "lexeme": "lexeme:3sg"
+         }
+        ],
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "trink+t"
+        }
+       }
+      ]
+     },
+     {
+      "lexeme": "lexeme:wein",
+      "words": [
+       {
+        "n": 1,
+        "lexemes": [
+         {
+          "lexeme": "lexeme:der",
+          "base": true
+         },
+         {
+          "lexeme": "lexeme:ms"
+         },
+         {
+          "lexeme": "lexeme:nom"
+         }
+        ],
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "der"
+        }
+       },
+       {
+        "n": 2,
+        "lexemes": [
+         {
+          "lexeme": "lexeme:wein",
+          "base": true
+         },
+         {
+          "lexeme": "lexeme:sg"
+         },
+         {
+          "lexeme": "lexeme:nom"
+         }
+        ],
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "Wein"
+        }
+       },
+       {
+        "n": 3,
+        "lexemes": [
+         {
+          "lexeme": "lexeme:trinkn",
+          "base": true
+         },
+         {
+          "lexeme": "lexeme:pres"
+         },
+         {
+          "lexeme": "lexeme:3sg"
+         }
+        ],
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "trink+t"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "note": "*der,ms,nom>2:det *hund,sg,nom *trinkn,pres,3sg: with an article: any noun."
+  },
+  {
+   "id": "phrase-puts/bar/fused",
+   "op": "phrase-puts",
+   "args": {
+    "lang": "bar",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:af",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:der"
+       },
+       {
+        "lexeme": "lexeme:ms"
+       },
+       {
+        "lexeme": "lexeme:dat"
+       }
+      ],
+      "head": 2,
+      "rel": "case"
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:berg",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:sg"
+       },
+       {
+        "lexeme": "lexeme:dat"
+       }
+      ]
+     }
+    ],
+    "n": 2,
+    "lexemes": [
+     "lexeme:hof",
+     "lexeme:wein"
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": [
+     {
+      "lexeme": "lexeme:hof",
+      "words": [
+       {
+        "n": 1,
+        "lexemes": [
+         {
+          "lexeme": "lexeme:af",
+          "base": true
+         },
+         {
+          "lexeme": "lexeme:der"
+         },
+         {
+          "lexeme": "lexeme:ms"
+         },
+         {
+          "lexeme": "lexeme:dat"
+         }
+        ],
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "af+n"
+        }
+       },
+       {
+        "n": 2,
+        "lexemes": [
+         {
+          "lexeme": "lexeme:hof",
+          "base": true
+         },
+         {
+          "lexeme": "lexeme:sg"
+         },
+         {
+          "lexeme": "lexeme:dat"
+         }
+        ],
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "Hof"
+        }
+       }
+      ]
+     },
+     {
+      "lexeme": "lexeme:wein",
+      "words": [
+       {
+        "n": 1,
+        "lexemes": [
+         {
+          "lexeme": "lexeme:af",
+          "base": true
+         },
+         {
+          "lexeme": "lexeme:der"
+         },
+         {
+          "lexeme": "lexeme:ms"
+         },
+         {
+          "lexeme": "lexeme:dat"
+         }
+        ],
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "af+n"
+        }
+       },
+       {
+        "n": 2,
+        "lexemes": [
+         {
+          "lexeme": "lexeme:wein",
+          "base": true
+         },
+         {
+          "lexeme": "lexeme:sg"
+         },
+         {
+          "lexeme": "lexeme:dat"
+         }
+        ],
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "Wein"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "note": "*af,der,ms,dat>2:case *berg,sg,dat: afn holds the article: any noun."
+  },
+  {
+   "id": "phrase-puts/bar/plural",
+   "op": "phrase-puts",
+   "args": {
+    "lang": "bar",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:er",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:nom"
+       }
+      ],
+      "head": 2,
+      "rel": "nsubj"
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:essn",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:pres"
+       },
+       {
+        "lexeme": "lexeme:3sg"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:knedl",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:pl"
+       },
+       {
+        "lexeme": "lexeme:acc"
+       }
+      ]
+     }
+    ],
+    "n": 3,
+    "lexemes": [
+     "lexeme:apfl"
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": [
+     {
+      "lexeme": "lexeme:apfl",
+      "words": [
+       {
+        "n": 1,
+        "lexemes": [
+         {
+          "lexeme": "lexeme:er",
+          "base": true
+         },
+         {
+          "lexeme": "lexeme:nom"
+         }
+        ],
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "er"
+        }
+       },
+       {
+        "n": 2,
+        "lexemes": [
+         {
+          "lexeme": "lexeme:essn",
+          "base": true
+         },
+         {
+          "lexeme": "lexeme:pres"
+         },
+         {
+          "lexeme": "lexeme:3sg"
+         }
+        ],
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "iss+t"
+        }
+       },
+       {
+        "n": 3,
+        "lexemes": [
+         {
+          "lexeme": "lexeme:apfl",
+          "base": true
+         },
+         {
+          "lexeme": "lexeme:pl"
+         },
+         {
+          "lexeme": "lexeme:acc"
+         }
+        ],
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "Epfl"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "note": "*er,nom>2:nsubj *essn,pres,3sg *knedl,pl,acc: a bare plural: any noun."
   }
  ]
 }

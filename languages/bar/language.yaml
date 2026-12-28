@@ -124,6 +124,14 @@ roles:
 # plainly, a name (Mei Bruader isch der Hannes: Hannes), then a noun with the definite article, else the first. A
 # possessive says nothing of definiteness here (Definite is the articles'). REVIEW.
 predication: {across: true, subject: [{pos: [PROPN]}, {with: {rel: det, has: {Definite: Def}}}, {before: true}]}
+# Which nouns stand with no article, and as what (`bare`, #6; REVIEW). Read off Nabu's course. Not `name`: a name takes the
+# article here (der Hans), and Oma or Tatte stands bare only when spoken to.
+semanticClasses:
+  mass: {gloss: {en: 'a substance, not counted: no article where no one amount is meant (i trink Wosser)'}}
+  weather: {gloss: {en: 'what falls: no article after gip''s (gip''s Schnee?)'}}
+  state: {gloss: {en: 'what one has and is not: no article (i hon Hunger)'}}
+  weekday: {gloss: {en: 'a day of the week: no article after sein (heint isch Montog)'}}
+  address: {gloss: {en: 'a relative''s name, bare when spoken to (danke, Oma!)'}}
 # Merging across words (ADR 0158 carried to phrases; notes/phrases.md). Drafted 2026-12-17, every ruling REVIEW.
 phrase:
   PRON:
@@ -142,6 +150,12 @@ phrase:
       marks: {Person: Person, Number: Number}
     realises: {Person: '3'}
     default: {Definite: Ind}
+    # REVIEW (#6): what may stand in the place of a singular noun with no article, as es's `bare`. A determiner decides it, or
+    # a preposition that holds the article (afn, mitn). Of no class, never swapped: Dialekt, Marende, Mittog, Herbscht, Uhr.
+    bare:
+      where: {Number: Sing}
+      determined: [{rel: det}, {rel: case, has: {Number: Sing}}]
+      stands: [mass, weather, state, weekday, address]
     notes: {en: 'A noun heads a third person''s phrase: as a subject it is nominative and its verb takes the third person and its number (der Hund bellt, di Kinder spieln).'}
   PROPN:
     'on':
