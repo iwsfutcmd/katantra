@@ -21,3 +21,30 @@ lang: fa-Latn
 latin: fa-Latn/transcription
 # A Persian word's letters do not line up with its sounds (most short vowels are unwritten): one reading over the word.
 ruby: word
+# How it is said in Tehran: Yousef 2018, the vowels p. 5 (ā unrounded), the consonants pp. 6-7 (q and ġ one sound), the stress
+# pp. 8-9. Broad: his dental t and d, and his l and trilled r, are written plainly. A word of two syllables or more has its
+# stress written: where the reading marks it, else on the last syllable before the clitics, which never take it (the ezafe,
+# the indefinite, the possessives, the copula; notes/rules.md). A syllable begins with one consonant. The glottal stop before
+# a word's first vowel is left out, as there. REVIEW
+rewrites:
+  ipa:
+    takes:
+      pieces: "({X}|{S})"
+      else: a word of the transcription, its clitics and prefixes joined by hyphens
+    sets:
+      C: "[bptjčxdrzžsšfqġkglmnvhyʿ]"
+      V: "[aeiouā]"
+      S: "[áéíóú{ā\u0301}]"
+      X: "[aeiouābptjčxdrzžsšfqġkglmnvhyʿ\\-]"
+      K: "[e{ye}i{yi}{am}{yam}{at}{yat}{aš}{yaš}{mān}{emān}{yemān}{tān}{etān}{yetān}{šān}{ešān}{yešān}{im}{yim}{id}{yid}{and}{yand}{ast}]"
+    rules:
+      - { find: "-", before: "{K}(-{K})*$", to: "=" }
+      - { find: "{V}", after: "^{X}*{V}{X}*", before: "{C}*(={K})*$", map: { a: á, e: é, i: í, o: ó, u: ú, ā: "ā\u0301" } }
+      - { find: "{V}", after: "^{C}*", before: "{C}*={K}(={K})*$", map: { a: á, e: é, i: í, o: ó, u: ú, ā: "ā\u0301" } }
+      - { find: "[\\-=]", to: "" }
+      - { find: "{C}{S}", to: "ˈ{C}{S}" }
+      - { find: "{S}", after: "(^|{V})", to: "ˈ{S}" }
+      - find: "({S}|{V}|{C})"
+        map:
+          { a: æ, á: æ, ā: ɑ, "ā\u0301": ɑ, é: e, í: i, ó: o, ú: u,
+            č: tʃ, j: dʒ, š: ʃ, ž: ʒ, q: ʁ, ġ: ʁ, y: j, ʿ: ʔ }

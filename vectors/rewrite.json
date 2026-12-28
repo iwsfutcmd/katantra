@@ -1232,6 +1232,283 @@
    "note": "No such final."
   },
   {
+   "id": "rewrite/pinyin/ipa/1",
+   "op": "rewrite",
+   "args": {
+    "scheme": "pinyin",
+    "to": "ipa",
+    "text": "xué ér shí xí zhī"
+   },
+   "expected": "ɕyɛ˧˥.əɻ˧˥.ʂʐ̩˧˥.ɕi˧˥.ʈʂʐ̩˥˥",
+   "note": "The u after x is ü; the i of shi and zhi a syllabic ʐ, of xi a vowel."
+  },
+  {
+   "id": "rewrite/pinyin/ipa/2",
+   "op": "rewrite",
+   "args": {
+    "scheme": "pinyin",
+    "to": "ipa",
+    "text": "jūn zǐ"
+   },
+   "expected": "tɕyn˥˥.tsz̩˨˩˦",
+   "note": "The third tone as it is said alone."
+  },
+  {
+   "id": "rewrite/pinyin/ipa/3",
+   "op": "rewrite",
+   "args": {
+    "scheme": "pinyin",
+    "to": "ipa",
+    "text": "yǒu"
+   },
+   "expected": "joʊ˨˩˦",
+   "note": "y is the i of iou."
+  },
+  {
+   "id": "rewrite/pinyin/ipa/4",
+   "op": "rewrite",
+   "args": {
+    "scheme": "pinyin",
+    "to": "ipa",
+    "text": "yuè"
+   },
+   "expected": "yɛ˥˩"
+  },
+  {
+   "id": "rewrite/pinyin/ipa/5",
+   "op": "rewrite",
+   "args": {
+    "scheme": "pinyin",
+    "to": "ipa",
+    "text": "wéi"
+   },
+   "expected": "weɪ˧˥"
+  },
+  {
+   "id": "rewrite/pinyin/ipa/6",
+   "op": "rewrite",
+   "args": {
+    "scheme": "pinyin",
+    "to": "ipa",
+    "text": "shuǐ"
+   },
+   "expected": "ʂweɪ˨˩˦",
+   "note": "ui is uei."
+  },
+  {
+   "id": "rewrite/pinyin/ipa/7",
+   "op": "rewrite",
+   "args": {
+    "scheme": "pinyin",
+    "to": "ipa",
+    "text": "nǚ"
+   },
+   "expected": "ny˨˩˦"
+  },
+  {
+   "id": "rewrite/pinyin/ipa/8",
+   "op": "rewrite",
+   "args": {
+    "scheme": "pinyin",
+    "to": "ipa",
+    "text": "bō"
+   },
+   "expected": "pwɔ˥˥",
+   "note": "o after a labial is uo."
+  },
+  {
+   "id": "rewrite/pinyin/ipa/9",
+   "op": "rewrite",
+   "args": {
+    "scheme": "pinyin",
+    "to": "ipa",
+    "text": "lè"
+   },
+   "expected": "lɤʌ˥˩"
+  },
+  {
+   "id": "rewrite/pinyin/ipa/10",
+   "op": "rewrite",
+   "args": {
+    "scheme": "pinyin",
+    "to": "ipa",
+    "text": "le"
+   },
+   "expected": "lə",
+   "note": "The neutral tone: no contour, and e is ə."
+  },
+  {
+   "id": "rewrite/pinyin/ipa/11",
+   "op": "rewrite",
+   "args": {
+    "scheme": "pinyin",
+    "to": "ipa",
+    "text": "rì"
+   },
+   "expected": "ʐ̩˥˩"
+  },
+  {
+   "id": "rewrite/pinyin/ipa/12",
+   "op": "rewrite",
+   "args": {
+    "scheme": "pinyin",
+    "to": "ipa",
+    "text": "jui1"
+   },
+   "error": "from \"jui1\"",
+   "note": "No such final, and a tone number is no mark."
+  },
+  {
+   "id": "rewrite/pinyin/ipa/13",
+   "op": "rewrite",
+   "args": {
+    "scheme": "pinyin",
+    "to": "ipa",
+    "text": "wou"
+   },
+   "error": "from \"wou\"",
+   "note": "No such syllable."
+  },
+  {
+   "id": "rewrite/pinyin/ipa/14",
+   "op": "rewrite",
+   "args": {
+    "scheme": "pinyin",
+    "to": "ipa",
+    "text": "nàr"
+   },
+   "error": "from \"nàr\"",
+   "note": "The suffix -r is not stated."
+  },
+  {
+   "id": "rewrite/persian-transcription/ipa/1",
+   "op": "rewrite",
+   "args": {
+    "scheme": "persian-transcription",
+    "to": "ipa",
+    "text": "ketāb"
+   },
+   "expected": "keˈtɑb",
+   "note": "Final stress is not marked in the reading."
+  },
+  {
+   "id": "rewrite/persian-transcription/ipa/2",
+   "op": "rewrite",
+   "args": {
+    "scheme": "persian-transcription",
+    "to": "ipa",
+    "text": "ketāb-e"
+   },
+   "expected": "keˈtɑbe",
+   "note": "The ezafe leaves the stress where it was."
+  },
+  {
+   "id": "rewrite/persian-transcription/ipa/3",
+   "op": "rewrite",
+   "args": {
+    "scheme": "persian-transcription",
+    "to": "ipa",
+    "text": "ketāb-hā-ye"
+   },
+   "expected": "ketɑbˈhɑje",
+   "note": "The plural takes the stress, the ezafe after it does not."
+  },
+  {
+   "id": "rewrite/persian-transcription/ipa/4",
+   "op": "rewrite",
+   "args": {
+    "scheme": "persian-transcription",
+    "to": "ipa",
+    "text": "ʿaks-am"
+   },
+   "expected": "ˈʔæksæm",
+   "note": "A possessive on a word of one syllable."
+  },
+  {
+   "id": "rewrite/persian-transcription/ipa/5",
+   "op": "rewrite",
+   "args": {
+    "scheme": "persian-transcription",
+    "to": "ipa",
+    "text": "barādar-am"
+   },
+   "expected": "bærɑˈdæræm"
+  },
+  {
+   "id": "rewrite/persian-transcription/ipa/6",
+   "op": "rewrite",
+   "args": {
+    "scheme": "persian-transcription",
+    "to": "ipa",
+    "text": "né-mi-xoram"
+   },
+   "expected": "ˈnemixoræm",
+   "note": "The stress the reading marks."
+  },
+  {
+   "id": "rewrite/persian-transcription/ipa/7",
+   "op": "rewrite",
+   "args": {
+    "scheme": "persian-transcription",
+    "to": "ipa",
+    "text": "dā́ram"
+   },
+   "expected": "ˈdɑræm"
+  },
+  {
+   "id": "rewrite/persian-transcription/ipa/8",
+   "op": "rewrite",
+   "args": {
+    "scheme": "persian-transcription",
+    "to": "ipa",
+    "text": "qermez-tar"
+   },
+   "expected": "ʁermezˈtær"
+  },
+  {
+   "id": "rewrite/persian-transcription/ipa/9",
+   "op": "rewrite",
+   "args": {
+    "scheme": "persian-transcription",
+    "to": "ipa",
+    "text": "ġazā"
+   },
+   "expected": "ʁæˈzɑ",
+   "note": "q and ġ are one sound."
+  },
+  {
+   "id": "rewrite/persian-transcription/ipa/10",
+   "op": "rewrite",
+   "args": {
+    "scheme": "persian-transcription",
+    "to": "ipa",
+    "text": "moʿallem"
+   },
+   "expected": "moʔælˈlem"
+  },
+  {
+   "id": "rewrite/persian-transcription/ipa/11",
+   "op": "rewrite",
+   "args": {
+    "scheme": "persian-transcription",
+    "to": "ipa",
+    "text": "rā"
+   },
+   "expected": "rɑ",
+   "note": "One syllable: no stress is written."
+  },
+  {
+   "id": "rewrite/persian-transcription/ipa/12",
+   "op": "rewrite",
+   "args": {
+    "scheme": "persian-transcription",
+    "to": "ipa",
+    "text": "wow"
+   },
+   "error": "from \"wow\"",
+   "note": "No such letter."
+  },
+  {
    "id": "rewrite/lasina/ipa/1",
    "op": "rewrite",
    "args": {
@@ -1427,11 +1704,11 @@
    "id": "rewrite/none",
    "op": "rewrite",
    "args": {
-    "scheme": "pinyin",
+    "scheme": "baxter",
     "to": "ipa",
     "text": "hǎo"
    },
-   "error": "pinyin states no rewrite to ipa"
+   "error": "baxter states no rewrite to ipa"
   }
  ]
 }
