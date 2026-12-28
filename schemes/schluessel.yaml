@@ -214,4 +214,25 @@ correspondences:
   - { says: "-", written: [""], kind: fixed }
   - { says: "\u00B7", written: ["\u200C"], kind: fixed }
   - { says: "", written: ["\u200C"], kind: fixed }  # (where the reading's punctuation is stripped, as a typed one's is)
-
+# How a reading is said, in IPA (spec/rules.md), from Schluessel's account of each letter (2018, pp. xiv-xxxi). The letters
+# that tell Arabic spellings apart say what the plain ones do (s̱ ṣ as s, ẕ ż ẓ as z, ṭ as t, ḥ as h; ṗ, a fe read so, as
+# p), ʿ and ʾ are a glottal stop (pp. xxiii, xxviii), w is v, ḫwā is ḫo (p. xx). A macron is a long vowel, à an a. i is one
+# letter for the front and the back vowel, as he writes it (p. xxxii), so both are [i]. The hyphen and the · where the Arabic
+# has a half-space are marks of writing. No stress: he states none. REVIEW.
+rewrites:
+  ipa:
+    fold: chg
+    takes:
+      pieces: "({L}|{S}| )"
+      else: a word of Schluessel's transliteration
+    sets:
+      L: "[aäāàeēiīoöuüūbpṗtṭjčḥḫdẕrzžsšṣżẓʿǧfqkgŋlmnwhyʾ{s̱}]"
+      S: "[\\-\u00B7]"
+    rules:
+      - { find: "{S}", to: "" }
+      - { find: "ḫwā", to: "xo" }
+      - find: "{L}"
+        map:
+          { a: ɑ, à: ɑ, ā: ɑː, ä: æ, ē: eː, ī: iː, ö: ø, ü: y, ū: uː,
+            ṗ: p, ṭ: t, s̱: s, ṣ: s, ẕ: z, ż: z, ẓ: z, ḥ: h, ḫ: x, ǧ: ʁ,
+            č: tʃ, j: dʒ, š: ʃ, ž: ʒ, w: v, y: j, ʿ: ʔ, ʾ: ʔ }

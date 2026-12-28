@@ -1663,6 +1663,127 @@
    "note": "No letter of the transliteration."
   },
   {
+   "id": "rewrite/schluessel/ipa/1",
+   "op": "rewrite",
+   "args": {
+    "scheme": "schluessel",
+    "to": "ipa",
+    "text": "kiši"
+   },
+   "expected": "kiʃi",
+   "note": "i is one letter for the front and the back vowel. Schluessel 2018, pp. xiv-xxxii. REVIEW."
+  },
+  {
+   "id": "rewrite/schluessel/ipa/2",
+   "op": "rewrite",
+   "args": {
+    "scheme": "schluessel",
+    "to": "ipa",
+    "text": "körgäymän"
+   },
+   "expected": "kørgæjmæn",
+   "note": "Front vowels."
+  },
+  {
+   "id": "rewrite/schluessel/ipa/3",
+   "op": "rewrite",
+   "args": {
+    "scheme": "schluessel",
+    "to": "ipa",
+    "text": "qurǧan"
+   },
+   "expected": "qurʁɑn",
+   "note": "q and ǧ are uvular."
+  },
+  {
+   "id": "rewrite/schluessel/ipa/4",
+   "op": "rewrite",
+   "args": {
+    "scheme": "schluessel",
+    "to": "ipa",
+    "text": "yürüŋ"
+   },
+   "expected": "jyryŋ",
+   "note": "ŋ is one sound."
+  },
+  {
+   "id": "rewrite/schluessel/ipa/5",
+   "op": "rewrite",
+   "args": {
+    "scheme": "schluessel",
+    "to": "ipa",
+    "text": "mis̱l"
+   },
+   "expected": "misl",
+   "note": "A letter that tells Arabic spellings apart says what the plain one does."
+  },
+  {
+   "id": "rewrite/schluessel/ipa/6",
+   "op": "rewrite",
+   "args": {
+    "scheme": "schluessel",
+    "to": "ipa",
+    "text": "ṭaʿām"
+   },
+   "expected": "tɑʔɑːm",
+   "note": "ʿ is a glottal stop."
+  },
+  {
+   "id": "rewrite/schluessel/ipa/7",
+   "op": "rewrite",
+   "args": {
+    "scheme": "schluessel",
+    "to": "ipa",
+    "text": "ḫwāja"
+   },
+   "expected": "xodʒɑ",
+   "note": "ḫwā is said ḫo (p. xx)."
+  },
+  {
+   "id": "rewrite/schluessel/ipa/8",
+   "op": "rewrite",
+   "args": {
+    "scheme": "schluessel",
+    "to": "ipa",
+    "text": "munādà·garlär"
+   },
+   "expected": "munɑːdɑgɑrlær",
+   "note": "The mark of a half-space is not said."
+  },
+  {
+   "id": "rewrite/schluessel/ipa/9",
+   "op": "rewrite",
+   "args": {
+    "scheme": "schluessel",
+    "to": "ipa",
+    "text": "kitāb-i"
+   },
+   "expected": "kitɑːbi",
+   "note": "Nor the hyphen of an ezafe."
+  },
+  {
+   "id": "rewrite/schluessel/ipa/10",
+   "op": "rewrite",
+   "args": {
+    "scheme": "schluessel",
+    "to": "ipa",
+    "text": "Jamāl ud-Dīn"
+   },
+   "expected": "dʒɑmɑːl uddiːn",
+   "note": "A name of two words."
+  },
+  {
+   "id": "rewrite/schluessel/ipa/takes",
+   "op": "rewrite",
+   "args": {
+    "scheme": "schluessel",
+    "to": "ipa",
+    "text": "cāy"
+   },
+   "error": "does not take \"cāy\" from \"cāy\"",
+   "note": "No letter of the transliteration."
+  },
+  {
    "id": "rewrite/lasina/ipa/1",
    "op": "rewrite",
    "args": {
