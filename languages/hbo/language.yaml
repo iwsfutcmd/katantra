@@ -232,7 +232,7 @@ rules:
   branches: {nun: {en: "its last n going into -tî and -tā"}}
 - id: 'rule:hbo-conjunction'
   name: {en: "the conjunction wə- (and)"}
-  branches: {he: {en: "before hĕ or a he with shewa"}, yod: {en: "before yə"}, shureq: {en: "before b, m, p or a shewa"}, hataf: {en: "before a guttural with a short vowel"}, reduced: {en: "before a syllable a reduction closed"}}
+  branches: {he: {en: "before hĕ or a he with shewa"}, yod: {en: "before yə"}, shureq: {en: "before b, m, p or a shewa"}, hataf: {en: "before a guttural with a short vowel"}, reduced: {en: "before a syllable a reduction closed"}, before-pretonic: {en: "before an infinitive with lā-"}}
 - id: 'rule:hbo-construct'
   name: {en: "a noun bound to the next (the construct)"}
   branches: {plural: {en: "in the masculine plural"}, dual: {en: "in the dual"}, feminine: {en: "in the feminine singular in -â"}, diphthong: {en: "in a noun with -ay- or -āwe-"}, eh: {en: "in a noun in -eh"}, closed: {en: "in its last syllable"}, pretonic: {en: "before its last syllable"}, shewa: {en: "where two shewas would begin it"}, hataf: {en: "after a guttural at its start"}, same: {en: "in a noun whose bound form is its own"}}
@@ -264,8 +264,11 @@ rules:
   name: {en: "a guttural at the end of a verb"}
   branches: {qamets: {en: "o for u after a guttural, before a doubled letter"}, helping-vowel: {en: "in the ending for 'you' (a woman)"}}
 - id: 'rule:hbo-hataf'
-  name: {en: "a guttural that closes a syllable"}
-  branches: {guttural: {en: "before -ḵā, -ḵem"}}
+  name: {en: "a very short vowel in place of a shewa"}
+  branches: {guttural: {en: "under a guttural, before -ḵā, -ḵem"}, resh: {en: "in the verb 'bless', after a long vowel"}, kaf: {en: "in the verb 'eat', before -ennû, -ennâ"}}
+- id: 'rule:hbo-haya'
+  name: {en: "a prefix before the verbs 'be' and 'live'"}
+  branches: {prefix: {en: "before hĕ- or ḥă-"}}
 - id: 'rule:hbo-heavy-suffix'
   name: {en: "a verb's last syllable before -ḵā"}
   branches: {patah: {en: "a perfect's ē to a"}, qamets: {en: "a holem to a short o"}, segol: {en: "after a tsere"}, guttural: {en: "before a guttural"}}
@@ -307,7 +310,7 @@ rules:
   branches: {adonay: {en: "after a prefix"}}
 - id: 'rule:hbo-quiescent-alef'
   name: {en: "an alef that is not heard"}
-  branches: {holem: {en: "after the prefix for 'I'"}, prefix: {en: "after a prefix"}}
+  branches: {holem: {en: "after the prefix for 'I'"}, prefix: {en: "after a prefix"}, infinitive: {en: "in lāśēṯ (to carry)"}}
 - id: 'rule:hbo-reduction'
   name: {en: "vowels far from the stress"}
   branches: {propretonic: {en: "two syllables before the stress"}, heavy: {en: "three syllables before the stress"}, prefix: {en: "in a verb's prefix"}, hataf: {en: "at the start of a word, before a shewa"}, shewa: {en: "where two shewas would begin a word"}, segolate: {en: "where two shewas would begin a segolate"}}
@@ -323,6 +326,9 @@ rules:
 - id: 'rule:hbo-stress'
   name: {en: "a word's stress"}
   branches: {stress: {en: "in every word"}}
+- id: 'rule:hbo-undoubled'
+  name: {en: "a letter with shewa that loses its doubling"}
+  branches: {nun: {en: "after a verb's prefix, where an n went into it"}}
 - id: 'rule:hbo-wayyiqtol'
   name: {en: "the narrative past wayyiqtol"}
   branches: {double: {en: "after its wa-"}, alef: {en: "before the prefix for 'I'"}}
