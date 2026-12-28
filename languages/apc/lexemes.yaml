@@ -89,6 +89,7 @@ lexemes:
   spelled: {apc-Arab/standard: [ع قلبك], apc-Latn/arabizi: [3a albak]}
 - id: lexeme:3aj2a
   pos: NOUN
+  classes: [uncounted]
   gloss: {en: traffic; traffic jam; crowd}
   form: "عَجْقَة"
 - id: lexeme:3ajab
@@ -117,12 +118,14 @@ lexemes:
   - {form: "عَنّ", before: {startsIn: "ـ{V}"}, spelled: {apc-Arab/standard: [عنّ], apc-Latn/arabizi: [3ann]}}  # 3anno, 3anna (Kline p. 47, 51)
 - id: lexeme:3arabe
   pos: NOUN
+  classes: [uncounted]
   semantic: [saying]  # REVIEW
   gloss: {en: Arabic}
   form: "عَرَبِي"
   spelled: {apc-Latn/arabizi: [3arabe]}
 - id: lexeme:3asal
   pos: NOUN
+  classes: [uncounted]
   semantic: [food]  # REVIEW
   gloss: {en: honey}
   form: عَسَل
@@ -309,6 +312,7 @@ lexemes:
   form: "حْسَاب"
 - id: lexeme:7ummus
   pos: NOUN
+  classes: [uncounted]
   semantic: [food]  # REVIEW
   gloss: {en: hummus}
   form: "حُمُّص"
@@ -321,6 +325,7 @@ lexemes:
   spelled: {apc-Latn/arabizi: [7zeiran]}
 - id: lexeme:a7ad
   pos: NOUN
+  classes: [uncounted]
   semantic: [time]  # REVIEW
   gloss: {en: Sunday}
   form: "أَحَد"
@@ -417,6 +422,7 @@ lexemes:
   form: "أَكِيد"
 - id: lexeme:akl
   pos: NOUN
+  classes: [uncounted]
   semantic: [food]  # REVIEW
   gloss: {en: food}
   form: "أَكْل"
@@ -546,6 +552,7 @@ lexemes:
   form: "بْعِيد"
 - id: lexeme:ba2dounes
   pos: NOUN
+  classes: [uncounted]
   semantic: [food]  # REVIEW
   gloss: {en: parsley}
   form: بَقْدُونِس
@@ -620,6 +627,7 @@ lexemes:
   form: "بَنْطَل\u065dون"
 - id: lexeme:bard
   pos: NOUN
+  classes: [uncounted]
   semantic: [weather]  # REVIEW
   gloss: {en: cold (weather); the cold}
   form: "بَرْد"
@@ -648,6 +656,7 @@ lexemes:
   spelled: {apc-Arab/standard: [بسّ]}
 - id: lexeme:basal
   pos: NOUN
+  classes: [uncounted]
   semantic: [food]  # REVIEW
   gloss: {en: onion; onions}
   form: بَصَل
@@ -796,6 +805,7 @@ lexemes:
   spelled: {apc-Latn/arabizi: [dighri]}
 - id: lexeme:dohr
   pos: NOUN
+  classes: [uncounted]
   semantic: [time]  # REVIEW
   gloss: {en: noon; midday}
   notes: {en: '3al dohr: at noon; ba3d el dohr: in the afternoon.'}
@@ -812,6 +822,9 @@ lexemes:
   notes: {en: 'yom becomes yomen, two days; sa3a becomes sa3ten, two hours. Arabic script: ين (يومين; ساعتين, with the ة as ت).'}
   allomorphs:
   - {none: true, after: {class: plural-only}}  # REVIEW as for sg
+  - {none: true, after: {class: uncounted}}  # REVIEW: no two of it (ruz, shams, a7ad)
+  - {none: true, after: {endsIn: ".\u064E[اى]"}}  # REVIEW: after a stem's long a (ghada, dawa, teta) nothing here says what the dual is
+  - {none: true, after: {endsIn: ".\u064F\u0651و"}}  # REVIEW: nor after a long o (jeddo)
   - {form: "ـ\u065cين", spelled: {apc-Arab/standard: [ين], apc-Latn/arabizi: [en]}}  # -en (Kline p. 19-20: dolaren, sinten)
 - id: lexeme:ebn
   pos: NOUN
@@ -868,6 +881,7 @@ lexemes:
   form: "اِمْتِحَان"
 - id: lexeme:englize
   pos: NOUN
+  classes: [uncounted]
   semantic: [saying]  # REVIEW
   gloss: {en: English}
   form: "إِنْگْلِيزِي"
@@ -981,6 +995,7 @@ lexemes:
   form: "ف\u065dوق"
 - id: lexeme:football
   pos: NOUN
+  classes: [uncounted]
   semantic: [event]  # REVIEW
   gloss: {en: football; soccer}
   form: "فُوتْبُول"
@@ -1032,6 +1047,7 @@ lexemes:
   spelled: {apc-Arab/standard: [غسّل]}
 - id: lexeme:ghaym
   pos: NOUN
+  classes: [uncounted]
   semantic: [weather]  # REVIEW
   gloss: {en: clouds; cloud}
   form: غَيْم
@@ -1063,6 +1079,7 @@ lexemes:
   spelled: {apc-Arab/standard: [هلّق]}
 - id: lexeme:hawa
   pos: NOUN
+  classes: [uncounted]
   semantic: [weather]  # REVIEW
   gloss: {en: wind; air}
   form: هَوَا
@@ -1259,6 +1276,7 @@ lexemes:
   form: جْدِيد
 - id: lexeme:jebne
   pos: NOUN
+  classes: [uncounted]
   semantic: [food]  # REVIEW
   gloss: {en: cheese}
   form: "جِبْن\u065cة"
@@ -1307,6 +1325,7 @@ lexemes:
   spelled: {apc-Arab/standard: [جوّى], apc-Latn/arabizi: [juwwa]}
 - id: lexeme:kahraba
   pos: NOUN
+  classes: [uncounted]
   semantic: [artefact]  # REVIEW
   feats: {Gender: Fem}
   gloss: {en: electricity; the power}
@@ -1389,6 +1408,7 @@ lexemes:
   form: "خَام\u065cس"
 - id: lexeme:khamis
   pos: NOUN
+  classes: [uncounted]
   semantic: [time]  # REVIEW
   gloss: {en: Thursday}
   form: "خَمِيس"
@@ -1430,6 +1450,7 @@ lexemes:
   spelled: {apc-Arab/standard: [خيّ]}
 - id: lexeme:khebz
   pos: NOUN
+  classes: [uncounted]
   semantic: [food]  # REVIEW
   gloss: {en: bread}
   form: "خِبْز"
@@ -1540,6 +1561,7 @@ lexemes:
   form: "لَحَال"
 - id: lexeme:laban
   pos: NOUN
+  classes: [uncounted]
   semantic: [food]  # REVIEW
   gloss: {en: yogurt}
   form: "لَبَن"
@@ -1567,6 +1589,7 @@ lexemes:
   form: "لَو سَمَحْت"
 - id: lexeme:laymoun
   pos: NOUN
+  classes: [uncounted]
   semantic: [food]  # REVIEW
   gloss: {en: lemon; lemons}
   form: لَيْمُون
@@ -1601,6 +1624,7 @@ lexemes:
   # REVIEW: ليكوا, the plural's silent alef as every other verb writes it (2026-11-23); ليكو accepted.
 - id: lexeme:lel
   pos: NOUN
+  classes: [uncounted]
   semantic: [time]  # REVIEW
   gloss: {en: night}
   notes: {en: 'bel lel: at night.'}
@@ -1766,6 +1790,7 @@ lexemes:
   form: "مَطْعَم"
 - id: lexeme:matar
   pos: NOUN
+  classes: [uncounted]
   semantic: [weather]  # REVIEW
   gloss: {en: rain}
   form: "مَطَر"
@@ -1776,6 +1801,7 @@ lexemes:
   form: "مَطْبَخ"
 - id: lexeme:may
   pos: NOUN
+  classes: [uncounted]
   semantic: [drink, nature]  # REVIEW
   gloss: {en: water}
   form: "مَي"
@@ -1810,6 +1836,7 @@ lexemes:
   classes: [mef3al]
 - id: lexeme:mele7
   pos: NOUN
+  classes: [uncounted]
   semantic: [food]  # REVIEW
   gloss: {en: salt}
   form: مِلْح
@@ -1904,6 +1931,7 @@ lexemes:
   spelled: {apc-Latn/arabizi: [mumken]}
 - id: lexeme:musi2a
   pos: NOUN
+  classes: [uncounted]
   semantic: [saying]  # REVIEW
   feats: {Gender: Fem}
   gloss: {en: music}
@@ -2324,6 +2352,7 @@ lexemes:
   basis: 'The middle radical shows in no form of a hollow form VIII verb, and no form depends on which it is. It is stored as و, the letter Arabic dictionaries file the word under; that links it to nothing, ra7 (go) included (ADR 0145: shared radicals only sort together).'
 - id: lexeme:ruz
   pos: NOUN
+  classes: [uncounted]
   semantic: [food]  # REVIEW
   gloss: {en: rice}
   form: رُزّ
@@ -2377,6 +2406,7 @@ lexemes:
   gloss: {en: seventeen}
 - id: lexeme:sabt
   pos: NOUN
+  classes: [uncounted]
   semantic: [time]  # REVIEW
   gloss: {en: Saturday}
   notes: {en: 'el sabt, nhar el sabt: (on) Saturday.'}
@@ -2399,6 +2429,7 @@ lexemes:
   spelled: {apc-Arab/standard: [سكّر]}
 - id: lexeme:salame
   pos: NOUN
+  classes: [uncounted]
   gloss: {en: safety; health}
   notes: {en: 'salemtak (سلامتك): get well soon (literally ''your safety''), to a man; to a woman salemtik; to several people salemetkon.'}
   form: "سَل\u065cام\u065cة"
@@ -2532,6 +2563,7 @@ lexemes:
   lexemes: [lexeme:√شيل, lexeme:فعل, lexeme:فعل.present-i]
 - id: lexeme:shams
   pos: NOUN
+  classes: [uncounted]
   semantic: [nature, weather]  # REVIEW
   feats: {Gender: Fem}
   gloss: {en: sun}
@@ -2599,10 +2631,12 @@ lexemes:
   form: شِتِي
 - id: lexeme:shmel
   pos: NOUN
+  classes: [uncounted]
   gloss: {en: left (side)}
   form: "شْم\u065cال"
 - id: lexeme:shob
   pos: NOUN
+  classes: [uncounted]
   semantic: [weather]  # REVIEW
   gloss: {en: hot (weather); heat}
   form: "ش\u065dوب"
@@ -2649,6 +2683,7 @@ lexemes:
   spelled: {apc-Arab/standard: [سيّارة], apc-Latn/arabizi: [siyyara]}
 - id: lexeme:sob7
   pos: NOUN
+  classes: [uncounted]
   semantic: [time]  # REVIEW
   gloss: {en: morning}
   notes: {en: 'el sob7: in the morning.'}
@@ -2696,6 +2731,7 @@ lexemes:
   - {form: ''}
 - id: lexeme:sukkar
   pos: NOUN
+  classes: [uncounted]
   semantic: [food]  # REVIEW
   gloss: {en: sugar}
   form: "سُكَّر"
@@ -2707,6 +2743,7 @@ lexemes:
   form: "تَا"
 - id: lexeme:ta2s
   pos: NOUN
+  classes: [uncounted]
   semantic: [weather]  # REVIEW
   gloss: {en: weather}
   form: "طَقْس"
@@ -2734,12 +2771,14 @@ lexemes:
   lexemes: [lexeme:√طبخ, lexeme:فعل, lexeme:فعل.present-u]
 - id: lexeme:tabbouleh
   pos: NOUN
+  classes: [uncounted]
   semantic: [food]  # REVIEW
   gloss: {en: tabbouleh (parsley salad)}
   form: "تَبُّول\u065cة"
   spelled: {apc-Arab/standard: [تبّولة], apc-Latn/arabizi: [tabboule]}
 - id: lexeme:talj
   pos: NOUN
+  classes: [uncounted]
   semantic: [weather]  # REVIEW
   gloss: {en: snow}
   form: "تَلْج"
@@ -2918,6 +2957,7 @@ lexemes:
   - {form: "تْنَ", before: {starts: "ع"}, status: listed, statement: {author: 'llm:claude@apc-teens', status: draft}}  # its stem before the teens' -3sh, as the course writes them (REVIEW)
 - id: lexeme:toum
   pos: NOUN
+  classes: [uncounted]
   semantic: [food]  # REVIEW
   gloss: {en: garlic}
   form: تُوم
@@ -3032,6 +3072,7 @@ lexemes:
   form: يَلِّي
 - id: lexeme:yamin
   pos: NOUN
+  classes: [uncounted]
   gloss: {en: right (side)}
   form: "يَمِين"
 - id: lexeme:yansib
@@ -3053,6 +3094,7 @@ lexemes:
   form: "زَعْل\u065cان"
 - id: lexeme:za3tar
   pos: NOUN
+  classes: [uncounted]
   semantic: [food]  # REVIEW
   gloss: {en: za'atar (thyme and sesame mix)}
   form: "زَعْتَر"
@@ -3077,6 +3119,7 @@ lexemes:
   lexemes: [lexeme:√زور, lexeme:فعل, lexeme:فعل.present-u]
 - id: lexeme:zet
   pos: NOUN
+  classes: [uncounted]
   semantic: [food]  # REVIEW
   gloss: {en: oil; olive oil}
   form: "ز\u065cيت"

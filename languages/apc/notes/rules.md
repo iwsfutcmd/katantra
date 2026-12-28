@@ -133,8 +133,11 @@ endings' rule steps are gone (merging a lexeme is no rule; the rewrites remain).
   their base. A personal pronoun's gender and number are its own, stored in the lexicon (enti, hiyye, ento, henne,
   nehna; the owner, 2026-12-08): apc pronouns have no case to merge.
 - The dual's tokens (yom + -en: 18) choose `Number: Sing` on the base. The ending `dual` brings `Number: Dual`
-  to the word. It follows a noun and uses the singular stem (sa3ten, mefte7en). REVIEW whether the same ending
-  can be offered on every noun outside the plural-only class. See the dual examples in `vectors/realise-apc.json`.
+  to the word. It follows a noun and uses the singular stem (sa3ten, mefte7en). Kline (2022, p. 19-20)
+  states it of nouns with no exception, so a noun takes it unless it is `plural-only` or `uncounted` (40: substances,
+  collectives such as basal, whose dual is its singulative's, weather, languages, weekdays, sides). REVIEW the list.
+  Nor does it follow a stem that ends in a long a or o (ghada, dawa, teta, jeddo): Kline gives no such dual, and the bare
+  ending would misspell it (\*موسيقىين). REVIEW. See the dual examples in `vectors/realise-apc.json`.
 - el- states no side: the course writes it before a noun and after a preposition (3al). The rules explorer places it
   where the course writes it more often.
 

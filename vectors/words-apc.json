@@ -1,5 +1,5 @@
 {
- "$comment": "The dual on two singular stems and a noun without a singular.",
+ "$comment": "The dual on two singular stems, and none on a noun without a singular, one not counted, or a stem in a long vowel.",
  "vectors": [
   {
    "id": "words/apc/sa3a",
@@ -113,6 +113,110 @@
       ],
       "realisation": {
        "form": "وْلَاد"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "words/apc/ruz",
+   "op": "words",
+   "args": {
+    "lang": "apc",
+    "lexeme": "ruz"
+   },
+   "expected": {
+    "truncated": false,
+    "words": [
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ruz"
+       },
+       {
+        "lexeme": "lexeme:sg"
+       }
+      ],
+      "realisation": {
+       "form": "رُزّ"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "words/apc/ghada",
+   "op": "words",
+   "args": {
+    "lang": "apc",
+    "lexeme": "ghada"
+   },
+   "expected": {
+    "truncated": false,
+    "words": [
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ghada"
+       },
+       {
+        "lexeme": "lexeme:sg"
+       }
+      ],
+      "realisation": {
+       "form": "غَدَا"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "words/apc/jeddo",
+   "op": "words",
+   "args": {
+    "lang": "apc",
+    "lexeme": "jeddo"
+   },
+   "expected": {
+    "truncated": false,
+    "words": [
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:jeddo"
+       },
+       {
+        "lexeme": "lexeme:sg"
+       }
+      ],
+      "realisation": {
+       "form": "جِدُّو"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "words/apc/musi2a",
+   "op": "words",
+   "args": {
+    "lang": "apc",
+    "lexeme": "musi2a"
+   },
+   "expected": {
+    "truncated": false,
+    "words": [
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:musi2a"
+       },
+       {
+        "lexeme": "lexeme:sg"
+       }
+      ],
+      "realisation": {
+       "form": "مُوسِيقَى"
       }
      }
     ]
