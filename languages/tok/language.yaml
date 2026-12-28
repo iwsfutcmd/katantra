@@ -21,6 +21,45 @@ features:
   PartType: [Mod]
   Polarity: [Neg]
   PronType: [Dem, Int, Prs, Tot]
+# Classes of meaning (ADR 0186): what a verb or an adjective expects of the words in its frame's slots. They mark a line
+# absurd and never refuse one (the owner: absurd is fine, ungrammatical is not); a noun of several may stand where any
+# of them may. Which noun is which, and which classes a slot expects, is REVIEW (katantra#8).
+semanticClasses:
+  person: {gloss: {en: 'people, by name, role, kin or nation'}}
+  animal: {gloss: {en: 'animals'}}
+  body: {gloss: {en: 'parts of the body'}}
+  food: {gloss: {en: 'things eaten'}}
+  drink: {gloss: {en: 'things drunk'}}
+  place: {gloss: {en: 'places, buildings, rooms, towns, countries'}}
+  nature: {gloss: {en: 'earth, sky, water, light, plants, fire'}}
+  time: {gloss: {en: 'days, seasons, hours, moments'}}
+  vehicle: {gloss: {en: 'vehicles one rides'}}
+  clothing: {gloss: {en: 'things worn'}}
+  artefact: {gloss: {en: 'made things: furniture, tools, weapons, phones'}}
+  text: {gloss: {en: 'things read or written: books, letters, lessons'}}
+  money: {gloss: {en: 'money and prices'}}
+  saying: {gloss: {en: 'what is said, sung or told: a word, a name, a language'}}
+  event: {gloss: {en: 'what is done or happens: work, a journey, a meal'}}
+phrase:
+  # What stands with a noun, which tells its place in the clause (katantra#8). Nothing here agrees or marks. REVIEW.
+  ADJ:
+    'on': {rel: amod, at: after, pos: [NOUN, PROPN]}
+    notes: {en: 'A word that describes a noun follows it (jan lili).'}
+  VERB:
+    'on': {rel: amod, at: after, pos: [NOUN]}
+    notes: {en: 'A verb right after a noun describes it (tomo moku); a predicate has li before it.'}
+  ADP:
+    'on': {rel: case, at: before, pos: [NOUN, PROPN, PRON]}
+    notes: {en: 'A preposition stands before its noun (lon tomo).'}
+  PART:
+    'on':
+      rel: case
+      at: before
+      among: ['lexeme:e']
+      pos: [NOUN, PROPN, PRON]
+      or:
+      - {rel: case, at: after, among: ['lexeme:la'], pos: [NOUN, PROPN, PRON]}
+    notes: {en: 'e stands before what is acted on (moku e pan), la after what sets the scene (tenpo ni la); each marks its noun, as an adposition does (UD case).'}
 rules:
 - {id: 'rule:counting', gloss: {en: 'numbers that add up: tu wan (three), tu tu (four)'}, notes: {en: 'Number words follow the noun and are added: luka (five) and wan make six, soweli luka tu is seven animals. Past that, most speakers just say mute.'}, was: 'construction:counting'}
 - {id: 'rule:la-if', gloss: {en: 'X la Y as a condition: if X, Y; when X, Y'}, notes: {en: 'The la that sets a time also sets a condition: sina wile la mi kama, if you want, I''ll come. A whole sentence can stand before la.'}, was: 'construction:la-if'}

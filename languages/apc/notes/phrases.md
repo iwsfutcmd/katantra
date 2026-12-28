@@ -159,8 +159,15 @@ course sentence's tokens.
 | s.past.1: a verb with no subject: nothing to find | <bdi lang="apc-Arab" dir="rtl">رحت</bdi> | none |  |
 | ana-ra7t: the verb's ending marks its subject | <bdi lang="apc-Arab" dir="rtl">أنا رحت</bdi> | 1 → 2 nsubj |  |
 | hiyye-lebneniyye: a predicate's gender and number mark its subject | <bdi lang="apc-Arab" dir="rtl">هي لبنانية</bdi> | 1 → 2 nsubj |  |
+| frame-obj: bread is eaten, and a transitive verb's subject stands before it: the object | <bdi lang="apc-Arab" dir="rtl">أكل الخبز</bdi> | 2 → 1 obj |  |
+| frame-both: the subject before, the object after | <bdi lang="apc-Arab" dir="rtl">بنتي أكلت لبن</bdi> | 1 → 2 nsubj, 3 → 2 obj |  |
+| frame-time: today is not eaten: no object, the noun says when | <bdi lang="apc-Arab" dir="rtl">أكل اليوم</bdi> | none |  |
+| frame-obl: where to, by the preposition its slot takes | <bdi lang="apc-Arab" dir="rtl">سامي راح عالشغل</bdi> | 1 → 2 nsubj, 3 → 2 obl |  |
+| frame-case: a noun with another preposition is neither the subject nor where to | <bdi lang="apc-Arab" dir="rtl">سامي راح بالسيارة</bdi> | 1 → 2 nsubj |  |
+| frame-clitic: the ending is the object | <bdi lang="apc-Arab" dir="rtl">نور شافته</bdi> | 1 → 2 nsubj |  |
+| frame-owner: a noun after a bare one is its owner, no argument | <bdi lang="apc-Arab" dir="rtl">شرب فنجان تيتا</bdi> | 2 → 1 obj |  |
 | bet-kbir: a noun and an adjective that could head each other: neither is found | <bdi lang="apc-Arab" dir="rtl">بيت كبير</bdi> | none |  |
-| ebn-ra7: a noun beside a verb that may leave its subject out: not proven | <bdi lang="apc-Arab" dir="rtl">إبن راح</bdi> | none |  |
+| ebn-ra7: a noun beside a verb that may leave its subject out, by the verb's frame (ADR 0186) | <bdi lang="apc-Arab" dir="rtl">إبن راح</bdi> | 1 → 2 nsubj |  |
 | el-bet-kbir: a bare adjective after a definite noun: its predicate, the noun its subject | <bdi lang="apc-Arab" dir="rtl">البيت كبير</bdi> | 1 → 2 nsubj |  |
 | el-siyyarat-mni7a: a feminine singular predicate beside a plural that names no person: the plural its subject | <bdi lang="apc-Arab" dir="rtl">السيارات منيحة</bdi> | 1 → 2 nsubj |  |
 | el-wlad-mni7a: the same beside a plural that names people: not its subject | <bdi lang="apc-Arab" dir="rtl">الولاد منيحة</bdi> | none |  |

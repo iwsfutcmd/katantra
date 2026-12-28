@@ -84,6 +84,10 @@ defaults:
 - {id: gender-umbre, when: {pos: NOUN, ends: umbre}, gives: {Gender: Fem}}
 - {id: gender-aje, when: {pos: NOUN, ends: aje}, gives: {Gender: Masc}}
 - {id: gender-or, when: {pos: NOUN, ends: or}, gives: {Gender: Masc}}
+# A frame as its head is written (`alternations`; REVIEW): an infinitive has no subject of its own beside it
+# (Lili no puede dormir: Lili is who cannot).
+alternations:
+- {has: {VerbForm: Inf}, drops: [nsubj]}
 # Merging across words (ADR 0158): a word merges onto its head's phrase by its part of speech's `on`, as chg's
 # (notes/phrases.md, written by tools/notes/es-phrases.ts). Drafted 2026-12-18 (#48), every ruling REVIEW.
 phrase:
@@ -316,6 +320,22 @@ semanticClasses:
   language: {gloss: {en: 'a language: no article after hablar or en (hablo español, en inglés)'}}
   amount: {gloss: {en: 'says how much, not which: a singular noun after it is still a substance (mucho café, never mucho sillón)'}}
   weekday: {gloss: {en: 'a day of the week: no article after ser or de (hoy es lunes, de lunes a viernes)'}}
+  person: {gloss: {en: 'people, by name, role, kin or nation'}}
+  animal: {gloss: {en: 'animals'}}
+  body: {gloss: {en: 'parts of the body'}}
+  food: {gloss: {en: 'things eaten'}}
+  drink: {gloss: {en: 'things drunk'}}
+  place: {gloss: {en: 'places, buildings, rooms, towns, countries'}}
+  nature: {gloss: {en: 'earth, sky, water, light, plants, fire'}}
+  weather: {gloss: {en: 'the weather, wind, rain, snow'}}
+  time: {gloss: {en: 'days, seasons, hours, moments'}}
+  vehicle: {gloss: {en: 'vehicles one rides'}}
+  clothing: {gloss: {en: 'things worn'}}
+  artefact: {gloss: {en: 'made things: furniture, tools, weapons, phones'}}
+  text: {gloss: {en: 'things read or written: books, letters, lessons'}}
+  money: {gloss: {en: 'money and prices'}}
+  saying: {gloss: {en: 'what is said, sung or told: a word, a name, a language'}}
+  event: {gloss: {en: 'what is done or happens: work, a journey, a meal'}}
 # Classes: lexical features the allomorphs and rewrites read and no form gives (ADR 0145). Every one is REVIEW. Spanish's verbs
 # are -ar, -er or -ir by their infinitive's ending, which the rules read off the form: that is no class.
 classes:

@@ -6152,6 +6152,225 @@
    "note": "two-verbs: a subject before two verbs: unsettled."
   },
   {
+   "id": "find-heads/mr/frame-obj",
+   "op": "find-heads",
+   "args": {
+    "lang": "mr",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:mulga",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:dir.sg"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:amba",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:dir.sg"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:kha",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:prs"
+       },
+       {
+        "lexeme": "lexeme:m"
+       },
+       {
+        "lexeme": "lexeme:3sg"
+       }
+      ]
+     }
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "found": [
+      {
+       "n": 1,
+       "head": 3,
+       "rel": "nsubj"
+      },
+      {
+       "n": 2,
+       "head": 3,
+       "rel": "obj"
+      }
+     ],
+     "unsettled": []
+    }
+   },
+   "note": "frame-obj: a thing in the direct case next to its verb is the object."
+  },
+  {
+   "id": "find-heads/mr/frame-dative",
+   "op": "find-heads",
+   "args": {
+    "lang": "mr",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:rahul",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:obl.sg"
+       },
+       {
+        "lexeme": "lexeme:la"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:caha",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:dir.sg"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:avad",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:prs"
+       },
+       {
+        "lexeme": "lexeme:m"
+       },
+       {
+        "lexeme": "lexeme:3sg"
+       }
+      ]
+     }
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "found": [
+      {
+       "n": 1,
+       "head": 3,
+       "rel": "iobj"
+      },
+      {
+       "n": 2,
+       "head": 3,
+       "rel": "nsubj"
+      }
+     ],
+     "unsettled": []
+    }
+   },
+   "note": "frame-dative: who likes it stands with -ला, and what is liked is the subject."
+  },
+  {
+   "id": "find-heads/mr/frame-where",
+   "op": "find-heads",
+   "args": {
+    "lang": "mr",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:mi",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:dir"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:bajar",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:obl.sg"
+       },
+       {
+        "lexeme": "lexeme:ta"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ja",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:prs"
+       },
+       {
+        "lexeme": "lexeme:m"
+       },
+       {
+        "lexeme": "lexeme:1sg"
+       }
+      ]
+     }
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "found": [
+      {
+       "n": 1,
+       "head": 3,
+       "rel": "nsubj"
+      },
+      {
+       "n": 2,
+       "head": 3,
+       "rel": "obl"
+      }
+     ],
+     "unsettled": []
+    }
+   },
+   "note": "frame-where: where to, by its postposition."
+  },
+  {
    "id": "phrase-variants/mr/drop-mi",
    "op": "phrase-variants",
    "args": {

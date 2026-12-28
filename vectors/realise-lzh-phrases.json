@@ -1,0 +1,366 @@
+{
+ "$comment": "Literary Chinese heads found by a verb's or an adjective's frame.",
+ "vectors": [
+  {
+   "id": "find-heads/lzh/svo",
+   "op": "find-heads",
+   "args": {
+    "lang": "lzh",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:君子"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:學"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:道"
+       }
+      ]
+     }
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "found": [
+      {
+       "n": 1,
+       "head": 2,
+       "rel": "nsubj"
+      },
+      {
+       "n": 3,
+       "head": 2,
+       "rel": "obj"
+      }
+     ],
+     "unsettled": []
+    }
+   },
+   "note": "君子 學 道: a subject before its verb, an object after it."
+  },
+  {
+   "id": "find-heads/lzh/modifier",
+   "op": "find-heads",
+   "args": {
+    "lang": "lzh",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:魯"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:人"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:富"
+       }
+      ]
+     }
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "found": [
+      {
+       "n": 2,
+       "head": 3,
+       "rel": "nsubj"
+      }
+     ],
+     "unsettled": []
+    }
+   },
+   "note": "魯 人 富: a noun before a noun says more of it: the second is the subject."
+  },
+  {
+   "id": "find-heads/lzh/adjective",
+   "op": "find-heads",
+   "args": {
+    "lang": "lzh",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:小人"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:不"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:學"
+       }
+      ]
+     }
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "found": [
+      {
+       "n": 1,
+       "head": 3,
+       "rel": "nsubj"
+      }
+     ],
+     "unsettled": []
+    }
+   },
+   "note": "小人 不 學: no adjective before a noun is its predicate."
+  },
+  {
+   "id": "find-heads/lzh/preposition",
+   "op": "find-heads",
+   "args": {
+    "lang": "lzh",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:君子"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:以"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:義"
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:行"
+       }
+      ]
+     }
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "found": [
+      {
+       "n": 1,
+       "head": 4,
+       "rel": "nsubj"
+      }
+     ],
+     "unsettled": []
+    }
+   },
+   "note": "君子 以 義 行: a noun with a preposition is no argument."
+  },
+  {
+   "id": "find-heads/lzh/pivot",
+   "op": "find-heads",
+   "args": {
+    "lang": "lzh",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:父"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:使"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:子"
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:學"
+       }
+      ]
+     }
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "found": [
+      {
+       "n": 1,
+       "head": 2,
+       "rel": "nsubj",
+       "across": [
+        {
+         "head": 4,
+         "rel": "nsubj"
+        }
+       ]
+      }
+     ],
+     "unsettled": [
+      {
+       "n": 3,
+       "heads": [
+        {
+         "head": 2,
+         "rel": "obj"
+        },
+        {
+         "head": 4,
+         "rel": "nsubj"
+        }
+       ]
+      }
+     ],
+     "shared": [
+      1
+     ]
+    }
+   },
+   "note": "父 使 子 學: the one told and the one who learns: unsettled."
+  },
+  {
+   "id": "find-heads/lzh/pronoun",
+   "op": "find-heads",
+   "args": {
+    "lang": "lzh",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:雖"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:無"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:舟"
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:吾"
+       }
+      ]
+     },
+     {
+      "n": 5,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:將"
+       }
+      ]
+     },
+     {
+      "n": 6,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:行"
+       }
+      ]
+     }
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "found": [
+      {
+       "n": 3,
+       "head": 2,
+       "rel": "obj"
+      },
+      {
+       "n": 4,
+       "head": 6,
+       "rel": "nsubj"
+      }
+     ],
+     "unsettled": []
+    }
+   },
+   "note": "雖 無 舟 吾 將 行: the pronoun is the second verb's subject, so the noun is the first's object."
+  }
+ ]
+}

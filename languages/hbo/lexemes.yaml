@@ -10,10 +10,12 @@ lexemes:
   readings: {tiberian: ʿaḏ}
 - id: lexeme:adam
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: 'man, a human being; humankind (הָאָדָם: the man, Adam)'}
   form: אָדָם
 - id: lexeme:adamah
   pos: NOUN
+  semantic: [place, nature]  # REVIEW
   gloss: {en: 'ground, soil; land'}
   form: אֲדָמָה
 - id: lexeme:adamdam
@@ -26,6 +28,7 @@ lexemes:
   - {feats: {Gender: Fem, Number: Plur}, form: אֲדַמְדַּמּוֹת, status: listed, statement: {author: 'llm:claude@provisional', status: draft}}  # Lv 14:37 (אֲדַמְדַּמֹּת), its last letter doubled. REVIEW
 - id: lexeme:adon
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: 'lord, master; (אֲדֹנִי) sir'}
   form: אָדוֹן
   classes: [alef-quiescent]
@@ -33,6 +36,7 @@ lexemes:
   - {spelled: {hbo-Hebr/tiberian: [אֲדֹנִ, אדֹנִ]}}
 - id: lexeme:ah
   pos: NOUN
+  semantic: [person]  # REVIEW
   classes: [construct-i]
   gloss: {en: brother}
   notes: {en: 'With suffixes it is אָחִי- ʾāḥî-: אָחִי ''my brother'', אָחִיךָ ''your brother'', אָחִיו ''his brother''. Plural אַחִים ʾaḥîm.'}
@@ -54,6 +58,7 @@ lexemes:
   - {form: אַחֲר, before: {startsIn: ".*"}}  # its stem before the suffixes, as אַחֲרֵי (JM § 103n)
   - {spelled: {hbo-Hebr/tiberian: [אַחֲרָיִ, אַחֲרֵי]}}
 - id: lexeme:ahav
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:et'], bare: {Definite: Ind}}}  # REVIEW (katantra#8)
   gloss: {en: to love}
   lexemes: [lexeme:√אהב, lexeme:קל, lexeme:קל.perf-a.impf-a]
   classes: [alef-e]  # יֶאֱהַב, וַיֶּאֱהַב: the alef a guttural, not quiescent (JM § 73a). REVIEW
@@ -65,6 +70,7 @@ lexemes:
   classes: [fem-et, virtual-doubling]
 - id: lexeme:ahot
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: sister}
   form: אָחוֹת
   allomorphs:
@@ -75,6 +81,7 @@ lexemes:
   notes: {en: 'Holladay. REVIEW (closed-first track).'}
   form: אַך
 - id: lexeme:akhal
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person, animal, nature]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:et'], bare: {Definite: Ind}, expects: [animal, food, nature]}}  # REVIEW (katantra#8)
   gloss: {en: to eat}
   lexemes: [lexeme:√אכל, lexeme:קל, lexeme:קל.perf-a.impf-a]
   forms:
@@ -91,10 +98,12 @@ lexemes:
   gloss: {en: 'do not (with the jussive: אַל־תִּירָא ''do not fear'')'}
   form: אַל
 - id: lexeme:alah
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person, animal, nature, weather]}, obl: {at: after, pos: [NOUN, PROPN], case: ['lexeme:el', 'lexeme:le', 'lexeme:al'], expects: [person, place, nature, event]}}  # REVIEW (katantra#8)
   gloss: {en: 'to go up, come up'}
   lexemes: [lexeme:√עלה, lexeme:קל]
 - id: lexeme:am
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: 'people, nation'}
   form: עַם
   classes: [construct-same, qamets-after-article, doubling]
@@ -102,15 +111,18 @@ lexemes:
   - {spelled: {hbo-Hebr/tiberian: [עַמֵּ, עַמָּ, עַמְּ, עַמִּ]}}
   - {spelled: {hbo-Hebr/tiberian: [עַמִּי]}}
 - id: lexeme:amad
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person, animal, weather]}}  # REVIEW (katantra#8)
   gloss: {en: to stand}
   lexemes: [lexeme:√עמד, lexeme:קל, lexeme:קל.perf-a.impf-o]
   basis: the imperfect יַעֲמֹד (JM § 44c)
 - id: lexeme:amar
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person, animal]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:et'], bare: {Definite: Ind}, expects: [saying]}, obl: {at: after, pos: [NOUN, PROPN], case: ['lexeme:el', 'lexeme:le'], expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: to say}
   lexemes: [lexeme:√אמר, lexeme:קל, lexeme:קל.perf-a.impf-a]
   classes: [alef-quiescent-verb, pause-a]
 - id: lexeme:amittai
   pos: PROPN
+  semantic: [person]  # REVIEW
   gloss: {en: Amittai}
   form: אֲמִתַּי
 - id: lexeme:anachnu
@@ -121,6 +133,7 @@ lexemes:
   form: "אֲנַ\u05ABחְנוּ"
   citation: {Number: Plur}
 - id: lexeme:anah
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:et'], bare: {Definite: Ind}, expects: [person, saying]}}  # REVIEW (katantra#8)
   gloss: {en: to answer; to testify}
   lexemes: [lexeme:√ענה, lexeme:קל]
 - id: lexeme:ani
@@ -136,9 +149,11 @@ lexemes:
   gloss: {en: I}
   form: אָנֹכִי
 - id: lexeme:aqar
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:et'], bare: {Definite: Ind}, expects: [nature]}}  # REVIEW (katantra#8)
   gloss: {en: 'to uproot, pluck up'}
   lexemes: [lexeme:√עקר, lexeme:קל, lexeme:קל.perf-a.impf-o]
 - id: lexeme:arah
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:et'], bare: {Definite: Ind}, expects: [drink, artefact]}}  # REVIEW (katantra#8)
   gloss: {en: 'to empty, pour out (piel)'}
   lexemes: [lexeme:√ערה, lexeme:פיעל]
 - id: lexeme:arbaah
@@ -148,6 +163,7 @@ lexemes:
   notes: {en: 'With a masculine noun; with a feminine one אַרְבַּע (JM § 100). REVIEW (closed-first track).'}
   form: אַרְבָּעָה
 - id: lexeme:asah
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:et'], bare: {Definite: Ind}}}  # REVIEW (katantra#8)
   gloss: {en: to do; to make}
   lexemes: [lexeme:√עשׂה, lexeme:קל]
 - id: lexeme:asarah
@@ -187,20 +203,24 @@ lexemes:
   citation: {Gender: Masc, Number: Plur}
 - id: lexeme:av
   pos: NOUN
+  semantic: [person]  # REVIEW
   classes: [construct-i]
   gloss: {en: father}
   notes: {en: 'With suffixes אָבִי- ʾāḇî-: אָבִי ''my father'', אָבִיךָ ''your father''.'}
   form: אָב
 - id: lexeme:av.cloud
   pos: NOUN
+  semantic: [nature, weather]  # REVIEW
   gloss: {en: cloud}
   form: עָב
 - id: lexeme:avraham
   pos: PROPN
+  semantic: [person]  # REVIEW
   gloss: {en: Abraham}
   form: אַבְרָהָם
 - id: lexeme:avram
   pos: PROPN
+  semantic: [person]  # REVIEW
   gloss: {en: Abram (later Abraham)}
   form: אַבְרָם
 - id: lexeme:ay
@@ -213,6 +233,7 @@ lexemes:
   - {form: "אַיֶּ\u05AB", before: {with: ['lexeme:sfx-2ms']}}  # JM § 102j: אַיֶּכָּה
 - id: lexeme:ayil
   pos: NOUN
+  semantic: [animal]  # REVIEW
   classes: [diphthong, plural-im]
   gloss: {en: ram}
   form: "אַ\u05ABיִל"
@@ -220,6 +241,7 @@ lexemes:
   - {feats: {Number: Plur}, form: אֵילִים, status: listed, statement: {author: 'llm:claude@hbo-second-words-v2', status: draft}}  # אֵילִים (Num 7:17; 1 Sam 15:22), the diphthong contracted (JM § 96; REVIEW)
 - id: lexeme:ayin.eye
   pos: NOUN
+  semantic: [body]  # REVIEW
   feats: {Gender: Fem}
   gloss: {en: eye; spring (of water)}
   form: "עַ\u05ABיִן"
@@ -235,29 +257,37 @@ lexemes:
   gloss: {en: 'where?'}
   form: אַיֵּה
 - id: lexeme:azav
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:et'], bare: {Definite: Ind}}}  # REVIEW (katantra#8)
   gloss: {en: 'to leave, abandon, forsake'}
   lexemes: [lexeme:√עזב, lexeme:קל, lexeme:קל.perf-a.impf-o]
 - id: lexeme:baar
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [nature]}}  # REVIEW (katantra#8)
   gloss: {en: to burn}
   lexemes: [lexeme:√בער, lexeme:קל, lexeme:קל.perf-a.impf-a]
 - id: lexeme:badal
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:et'], bare: {Definite: Ind}, expects: [animal, place, nature]}}  # REVIEW (katantra#8)
   gloss: {en: 'to separate, divide (hiphil)'}
   lexemes: [lexeme:√בדל, lexeme:הפעיל]
 - id: lexeme:bakhah
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person]}}  # REVIEW (katantra#8)
   gloss: {en: 'to weep, cry'}
   lexemes: [lexeme:√בכה, lexeme:קל]
   classes: [apocope-ee]
 - id: lexeme:banah
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:et'], bare: {Definite: Ind}, expects: [place, artefact]}}  # REVIEW (katantra#8)
   gloss: {en: to build}
   lexemes: [lexeme:√בנה, lexeme:קל]
 - id: lexeme:bara
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:et'], bare: {Definite: Ind}, expects: [animal, place, nature]}}  # REVIEW (katantra#8)
   gloss: {en: to create (only God creates)}
   lexemes: [lexeme:√ברא, lexeme:קל, lexeme:קל.perf-aa.impf-a]
   basis: the imperfect יִבְרָא (JM § 78)
 - id: lexeme:barach
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person, animal, nature, weather, time, vehicle]}, obl: {at: after, pos: [NOUN, PROPN], case: ['lexeme:el', 'lexeme:le', 'lexeme:al'], expects: [person, place, nature, event]}}  # REVIEW (katantra#8)
   gloss: {en: 'to flee, run away'}
   lexemes: [lexeme:√ברח, lexeme:קל, lexeme:קל.perf-a.impf-a]
 - id: lexeme:barakh
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:et'], bare: {Definite: Ind}, expects: [person, animal, food, time]}}  # REVIEW (katantra#8)
   gloss: {en: to bless (piel)}
   lexemes: [lexeme:√ברכ, lexeme:פיעל, lexeme:פיעל.perf-a]
 - id: lexeme:barukh
@@ -266,6 +296,7 @@ lexemes:
   citation: {Gender: Masc, Number: Sing, VerbForm: Part, Voice: Pass}
 - id: lexeme:bat
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: daughter}
   form: בַת
   classes: [construct-same, doubling]  # REVIEW (closed-first track): its construct is its absolute (JM § 92); its tav doubled before a suffix: בִּתִּי, בִּתְּךָ, בִּתּוֹ (JM § 98, no. 5)
@@ -273,6 +304,7 @@ lexemes:
   - {feats: {Number: Sing}, form: בִת, before: {startsIn: ".*"}, status: listed, statement: {author: 'llm:claude@provisional', status: draft}}  # JM § 98, no. 5 (p. 293): בַּת for *bint, before a suffix בִּתּ- (REVIEW)
 - id: lexeme:bayit
   pos: NOUN
+  semantic: [place]  # REVIEW
   feats: {Gender: Masc}
   gloss: {en: 'house; household, family'}
   notes: {en: 'Before another noun: בֵּית bêṯ, ''the house of''. בֵּית אָבִיךָ ''your father''s house'' is your family.'}
@@ -291,16 +323,19 @@ lexemes:
   - {form: "ב", before: {startsIn: "ـ"}}  # bare before a suffix that brings its own vowel: בּוֹ (JM § 103b)
 - id: lexeme:beer
   pos: NOUN
+  semantic: [place, nature]  # REVIEW
   feats: {Gender: Fem}
   gloss: {en: well (of water)}
   form: בְאֵר
 - id: lexeme:behemah
   pos: NOUN
+  semantic: [animal]  # REVIEW
   classes: [plural-ot]
   gloss: {en: 'beast, animal; cattle'}
   form: בְהֵמָה
 - id: lexeme:ben
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: son; (בֶּן־ + years) aged}
   notes: {en: 'With suffixes בְּנִי bənî ''my son'', בִּנְךָ binḵā ''your son''; plural בָּנִים bānîm ''sons, children''.'}
   form: בֵן
@@ -313,10 +348,12 @@ lexemes:
   - {spelled: {hbo-Hebr/tiberian: [בְּנִ, בִּנְ, בְּנֵ, בְּנָ, בְנִ, בְנֵ, בְּנ]}}
 - id: lexeme:berakhah
   pos: NOUN
+  semantic: [saying]  # REVIEW
   gloss: {en: blessing}
   form: בְרָכָה
 - id: lexeme:berit
   pos: NOUN
+  semantic: [saying]  # REVIEW
   gloss: {en: covenant}
   form: בְרִית
   classes: [construct-same]
@@ -336,11 +373,13 @@ lexemes:
   gloss: {en: 'not (לְבִלְתִּי + infinitive: not to)'}
   form: בִלְתִּי
 - id: lexeme:biqqesh
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:et'], bare: {Definite: Ind}}}  # REVIEW (katantra#8)
   gloss: {en: 'to seek, look for (piel)'}
   lexemes: [lexeme:√בקשׁ, lexeme:פיעל, lexeme:פיעל.perf-ee]
   forms:
   - {feats: {Aspect: Imp, Gender: Fem, Mood: Ind, Number: Sing, Person: '2', VerbForm: Fin}, form: תְבַקְשִׁי, status: listed, statement: {author: 'llm:claude@provisional', status: draft}, free: true}  # the dagesh forte left out of ק before its shewa (JM § 18m); the rules' תְבַקְּשִׁי beside it
 - id: lexeme:bo
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person, animal, nature, weather, time, vehicle]}, obl: {at: after, pos: [NOUN, PROPN], case: ['lexeme:el', 'lexeme:le', 'lexeme:al'], expects: [person, place, nature, event]}}  # REVIEW (katantra#8)
   gloss: {en: 'to come; to go in, enter'}
   lexemes: [lexeme:√בוא, lexeme:קל, lexeme:קל.perf-aa.impf-o.inf-o]
   citation: {VerbForm: Inf}
@@ -352,6 +391,7 @@ lexemes:
   form: "בֹ\u05ABהוּ"
 - id: lexeme:boqer
   pos: NOUN
+  semantic: [time]  # REVIEW
   gloss: {en: morning}
   form: "בֹ\u05ABקֶר"
 - id: lexeme:chai
@@ -361,19 +401,23 @@ lexemes:
   form: חַי
 - id: lexeme:chakham
   pos: ADJ
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [person]}}  # REVIEW (katantra#8)
   gloss: {en: 'wise; (as a noun) a wise man'}
   form: חָכָם
 - id: lexeme:chalav
   pos: NOUN
+  semantic: [food, drink]  # REVIEW
   gloss: {en: milk}
   form: חָלָב
 - id: lexeme:chamor
   pos: NOUN
+  semantic: [animal]  # REVIEW
   classes: [plural-im]
   gloss: {en: donkey}
   form: חֲמוֹר
 - id: lexeme:chavvah
   pos: PROPN
+  semantic: [person]  # REVIEW
   gloss: {en: Eve}
   form: חַוָּה
 - id: lexeme:coh
@@ -396,35 +440,42 @@ lexemes:
   - {form: ''}  # the construct's own shape is the rules' (rule:hbo-construct: דְּבַר, דִּבְרֵי, אַדְמַת)
 - id: lexeme:dam
   pos: NOUN
+  semantic: [body]  # REVIEW
   gloss: {en: 'blood (plural: bloodshed)'}
   classes: [plural-im]
   form: דָם
 - id: lexeme:davar
   pos: NOUN
+  semantic: [saying]  # REVIEW
   classes: [plural-im]
   gloss: {en: 'word; thing, matter'}
   form: דָבָר
 - id: lexeme:david
   pos: PROPN
+  semantic: [person]  # REVIEW
   gloss: {en: David}
   form: דָוִד
 - id: lexeme:derekh
   pos: NOUN
+  semantic: [place]  # REVIEW
   feats: {Gender: Fem}
   gloss: {en: 'way, road; journey'}
   form: "דֶ\u05ABרֶך"
   classes: [construct-same, segolate]  # דַּרְכּוֹ, דְּרָכִים (Gn 6:12, 1 Kgs 8:32; JM § 96Ab). REVIEW
 - id: lexeme:deshe
   pos: NOUN
+  semantic: [nature]  # REVIEW
   gloss: {en: 'fresh grass, green growth'}
   form: "דֶ\u05ABשֶׁא"
 - id: lexeme:devash
   pos: NOUN
+  semantic: [food]  # REVIEW
   gloss: {en: honey}
   form: דְבַשׁ
   allomorphs:  # a segolate *dibš (qiṭl): its stem before a suffix (דִּבְשִׁי, Song 5:1; JM § 96Ak, p. 275; the owner, 2026-12-24: fine as in the tables)
   - {form: "ד\u05B4ב\u05B0ש\u05C1", before: {startsIn: ".*"}}
 - id: lexeme:dibber
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person, animal]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:et'], bare: {Definite: Ind}, expects: [saying]}, obl: {at: after, pos: [NOUN, PROPN], case: ['lexeme:el', 'lexeme:le'], expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: to speak (piel)}
   lexemes: [lexeme:√דבר, lexeme:פיעל, lexeme:פיעל.perf-e]
 - id: lexeme:dir
@@ -445,6 +496,7 @@ lexemes:
   - {form: ''}
 - id: lexeme:ed
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: witness}
   form: עֵד
   classes: [construct-same]
@@ -478,6 +530,7 @@ lexemes:
   form: אֵל
 - id: lexeme:eli
   pos: PROPN
+  semantic: [person]  # REVIEW
   gloss: {en: Eli (the priest at Shiloh)}
   form: עֵלִי
 - id: lexeme:elleh
@@ -488,6 +541,7 @@ lexemes:
   citation: {Number: Plur}
 - id: lexeme:elohim
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: God; gods}
   notes: {en: 'Plural in form (-îm), but as the name of Israel''s God it takes singular verbs: וַיֹּאמֶר אֱלֹהִים ''and God said''.'}
   form: אֱלֹהִים
@@ -498,6 +552,7 @@ lexemes:
   - {spelled: {hbo-Hebr/tiberian: [אֱלֹהָ]}}
 - id: lexeme:em
   pos: NOUN
+  semantic: [person]  # REVIEW
   feats: {Gender: Fem}
   gloss: {en: mother}
   notes: {en: 'With suffixes אִמִּי ʾimmî ''my mother'', אִמְּךָ / אִמֶּךָ ''your mother''.'}
@@ -507,6 +562,7 @@ lexemes:
   - {spelled: {hbo-Hebr/tiberian: [אִמֶּ, אִמּ, אִמִּ, אִמֵּ]}}
 - id: lexeme:emeq
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: valley}
   form: "עֵ\u05ABמֶק"
   classes: [construct-same]
@@ -521,6 +577,7 @@ lexemes:
   - {form: "ـ\u05B6\u05ABנ"}
 - id: lexeme:erets
   pos: NOUN
+  semantic: [place, nature]  # REVIEW
   feats: {Gender: Fem}
   gloss: {en: 'earth; land, country'}
   notes: {en: Feminine. With the article הָאָרֶץ hāʾā́reṣ.}
@@ -530,14 +587,17 @@ lexemes:
   - {spelled: {hbo-Hebr/tiberian: [אַרְצְ, אַרְצֶ]}}
 - id: lexeme:erev
   pos: NOUN
+  semantic: [time]  # REVIEW
   gloss: {en: evening}
   form: "עֶ\u05ABרֶב"
 - id: lexeme:erom
   pos: ADJ
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: naked}
   form: עֵירֹם
 - id: lexeme:esh
   pos: NOUN
+  semantic: [nature]  # REVIEW
   feats: {Gender: Fem}
   gloss: {en: fire}
   form: אֵשׁ
@@ -558,16 +618,19 @@ lexemes:
   - {form: אֹת, before: {with: ['lexeme:sfx-3ms']}}
 - id: lexeme:et.time
   pos: NOUN
+  semantic: [time]  # REVIEW
   gloss: {en: 'time; season, moment'}
   form: עֵת
   classes: [construct-same, doubling]  # its tav doubled before a suffix: עִתּוֹ, בְּעִתּוֹ (Ps 1:3; JM § 98). REVIEW
 - id: lexeme:ets
   pos: NOUN
+  semantic: [nature]  # REVIEW
   gloss: {en: tree; wood}
   form: עֵץ
   classes: [construct-same, plural-im]
 - id: lexeme:eved
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: 'servant, slave'}
   form: "עֶ\u05ABבֶד"
   classes: [construct-same, segolate, plural-im]  # REVIEW (closed-first track): its construct is its absolute (JM § 92)
@@ -631,39 +694,48 @@ lexemes:
   gloss: {en: 'also, too; even'}
   form: גַם
 - id: lexeme:gama
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:et'], bare: {Definite: Ind}, expects: [person, animal, drink, place]}}  # REVIEW (katantra#8)
   gloss: {en: 'to let drink, give a sip (hiphil)'}
   lexemes: [lexeme:√גמא, lexeme:הפעיל]
 - id: lexeme:gamal
   pos: NOUN
+  semantic: [animal]  # REVIEW
   gloss: {en: camel}
   form: גָמָל
   classes: [doubling, plural-im]
 - id: lexeme:gan
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: garden}
   form: גַן
   classes: [qamets-after-article, doubling]  # גַּנִּי (Song 4:16, 5:1; JM § 98d). REVIEW
 - id: lexeme:ganav
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:et'], bare: {Definite: Ind}, expects: [person, animal, food, drink, nature, clothing, artefact, text, money]}}  # REVIEW (katantra#8)
   gloss: {en: to steal}
   lexemes: [lexeme:√גנב, lexeme:קל, lexeme:קל.perf-a.impf-o]
 - id: lexeme:gay
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: valley}
   form: גַיְא
   classes: [diphthong]
 - id: lexeme:gazar
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:et'], bare: {Definite: Ind}, expects: [animal, body, nature, artefact]}}  # REVIEW (katantra#8)
   gloss: {en: 'to cut, divide'}
   lexemes: [lexeme:√גזר, lexeme:קל, lexeme:קל.perf-a.impf-o]
 - id: lexeme:goral
   pos: NOUN
+  semantic: [artefact]  # REVIEW
   gloss: {en: lot (for casting)}
   form: גוֹרָל
   classes: [plural-ot]
 - id: lexeme:goy
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: 'nation, people'}
   form: גוֹי
 - id: lexeme:ha
+  realises: {Definite: Def}
   pos: DET
   'on': {at: before, complete: true}
   gloss: {en: the (written joined to the next word)}
@@ -677,6 +749,7 @@ lexemes:
   notes: {en: 'הֲ hă- turns a sentence into a question: הֲמִן־הָעֵץ אָכַלְתָּ ''did you eat from the tree?''.'}
   form: הֲ
 - id: lexeme:halakh
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person, animal, nature, weather, time, vehicle]}, obl: {at: after, pos: [NOUN, PROPN], case: ['lexeme:el', 'lexeme:le', 'lexeme:al'], expects: [person, place, nature, event]}}  # REVIEW (katantra#8)
   gloss: {en: 'to go, walk'}
   classes: [i-yod]  # inflected as a I-waw verb outside the perfect (JM § 75g).
   lexemes: [lexeme:√הלכ, lexeme:קל, lexeme:קל.perf-a.impf-ee]
@@ -694,18 +767,22 @@ lexemes:
   notes: {en: 'With a masculine noun; with a feminine one חָמֵשׁ (JM § 100). REVIEW (closed-first track).'}
   form: חֲמִשָּׁה
 - id: lexeme:hanan
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:et'], bare: {Definite: Ind}, expects: [person]}}  # REVIEW (katantra#8)
   gloss: {en: 'to be gracious, show favour'}
   lexemes: [lexeme:√חננ, lexeme:קל, lexeme:קל.perf-a.impf-o]
 - id: lexeme:hanit
   pos: NOUN
+  semantic: [artefact]  # REVIEW
   gloss: {en: spear}
   form: חֲנִית
 - id: lexeme:har
   pos: NOUN
+  semantic: [place, nature]  # REVIEW
   gloss: {en: mountain; hill country}
   form: הַר
   classes: [qamets-after-article, doubling, plural-im]
 - id: lexeme:harag
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person, animal]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:et'], bare: {Definite: Ind}, expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: to kill}
   lexemes: [lexeme:√הרג, lexeme:קל, lexeme:קל.perf-a.impf-o]
 - id: lexeme:hasar
@@ -718,12 +795,14 @@ lexemes:
   forms:
   - {feats: {Number: Sing}, form: חֲצִי, status: listed, statement: {author: 'llm:claude@provisional', status: draft}, free: true}  # הַחֲצִי (1 Kgs 3:25): the reduced form beside חֵ֫צִי (REVIEW)
 - id: lexeme:hava
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: to hide (oneself) (niphal)}
   lexemes: [lexeme:√חבא, lexeme:נפעל]
 - id: lexeme:hayah
   gloss: {en: 'to be; to become, happen'}
   lexemes: [lexeme:√היה, lexeme:קל]
 - id: lexeme:heelah
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:et'], bare: {Definite: Ind}, expects: [person, animal, food, event]}}  # REVIEW (katantra#8)
   gloss: {en: to offer up; to bring up (hiphil of עָלָה)}
   lexemes: [lexeme:√עלה, lexeme:הפעיל]
 - id: lexeme:heerikh
@@ -734,6 +813,7 @@ lexemes:
   gloss: {en: 'matter; delight, desire'}
   form: "חֵ\u05ABפֶץ"
 - id: lexeme:heir
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person, nature]}}  # REVIEW (katantra#8)
   gloss: {en: 'to make shine, give light (hiphil of אוֹר)'}
   lexemes: [lexeme:√אור, lexeme:הפעיל]
 - id: lexeme:hem
@@ -745,34 +825,42 @@ lexemes:
   forms:
   - {feats: {Gender: Masc, Number: Plur}, form: הֵמָּה, free: true, status: listed, statement: {author: 'llm:claude@provisional', status: draft}}  # the long form of הֵם, as free (Ps 23:4; JM § 39a). REVIEW
 - id: lexeme:hemit
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person, animal]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:et'], bare: {Definite: Ind}, expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: 'to kill, put to death (hiphil of מוּת)'}
   classes: [hollow-straight]
   lexemes: [lexeme:√מות, lexeme:הפעיל]
 - id: lexeme:heref
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:et'], bare: {Definite: Ind}, expects: [person]}}  # REVIEW (katantra#8)
   gloss: {en: 'to taunt, defy (piel)'}
   lexemes: [lexeme:√חרפ, lexeme:פיעל, lexeme:פיעל.perf-ee]
 - id: lexeme:herev
   pos: NOUN
+  semantic: [artefact]  # REVIEW
   feats: {Gender: Fem}
   gloss: {en: sword}
   form: "חֶ\u05ABרֶב"
   classes: [construct-same]
 - id: lexeme:heshiv
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:et'], bare: {Definite: Ind}, expects: [person, animal, body, food, drink, nature, vehicle, clothing, artefact, text, money]}}  # REVIEW (katantra#8)
   gloss: {en: 'to bring back, return (hiphil of שׁוּב)'}
   lexemes: [lexeme:√שׁוב, lexeme:הפעיל]
 - id: lexeme:hetil
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:et'], bare: {Definite: Ind}}}  # REVIEW (katantra#8)
   gloss: {en: 'to hurl, throw (hiphil)'}
   lexemes: [lexeme:√טול, lexeme:הפעיל]
 - id: lexeme:hevel
   pos: PROPN
+  semantic: [person]  # REVIEW
   gloss: {en: Abel}
   form: "הֶ\u05ABבֶל"
 - id: lexeme:hevi
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:et'], bare: {Definite: Ind}, expects: [person, animal, body, food, drink, nature, vehicle, clothing, artefact, text, money]}}  # REVIEW (katantra#8)
   gloss: {en: to bring (hiphil of בּוֹא)}
   classes: [hollow-straight]
   lexemes: [lexeme:√בוא, lexeme:הפעיל]
 - id: lexeme:hevron
   pos: PROPN
+  semantic: [place]  # REVIEW
   feats: {Gender: Fem}
   gloss: {en: Hebron}
   form: חֶבְרוֹן
@@ -786,12 +874,15 @@ lexemes:
   forms:
   - {feats: {Gender: Fem, Number: Sing}, form: הִוא, free: true, status: listed, statement: {author: 'llm:claude@provisional', status: draft}}  # the Pentateuch's ketiv for הִיא, read hîʾ (qere perpetuum; JM § 16f, 39c). REVIEW
 - id: lexeme:hibbit
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person, animal]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:et'], bare: {Definite: Ind}}}  # REVIEW (katantra#8)
   gloss: {en: to look (hiphil)}
   lexemes: [lexeme:√נבט, lexeme:הפעיל]
 - id: lexeme:hifrid
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:et'], bare: {Definite: Ind}, expects: [animal, place, nature]}}  # REVIEW (katantra#8)
   gloss: {en: 'to separate, part (hiphil)'}
   lexemes: [lexeme:√פרד, lexeme:הפעיל]
 - id: lexeme:hinchah
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:et'], bare: {Definite: Ind}, expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: 'to lead, guide (hiphil of נָחָה)'}
   lexemes: [lexeme:√נחה, lexeme:הפעיל]
 - id: lexeme:hinneh
@@ -805,49 +896,63 @@ lexemes:
   - {form: הִנְ, before: {with: ['lexeme:sfx-1cs']}}
   - {spelled: {hbo-Hebr/tiberian: [הִנֶּנִּ]}}
 - id: lexeme:hippil
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:et'], bare: {Definite: Ind}}}  # REVIEW (katantra#8)
   gloss: {en: 'to cast, make fall (hiphil of נָפַל)'}
   lexemes: [lexeme:√נפל, lexeme:הפעיל]
 - id: lexeme:hirah
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:et'], bare: {Definite: Ind}}}  # REVIEW (katantra#8)
   gloss: {en: to show (hiphil of רָאָה)}
   lexemes: [lexeme:√ראה, lexeme:הפעיל]
 - id: lexeme:hirbits
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:et'], bare: {Definite: Ind}, expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: to make lie down (hiphil of רָבַץ)}
   lexemes: [lexeme:√רבצ, lexeme:הפעיל]
 - id: lexeme:hishev
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person]}}  # REVIEW (katantra#8)
   gloss: {en: 'to think, intend; be about to (piel)'}
   lexemes: [lexeme:√חשׁב, lexeme:פיעל, lexeme:פיעל.perf-ee]
 - id: lexeme:hishqah
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:et'], bare: {Definite: Ind}, expects: [person, animal, drink, place]}}  # REVIEW (katantra#8)
   gloss: {en: 'to give to drink, water (hiphil)'}
   lexemes: [lexeme:√שׁקה, lexeme:הפעיל]
   classes: [apocope-ee]  # וַיַּשְׁקְ, five times in the Codex and never the long form (Gn 29:10, Ex 2:17, 2:19, 32:20, Ps 78:15; #612; JM § 79i, p. 191; the owner, 2026-12-24: fine as in the tables)
 - id: lexeme:histir
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:et'], bare: {Definite: Ind}}}  # REVIEW (katantra#8)
   gloss: {en: to hide (hiphil)}
   lexemes: [lexeme:√סתר, lexeme:הפעיל]
 - id: lexeme:hitchabbe
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: to hide oneself (hithpael)}
   lexemes: [lexeme:√חבא, lexeme:התפעל]
 - id: lexeme:hithallekh
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: 'to walk about, go to and fro (hithpael of הָלַךְ)'}
   lexemes: [lexeme:√הלכ, lexeme:התפעל]
 - id: lexeme:hityatsev
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person, animal, weather]}}  # REVIEW (katantra#8)
   gloss: {en: 'to take one''s stand, stand firm (hithpael)'}
   lexemes: [lexeme:√יצב, lexeme:התפעל]
 - id: lexeme:horid
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:et'], bare: {Definite: Ind}, expects: [person, animal, body, food, drink, nature, vehicle, clothing, artefact, text, money]}}  # REVIEW (katantra#8)
   gloss: {en: 'to lower, bring down (hiphil of יָרַד)'}
   lexemes: [lexeme:√ירד, lexeme:הפעיל]
 - id: lexeme:hoshekh
   pos: NOUN
+  semantic: [nature]  # REVIEW
   gloss: {en: darkness}
   form: "חֹ\u05ABשֶׁך"
 - id: lexeme:hoshia
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:et'], bare: {Definite: Ind}, expects: [person]}}  # REVIEW (katantra#8)
   gloss: {en: 'to save, deliver (hiphil)'}
   lexemes: [lexeme:√ישׁע, lexeme:הפעיל]
   forms:
   - {feats: {Aspect: Imp, Gender: Masc, Mood: Ind, Number: Sing, Person: '3', VerbForm: Fin}, form: יְהוֹשִׁיעַ, status: listed, statement: {author: 'llm:claude@provisional', status: draft}}  # the hiphil's he kept after the prefix (1 Sm 17:47; JM § 54b, p. 149)
 - id: lexeme:hosif
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person]}}  # REVIEW (katantra#8)
   gloss: {en: 'to add; to do again, do more (hiphil of יָסַף)'}
   lexemes: [lexeme:√יספ, lexeme:הפעיל]
 - id: lexeme:hotsi
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:et'], bare: {Definite: Ind}, expects: [person, animal, body, food, drink, nature, vehicle, clothing, artefact, text, money]}}  # REVIEW (katantra#8)
   gloss: {en: 'to bring out, lead out (hiphil of יָצָא)'}
   lexemes: [lexeme:√יצא, lexeme:הפעיל]
 - id: lexeme:hu
@@ -938,6 +1043,7 @@ lexemes:
   - {form: ''}
 - id: lexeme:ir
   pos: NOUN
+  semantic: [place]  # REVIEW
   feats: {Gender: Fem}
   gloss: {en: 'city, town'}
   form: עִיר
@@ -945,12 +1051,14 @@ lexemes:
   - {feats: {Number: Plur}, form: עָרִים, status: listed, statement: {author: 'llm:claude@provisional', status: draft}}  # עָרִים (JM § 99). REVIEW
 - id: lexeme:ish
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: man; husband; each one}
   form: אִישׁ
   forms:
   - {feats: {Number: Plur}, form: אֲנָשִׁים, status: listed, statement: {author: 'llm:claude@provisional', status: draft}}  # REVIEW (closed-first track)
 - id: lexeme:ishah
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: woman; wife}
   notes: {en: 'Before a suffix or another noun: אֵשֶׁת ʾēšeṯ, אִשְׁתּוֹ ʾištô ''his wife''.'}
   form: אִשָּׁה
@@ -963,6 +1071,7 @@ lexemes:
   - {spelled: {hbo-Hebr/tiberian: [אִשְׁתּ]}}
 - id: lexeme:ivri
   pos: NOUN
+  semantic: [person]  # REVIEW
   chooses: [Gender]
   classes: [gentilic]
   gloss: {en: Hebrew; a Hebrew}
@@ -978,17 +1087,20 @@ lexemes:
   - {form: ''}
 - id: lexeme:kad
   pos: NOUN
+  semantic: [artefact]  # REVIEW
   feats: {Gender: Fem}
   gloss: {en: 'jar, pitcher'}
   form: כַד
   classes: [doubling]
 - id: lexeme:kaf
   pos: NOUN
+  semantic: [body]  # REVIEW
   feats: {Gender: Fem}
   classes: [doubling]
   gloss: {en: palm (of the hand)}
   form: כַף
 - id: lexeme:karat
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:et'], bare: {Definite: Ind}, expects: [body, nature, saying]}}  # REVIEW (katantra#8)
   gloss: {en: 'to cut; (a covenant) to make'}
   lexemes: [lexeme:√כרת, lexeme:קל, lexeme:קל.perf-a.impf-o]
 - id: lexeme:ke
@@ -1012,11 +1124,13 @@ lexemes:
   form: כֵן
 - id: lexeme:kerem
   pos: NOUN
+  semantic: [place, nature]  # REVIEW
   classes: [segolate, plural-im]
   gloss: {en: vineyard}
   form: "כֶ\u05ABרֶם"
 - id: lexeme:kesef
   pos: NOUN
+  semantic: [artefact, money]  # REVIEW
   classes: [segolate]
   gloss: {en: 'silver; money'}
   form: "כֶ\u05ABסֶף"
@@ -1026,13 +1140,16 @@ lexemes:
   form: כִי
   readings: {tiberian: kî-}  # its word card's, the main track's most common (the closed-first track's כִּי would change it, and its clip)
 - id: lexeme:kibbed
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:et'], bare: {Definite: Ind}, expects: [person]}}  # REVIEW (katantra#8)
   gloss: {en: to honour (piel of כָּבֵד)}
   lexemes: [lexeme:√כבד, lexeme:פיעל, lexeme:פיעל.perf-ee]
 - id: lexeme:kidon
   pos: NOUN
+  semantic: [artefact]  # REVIEW
   gloss: {en: javelin; or a curved sword}
   form: כִידוֹן
 - id: lexeme:killah
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:et'], bare: {Definite: Ind}, expects: [saying, event]}}  # REVIEW (katantra#8)
   gloss: {en: 'to finish, complete (piel)'}
   lexemes: [lexeme:√כלה, lexeme:פיעל]
 - id: lexeme:koach
@@ -1052,6 +1169,7 @@ lexemes:
   classes: [construct-same, doubling]
 - id: lexeme:labbah
   pos: NOUN
+  semantic: [nature]  # REVIEW
   gloss: {en: flame}
   form: לַבָּה
 - id: lexeme:lammah
@@ -1061,11 +1179,13 @@ lexemes:
   notes: {en: 'לְ + מָה, written as one word (Holladay; JM § 37). REVIEW (closed-first track).'}
   form: "לָ\u05ABמָּה"
 - id: lexeme:laqach
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person, animal]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:et'], bare: {Definite: Ind}, expects: [person, animal, body, food, drink, nature, vehicle, clothing, artefact, text, money, saying]}}  # REVIEW (katantra#8)
   gloss: {en: to take}
   lexemes: [lexeme:√לקח, lexeme:קל, lexeme:קל.perf-a.impf-a]
   classes: [i-nun]  # its lamed assimilated as a I-nun verb's nun (JM § 72j)
 - id: lexeme:layla
   pos: NOUN
+  semantic: [time]  # REVIEW
   feats: {Gender: Masc}
   gloss: {en: night}
   notes: {en: 'At a pause in the verse it is לָיְלָה lā́ylâ. The stress is on the first syllable: láylâ.'}
@@ -1081,6 +1201,7 @@ lexemes:
   - {form: "ל", before: {startsIn: "ـ"}}  # bare before a suffix that brings its own vowel: לוֹ (JM § 103b)
 - id: lexeme:lechem
   pos: NOUN
+  semantic: [food]  # REVIEW
   classes: [segolate]
   gloss: {en: 'bread; food'}
   form: "לֶ\u05ABחֶם"
@@ -1090,6 +1211,7 @@ lexemes:
   form: "לְמַ\u05ABעַן"  # the conjunction as one word, as the course writes it (מַעַן alone is not written). REVIEW
 - id: lexeme:levav
   pos: NOUN
+  semantic: [body]  # REVIEW
   gloss: {en: 'heart, mind (= לֵב)'}
   form: לֵבָב
 - id: lexeme:liqrat
@@ -1110,11 +1232,13 @@ lexemes:
   allomorphs:
   - {spelled: {hbo-Hebr/tiberian: [לוֹא]}}
 - id: lexeme:lun
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person]}}  # REVIEW (katantra#8)
   gloss: {en: 'to lodge, spend the night'}
   lexemes: [lexeme:√לונ, lexeme:קל, lexeme:קל.perf-aa.impf-i.inf-u]
   citation: {VerbForm: Inf}
 - id: lexeme:maarakhah
   pos: NOUN
+  semantic: [event]  # REVIEW
   gloss: {en: 'battle line, rank of an army'}
   classes: [plural-ot]
   form: מַעֲרָכָה
@@ -1125,6 +1249,7 @@ lexemes:
   form: מַדּוּע
 - id: lexeme:magal
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: 'track, path'}
   classes: [plural-im]
   form: מַעְגָּל
@@ -1139,14 +1264,17 @@ lexemes:
   - {form: מָה, before: {nextWord: true, startsIn: "[אר]*"}}  # מָה אַרְצֶךָ
   - {form: מַה}  # מַה־זֹּאת, מַה תְּבַקֵּשׁ
 - id: lexeme:mahar
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: 'to hurry, do quickly (piel)'}
   lexemes: [lexeme:√מהר, lexeme:פיעל, lexeme:פיעל.perf-a]
 - id: lexeme:malakh
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: messenger; angel}
   form: מַלְאָך
 - id: lexeme:maqom
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: place}
   form: מָקוֹם
   allomorphs:
@@ -1162,15 +1290,18 @@ lexemes:
   notes: {en: 'Holladay; עַד־מָתַי: how long? REVIEW (closed-first track).'}
   form: מָתַי
 - id: lexeme:matsa
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person, animal]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:et'], bare: {Definite: Ind}}}  # REVIEW (katantra#8)
   gloss: {en: to find}
   lexemes: [lexeme:√מצא, lexeme:קל, lexeme:קל.perf-aa.impf-a]
 - id: lexeme:mawet
   pos: NOUN
+  semantic: [event]  # REVIEW
   feats: {Gender: Masc}
   gloss: {en: death}
   form: "מָ\u05ABוֶת"
 - id: lexeme:mayim
   pos: NOUN
+  semantic: [drink, nature]  # REVIEW
   classes: [plural-only]
   gloss: {en: 'water, waters'}
   notes: {en: 'Always plural in form: "מַיִם" máyim, ''water''.'}
@@ -1183,17 +1314,20 @@ lexemes:
   classes: [construct-same]
 - id: lexeme:melakhah
   pos: NOUN
+  semantic: [event]  # REVIEW
   gloss: {en: 'work, occupation'}
   form: מְלָאכָה
   forms:
   - {feats: {Number: Sing}, form: מְלַאכְתְּ, before: {startsIn: "ך\u05B8"}, status: listed, statement: {author: 'llm:claude@provisional', status: draft}}  # מְלַאכְתְּךָ (Jon 1:8): its construct מְלֶאכֶת's stem (REVIEW)
 - id: lexeme:melekh
   pos: NOUN
+  semantic: [person]  # REVIEW
   classes: [pause-keeps, segolate, plural-im]
   gloss: {en: king}
   form: "מֶ\u05ABלֶך"
 - id: lexeme:menuchah
   pos: NOUN
+  semantic: [event]  # REVIEW
   classes: [plural-ot]
   gloss: {en: 'rest, resting place (מֵי מְנֻחוֹת: still waters)'}
   form: מְנוּחָה
@@ -1210,6 +1344,7 @@ lexemes:
   form: מִי
 - id: lexeme:milhamah
   pos: NOUN
+  semantic: [event]  # REVIEW
   gloss: {en: 'battle, war'}
   form: מִלְחָמָה
 - id: lexeme:min
@@ -1225,51 +1360,61 @@ lexemes:
   - {spelled: {hbo-Hebr/tiberian: [מִמֶּ]}}
 - id: lexeme:minchah
   pos: NOUN
+  semantic: [artefact, event]  # REVIEW
   gloss: {en: 'gift; offering, tribute'}
   form: מִנְחָה
 - id: lexeme:miqneh
   pos: NOUN
+  semantic: [animal]  # REVIEW
   gloss: {en: 'livestock, cattle'}
   form: מִקְנֶה
 - id: lexeme:mishenet
   pos: NOUN
+  semantic: [artefact]  # REVIEW
   gloss: {en: staff (to lean on)}
   form: "מִשְׁעֶ\u05ABנֶת"
   classes: [segolate]
 - id: lexeme:mitsrayim
   pos: PROPN
+  semantic: [place]  # REVIEW
   feats: {Gender: Fem}
   gloss: {en: Egypt}
   form: "מִצְרַ\u05ABיִם"
 - id: lexeme:mitsri
   pos: NOUN
+  semantic: [person]  # REVIEW
   chooses: [Gender]
   classes: [gentilic]
   gloss: {en: 'Egyptian; an Egyptian'}
   form: מִצְרִי
 - id: lexeme:mizmor
   pos: NOUN
+  semantic: [text, saying]  # REVIEW
   gloss: {en: 'psalm, song'}
   form: מִזְמוֹר
 - id: lexeme:moavi
   pos: NOUN
+  semantic: [person]  # REVIEW
   chooses: [Gender]
   classes: [gentilic]
   gloss: {en: Moabite; a Moabite}
   form: מוֹאָבִי
 - id: lexeme:moledet
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: 'kindred, relatives; birthplace'}
   form: "מוֹלֶ\u05ABדֶת"
   classes: [segolate]
 - id: lexeme:moriyyah
   pos: PROPN
+  semantic: [place]  # REVIEW
   gloss: {en: Moriah}
   form: מוֹרִיָּה
   allomorphs:
   - {spelled: {hbo-Hebr/tiberian: [מֹּרִיָּה]}}
 - id: lexeme:moshe
   pos: PROPN
+  semantic: [person]  # REVIEW
   gloss: {en: Moses}
   form: מֹשֶׁה
 - id: lexeme:mp
@@ -1303,6 +1448,7 @@ lexemes:
   allomorphs:
   - {form: ''}
 - id: lexeme:mut
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: to die}
   lexemes: [lexeme:√מות, lexeme:קל, lexeme:קל.perf-ee.impf-u.inf-u]
   citation: {VerbForm: Inf}
@@ -1312,61 +1458,75 @@ lexemes:
   gloss: {en: 'please, now (softens a command or request)'}
   form: נָא
 - id: lexeme:naaf
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person]}}  # REVIEW (katantra#8)
   gloss: {en: to commit adultery}
   lexemes: [lexeme:√נאפ, lexeme:קל, lexeme:קל.perf-a.impf-a]
 - id: lexeme:naah
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: 'pasture, meadow (only plural: נְאוֹת)'}
   form: נָאָה
   classes: [plural-ot]
 - id: lexeme:naal
   pos: NOUN
+  semantic: [clothing]  # REVIEW
   feats: {Gender: Fem}
   gloss: {en: sandal}
   form: "נַ\u05ABעַל"
   classes: [segolate, plural-im]
 - id: lexeme:naar
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: 'boy, young man; servant'}
   form: "נַ\u05ABעַר"
   classes: [segolate]  # נַעֲרוֹ (1 Sm 9:22; JM § 96Ac). REVIEW
 - id: lexeme:nafal
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person, animal, nature, weather, artefact]}}  # REVIEW (katantra#8)
   gloss: {en: to fall}
   lexemes: [lexeme:√נפל, lexeme:קל, lexeme:קל.perf-a.impf-o]
 - id: lexeme:nagad
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:et'], bare: {Definite: Ind}, expects: [saying]}, obl: {at: after, pos: [NOUN, PROPN], case: ['lexeme:el', 'lexeme:le'], expects: [person]}}  # REVIEW (katantra#8)
   gloss: {en: 'to tell, declare (hiphil)'}
   lexemes: [lexeme:√נגד, lexeme:הפעיל]
 - id: lexeme:nahash
   pos: NOUN
+  semantic: [animal]  # REVIEW
   gloss: {en: 'serpent, snake'}
   form: נָחָשׁ
 - id: lexeme:naomi
   pos: PROPN
+  semantic: [person]  # REVIEW
   feats: {Gender: Fem}
   gloss: {en: Naomi}
   form: נׇעֳמִי
   forms:
   - {form: נָעֳמִי, free: true, status: listed, statement: {author: 'llm:claude@provisional', status: draft}}  # the Codex writes the qamets hatuf of Noʿomi as qamets (Ru 1). REVIEW
 - id: lexeme:nasa
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person, animal]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:et'], bare: {Definite: Ind}, expects: [person, animal, body, food, drink, nature, vehicle, clothing, artefact, text, money, saying]}}  # REVIEW (katantra#8)
   gloss: {en: 'to lift, raise; to carry'}
   lexemes: [lexeme:√נשׂא, lexeme:קל, lexeme:קל.perf-aa.impf-aa]
   basis: the imperfect יִשָּׂא (JM § 72, 78)
 - id: lexeme:nasha
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person, animal]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:et'], bare: {Definite: Ind}, expects: [person]}}  # REVIEW (katantra#8)
   gloss: {en: to deceive (hiphil הִשִּׁיא)}
   lexemes: [lexeme:√נשׁא, lexeme:הפעיל]
 - id: lexeme:nashal
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:et'], bare: {Definite: Ind}, expects: [clothing]}}  # REVIEW (katantra#8)
   gloss: {en: 'to take off, slip off (sandals)'}
   lexemes: [lexeme:√נשׁל, lexeme:קל, lexeme:קל.perf-a.impf-a]
 - id: lexeme:nata
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:et'], bare: {Definite: Ind}, expects: [place, nature]}}  # REVIEW (katantra#8)
   gloss: {en: to plant}
   lexemes: [lexeme:√נטע, lexeme:קל, lexeme:קל.perf-a.impf-a]
 - id: lexeme:natan
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:et'], bare: {Definite: Ind}}, iobj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:le'], expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: to give; to put}
   lexemes: [lexeme:√נתנ, lexeme:קל, lexeme:קל.perf-a.impf-ee]
   classes: [nun-assimilating]
   quirks: ['rule:hbo-assimilation|nun']  # irregular: no other verb's nun goes into the ת (the owner, 2026-12-23, #242)
 - id: lexeme:navi
   pos: NOUN
+  semantic: [person]  # REVIEW
   classes: [plural-im]
   gloss: {en: prophet}
   form: נָבִיא
@@ -1377,12 +1537,15 @@ lexemes:
   form: "נֶ\u05ABפֶשׁ"
   classes: [segolate]
 - id: lexeme:nicham
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:et'], bare: {Definite: Ind}, expects: [person]}}  # REVIEW (katantra#8)
   gloss: {en: to comfort (piel)}
   lexemes: [lexeme:√נחמ, lexeme:פיעל, lexeme:פיעל.perf-a]
 - id: lexeme:nihel
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:et'], bare: {Definite: Ind}, expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: 'to lead, guide (to water) (piel)'}
   lexemes: [lexeme:√נהל, lexeme:פיעל, lexeme:פיעל.perf-ee]
 - id: lexeme:nikbar
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person]}}  # REVIEW (katantra#8)
   gloss: {en: to be buried (niphal of קָבַר)}
   lexemes: [lexeme:√קבר, lexeme:נפעל]
 - id: lexeme:nikhmar
@@ -1390,16 +1553,20 @@ lexemes:
   lexemes: [lexeme:√כמר, lexeme:נפעל]
 - id: lexeme:ninveh
   pos: PROPN
+  semantic: [place]  # REVIEW
   feats: {Gender: Fem}
   gloss: {en: Nineveh}
   form: נִינְוֵה
 - id: lexeme:nirah
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person, animal, body, food, drink, place, nature, weather, vehicle, clothing, artefact, text, money, saying, event]}}  # REVIEW (katantra#8)
   gloss: {en: 'to appear, be seen (niphal of רָאָה)'}
   lexemes: [lexeme:√ראה, lexeme:נפעל]
 - id: lexeme:nishbar
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [body, vehicle, artefact]}}  # REVIEW (katantra#8)
   gloss: {en: 'to be broken, break up (niphal of שָׁבַר)'}
   lexemes: [lexeme:√שׁבר, lexeme:נפעל]
 - id: lexeme:nissah
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:et'], bare: {Definite: Ind}, expects: [person]}}  # REVIEW (katantra#8)
   gloss: {en: 'to test, try (piel)'}
   lexemes: [lexeme:√נסה, lexeme:פיעל]
 - id: lexeme:od
@@ -1408,16 +1575,19 @@ lexemes:
   form: עוֹד
 - id: lexeme:olah
   pos: NOUN
+  semantic: [event]  # REVIEW
   gloss: {en: burnt offering}
   form: עֹלָה
 - id: lexeme:oniyyah
   pos: NOUN
+  semantic: [vehicle]  # REVIEW
   gloss: {en: ship}
   form: אֳנִיָּה
   forms:
   - {feats: {Number: Sing}, form: אָנִיָּה, free: true, status: listed, statement: {author: 'llm:claude@provisional', status: draft}}  # the Codex writes the qamets hatuf as qamets (Jon 1:3). REVIEW
 - id: lexeme:or
   pos: NOUN
+  semantic: [nature]  # REVIEW
   gloss: {en: light}
   form: אוֹר
 - id: lexeme:paam
@@ -1431,6 +1601,7 @@ lexemes:
   lexemes: [lexeme:√פגע, lexeme:קל, lexeme:קל.perf-a.impf-a]
 - id: lexeme:panim
   pos: NOUN
+  semantic: [body]  # REVIEW
   classes: [plural-only]
   gloss: {en: 'face; front, surface'}
   notes: {en: 'Always plural in form. Before another noun it is פְּנֵי pənê, ''the face of'': עַל־פְּנֵי הַמָּיִם.'}
@@ -1447,6 +1618,7 @@ lexemes:
   - {form: ן, after: {with: ['lexeme:fs.verb']}}
 - id: lexeme:par.bull
   pos: NOUN
+  semantic: [animal]  # REVIEW
   classes: [qamets-after-article, doubling, plural-im]
   gloss: {en: 'bull, young bull'}
   form: פַר
@@ -1462,6 +1634,7 @@ lexemes:
   - {form: ''}
 - id: lexeme:pelishti
   pos: NOUN
+  semantic: [person]  # REVIEW
   classes: [gentilic]
   gloss: {en: Philistine}
   form: פְלִשְׁתִּי
@@ -1563,12 +1736,15 @@ lexemes:
   - {form: ''}
 - id: lexeme:qahal
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: 'assembly, gathering'}
   form: קָהָל
 - id: lexeme:qara
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person]}}  # REVIEW (katantra#8)
   gloss: {en: 'to call; to name (call X Y: קָרָא לְX Y)'}
   lexemes: [lexeme:√קרא, lexeme:קל, lexeme:קל.perf-aa.impf-a]
 - id: lexeme:qarav
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person, animal, nature, weather, time, vehicle]}, obl: {at: after, pos: [NOUN, PROPN], case: ['lexeme:el', 'lexeme:le', 'lexeme:al'], expects: [person, place, nature, event]}}  # REVIEW (katantra#8)
   gloss: {en: 'to come near, approach'}
   lexemes: [lexeme:√קרב, lexeme:קל, lexeme:קל.perf-a.impf-a]
 - id: lexeme:qatal
@@ -1580,6 +1756,7 @@ lexemes:
   - {form: ''}
 - id: lexeme:qayin
   pos: PROPN
+  semantic: [person]  # REVIEW
   gloss: {en: Cain}
   form: "קַ\u05ABיִן"
 - id: lexeme:qodesh
@@ -1588,20 +1765,24 @@ lexemes:
   form: "קֹ\u05ABדֶשׁ"
 - id: lexeme:qol
   pos: NOUN
+  semantic: [saying]  # REVIEW
   gloss: {en: voice; sound}
   form: קוֹל
   classes: [construct-same]
   allomorphs:
   - {spelled: {hbo-Hebr/tiberian: [קֹלְ]}}
 - id: lexeme:qum
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person, animal, weather]}}  # REVIEW (katantra#8)
   gloss: {en: 'to rise, get up; to stand'}
   lexemes: [lexeme:√קומ, lexeme:קל, lexeme:קל.perf-aa.impf-u.inf-u]
   citation: {VerbForm: Inf}
 - id: lexeme:raah
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person, animal, body]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:et'], bare: {Definite: Ind}}}  # REVIEW (katantra#8)
   gloss: {en: to see}
   lexemes: [lexeme:√ראה, lexeme:קל]
 - id: lexeme:raah.evil
   pos: NOUN
+  semantic: [event]  # REVIEW
   chooses: [Gender]
   classes: [doubling, qamets-kept]
   gloss: {en: 'evil, wickedness; harm, disaster'}
@@ -1610,14 +1791,17 @@ lexemes:
   allomorphs:
   - {spelled: {hbo-Hebr/tiberian: [רָע]}}
 - id: lexeme:raah.graze
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person, animal]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:et'], bare: {Definite: Ind}, expects: [animal]}}  # REVIEW (katantra#8)
   gloss: {en: 'to pasture, tend (a flock); (participle) shepherd'}
   lexemes: [lexeme:√רעה, lexeme:קל]
   forms:
   - {feats: {Gender: Masc, Number: Sing, VerbForm: Part}, form: רֹעֵה, free: true, status: listed, statement: {author: 'llm:claude@provisional', status: draft}}  # the participle in construct (רֹעֵה צֹאן, Gn 4:2), its -ēh not the rules' -eh: the course does not name the construct on a participle. REVIEW
 - id: lexeme:rachaf
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [animal, nature, weather]}}  # REVIEW (katantra#8)
   gloss: {en: 'to hover, flutter (piel)'}
   lexemes: [lexeme:√רחפ, lexeme:פיעל, lexeme:פיעל.perf-ee]
 - id: lexeme:rafa
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:et'], bare: {Definite: Ind}, expects: [person, animal, body]}}  # REVIEW (katantra#8)
   gloss: {en: to heal}
   lexemes: [lexeme:√רפא, lexeme:קל, lexeme:קל.perf-aa.impf-a]
 - id: lexeme:rahamim
@@ -1632,20 +1816,24 @@ lexemes:
   notes: {en: 'Holladay. REVIEW (closed-first track).'}
   form: רַק
 - id: lexeme:raqad
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person]}}  # REVIEW (katantra#8)
   gloss: {en: 'to dance, skip'}
   lexemes: [lexeme:√רקד, lexeme:קל, lexeme:קל.perf-a.impf-o]
   basis: the imperfect יִרְקֹד (JM § 44c)
 - id: lexeme:ratsach
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person, animal]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:et'], bare: {Definite: Ind}, expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: 'to kill, murder'}
   lexemes: [lexeme:√רצח, lexeme:קל, lexeme:קל.perf-a.impf-a]
 - id: lexeme:rea
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: 'neighbour, fellow, friend'}
   form: רֵע
   forms:
   - {feats: {Number: Sing}, form: רֵעֵ, before: {startsIn: "ـ"}, status: listed, statement: {author: 'llm:claude@provisional', status: draft}}  # רֵעֵהוּ: the -ēhû of a final-weak noun (רֵעַ from רעה; REVIEW)
 - id: lexeme:regel
   pos: NOUN
+  semantic: [body]  # REVIEW
   feats: {Gender: Fem}
   gloss: {en: foot}
   form: "רֶ\u05ABגֶל"
@@ -1656,28 +1844,34 @@ lexemes:
   form: רֵאשִׁית
 - id: lexeme:rivqah
   pos: PROPN
+  semantic: [person]  # REVIEW
   gloss: {en: Rebekah}
   form: רִבְקָה
 - id: lexeme:ruach
   pos: NOUN
+  semantic: [nature, weather]  # REVIEW
   feats: {Gender: Fem}
   gloss: {en: wind; spirit; breath}
   form: רוּח
   classes: [construct-same]
 - id: lexeme:rut
   pos: PROPN
+  semantic: [person]  # REVIEW
   gloss: {en: Ruth}
   form: רוּת
 - id: lexeme:ruts
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person, animal, nature, weather, time, vehicle]}, obl: {at: after, pos: [NOUN, PROPN], case: ['lexeme:el', 'lexeme:le', 'lexeme:al'], expects: [person, place, nature, event]}}  # REVIEW (katantra#8)
   gloss: {en: to run}
   lexemes: [lexeme:√רוצ, lexeme:קל, lexeme:קל.perf-aa.impf-u.inf-u]
   citation: {VerbForm: Inf}
 - id: lexeme:saar
   pos: NOUN
+  semantic: [weather]  # REVIEW
   gloss: {en: 'storm, tempest'}
   form: "סַ\u05ABעַר"
   classes: [segolate]  # as נַעַר (JM § 96Ac). REVIEW
 - id: lexeme:sachaq
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person]}}  # REVIEW (katantra#8)
   gloss: {en: to laugh; to play}
   lexemes: [lexeme:√שׂחק, lexeme:קל, lexeme:קל.perf-a.impf-a]
   basis: the imperfect יִשְׂחַק (JM § 44c)
@@ -1685,22 +1879,27 @@ lexemes:
   - {spelled: {hbo-Hebr/tiberian: [שְׂחוֹק]}}
 - id: lexeme:sadeh
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: field; open country}
   form: שָׂדֶה
 - id: lexeme:safad
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person]}}  # REVIEW (katantra#8)
   gloss: {en: 'to mourn, lament'}
   lexemes: [lexeme:√ספד, lexeme:קל, lexeme:קל.perf-a.impf-o]
   basis: the imperfect יִסְפֹּד (JM § 44c)
 - id: lexeme:sakhar
   pos: NOUN
+  semantic: [money]  # REVIEW
   gloss: {en: wages; fare}
   form: שָׂכָר
 - id: lexeme:seh
   pos: NOUN
+  semantic: [animal]  # REVIEW
   gloss: {en: 'lamb, kid; one of the flock'}
   form: שֶׂה
 - id: lexeme:seneh
   pos: NOUN
+  semantic: [nature]  # REVIEW
   gloss: {en: 'bush, thornbush'}
   form: סְנֶה
 - id: lexeme:sfx-1cp
@@ -1891,23 +2090,29 @@ lexemes:
   allomorphs:
   - {form: ''}
 - id: lexeme:shaal
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:et'], bare: {Definite: Ind}, expects: [person, saying]}}  # REVIEW (katantra#8)
   gloss: {en: to ask}
   lexemes: [lexeme:√שׁאל, lexeme:קל, lexeme:קל.perf-a.impf-a]
 - id: lexeme:shaav
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:et'], bare: {Definite: Ind}, expects: [drink]}}  # REVIEW (katantra#8)
   gloss: {en: to draw (water)}
   lexemes: [lexeme:√שׁאב, lexeme:קל, lexeme:קל.perf-a.impf-a]
 - id: lexeme:shafat
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:et'], bare: {Definite: Ind}, expects: [person]}}  # REVIEW (katantra#8)
   gloss: {en: 'to judge'}
   lexemes: [lexeme:√שׁפט, lexeme:קל, lexeme:קל.perf-a.impf-o]
   basis: the imperfect יִשְׁפֹּט (JM § 44c, P2 p. 620)
 - id: lexeme:shakhav
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: to lie down}
   lexemes: [lexeme:√שׁכב, lexeme:קל, lexeme:קל.perf-a.impf-a]
 - id: lexeme:shalach
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:et'], bare: {Definite: Ind}}}  # REVIEW (katantra#8)
   gloss: {en: to send}
   lexemes: [lexeme:√שׁלח, lexeme:קל, lexeme:קל.perf-a.impf-a]
 - id: lexeme:shalom
   pos: NOUN
+  semantic: [event]  # REVIEW
   gloss: {en: 'peace; welfare, well-being'}
   notes: {en: 'רְאֵה אֶת־שְׁלוֹם אַחֶיךָ ''see the welfare of your brothers'': see how they are. שָׁלוֹם לְךָ ''peace to you'' is a greeting.'}
   form: שָׁלוֹם
@@ -1917,20 +2122,24 @@ lexemes:
   gloss: {en: there}
   form: שָׁם
 - id: lexeme:shama
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person, animal]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:et'], bare: {Definite: Ind}, expects: [person, saying, event]}}  # REVIEW (katantra#8)
   gloss: {en: 'to hear; to listen, obey'}
   lexemes: [lexeme:√שׁמע, lexeme:קל, lexeme:קל.perf-a.impf-a]
 - id: lexeme:shamar
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:et'], bare: {Definite: Ind}}}  # REVIEW (katantra#8)
   gloss: {en: 'to keep, guard, watch'}
   lexemes: [lexeme:√שׁמר, lexeme:קל, lexeme:קל.perf-a.impf-o]
   basis: the imperfect יִשְׁמֹר (JM § 44c, P2 p. 620)
 - id: lexeme:shamayim
   pos: NOUN
+  semantic: [place, nature]  # REVIEW
   classes: [plural-only]
   gloss: {en: 'heaven, heavens; sky'}
   notes: {en: 'Always plural in form: "הַשָּׁמַיִם" haššāmáyim, ''the heavens'', also ''the sky''.'}
   form: "שָׁמַ\u05ABיִם"
   cells: [{Number: Plur}]  # REVIEW: only a plural
 - id: lexeme:shatah
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person, animal]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:et'], bare: {Definite: Ind}, expects: [drink]}}  # REVIEW (katantra#8)
   gloss: {en: to drink}
   lexemes: [lexeme:√שׁתה, lexeme:קל]
   classes: [apocope-ee]  # וַיֵּשְׁתְּ (Gn 9:21; JM § 79i, p. 191)
@@ -1941,6 +2150,7 @@ lexemes:
   form: שֶׁ
 - id: lexeme:shekhem
   pos: PROPN
+  semantic: [place]  # REVIEW
   feats: {Gender: Fem}
   gloss: {en: Shechem}
   form: שְׁכֶם
@@ -1948,6 +2158,7 @@ lexemes:
   - {spelled: {hbo-Hebr/tiberian: [שְׁכֶמָ]}}
 - id: lexeme:shem
   pos: NOUN
+  semantic: [saying]  # REVIEW
   gloss: {en: name}
   form: שֵׁם
   classes: [construct-same, short-tsere]
@@ -1956,15 +2167,18 @@ lexemes:
   - {spelled: {hbo-Hebr/tiberian: [שְׁמ, שְׁמֶ, שְּׁמֶ, שְׁמִ]}}
 - id: lexeme:sheqer
   pos: NOUN
+  semantic: [saying]  # REVIEW
   gloss: {en: 'lie, falsehood (עֵד שָׁקֶר: a false witness)'}
   form: "שֶׁ\u05ABקֶר"
   classes: [construct-same]
 - id: lexeme:shevet
   pos: NOUN
+  semantic: [person, artefact]  # REVIEW
   gloss: {en: rod; staff; tribe}
   form: "שֵׁ\u05ABבֶט"
   classes: [segolate-i]
 - id: lexeme:shinnen
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:et'], bare: {Definite: Ind}, expects: [saying]}}  # REVIEW (katantra#8)
   gloss: {en: 'to repeat, say again and again (piel)'}
   lexemes: [lexeme:√שׁננ, lexeme:פיעל, lexeme:פיעל.perf-ee]
 - id: lexeme:shloshah
@@ -1975,6 +2189,7 @@ lexemes:
   form: שְׁלֹשָׁה
 - id: lexeme:shmuel
   pos: PROPN
+  semantic: [person]  # REVIEW
   gloss: {en: Samuel}
   form: שְׁמוּאֵל
 - id: lexeme:shnayim
@@ -1991,24 +2206,29 @@ lexemes:
   - {spelled: {hbo-Hebr/tiberian: [שְׁתַּיִם]}}
 - id: lexeme:shoqet
   pos: NOUN
+  semantic: [place, artefact]  # REVIEW
   gloss: {en: watering trough}
   form: "שֹׁ\u05ABקֶת"
 - id: lexeme:shovev
   gloss: {en: 'to restore, bring back (polel of שׁוּב)'}
   lexemes: [lexeme:√שׁוב, lexeme:פולל]
 - id: lexeme:shuv
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person, animal, nature, weather, time, vehicle]}, obl: {at: after, pos: [NOUN, PROPN], case: ['lexeme:el', 'lexeme:le', 'lexeme:al'], expects: [person, place, nature, event]}}  # REVIEW (katantra#8)
   gloss: {en: 'to return, go back, turn back'}
   lexemes: [lexeme:√שׁוב, lexeme:קל, lexeme:קל.perf-aa.impf-u.inf-u]
   citation: {VerbForm: Inf}
 - id: lexeme:siggar
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:et'], bare: {Definite: Ind}, expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: 'to deliver up, hand over (piel)'}
   lexemes: [lexeme:√סגר, lexeme:פיעל, lexeme:פיעל.perf-ee]
 - id: lexeme:sim
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:et'], bare: {Definite: Ind}}}  # REVIEW (katantra#8)
   gloss: {en: 'to put, set, place'}
   lexemes: [lexeme:√שׂימ, lexeme:קל, lexeme:קל.perf-aa.impf-i.inf-u]
   basis: the infinitive שׂוּם beside the imperfect יָשִׂים (JM § 80)
   citation: {VerbForm: Inf}
 - id: lexeme:sur
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person, animal, nature, weather, time, vehicle]}, obl: {at: after, pos: [NOUN, PROPN], case: ['lexeme:el', 'lexeme:le', 'lexeme:al'], expects: [person, place, nature, event]}}  # REVIEW (katantra#8)
   gloss: {en: to turn aside}
   lexemes: [lexeme:√סור, lexeme:קל, lexeme:קל.perf-aa.impf-u.inf-u]
   citation: {VerbForm: Inf}
@@ -2016,10 +2236,12 @@ lexemes:
   - {spelled: {hbo-Hebr/tiberian: [סָר]}}
 - id: lexeme:sus
   pos: NOUN
+  semantic: [animal]  # REVIEW
   classes: [plural-im]
   gloss: {en: horse}
   form: סוּס
 - id: lexeme:taah
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: 'to wander, go astray'}
   lexemes: [lexeme:√תעה, lexeme:קל]
 - id: lexeme:tahat
@@ -2031,11 +2253,13 @@ lexemes:
   - {form: "תַחְת", before: {startsIn: ".*"}}  # its stem before the suffixes (תַּחְתָּיו, Gn 22:13). REVIEW
 - id: lexeme:tarshish
   pos: PROPN
+  semantic: [place]  # REVIEW
   feats: {Gender: Fem}
   gloss: {en: Tarshish (a far port to the west)}
   form: תַרְשִׁישׁ
 - id: lexeme:tehom
   pos: NOUN
+  semantic: [nature]  # REVIEW
   feats: {Gender: Fem}
   gloss: {en: 'the deep, the primeval ocean'}
   form: תְהוֹם
@@ -2053,6 +2277,7 @@ lexemes:
   gloss: {en: good; well}
   form: טוֹב
 - id: lexeme:tsaaq
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person]}}  # REVIEW (katantra#8)
   gloss: {en: to cry out}
   lexemes: [lexeme:√צעק, lexeme:קל, lexeme:קל.perf-a.impf-a]
   basis: the imperfect יִצְעַק (JM § 44c)
@@ -2063,6 +2288,7 @@ lexemes:
   form: "צַלְמָ\u05ABוֶת"
 - id: lexeme:tsava
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: 'army, host (יְהוָה צְבָאוֹת: the LORD of hosts)'}
   form: צָבָא
   classes: [plural-ot]
@@ -2075,10 +2301,12 @@ lexemes:
   gloss: {en: 'righteousness; what is right, justice'}
   form: "צֶ\u05ABדֶק"
 - id: lexeme:tsivvah
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:et'], bare: {Definite: Ind}, expects: [person, saying]}}  # REVIEW (katantra#8)
   gloss: {en: to command (piel)}
   lexemes: [lexeme:√צוה, lexeme:פיעל]
 - id: lexeme:tson
   pos: NOUN
+  semantic: [animal]  # REVIEW
   feats: {Gender: Fem}
   gloss: {en: flock; sheep and goats}
   form: צֹאן
@@ -2106,22 +2334,27 @@ lexemes:
   - {form: "ו\u05B0"}
 - id: lexeme:yaaqov
   pos: PROPN
+  semantic: [person]  # REVIEW
   gloss: {en: Jacob}
   form: יַעֲקֹב
 - id: lexeme:yabbashah
   pos: NOUN
+  semantic: [place, nature]  # REVIEW
   gloss: {en: dry land}
   form: יַבָּשָׁה
 - id: lexeme:yad
   pos: NOUN
+  semantic: [body]  # REVIEW
   feats: {Gender: Fem}
   gloss: {en: hand}
   form: יָד
 - id: lexeme:yada
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:et'], bare: {Definite: Ind}}}  # REVIEW (katantra#8)
   gloss: {en: to know}
   lexemes: [lexeme:√ידע, lexeme:קל, lexeme:קל.perf-a.impf-a.pfx-ee]
 - id: lexeme:yafo
   pos: PROPN
+  semantic: [place]  # REVIEW
   feats: {Gender: Fem}
   gloss: {en: Joppa (Jaffa)}
   form: יָפוֹ
@@ -2138,27 +2371,34 @@ lexemes:
   gloss: {en: 'only, only one'}
   form: יָחִיד
 - id: lexeme:yalad
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:et'], bare: {Definite: Ind}, expects: [person]}}  # REVIEW (katantra#8)
   gloss: {en: 'to bear, give birth; (passive participle) born, a child'}
   lexemes: [lexeme:√ילד, lexeme:קל, lexeme:קל.perf-a.impf-ee.pfx-ee]
 - id: lexeme:yam
   pos: NOUN
+  semantic: [place, nature]  # REVIEW
   gloss: {en: sea}
   form: יָם
   classes: [doubling, plural-im]  # its mem doubled before an ending: יַמִּים (Gn 1:10; JM § 98). REVIEW
 - id: lexeme:yarad
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person, animal, nature, weather, time, vehicle]}, obl: {at: after, pos: [NOUN, PROPN], case: ['lexeme:el', 'lexeme:le', 'lexeme:al'], expects: [person, place, nature, event]}}  # REVIEW (katantra#8)
   gloss: {en: 'to go down, come down'}
   lexemes: [lexeme:√ירד, lexeme:קל, lexeme:קל.perf-a.impf-ee.pfx-ee]
 - id: lexeme:yare
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person, animal]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:et'], bare: {Definite: Ind}}}  # REVIEW (katantra#8)
   gloss: {en: 'to fear, be afraid; (adjective) fearing'}
   lexemes: [lexeme:√ירא, lexeme:קל, lexeme:קל.perf-ee.impf-aa.pfx-i]
 - id: lexeme:yashav
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: 'to sit; to dwell, live'}
   lexemes: [lexeme:√ישׁב, lexeme:קל, lexeme:קל.perf-a.impf-ee.pfx-ee]
 - id: lexeme:yatsa
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person, animal, nature, weather, time, vehicle]}, obl: {at: after, pos: [NOUN, PROPN], case: ['lexeme:el', 'lexeme:le', 'lexeme:al'], expects: [person, place, nature, event]}}  # REVIEW (katantra#8)
   gloss: {en: 'to go out, come out'}
   lexemes: [lexeme:√יצא, lexeme:קל, lexeme:קל.perf-aa.impf-ee.pfx-ee]
 - id: lexeme:yeled
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: 'child, boy'}
   form: "יֶ\u05ABלֶד"
 - id: lexeme:yesh
@@ -2168,11 +2408,13 @@ lexemes:
   form: יֵשׁ
 - id: lexeme:yevemet
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: sister-in-law (a brother's widow; a husband's brother's wife)}
   form: "יְבֵ\u05ABמֶת"
   classes: [segolate-i]
 - id: lexeme:yhwh
   pos: PROPN
+  semantic: [person]  # REVIEW
   feats: {Gender: Masc}
   gloss: {en: the LORD (the name of Israel's God)}
   notes: {en: 'The four letters YHWH are not read as written: the Masoretes read the word אֲדֹנָי ʾăḏōnāy, ''my Lord'', and gave the letters its vowels. The course''s reading and audio say ʾăḏōnāy, as the Tiberian readers did.'}
@@ -2194,14 +2436,17 @@ lexemes:
   - {form: ''}
 - id: lexeme:yisrael
   pos: PROPN
+  semantic: [person, place]  # REVIEW
   gloss: {en: Israel (Jacob's other name; the people)}
   form: יִשְׂרָאֵל
 - id: lexeme:yitshaq
   pos: PROPN
+  semantic: [person]  # REVIEW
   gloss: {en: Isaac}
   form: יִצְחָק
 - id: lexeme:yom
   pos: NOUN
+  semantic: [time]  # REVIEW
   gloss: {en: day; daytime}
   form: יוֹם
   forms:
@@ -2209,15 +2454,18 @@ lexemes:
   - {feats: {Number: Plur}, form: יָמִים, status: listed, statement: {author: 'llm:claude@provisional', status: draft}}  # JM § 98, no. 15 (p. 294): the plural יָמִים, irregular (REVIEW)
 - id: lexeme:yonah
   pos: PROPN
+  semantic: [person]  # REVIEW
   feats: {Gender: Masc}
   gloss: {en: Jonah}
   form: יוֹנָה
 - id: lexeme:yosef
   pos: PROPN
+  semantic: [person]  # REVIEW
   gloss: {en: Joseph}
   form: יוֹסֵף
 - id: lexeme:zaqen
   pos: ADJ
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: 'old; (as a noun) an elder'}
   form: זָקֵן
 - id: lexeme:zeh
@@ -2227,6 +2475,7 @@ lexemes:
   form: זֶה
 - id: lexeme:zeman
   pos: NOUN
+  semantic: [time]  # REVIEW
   gloss: {en: 'appointed time, season'}
   form: זְמָן
 - id: lexeme:zot

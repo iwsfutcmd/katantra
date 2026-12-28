@@ -61,6 +61,7 @@ lexemes:
   - {form: ""}  # REVIEW: Yousef p. 200 (the past's 3sg has none), p. 183 (the copula's)
 - id: lexeme:ab
   pos: NOUN
+  semantic: [drink, nature]  # REVIEW
   gloss: {en: water}
   form: آب
 - id: lexeme:abi
@@ -70,6 +71,7 @@ lexemes:
   form: آبی
 - id: lexeme:abr
   pos: NOUN
+  semantic: [nature, weather]  # REVIEW
   gloss: {en: cloud}
   form: اَبر
   readings: {persian-transcription: abr}
@@ -80,6 +82,7 @@ lexemes:
   form: اَبری
 - id: lexeme:aftab
   pos: NOUN
+  semantic: [nature, weather]  # REVIEW
   gloss: {en: sun; sunshine}
   form: آفتاب
   readings: {persian-transcription: āftāb}
@@ -97,16 +100,19 @@ lexemes:
   form: اَگَر
 - id: lexeme:agha
   pos: NOUN
+  semantic: [person]  # REVIEW
   feats: {Animacy: Anim}
   gloss: {en: Mr.; sir; gentleman}
   notes: {en: 'Before a surname with the ezafe: آقای رضایی. After a first name it is friendly: علی آقا.'}
   form: آقا
 - id: lexeme:ahl
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: 'native of; from (اهلِ کجا؟ where from?)'}
   form: اَهل
 - id: lexeme:akhar
   pos: NOUN
+  semantic: [time]  # REVIEW
   gloss: {en: end; last}
   notes: {en: 'آخرِ هفته: the weekend.'}
   form: آخَر
@@ -121,6 +127,7 @@ lexemes:
   form: آخَرین
 - id: lexeme:aks
   pos: NOUN
+  semantic: [artefact, text]  # REVIEW
   gloss: {en: photo; picture}
   form: عَکس
 - id: lexeme:alan
@@ -129,10 +136,12 @@ lexemes:
   form: اَلان
 - id: lexeme:ali
   pos: PROPN
+  semantic: [person]  # REVIEW
   gloss: {en: Ali (a name)}
   form: عَلی
 - id: lexeme:amadan
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person, animal, weather, time, vehicle, text]}, obl: {at: before, pos: [NOUN, PROPN], case: ['lexeme:be', 'lexeme:ta'], bare: true, expects: [place, event]}}  # REVIEW (katantra#8)
   gloss: {en: 'to come (present stem آ-, آی-)'}
   notes: {en: 'Spoken Tehrani: میام (miyām), میاد (miyād).'}
   form: آمَدَن
@@ -149,6 +158,7 @@ lexemes:
   form: "اَ\u0301مّا"
 - id: lexeme:amukhtan
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:ra'], bare: {Definite: Ind}, beside: true, expects: [text, saying, event]}}  # REVIEW (katantra#8)
   gloss: {en: to learn; to teach (present stem آموز-)}
   notes: {en: 'REVIEW: added 2026-12-16 (#55) to give a gate a host: na- and be- before its ā (نیاموخت, بیاموز: rule:fa-prefix-y). یاد گرفتن is the everyday verb.'}
   form: آموختَن
@@ -173,6 +183,7 @@ lexemes:
   form: آنجا
 - id: lexeme:aparteman
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: apartment; flat}
   form: آپارتِمان
 - id: lexeme:arzan
@@ -186,17 +197,20 @@ lexemes:
   form: آسان
 - id: lexeme:ash
   pos: NOUN
+  semantic: [food]  # REVIEW
   gloss: {en: soup; pottage}
   form: آش
   readings: {persian-transcription: āš}
 - id: lexeme:ashna
   pos: NOUN
+  semantic: [person]  # REVIEW
   feats: {Animacy: Anim}
   gloss: {en: acquaintance; someone one knows}
   notes: {en: 'Also an adjective, familiar. Plural آشنایان (REVIEW: drafted 2026-12-16, #52).'}
   form: آشنا
 - id: lexeme:ashpaz
   pos: NOUN
+  semantic: [person]  # REVIEW
   feats: {Animacy: Anim}
   gloss: {en: cook (a person)}
   lexemes: [lexeme:ash, lexeme:pokhtan]  # REVIEW: one who cooks soup
@@ -204,16 +218,19 @@ lexemes:
   readings: {persian-transcription: āšpaz}
 - id: lexeme:ashpazkhane
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: kitchen}
   lexemes: [lexeme:ashpaz, lexeme:khane]  # REVIEW: word formation drafted
   notes: {en: Literally 'cook-house'.}
   form: "آشپَزخانِه\u06df"
 - id: lexeme:asr
   pos: NOUN
+  semantic: [time]  # REVIEW
   gloss: {en: late afternoon; early evening}
   form: عَصر
 - id: lexeme:avardan
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:ra'], bare: {Definite: Ind}, beside: true, expects: [person, animal, food, drink, nature, clothing, artefact, text, money]}}  # REVIEW (katantra#8)
   classes: [dan]
   gloss: {en: to bring (present stem آور-)}
   notes: {en: 'REVIEW: drafted 2026-12-16 (#52); Yousef section 11.13 gives āvardan āvar.'}
@@ -253,6 +270,7 @@ lexemes:
   form: با
 - id: lexeme:bachche
   pos: NOUN
+  semantic: [person]  # REVIEW
   feats: {Animacy: Anim}
   gloss: {en: child; kid}
   notes: {en: "بچه\u200cها: children; also a friendly 'guys'."}
@@ -264,6 +282,7 @@ lexemes:
   form: بَعد
 - id: lexeme:bahar
   pos: NOUN
+  semantic: [time]  # REVIEW
   gloss: {en: spring}
   form: بَهار
 - id: lexeme:bale
@@ -279,15 +298,18 @@ lexemes:
   form: "بَلکِه\u06df"
 - id: lexeme:bank
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: bank}
   form: بانک
 - id: lexeme:baradar
   pos: NOUN
+  semantic: [person]  # REVIEW
   feats: {Animacy: Anim}
   gloss: {en: brother}
   form: بَرادَر
 - id: lexeme:baran
   pos: NOUN
+  semantic: [weather]  # REVIEW
   gloss: {en: rain}
   notes: {en: "باران می\u200cآید: it's raining (literally 'rain comes')."}
   form: باران
@@ -300,6 +322,7 @@ lexemes:
   form: بَرایِ
 - id: lexeme:barf
   pos: NOUN
+  semantic: [nature, weather]  # REVIEW
   gloss: {en: snow}
   notes: {en: "برف می\u200cآید: it's snowing."}
   form: بَرف
@@ -318,6 +341,7 @@ lexemes:
   form: باز
 - id: lexeme:bazar
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: bazaar; market}
   form: بازار
 - id: lexeme:be
@@ -336,6 +360,7 @@ lexemes:
   form: "بِ\u0301فَرمایید"
 - id: lexeme:berenj
   pos: NOUN
+  semantic: [food]  # REVIEW
   gloss: {en: rice}
   notes: {en: Plain steamed rice is چلو (chelow); rice cooked with other ingredients is پلو (polow).}
   form: بِرِنج
@@ -412,10 +437,12 @@ lexemes:
   form: چَهارصَد
 - id: lexeme:chaharshanbe
   pos: PROPN
+  semantic: [time]  # REVIEW
   gloss: {en: Wednesday}
   form: "چَهارشَنبِه\u06df"
 - id: lexeme:chal
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: pit; hollow}
   form: چال
   readings: {persian-transcription: čāl}
@@ -446,6 +473,7 @@ lexemes:
   form: چَپ
 - id: lexeme:chay
   pos: NOUN
+  semantic: [drink]  # REVIEW
   gloss: {en: tea}
   notes: {en: 'Served in small glasses, often with sugar cubes (قند).'}
   form: چای
@@ -504,6 +532,7 @@ lexemes:
   - {form: "\u200cتَر", spelled: {fa-Arab/standard: ["\u200cتر"]}}
 - id: lexeme:dadan
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:ra'], bare: {Definite: Ind}, beside: true, expects: [animal, food, drink, place, nature, clothing, artefact, text, money, saying]}, iobj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:be'], expects: [person]}}  # REVIEW (katantra#8)
   gloss: {en: to give (present stem ده-)}
   notes: {en: "Spoken: می\u200cدم (midam), I give."}
   form: دادَن
@@ -514,10 +543,12 @@ lexemes:
   - {spelled: {fa-Arab/standard: [ده]}}
 - id: lexeme:daftar
   pos: NOUN
+  semantic: [artefact, text]  # REVIEW
   gloss: {en: notebook}
   form: دَفتَر
 - id: lexeme:daghighe
   pos: NOUN
+  semantic: [time]  # REVIEW
   gloss: {en: minute}
   form: "دَقیقِه\u06df"
 - id: lexeme:dah
@@ -540,11 +571,13 @@ lexemes:
   form: دانِش
   readings: {persian-transcription: dāneš}
 - id: lexeme:daneshgah
+  semantic: [place]  # REVIEW
   gloss: {en: university}
   lexemes: [lexeme:danesh, lexeme:gah]  # REVIEW: word formation drafted
   form: دانِشگاه
 - id: lexeme:daneshju
   pos: NOUN
+  semantic: [person]  # REVIEW
   feats: {Animacy: Anim}
   gloss: {en: (university) student}
   lexemes: [lexeme:danesh, lexeme:jostan]  # REVIEW: word formation drafted
@@ -552,6 +585,7 @@ lexemes:
   form: دانِشجو
 - id: lexeme:danestan
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:ra'], bare: {Definite: Ind}, beside: true}}  # REVIEW (katantra#8)
   gloss:
     en: to know (a fact; present stem دان-)
   notes:
@@ -583,28 +617,34 @@ lexemes:
   form: دَرد
 - id: lexeme:dars
   pos: NOUN
+  semantic: [text, event]  # REVIEW
   gloss: {en: lesson; studies}
   form: دَرس
 - id: lexeme:dars-khandan
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person]}}  # REVIEW (katantra#8)
   gloss: {en: 'to study'}
   lexemes: [lexeme:dars, lexeme:khandan]  # a phrase (ADR 0170): a light verb, its forms khandan's (Yousef §11.5, pp. 178-179; REVIEW)
 - id: lexeme:daru
   pos: NOUN
+  semantic: [drink, artefact]  # REVIEW
   gloss: {en: medicine; drug}
   form: دارو
   readings: {persian-transcription: dāru}
 - id: lexeme:darukhane
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: pharmacy; chemist's}
   lexemes: [lexeme:daru, lexeme:khane]  # REVIEW: word formation drafted
   form: "داروخانِه\u06df"
 - id: lexeme:darya
   pos: NOUN
+  semantic: [place, nature]  # REVIEW
   gloss: {en: sea}
   form: "دَر\u0652یا"
 - id: lexeme:dashtan
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true}, obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:ra'], bare: {Definite: Ind}, beside: true}}  # REVIEW (katantra#8)
   classes: [asht]
   # REVIEW: no mi- in its present or progressive tenses (Yousef 2018 p. 210, 224; p. 232: its past serves for the past
   # progressive): its forms are imperfective of themselves, so mi- and be- (which lack Aspect) never merge onto it.
@@ -616,10 +656,12 @@ lexemes:
   - {spelled: {fa-Arab/standard: [دار]}}
 - id: lexeme:dast
   pos: NOUN
+  semantic: [body]  # REVIEW
   gloss: {en: hand}
   form: دَست
   readings: {persian-transcription: dast}
 - id: lexeme:dastshui
+  semantic: [place]  # REVIEW
   gloss: {en: toilet; restroom}
   lexemes: [lexeme:dast, lexeme:shostan, lexeme:i.noun]  # REVIEW: word formation drafted
   notes: {en: Literally 'hand-washing'. The bathroom with a shower is حمام (hammām).}
@@ -645,6 +687,7 @@ lexemes:
   spelled: {fa-Arab/standard: []}  # never written alone
 - id: lexeme:didan
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person, animal]}, obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:ra'], bare: {Definite: Ind}, beside: true}}  # REVIEW (katantra#8)
   gloss: {en: to see (present stem بین-)}
   notes: {en: ببین! Look! See!}
   form: دیدَن
@@ -678,21 +721,25 @@ lexemes:
   form: دُو
 - id: lexeme:dokhtar
   pos: NOUN
+  semantic: [person]  # REVIEW
   feats: {Animacy: Anim}
   gloss: {en: daughter; girl}
   form: دُختَر
 - id: lexeme:doost
   pos: NOUN
+  semantic: [person]  # REVIEW
   feats: {Animacy: Anim}
   gloss: {en: 'friend (also in دوست داشتن: to like)'}
   form: دوست
 - id: lexeme:doost-dashtan
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person, animal]}, obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:ra'], bare: {Definite: Ind}, beside: true}}  # REVIEW (katantra#8)
   lexemes: [lexeme:doost, lexeme:dashtan]  # a phrase (ADR 0170)
   gloss: {en: 'دوست داشتن: to like, to love'}
   notes: {en: 'Literally ''to hold as a friend'': چای دوست دارم, I like tea. A definite object takes را: این کتاب را دوست دارم.'}
 - id: lexeme:doshanbe
   pos: PROPN
+  semantic: [time]  # REVIEW
   gloss: {en: Monday}
   form: "دُوشَنبِه\u06df"
 - id: lexeme:dovvom
@@ -728,6 +775,7 @@ lexemes:
   form: اِمروز
 - id: lexeme:esfahan
   pos: PROPN
+  semantic: [place]  # REVIEW
   gloss: {en: Isfahan (Esfahan)}
   form: اِصفَهان
 - id: lexeme:esh
@@ -736,6 +784,7 @@ lexemes:
   form: ِش
 - id: lexeme:esm
   pos: NOUN
+  semantic: [saying]  # REVIEW
   gloss: {en: name}
   form: اِسم
 - id: lexeme:existential-hast
@@ -761,6 +810,7 @@ lexemes:
   form: فَردا
 - id: lexeme:farmudan
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:ra'], bare: {Definite: Ind}, beside: true, expects: [saying]}, iobj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:be'], expects: [person]}}  # REVIEW (katantra#8)
   gloss: {en: 'to say (polite, of what someone else says); to command (present stem فرما-)'}
   notes: {en: 'REVIEW: added 2026-12-16 (#55) to give a gate a host: the glide y after its ā (بفرمایید, please). Yousef 2018 section 15.2.2, p. 335.'}
   form: فَرمودَن
@@ -768,20 +818,24 @@ lexemes:
   - {feats: {Tense: Pres}, form: فَرما, status: listed, statement: {author: 'llm:claude@fa-gates-v1', status: draft}}
 - id: lexeme:fars
   pos: PROPN
+  semantic: [place]  # REVIEW
   gloss: {en: Fars (the province)}
   form: فارس
   readings: {persian-transcription: fārs}
 - id: lexeme:farsi
   pos: NOUN
+  semantic: [saying]  # REVIEW
   gloss: {en: Persian (the language)}
   lexemes: [lexeme:fars, lexeme:i.adj]  # REVIEW: word formation drafted
   form: فارسی
 - id: lexeme:fasl
   pos: NOUN
+  semantic: [time]  # REVIEW
   gloss: {en: season}
   form: فَصل
 - id: lexeme:film
   pos: NOUN
+  semantic: [text, event]  # REVIEW
   gloss: {en: film; movie}
   form: فیلم
 - id: lexeme:gah
@@ -799,6 +853,7 @@ lexemes:
   form: گِران
 - id: lexeme:gereftan
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person, animal]}, obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:ra'], bare: {Definite: Ind}, beside: true, expects: [animal, body, food, drink, nature, vehicle, clothing, artefact, text, money]}}  # REVIEW (katantra#8)
   gloss: {en: to take; to get (present stem گیر-)}
   notes: {en: 'عکس گرفتن: to take a photo.'}
   form: گِرِفتَن
@@ -826,10 +881,12 @@ lexemes:
   form: قَدیمی
 - id: lexeme:ghahve
   pos: NOUN
+  semantic: [drink]  # REVIEW
   gloss: {en: coffee}
   form: "قَهوِه\u06df"
 - id: lexeme:ghand
   pos: NOUN
+  semantic: [food, artefact]  # REVIEW
   gloss: {en: sugar cube; lump sugar}
   notes: {en: Held in the mouth while sipping tea.}
   form: قَند
@@ -839,6 +896,7 @@ lexemes:
   form: قَشَنگ
 - id: lexeme:ghaza
   pos: NOUN
+  semantic: [food]  # REVIEW
   gloss: {en: food; meal}
   notes: {en: 'After a final ـا the ezafe is written ی: غذای ایرانی, Iranian food.'}
   form: غَذا
@@ -848,10 +906,12 @@ lexemes:
   form: قِرمِز
 - id: lexeme:gheymat
   pos: NOUN
+  semantic: [money]  # REVIEW
   gloss: {en: price}
   form: قِیمَت
 - id: lexeme:goftan
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:ra'], bare: {Definite: Ind}, beside: true, expects: [saying]}, iobj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:be'], expects: [person]}}  # REVIEW (katantra#8)
   gloss:
     en: to say; to tell (present stem گو-, گوی-)
   notes:
@@ -874,11 +934,13 @@ lexemes:
       - گفت
 - id: lexeme:gol
   pos: NOUN
+  semantic: [nature]  # REVIEW
   gloss: {en: flower}
   notes: {en: 'REVIEW: added 2026-12-16 (#55) to give a gate a host (with کاشتن and پژمردن).'}
   form: گُل
 - id: lexeme:gozashtan
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [time]}}  # REVIEW (katantra#8)
   classes: [asht]
   citation: {Number: Sing, Person: '3', Tense: Past, VerbForm: Fin}  # its lemma is its 3sg past (گذشت), as the course teaches it: خوش گذشت
   gloss: {en: to pass (of time) (past stem گذشت-)}
@@ -890,6 +952,7 @@ lexemes:
   form: "گُذَشتِه\u06df"
 - id: lexeme:gush
   pos: NOUN
+  semantic: [body]  # REVIEW
   gloss:
     en: 'ear (گوش دادن: to listen)'
   form: گوش
@@ -907,6 +970,7 @@ lexemes:
   form: هَفتاد
 - id: lexeme:hafte
   pos: NOUN
+  semantic: [time]  # REVIEW
   gloss: {en: week}
   form: "هَفتِه\u06df"
   spelled: {fa-Arab/standard: [هفته, هفتهٔ]}
@@ -965,6 +1029,7 @@ lexemes:
   form: هَشتصَد
 - id: lexeme:hava
   pos: NOUN
+  semantic: [weather]  # REVIEW
   gloss: {en: weather; air}
   notes: {en: 'هوا چطور است؟ What''s the weather like?'}
   form: هَوا
@@ -1072,6 +1137,7 @@ lexemes:
   form: اینجا
 - id: lexeme:iran
   pos: PROPN
+  semantic: [place]  # REVIEW
   gloss: {en: Iran}
   form: ایران
   readings: {persian-transcription: irān}
@@ -1089,16 +1155,19 @@ lexemes:
   form: ایشان
 - id: lexeme:istadan
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person, animal, vehicle]}}  # REVIEW (katantra#8)
   classes: [adan]
   gloss: {en: to stand; to stop (present stem ایست-)}
   form: ایستادَن
   readings: {persian-transcription: istādan}
 - id: lexeme:istgah
+  semantic: [place]  # REVIEW
   gloss: {en: station; stop}
   lexemes: [lexeme:istadan, lexeme:gah]  # REVIEW: word formation drafted
   form: ایستگاه
 - id: lexeme:jabe
   pos: NOUN
+  semantic: [artefact]  # REVIEW
   gloss:
     en: box
   form: "جَعبِه\u06df"
@@ -1115,10 +1184,12 @@ lexemes:
   form: جِلُو
 - id: lexeme:jome
   pos: PROPN
+  semantic: [time]  # REVIEW
   gloss: {en: Friday}
   form: "جُمعِه\u06df"
 - id: lexeme:jostan
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person, animal]}, obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:ra'], bare: {Definite: Ind}, beside: true}}  # REVIEW (katantra#8)
   gloss: {en: to seek; to look for (present stem جو-)}
   form: جُستَن
   readings: {persian-transcription: jostan}
@@ -1131,10 +1202,12 @@ lexemes:
   form: جُز
 - id: lexeme:kabab
   pos: NOUN
+  semantic: [food]  # REVIEW
   gloss: {en: kebab}
   form: کَباب
 - id: lexeme:kafsh
   pos: NOUN
+  semantic: [clothing]  # REVIEW
   gloss: {en: shoe; shoes}
   notes: {en: A pair of shoes is usually just کفش.}
   form: کَفش
@@ -1144,15 +1217,18 @@ lexemes:
   form: "کَ\u0301می"
 - id: lexeme:kar
   pos: NOUN
+  semantic: [event]  # REVIEW
   gloss: {en: work; job}
   notes: {en: 'کار دارم: I''m busy (literally ''I have work'').'}
   form: کار
 - id: lexeme:kar-kardan
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person]}}  # REVIEW (katantra#8)
   gloss: {en: 'to work'}
   lexemes: [lexeme:kar, lexeme:kardan]  # a phrase (ADR 0170): a light verb, its forms kardan's (Yousef §11.5, pp. 178-179; REVIEW)
 - id: lexeme:kardan
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:ra'], bare: {Definite: Ind}, beside: true, expects: [event]}}  # REVIEW (katantra#8)
   gloss: {en: to do; to make (present stem کن-)}
   notes: {en: 'With a noun it forms many verbs: کار کردن (to work), صحبت کردن (to talk), زندگی کردن (to live).'}
   form: کَردَن
@@ -1164,6 +1240,7 @@ lexemes:
   - {spelled: {fa-Arab/standard: [کرد]}}
 - id: lexeme:kashtan
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:ra'], bare: {Definite: Ind}, beside: true, expects: [food, nature]}}  # REVIEW (katantra#8)
   classes: [asht]
   gloss: {en: to plant; to sow (present stem کار-)}
   notes: {en: 'REVIEW: added 2026-12-16 (#55) to give a gate a host: the -āshtan class (Yousef 2018 section 11.13: kāshtan, kār).'}
@@ -1176,6 +1253,7 @@ lexemes:
   form: کاستَن
 - id: lexeme:kaveh
   pos: PROPN
+  semantic: [person]  # REVIEW
   gloss:
     en: Kaveh (a name)
   form: "کاوِه\u06df"
@@ -1188,10 +1266,12 @@ lexemes:
   form: "کِه\u06df"
 - id: lexeme:kelas
   pos: NOUN
+  semantic: [person, place, event]  # REVIEW
   gloss: {en: class}
   form: کِلاس
 - id: lexeme:kelid
   pos: NOUN
+  semantic: [artefact]  # REVIEW
   gloss:
     en: key
   form: کِلید
@@ -1202,6 +1282,7 @@ lexemes:
   form: کِنار
 - id: lexeme:ketab
   pos: NOUN
+  semantic: [text]  # REVIEW
   gloss: {en: book}
   form: کِتاب
 - id: lexeme:key
@@ -1215,6 +1296,7 @@ lexemes:
   form: کِی
 - id: lexeme:khabidan
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person, animal, vehicle]}}  # REVIEW (katantra#8)
   gloss: {en: to sleep; to go to bed (present stem خواب-)}
   form: "خو\u06dfابیدَن"
   allomorphs:
@@ -1222,12 +1304,14 @@ lexemes:
   - {spelled: {fa-Arab/standard: [خوابید]}}
 - id: lexeme:khahar
   pos: NOUN
+  semantic: [person]  # REVIEW
   feats: {Animacy: Anim}
   gloss: {en: sister}
   notes: {en: 'The و of خواهر is not pronounced: khāhar.'}
   form: "خو\u06dfاهَر"
 - id: lexeme:khandan
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:ra'], bare: {Definite: Ind}, beside: true, expects: [text, saying, event]}}  # REVIEW (katantra#8)
   gloss: {en: to read; to study (present stem خوان-)}
   notes: {en: 'درس خواندن: to study.'}
   form: "خو\u06dfاندَن"
@@ -1235,12 +1319,14 @@ lexemes:
   - {spelled: {fa-Arab/standard: [خوان]}}
 - id: lexeme:khane
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: house; home}
   notes: {en: 'Spoken Tehrani: خونه (khune). The ezafe after its silent -e is written ـٔ: خانهٔ من.'}
   form: "خانِه\u06df"
   spelled: {fa-Arab/standard: [خانه, خانهٔ]}
 - id: lexeme:khanevade
   pos: NOUN
+  semantic: [person]  # REVIEW
   feats: {Animacy: Anim}
   gloss: {en: family}
   notes: {en: 'Usually takes a plural verb when it means the people: خانوادهٔ شما خوب هستند؟'}
@@ -1248,12 +1334,14 @@ lexemes:
   spelled: {fa-Arab/standard: [خانواده, خانوادهٔ]}
 - id: lexeme:khanom
   pos: NOUN
+  semantic: [person]  # REVIEW
   feats: {Animacy: Anim}
   gloss: {en: Mrs.; Ms.; lady}
   notes: {en: 'Before a surname: خانمِ احمدی. After a first name it is polite: مریم خانم.'}
   form: خانُم
 - id: lexeme:kharidan
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:ra'], bare: {Definite: Ind}, beside: true, expects: [animal, food, drink, place, nature, vehicle, clothing, artefact, text, money]}}  # REVIEW (katantra#8)
   gloss: {en: to buy (present stem خر-)}
   notes: {en: 'خرید (kharid): shopping; also the past stem.'}
   form: خَریدَن
@@ -1262,6 +1350,7 @@ lexemes:
   - {spelled: {fa-Arab/standard: [خرید]}}
 - id: lexeme:khastan
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person, animal]}, obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:ra'], bare: {Definite: Ind}, beside: true}}  # REVIEW (katantra#8)
   classes: [ah]
   gloss: {en: to want (present stem خواه-)}
   notes: {en: "The و is silent: mikhāham. Spoken Tehrani: می\u200cخوام (mikhām)."}
@@ -1279,6 +1368,7 @@ lexemes:
   form: خِیلی
 - id: lexeme:khiyaban
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: street; avenue}
   form: خیابان
 - id: lexeme:khod
@@ -1297,11 +1387,13 @@ lexemes:
   form: خُداحافِظ
 - id: lexeme:khodkar
   pos: NOUN
+  semantic: [artefact]  # REVIEW
   gloss: {en: (ballpoint) pen}
   lexemes: [lexeme:khod, lexeme:kar]  # REVIEW: word formation drafted
   form: خُودکار
 - id: lexeme:khordan
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person, animal]}, obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:ra'], bare: {Definite: Ind}, beside: true, expects: [food, drink]}}  # REVIEW (katantra#8)
   classes: [dan]
   gloss: {en: to eat; to drink (present stem خور-)}
   notes: {en: "Everyday Persian 'eats' tea and water too: چای می\u200cخورم. نوشیدن (to drink) is more formal."}
@@ -1333,6 +1425,7 @@ lexemes:
   form: کی
 - id: lexeme:kif
   pos: NOUN
+  semantic: [artefact]  # REVIEW
   gloss: {en: bag; handbag}
   form: کیف
 - id: lexeme:kist
@@ -1362,6 +1455,7 @@ lexemes:
   form: کوچَک
 - id: lexeme:lebas
   pos: NOUN
+  semantic: [clothing]  # REVIEW
   gloss: {en: 'clothes; garment; outfit, dress'}
   form: لِباس
 - id: lexeme:long
@@ -1384,20 +1478,24 @@ lexemes:
   form: ما
 - id: lexeme:madar
   pos: NOUN
+  semantic: [person]  # REVIEW
   feats: {Animacy: Anim}
   gloss: {en: mother}
   notes: {en: 'Everyday speech also says مامان (māmān), mum.'}
   form: مادَر
 - id: lexeme:madrese
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: school}
   form: "مَدرِسِه\u06df"
 - id: lexeme:maghaze
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: shop; store}
   form: "مَغازِه\u06df"
 - id: lexeme:mal
   pos: NOUN
+  semantic: [artefact]  # REVIEW
   gloss:
     en: 'property; (with the ezafe) belonging to: مالِ من, mine'
   notes:
@@ -1420,21 +1518,25 @@ lexemes:
   form: مَن
 - id: lexeme:mandan
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person, animal, vehicle]}}  # REVIEW (katantra#8)
   gloss: {en: to stay; to remain (present stem مان-)}
   notes: {en: 'REVIEW: drafted 2026-12-16 (#52); Yousef p. 159: māndan, mān.'}
   form: ماندَن
 - id: lexeme:mard
   pos: NOUN
+  semantic: [person]  # REVIEW
   feats: {Animacy: Anim}
   gloss:
     en: man
   form: مَرد
 - id: lexeme:maryam
   pos: PROPN
+  semantic: [person]  # REVIEW
   gloss: {en: Maryam (a name)}
   form: مَریَم
 - id: lexeme:mast
   pos: NOUN
+  semantic: [food]  # REVIEW
   gloss: {en: yogurt}
   form: ماست
 - id: lexeme:maze
@@ -1455,10 +1557,12 @@ lexemes:
   form: مِثل
 - id: lexeme:metro
   pos: NOUN
+  semantic: [vehicle]  # REVIEW
   gloss: {en: metro; subway}
   form: مِترُو
 - id: lexeme:meydan
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: square (in a city)}
   form: مِیدان
 - id: lexeme:mi
@@ -1484,14 +1588,17 @@ lexemes:
   form: میلیون
 - id: lexeme:mive
   pos: NOUN
+  semantic: [food]  # REVIEW
   gloss: {en: fruit}
   form: "میوِه\u06df"
 - id: lexeme:miz
   pos: NOUN
+  semantic: [artefact]  # REVIEW
   gloss: {en: table; desk}
   form: میز
 - id: lexeme:moallem
   pos: NOUN
+  semantic: [person]  # REVIEW
   feats: {Animacy: Anim}
   gloss: {en: teacher}
   form: مُعَلِّم
@@ -1502,6 +1609,7 @@ lexemes:
   form: مُبارَک
 - id: lexeme:morgh
   pos: NOUN
+  semantic: [animal, food]  # REVIEW
   feats: {Animacy: Anim}
   gloss: {en: chicken}
   form: مُرغ
@@ -1522,20 +1630,24 @@ lexemes:
   form: "نَه\u06df"
 - id: lexeme:nahar
   pos: NOUN
+  semantic: [food, event]  # REVIEW
   gloss: {en: lunch}
   form: ناهار
 - id: lexeme:name
   pos: NOUN
+  semantic: [text]  # REVIEW
   gloss:
     en: letter (that one writes)
   form: "نامِه\u06df"
 - id: lexeme:nan
   pos: NOUN
+  semantic: [food]  # REVIEW
   gloss: {en: bread}
   notes: {en: 'Spoken Tehrani: نون (nun).'}
   form: نان
 - id: lexeme:nasrin
   pos: PROPN
+  semantic: [person]  # REVIEW
   gloss:
     en: Nasrin (a name)
   form: نَسرین
@@ -1561,6 +1673,7 @@ lexemes:
   - {form: نَ, spelled: {fa-Arab/standard: [ن]}}
 - id: lexeme:neveshtan
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:ra'], bare: {Definite: Ind}, beside: true, expects: [text, saying]}}  # REVIEW (katantra#8)
   classes: [is]
   gloss:
     en: to write (present stem نویس-)
@@ -1601,6 +1714,7 @@ lexemes:
   form: نوش جان
 - id: lexeme:nowruz
   pos: PROPN
+  semantic: [time, event]  # REVIEW
   gloss: {en: 'Nowruz, the Persian New Year'}
   notes: {en: 'Celebrated at the spring equinox, around 21 March.'}
   form: نُوروز
@@ -1731,19 +1845,23 @@ lexemes:
   spelled: {fa-Arab/standard: []}  # never written alone
 - id: lexeme:otagh
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: room}
   form: اُتاق
 - id: lexeme:otobus
   pos: NOUN
+  semantic: [vehicle]  # REVIEW
   gloss: {en: bus}
   form: اُتُوبوس
 - id: lexeme:paeez
   pos: NOUN
+  semantic: [time]  # REVIEW
   gloss: {en: autumn; fall}
   notes: {en: Also spelled پائیز.}
   form: پاییز
 - id: lexeme:panir
   pos: NOUN
+  semantic: [food]  # REVIEW
   gloss: {en: cheese}
   form: پَنیر
 - id: lexeme:panj
@@ -1758,6 +1876,7 @@ lexemes:
   form: پَنجاه
 - id: lexeme:panjere
   pos: NOUN
+  semantic: [artefact]  # REVIEW
   gloss: {en: window}
   form: "پَنجَرِه\u06df"
 - id: lexeme:panjom
@@ -1771,6 +1890,7 @@ lexemes:
   form: پَنجُم
 - id: lexeme:panjshanbe
   pos: PROPN
+  semantic: [time]  # REVIEW
   gloss: {en: Thursday}
   notes: {en: "Also written پنج\u200cشنبه."}
   form: "پَنجشَنبِه\u06df"
@@ -1790,10 +1910,12 @@ lexemes:
   form: پانزدَه
 - id: lexeme:park
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: park}
   form: پارک
 - id: lexeme:parvane
   pos: NOUN
+  semantic: [animal]  # REVIEW
   gloss: {en: butterfly; moth}
   notes: {en: 'REVIEW: added 2026-12-25 (#30) beside شلوار, to show و read v after a consonant twice.'}
   form: پَروانِه
@@ -1804,6 +1926,7 @@ lexemes:
   form: پَس
 - id: lexeme:pashm
   pos: NOUN
+  semantic: [nature]  # REVIEW
   gloss: {en: wool}
   notes: {en: 'REVIEW: added 2026-12-16 (#167) to give a rule a second lesson word (with رشتن).'}
   form: پَشم
@@ -1817,35 +1940,41 @@ lexemes:
   - {form: ""}  # REVIEW: the tense is the stem's (Yousef p. 158)
 - id: lexeme:pazhmordan
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [nature]}}  # REVIEW (katantra#8)
   classes: [dan]
   gloss: {en: to wither; to wilt (present stem پژمر-)}
   notes: {en: 'REVIEW: added 2026-12-16 (#55) to give a gate a host: the -dan class (Yousef 2018 section 11.13: pazhmordan, pazhmor).'}
   form: پَژمُردَن
 - id: lexeme:pedar
   pos: NOUN
+  semantic: [person]  # REVIEW
   feats: {Animacy: Anim}
   gloss: {en: father}
   notes: {en: 'Everyday speech also says بابا (bābā), dad.'}
   form: پِدَر
 - id: lexeme:pesar
   pos: NOUN
+  semantic: [person]  # REVIEW
   feats: {Animacy: Anim}
   gloss: {en: son; boy}
   form: پِسَر
 - id: lexeme:pezeshk
   pos: NOUN
+  semantic: [person]  # REVIEW
   feats: {Animacy: Anim}
   gloss: {en: doctor; physician}
   notes: {en: Everyday speech often says دکتر (doktor).}
   form: پِزِشک
 - id: lexeme:pichidan
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person, vehicle]}}  # REVIEW (katantra#8)
   gloss: {en: to turn (present stem پیچ-)}
   form: پیچیدَن
   allomorphs:
   - {spelled: {fa-Arab/standard: [پیچ]}}
 - id: lexeme:pirahan
   pos: NOUN
+  semantic: [clothing]  # REVIEW
   gloss: {en: shirt; dress}
   form: پیراهَن
 - id: lexeme:pish
@@ -1877,6 +2006,7 @@ lexemes:
   - {form: ان, spelled: {fa-Arab/standard: [ان]}}
 - id: lexeme:pokhtan
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:ra'], bare: {Definite: Ind}, beside: true, expects: [food]}}  # REVIEW (katantra#8)
   gloss: {en: to cook (present stem پز-)}
   form: پُختَن
   readings: {persian-transcription: poxtan}
@@ -1884,10 +2014,12 @@ lexemes:
   - {feats: {Tense: Pres}, form: پَز, status: listed, statement: {author: 'llm:claude@word-formation', status: draft}}
 - id: lexeme:pool
   pos: NOUN
+  semantic: [money]  # REVIEW
   gloss: {en: money}
   form: پول
 - id: lexeme:porteghal
   pos: NOUN
+  semantic: [food]  # REVIEW
   gloss: {en: orange}
   form: پُرتِقال
 - id: lexeme:posht
@@ -2061,6 +2193,7 @@ lexemes:
       - ه
 - id: lexeme:pursidan
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:ra'], bare: {Definite: Ind}, beside: true, expects: [text, money, saying, event]}, iobj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:az'], expects: [person]}}  # REVIEW (katantra#8)
   gloss:
     en: to ask (present stem پرس-)
   notes:
@@ -2080,6 +2213,7 @@ lexemes:
   form: را
 - id: lexeme:raftan
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person, animal, weather, time, vehicle, text]}, obl: {at: before, pos: [NOUN, PROPN], case: ['lexeme:be', 'lexeme:ta'], bare: true, expects: [place, event]}}  # REVIEW (katantra#8)
   gloss: {en: to go (present stem رو-)}
   notes: {en: "Spoken Tehrani: می\u200cرم (miram), می\u200cره (mire)."}
   form: رَفتَن
@@ -2091,6 +2225,7 @@ lexemes:
   - {spelled: {fa-Arab/standard: [رفت]}}
 - id: lexeme:rahnama
   pos: NOUN
+  semantic: [person]  # REVIEW
   feats: {Animacy: Anim}
   gloss: {en: guide (a person)}
   notes: {en: 'REVIEW: added 2026-12-16 (#55) to give a gate a host: -ān after its ā (راهنمایان, as آقایان: Yousef 2018 p. 27). As a book it is inanimate (راهنماها).'}
@@ -2101,11 +2236,13 @@ lexemes:
   form: رَنگ
 - id: lexeme:rasandan
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person, vehicle]}, obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:ra'], bare: {Definite: Ind}, beside: true, expects: [person, animal, food, drink, nature, clothing, artefact, text, money]}}  # REVIEW (katantra#8)
   gloss: {en: to deliver; to take (to someone or somewhere) (present stem رسان-)}
   notes: {en: 'REVIEW: added 2026-12-16 (#55) to give a gate a host: an -āndan verb (rule:fa-present-andan), the causative of رسیدن.'}
   form: رَساندَن
 - id: lexeme:rasidan
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person, animal, weather, time, vehicle, text]}, obl: {at: before, pos: [NOUN, PROPN], case: ['lexeme:be', 'lexeme:ta'], bare: true, expects: [place, event]}}  # REVIEW (katantra#8)
   gloss: {en: to arrive; to reach (present stem رس-)}
   notes: {en: 'REVIEW: added 2026-12-16 (#55) to give a gate a host: an -idan verb (Yousef 2018 p. 159: residan, res).'}
   form: رِسیدَن
@@ -2115,16 +2252,19 @@ lexemes:
   form: راست
 - id: lexeme:reshtan
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:ra'], bare: {Definite: Ind}, beside: true, expects: [nature]}}  # REVIEW (katantra#8)
   classes: [is]
   gloss: {en: 'to spin (thread, wool; present stem ریس-)'}
   notes: {en: 'REVIEW: added 2026-12-16 (#167) to give a rule a second lesson word: the -eshtan class beside نوشتن (Yousef 2018 section 11.13: reshtan, ris).'}
   form: رِشتَن
 - id: lexeme:restoran
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: restaurant}
   form: رِستُوران
 - id: lexeme:reza
   pos: PROPN
+  semantic: [person]  # REVIEW
   gloss: {en: Reza (a name)}
   form: رِضا
 - id: lexeme:ruye
@@ -2133,10 +2273,12 @@ lexemes:
   form: روی
 - id: lexeme:ruz
   pos: NOUN
+  semantic: [time]  # REVIEW
   gloss: {en: day}
   form: روز
 - id: lexeme:saat
   pos: NOUN
+  semantic: [time, artefact]  # REVIEW
   gloss: {en: 'hour; o''clock; clock, watch'}
   notes: {en: 'ساعت چند است؟ What time is it? With a number it takes the ezafe: ساعتِ هشت, eight o''clock.'}
   form: ساعَت
@@ -2151,10 +2293,12 @@ lexemes:
   form: صَد
 - id: lexeme:safar
   pos: NOUN
+  semantic: [event]  # REVIEW
   gloss: {en: trip; journey; travel}
   form: سَفَر
 - id: lexeme:safar-kardan
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person]}}  # REVIEW (katantra#8)
   gloss: {en: 'to travel'}
   lexemes: [lexeme:safar, lexeme:kardan]  # a phrase (ADR 0170): a light verb, its forms kardan's (Yousef §11.5, pp. 178-179; REVIEW)
 - id: lexeme:sakht
@@ -2164,6 +2308,7 @@ lexemes:
   form: سَخت
 - id: lexeme:sal
   pos: NOUN
+  semantic: [time]  # REVIEW
   gloss: {en: year; years (of age)}
   form: سال
 - id: lexeme:salam
@@ -2177,10 +2322,12 @@ lexemes:
   form: سَمت
 - id: lexeme:sandali
   pos: NOUN
+  semantic: [artefact]  # REVIEW
   gloss: {en: chair}
   form: صَندَلی
 - id: lexeme:sara
   pos: PROPN
+  semantic: [person]  # REVIEW
   gloss: {en: Sara (a name)}
   form: سارا
 - id: lexeme:sard
@@ -2194,6 +2341,7 @@ lexemes:
   form: "سِه\u06df"
 - id: lexeme:seda
   pos: NOUN
+  semantic: [saying]  # REVIEW
   gloss:
     en: voice; sound
   form: صِدا
@@ -2210,6 +2358,7 @@ lexemes:
   form: صِفر
 - id: lexeme:seshanbe
   pos: PROPN
+  semantic: [time]  # REVIEW
   gloss: {en: Tuesday}
   form: "سِه\u06df\u200cشَنبِه\u06df"
 - id: lexeme:sevvom
@@ -2223,6 +2372,7 @@ lexemes:
   form: سِوُّم
 - id: lexeme:shab
   pos: NOUN
+  semantic: [time]  # REVIEW
   gloss: {en: night; evening}
   notes: {en: 'شب بخیر: good night.'}
   form: شَب
@@ -2233,18 +2383,22 @@ lexemes:
   form: شاد
 - id: lexeme:shahr
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: city; town}
   form: شَهر
 - id: lexeme:shalvar
   pos: NOUN
+  semantic: [clothing]  # REVIEW
   gloss: {en: trousers; pants}
   form: شَلوار
 - id: lexeme:sham
   pos: NOUN
+  semantic: [food, event]  # REVIEW
   gloss: {en: dinner; supper}
   form: شام
 - id: lexeme:shanbe
   pos: PROPN
+  semantic: [time]  # REVIEW
   gloss: {en: Saturday}
   notes: {en: The Iranian week starts on Saturday; Friday is the weekly day off.}
   form: "شَنبِه\u06df"
@@ -2276,6 +2430,7 @@ lexemes:
   form: شایِستَن
 - id: lexeme:sherkat
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: company; firm}
   form: شِرکَت
 - id: lexeme:shesh
@@ -2292,11 +2447,13 @@ lexemes:
   form: شِشصَد
 - id: lexeme:shir
   pos: NOUN
+  semantic: [drink]  # REVIEW
   gloss: {en: milk}
   notes: {en: The same word means lion; the context tells.}
   form: شیر
 - id: lexeme:shiraz
   pos: PROPN
+  semantic: [place]  # REVIEW
   gloss: {en: Shiraz}
   form: شیراز
 - id: lexeme:shodan
@@ -2328,11 +2485,13 @@ lexemes:
   form: شُما
 - id: lexeme:shomal
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: north}
   notes: {en: In Iran 'the north' usually means the green Caspian coast.}
   form: شُمال
 - id: lexeme:shostan
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:ra'], bare: {Definite: Ind}, beside: true, expects: [body, food, vehicle, clothing, artefact]}}  # REVIEW (katantra#8)
   gloss: {en: 'to wash (present stem شو-, شوی-)'}
   form: شُستَن
   readings: {persian-transcription: šostan}
@@ -2343,6 +2502,7 @@ lexemes:
   form: سی
 - id: lexeme:sib
   pos: NOUN
+  semantic: [food]  # REVIEW
   gloss: {en: apple}
   form: سیب
 - id: lexeme:sisad
@@ -2365,10 +2525,12 @@ lexemes:
   form: سیزدَه
 - id: lexeme:sobh
   pos: NOUN
+  semantic: [time]  # REVIEW
   gloss: {en: morning}
   notes: {en: 'صبح بخیر: good morning.'}
   form: صُبح
 - id: lexeme:sobhane
+  semantic: [food, event]  # REVIEW
   gloss: {en: breakfast}
   lexemes: [lexeme:sobh, lexeme:ane]  # REVIEW: word formation drafted
   notes: {en: 'A classic Iranian breakfast: bread, cheese and tea.'}
@@ -2376,11 +2538,13 @@ lexemes:
   spelled: {fa-Arab/standard: [صبحانه, صبحانهٔ]}
 - id: lexeme:sohbat
   pos: NOUN
+  semantic: [saying, event]  # REVIEW
   gloss: {en: 'talk; conversation (صحبت کردن: to speak)'}
   notes: {en: 'Spoken: حرف زدن (harf zadan), to talk.'}
   form: صُحبَت
 - id: lexeme:sohbat-kardan
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person]}}  # REVIEW (katantra#8)
   gloss: {en: 'to speak, to talk'}
   lexemes: [lexeme:sohbat, lexeme:kardan]  # a phrase (ADR 0170): a light verb, its forms kardan's (Yousef §11.5, pp. 178-179; REVIEW)
 - id: lexeme:subj
@@ -2421,18 +2585,22 @@ lexemes:
   form: تا
 - id: lexeme:tabestan
   pos: NOUN
+  semantic: [time]  # REVIEW
   gloss: {en: summer}
   form: تابِستان
 - id: lexeme:takhfif
   pos: NOUN
+  semantic: [money]  # REVIEW
   gloss: {en: discount}
   form: تَخفیف
 - id: lexeme:takht
   pos: NOUN
+  semantic: [artefact]  # REVIEW
   gloss: {en: bed}
   form: تَخت
 - id: lexeme:taksi
   pos: NOUN
+  semantic: [vehicle]  # REVIEW
   gloss: {en: taxi}
   form: تاکسی
 - id: lexeme:tatil
@@ -2441,10 +2609,12 @@ lexemes:
   form: تَعطیل
 - id: lexeme:tavallod
   pos: NOUN
+  semantic: [time, event]  # REVIEW
   gloss: {en: birth; birthday}
   form: تَوَلُّد
 - id: lexeme:tavanestan
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person]}}  # REVIEW (katantra#8)
   gloss: {en: can; to be able (present stem توان-)}
   notes: {en: "Followed by the subjunctive: می\u200cتوانم ببینم؟ Can I see?"}
   form: تَوانِستَن
@@ -2452,6 +2622,7 @@ lexemes:
   - {spelled: {fa-Arab/standard: [توان]}}
 - id: lexeme:tehran
   pos: PROPN
+  semantic: [place]  # REVIEW
   gloss: {en: Tehran}
   notes: {en: 'Spoken: تهرون (tehrun).'}
   form: تِهران
@@ -2462,6 +2633,7 @@ lexemes:
   form: تُو
 - id: lexeme:toman
   pos: NOUN
+  semantic: [money]  # REVIEW
   gloss: {en: toman}
   notes: {en: 'Prices are said in tomans; one toman is ten rials, the official unit on banknotes.'}
   form: تُومان
@@ -2478,6 +2650,7 @@ lexemes:
   form: و
 - id: lexeme:vaght
   pos: NOUN
+  semantic: [time]  # REVIEW
   gloss: {en: time (to do something)}
   notes: {en: 'وقت دارید؟ Do you have time? Clock time is ساعت.'}
   form: وَقت
@@ -2506,15 +2679,18 @@ lexemes:
   form: یاد
 - id: lexeme:yad-gereftan
   pos: VERB
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:ra'], bare: {Definite: Ind}, beside: true, expects: [text, saying, event]}}  # REVIEW (katantra#8)
   gloss: {en: 'to learn'}
   lexemes: [lexeme:yad, lexeme:gereftan]  # a phrase (ADR 0170): a light verb, its forms gereftan's (Yousef §11.5, pp. 178-179; REVIEW)
 - id: lexeme:yakh
   pos: NOUN
+  semantic: [nature]  # REVIEW
   gloss: {en: ice}
   form: یَخ
   readings: {persian-transcription: yax}
 - id: lexeme:yakhchal
   pos: NOUN
+  semantic: [artefact]  # REVIEW
   gloss: {en: fridge; refrigerator}
   lexemes: [lexeme:yakh, lexeme:chal]  # REVIEW: word formation drafted
   notes: {en: 'Literally ''ice pit'', the old desert ice-houses.'}
@@ -2533,6 +2709,7 @@ lexemes:
   form: یِک
 - id: lexeme:yekshanbe
   pos: PROPN
+  semantic: [time]  # REVIEW
   gloss: {en: Sunday}
   form: "یِکشَنبِه\u06df"
 - id: lexeme:zadan
@@ -2559,17 +2736,20 @@ lexemes:
       - زد
 - id: lexeme:zan
   pos: NOUN
+  semantic: [person]  # REVIEW
   feats: {Animacy: Anim}
   gloss:
     en: woman; wife
   form: زَن
 - id: lexeme:zang
   pos: NOUN
+  semantic: [artefact]  # REVIEW
   gloss:
     en: 'bell; ring (زنگ زدن: to ring, to call)'
   form: زَنگ
 - id: lexeme:zemestan
   pos: NOUN
+  semantic: [time]  # REVIEW
   gloss: {en: winter}
   form: زِمِستان
 - id: lexeme:zende
@@ -2588,6 +2768,7 @@ lexemes:
   form: زیر
 - id: lexeme:zohr
   pos: NOUN
+  semantic: [time]  # REVIEW
   gloss: {en: noon; midday}
   form: ظُهر
 - id: lexeme:zud

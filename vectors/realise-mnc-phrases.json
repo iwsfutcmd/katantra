@@ -1332,7 +1332,13 @@
    "expected": {
     "ok": true,
     "value": {
-     "found": [],
+     "found": [
+      {
+       "n": 1,
+       "head": 2,
+       "rel": "nsubj"
+      }
+     ],
      "unsettled": []
     }
    },
@@ -1375,6 +1381,246 @@
     }
    },
    "note": "owner: an owner and its noun: nothing marked, no head found."
+  },
+  {
+   "id": "find-heads/mnc/frame-both",
+   "op": "find-heads",
+   "args": {
+    "lang": "mnc",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ama"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:morin"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:udambi",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:prf"
+       }
+      ]
+     }
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "found": [
+      {
+       "n": 1,
+       "head": 3,
+       "rel": "nsubj"
+      },
+      {
+       "n": 2,
+       "head": 3,
+       "rel": "obj"
+      }
+     ],
+     "unsettled": []
+    }
+   },
+   "note": "frame-both: an object with no be stands next to its verb: nothing marked, no head found."
+  },
+  {
+   "id": "find-heads/mnc/frame-be",
+   "op": "find-heads",
+   "args": {
+    "lang": "mnc",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ama"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:bithe"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:be.acc"
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:hūlambi",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:impf"
+       }
+      ]
+     }
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "found": [
+      {
+       "n": 1,
+       "head": 4,
+       "rel": "nsubj"
+      },
+      {
+       "n": 2,
+       "head": 4,
+       "rel": "obj"
+      }
+     ],
+     "unsettled": []
+    }
+   },
+   "note": "frame-be: an object with be: nothing marked, no head found."
+  },
+  {
+   "id": "find-heads/mnc/frame-pronoun",
+   "op": "find-heads",
+   "args": {
+    "lang": "mnc",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:i"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:honin"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:sabumbi",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:prf"
+       }
+      ]
+     }
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "found": [
+      {
+       "n": 1,
+       "head": 3,
+       "rel": "nsubj"
+      },
+      {
+       "n": 2,
+       "head": 3,
+       "rel": "obj"
+      }
+     ],
+     "unsettled": []
+    }
+   },
+   "note": "frame-pronoun: a pronoun with no case is the subject, so the noun is the object: nothing marked, no head found."
+  },
+  {
+   "id": "find-heads/mnc/frame-where",
+   "op": "find-heads",
+   "args": {
+    "lang": "mnc",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ama"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:boo"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:de"
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:bi.ex"
+       }
+      ]
+     }
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "found": [
+      {
+       "n": 1,
+       "head": 4,
+       "rel": "nsubj"
+      },
+      {
+       "n": 2,
+       "head": 4,
+       "rel": "obl"
+      }
+     ],
+     "unsettled": []
+    }
+   },
+   "note": "frame-where: where, by de: nothing marked, no head found."
   }
  ]
 }

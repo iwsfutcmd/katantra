@@ -259,6 +259,7 @@ lexemes:
   form: alebo
 - id: lexeme:anglicko
   pos: PROPN
+  semantic: [place]  # REVIEW
   gloss: {en: England}
   form: Anglick+o
 - id: lexeme:anglicky
@@ -268,7 +269,7 @@ lexemes:
   form: anglicky
 - id: lexeme:angličan
   pos: NOUN
-  semantic: [sexed]  # REVIEW (nabu#561)
+  semantic: [sexed, person]  # REVIEW
   feats: {Animacy: Anim}
   gloss: {en: 'Englishman, English (a man)'}
   form: Angličan
@@ -286,36 +287,42 @@ lexemes:
   - {form: ''}  # REVIEW: the ending is the case's (Mistrík p. 27-29, 52)
 - id: lexeme:august
   pos: NOUN
+  semantic: [time]  # REVIEW
   feats: {Animacy: Inan, Gender: Masc}
   gloss: {en: August}
   form: august
 - id: lexeme:auto
   pos: NOUN
+  semantic: [vehicle]  # REVIEW
   gloss: {en: car}
   form: aut+o
 - id: lexeme:autobus
   pos: NOUN
+  semantic: [vehicle]  # REVIEW
   feats: {Animacy: Inan}
   classes: [gen-u]
   gloss: {en: bus}
   form: autobus
 - id: lexeme:babka
   pos: NOUN
-  semantic: [sexed]  # REVIEW (nabu#561)
+  semantic: [sexed, person]  # REVIEW
   gloss: {en: 'grandma, grandmother; old woman'}
   form: babk+a
 - id: lexeme:balkón
   pos: NOUN
+  semantic: [place]  # REVIEW
   feats: {Animacy: Inan}
   gloss: {en: balcony}
   form: balkón
 - id: lexeme:baláž
   pos: PROPN
+  semantic: [person]  # REVIEW
   feats: {Animacy: Anim}
   gloss: {en: Baláž (a surname)}
   form: Baláž
 - id: lexeme:balážová
   pos: PROPN
+  semantic: [person]  # REVIEW
   gloss: {en: 'Balážová (a woman''s surname; Baláž, a man''s)'}
   notes: {en: 'A woman''s surname in -ová declines like an adjective: s pani Balážovou, with Mrs Balážová. REVIEW (#366: a second host of the zero nominative with tóthová; Mistrík p. 51).'}
   form: Balážov+á
@@ -337,13 +344,14 @@ lexemes:
   - {feats: {Degree: 'Cmp,Sup'}, stem: bliž, status: listed, statement: {author: 'llm:claude@sk-rules-v1', status: draft}}
 - id: lexeme:brat
   pos: NOUN
-  semantic: [sexed]  # REVIEW (nabu#561)
+  semantic: [sexed, person]  # REVIEW
   feats: {Animacy: Anim, Gender: Masc}
   classes: [pl-ia]
   gloss: {en: brother}
   form: brat
 - id: lexeme:bratislava
   pos: PROPN
+  semantic: [place]  # REVIEW
   gloss: {en: Bratislava}
   form: Bratislav+a
 - id: lexeme:bryndzový
@@ -365,6 +373,7 @@ lexemes:
   citation: {Mood: Cnd}
 - id: lexeme:byt
   pos: NOUN
+  semantic: [place]  # REVIEW
   feats: {Animacy: Inan, Gender: Masc}
   classes: [gen-u]
   gloss: {en: 'flat, apartment'}
@@ -389,6 +398,7 @@ lexemes:
   - {feats: {Mood: Imp}, stem: buď, status: listed, statement: {author: 'llm:claude@sk-rules-v1', status: draft}}
 - id: lexeme:báť
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal]}, obj: {pos: [NOUN, PROPN], as: {Case: Gen}}}  # REVIEW (katantra#8)
   feats: {Aspect: Imp}
   classes: [kricat]
   gloss: {en: '(with sa) to be afraid: báť sa'}
@@ -399,12 +409,14 @@ lexemes:
   - {feats: {Mood: Imp}, stem: boj, status: listed, statement: {author: 'llm:claude@sk-second-words-v1', status: draft}}
 - id: lexeme:báť-sa
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal]}, obj: {pos: [NOUN, PROPN], as: {Case: Gen}}}  # REVIEW (katantra#8)
   gloss: {en: 'to be afraid, to be scared'}
   notes: {en: 'Bojím sa: I''m afraid. Neboj sa! Don''t be afraid! What one fears is in the genitive.'}
   lexemes: [lexeme:báť, lexeme:sa]  # a phrase (ADR 0170); REVIEW: the second host of rule:sk-soft|j (boja sa beside stoja; Mistrík p. 84, #232)
   spelled: {sk-Latn/standard: [báť sa]}
 - id: lexeme:bývať
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal]}}  # REVIEW (katantra#8)
   feats: {Aspect: Imp}
   gloss: {en: to live (somewhere)}
   notes: {en: 'Bývam v Žiline: I live in Žilina. Žiť is to live (to be alive, to live a life).'}
@@ -416,15 +428,18 @@ lexemes:
   form: cel+ý
 - id: lexeme:centrum
   pos: NOUN
+  semantic: [place]  # REVIEW
   feats: {Gender: Neut}
   gloss: {en: 'centre, center'}
   form: centr+um
 - id: lexeme:cesta
   pos: NOUN
+  semantic: [place, event]  # REVIEW
   gloss: {en: 'way, road; journey'}
   form: cest+a
 - id: lexeme:cestovať
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal]}}  # REVIEW (katantra#8)
   feats: {Aspect: Imp}
   gloss: {en: to travel}
   form: cestov+a+ť
@@ -436,10 +451,12 @@ lexemes:
   form: cez
 - id: lexeme:chata
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: (mountain) hut; cottage}
   form: chat+a
 - id: lexeme:chcieť
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}}}  # REVIEW (katantra#8)
   feats: {Aspect: Imp}
   classes: [e-present]
   gloss: {en: to want}
@@ -449,24 +466,28 @@ lexemes:
   - {feats: {Mood: Imp}, stem: chci, status: listed, statement: {author: 'llm:claude@sk-rules-v1', status: draft}}
 - id: lexeme:chlieb
   pos: NOUN
+  semantic: [food]  # REVIEW
   feats: {Animacy: Inan}
   classes: [shortening]
   gloss: {en: bread}
   form: chlieb
 - id: lexeme:chodiť
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal, weather, time, vehicle, text, event]}, obl: {pos: [NOUN, PROPN], case: ['lexeme:do', 'lexeme:na', 'lexeme:k'], expects: [person, place, nature, event]}}  # REVIEW (katantra#8)
   feats: {Aspect: Imp}
   gloss: {en: 'to go (regularly, there and back); to walk'}
   notes: {en: 'Chodím do práce: I go to work (every day). Idem do práce: I''m going to work (now).'}
   form: choď+i+ť
 - id: lexeme:chutiť
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [food, drink]}, iobj: {pos: [NOUN, PROPN], as: {Case: Dat}, expects: [person, animal]}}  # REVIEW (katantra#8)
   feats: {Aspect: Imp}
   classes: [no-imperative]
   gloss: {en: 'to taste (good); chutí mi: I like it (food)'}
   form: chuť+i+ť
 - id: lexeme:cibuľa
   pos: NOUN
+  semantic: [food, nature]  # REVIEW
   gloss: {en: onion}
   form: cibuľ+a
 - id: lexeme:cmp
@@ -487,12 +508,14 @@ lexemes:
   - {form: ''}  # REVIEW: by is the conditional (Mistrík p. 88-89); it never changes
 - id: lexeme:cukor
   pos: NOUN
+  semantic: [food]  # REVIEW
   feats: {Animacy: Inan}
   classes: [fleeting, gen-u]
   gloss: {en: sugar}
   form: cukor
 - id: lexeme:darček
   pos: NOUN
+  semantic: [artefact]  # REVIEW
   feats: {Animacy: Inan}
   gloss: {en: 'present, gift'}
   form: darček
@@ -572,29 +595,33 @@ lexemes:
   - {form: ej, after: {endsIn: '+[ýy]', feats: {Gender: Fem}}}  # REVIEW: rule:sk-adjective|gen-f (Mistrík p. 52)
 - id: lexeme:dať
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}}, iobj: {pos: [NOUN, PROPN], as: {Case: Dat}, expects: [person, animal]}}  # REVIEW (katantra#8)
   feats: {Aspect: Perf}
   gloss: {en: to give; to put}
   notes: {en: 'Perfective. Dám ti to: I''ll give it to you.'}
   form: d+a+ť
 - id: lexeme:dať-si
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}, expects: [food, drink]}}  # REVIEW (katantra#8)
   gloss: {en: 'to have (food, a drink); to treat oneself to'}
   notes: {en: 'Dám si kávu: I''ll have a coffee. Čo si dáte? What will you have? Si stands second.'}
   lexemes: [lexeme:dať, lexeme:si.refl]  # a phrase (ADR 0170): dať with the reflexive si
   spelled: {sk-Latn/standard: [dať si]}
 - id: lexeme:december
   pos: NOUN
+  semantic: [time]  # REVIEW
   feats: {Animacy: Inan}
   classes: [fleeting, stroj]
   gloss: {en: December}
   form: december
 - id: lexeme:dedina
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: village}
   form: dedin+a
 - id: lexeme:dedko
   pos: NOUN
-  semantic: [sexed]  # REVIEW (nabu#561)
+  semantic: [sexed, person]  # REVIEW
   feats: {Animacy: Anim, Gender: Masc}
   gloss: {en: 'grandpa, grandfather'}
   form: dedk+o
@@ -612,6 +639,7 @@ lexemes:
   form: deväť
 - id: lexeme:deň
   pos: NOUN
+  semantic: [time]  # REVIEW
   feats: {Animacy: Inan}
   classes: [fleeting]
   gloss: {en: day}
@@ -621,6 +649,7 @@ lexemes:
   - {feats: {Case: Gen, Number: Plur}, form: dní, status: listed, statement: {author: 'llm:claude@sk-rules-v1', status: draft}}
 - id: lexeme:dieťa
   pos: NOUN
+  semantic: [person]  # REVIEW
   feats: {Gender: Neut}
   gloss: {en: child}
   notes: {en: 'Plural deti, children.'}
@@ -677,12 +706,14 @@ lexemes:
   spelled: {sk-Latn/standard: [dobrý večer]}
 - id: lexeme:dobšinský
   pos: PROPN
+  semantic: [person]  # REVIEW
   feats: {Animacy: Anim, Gender: Masc}
   gloss: {en: 'Dobšinský (Pavol Dobšinský, 1828-1885, who collected Slovak tales)'}
   notes: {en: 'A surname of the adjective''s kind: it declines as pekný does.'}
   form: Dobšinsk+ý
 - id: lexeme:dom
   pos: NOUN
+  semantic: [place]  # REVIEW
   feats: {Animacy: Inan}
   classes: [gen-u]
   gloss: {en: house; home}
@@ -694,6 +725,7 @@ lexemes:
   form: doma
 - id: lexeme:dominik
   pos: PROPN
+  semantic: [person]  # REVIEW
   feats: {Animacy: Anim}
   gloss: {en: Dominik (a man's name)}
   form: Dominik
@@ -708,6 +740,7 @@ lexemes:
   form: doprava
 - id: lexeme:dostať
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}}}  # REVIEW (katantra#8)
   feats: {Aspect: Perf}
   classes: [e-present]
   gloss: {en: 'to get, to receive'}
@@ -750,11 +783,13 @@ lexemes:
   form: dávn+o
 - id: lexeme:elektrikár
   pos: NOUN
+  semantic: [person]  # REVIEW
   feats: {Animacy: Anim}
   gloss: {en: electrician}
   form: elektrikár
 - id: lexeme:euro
   pos: NOUN
+  semantic: [money]  # REVIEW
   gloss: {en: euro}
   notes: {en: 'Jedno euro, dve eurá, päť eur.'}
   form: eur+o
@@ -765,6 +800,7 @@ lexemes:
   form: ešte
 - id: lexeme:fandiť
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person]}, obj: {pos: [NOUN, PROPN], as: {Case: Dat}, expects: [person, animal]}}  # REVIEW (katantra#8)
   feats: {Aspect: Imp}
   gloss: {en: 'to cheer for, to support (a team)'}
   notes: {en: 'With the dative: fandím Slovensku.'}
@@ -783,6 +819,7 @@ lexemes:
   - {form: ''}  # REVIEW: the ending is the case's (Mistrík p. 52-53)
 - id: lexeme:film
   pos: NOUN
+  semantic: [text, event]  # REVIEW
   feats: {Animacy: Inan}
   classes: [gen-u]
   gloss: {en: 'film, movie'}
@@ -797,10 +834,12 @@ lexemes:
   - {form: '', after: {class: future}}  # REVIEW: rule:sk-future: byť and ísť alone (Mistrík p. 88); their stems are listed
 - id: lexeme:fľaša
   pos: NOUN
+  semantic: [artefact]  # REVIEW
   gloss: {en: bottle}
   form: fľaš+a
 - id: lexeme:gauč
   pos: NOUN
+  semantic: [artefact]  # REVIEW
   feats: {Animacy: Inan}
   gloss: {en: 'sofa, couch'}
   form: gauč
@@ -879,11 +918,13 @@ lexemes:
   - {form: ej, after: {endsIn: '+[ýy]', feats: {Gender: Fem}}}  # REVIEW: rule:sk-adjective|gen-f (Mistrík p. 52)
 - id: lexeme:gábor
   pos: PROPN
+  semantic: [person]  # REVIEW
   feats: {Animacy: Anim}
   gloss: {en: Gábor (a Hungarian man's name)}
   form: Gábor
 - id: lexeme:gól
   pos: NOUN
+  semantic: [event]  # REVIEW
   feats: {Animacy: Inan}
   classes: [gen-u]
   gloss: {en: goal}
@@ -891,6 +932,7 @@ lexemes:
   form: gól
 - id: lexeme:halušky
   pos: NOUN
+  semantic: [food]  # REVIEW
   feats: {Gender: Fem}
   gloss: {en: halušky (small potato dumplings)}
   notes: {en: 'Bryndzové halušky, with bryndza (soft sheep''s cheese) and bacon: the national dish.'}
@@ -902,46 +944,55 @@ lexemes:
   form: hneď
 - id: lexeme:hodina
   pos: NOUN
+  semantic: [time, event]  # REVIEW
   gloss: {en: hour; o'clock; lesson}
   notes: {en: 'Koľko je hodín? What time is it? Je jedna hodina, sú dve hodiny, je päť hodín.'}
   form: hodin+a
 - id: lexeme:hokej
   pos: NOUN
+  semantic: [event]  # REVIEW
   feats: {Animacy: Inan}
   gloss: {en: (ice) hockey}
   form: hokej
 - id: lexeme:hora
   pos: NOUN
+  semantic: [place, nature]  # REVIEW
   gloss: {en: mountain; (in the plural) the mountains}
   notes: {en: 'Ísť do hôr: to go to the mountains; v horách: in the mountains.'}
   form: hor+a
 - id: lexeme:hotel
   pos: NOUN
+  semantic: [place]  # REVIEW
   feats: {Animacy: Inan}
   classes: [loc-i]
   gloss: {en: hotel}
   form: hotel
 - id: lexeme:hovoriť
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}, expects: [text, saying]}}  # REVIEW (katantra#8)
   feats: {Aspect: Imp}
   gloss: {en: to speak; to talk; to say}
   form: hovor+i+ť
 - id: lexeme:hra
   pos: NOUN
+  semantic: [event]  # REVIEW
   gloss: {en: game; play}
   form: hr+a
 - id: lexeme:hrať
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}, expects: [artefact, event]}}  # REVIEW (katantra#8)
   feats: {Aspect: Imp}
   gloss: {en: to play}
   notes: {en: 'Hrať hokej: to play hockey. Hrať sa: to play (as children do).'}
   form: hr+a+ť
 - id: lexeme:hruška
   pos: NOUN
+  semantic: [food, nature]  # REVIEW
   gloss: {en: pear}
   form: hrušk+a
 - id: lexeme:hľadať
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}}}  # REVIEW (katantra#8)
   feats: {Aspect: Imp}
   gloss: {en: 'to look for, to search'}
   form: hľad+a+ť
@@ -1113,6 +1164,7 @@ lexemes:
   form: in+ý
 - id: lexeme:izba
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: room}
   form: izb+a
 - id: lexeme:ja
@@ -1135,16 +1187,19 @@ lexemes:
   - {feats: {Case: Ins, Number: Sing}, form: mnou, status: listed, statement: {author: 'llm:claude@sk-rules-v1', status: draft}}
 - id: lexeme:jablko
   pos: NOUN
+  semantic: [food, nature]  # REVIEW
   gloss: {en: apple}
   form: jablk+o
 - id: lexeme:január
   pos: NOUN
+  semantic: [time]  # REVIEW
   feats: {Animacy: Inan}
   classes: [stroj]
   gloss: {en: January}
   form: január
 - id: lexeme:jar
   pos: NOUN
+  semantic: [time]  # REVIEW
   feats: {Gender: Fem}
   classes: [kost]
   gloss: {en: spring (the season)}
@@ -1152,6 +1207,7 @@ lexemes:
   form: jar
 - id: lexeme:jazero
   pos: NOUN
+  semantic: [place, nature]  # REVIEW
   gloss: {en: lake}
   form: jazer+o
 - id: lexeme:jeden
@@ -1181,12 +1237,14 @@ lexemes:
   form: jej
 - id: lexeme:jeseň
   pos: NOUN
+  semantic: [time]  # REVIEW
   feats: {Gender: Fem}
   gloss: {en: 'autumn, fall'}
   notes: {en: 'Na jeseň: in (the) autumn.'}
   form: jeseň
 - id: lexeme:jesť
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}, expects: [food]}}  # REVIEW (katantra#8)
   feats: {Aspect: Imp}
   classes: [athematic]
   gloss: {en: to eat}
@@ -1199,12 +1257,14 @@ lexemes:
   - {feats: {Mood: Imp}, stem: jedz, status: listed, statement: {author: 'llm:claude@sk-rules-v1', status: draft}}
 - id: lexeme:juh
   pos: NOUN
+  semantic: [place]  # REVIEW
   feats: {Animacy: Inan}
   classes: [gen-u]
   gloss: {en: south}
   form: juh
 - id: lexeme:júl
   pos: NOUN
+  semantic: [time]  # REVIEW
   feats: {Animacy: Inan}
   classes: [stroj]
   gloss: {en: July}
@@ -1222,17 +1282,18 @@ lexemes:
   form: kam
 - id: lexeme:kamarát
   pos: NOUN
-  semantic: [sexed]  # REVIEW (nabu#561)
+  semantic: [sexed, person]  # REVIEW
   feats: {Animacy: Anim, Gender: Masc}
   gloss: {en: friend (a man)}
   form: kamarát
 - id: lexeme:kamarátka
   pos: NOUN
-  semantic: [sexed]  # REVIEW (nabu#561)
+  semantic: [sexed, person]  # REVIEW
   gloss: {en: friend (a woman)}
   form: kamarátk+a
 - id: lexeme:kapor
   pos: NOUN
+  semantic: [animal, food]  # REVIEW
   feats: {Animacy: Anim}
   classes: [animal, fleeting]
   gloss: {en: carp}
@@ -1240,17 +1301,20 @@ lexemes:
   form: kapor
 - id: lexeme:kapustnica
   pos: NOUN
+  semantic: [food]  # REVIEW
   gloss: {en: sauerkraut soup}
   notes: {en: 'Sour cabbage soup with sausage and mushrooms: Christmas Eve''s soup.'}
   form: kapustnic+a
 - id: lexeme:kaviareň
   pos: NOUN
+  semantic: [place]  # REVIEW
   feats: {Gender: Fem}
   classes: [fleeting]
   gloss: {en: café}
   form: kaviareň
 - id: lexeme:kačica
   pos: NOUN
+  semantic: [animal, food]  # REVIEW
   gloss: {en: duck}
   form: kačic+a
 - id: lexeme:každý
@@ -1284,28 +1348,34 @@ lexemes:
   form: kil+o
 - id: lexeme:kniha
   pos: NOUN
+  semantic: [text]  # REVIEW
   gloss: {en: book}
   form: knih+a
 - id: lexeme:kofola
   pos: NOUN
+  semantic: [drink]  # REVIEW
   gloss: {en: Kofola (a cola first made in Czechoslovakia)}
   form: kofol+a
 - id: lexeme:koleda
   pos: NOUN
+  semantic: [saying, event]  # REVIEW
   gloss: {en: (Christmas) carol}
   form: koled+a
 - id: lexeme:koliba
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: koliba (a log-cabin inn in the mountains)}
   form: kolib+a
 - id: lexeme:korčule
   pos: NOUN
+  semantic: [clothing, artefact]  # REVIEW
   feats: {Gender: Fem}
   gloss: {en: (ice) skates}
   form: korčuľ+e
   citation: {Case: Nom, Number: Plur}
 - id: lexeme:kostol
   pos: NOUN
+  semantic: [place]  # REVIEW
   feats: {Animacy: Inan}
   gloss: {en: church}
   form: kostol
@@ -1316,6 +1386,7 @@ lexemes:
   form: koľko
 - id: lexeme:košice
   pos: PROPN
+  semantic: [place]  # REVIEW
   feats: {Gender: Fem}
   classes: [plural-only]
   gloss: {en: Košice (a city in the east of Slovakia)}
@@ -1323,14 +1394,17 @@ lexemes:
   citation: {Case: Nom, Number: Plur}
 - id: lexeme:kraslica
   pos: NOUN
+  semantic: [artefact]  # REVIEW
   gloss: {en: decorated Easter egg}
   form: kraslic+a
 - id: lexeme:kreslo
   pos: NOUN
+  semantic: [artefact]  # REVIEW
   gloss: {en: armchair}
   form: kresl+o
 - id: lexeme:križovatka
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: 'crossroads, junction'}
   form: križovatk+a
 - id: lexeme:krásny
@@ -1354,30 +1428,36 @@ lexemes:
   form: ktor+ý
 - id: lexeme:kuchyňa
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: kitchen}
   form: kuchyň+a
 - id: lexeme:kupovať
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}, expects: [animal, food, drink, place, nature, vehicle, clothing, artefact, text, money]}}  # REVIEW (katantra#8)
   feats: {Aspect: Imp}
   gloss: {en: 'to buy (again and again, or be buying)'}
   notes: {en: Imperfective of kúpiť.}
   form: kupov+a+ť
 - id: lexeme:kvet
   pos: NOUN
+  semantic: [nature]  # REVIEW
   feats: {Animacy: Inan, Gender: Masc}
   classes: [gen-u]
   gloss: {en: flower}
   form: kvet
 - id: lexeme:káva
   pos: NOUN
+  semantic: [drink]  # REVIEW
   gloss: {en: coffee}
   form: káv+a
 - id: lexeme:kúpeľňa
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: bathroom}
   form: kúpeľň+a
 - id: lexeme:kúpiť
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}, expects: [animal, food, drink, place, nature, vehicle, clothing, artefact, text, money]}}  # REVIEW (katantra#8)
   feats: {Aspect: Perf}
   gloss: {en: to buy}
   notes: {en: 'Perfective: one purchase, done. Kúpim: I will buy. The imperfective is kupovať.'}
@@ -1388,6 +1468,7 @@ lexemes:
   form: lacn+ý
 - id: lexeme:lampa
   pos: NOUN
+  semantic: [artefact]  # REVIEW
   gloss: {en: lamp}
   form: lamp+a
 - id: lexeme:lebo
@@ -1397,13 +1478,13 @@ lexemes:
   form: lebo
 - id: lexeme:lekár
   pos: NOUN
-  semantic: [sexed]  # REVIEW (nabu#561)
+  semantic: [sexed, person]  # REVIEW
   feats: {Animacy: Anim}
   gloss: {en: doctor (a man)}
   form: lekár
 - id: lexeme:lekárka
   pos: NOUN
-  semantic: [sexed]  # REVIEW (nabu#561)
+  semantic: [sexed, person]  # REVIEW
   gloss: {en: doctor (a woman)}
   form: lekárk+a
 - id: lexeme:len
@@ -1412,21 +1493,25 @@ lexemes:
   form: len
 - id: lexeme:leto
   pos: NOUN
+  semantic: [time]  # REVIEW
   gloss: {en: summer}
   form: let+o
 - id: lexeme:ležať
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal]}}  # REVIEW (katantra#8)
   feats: {Aspect: Imp}
   classes: [kricat]
   gloss: {en: 'to lie, to be lying'}
   form: lež+a+ť
 - id: lexeme:liam
   pos: PROPN
+  semantic: [person]  # REVIEW
   feats: {Animacy: Anim}
   gloss: {en: Liam (an Irish man's name)}
   form: Liam
 - id: lexeme:list
   pos: NOUN
+  semantic: [nature, text]  # REVIEW
   feats: {Animacy: Inan, Gender: Masc}
   classes: [gen-u]
   gloss: {en: letter; leaf}
@@ -1506,24 +1591,29 @@ lexemes:
   - {form: ej, after: {endsIn: '+[ýy]', feats: {Gender: Fem}}}  # REVIEW: rule:sk-adjective|gen-f (Mistrík p. 52)
 - id: lexeme:lopta
   pos: NOUN
+  semantic: [artefact]  # REVIEW
   gloss: {en: ball}
   form: lopt+a
 - id: lexeme:lotéria
   pos: NOUN
+  semantic: [event]  # REVIEW
   gloss: {en: lottery}
   form: lotéri+a
 - id: lexeme:lucka
   pos: PROPN
+  semantic: [person]  # REVIEW
   gloss: {en: Lucka (a woman's name; Lucia)}
   form: Luck+a
 - id: lexeme:lístok
   pos: NOUN
+  semantic: [text]  # REVIEW
   feats: {Animacy: Inan}
   classes: [fleeting]
   gloss: {en: 'ticket; jedálny lístok: menu'}
   form: lístok
 - id: lexeme:majster
   pos: NOUN
+  semantic: [person]  # REVIEW
   feats: {Animacy: Anim}
   classes: [fleeting]
   gloss: {en: champion; master}
@@ -1538,15 +1628,17 @@ lexemes:
   - {feats: {Degree: 'Cmp,Sup'}, stem: men, status: listed, statement: {author: 'llm:claude@sk-rules-v1', status: draft}}
 - id: lexeme:mama
   pos: NOUN
-  semantic: [sexed]  # REVIEW (nabu#561)
+  semantic: [sexed, person]  # REVIEW
   gloss: {en: 'mum, mom, mother'}
   form: mam+a
 - id: lexeme:marta
   pos: PROPN
+  semantic: [person]  # REVIEW
   gloss: {en: Marta (a woman's name)}
   form: Mart+a
 - id: lexeme:martin
   pos: PROPN
+  semantic: [place]  # REVIEW
   feats: {Animacy: Inan}
   gloss: {en: 'Martin (a town on the Váh, once Turčiansky Svätý Martin)'}
   form: Martin
@@ -1560,11 +1652,12 @@ lexemes:
   - {form: ''}  # REVIEW: the ending is the case's (Mistrík p. 52-53)
 - id: lexeme:mačka
   pos: NOUN
+  semantic: [animal]  # REVIEW
   gloss: {en: cat}
   form: mačk+a
 - id: lexeme:maďar
   pos: NOUN
-  semantic: [sexed]  # REVIEW (nabu#561)
+  semantic: [sexed, person]  # REVIEW
   feats: {Animacy: Anim}
   gloss: {en: Hungarian (a man)}
   form: Maďar
@@ -1574,11 +1667,13 @@ lexemes:
   form: maďarsky
 - id: lexeme:maľovať
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}}}  # REVIEW (katantra#8)
   feats: {Aspect: Imp}
   gloss: {en: to paint}
   form: maľov+a+ť
 - id: lexeme:mať
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}}}  # REVIEW (katantra#8)
   feats: {Aspect: Imp}
   gloss: {en: to have}
   notes: {en: 'Mám, máš, má, máme, máte, majú. Not: nemám.'}
@@ -1591,6 +1686,7 @@ lexemes:
   spelled: {sk-Latn/standard: [mať sa]}
 - id: lexeme:med
   pos: NOUN
+  semantic: [food]  # REVIEW
   feats: {Animacy: Inan}
   classes: [gen-u]
   gloss: {en: honey}
@@ -1603,11 +1699,13 @@ lexemes:
   form: medzi
 - id: lexeme:mesiac
   pos: NOUN
+  semantic: [time]  # REVIEW
   feats: {Animacy: Inan}
   gloss: {en: month; moon}
   form: mesiac
 - id: lexeme:mesto
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: 'town, city'}
   form: mest+o
 - id: lexeme:milý
@@ -1621,10 +1719,12 @@ lexemes:
   form: minul+ý
 - id: lexeme:mlieko
   pos: NOUN
+  semantic: [drink]  # REVIEW
   gloss: {en: milk}
   form: mliek+o
 - id: lexeme:mobil
   pos: NOUN
+  semantic: [artefact]  # REVIEW
   feats: {Animacy: Inan}
   classes: [gen-u]
   gloss: {en: 'mobile (phone), cell phone'}
@@ -1635,10 +1735,12 @@ lexemes:
   form: modr+ý
 - id: lexeme:more
   pos: NOUN
+  semantic: [place, nature]  # REVIEW
   gloss: {en: sea}
   form: mor+e
 - id: lexeme:most
   pos: NOUN
+  semantic: [place]  # REVIEW
   feats: {Animacy: Inan, Gender: Masc}
   gloss: {en: bridge}
   form: most
@@ -1649,6 +1751,7 @@ lexemes:
   form: možno
 - id: lexeme:mráz
   pos: NOUN
+  semantic: [weather]  # REVIEW
   feats: {Animacy: Inan}
   classes: [shortening, gen-u]
   gloss: {en: frost}
@@ -1674,6 +1777,7 @@ lexemes:
   - {feats: {Case: Ins, Number: Plur}, form: nami, status: listed, statement: {author: 'llm:claude@sk-rules-v1', status: draft}}
 - id: lexeme:máj
   pos: NOUN
+  semantic: [time]  # REVIEW
   feats: {Animacy: Inan}
   gloss: {en: May}
   form: máj
@@ -1687,6 +1791,7 @@ lexemes:
   - {feats: {Degree: Sup}, form: najmenej, status: listed, statement: {author: 'llm:claude@sk-rules-v1', status: draft}}
 - id: lexeme:mäso
   pos: NOUN
+  semantic: [food]  # REVIEW
   gloss: {en: meat}
   form: mäs+o
 - id: lexeme:môcť
@@ -1718,6 +1823,7 @@ lexemes:
   form: nad
 - id: lexeme:napísať
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}, expects: [text, saying]}}  # REVIEW (katantra#8)
   feats: {Aspect: Perf}
   classes: [cesat, passive-ny]
   gloss: {en: to write (and finish)}
@@ -1725,6 +1831,7 @@ lexemes:
   form: napís+a+ť
 - id: lexeme:narodeniny
   pos: NOUN
+  semantic: [time, event]  # REVIEW
   feats: {Gender: Fem}
   classes: [plural-only]
   gloss: {en: birthday}
@@ -1733,6 +1840,7 @@ lexemes:
   citation: {Case: Nom, Number: Plur}
 - id: lexeme:nedeľa
   pos: NOUN
+  semantic: [time]  # REVIEW
   gloss: {en: Sunday}
   form: nedeľ+a
 - id: lexeme:neg
@@ -1748,6 +1856,7 @@ lexemes:
   form: nemecky
 - id: lexeme:nemocnica
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: hospital}
   form: nemocnic+a
 - id: lexeme:neut
@@ -1773,6 +1882,7 @@ lexemes:
   form: niekedy
 - id: lexeme:niesť
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}, expects: [person, animal, food, drink, nature, clothing, artefact, text, money]}}  # REVIEW (katantra#8)
   feats: {Aspect: Imp}
   classes: [niest]
   gloss: {en: 'to carry; to bring (on foot, now)'}
@@ -1814,6 +1924,7 @@ lexemes:
   citation: {Case: Nom}
 - id: lexeme:noc
   pos: NOUN
+  semantic: [time]  # REVIEW
   feats: {Gender: Fem}  # by its -c a default would give masculine
   classes: [kost]  # REVIEW: Mistrík p. 39
   gloss: {en: night}
@@ -1914,6 +2025,7 @@ lexemes:
   - {form: '', after: {pos: NOUN}}  # REVIEW: a noun's lemma: its nominative singular
 - id: lexeme:nosiť
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}, expects: [person, animal, food, drink, nature, clothing, artefact, text, money]}}  # REVIEW (katantra#8)
   feats: {Aspect: Imp}
   gloss: {en: to carry (regularly); to wear}
   form: nos+i+ť
@@ -1923,6 +2035,7 @@ lexemes:
   form: nov+ý
 - id: lexeme:námestie
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: square (in a town)}
   form: námest+ie
 - id: lexeme:náš
@@ -1939,33 +2052,39 @@ lexemes:
   form: o
 - id: lexeme:obchod
   pos: NOUN
+  semantic: [place]  # REVIEW
   feats: {Animacy: Inan}
   classes: [gen-u]
   gloss: {en: 'shop, store'}
   form: obchod
 - id: lexeme:obed
   pos: NOUN
+  semantic: [food, event]  # REVIEW
   feats: {Animacy: Inan}
   gloss: {en: lunch}
   form: obed
 - id: lexeme:obliekať
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}, expects: [person, clothing]}}  # REVIEW (katantra#8)
   feats: {Aspect: Imp}
   gloss: {en: to dress (someone)}
   notes: {en: 'Obliekať sa: to get dressed.'}
   form: obliek+a+ť
 - id: lexeme:obliekať-sa
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: to get dressed}
   lexemes: [lexeme:obliekať, lexeme:sa]  # a phrase (ADR 0170): obliekať with the reflexive sa
   spelled: {sk-Latn/standard: [obliekať sa]}
 - id: lexeme:oblátka
   pos: NOUN
+  semantic: [food, artefact]  # REVIEW
   gloss: {en: (Christmas) wafer}
   notes: {en: Thin wafers eaten with honey at the start of Christmas Eve dinner.}
   form: oblátk+a
 - id: lexeme:ochorieť
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal]}}  # REVIEW (katantra#8)
   feats: {Aspect: Perf}
   gloss: {en: 'to fall ill, to get sick'}
   notes: {en: 'Perfective: its present says the future (ochorie, will fall ill). Neochorej! Don''t get sick!'}
@@ -1978,6 +2097,7 @@ lexemes:
   form: od
 - id: lexeme:odbočiť
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, vehicle]}}  # REVIEW (katantra#8)
   feats: {Aspect: Perf}
   gloss: {en: to turn (off)}
   form: odboč+i+ť
@@ -1988,6 +2108,7 @@ lexemes:
   form: odkiaľ
 - id: lexeme:odísť
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal, weather, time, vehicle, text, event]}, obl: {pos: [NOUN, PROPN], case: ['lexeme:do', 'lexeme:na', 'lexeme:k'], expects: [person, place, nature, event]}}  # REVIEW (katantra#8)
   feats: {Aspect: Perf}
   classes: [e-present, ist]
   gloss: {en: 'to leave, to go away'}
@@ -1998,6 +2119,7 @@ lexemes:
   - {feats: {Mood: Imp}, stem: odíď, status: listed, statement: {author: 'llm:claude@sk-rules-v1', status: draft}}
 - id: lexeme:okno
   pos: NOUN
+  semantic: [artefact]  # REVIEW
   gloss: {en: window}
   form: okn+o
 - id: lexeme:okolo
@@ -2008,6 +2130,7 @@ lexemes:
   form: okolo
 - id: lexeme:október
   pos: NOUN
+  semantic: [time]  # REVIEW
   feats: {Animacy: Inan}
   classes: [fleeting, stroj]
   gloss: {en: October}
@@ -2089,12 +2212,14 @@ lexemes:
   - {feats: {Case: Ins, Gender: Neut, Number: Sing}, form: ním, status: listed, statement: {author: 'llm:claude@sk-rules-v1', status: draft}}
 - id: lexeme:opytovať
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person]}, obj: {pos: [NOUN, PROPN], as: {Case: Gen}, expects: [person]}}  # REVIEW (katantra#8)
   feats: {Aspect: Imp}
   gloss: {en: '(with sa) to ask: opytovať sa'}
   notes: {en: 'Said only with sa: opytovať sa.'}
   form: opytov+a+ť
 - id: lexeme:opytovať-sa
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person]}, obj: {pos: [NOUN, PROPN], as: {Case: Gen}, expects: [person]}}  # REVIEW (katantra#8)
   gloss: {en: to ask}
   notes: {en: 'With the genitive: opytujem sa Lucky, I ask Lucka. In speech, more often pýtať sa.'}
   lexemes: [lexeme:opytovať, lexeme:sa]  # a phrase (ADR 0170): opytovať with the reflexive sa
@@ -2107,14 +2232,14 @@ lexemes:
   form: osem
 - id: lexeme:otec
   pos: NOUN
-  semantic: [sexed]  # REVIEW (nabu#561)
+  semantic: [sexed, person]  # REVIEW
   feats: {Animacy: Anim}
   classes: [fleeting, pl-ovia]
   gloss: {en: 'father, dad'}
   form: otec
 - id: lexeme:pani
   pos: NOUN
-  semantic: [sexed]  # REVIEW (nabu#561)
+  semantic: [sexed, person]  # REVIEW
   feats: {Gender: Fem}
   gloss: {en: 'Mrs, Ms; madam; lady'}
   notes: {en: 'Pani Tóthová: Mrs Tóthová. Before a name or a title; and a lady.'}
@@ -2130,10 +2255,12 @@ lexemes:
   - {feats: {Case: Ins, Number: Plur}, form: paniami, status: listed, statement: {author: 'llm:claude@sk-rules-v1', status: draft}}
 - id: lexeme:paradajka
   pos: NOUN
+  semantic: [food]  # REVIEW
   gloss: {en: tomato}
   form: paradajk+a
 - id: lexeme:park
   pos: NOUN
+  semantic: [place]  # REVIEW
   feats: {Animacy: Inan}
   classes: [gen-u]
   gloss: {en: park}
@@ -2161,6 +2288,7 @@ lexemes:
   - {feats: {Degree: 'Cmp,Sup'}, stem: kraj, status: listed, statement: {author: 'llm:claude@sk-rules-v1', status: draft}}
 - id: lexeme:peniaze
   pos: NOUN
+  semantic: [money]  # REVIEW
   feats: {Animacy: Inan, Gender: Masc}
   classes: [stroj, plural-only]
   gloss: {en: money}
@@ -2171,16 +2299,19 @@ lexemes:
   - {feats: {Case: Gen, Number: Plur}, form: peňazí, status: listed, statement: {author: 'llm:claude@sk-rules-v1', status: draft}}
 - id: lexeme:piatok
   pos: NOUN
+  semantic: [time]  # REVIEW
   feats: {Animacy: Inan}
   classes: [fleeting]
   gloss: {en: Friday}
   form: piatok
 - id: lexeme:pivo
   pos: NOUN
+  semantic: [drink]  # REVIEW
   gloss: {en: beer}
   form: piv+o
 - id: lexeme:piť
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}, expects: [drink]}}  # REVIEW (katantra#8)
   feats: {Aspect: Imp}
   classes: [zut]
   gloss: {en: to drink}
@@ -2224,15 +2355,18 @@ lexemes:
   form: pod
 - id: lexeme:polievka
   pos: NOUN
+  semantic: [food]  # REVIEW
   gloss: {en: soup}
   form: polievk+a
 - id: lexeme:pomáhať
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person]}, obj: {pos: [NOUN, PROPN], as: {Case: Dat}, expects: [person, animal]}}  # REVIEW (katantra#8)
   feats: {Aspect: Imp}
   gloss: {en: 'to help (often, be helping)'}
   form: pomáh+a+ť
 - id: lexeme:pomôcť
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person]}, obj: {pos: [NOUN, PROPN], as: {Case: Dat}, expects: [person, animal]}}  # REVIEW (katantra#8)
   feats: {Aspect: Perf}
   classes: [e-present]
   gloss: {en: to help}
@@ -2244,33 +2378,39 @@ lexemes:
   - {feats: {Mood: Imp}, stem: pomôž, status: listed, statement: {author: 'llm:claude@sk-rules-v1', status: draft}}
 - id: lexeme:pondelok
   pos: NOUN
+  semantic: [time]  # REVIEW
   feats: {Animacy: Inan}
   classes: [fleeting]
   gloss: {en: Monday}
   form: pondelok
 - id: lexeme:ponáhľať
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal]}}  # REVIEW (katantra#8)
   feats: {Aspect: Imp}
   gloss: {en: '(with sa) to hurry: ponáhľať sa'}
   notes: {en: 'Said only with sa: ponáhľať sa.'}
   form: ponáhľ+a+ť
 - id: lexeme:ponáhľať-sa
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: 'to hurry, to be in a hurry'}
   lexemes: [lexeme:ponáhľať, lexeme:sa]  # a phrase (ADR 0170): ponáhľať with the reflexive sa
   spelled: {sk-Latn/standard: [ponáhľať sa]}
 - id: lexeme:poprad
   pos: PROPN
+  semantic: [place]  # REVIEW
   feats: {Animacy: Inan}
   classes: [gen-u]
   gloss: {en: Poprad (a town under the High Tatras)}
   form: Poprad
 - id: lexeme:poschodie
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: 'floor, storey'}
   form: poschod+ie
 - id: lexeme:posteľ
   pos: NOUN
+  semantic: [artefact]  # REVIEW
   feats: {Gender: Fem}
   gloss: {en: bed}
   form: posteľ
@@ -2280,6 +2420,7 @@ lexemes:
   form: potom
 - id: lexeme:povedať
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}, expects: [text, saying]}}  # REVIEW (katantra#8)
   feats: {Aspect: Perf}
   classes: [athematic]
   gloss: {en: 'to say, to tell'}
@@ -2291,23 +2432,27 @@ lexemes:
   - {feats: {Mood: Imp}, stem: povedz, status: listed, statement: {author: 'llm:claude@sk-rules-v1', status: draft}}
 - id: lexeme:pozerať
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}, expects: [artefact, text, event]}}  # REVIEW (katantra#8)
   feats: {Aspect: Imp}
   gloss: {en: to watch; to look}
   form: pozer+a+ť
 - id: lexeme:poznať
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}}}  # REVIEW (katantra#8)
   feats: {Aspect: Imp}
   gloss: {en: 'to know (a person, a place)'}
   notes: {en: 'Poznáš Lucku? Do you know Lucka? To know a fact is vedieť.'}
   form: pozn+a+ť
 - id: lexeme:pozrieť
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}, expects: [artefact, text, event]}}  # REVIEW (katantra#8)
   feats: {Aspect: Perf}
   classes: [triet]
   gloss: {en: 'to look, to have a look'}
   form: pozr+ie+ť
 - id: lexeme:pozvať
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}, expects: [person]}}  # REVIEW (katantra#8)
   feats: {Aspect: Perf}
   classes: [e-present]
   gloss: {en: to invite}
@@ -2317,10 +2462,12 @@ lexemes:
   - {feats: {Tense: Pres}, stem: pozv, status: listed, statement: {author: 'llm:claude@sk-rules-v1', status: draft}}
 - id: lexeme:počasie
   pos: NOUN
+  semantic: [weather]  # REVIEW
   gloss: {en: weather}
   form: počas+ie
 - id: lexeme:počkať
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person]}}  # REVIEW (katantra#8)
   feats: {Aspect: Perf}
   gloss: {en: to wait}
   form: počk+a+ť
@@ -2337,11 +2484,12 @@ lexemes:
   - {feats: {Mood: Imp, Number: Plur, Person: '1', VerbForm: Fin}, form: poďme, status: listed, statement: {author: 'llm:claude@sk-rules-v1', status: draft}}
 - id: lexeme:poľka
   pos: NOUN
-  semantic: [sexed]  # REVIEW (nabu#561)
+  semantic: [sexed, person]  # REVIEW
   gloss: {en: 'Pole, Polish (a woman)'}
   form: Poľk+a
 - id: lexeme:poľsko
   pos: PROPN
+  semantic: [place]  # REVIEW
   gloss: {en: Poland}
   form: Poľsk+o
 - id: lexeme:poľsky
@@ -2350,6 +2498,7 @@ lexemes:
   form: poľsky
 - id: lexeme:pracovať
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal]}}  # REVIEW (katantra#8)
   feats: {Aspect: Imp}
   gloss: {en: to work}
   form: pracov+a+ť
@@ -2367,16 +2516,18 @@ lexemes:
   form: pred
 - id: lexeme:predavačka
   pos: NOUN
-  semantic: [sexed]  # REVIEW (nabu#561)
+  semantic: [sexed, person]  # REVIEW
   gloss: {en: 'shop assistant, stallholder (a woman)'}
   form: predavačk+a
 - id: lexeme:prehrať
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}, expects: [money, event]}}  # REVIEW (katantra#8)
   feats: {Aspect: Perf}
   gloss: {en: to lose (a game)}
   form: prehr+a+ť
 - id: lexeme:prejsť
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal, vehicle]}}  # REVIEW (katantra#8)
   feats: {Aspect: Perf}
   classes: [e-present, ist]
   gloss: {en: 'to cross, to go across, through'}
@@ -2387,6 +2538,7 @@ lexemes:
   - {feats: {Mood: Imp}, stem: prejd, status: listed, statement: {author: 'llm:claude@sk-rules-v1', status: draft}}
 - id: lexeme:prepáčiť
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person]}, obj: {pos: [NOUN, PROPN], as: {Case: Dat}, expects: [person, animal]}}  # REVIEW (katantra#8)
   feats: {Aspect: Perf}
   gloss: {en: 'to forgive; prepáč, prepáčte: sorry, excuse me'}
   form: prepáč+i+ť
@@ -2417,6 +2569,7 @@ lexemes:
   form: prečo
 - id: lexeme:prečítať
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}, expects: [text, saying]}}  # REVIEW (katantra#8)
   feats: {Aspect: Perf}
   classes: [passive-ny]  # REVIEW: a perfective in -ať has its passive in -aný (prečítaný; Mistrík p. 75), #366
   gloss: {en: to read (to the end)}
@@ -2430,6 +2583,7 @@ lexemes:
   form: pri
 - id: lexeme:priniesť
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}, expects: [person, animal, food, drink, nature, clothing, artefact, text, money]}}  # REVIEW (katantra#8)
   feats: {Aspect: Perf}
   classes: [niest]
   gloss: {en: 'to bring (on foot)'}
@@ -2437,6 +2591,7 @@ lexemes:
   form: prinies+ť
 - id: lexeme:pristať
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal]}}  # REVIEW (katantra#8)
   feats: {Aspect: Perf}
   classes: [e-present]
   gloss: {en: to agree; to join in}
@@ -2446,12 +2601,14 @@ lexemes:
   - {feats: {Mood: Imp}, stem: pristaň, status: listed, statement: {author: 'llm:claude@sk-rules-v1', status: draft}}
 - id: lexeme:prosiť
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}, expects: [person]}}  # REVIEW (katantra#8)
   feats: {Aspect: Imp}
   gloss: {en: 'to ask (for); prosím: please; you''re welcome'}
   notes: {en: 'Prosím: please; you''re welcome (after ďakujem); here you are; pardon? (asking someone to say it again).'}
   form: pros+i+ť
 - id: lexeme:prosiť-si
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}, expects: [food, drink, text]}}  # REVIEW (katantra#8)
   gloss: {en: 'to ask for (for oneself); prosím si …: I''d like …'}
   notes: {en: 'In a shop: Prosím si kilo jabĺk: a kilo of apples, please.'}
   lexemes: [lexeme:prosiť, lexeme:si.refl]  # a phrase (ADR 0170): prosiť with the reflexive si
@@ -2463,10 +2620,12 @@ lexemes:
   form: prv+ý
 - id: lexeme:práca
   pos: NOUN
+  semantic: [event]  # REVIEW
   gloss: {en: work; job}
   form: prác+a
 - id: lexeme:prísť
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal, weather, time, vehicle, text, event]}, obl: {pos: [NOUN, PROPN], case: ['lexeme:do', 'lexeme:na', 'lexeme:k'], expects: [person, place, nature, event]}}  # REVIEW (katantra#8)
   feats: {Aspect: Perf}
   classes: [e-present, ist]
   gloss: {en: 'to come, to arrive'}
@@ -2511,19 +2670,21 @@ lexemes:
   - {form: li}  # REVIEW: rule:sk-past|pl (Mistrík p. 86-87)
 - id: lexeme:pán
   pos: NOUN
-  semantic: [sexed]  # REVIEW (nabu#561)
+  semantic: [sexed, person]  # REVIEW
   feats: {Animacy: Anim}
   gloss: {en: Mr; sir; gentleman}
   notes: {en: 'Pán Baláž: Mr Baláž. Before a name or a title, as a polite address.'}
   form: pán
 - id: lexeme:páčiť
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}}, iobj: {pos: [NOUN, PROPN], as: {Case: Dat}, expects: [person, animal]}}  # REVIEW (katantra#8)
   feats: {Aspect: Imp}
   gloss: {en: '(with sa) to please: páčiť sa'}
   notes: {en: 'Said only with sa: páčiť sa.'}
   form: páč+i+ť
 - id: lexeme:páčiť-sa
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}}, iobj: {pos: [NOUN, PROPN], as: {Case: Dat}, expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: 'to please; páči sa mi: I like it'}
   notes: {en: 'Páči sa mi Žilina: I like Žilina (Žilina pleases me): what is liked is the subject, who likes it the dative.'}
   lexemes: [lexeme:páčiť, lexeme:sa]  # a phrase (ADR 0170): páčiť with the reflexive sa
@@ -2541,6 +2702,7 @@ lexemes:
   form: päťdesiat
 - id: lexeme:písať
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}, expects: [text, saying]}}  # REVIEW (katantra#8)
   feats: {Aspect: Imp}
   classes: [cesat]
   gloss: {en: to write}
@@ -2553,22 +2715,26 @@ lexemes:
   form: radšej
 - id: lexeme:rak
   pos: NOUN
+  semantic: [animal, food]  # REVIEW
   feats: {Animacy: Anim}
   classes: [animal]
   gloss: {en: crayfish}
   form: rak
 - id: lexeme:raňajkovať
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal]}}  # REVIEW (katantra#8)
   feats: {Aspect: Imp}
   gloss: {en: to have breakfast}
   form: raňajkov+a+ť
 - id: lexeme:riadiť
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}, expects: [vehicle]}}  # REVIEW (katantra#8)
   feats: {Aspect: Imp}
   gloss: {en: to drive (a vehicle); to steer; to run}
   form: riaď+i+ť
 - id: lexeme:riecť
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}, expects: [text, saying]}}  # REVIEW (katantra#8)
   feats: {Aspect: Perf}
   classes: [niest]
   gloss: {en: 'to say (old; in tales: rečie, he says)'}
@@ -2580,21 +2746,24 @@ lexemes:
   - {feats: {Mood: Imp}, stem: reč, status: listed, statement: {author: 'llm:claude@sk-rules-v1', status: draft}}
 - id: lexeme:rieka
   pos: NOUN
+  semantic: [place, nature]  # REVIEW
   gloss: {en: river}
   form: riek+a
 - id: lexeme:robiť
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}, expects: [food, drink, artefact, text, event]}}  # REVIEW (katantra#8)
   feats: {Aspect: Imp}
   gloss: {en: to do; to make}
   notes: {en: 'Perfective urobiť: one thing, done.'}
   form: rob+i+ť
 - id: lexeme:rodina
   pos: NOUN
-  semantic: [group]  # REVIEW (#453)
+  semantic: [group, person]  # REVIEW
   gloss: {en: family}
   form: rodin+a
 - id: lexeme:rok
   pos: NOUN
+  semantic: [time]  # REVIEW
   feats: {Animacy: Inan}
   gloss: {en: year}
   notes: {en: 'Mám deväť rokov: I''m nine (years old).'}
@@ -2605,21 +2774,25 @@ lexemes:
   form: rovno
 - id: lexeme:rozprávať
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}, expects: [text, saying]}}  # REVIEW (katantra#8)
   feats: {Aspect: Imp}
   gloss: {en: to tell (a story); to talk}
   notes: {en: 'Rozprávať rozprávku: to tell a tale. Rozprávať sa: to talk (with someone).'}
   form: rozpráv+a+ť
 - id: lexeme:rozprávka
   pos: NOUN
+  semantic: [text, saying]  # REVIEW
   gloss: {en: '(fairy) tale, story'}
   form: rozprávk+a
 - id: lexeme:rozumieť
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal]}, obj: {pos: [NOUN, PROPN], as: {Case: Dat}}}  # REVIEW (katantra#8)
   feats: {Aspect: Imp}
   gloss: {en: to understand}
   form: rozum+ie+ť
 - id: lexeme:rudo
   pos: PROPN
+  semantic: [person]  # REVIEW
   feats: {Animacy: Anim, Gender: Masc}
   gloss: {en: Rudo (a man's name; Rudolf)}
   form: Rud+o
@@ -2636,6 +2809,7 @@ lexemes:
   form: ráno
 - id: lexeme:ráno.noun
   pos: NOUN
+  semantic: [time]  # REVIEW
   gloss: {en: morning}
   notes: {en: 'Dobré ráno: good morning. Ráno alone, in the morning, is an adverb.'}
   form: ráno
@@ -2653,17 +2827,20 @@ lexemes:
   form: sa
 - id: lexeme:sadnúť
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal]}}  # REVIEW (katantra#8)
   feats: {Aspect: Perf}
   gloss: {en: '(with si) to sit down: sadnúť si'}
   notes: {en: 'Sadnúť si: to sit down.'}
   form: sadn+ú+ť
 - id: lexeme:sadnúť-si
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: to sit down}
   lexemes: [lexeme:sadnúť, lexeme:si.refl]  # a phrase (ADR 0170): sadnúť with the reflexive si
   spelled: {sk-Latn/standard: [sadnúť si]}
 - id: lexeme:samko
   pos: PROPN
+  semantic: [person]  # REVIEW
   feats: {Animacy: Anim, Gender: Masc}
   gloss: {en: Samko (a boy's name; Samuel)}
   form: Samk+o
@@ -2680,6 +2857,7 @@ lexemes:
   form: sedemdesiat
 - id: lexeme:sedieť
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal]}}  # REVIEW (katantra#8)
   feats: {Aspect: Imp}
   classes: [vidiet]
   gloss: {en: 'to sit, to be sitting'}
@@ -2692,18 +2870,20 @@ lexemes:
   form: sem
 - id: lexeme:september
   pos: NOUN
+  semantic: [time]  # REVIEW
   feats: {Animacy: Inan}
   classes: [fleeting, stroj]
   gloss: {en: September}
   form: september
 - id: lexeme:sestra
   pos: NOUN
-  semantic: [sexed]  # REVIEW (nabu#561)
+  semantic: [sexed, person]  # REVIEW
   gloss: {en: sister; nurse}
   notes: {en: 'Zdravotná sestra: a nurse; moja sestra: my sister.'}
   form: sestr+a
 - id: lexeme:sever
   pos: NOUN
+  semantic: [place]  # REVIEW
   feats: {Animacy: Inan}
   classes: [gen-u]
   gloss: {en: north}
@@ -2721,6 +2901,7 @@ lexemes:
   form: siedm+y
 - id: lexeme:simona
   pos: PROPN
+  semantic: [person]  # REVIEW
   gloss: {en: Simona (a woman's name)}
   form: Simon+a
 - id: lexeme:sladký
@@ -2729,20 +2910,23 @@ lexemes:
   form: sladk+ý
 - id: lexeme:sliepka
   pos: NOUN
+  semantic: [animal]  # REVIEW
   gloss: {en: hen}
   form: sliepk+a
 - id: lexeme:slnko
   pos: NOUN
+  semantic: [nature, weather]  # REVIEW
   gloss: {en: sun}
   form: slnk+o
 - id: lexeme:slovenka
   pos: NOUN
-  semantic: [sexed]  # REVIEW (nabu#561)
+  semantic: [sexed, person]  # REVIEW
   gloss: {en: Slovak (a woman)}
   notes: {en: 'Som Slovenka: I''m Slovak (a woman). Nationalities are capitalized; the adjective, slovenský, is not.'}
   form: Slovenk+a
 - id: lexeme:slovensko
   pos: PROPN
+  semantic: [place]  # REVIEW
   gloss: {en: Slovakia}
   form: Slovensk+o
 - id: lexeme:slovensky
@@ -2751,11 +2935,12 @@ lexemes:
   form: slovensky
 - id: lexeme:slovenčina
   pos: NOUN
+  semantic: [saying]  # REVIEW
   gloss: {en: Slovak (the language)}
   form: slovenčin+a
 - id: lexeme:slovák
   pos: NOUN
-  semantic: [sexed]  # REVIEW (nabu#561)
+  semantic: [sexed, person]  # REVIEW
   feats: {Animacy: Anim}
   gloss: {en: Slovak (a man)}
   notes: {en: 'Som Slovák: I''m Slovak (a man). Plural Slováci; a Slovak woman is a Slovenka.'}
@@ -2767,6 +2952,7 @@ lexemes:
   form: smel+o
 - id: lexeme:smena
   pos: NOUN
+  semantic: [event]  # REVIEW
   gloss: {en: shift (at work)}
   form: smen+a
 - id: lexeme:snežiť
@@ -2777,16 +2963,19 @@ lexemes:
   form: snež+i+ť
 - id: lexeme:sobota
   pos: NOUN
+  semantic: [time]  # REVIEW
   gloss: {en: Saturday}
   form: sobot+a
 - id: lexeme:spať
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal]}}  # REVIEW (katantra#8)
   feats: {Aspect: Imp}
   classes: [kricat]
   gloss: {en: to sleep}
   form: sp+a+ť
 - id: lexeme:spievať
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}, expects: [saying, event]}}  # REVIEW (katantra#8)
   feats: {Aspect: Imp}
   gloss: {en: to sing}
   form: spiev+a+ť
@@ -2796,10 +2985,12 @@ lexemes:
   form: spolu
 - id: lexeme:srdce
   pos: NOUN
+  semantic: [body]  # REVIEW
   gloss: {en: heart}
   form: srdc+e  # REVIEW: the second neuter in -ce (sŕdc beside vajec; Mistrík p. 43-44, #232)
 - id: lexeme:stanica
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: station}
   form: stanic+a
 - id: lexeme:starý
@@ -2813,31 +3004,36 @@ lexemes:
   form: sto
 - id: lexeme:stolička
   pos: NOUN
+  semantic: [artefact]  # REVIEW
   gloss: {en: chair}
   form: stoličk+a
 - id: lexeme:streda
   pos: NOUN
+  semantic: [time]  # REVIEW
   gloss: {en: Wednesday}
   form: stred+a
 - id: lexeme:stretnúť
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}}}  # REVIEW (katantra#8)
   feats: {Aspect: Perf}
   gloss: {en: to meet}
   notes: {en: 'Perfective: stretnem, I''ll meet. Imperfective stretávať.'}
   form: stretn+ú+ť
 - id: lexeme:stromček
   pos: NOUN
+  semantic: [nature, artefact]  # REVIEW
   feats: {Animacy: Inan}
   gloss: {en: (Christmas) tree; little tree}
   form: stromček
 - id: lexeme:strýko
   pos: NOUN
-  semantic: [sexed]  # REVIEW (nabu#561)
+  semantic: [sexed, person]  # REVIEW
   feats: {Animacy: Anim, Gender: Masc}
   gloss: {en: uncle}
   form: strýk+o  # REVIEW: the second masculine in -o for a person (strýkami beside dedkami; Mistrík p. 29, #232)
 - id: lexeme:stáť
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}}}  # REVIEW (katantra#8)
   feats: {Aspect: Imp}
   classes: [kricat]
   gloss: {en: to cost; to stand}
@@ -2848,6 +3044,7 @@ lexemes:
   - {feats: {Mood: Imp}, stem: stoj, status: listed, statement: {author: 'llm:claude@sk-rules-v1', status: draft}}
 - id: lexeme:stôl
   pos: NOUN
+  semantic: [artefact]  # REVIEW
   feats: {Animacy: Inan}
   classes: [shortening]
   gloss: {en: table}
@@ -2863,6 +3060,7 @@ lexemes:
   - {form: š, prefix: naj}  # REVIEW: rule:sk-comparative|sup, |cmp (Mistrík p. 49-50): a circumfix, naj- … -š-
 - id: lexeme:svet
   pos: NOUN
+  semantic: [person, place, nature]  # REVIEW
   feats: {Animacy: Inan, Gender: Masc}
   gloss: {en: world}
   form: svet
@@ -2872,6 +3070,7 @@ lexemes:
   form: svetl+ý
 - id: lexeme:svietiť
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [nature, weather, artefact]}}  # REVIEW (katantra#8)
   feats: {Aspect: Imp}
   gloss: {en: to shine}
   form: svieť+i+ť
@@ -2884,6 +3083,7 @@ lexemes:
   form: svoj
 - id: lexeme:syr
   pos: NOUN
+  semantic: [food]  # REVIEW
   feats: {Animacy: Inan}
   gloss: {en: cheese}
   form: syr
@@ -2901,6 +3101,7 @@ lexemes:
   form: tam
 - id: lexeme:tatry
   pos: PROPN
+  semantic: [place, nature]  # REVIEW
   feats: {Gender: Fem}
   classes: [plural-only]
   gloss: {en: the Tatras (the highest mountains of Slovakia)}
@@ -2912,12 +3113,14 @@ lexemes:
   form: teda
 - id: lexeme:telefonovať
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal]}}  # REVIEW (katantra#8)
   feats: {Aspect: Imp}
   gloss: {en: 'to phone, to make a call'}
   notes: {en: 'telefonujem, telefonuješ (the pracovať paradigm; Mistrík p. 83 lists it). With the dative: telefonujem mame. REVIEW (#366).'}
   form: telefonov+a+ť
 - id: lexeme:televízia
   pos: NOUN
+  semantic: [artefact]  # REVIEW
   gloss: {en: 'television, TV'}
   form: televízi+a
 - id: lexeme:ten
@@ -2957,6 +3160,7 @@ lexemes:
   form: teraz
 - id: lexeme:tereza
   pos: PROPN
+  semantic: [person]  # REVIEW
   gloss: {en: Tereza (a woman's name)}
   form: Terez+a
 - id: lexeme:tiež
@@ -2979,6 +3183,7 @@ lexemes:
   form: treť+í
 - id: lexeme:trh
   pos: NOUN
+  semantic: [place]  # REVIEW
   feats: {Animacy: Inan}
   classes: [gen-u]
   gloss: {en: market}
@@ -3001,6 +3206,7 @@ lexemes:
   form: trochu
 - id: lexeme:trolejbus
   pos: NOUN
+  semantic: [vehicle]  # REVIEW
   feats: {Animacy: Inan}
   classes: [gen-u]
   gloss: {en: trolleybus}
@@ -3012,6 +3218,7 @@ lexemes:
   form: tu
 - id: lexeme:tunel
   pos: NOUN
+  semantic: [place]  # REVIEW
   feats: {Animacy: Inan}
   classes: [loc-i]  # REVIEW: a loanword in -el with a fixed vowel, as hotel (v tuneli; Mistrík p. 31, #232)
   gloss: {en: tunnel}
@@ -3042,18 +3249,20 @@ lexemes:
   - {feats: {Case: Ins, Number: Sing}, form: tebou, status: listed, statement: {author: 'llm:claude@sk-rules-v1', status: draft}}
 - id: lexeme:tím
   pos: NOUN
+  semantic: [group, person]  # REVIEW
   feats: {Animacy: Inan}
   classes: [gen-u]
-  semantic: [group]  # REVIEW (#453)
   gloss: {en: team}
   form: tím
 - id: lexeme:tóthová
   pos: PROPN
+  semantic: [person]  # REVIEW
   gloss: {en: 'Tóthová (a woman''s surname; Tóth, a man''s)'}
   notes: {en: 'A woman''s surname in -ová declines like an adjective: s pani Tóthovou, with Mrs Tóthová.'}
   form: Tóthov+á
 - id: lexeme:týždeň
   pos: NOUN
+  semantic: [time]  # REVIEW
   feats: {Animacy: Inan}
   classes: [fleeting]
   gloss: {en: week}
@@ -3066,16 +3275,19 @@ lexemes:
   form: u
 - id: lexeme:ulica
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: street}
   form: ulic+a
 - id: lexeme:umývať
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}, expects: [person, animal, body, food, vehicle, clothing, artefact]}}  # REVIEW (katantra#8)
   feats: {Aspect: Imp}
   gloss: {en: to wash (something)}
   notes: {en: 'Umývať sa: to wash (oneself).'}
   form: umýv+a+ť
 - id: lexeme:umývať-sa
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: to wash (oneself)}
   lexemes: [lexeme:umývať, lexeme:sa]  # a phrase (ADR 0170): umývať with the reflexive sa
   spelled: {sk-Latn/standard: [umývať sa]}
@@ -3086,10 +3298,12 @@ lexemes:
   form: unaven+ý
 - id: lexeme:univerzita
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: university}
   form: univerzit+a
 - id: lexeme:urobiť
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}, expects: [food, drink, artefact, text, event]}}  # REVIEW (katantra#8)
   feats: {Aspect: Perf}
   gloss: {en: 'to do, to make (and finish)'}
   notes: {en: Perfective of robiť.}
@@ -3100,35 +3314,39 @@ lexemes:
   form: určite
 - id: lexeme:utorok
   pos: NOUN
+  semantic: [time]  # REVIEW
   feats: {Animacy: Inan}
   classes: [fleeting]
   gloss: {en: Tuesday}
   form: utorok
 - id: lexeme:uvariť
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}, expects: [food, drink]}}  # REVIEW (katantra#8)
   feats: {Aspect: Perf}
   gloss: {en: to cook (and finish)}
   notes: {en: Perfective of variť.}
   form: uvar+i+ť
 - id: lexeme:učiteľ
   pos: NOUN
-  semantic: [sexed]  # REVIEW (nabu#561)
+  semantic: [sexed, person]  # REVIEW
   feats: {Animacy: Anim}
   gloss: {en: teacher (a man)}
   form: učiteľ
 - id: lexeme:učiteľka
   pos: NOUN
-  semantic: [sexed]  # REVIEW (nabu#561)
+  semantic: [sexed, person]  # REVIEW
   gloss: {en: teacher (a woman)}
   form: učiteľk+a
 - id: lexeme:učiť
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}, expects: [person, saying]}}  # REVIEW (katantra#8)
   feats: {Aspect: Imp}
   gloss: {en: to teach}
   notes: {en: 'Učiť sa: to learn.'}
   form: uč+i+ť
 - id: lexeme:učiť-sa
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: to learn; to study}
   notes: {en: 'Učím sa po slovensky: I''m learning Slovak. Učiť without sa is to teach.'}
   lexemes: [lexeme:učiť, lexeme:sa]  # a phrase (ADR 0170): učiť with the reflexive sa
@@ -3146,21 +3364,25 @@ lexemes:
   form: v
 - id: lexeme:vajce
   pos: NOUN
+  semantic: [food]  # REVIEW
   quirks: ['rule:sk-genitive-plural|insert-e']  # no other neuter in -jce (REVIEW: the owner's ruling of 2026-12-24, for the owner to check)
   gloss: {en: egg}
   form: vajc+e
 - id: lexeme:vandrovka
   pos: NOUN
+  semantic: [event]  # REVIEW
   gloss: {en: 'wandering, a journeyman''s travels (old)'}
   notes: {en: 'Ísť na vandrovku: to go off wandering, as journeymen once did from town to town.'}
   form: vandrovk+a
 - id: lexeme:variť
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}, expects: [food, drink]}}  # REVIEW (katantra#8)
   feats: {Aspect: Imp}
   gloss: {en: to cook}
   form: var+i+ť
 - id: lexeme:vedieť
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person]}}  # REVIEW (katantra#8)
   feats: {Aspect: Imp}
   classes: [athematic]
   gloss: {en: to know (a fact); to know how to}
@@ -3187,12 +3409,14 @@ lexemes:
   form: večer
 - id: lexeme:večer.noun
   pos: NOUN
+  semantic: [time]  # REVIEW
   feats: {Animacy: Inan}
   gloss: {en: evening}
   notes: {en: 'Dobrý večer: good evening. Večer alone, in the evening, is an adverb.'}
   form: večer
 - id: lexeme:večera
   pos: NOUN
+  semantic: [food, event]  # REVIEW
   gloss: {en: 'dinner, supper'}
   form: večer+a
   forms:
@@ -3216,6 +3440,7 @@ lexemes:
   - {feats: {Degree: Sup}, form: najviac, status: listed, statement: {author: 'llm:claude@sk-rules-v1', status: draft}}
 - id: lexeme:veľká-noc
   pos: NOUN
+  semantic: [time, event]  # REVIEW
   gloss: {en: Easter}
   notes: {en: 'Veľkonočný pondelok, Easter Monday: boys splash girls with water.'}
   lexemes: [lexeme:veľký, lexeme:noc]  # a phrase (ADR 0170): veľký agreeing with noc (Veľká noc, na Veľkú noc)
@@ -3233,6 +3458,7 @@ lexemes:
   form: veľmi
 - id: lexeme:vešať
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}, expects: [clothing, artefact]}}  # REVIEW (katantra#8)
   feats: {Aspect: Imp}
   gloss: {en: 'to hang (up)'}
   form: veš+a+ť  # REVIEW: the second chytať verb with a soft stem (vešiam beside vraciam; Mistrík p. 78-79, #232)
@@ -3243,6 +3469,7 @@ lexemes:
   form: viac
 - id: lexeme:vianoce
   pos: PROPN
+  semantic: [time, event]  # REVIEW
   feats: {Gender: Fem}
   classes: [plural-only]
   gloss: {en: Christmas}
@@ -3251,66 +3478,77 @@ lexemes:
   citation: {Case: Nom, Number: Plur}
 - id: lexeme:vidieť
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}}}  # REVIEW (katantra#8)
   feats: {Aspect: Imp}
   classes: [vidiet]
   gloss: {en: to see}
   form: viď+ie+ť
 - id: lexeme:viezť
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, vehicle]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}}}  # REVIEW (katantra#8)
   feats: {Aspect: Imp}
   classes: [niest]
   gloss: {en: 'to drive, to take (someone, by vehicle, now)'}
   form: viez+ť
 - id: lexeme:vlak
   pos: NOUN
+  semantic: [vehicle]  # REVIEW
   feats: {Animacy: Inan}
   classes: [gen-u]
   gloss: {en: train}
   form: vlak
 - id: lexeme:vnučka
   pos: NOUN
-  semantic: [sexed]  # REVIEW (nabu#561)
+  semantic: [sexed, person]  # REVIEW
   gloss: {en: granddaughter}
   form: vnučk+a
 - id: lexeme:voda
   pos: NOUN
+  semantic: [drink, nature]  # REVIEW
   gloss: {en: water}
   form: vod+a
 - id: lexeme:vodič
   pos: NOUN
+  semantic: [person]  # REVIEW
   feats: {Animacy: Anim}
   gloss: {en: driver}
   form: vodič
 - id: lexeme:volať
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}, expects: [person]}}  # REVIEW (katantra#8)
   feats: {Aspect: Imp}
   gloss: {en: 'to call, to phone'}
   notes: {en: 'Without sa: to call. Volať sa: to be called.'}
   form: vol+a+ť
 - id: lexeme:volať-sa
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal, food, place]}}  # REVIEW (katantra#8)
   gloss: {en: 'to be called; volám sa …: my name is …'}
   notes: {en: 'Volám sa Lucka: my name is Lucka (I am called Lucka). Sa goes second in the sentence: Ako sa voláš?'}
   lexemes: [lexeme:volať, lexeme:sa]  # a phrase (ADR 0170): volať with the reflexive sa
   spelled: {sk-Latn/standard: [volať sa]}
 - id: lexeme:voziť
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, vehicle]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}}}  # REVIEW (katantra#8)
   feats: {Aspect: Imp}
   gloss: {en: 'to drive, to carry (someone, by vehicle, regularly)'}
   form: voz+i+ť
 - id: lexeme:vracať
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}, expects: [animal, food, drink, nature, clothing, artefact, text, money]}, iobj: {pos: [NOUN, PROPN], as: {Case: Dat}, expects: [person, animal]}}  # REVIEW (katantra#8)
   feats: {Aspect: Imp}
   gloss: {en: 'to give back, to return (something)'}
   notes: {en: 'Vracať sa: to come back.'}
   form: vrac+a+ť
 - id: lexeme:vracať-sa
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal, vehicle]}}  # REVIEW (katantra#8)
   gloss: {en: 'to come back, to return'}
   lexemes: [lexeme:vracať, lexeme:sa]  # a phrase (ADR 0170): vracať with the reflexive sa
   spelled: {sk-Latn/standard: [vracať sa]}
 - id: lexeme:vstávať
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal]}}  # REVIEW (katantra#8)
   feats: {Aspect: Imp}
   gloss: {en: to get up}
   form: vstáv+a+ť
@@ -3330,6 +3568,7 @@ lexemes:
   - {feats: {Case: Ins, Number: Plur}, form: vami, status: listed, statement: {author: 'llm:claude@sk-rules-v1', status: draft}}
 - id: lexeme:vydať
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}, expects: [text]}}  # REVIEW (katantra#8)
   feats: {Aspect: Perf}
   classes: [passive-ny]
   gloss: {en: to publish; to give out}
@@ -3337,6 +3576,7 @@ lexemes:
   form: vyd+a+ť
 - id: lexeme:vyhrať
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}, expects: [money, event]}}  # REVIEW (katantra#8)
   feats: {Aspect: Perf}
   gloss: {en: to win}
   form: vyhr+a+ť
@@ -3349,6 +3589,7 @@ lexemes:
   - {feats: {Degree: 'Cmp,Sup'}, stem: vyš, status: listed, statement: {author: 'llm:claude@sk-rules-v1', status: draft}}
 - id: lexeme:váh
   pos: PROPN
+  semantic: [place, nature]  # REVIEW
   feats: {Animacy: Inan}
   classes: [gen-u]
   gloss: {en: the Váh (Slovakia's longest river)}
@@ -3361,12 +3602,14 @@ lexemes:
   form: váš
 - id: lexeme:víkend
   pos: NOUN
+  semantic: [time]  # REVIEW
   feats: {Animacy: Inan}
   classes: [gen-u]
   gloss: {en: weekend}
   form: víkend
 - id: lexeme:víno
   pos: NOUN
+  semantic: [drink]  # REVIEW
   gloss: {en: wine}
   form: vín+o
 - id: lexeme:výborne
@@ -3379,18 +3622,21 @@ lexemes:
   form: výborn+ý
 - id: lexeme:východ
   pos: NOUN
+  semantic: [place]  # REVIEW
   feats: {Animacy: Inan}
   classes: [gen-u]
   gloss: {en: east}
   form: východ
 - id: lexeme:výlet
   pos: NOUN
+  semantic: [event]  # REVIEW
   feats: {Animacy: Inan, Gender: Masc}
   classes: [gen-u]
   gloss: {en: 'trip, outing'}
   form: výlet
 - id: lexeme:výťah
   pos: NOUN
+  semantic: [vehicle, artefact]  # REVIEW
   feats: {Animacy: Inan}
   classes: [gen-u]
   gloss: {en: 'lift, elevator'}
@@ -3434,6 +3680,7 @@ lexemes:
   form: zajtra
 - id: lexeme:zapísať
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}, expects: [text, saying]}}  # REVIEW (katantra#8)
   feats: {Aspect: Perf}
   classes: [cesat, passive-ny]
   gloss: {en: 'to write down, to record'}
@@ -3441,12 +3688,14 @@ lexemes:
   form: zapís+a+ť
 - id: lexeme:zavolať
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}, expects: [person]}}  # REVIEW (katantra#8)
   feats: {Aspect: Perf}
   gloss: {en: 'to call, to phone (once)'}
   notes: {en: 'Perfective of volať: zavolám ti, I''ll call you.'}
   form: zavol+a+ť
 - id: lexeme:zbierať
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}, expects: [animal, food, drink, nature, clothing, artefact, text, money]}}  # REVIEW (katantra#8)
   feats: {Aspect: Imp}
   gloss: {en: 'to collect, to gather'}
   form: zbier+a+ť
@@ -3461,11 +3710,13 @@ lexemes:
   form: zelen+ý
 - id: lexeme:zemiak
   pos: NOUN
+  semantic: [food, nature]  # REVIEW
   feats: {Animacy: Inan}
   gloss: {en: potato}
   form: zemiak
 - id: lexeme:zima
   pos: NOUN
+  semantic: [weather, time]  # REVIEW
   gloss: {en: 'winter; cold (je zima: it''s cold)'}
   form: zim+a
 - id: lexeme:zlý
@@ -3477,6 +3728,7 @@ lexemes:
   - {feats: {Degree: 'Cmp,Sup'}, stem: hor, status: listed, statement: {author: 'llm:claude@sk-rules-v1', status: draft}}
 - id: lexeme:zmúdrieť
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal]}}  # REVIEW (katantra#8)
   feats: {Aspect: Perf}
   gloss: {en: 'to grow wiser, to come to one''s senses'}
   notes: {en: 'Perfective: its present says the future. Zmúdrej! Wise up! (the rozumieť paradigm with ochorieť: zmúdrejú, zmúdrej; Mistrík p. 78-80). REVIEW (#366).'}
@@ -3487,16 +3739,19 @@ lexemes:
   form: zrel+ý
 - id: lexeme:záhrada
   pos: NOUN
+  semantic: [place, nature]  # REVIEW
   gloss: {en: garden}
   form: záhrad+a
 - id: lexeme:západ
   pos: NOUN
+  semantic: [place]  # REVIEW
   feats: {Animacy: Inan}
   classes: [gen-u]
   gloss: {en: west}
   form: západ
 - id: lexeme:zápas
   pos: NOUN
+  semantic: [event]  # REVIEW
   feats: {Animacy: Inan}
   classes: [gen-u]
   gloss: {en: 'match, game'}
@@ -3508,16 +3763,18 @@ lexemes:
   form: áno
 - id: lexeme:ír
   pos: NOUN
-  semantic: [sexed]  # REVIEW (nabu#561)
+  semantic: [sexed, person]  # REVIEW
   feats: {Animacy: Anim}
   gloss: {en: 'Irishman, Irish (a man)'}
   form: Ír
 - id: lexeme:írsko
   pos: PROPN
+  semantic: [place]  # REVIEW
   gloss: {en: Ireland}
   form: Írsk+o
 - id: lexeme:ísť
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal, weather, time, vehicle, text, event]}, obl: {pos: [NOUN, PROPN], case: ['lexeme:do', 'lexeme:na', 'lexeme:k'], expects: [person, place, nature, event]}}  # REVIEW (katantra#8)
   feats: {Aspect: Imp}
   classes: [e-present, ist, future]
   gloss: {en: 'to go (on foot, or one way, now)'}
@@ -3541,25 +3798,27 @@ lexemes:
   form: útuln+ý
 - id: lexeme:čaj
   pos: NOUN
+  semantic: [drink]  # REVIEW
   feats: {Animacy: Inan}
   classes: [gen-u]
   gloss: {en: tea}
   form: čaj
 - id: lexeme:čas
   pos: NOUN
+  semantic: [time]  # REVIEW
   feats: {Animacy: Inan}
   classes: [gen-u]
   gloss: {en: time}
   form: čas
 - id: lexeme:čašník
   pos: NOUN
-  semantic: [sexed]  # REVIEW (nabu#561)
+  semantic: [sexed, person]  # REVIEW
   feats: {Animacy: Anim}
   gloss: {en: waiter}
   form: čašník
 - id: lexeme:čašníčka
   pos: NOUN
-  semantic: [sexed]  # REVIEW (nabu#561)
+  semantic: [sexed, person]  # REVIEW
   gloss: {en: waitress}
   form: čašníčk+a
 - id: lexeme:čerstvý
@@ -3576,6 +3835,7 @@ lexemes:
   form: čiern+y
 - id: lexeme:človek
   pos: NOUN
+  semantic: [person]  # REVIEW
   feats: {Animacy: Anim}
   gloss: {en: 'person, man; (plural) people'}
   notes: {en: 'The plural is another word: jeden človek, dvaja ľudia, veľa ľudí.'}
@@ -3601,11 +3861,13 @@ lexemes:
   form: č+í
 - id: lexeme:čítať
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}, expects: [text, saying]}}  # REVIEW (katantra#8)
   feats: {Aspect: Imp}
   gloss: {en: to read}
   form: čít+a+ť
 - id: lexeme:ďakovať
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person]}, obj: {pos: [NOUN, PROPN], as: {Case: Dat}, expects: [person, animal]}}  # REVIEW (katantra#8)
   feats: {Aspect: Imp}
   gloss: {en: 'to thank; ďakujem: thank you'}
   notes: {en: 'Ďakujem: thank you, thanks. Vďaka is shorter and as friendly.'}
@@ -3624,12 +3886,14 @@ lexemes:
   form: ľahk+ý
 - id: lexeme:ľahnúť
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal]}}  # REVIEW (katantra#8)
   feats: {Aspect: Perf}
   gloss: {en: '(with si) to lie down: ľahnúť si'}
   notes: {en: 'Ľahnúť si: to lie down.'}
   form: ľahn+ú+ť
 - id: lexeme:ľahnúť-si
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: to lie down}
   lexemes: [lexeme:ľahnúť, lexeme:si.refl]  # a phrase (ADR 0170): ľahnúť with the reflexive si
   spelled: {sk-Latn/standard: [ľahnúť si]}
@@ -3646,6 +3910,7 @@ lexemes:
   form: šiest+y
 - id: lexeme:šiť
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}, expects: [clothing]}}  # REVIEW (katantra#8)
   feats: {Aspect: Imp}
   classes: [zut]
   gloss: {en: to sew}
@@ -3653,10 +3918,12 @@ lexemes:
   form: ši+ť
 - id: lexeme:škola
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: school}
   form: škol+a
 - id: lexeme:štadión
   pos: NOUN
+  semantic: [place]  # REVIEW
   feats: {Animacy: Inan}
   gloss: {en: 'stadium, (ice) rink'}
   form: štadión
@@ -3667,28 +3934,31 @@ lexemes:
   form: štedr+ý
 - id: lexeme:štedrý-večer
   pos: NOUN
+  semantic: [time, event]  # REVIEW
   gloss: {en: Christmas Eve}
   notes: {en: 'The evening of 24 December, when Slovak families eat their Christmas dinner and open presents.'}
   lexemes: [lexeme:štedrý, lexeme:večer.noun]  # a phrase (ADR 0170): štedrý agreeing with večer
   spelled: {sk-Latn/standard: [Štedrý večer]}
 - id: lexeme:študent
   pos: NOUN
-  semantic: [sexed]  # REVIEW (nabu#561)
+  semantic: [sexed, person]  # REVIEW
   feats: {Animacy: Anim, Gender: Masc}
   gloss: {en: student (a man)}
   form: študent
 - id: lexeme:študentka
   pos: NOUN
-  semantic: [sexed]  # REVIEW (nabu#561)
+  semantic: [sexed, person]  # REVIEW
   gloss: {en: student (a woman)}
   form: študentk+a
 - id: lexeme:študovať
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal]}}  # REVIEW (katantra#8)
   feats: {Aspect: Imp}
   gloss: {en: to study (at a university)}
   form: študov+a+ť
 - id: lexeme:štvrtok
   pos: NOUN
+  semantic: [time]  # REVIEW
   feats: {Animacy: Inan}
   classes: [fleeting]
   gloss: {en: Thursday}
@@ -3705,6 +3975,7 @@ lexemes:
   - {feats: {Case: Ins, Number: Plur}, form: štyrmi, status: listed, statement: {author: 'llm:claude@sk-rules-v1', status: draft}}  # not tri's -oma (Mistrík p. 63)
 - id: lexeme:šálka
   pos: NOUN
+  semantic: [artefact]  # REVIEW
   gloss: {en: cup}
   notes: {en: 'Šálka kávy: a cup of coffee (the genitive).'}
   form: šálk+a
@@ -3719,17 +3990,19 @@ lexemes:
   form: že
 - id: lexeme:žiak
   pos: NOUN
-  semantic: [sexed]  # REVIEW (nabu#561)
+  semantic: [sexed, person]  # REVIEW
   feats: {Animacy: Anim}
   gloss: {en: 'pupil, schoolboy'}
   notes: {en: 'Plural žiaci: k becomes c before -i (Mistrík p. 29: žiak, žiaci). A schoolgirl is a žiačka. REVIEW (#366).'}
   form: žiak
 - id: lexeme:žilina
   pos: PROPN
+  semantic: [place]  # REVIEW
   gloss: {en: Žilina (a town in the north-west of Slovakia)}
   form: Žilin+a
 - id: lexeme:žiť
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal]}}  # REVIEW (katantra#8)
   feats: {Aspect: Imp}
   classes: [zut]
   gloss: {en: to live}

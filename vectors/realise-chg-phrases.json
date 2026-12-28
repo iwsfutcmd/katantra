@@ -2375,12 +2375,17 @@
        "n": 1,
        "head": 3,
        "rel": "nsubj"
+      },
+      {
+       "n": 2,
+       "head": 3,
+       "rel": "obj"
       }
      ],
      "unsettled": []
     }
    },
-   "note": "s.cf05.1: an object in the accusative is not taken."
+   "note": "s.cf05.1: an object in the accusative is no subject."
   },
   {
    "id": "find-heads/chg/s.cv04.2",
@@ -2438,12 +2443,17 @@
        "n": 1,
        "head": 3,
        "rel": "nsubj"
+      },
+      {
+       "n": 2,
+       "head": 3,
+       "rel": "obj"
       }
      ],
      "unsettled": []
     }
    },
-   "note": "s.cv04.2: a bare object is not taken: the noun's third person is its own."
+   "note": "s.cv04.2: an object with no ending is no subject: it stands next to its verb."
   },
   {
    "id": "find-heads/chg/s.02.24",
@@ -2619,7 +2629,13 @@
    "expected": {
     "ok": true,
     "value": {
-     "found": [],
+     "found": [
+      {
+       "n": 2,
+       "head": 3,
+       "rel": "obl"
+      }
+     ],
      "unsettled": [
       {
        "n": 1,
@@ -2638,6 +2654,217 @@
     }
    },
    "note": "s.13.20: two verbs that each mark a third person: unsettled."
+  },
+  {
+   "id": "find-heads/chg/frame-both",
+   "op": "find-heads",
+   "args": {
+    "lang": "chg",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ini",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:nom"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:alma",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:nom"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ye",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:past"
+       },
+       {
+        "lexeme": "lexeme:p3"
+       }
+      ]
+     }
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "found": [
+      {
+       "n": 1,
+       "head": 3,
+       "rel": "nsubj"
+      },
+      {
+       "n": 2,
+       "head": 3,
+       "rel": "obj"
+      }
+     ],
+     "unsettled": []
+    }
+   },
+   "note": "frame-both: an object with no ending stands next to its verb."
+  },
+  {
+   "id": "find-heads/chg/frame-name",
+   "op": "find-heads",
+   "args": {
+    "lang": "chg",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:shaykh",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:nom"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:shahab",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:nom"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:uddin",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:nom"
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:oqu",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:past"
+       },
+       {
+        "lexeme": "lexeme:p3"
+       }
+      ]
+     }
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "found": [
+      {
+       "n": 1,
+       "head": 4,
+       "rel": "nsubj"
+      }
+     ],
+     "unsettled": []
+    }
+   },
+   "note": "frame-name: a name of several words is one subject."
+  },
+  {
+   "id": "find-heads/chg/frame-goal",
+   "op": "find-heads",
+   "args": {
+    "lang": "chg",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ini",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:nom"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:oy",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:dat"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:bar.go",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:past"
+       },
+       {
+        "lexeme": "lexeme:p3"
+       }
+      ]
+     }
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "found": [
+      {
+       "n": 1,
+       "head": 3,
+       "rel": "nsubj"
+      },
+      {
+       "n": 2,
+       "head": 3,
+       "rel": "obl"
+      }
+     ],
+     "unsettled": []
+    }
+   },
+   "note": "frame-goal: where to, by its case."
   },
   {
    "id": "phrase-swaps/chg/s.cf07.1",

@@ -5525,6 +5525,11 @@
        "n": 2,
        "head": 4,
        "rel": "nsubj"
+      },
+      {
+       "n": 3,
+       "head": 4,
+       "rel": "obj"
       }
      ],
      "unsettled": []
@@ -5925,6 +5930,197 @@
     }
    },
    "note": "s.10.43: a nominative beside a neuter's Acc,Nom,Voc: the nominative alone is the subject."
+  },
+  {
+   "id": "find-heads/grc/frame-obj",
+   "op": "find-heads",
+   "args": {
+    "lang": "grc",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:horao",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:pres"
+       },
+       {
+        "lexeme": "lexeme:1sg"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ho",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:fem"
+       },
+       {
+        "lexeme": "lexeme:acc.sg"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:oikia",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:acc.sg"
+       }
+      ]
+     }
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "found": [
+      {
+       "n": 3,
+       "head": 1,
+       "rel": "obj"
+      }
+     ],
+     "unsettled": []
+    }
+   },
+   "note": "frame-obj: the object by its case."
+  },
+  {
+   "id": "find-heads/grc/frame-dative",
+   "op": "find-heads",
+   "args": {
+    "lang": "grc",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:lego",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:pres"
+       },
+       {
+        "lexeme": "lexeme:1sg"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ho",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:masc"
+       },
+       {
+        "lexeme": "lexeme:dat.sg"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:polites",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:dat.sg"
+       }
+      ]
+     }
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "found": [
+      {
+       "n": 3,
+       "head": 1,
+       "rel": "iobj"
+      }
+     ],
+     "unsettled": []
+    }
+   },
+   "note": "frame-dative: whom one tells stands in the dative."
+  },
+  {
+   "id": "find-heads/grc/frame-where",
+   "op": "find-heads",
+   "args": {
+    "lang": "grc",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:eis"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:peiraieus",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:acc.sg"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:katabaino",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:aor"
+       },
+       {
+        "lexeme": "lexeme:1sg"
+       }
+      ]
+     }
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "found": [
+      {
+       "n": 2,
+       "head": 3,
+       "rel": "obl"
+      }
+     ],
+     "unsettled": []
+    }
+   },
+   "note": "frame-where: where to, by its preposition."
   },
   {
    "id": "phrase-variants/grc/ego",

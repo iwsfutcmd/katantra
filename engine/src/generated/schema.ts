@@ -172,7 +172,7 @@ export type UdFeatures1 = Readonly<Record<string, string>>;
 /**
  * In a phrase, with `agrees`: the lexemes that are, between them, the one word that stands here, each written for some values of what it agrees in (es me, te, nos and se, a reflexive verb's pronoun). Only one of them merges here. A value one of them has must be the one it agrees with; a feature it has no value of says nothing (es se: the third person, one or several). Where a swap changes what it agrees with (`swapsAt`, `putsAt`), the first of them that fits takes its place: tú te levantas, él se levanta. `findHeads` finds one under the nearest word of these parts of speech, where its `frame` has a slot of this relation.
  *
- * @minItems 2
+ * @minItems 1
  *
  * This interface was referenced by `SchemaIndex`'s JSON-Schema
  * via the `definition` "Among".
@@ -422,10 +422,6 @@ export type ThetaRole1 =
   | "location"
   | "source"
   | "goal";
-/**
- * A word's lexical features as Universal Dependencies spells them, feature name to value (ADR 0132): NounType Clf for a classifier, PronType Dem, PartType Mod. Inflection is not here: it is the token's form signature. A word question offers only words with the answer's features, exactly.
- */
-export type UdFeatures16 = Readonly<Record<string, string>>;
 /**
  * The letter right after it is one of these (never at the word's end).
  */
@@ -772,6 +768,10 @@ export interface MergeOn {
    * @minItems 1
    */
   readonly or?: readonly {
+    /**
+     * Of a word in a phrase: the side it stands on, where that is not `on`'s (hbo an owner after a noun in the construct, a subject on either side).
+     */
+    readonly at?: "before" | "after";
     /**
      * @minItems 1
      */
@@ -1717,6 +1717,14 @@ export interface PhraseRole {
          * @minItems 1
          */
         readonly lacks: readonly string[];
+      }
+    | {
+        /**
+         * Lexemes that, merged onto a word of this part of speech, begin a clause with it (hbo a verb with vav: וַיֹּאמֶר).
+         *
+         * @minItems 1
+         */
+        readonly starts: readonly LexemeId[];
       };
   /**
    * A pronoun of it is free in its clause (`clause`): where its clause's subject is its referent, the reflexive stands, a word with `reflexive`'s values (chg öz, Reflex=Yes). Read by core `swapsAt`: a subject swap that would make a personal pronoun of its clause the subject's referent is not made. Unstated, every personal pronoun of the phrase counts and the reflexive is UD Reflex=Yes.
@@ -2263,10 +2271,28 @@ export interface FrameSlot {
   readonly of?: string;
   readonly role?: ThetaRole1;
   /**
+   * The adpositions its word stands with, one of these: merged onto it or a word of its own (hbo אֵת before an object, בְּ, לְ; grc εἰς). A slot that states none takes a word that has none.
+   *
+   * @minItems 1
+   */
+  readonly case?: readonly LexemeId[];
+  /**
+   * It may also stand without an adposition `case` states: true, any word; or one with none of its values against these (hbo {Definite: Ind}: an object with no אֵת is indefinite); or one not of a semantic class (es {notSemantic: name}: veo a Lili, a person's name as object always with a).
+   */
+  readonly bare?:
+    | true
+    | UdFeatures
+    | {
+        readonly notSemantic: Slug;
+      };
+  /**
    * The slot is evidence enough that a word fitting it is its head's, though the word's own part of speech states a host by that relation and the head marks nothing for it (uz Olma qimmat: a third person predicate shows no person). Unstated, such a word is attached only by what its head marks.
    */
   readonly alone?: true;
-  readonly beside?: UdFeatures16;
+  /**
+   * Values as written with which it stands next to its head, no other noun, name or pronoun between them (uz an object with no ending: otam choy ichadi, where otam is no object); true, where it has no adposition `case` states (fa an object with no را: علی چای خواست).
+   */
+  readonly beside?: true | UdFeatures;
   /**
    * The clause is ungrammatical without it (*The man sent.).
    */

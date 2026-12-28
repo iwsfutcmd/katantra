@@ -86,11 +86,14 @@ bring what a head marks (a predicate with its copula) heads its clause. Each row
 |---|---|---|---|
 | s.cf01.2: the predicate's copula marks its subject | <bdi lang="chg" dir="rtl">من اینیمن</bdi> män inimän | 1 → 2 nsubj |  |
 | s.cf07.1: the verb's ending marks its subject | <bdi lang="chg" dir="rtl">من کتتیم</bdi> män kättim | 1 → 2 nsubj |  |
-| s.cf05.1: an object in the accusative is not taken | <bdi lang="chg" dir="rtl">من پچاقنی اچامن</bdi> män pičaqni ačamän | 1 → 3 nsubj |  |
-| s.cv04.2: a bare object is not taken: the noun's third person is its own | <bdi lang="chg" dir="rtl">اول نماز اوتایدور</bdi> ul namāz ötäydur | 1 → 3 nsubj |  |
+| s.cf05.1: an object in the accusative is no subject | <bdi lang="chg" dir="rtl">من پچاقنی اچامن</bdi> män pičaqni ačamän | 1 → 3 nsubj, 2 → 3 obj |  |
+| s.cv04.2: an object with no ending is no subject: it stands next to its verb | <bdi lang="chg" dir="rtl">اول نماز اوتایدور</bdi> ul namāz ötäydur | 1 → 3 nsubj, 2 → 3 obj |  |
 | s.02.24: ul as a determiner (ul.that) is no subject; yoq marks no person | <bdi lang="chg" dir="rtl">اول شهرده آط یوق</bdi> ul šahardä aṭ yoq | none |  |
 | s.cf01.19: emas marks no person: nothing proves the relation | <bdi lang="chg" dir="rtl">اول المه ایماس</bdi> ul alma emäs | none |  |
-| s.13.20: two verbs that each mark a third person: unsettled | <bdi lang="chg" dir="rtl">اول بزارغه بارور ایردی</bdi> ul bazārǧa barur erdi | none | 1: 3 nsubj or 4 nsubj |
+| s.13.20: two verbs that each mark a third person: unsettled | <bdi lang="chg" dir="rtl">اول بزارغه بارور ایردی</bdi> ul bazārǧa barur erdi | 2 → 3 obl | 1: 3 nsubj or 4 nsubj |
+| frame-both: an object with no ending stands next to its verb | <bdi lang="chg" dir="rtl">اینی المه ییدی</bdi> ini alma yedi | 1 → 3 nsubj, 2 → 3 obj |  |
+| frame-name: a name of several words is one subject | <bdi lang="chg" dir="rtl">شیخ شهاب الدین اوقودی</bdi> šayḫ Šahāb ud-Dīn oqudi | 1 → 4 nsubj |  |
+| frame-goal: where to, by its case | <bdi lang="chg" dir="rtl">اینی اویغه باردی</bdi> ini öygä bardi | 1 → 3 nsubj, 2 → 3 obl |  |
 
 ## A subject swapped
 

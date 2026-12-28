@@ -137,6 +137,10 @@ const FOUND = [
   ["s.day.1", "man *dashtan,pres,1sg", "the verb's ending marks its subject"],
   ["copula", "u *budan,pres,3sg.zero", "a third person: the copula's zero marks it"],
   ["want", "man mi,*khastan,pres,1sg subj,*kharidan,pres,1sg", "a subject before a verb and its subjunctive: unsettled"],
+  ["frame-both", "*ali *ketab *dashtan,pres,3sg", "an object with no را stands next to its verb, and a name is none: the subject before it"],
+  ["frame-ra", "*ali *ketab ra *gereftan,past,3sg.zero", "an object with را"],
+  ["frame-to", "man *ketab ra be *ali *dadan,past,1sg", "who gets it, by be"],
+  ["frame-list", "man yek *baradar va yek *khahar *dashtan,pres,1sg", "a list is one object, left open"],
 ] as const;
 for (const [id, spec, why] of FOUND) {
   const words = parsePhrase(spec);

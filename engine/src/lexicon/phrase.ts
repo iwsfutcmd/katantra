@@ -13,7 +13,7 @@
  * `mergeFor`, the largest set of them that realises first (a value no lexeme brings stays unmarked: chg's 3sg).
  * Pure: the language is given, nothing is spelled.
  */
-import type { DropBefore, Lexeme, MergeOn, UdFeatures, Unmarked } from "../generated/schema.ts";
+import type { DropBefore, LanguageDeclaration, Lexeme, MergeOn, UdFeatures, Unmarked } from "../generated/schema.ts";
 import { err, ok, type Result } from "../result.ts";
 import { baseRequires, hasValues, hostVerdict, mergeFor, realiseToken, type CompiledLanguage, type MergeConditions, type Realisation, type RealiseError, type RealiseOptions, type WrittenLexeme } from "./realise.ts";
 
@@ -229,7 +229,7 @@ export const realisePhrase = (lang: CompiledLanguage, words: readonly PhraseWord
     const on = base.pos === undefined ? undefined : roles[base.pos]?.on;
     if (on === undefined) return [];
     const { or, ...first } = on;
-    return [first, ...(or ?? []).map((c) => ({ ...c, at: on.at }) as MergeOn)].map((conditions, index) => ({ conditions, index })).filter((h) => h.conditions.rel === word.rel);
+    return [first, ...(or ?? []).map((c) => ({ ...c, at: c.at ?? on.at }) as MergeOn)].map((conditions, index) => ({ conditions, index })).filter((h) => h.conditions.rel === word.rel);
   };
 
   // What the words that merge onto word `n` bring onto its phrase of `feature` (`brings`), but for `exclude`.
@@ -893,7 +893,7 @@ const searchHeads = (lang: CompiledLanguage, words: readonly PhraseWord[], optio
     const { or, ...first } = on;
     const side = j < i ? "before" : "after";
     const wPos = posOf(w);
-    const rels = [...new Set([first, ...(or ?? []).map((c) => ({ ...c, at: on.at }) as MergeOn)].filter((c) => c.rel !== undefined && (c.at === undefined || c.at === side) && (c.pos === undefined || (wPos !== undefined && c.pos.some((p) => p === wPos)))).map((c) => c.rel as string))];
+    const rels = [...new Set([first, ...(or ?? []).map((c) => ({ ...c, at: c.at ?? on.at }) as MergeOn)].filter((c) => c.rel !== undefined && (c.at === undefined || c.at === side) && (c.pos === undefined || (wPos !== undefined && c.pos.some((p) => p === wPos)))).map((c) => c.rel as string))];
     return rels.some((rel) => {
       const dependent: PhraseWord = { n: h.n, lexemes: h.lexemes, head: w.n, rel };
       const host: PhraseWord = { n: w.n, lexemes: w.lexemes };
@@ -952,7 +952,7 @@ const searchHeads = (lang: CompiledLanguage, words: readonly PhraseWord[], optio
     const on = pos === undefined ? undefined : roles[pos]?.on;
     if (on === undefined) continue;
     const { or, ...first } = on;
-    const conditions: readonly MergeOn[] = [first, ...(or ?? []).map((c) => ({ ...c, at: on.at }) as MergeOn)];
+    const conditions: readonly MergeOn[] = [first, ...(or ?? []).map((c) => ({ ...c, at: c.at ?? on.at }) as MergeOn)];
     for (const [j, h] of words.entries()) {
       if (h === w) continue;
       const side = i < j ? "before" : "after";
@@ -994,15 +994,21 @@ const searchHeads = (lang: CompiledLanguage, words: readonly PhraseWord[], optio
     const w = words[i];
     const h = words[j];
     const role = w === undefined || h === undefined ? undefined : roles[posOf(w) ?? ""]?.on;
-    if (w === undefined || h === undefined || role === undefined || (w.head !== undefined && w.head !== h.n) || (role.at !== undefined && role.at !== (i < j ? "before" : "after"))) return false;
+    if (w === undefined || h === undefined || role === undefined || (w.head !== undefined && w.head !== h.n)) return false;
     return [role, ...(role.or ?? [])].some((c) => {
-      if (c.rel === undefined || !test(c.rel) || (w.rel !== undefined && w.rel !== c.rel)) return false;
+      // A relation stated of any word at all (apc's `obl`) lets a stated one stand; it is no evidence.
+      const at = c.at ?? role.at;
+      if (at !== undefined && at !== (i < j ? "before" : "after")) return false;
+      if (c.rel === undefined || (c.pos === undefined && c.has === undefined && c.listed === undefined) || !test(c.rel) || (w.rel !== undefined && w.rel !== c.rel)) return false;
       const dependent: PhraseWord = { n: w.n, lexemes: w.lexemes, head: h.n, rel: c.rel };
       const host: PhraseWord = { n: h.n, lexemes: h.lexemes };
       const made = realisePhrase(lang, i < j ? [dependent, host] : [host, dependent], options);
       return made.ok && made.value.every((r) => r.added.length === 0 && r.removed.length === 0);
     });
   };
+  // A pronoun merged onto a verb is its object (hbo וַיִּמְצָאֵהוּ, apc shefto), and no other word is: one that says it
+  // is no possessor (apc baddi) and no other case than the accusative (apc -li, to me).
+  const objects = new Set(words.flatMap((h) => (h.lexemes.some((l) => { const e = l.base === true ? undefined : lang.lexemes.get(lexemeId(l.lexeme)); return e?.pos === "PRON" && (e.realises?.["Person[obj]"] !== undefined || (posOf(h) === "VERB" && e.feats?.["Poss"] === undefined && (e.feats?.["Case"] ?? "Acc") === "Acc")); }) ? [`${h.n} obj`] : [])));
   const taken = (head: number, rel: string): boolean => filled.has(`${head} ${rel}`) || [...takes.values()].some((ts) => ts.some((x) => x.head === head && x.rel === rel));
   // Whether a word is marked as a clause's head, so no argument: it brings a value its part of speech gives a subject of
   // its own accord (uz talabaman, a person), never a possessor's or a plural (akam, bolalar). Where the part of speech
@@ -1012,13 +1018,71 @@ const searchHeads = (lang: CompiledLanguage, words: readonly PhraseWord[], optio
     return gives === undefined ? marksItself(w) : w.lexemes.some((l) => l.base !== true && Object.keys(lang.lexemes.get(lexemeId(l.lexeme))?.realises ?? {}).some((f) => gives[f] !== undefined));
   };
   const nominal = (w: PhraseWord): boolean => ["NOUN", "PROPN", "PRON"].includes(posOf(w) ?? "");
-  // A slot whose word stands next to its head where it has some value (`beside`: uz an object with no ending), no noun
-  // between them but one a conjunction joins to it (quti va divan oldim).
-  const near = (slot: FrameSlot, i: number, j: number): boolean => {
-    if (slot.beside === undefined || !hasValues(writtenOf(words[i] as PhraseWord), slot.beside)) return true;
-    const from = Math.min(i, j) + 1;
-    return !words.slice(from, Math.max(i, j)).some((w, k) => nominal(w) && posOf(words[from + k - 1] as PhraseWord) !== "CCONJ");
+  // The adpositions word `i` stands with: those merged onto it (hbo בַּבֹּקֶר, apc عالبيت), and the one apart that takes it
+  // (hbo אֶת־הָאוֹר), past what merges onto the word between them (apc b el bet) and a word a conjunction joins to it
+  // (es con Ana y Luis).
+  // A case its part of speech can do without (hbo -â, toward; none of a language whose nouns require one) is one too, but for the nominative, which says none.
+  const adpositional = (w: PhraseWord, l: Lexeme | undefined): boolean => l?.pos === "ADP" || (l?.realises?.["Case"] !== undefined && l.realises["Case"] !== "Nom" && lang.declared.requires?.[posOf(w) as keyof NonNullable<LanguageDeclaration["requires"]>]?.includes("Case") !== true);
+  const adpositionsOf = (i: number): readonly string[] => {
+    const w = words[i] as PhraseWord;
+    const posAt = (j: number): string | undefined => (words[j] === undefined ? undefined : posOf(words[j] as PhraseWord));
+    const out = w.lexemes.filter((l) => l.base !== true && adpositional(w, lang.lexemes.get(lexemeId(l.lexeme)))).map((l) => lexemeId(l.lexeme) as string);
+    for (const step of [-1, 1]) {
+      let onto = i;
+      for (let j = i + step; j >= 0 && j < words.length; j += step) {
+        const x = words[j] as PhraseWord;
+        // One of another part of speech whose role is an adposition's does as one where it merges so (fa را).
+        if (posOf(x) === "ADP" || (roles[posOf(x) ?? ""]?.on?.rel === "case" && ownOnto(j, onto, (rel) => rel === "case"))) {
+          const base = baseOf(x);
+          // One with a pronoun of its own has its noun already (hbo דִּבֶּר אֵלָיו יְהוָה: the LORD spoke to him).
+          if (base !== undefined && !x.lexemes.some((l) => l.base !== true && lang.lexemes.get(lexemeId(l.lexeme))?.pos === "PRON") && (x.head === (words[onto] as PhraseWord).n || ownOnto(j, onto, (rel) => rel === "case"))) out.push(lexemeId(base.lexeme));
+          break;
+        }
+        if (step === -1 && posOf(x) === "CCONJ" && nominal(words[j - 1] ?? x)) { onto = j - 1; j -= 1; continue; }
+        // A list under one adposition (es con ajo, cebolla y ají).
+        if (step === -1 && nominal(x) && j === onto - 1 && (onto !== i || posAt(i + 1) === "CCONJ")) { onto = j; continue; }
+        // What stands between them says more of the noun (es por diez dólares), by its part of speech or its role.
+        if (["DET", "NUM", "ADJ"].includes(posAt(j) ?? "")) continue;
+        if (x.head === (words[onto] as PhraseWord).n || (!nominal(x) && posAt(j) !== "VERB" && ownOnto(j, onto, () => true))) continue;
+        break;
+      }
+    }
+    return out;
   };
+  // A slot says which adpositions its word may stand with (`case`), and what one standing without may be (`bare`: hbo an
+  // object with no אֵת is indefinite, and a name is not, by its role); one that says neither takes a word that has none.
+  const agreesWith = (has: UdFeatures, wanted: UdFeatures): boolean => Object.entries(wanted).every(([f, v]) => has[f] === undefined || mayHave(has, { [f]: v }));
+  const cased = (slot: FrameSlot, own: readonly string[], w: PhraseWord): boolean => {
+    if (own.length > 0) return own.every((a) => slot.case?.some((c) => lexemeId(c) === a) === true);
+    if (slot.case === undefined || slot.bare === true) return true;
+    if (slot.bare === undefined) return false;
+    if (typeof slot.bare.notSemantic === "string") return !(lang.lexemes.get(lexemeId(baseOf(w)?.lexeme ?? ""))?.semantic ?? []).includes(slot.bare.notSemantic);
+    const role = roles[posOf(w) ?? ""];
+    return agreesWith({ ...role?.realises, ...role?.default, ...writtenOf(w) }, slot.bare as UdFeatures);
+  };
+  // A slot whose word stands next to its head where it has some value (`beside`: uz an object with no ending), or where it
+  // has no adposition (`beside: true`: fa an object with no را), no noun
+  // between them but one a conjunction joins to it (quti va divan oldim).
+  const near = (slot: FrameSlot, own: readonly string[], i: number, j: number): boolean => {
+    if (slot.beside === undefined || (slot.beside === true ? own.length > 0 : !hasValues(writtenOf(words[i] as PhraseWord), slot.beside))) return true;
+    const from = Math.min(i, j) + 1;
+    const joined = (k: number): boolean => { const p = posOf(words[k] as PhraseWord); return p === "CCONJ" || (["DET", "NUM", "ADJ"].includes(p ?? "") && k > from && joined(k - 1)); };
+    return !words.slice(from, Math.max(i, j)).some((w, k) => nominal(w) && !joined(from + k - 1));
+  };
+  const clauses = clausesOf(lang, words);
+  // Two nouns a head marks alike, neither joined to the other, are not both its subject: where its frame proves a word by
+  // the slot alone, the frame places them (mr मुलगा आंबा खातो, both masculine singular: the one next to the verb is eaten).
+  const contested = [...takes].filter(([n, [only, ...more]]) => {
+    const at = words.findIndex((x) => x.n === n);
+    if (only === undefined || more.length > 0 || !["NOUN", "PROPN"].includes(posOf(words[at] as PhraseWord) ?? "")) return false;
+    const head = words.find((x) => x.n === only.head);
+    if (head === undefined || frameAs(lang, head)?.[only.rel]?.alone !== true) return false;
+    return [...takes].some(([m, [other, ...others]]) => {
+      const to = words.findIndex((x) => x.n === m);
+      return m !== n && others.length === 0 && other?.head === only.head && other.rel === only.rel && ["NOUN", "PROPN"].includes(posOf(words[to] as PhraseWord) ?? "") && !words.slice(Math.min(at, to), Math.max(at, to)).some((x) => posOf(x) === "CCONJ");
+    });
+  });
+  for (const [n] of contested) takes.delete(n);
   const argued: { readonly n: number; readonly heads: readonly { readonly head: number; readonly rel: string }[] }[] = [];
   for (const [i, w] of words.entries()) {
     if (w.head !== undefined || w.rel !== undefined || headsClause(w) || takes.has(w.n)) continue;
@@ -1028,8 +1092,13 @@ const searchHeads = (lang: CompiledLanguage, words: readonly PhraseWord[], optio
     const on = entry.pos === undefined ? undefined : roles[entry.pos]?.on;
     const ownRels = new Set(on === undefined ? [] : [on, ...(on.or ?? [])].flatMap((c) => (c.rel === undefined ? [] : [c.rel])));
     const heads: { readonly head: number; readonly rel: string }[] = [];
+    const adpositions = adpositionsOf(i);
+    // A name right after a noun that has an adposition stands under it too, and says who it is (es con doña Ofelia).
+    const title = words[i - 1];
+    if (entry.pos === "PROPN" && adpositions.length === 0 && title !== undefined && ["NOUN", "PROPN"].includes(posOf(title) ?? "") && adpositionsOf(i - 1).length > 0) continue;
     for (const [j, h] of words.entries()) {
-      if (h === w) continue;
+      // An argument stands in its head's own clause (es quiere que Lili venga: Lili is no object of quiere's).
+      if (h === w || clauses.get(h.n) !== clauses.get(w.n)) continue;
       const frame = frameAs(lang, h);
       if (frame === undefined) continue;
       const side = i < j ? "before" : "after";
@@ -1039,30 +1108,33 @@ const searchHeads = (lang: CompiledLanguage, words: readonly PhraseWord[], optio
         const made = realisePhrase(lang, i < j ? [dependent, host] : [host, dependent], options);
         return made.ok && made.value.every((r) => r.added.length === 0 && r.removed.length === 0);
       };
-      // A head that itself merges onto the word after it is no predicate of what stands before it (uz Bobur yaxshi bola).
-      const describes = ownOnto(j, j + 1, () => true);
+      // A head that itself merges onto the word beside it is no predicate of it or of what stands past it (uz Bobur yaxshi
+      // bola; apc bet kbir, a big house).
+      const describes = ownOnto(j, j + 1, () => true) || ownOnto(j, j - 1, (rel) => rel === "amod");
       for (const [rel, slot] of Object.entries(frame)) {
         // A slot of a relation its own part of speech states is evidence only where the slot says so (`alone`).
-        if ((ownRels.has(rel) && slot.alone !== true) || filled.has(`${h.n} ${rel}`) || (slot.alone === true && (taken(h.n, rel) || describes)) || !fitsSlot(slot, entry, side, () => writtenOf(w)) || !near(slot, i, j)) continue;
+        if ((ownRels.has(rel) && slot.alone !== true) || filled.has(`${h.n} ${rel}`) || objects.has(`${h.n} ${rel}`) || (slot.alone === true && (taken(h.n, rel) || describes)) || !fitsSlot(slot, entry, side, () => writtenOf(w)) || !cased(slot, adpositions, w) || !near(slot, adpositions, i, j)) continue;
         // A word that fits two slots alike (a copula's subject and what is said of it, both nominative) is placed by neither
         // alone: grc τὰ γράμματα, a neuter plural beside a singular ἐστιν, is no predicate for failing to agree. An
         // argument's slot another word has, or in which the two do not merge, is no rival (uz Otam olma oldi; Olma oldim).
-        if (Object.entries(frame).some(([r, other]) => r !== rel && other.as !== undefined && fitsSlot(other, entry, side, () => writtenOf(w)) && near(other, i, j) && (other.alone !== true || (!taken(h.n, r) && !argued.some((x) => x.heads.some((y) => y.head === h.n && y.rel === r)) && merges(r))))) continue;
+        if (Object.entries(frame).some(([r, other]) => r !== rel && other.as !== undefined && fitsSlot(other, entry, side, () => writtenOf(w)) && cased(other, adpositions, w) && near(other, adpositions, i, j) && (other.alone !== true || (!taken(h.n, r) && !argued.some((x) => x.heads.some((y) => y.head === h.n && y.rel === r)) && merges(r))))) continue;
         if (merges(rel)) heads.push({ head: h.n, rel });
       }
     }
     if (heads.length === 0) continue;
-    // A word an adposition beside it takes, or that merges onto the word beside it by its own part of speech (jv the
-    // owner after what is owned: bukuné bapak), is no argument.
-    if ([i - 1, i + 1].some((j) => ownOnto(j, i, (rel) => rel === "case") || (!heads.some((x) => x.head === words[j]?.n) && ownOnto(i, j, (rel) => !heads.some((x) => x.rel === rel))))) continue;
+    // A word that merges onto the word beside it by its own part of speech (jv the owner after what is owned: bukuné bapak)
+    // is no argument; nor is one that is said to be what stands beside it proven to be (a predicate noun marks nothing).
+    if ([i - 1, i + 1].some((j) => !heads.some((x) => x.head === words[j]?.n) && !ownOnto(j, i, (rel) => rel === "case") && ownOnto(i, j, (rel) => rel !== "nsubj" && !heads.some((x) => x.rel === rel)))) continue;
     // A frame proves by lexeme, as a list does: no marked value to rank it by.
-    argued.push({ n: w.n, heads });
+    // An auxiliary has no argument that the verb with it could have (bar du hosch des Brot gessn).
+    const posAt = (n: number): string | undefined => { const h = words.find((x) => x.n === n); return h === undefined ? undefined : posOf(h); };
+    argued.push({ n: w.n, heads: heads.filter((x) => posAt(x.head) !== "AUX" || !heads.some((y) => y.rel === x.rel && posAt(y.head) === "VERB")) });
   }
   // Of readings a frame leaves open, sense decides, then place (ADR 0186): a word makes sense in a slot unless the slot
-  // expects classes of which it has none, and where one of its heads makes sense and another none, the other is no head of
-  // its; so of two words for one slot (jv nulis layang saben dina, a letter and a day), but for words a conjunction joins.
+  // expects classes of which it has none, and a head it makes no sense under is no head of its (jv nulis layang saben
+  // dina: the letter is written, the day is when; apc btekol el yom?, today is not eaten).
   // Then the nearest of the heads on one side of it takes it (jv Budi mangan banjur turu; uz qutini ochib berdi), and those
-  // that would by the same relation are told (`across`). A sentence with one reading only is judged by neither.
+  // that would by the same relation are told (`across`).
   const indexOf = new Map(words.map((w, i) => [w.n, i] as const));
   const sensible = (n: number, x: { readonly head: number; readonly rel: string }): boolean => {
     const base = baseOf(words[indexOf.get(n) as number] as PhraseWord);
@@ -1071,13 +1143,28 @@ const searchHeads = (lang: CompiledLanguage, words: readonly PhraseWord[], optio
     return classes === undefined || expects === undefined || classes.some((c) => expects.includes(c));
   };
   const across = new Map<number, readonly { readonly head: number; readonly rel: string }[]>();
-  const conjoined = (a: number, b: number): boolean => {
-    const [i, j] = [indexOf.get(a) as number, indexOf.get(b) as number].sort((x, y) => x - y) as [number, number];
-    return words.slice(i + 1, j).some((w) => posOf(w) === "CCONJ") && !words.slice(i + 1, j).some((w) => frameAs(lang, w) !== undefined);
-  };
-  const open = new Map(argued.map(({ n, heads }) => [n, heads.some((x) => sensible(n, x)) ? heads.filter((x) => sensible(n, x)) : heads] as const));
-  const sense = new Map([...open].map(([n, heads]) => [n, heads.filter((x) => sensible(n, x) || ![...open].some(([m, others]) => m !== n && !conjoined(n, m) && others.some((y) => y.head === x.head && y.rel === x.rel && sensible(m, y))))] as const));
-  for (const [n, heads] of sense) {
+  const open = new Map(argued.map(({ n, heads }) => [n, heads.filter((x) => sensible(n, x))] as const));
+  // A slot one word has no other place but is not a second word's too, where that has another (hbo בָּרָא אֱלֹהִים אֵת הַשָּׁמַיִם:
+  // what is marked by אֵת is the object, so the other is the subject).
+  for (let settled = false; !settled; ) {
+    settled = true;
+    for (const [n, heads] of open) {
+      const left = heads.filter((x) => ![...open].some(([m, others]) => m !== n && others.length === 1 && others[0]?.head === x.head && others[0].rel === x.rel));
+      if (left.length > 0 && left.length < heads.length) { open.set(n, left); settled = false; }
+    }
+  }
+  // A noun right after another that has the same places says more of it (hbo יְהוָה אֱלֹהֶיךָ, רוּת הַמּוֹאֲבִיָּה): the first is
+  // the argument, and the second is left as it stands.
+  // A third says more of it too (chg šayx šahāb uddin).
+  const places = new Map(open);
+  for (const [i, w] of words.entries()) {
+    const last = words[i - 1];
+    const stated = last?.head === undefined || last.rel === undefined ? undefined : [{ head: last.head, rel: last.rel }];
+    const [first, second] = [last === undefined ? undefined : (places.get(last.n) ?? stated ?? takes.get(last.n)), open.get(w.n)];
+    if (first === undefined || second === undefined || first.length === 0 || first.length !== second.length) continue;
+    if (second.every((x) => first.some((y) => y.head === x.head && y.rel === x.rel))) open.set(w.n, []);
+  }
+  for (const [n, heads] of open) {
     if (heads.length === 0) continue;
     const at = indexOf.get(n) as number;
     const far = (x: { readonly head: number }): number => (indexOf.get(x.head) as number) - at;
@@ -1092,7 +1179,6 @@ const searchHeads = (lang: CompiledLanguage, words: readonly PhraseWord[], optio
   // others are not (sk Lucka je doma, lebo prší: je's, never prší's). One whose every head is in another clause keeps
   // them. A language that states no `clause` has one clause.
   // What was set aside is told (`across`): es yo era pobre pero soy rico has one yo for both verbs.
-  const clauses = clausesOf(lang, words);
   for (const [n, heads] of takes) {
     const within = heads.filter((h) => clauses.get(h.head) === clauses.get(n));
     if (within.length === 0 || within.length === heads.length) continue;
@@ -1234,6 +1320,8 @@ const markJoined = (lang: CompiledLanguage, words: readonly PhraseWord[], unsett
     return base === undefined ? undefined : lang.lexemes.get(lexemeId(base.lexeme))?.pos;
   };
   const joined = new Set<number>();
+  // A conjunction merged onto a word joins it to the one before (hbo אֵת הַיָּם וְאֵת הַיַּבָּשָׁה).
+  const conjoins = (w: PhraseWord): boolean => w.lexemes.some((l) => l.base !== true && lang.lexemes.get(lexemeId(l.lexeme))?.pos === "CCONJ");
   const keys = new Set(unsettled.flatMap((u) => u.heads.map((h) => `${h.head} ${h.rel}`)));
   for (const key of keys) {
     const head = Number(key.split(" ")[0]);
@@ -1244,7 +1332,7 @@ const markJoined = (lang: CompiledLanguage, words: readonly PhraseWord[], unsett
       const from = last === undefined ? 0 : (at.get(last) as number) + 1;
       if (between.some((w, i) => w.n !== head && ["VERB", "AUX"].includes(posAt(from + i) ?? ""))) run = [];
       run.push(u.n);
-      if (run.length > 1 && between.some((_, i) => posAt(from + i) === "CCONJ")) for (const n of run) joined.add(n);
+      if (run.length > 1 && (between.some((_, i) => posAt(from + i) === "CCONJ") || words.slice(from, (at.get(u.n) as number) + 1).some(conjoins))) for (const n of run) joined.add(n);
     }
   }
   return unsettled.map((u) => (joined.has(u.n) ? { ...u, joined: true } : u));
@@ -1259,7 +1347,8 @@ const markJoined = (lang: CompiledLanguage, words: readonly PhraseWord[], unsett
  * says: it attaches to the conjunct after it, so it joins clauses where that conjunct is a predicate (`predicateAt`:
  * a VERB or AUX, a word with a copula, or one with a subject), and words where it is not (chg nan wä čay). With no
  * head stated the role decides, so a wa or taqi no token places never splits a clause (#118's choice, which only
- * refuses more). Read by place: the merge joins no object or complement to its verb yet. A language stating no
+ * refuses more). A word whose own role states `starts` begins a clause where one of those lexemes is merged onto it
+ * (hbo's verbs with a vav: וַיֵּשֶׁב). Read by place: the merge joins no object or complement to its verb yet. A language stating no
  * `clause` has one clause.
  */
 export const clausesOf = (lang: CompiledLanguage, words: readonly PhraseWord[]): ReadonlyMap<number, number> => {
@@ -1267,6 +1356,9 @@ export const clausesOf = (lang: CompiledLanguage, words: readonly PhraseWord[]):
   const out = new Map<number, number>();
   let at = 0;
   for (const w of words) {
+    const pos = lang.lexemes.get(lexemeId(baseOf(w)?.lexeme ?? ""))?.pos;
+    const own = pos === undefined ? undefined : roles[pos]?.clause;
+    if (out.size > 0 && typeof own === "object" && "starts" in own && own.starts.some((s) => w.lexemes.some((l) => l.base !== true && lexemeId(l.lexeme) === lexemeId(s)))) at++;
     out.set(w.n, at);
     const ids = new Set(w.lexemes.map((l) => lexemeId(l.lexeme)));
     const joins = w.lexemes.some((l) => {
@@ -1275,6 +1367,7 @@ export const clausesOf = (lang: CompiledLanguage, words: readonly PhraseWord[]):
       if (e === undefined || c === undefined) return false;
       if (w.rel === "cc" && w.head !== undefined) return predicateAt(lang, words, w.head);
       if (c === true) return true;
+      if ("starts" in c) return false;
       const own = lang.own.get(e.id) ?? e.feats ?? {};
       return !c.lacks.some((f) => (f.startsWith("lexeme:") ? ids.has(f) : own[f] !== undefined));
     });
@@ -1415,7 +1508,7 @@ export const swapsAt = (lang: CompiledLanguage, words: readonly PhraseWord[], n:
   const apart = words.some((w) => Object.keys(frameAs(lang, w) ?? {}).some((rel) => ownRels.has(rel) && !words.some((d) => d.head === w.n && d.rel === rel && joinedPronoun(d))));
   if (apart) return ok([]);
   const { or, ...first } = on;
-  const conditions: readonly MergeOn[] = [first, ...(or ?? []).map((c) => ({ ...c, at: on.at }) as MergeOn)];
+  const conditions: readonly MergeOn[] = [first, ...(or ?? []).map((c) => ({ ...c, at: c.at ?? on.at }) as MergeOn)];
   if (Object.keys(conditions[mine.host]?.marks ?? {}).length === 0) return ok([]);
   // What a head of any of its hosts marks for it (chg siz's Polite is marked on a verb, not on a predicate): a lexeme
   // differing from the base only there may stand in its place.

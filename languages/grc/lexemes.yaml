@@ -233,10 +233,12 @@ lexemes:
   - {form: ον, base: {endsIn: '{OS}*ν'}}  # REVIEW: rule:grc-second-neuter|sg (CGCG 4.24)
 - id: lexeme:adelphe
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: sister}
   form: ᾰ̓δελφή
 - id: lexeme:adelphos
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: brother}
   form: ᾰ̓δελφός
   forms:
@@ -249,17 +251,20 @@ lexemes:
   form: ᾰ̓́δῐκος
 - id: lexeme:agora
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: 'the agora, the market place'}
   notes: {en: 'The open square at the heart of Athens: market, law courts and meeting place.'}
   form: ᾰ̓γορᾱ́
   readings: {attic: ᾰ̓γορᾱ́}
 - id: lexeme:akouo
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}, expects: [saying, event]}}  # REVIEW (katantra#8)
   classes: [future-middle]
   gloss: {en: 'to hear, listen'}
   form: -ᾰ̓κούω
 - id: lexeme:alektryon
   pos: NOUN
+  semantic: [animal]  # REVIEW
   feats: {Gender: Masc}
   classes: [long-nominative, third]
   gloss: {en: 'rooster, cock'}
@@ -283,6 +288,7 @@ lexemes:
   form: ᾰ̓́λλος
 - id: lexeme:alsos
   pos: NOUN
+  semantic: [place, nature]  # REVIEW
   feats: {Gender: Neut}
   classes: [contract, third-neuter]
   gloss: {en: 'grove, a wood sacred to a god'}
@@ -290,11 +296,13 @@ lexemes:
   form: ᾰ̓́λσος
 - id: lexeme:ameleo
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal]}}  # REVIEW (katantra#8)
   classes: [contract]
   gloss: {en: 'to neglect, forget about'}
   form: -ᾰ̓μελέω
 - id: lexeme:anabaino
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal]}, obl: {pos: [NOUN, PROPN], case: ['lexeme:eis', 'lexeme:epi', 'lexeme:pros', 'lexeme:ek'], expects: [person, place, nature, event]}}  # REVIEW (katantra#8)
   classes: [future-middle, root-aorist]
   gloss: {en: 'to go up (inland, up a mountain, up to Athens)'}
   notes: {en: 'ἀνέβην, "I went up", is its aorist, as κατέβην is κατα-βαίνω''s; Xenophon''s Ἀνάβασις is its noun. REVIEW: a second verb whose prefix loses its vowel to the augment (#58).'}
@@ -304,11 +312,13 @@ lexemes:
   - {feats: {Tense: Fut}, stem: ᾰ̓νᾰ-βη, status: listed, statement: {author: 'llm:claude@grc-atoms-v1', status: draft}}
 - id: lexeme:andronitis
   pos: NOUN
+  semantic: [place]  # REVIEW
   classes: [delta-stem, third]
   gloss: {en: the men's rooms of a house}
   form: ᾰ̓νδρωνῑ͂τῐς
 - id: lexeme:aner
   pos: NOUN
+  semantic: [person]  # REVIEW
   feats: {Gender: Masc}
   classes: [mobile, third]
   gloss: {en: man; husband}
@@ -325,6 +335,7 @@ lexemes:
   form: ᾰ̓́νω
 - id: lexeme:anthropos
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: 'human being, person; man'}
   form: ᾰ̓́νθρωπος
 - id: lexeme:aor
@@ -364,6 +375,7 @@ lexemes:
   - {form: σ, after: {pos: VERB}}  # REVIEW: rule:grc-aorist|s (CGCG 13.4, 13.6-13.7)
 - id: lexeme:aphikneomai
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal]}, obl: {pos: [NOUN, PROPN], case: ['lexeme:eis', 'lexeme:epi', 'lexeme:pros', 'lexeme:ek'], expects: [person, place, nature, event]}}  # REVIEW (katantra#8)
   classes: [contract, second-aorist-middle]
   gloss: {en: 'to arrive, come'}
   notes: {en: 'ἀφῖξαι, "you have come" (you are here), is its perfect: a deed done and its result now.'}
@@ -375,6 +387,7 @@ lexemes:
   - {feats: {Aspect: Perf, Mood: Ind, Number: Sing, Person: '2', VerbForm: Fin}, lacks: [Tense], form: ᾰ̓φῖξαι, status: listed, statement: {author: 'llm:claude@grc-rules-v1', status: draft}}
 - id: lexeme:apodidomi
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}}, iobj: {pos: [NOUN, PROPN], as: {Case: Dat}, expects: [person]}}  # REVIEW (katantra#8)
   gloss: {en: 'to give back, pay (what is owed)'}
   notes: {en: 'ἀπόδοτε, "pay (it)!" to several people, is its aorist imperative.'}
   form: ᾰ̓πο-δῐ́δωμι
@@ -388,21 +401,25 @@ lexemes:
   form: ἆρᾰ
 - id: lexeme:ariston
   pos: PROPN
+  semantic: [person]  # REVIEW
   feats: {Gender: Masc}
   classes: [third]
   gloss: {en: Ariston (the father of Plato and Glaucon)}
   form: Ᾰ̓ρῐ́στων
 - id: lexeme:artaxerxes
   pos: PROPN
+  semantic: [person]  # REVIEW
   gloss: {en: 'Artaxerxes (the elder son, king after Darius)'}
   form: Ᾰ̓ρτᾰξέρξης
 - id: lexeme:asklepios
   pos: PROPN
+  semantic: [person]  # REVIEW
   gloss: {en: Asclepius (the god of healing)}
   notes: {en: A sick man who got well gave Asclepius a rooster. Socrates' last words are a debt to him.}
   form: Ᾰ̓σκληπῐός
 - id: lexeme:astu
   pos: NOUN
+  semantic: [place]  # REVIEW
   feats: {Gender: Neut}
   gloss: {en: 'the town, the city (Athens itself, within the walls)'}
   notes: {en: 'A neuter noun: τὸ ἄστυ, in the town ἐν τῷ ἄστει.'}
@@ -426,6 +443,7 @@ lexemes:
   form: αὐτός
 - id: lexeme:badizo
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal]}}  # REVIEW (katantra#8)
   classes: [attic-future-middle, contract]
   gloss: {en: 'to walk, go'}
   form: -βᾰδῐ́ζω
@@ -437,6 +455,7 @@ lexemes:
   form: βᾰ́ρβᾰρος
 - id: lexeme:basileus
   pos: NOUN
+  semantic: [person]  # REVIEW
   feats: {Gender: Masc}
   gloss: {en: king}
   notes: {en: 'REVIEW (#225): a second noun in -εύς beside Πειραιεύς (βασιλεύς, βασιλέως: CGCG 4.84-4.86); the Persian king is βασιλεύς with no article.'}
@@ -453,11 +472,13 @@ lexemes:
   form: βᾰθῠ́ς
 - id: lexeme:boao
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal]}}  # REVIEW (katantra#8)
   classes: [contract, future-middle]
   gloss: {en: 'to shout, cry out'}
   form: -βοᾰ́ω
 - id: lexeme:chairo
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal]}}  # REVIEW (katantra#8)
   classes: [root-aorist]
   gloss: {en: 'to be glad; χαῖρε, χαίρετε: hello! (also goodbye)'}
   notes: {en: 'Its imperative is the everyday greeting, on meeting and on parting: χαῖρε to one person, χαίρετε to several.'}
@@ -486,6 +507,7 @@ lexemes:
   - {none: true}  # REVIEW: rule:grc-no-comparative: an adjective not stated comparable has none
 - id: lexeme:dareios
   pos: PROPN
+  semantic: [person]  # REVIEW
   gloss: {en: 'Darius (Darius II, king of Persia, 424–404 BCE)'}
   form: Δᾱρεῖος
 - id: lexeme:dat
@@ -561,6 +583,7 @@ lexemes:
   form: δή
 - id: lexeme:dechomai
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}}}  # REVIEW (katantra#8)
   gloss: {en: 'to receive, accept; to welcome'}
   notes: {en: 'REVIEW (#225): a second middle verb with a -σ- aorist beside διαιτάομαι (ἐδεξάμην, I received: CGCG 13.5).'}
   form: -δέχομαι
@@ -576,6 +599,7 @@ lexemes:
   form: δεύτερος
 - id: lexeme:diaitaomai
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal]}}  # REVIEW (katantra#8)
   classes: [contract]
   gloss: {en: 'to live, spend one''s days'}
   notes: {en: 'διῃτώμην, "I was living", is its imperfect.'}
@@ -630,6 +654,7 @@ lexemes:
   - {form: '', after: {own: {Gender: Neut}}}  # REVIEW: the lemma where no declension takes the word (its citation form, as before)
 - id: lexeme:doron
   pos: NOUN
+  semantic: [artefact]  # REVIEW
   gloss: {en: 'gift, present'}
   notes: {en: 'Neuter: τὸ δῶρον, gifts δῶρα (CGCG 4.24; #634). REVIEW.'}
   form: δῶρον
@@ -644,6 +669,7 @@ lexemes:
   form: ἤ
 - id: lexeme:echo
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}}}  # REVIEW (katantra#8)
   classes: [second-aorist]
   gloss: {en: to have; to hold}
   form: -ἔχω
@@ -711,6 +737,7 @@ lexemes:
   spelled: {grc-Grek/polytonic: [ἐκ, ἐξ]}
 - id: lexeme:emi
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person]}}  # REVIEW (katantra#8)
   gloss: {en: 'said (only in ἦ δ’ ὅς, "said he")'}
   form: ἦ
   forms:
@@ -754,6 +781,7 @@ lexemes:
   form: ἔτῐ
 - id: lexeme:exerchomai
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal]}, obl: {pos: [NOUN, PROPN], case: ['lexeme:eis', 'lexeme:epi', 'lexeme:pros', 'lexeme:ek'], expects: [person, place, nature, event]}}  # REVIEW (katantra#8)
   classes: [second-aorist]
   gloss: {en: 'to come out, go out'}
   form: ἐξ-έρχομαι
@@ -800,6 +828,7 @@ lexemes:
   - {spelled: {grc-Grek/polytonic: [γ’]}}
 - id: lexeme:geiton
   pos: NOUN
+  semantic: [person]  # REVIEW
   feats: {Gender: Masc}
   classes: [long-nominative, third]
   gloss: {en: 'neighbour (a man)'}
@@ -869,31 +898,37 @@ lexemes:
   - {feats: {Tense: Fut}, stem: -γενη, status: listed, statement: {author: 'llm:claude@grc-rules-v1', status: draft}}
 - id: lexeme:glaukon
   pos: PROPN
+  semantic: [person]  # REVIEW
   feats: {Gender: Masc}
   classes: [third]
   gloss: {en: Glaucon (Plato's elder brother)}
   form: Γλαύκων
 - id: lexeme:glotta
   pos: NOUN
+  semantic: [body, saying]  # REVIEW
   gloss: {en: tongue; language}
   form: γλῶττᾰ
 - id: lexeme:gramma
   pos: NOUN
+  semantic: [text, saying]  # REVIEW
   classes: [third-neuter]
   gloss: {en: 'a letter (of the alphabet), a written mark'}
   notes: {en: 'γράμμα, γράμματος (CGCG 4.40). REVIEW: a second neuter in -μα, beside ὄνομα (#58).'}
   form: γρᾰ́μμᾰ
 - id: lexeme:grapho
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}, expects: [text, saying]}}  # REVIEW (katantra#8)
   gloss: {en: to write}
   form: -γρᾰ́φω
 - id: lexeme:gynaikonitis
   pos: NOUN
+  semantic: [place]  # REVIEW
   classes: [delta-stem, third]
   gloss: {en: the women's rooms of a house}
   form: γῠναικωνῑ͂τῐς
 - id: lexeme:gyne
   pos: NOUN
+  semantic: [person]  # REVIEW
   classes: [mobile, third]
   gloss: {en: woman; wife}
   notes: {en: 'Its other forms are built on γυναικ-: of the woman τῆς γυναικός, the women αἱ γυναῖκες.'}
@@ -910,6 +945,7 @@ lexemes:
   form: εἷς
 - id: lexeme:hellen
   pos: NOUN  # REVIEW: a common noun, one of a people (as sk Poľka), not one person's name (ADR 0190)
+  semantic: [person]  # REVIEW
   feats: {Gender: Masc}
   classes: [third]
   gloss: {en: a Greek}
@@ -917,6 +953,7 @@ lexemes:
   form: Ἕλλην
 - id: lexeme:hellenizo
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal]}}  # REVIEW (katantra#8)
   classes: [attic-future, contract]
   gloss: {en: to speak Greek}
   form: -ἑλληνῐ́ζω
@@ -931,6 +968,7 @@ lexemes:
   - {feats: {Case: Dat, Number: Plur}, form: ἡμῖν, status: listed, statement: {author: 'llm:claude@grc-rules-v1', status: draft}}
 - id: lexeme:hemera
   pos: NOUN
+  semantic: [time]  # REVIEW
   gloss: {en: day}
   form: ἡμέρᾱ
 - id: lexeme:hetoimos
@@ -943,6 +981,7 @@ lexemes:
   - {spelled: {grc-Grek/polytonic: [ἕτοιμός]}}
 - id: lexeme:hippokrates
   pos: PROPN
+  semantic: [person]  # REVIEW
   classes: [sigma-name]
   gloss: {en: 'Hippocrates (a young Athenian who wakes Socrates before dawn, in Plato''s Protagoras)'}
   notes: {en: 'Ἱπποκράτης, ὦ Ἱππόκρατες (CGCG 4.65). REVIEW: a second name in -κράτης beside Σωκράτης (#58).'}
@@ -970,12 +1009,14 @@ lexemes:
   - {feats: {Case: Nom, Gender: Fem, Number: Sing}, form: ἥδε, status: listed, statement: {author: 'llm:claude@grc-rules-v1', status: draft}}
 - id: lexeme:hodos
   pos: NOUN
+  semantic: [place]  # REVIEW
   feats: {Gender: Fem}
   gloss: {en: 'road, way, street'}
   notes: {en: 'Feminine, though it ends in -ος: ἡ ὁδός.'}
   form: ὁδός
 - id: lexeme:horao
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}}}  # REVIEW (katantra#8)
   classes: [contract, future-middle, second-aorist]
   gloss: {en: 'to see, look'}
   notes: {en: 'ὅρα, "look!, see!", is its imperative.'}
@@ -1014,6 +1055,7 @@ lexemes:
   - {feats: {Case: 'Nom,Voc', Gender: Masc, Number: Plur}, form: οὗτοι, status: listed, statement: {author: 'llm:claude@grc-rules-v1', status: draft}}
 - id: lexeme:hyios
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: son}
   form: υἱός
 - id: lexeme:hymeis
@@ -1084,6 +1126,7 @@ lexemes:
   form: καί
 - id: lexeme:kalonike
   pos: PROPN
+  semantic: [person]  # REVIEW
   gloss: {en: Calonice (Lysistrata's neighbour)}
   form: Κᾰλονῑ́κη
 - id: lexeme:kata
@@ -1094,6 +1137,7 @@ lexemes:
   form: κᾰτᾰ́
 - id: lexeme:katabaino
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal]}, obl: {pos: [NOUN, PROPN], case: ['lexeme:eis', 'lexeme:epi', 'lexeme:pros', 'lexeme:ek'], expects: [person, place, nature, event]}}  # REVIEW (katantra#8)
   classes: [future-middle, root-aorist]
   gloss: {en: 'to go down (from Athens to the sea, from the hills to the plain)'}
   notes: {en: 'κατέβην, "I went down", is its aorist: one journey, told as done.'}
@@ -1103,6 +1147,7 @@ lexemes:
   - {feats: {Tense: Fut}, stem: κᾰτᾰ-βη, status: listed, statement: {author: 'llm:claude@grc-rules-v1', status: draft}}
 - id: lexeme:katameno
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal]}}  # REVIEW (katantra#8)
   classes: [attic-future, contract, liquid-aorist]
   gloss: {en: 'to stay behind, stay on'}
   notes: {en: 'κατα- and μένω. REVIEW: a third compound whose prefix loses its vowel to the augment (#634).'}
@@ -1113,29 +1158,35 @@ lexemes:
   form: κᾰ́τω
 - id: lexeme:keleuo
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}, expects: [person]}}  # REVIEW (katantra#8)
   gloss: {en: 'to order, tell (someone to do something)'}
   form: -κελεύω
 - id: lexeme:kephalos
   pos: PROPN
+  semantic: [person]  # REVIEW
   gloss: {en: Cephalus (Lysias' father)}
   form: Κέφᾰλος
 - id: lexeme:kometis
   pos: NOUN
+  semantic: [person]  # REVIEW
   classes: [delta-stem, third]
   gloss: {en: a woman of the same village or quarter; neighbour}
   form: κωμῆτῐς
 - id: lexeme:kriton
   pos: PROPN
+  semantic: [person]  # REVIEW
   feats: {Gender: Masc}
   classes: [third]
   gloss: {en: 'Crito (Socrates'' friend, of his age)'}
   form: Κρῐ́των
 - id: lexeme:kyros
   pos: PROPN
+  semantic: [person]  # REVIEW
   gloss: {en: Cyrus (the younger son of Darius II)}
   form: Κῡ͂ρος
 - id: lexeme:lego
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}, expects: [saying]}, iobj: {pos: [NOUN, PROPN], as: {Case: Dat}, expects: [person]}}  # REVIEW (katantra#8)
   classes: [attic-future, contract, second-aorist]
   gloss: {en: 'to say, speak, tell; to mean'}
   form: -λέγω
@@ -1144,11 +1195,13 @@ lexemes:
   - {feats: {Tense: Fut}, stem: -ἐρ, status: listed, statement: {author: 'llm:claude@grc-rules-v1', status: draft}}
 - id: lexeme:lysias
   pos: PROPN
+  semantic: [person]  # REVIEW
   feats: {Gender: Masc}
   gloss: {en: 'Lysias (the Athenian speechwriter, son of Cephalus)'}
   form: Λῡσῐ́ᾱς
 - id: lexeme:lysistrate
   pos: PROPN
+  semantic: [person]  # REVIEW
   gloss: {en: Lysistrata (the Athenian woman of Aristophanes' play)}
   form: Λῡσῐστρᾰ́τη
 - id: lexeme:malista
@@ -1157,6 +1210,7 @@ lexemes:
   form: μᾰ́λῐστᾰ
 - id: lexeme:manthano
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}, expects: [text, saying, event]}}  # REVIEW (katantra#8)
   classes: [future-middle, second-aorist]
   gloss: {en: to learn; to understand}
   form: -μᾰνθᾰ́νω
@@ -1185,12 +1239,14 @@ lexemes:
   form: μέν
 - id: lexeme:meno
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}}}  # REVIEW (katantra#8)
   classes: [attic-future, contract, liquid-aorist]
   gloss: {en: 'to stay, remain; to wait'}
   notes: {en: 'μενῶ, ἔμεινα (CGCG 13.24-13.26, 15.32). REVIEW: a second verb in λ, μ, ν or ρ beside περιμένω (#58).'}
   form: -μένω
 - id: lexeme:menon
   pos: PROPN
+  semantic: [person]  # REVIEW
   feats: {Gender: Masc}
   classes: [third]
   gloss: {en: Meno (a young nobleman from Thessaly)}
@@ -1203,6 +1259,7 @@ lexemes:
   form: μετᾰ́
 - id: lexeme:meter
   pos: NOUN
+  semantic: [person]  # REVIEW
   feats: {Gender: Fem}
   classes: [syncopated, third]
   gloss: {en: mother}
@@ -1312,6 +1369,7 @@ lexemes:
   form: νῦν
 - id: lexeme:nyx
   pos: NOUN
+  semantic: [time]  # REVIEW
   feats: {Gender: Fem}
   classes: [mobile, third]
   gloss: {en: night}
@@ -1326,6 +1384,7 @@ lexemes:
   form: ὦ
 - id: lexeme:oida
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}}}  # REVIEW (katantra#8)
   gloss: {en: to know}
   notes: {en: 'οἶδα is a perfect ("I have seen, and so know") used as a present: οἶδα I know, οἶσθα you know; to know εἰδέναι, knowing εἰδώς. REVIEW: tagged by form, as the treebanks tag it: οἶδα and οἶσθα are both perfects (the owner, 2026-12-20, #266; CGCG 18.23).'}
   form: οἶδᾰ
@@ -1340,10 +1399,12 @@ lexemes:
   form: οἴκᾰδε
 - id: lexeme:oikia
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: house; household}
   form: οἰκῐ́ᾱ
 - id: lexeme:oikidion
   pos: NOUN
+  semantic: [place]  # REVIEW
   gloss: {en: a little house}
   form: οἰκῐ́δῐον
 - id: lexeme:oikogenes
@@ -1358,6 +1419,7 @@ lexemes:
   form: οἴκοι
 - id: lexeme:oiomai
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person]}}  # REVIEW (katantra#8)
   classes: [root-aorist]
   gloss: {en: 'to think, suppose, believe'}
   form: -οἴομαι
@@ -1366,6 +1428,7 @@ lexemes:
   - {feats: {Tense: Fut}, stem: -οἰη, status: listed, statement: {author: 'llm:claude@grc-rules-v1', status: draft}}
 - id: lexeme:onoma
   pos: NOUN
+  semantic: [saying]  # REVIEW
   classes: [third-neuter]
   gloss: {en: name}
   notes: {en: 'τί ὄνομά σοι; "what is your name?", word for word "what name (is there) to you?".'}
@@ -1374,6 +1437,7 @@ lexemes:
   - {spelled: {grc-Grek/polytonic: [ὄνομά]}}
 - id: lexeme:opheilo
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}}, iobj: {pos: [NOUN, PROPN], as: {Case: Dat}, expects: [person]}}  # REVIEW (katantra#8)
   gloss: {en: to owe}
   form: -ὀφείλω
   forms:
@@ -1385,6 +1449,7 @@ lexemes:
   form: ὄπῐσθεν
 - id: lexeme:opisthophylax
   pos: NOUN
+  semantic: [person]  # REVIEW
   feats: {Gender: Masc}
   classes: [kappa-stem, third]
   gloss: {en: a man of the rearguard; (plural) the rearguard}
@@ -1392,6 +1457,7 @@ lexemes:
   readings: {attic: ὀπῐσθοφῠ́λᾰξ}
 - id: lexeme:oros
   pos: NOUN
+  semantic: [place, nature]  # REVIEW
   feats: {Gender: Neut}
   classes: [contract, third-neuter]
   gloss: {en: mountain}
@@ -1399,6 +1465,7 @@ lexemes:
   form: ὄρος
 - id: lexeme:orthros
   pos: NOUN
+  semantic: [time]  # REVIEW
   gloss: {en: 'dawn, the hour before daybreak'}
   form: ὄρθρος
 - id: lexeme:ou
@@ -1429,11 +1496,13 @@ lexemes:
   form: οὖν
 - id: lexeme:paidion
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: 'little child, baby'}
   notes: {en: 'Neuter, like τέκνον: τὸ παιδίον, and so αὐτό, "it".'}
   form: παιδῐ́ον
 - id: lexeme:pais
   pos: NOUN
+  semantic: [person]  # REVIEW
   classes: [delta-stem, mobile, third]
   chooses: [Gender]
   gloss: {en: 'child; boy, girl; son, daughter'}
@@ -1453,6 +1522,7 @@ lexemes:
   form: πᾰρᾰ́
 - id: lexeme:pareimi
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}}}  # REVIEW (katantra#8)
   gloss: {en: 'to be here, be present'}
   form: πᾰ́ρ-ειμῐ
   forms:
@@ -1462,6 +1532,7 @@ lexemes:
   - {feats: {Mood: Ind, Number: Plur, Person: '3', Tense: Pres, VerbForm: Fin}, form: πᾰ́ρεισῐ(ν), status: listed, statement: {author: 'llm:claude@grc-rules-v1', status: draft}}
 - id: lexeme:parysatis
   pos: PROPN
+  semantic: [person]  # REVIEW
   classes: [delta-stem, third]
   gloss: {en: 'Parysatis (Darius'' queen, mother of Cyrus)'}
   form: Πᾰρῠ́σᾰτῐς
@@ -1476,6 +1547,7 @@ lexemes:
   - {feats: {Case: 'Nom,Voc', Gender: Masc, Number: Plur}, form: πᾰ́ντες, status: listed, statement: {author: 'llm:claude@grc-rules-v1', status: draft}}
 - id: lexeme:pater
   pos: NOUN
+  semantic: [person]  # REVIEW
   feats: {Gender: Masc}
   classes: [syncopated, third]
   gloss: {en: father}
@@ -1485,6 +1557,7 @@ lexemes:
   - {feats: {Case: Voc, Number: Sing}, form: πᾰ́τερ, status: listed, statement: {author: 'llm:claude@grc-rules-v1', status: draft}}
 - id: lexeme:peiraieus
   pos: PROPN
+  semantic: [place]  # REVIEW
   feats: {Gender: Masc}
   gloss: {en: the Piraeus (the harbour town of Athens)}
   notes: {en: 'To the Piraeus: εἰς Πειραιᾶ, usually without the article.'}
@@ -1519,19 +1592,23 @@ lexemes:
   - {none: true}  # REVIEW: no rule writes a perfect; the verb's stored form stands for it
 - id: lexeme:perimeno
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}}}  # REVIEW (katantra#8)
   classes: [attic-future, contract, liquid-aorist]
   gloss: {en: to wait (for)}
   form: περῐ-μένω
 - id: lexeme:peripatos
   pos: NOUN
+  semantic: [event]  # REVIEW
   gloss: {en: a walk; a stroll}
   form: περῐ́πᾰτος
 - id: lexeme:phaidros
   pos: PROPN
+  semantic: [person]  # REVIEW
   gloss: {en: 'Phaedrus (a young Athenian, Socrates'' friend)'}
   form: Φαῖδρος
 - id: lexeme:phemi
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person]}}  # REVIEW (katantra#8)
   gloss: {en: to say}
   notes: {en: 'ἔφη, "he said" or "she said", often stands inside the words it reports: οὗτος, ἔφη, ὄπισθεν προσέρχεται.'}
   form: φημί
@@ -1539,11 +1616,13 @@ lexemes:
   - {feats: {Aspect: Imp, Mood: Ind, Number: Sing, Person: '3', Tense: Past, VerbForm: Fin}, form: ἔφη, status: listed, statement: {author: 'llm:claude@grc-rules-v1', status: draft}}
 - id: lexeme:philos
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: friend; (as an adjective) dear}
   notes: {en: 'ὦ φίλε, "my friend", is how Socrates greets a friend: ὦ φίλε Φαῖδρε.'}
   form: φῐ́λος
 - id: lexeme:phylax
   pos: NOUN
+  semantic: [person]  # REVIEW
   feats: {Gender: Masc}
   classes: [kappa-stem, third]
   gloss: {en: 'guard, watchman'}
@@ -1562,15 +1641,18 @@ lexemes:
   form: ποῖ
 - id: lexeme:polemarchos
   pos: PROPN
+  semantic: [person]  # REVIEW
   gloss: {en: 'Polemarchus (Cephalus'' son, Lysias'' brother)'}
   form: Πολέμᾰρχος
 - id: lexeme:polites
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: citizen}
   notes: {en: 'πολίτης, ὦ πολῖτα (CGCG 4.8-4.12). REVIEW: a second noun in -της, beside στρατιώτης (#58).'}
   form: πολῑ́της
 - id: lexeme:poreuomai
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal]}}  # REVIEW (katantra#8)
   classes: [root-aorist]
   gloss: {en: 'to go, travel, walk'}
   notes: {en: 'A middle verb: its endings are -ομαι, -ῃ (or -ει), -εται, but it means a plain "I go".'}
@@ -1613,6 +1695,7 @@ lexemes:
   form: πρός
 - id: lexeme:proserchomai
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal]}}  # REVIEW (katantra#8)
   classes: [second-aorist]
   gloss: {en: 'to come up to, come near'}
   notes: {en: 'πρόσελθε, "come here!", is its aorist imperative: one act of coming, not a habit.'}
@@ -1642,6 +1725,7 @@ lexemes:
   - {none: true}  # REVIEW: no rule writes another participle yet (a stored form stands for it: εἰδώς)
 - id: lexeme:pyr
   pos: NOUN
+  semantic: [nature]  # REVIEW
   feats: {Gender: Neut}
   gloss: {en: fire}
   notes: {en: 'REVIEW (#225): a second neuter that is its own stem beside ἄστυ (τὸ πῦρ, τοῦ πυρός: CGCG 4.40).'}
@@ -1652,11 +1736,13 @@ lexemes:
   - {feats: {Case: Dat, Number: Sing}, form: πῠρί, status: listed, statement: {author: 'llm:claude@grc-225-v1', status: draft}}
 - id: lexeme:skythropazo
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: 'to look sullen, scowl'}
   form: -σκῠθρωπᾰ́ζω
   readings: {attic: σκῠθρωπᾰ́ζω}
 - id: lexeme:sokrates
   pos: PROPN
+  semantic: [person]  # REVIEW
   classes: [sigma-name]
   gloss: {en: 'Socrates (the Athenian philosopher, 469–399 BCE)'}
   form: Σωκρᾰ́της
@@ -1671,6 +1757,7 @@ lexemes:
   form: σφόδρᾰ
 - id: lexeme:stratiotes
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: soldier}
   form: στρᾰτῐώτης
 - id: lexeme:sy
@@ -1684,6 +1771,7 @@ lexemes:
   - {feats: {Case: Gen, Number: Sing}, form: σου, status: listed, enclitic: true, statement: {author: 'llm:claude@grc-closed-first-v1', status: draft}}  # CGCG 7.1, the enclitic form
 - id: lexeme:syntaratto
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}}}  # REVIEW (katantra#8)
   gloss: {en: 'to throw into confusion, upset'}
   notes: {en: 'συ^ντετάραξαι, "you have been upset" (you are upset), is its perfect.'}
   form: σῠν-τᾰρᾰ́ττω
@@ -1697,6 +1785,7 @@ lexemes:
   form: τᾰ́χᾰ
 - id: lexeme:teichos
   pos: NOUN
+  semantic: [place, artefact]  # REVIEW
   feats: {Gender: Neut}
   classes: [contract, third-neuter]
   gloss: {en: wall; the city walls}
@@ -1705,6 +1794,7 @@ lexemes:
   readings: {attic: τεῖχος}
 - id: lexeme:teknon
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: child}
   notes: {en: 'τέκνον is neuter: τὸ τέκνον. A mother calls her child, or an older woman a younger one, ὦ τέκνον.'}
   form: τέκνον
@@ -1720,19 +1810,23 @@ lexemes:
   form: τέττᾰρες
 - id: lexeme:thalatta
   pos: NOUN
+  semantic: [place, nature]  # REVIEW
   gloss: {en: the sea}
   notes: {en: Attic θάλαττα; most other Greek says θάλασσα.}
   form: θᾰ́λᾰττᾰ
 - id: lexeme:theches
   pos: PROPN
+  semantic: [place]  # REVIEW
   gloss: {en: 'Theches (a mountain near Trapezus, on the Black Sea)'}
   form: Θήχης
 - id: lexeme:thelazo
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}, expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: 'to nurse, breastfeed'}
   form: -θηλᾰ́ζω
 - id: lexeme:theo
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal]}}  # REVIEW (katantra#8)
   classes: [future-middle]
   gloss: {en: to run}
   form: -θέω
@@ -1741,12 +1835,14 @@ lexemes:
   - {feats: {Tense: Fut}, stem: -θευ, status: listed, statement: {author: 'llm:claude@grc-rules-v1', status: draft}}
 - id: lexeme:theos
   pos: NOUN
+  semantic: [person]  # REVIEW
   gloss: {en: god}
   form: θεός
   forms:
   - {feats: {Case: Voc, Number: Sing}, form: θεός, status: listed, statement: {author: 'llm:claude@grc-rules-v1', status: draft}}
 - id: lexeme:thygater
   pos: NOUN
+  semantic: [person]  # REVIEW
   feats: {Gender: Fem}
   classes: [syncopated, third]
   gloss: {en: daughter}
@@ -1756,6 +1852,7 @@ lexemes:
   - {feats: {Case: Voc, Number: Sing}, form: θῠ́γᾰτερ, status: listed, statement: {author: 'llm:claude@grc-rules-v1', status: draft}}
 - id: lexeme:timao
   pos: VERB
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}, expects: [person, animal, place]}}  # REVIEW (katantra#8)
   classes: [contract]
   gloss: {en: 'to honour, respect'}
   notes: {en: 'REVIEW: a verb in -άω beside βοάω and ὁράω (CGCG 12.15; #634).'}
@@ -1787,6 +1884,7 @@ lexemes:
   - {feats: {Case: 'Acc,Nom,Voc', Gender: Neut, Number: Sing}, form: τῐ̀, status: listed, statement: {author: 'llm:claude@grc-rules-v1', status: draft}}
 - id: lexeme:trapeza
   pos: NOUN
+  semantic: [artefact]  # REVIEW
   gloss: {en: table}
   notes: {en: 'REVIEW: a third noun in short -ᾰ beside θάλαττα and γλῶττα (CGCG 4.3-4.5; #634).'}
   form: τρᾰ́πεζᾰ
@@ -1839,5 +1937,6 @@ lexemes:
   - {form: ον, base: {endsIn: '{OS}*ν'}}  # REVIEW: rule:grc-second-neuter|sg (CGCG 4.24)
 - id: lexeme:xanthippe
   pos: PROPN
+  semantic: [person]  # REVIEW
   gloss: {en: Xanthippe (Socrates' wife)}
   form: Ξᾰνθῐ́ππη

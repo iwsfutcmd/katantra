@@ -1404,6 +1404,24 @@
                   }
                 }
               }
+            },
+            {
+              "type": "object",
+              "required": [
+                "starts"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "starts": {
+                  "description": "Lexemes that, merged onto a word of this part of speech, begin a clause with it (hbo a verb with vav: וַיֹּאמֶר).",
+                  "type": "array",
+                  "minItems": 1,
+                  "uniqueItems": true,
+                  "items": {
+                    "$ref": "common.schema.json#/$defs/LexemeId"
+                  }
+                }
+              }
             }
           ]
         },
