@@ -24,6 +24,12 @@ QUICKJS = importlib.util.find_spec("quickjs") is not None
 
 
 class TablesTest(unittest.TestCase):
+    def test_completed_paradigms_reach_the_tables(self) -> None:
+        self.assertEqual({w.form for w in Tables(DIST / "tables/es").forms("hay")}, {"hay", "había", "habrá"})
+        self.assertTrue(any(w.lexeme == "neveshtan" for w in Tables(DIST / "tables/fa").analyse("ننویس")))
+        self.assertTrue(any(w.lexeme == "ahmad" for w in Tables(DIST / "tables/arb").analyse("أحمد")))
+        self.assertTrue(any(w.lexeme == "mayim" for w in Tables(DIST / "tables/hbo").analyse("מים")))
+
     def test_one_word_in_two_scripts(self) -> None:
         tables = Tables(DIST / "tables/uz")
         for text in ("китобим", "kitobim"):
