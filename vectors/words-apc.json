@@ -1,0 +1,382 @@
+{
+ "$comment": "The dual on two singular stems, and none on a noun without a singular, one not counted, or a stem in a long vowel.",
+ "vectors": [
+  {
+   "id": "words/apc/sa3a",
+   "op": "words",
+   "args": {
+    "lang": "apc",
+    "lexeme": "sa3a"
+   },
+   "expected": {
+    "truncated": false,
+    "words": [
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:sa3a"
+       },
+       {
+        "lexeme": "lexeme:dual"
+       }
+      ],
+      "realisation": {
+       "form": "سَاعْتٜ+ين"
+      }
+     },
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:sa3a"
+       },
+       {
+        "lexeme": "lexeme:sg"
+       }
+      ],
+      "realisation": {
+       "form": "سَاعَة"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "words/apc/mefte7",
+   "op": "words",
+   "args": {
+    "lang": "apc",
+    "lexeme": "mefte7"
+   },
+   "expected": {
+    "truncated": false,
+    "words": [
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:mefte7"
+       },
+       {
+        "lexeme": "lexeme:dual"
+       }
+      ],
+      "realisation": {
+       "form": "مِفْتٜاحٜ+ين"
+      }
+     },
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:mefte7"
+       },
+       {
+        "lexeme": "lexeme:pl.noun"
+       }
+      ],
+      "realisation": {
+       "form": "مْفٜاتِيح"
+      }
+     },
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:mefte7"
+       },
+       {
+        "lexeme": "lexeme:sg"
+       }
+      ],
+      "realisation": {
+       "form": "مِفْتٜاح"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "words/apc/wlad",
+   "op": "words",
+   "args": {
+    "lang": "apc",
+    "lexeme": "wlad"
+   },
+   "expected": {
+    "truncated": false,
+    "words": [
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:wlad"
+       },
+       {
+        "lexeme": "lexeme:pl.noun"
+       }
+      ],
+      "realisation": {
+       "form": "وْلَاد"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "words/apc/ruz",
+   "op": "words",
+   "args": {
+    "lang": "apc",
+    "lexeme": "ruz"
+   },
+   "expected": {
+    "truncated": false,
+    "words": [
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ruz"
+       },
+       {
+        "lexeme": "lexeme:dual"
+       }
+      ],
+      "realisation": {
+       "form": "رُزّٜ+ين"
+      }
+     },
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ruz"
+       },
+       {
+        "lexeme": "lexeme:sg"
+       }
+      ],
+      "realisation": {
+       "form": "رُزّ"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "words/apc/ghada",
+   "op": "words",
+   "args": {
+    "lang": "apc",
+    "lexeme": "ghada"
+   },
+   "expected": {
+    "truncated": false,
+    "words": [
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ghada"
+       },
+       {
+        "lexeme": "lexeme:sg"
+       }
+      ],
+      "realisation": {
+       "form": "غَدَا"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "words/apc/jeddo",
+   "op": "words",
+   "args": {
+    "lang": "apc",
+    "lexeme": "jeddo"
+   },
+   "expected": {
+    "truncated": false,
+    "words": [
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:jeddo"
+       },
+       {
+        "lexeme": "lexeme:sg"
+       }
+      ],
+      "realisation": {
+       "form": "جِدُّو"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "words/apc/musi2a",
+   "op": "words",
+   "args": {
+    "lang": "apc",
+    "lexeme": "musi2a"
+   },
+   "expected": {
+    "truncated": false,
+    "words": [
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:musi2a"
+       },
+       {
+        "lexeme": "lexeme:sg"
+       }
+      ],
+      "realisation": {
+       "form": "مُوسِيقَى"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "words/apc/basal",
+   "op": "words",
+   "args": {
+    "lang": "apc",
+    "lexeme": "basal"
+   },
+   "expected": {
+    "truncated": false,
+    "words": [
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:basal"
+       },
+       {
+        "lexeme": "lexeme:dual"
+       }
+      ],
+      "realisation": {
+       "form": "بَصَلٜ+ين"
+      }
+     },
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:basal"
+       },
+       {
+        "lexeme": "lexeme:sg"
+       }
+      ],
+      "realisation": {
+       "form": "بَصَل"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "words/apc/khamis",
+   "op": "words",
+   "args": {
+    "lang": "apc",
+    "lexeme": "khamis"
+   },
+   "expected": {
+    "truncated": false,
+    "words": [
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:khamis"
+       },
+       {
+        "lexeme": "lexeme:dual"
+       }
+      ],
+      "realisation": {
+       "form": "خَمِيسٜ+ين"
+      }
+     },
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:khamis"
+       },
+       {
+        "lexeme": "lexeme:sg"
+       }
+      ],
+      "realisation": {
+       "form": "خَمِيس"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "words/apc/3arabe",
+   "op": "words",
+   "args": {
+    "lang": "apc",
+    "lexeme": "3arabe"
+   },
+   "expected": {
+    "truncated": false,
+    "words": [
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:3arabe"
+       },
+       {
+        "lexeme": "lexeme:dual"
+       }
+      ],
+      "realisation": {
+       "form": "عَرَبْيٜ+ين"
+      }
+     },
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:3arabe"
+       },
+       {
+        "lexeme": "lexeme:sg"
+       }
+      ],
+      "realisation": {
+       "form": "عَرَبِي"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "words/apc/hawa",
+   "op": "words",
+   "args": {
+    "lang": "apc",
+    "lexeme": "hawa"
+   },
+   "expected": {
+    "truncated": false,
+    "words": [
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:hawa"
+       },
+       {
+        "lexeme": "lexeme:sg"
+       }
+      ],
+      "realisation": {
+       "form": "هَوَا"
+      }
+     }
+    ]
+   }
+  }
+ ]
+}

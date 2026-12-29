@@ -807,9 +807,13 @@ lexemes:
   form: "د\u065dولَار"
 - id: lexeme:dual
   realises: {Number: Dual}
+  'on': {at: after, pos: [NOUN]}
   gloss: {en: '-en: two (on a noun)'}
   notes: {en: 'yom becomes yomen, two days; sa3a becomes sa3ten, two hours. Arabic script: ين (يومين; ساعتين, with the ة as ت).'}
   allomorphs:
+  - {none: true, after: {class: plural-only}}  # REVIEW as for sg
+  - {none: true, after: {endsIn: ".\u064E[اى]"}}  # after a stem's long a: what the dual is there is open (ghada, dawa, teta), and kahraba and musi2a have none (the owner, 2026-12-29)
+  - {none: true, after: {endsIn: ".\u064F\u0651و"}}  # nor after a long o (jeddo): open
   - {form: "ـ\u065cين", spelled: {apc-Arab/standard: [ين], apc-Latn/arabizi: [en]}}  # -en (Kline p. 19-20: dolaren, sinten)
 - id: lexeme:ebn
   pos: NOUN
