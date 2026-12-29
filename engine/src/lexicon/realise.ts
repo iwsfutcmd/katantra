@@ -2668,7 +2668,7 @@ export const realiseToken = (lang: CompiledLanguage, given: readonly WrittenLexe
       if (rival.form !== own && !rivals.some((r) => r.atom === rival.atom && r.form === rival.form)) rivals.push(rival);
     };
     settled.value.picked.forEach((a, k) => {
-      if (a === undefined || k === baseAt) return;
+      if (a === undefined) return;
       const lexeme = lexemes[k] as Lexeme;
       const atom = allomorphAtom(lexeme, a);
       for (const other of choosable(lexeme)) {
