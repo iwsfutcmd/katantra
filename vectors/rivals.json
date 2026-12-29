@@ -1,0 +1,78 @@
+{
+ "$comment": "A base chosen by its context can have rivals too. These forms illustrate other choices, including mistakes.",
+ "vectors": [
+  {
+   "id": "rivals/fa/budan",
+   "op": "realise-token",
+   "args": {
+    "lang": "fa",
+    "lexemes": [
+     {
+      "lexeme": "lexeme:budan",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:pres"
+     },
+     {
+      "lexeme": "lexeme:1pl"
+     }
+    ],
+    "rivals": true
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "هَستْ+یم",
+     "rivals": [
+      {
+       "atom": "lexeme:budan|before.startsIn=.*",
+       "form": "ستْ+یم"
+      },
+      {
+       "atom": "lexeme:budan|before.startsIn=.*",
+       "form": "اَستْ+یم"
+      },
+      {
+       "atom": "lexeme:1pl|else",
+       "form": "هَستْ+\u200cایم"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "id": "rivals/hbo/mah",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "lexemes": [
+     {
+      "lexeme": "lexeme:mah"
+     }
+    ],
+    "rivals": true
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "מַ֫ה",
+     "rivals": [
+      {
+       "atom": "lexeme:mah|else",
+       "form": "מֶ֫ה"
+      },
+      {
+       "atom": "lexeme:mah|else",
+       "form": "מָ֫ה"
+      },
+      {
+       "atom": "rule:hbo-stress|stress",
+       "form": "מַה"
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

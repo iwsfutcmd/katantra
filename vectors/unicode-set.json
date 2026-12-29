@@ -130,6 +130,42 @@
     "set": "abc"
    },
    "error": "Not a UnicodeSet"
+  },
+  {
+   "id": "unicode-set/string-braced-escapes",
+   "op": "unicode-set",
+   "args": {
+    "set": "[{a\\u{301}} {x\\x{1F600}} {a\\}b}]"
+   },
+   "expected": [
+    "á",
+    "x😀",
+    "a}b"
+   ]
+  },
+  {
+   "id": "unicode-set/unclosed-escape",
+   "op": "unicode-set",
+   "args": {
+    "set": "[\\x{41]"
+   },
+   "error": "Unclosed escape"
+  },
+  {
+   "id": "unicode-set/unclosed-string",
+   "op": "unicode-set",
+   "args": {
+    "set": "[{a\\u{301}]"
+   },
+   "error": "Unclosed {string}"
+  },
+  {
+   "id": "unicode-set/dangling-backslash",
+   "op": "unicode-set",
+   "args": {
+    "set": "[a\\]"
+   },
+   "error": "Dangling backslash"
   }
  ]
 }
