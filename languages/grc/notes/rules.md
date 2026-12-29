@@ -386,3 +386,9 @@ The class-chosen cells (134) are #102's patterns, left to the gate pool.
 
 UD's `Deixis` says it: ὅδε is near, οὗτος in between (van Emde Boas et al. 2019, pp. 352-353); ἐκεῖνος, far, is not in the lexicon. English this takes both. ἐνταῦθα, here or there, states no
 distance, and neither does δεῦρο, to here: they differ in motion, and a distance stated on one would let each stand for the other. REVIEW.
+
+## Gender chosen on a noun
+
+The only noun here that chooses its gender is παῖς (ὁ παῖς, ἡ παῖς). Its two choices are `masc` and `fem`.
+Neuter nouns such as ἄστυ already have their gender. The zero `neut` remains available to adjectives,
+determiners, pronouns and participles. REVIEW if another noun with a choice of gender is added.

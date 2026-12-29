@@ -648,6 +648,7 @@ lexemes:
   selects: [ptc-v, ptc]
   gloss: {en: '-ôṯ: several women, several feminine things (an adjective, a participle)'}
   allomorphs:
+  - {form: "ـ\u05BCו\u05B9ת", after: {class: gentilic}}  # REVIEW: its yod doubled, as in `fs`: הָעִבְרִיֹּת (Ex 1:19)
   - {form: "ـו\u05B9ת"}
 - id: lexeme:fp.verb
   realises: {Gender: Fem, Number: Plur}
@@ -1428,6 +1429,8 @@ lexemes:
   selects: [ptc-v, ptc]
   gloss: {en: '-îm: several (an adjective, a participle)'}
   allomorphs:
+  - {form: "ם", after: {class: gentilic}}  # as `pl` after a gentilic (the owner, 2026-12-29): עִבְרִים
+  - {form: "ـ\u05B4\u05BCים", after: {class: gentilic}, free: true}  # הָעִבְרִיִּים (Ex 3:18)
   - {form: "ـ\u05B4ים"}
 - id: lexeme:mp.verb
   realises: {Gender: Masc, Number: Plur}

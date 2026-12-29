@@ -2166,7 +2166,9 @@ export interface ParadigmMerge {
  * bring values of its category's `dimensions` (language.yaml), merged onto it with no `on` refusing, no value brought
  * twice and nothing still to be met. Found from the bare base by filling what it still needs (`missing`), then from
  * each complete word by adding a lexeme that brings a value it has none of (a plural, a possessive, a negative) and
- * filling again. Lexemes that bring nothing (a clitic of its own) are left out: they make no cell. The words are
+ * filling again. Lexemes that bring nothing (a clitic of its own) are left out: they make no cell. A feature the base
+ * leaves to its tokens (`chooses`) is brought first as well as last, since what the base stores may hang on it (arb
+ * talib's plural ṭullāb is its masculine's). The words are
  * in the order found; `truncated` where the search stopped at its budget.
  */
 export const paradigmMerges = (
@@ -2178,7 +2180,8 @@ export const paradigmMerges = (
   const baseLexeme = lang.lexemes.get(lexemeId(base));
   if (baseLexeme === undefined) return { merges: [], truncated: false };
   const pos = baseLexeme.pos;
-  const allowed = new Set(dimensions);
+  const chooses = baseLexeme.chooses ?? [];
+  const allowed = new Set([...dimensions, ...chooses]);
   const pool = [...lang.lexemes.values()]
     .filter(
       (l) =>
@@ -2203,7 +2206,7 @@ export const paradigmMerges = (
     const { cell, missing } = word.value;
     const fits = (l: Lexeme): boolean => !chosen.includes(l) && Object.keys(l.realises ?? {}).every((f) => cell[f] === undefined);
     if (missing.length > 0) {
-      for (const l of pool) if (advances(word.value, l) && fits(l)) visit([...chosen, l]);
+      for (const l of pool) if ((advances(word.value, l) || chooses.some((f) => l.realises?.[f] !== undefined)) && fits(l)) visit([...chosen, l]);
       return;
     }
     if (chosen.length > 0 && !found.has(key)) {
