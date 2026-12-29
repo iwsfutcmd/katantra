@@ -1062,7 +1062,7 @@
     "form": "gaṇpatī=cī"
    },
    "expected": {
-    "spelling": "gaṇpatīcī",
+    "spelling": "gaṇpatīčī",
     "alternatives": []
    },
    "note": "u10: गणपतीची पूजा. -चा agrees with पूजा (feminine): -ची (pp. 49-51)."
@@ -1088,7 +1088,7 @@
     "form": "t_yā=c_yā=kaḍe"
    },
    "expected": {
-    "spelling": "tyācyākaḍe",
+    "spelling": "tyāčyākaḍe",
     "alternatives": []
    },
    "note": "cf06: -चा in its oblique -च्या before -कडे, at someone's."
@@ -1586,6 +1586,108 @@
     "alternatives": []
    },
    "note": "मी: the direct case (Dhongade & Wali 2009). REVIEW."
+  },
+  {
+   "id": "spell/mr/latin/affricate/old",
+   "op": "spell",
+   "args": {
+    "orthography": "mr-Latn/transcription",
+    "form": "jun+ā"
+   },
+   "expected": {
+    "spelling": "junā",
+    "alternatives": []
+   },
+   "note": "The alveolar j (jun 'old' beside ǰun 'June'): Dhongade & Wali 2009, p. 13. REVIEW."
+  },
+  {
+   "id": "spell/mr/latin/affricate/four",
+   "op": "spell",
+   "args": {
+    "orthography": "mr-Latn/transcription",
+    "form": "čār"
+   },
+   "expected": {
+    "spelling": "čār",
+    "alternatives": []
+   },
+   "note": "The palatal, listed on the word: čar 'four' beside car 'graze' (p. 13)."
+  },
+  {
+   "id": "spell/mr/deva/affricate/four",
+   "op": "spell",
+   "args": {
+    "orthography": "mr-Deva/standard",
+    "form": "čār"
+   },
+   "expected": {
+    "spelling": "चार",
+    "alternatives": []
+   },
+   "note": "Devanagari writes both as one letter."
+  },
+  {
+   "id": "spell/mr/latin/affricate/my-m",
+   "op": "spell",
+   "args": {
+    "orthography": "mr-Latn/transcription",
+    "form": "mājh+ā"
+   },
+   "expected": {
+    "spelling": "mājhā",
+    "alternatives": []
+   }
+  },
+  {
+   "id": "spell/mr/latin/affricate/my-f",
+   "op": "spell",
+   "args": {
+    "orthography": "mr-Latn/transcription",
+    "form": "mājh+ī"
+   },
+   "expected": {
+    "spelling": "māǰhī",
+    "alternatives": []
+   },
+   "note": "Only the palatal stands before i (Berntsen & Nimbkar 1975, p. 9; Dhongade & Wali 2009, p. 48)."
+  },
+  {
+   "id": "spell/mr/latin/affricate/my-n",
+   "op": "spell",
+   "args": {
+    "orthography": "mr-Latn/transcription",
+    "form": "mājh+e"
+   },
+   "expected": {
+    "spelling": "mājhe",
+    "alternatives": []
+   },
+   "note": "Before e it is free, and the word's own is written (majhe, p. 48)."
+  },
+  {
+   "id": "spell/mr/latin/affricate/small",
+   "op": "spell",
+   "args": {
+    "orthography": "mr-Latn/transcription",
+    "form": "choṭ+ā"
+   },
+   "expected": {
+    "spelling": "čhoṭā",
+    "alternatives": []
+   },
+   "note": "Aspirated without voice, it is palatal alone (p. 13)."
+  },
+  {
+   "id": "spell/mr/deva/affricate/meal",
+   "op": "spell",
+   "args": {
+    "orthography": "mr-Deva/standard",
+    "form": "ǰevaṇ"
+   },
+   "expected": {
+    "spelling": "जेवण",
+    "alternatives": []
+   }
   }
  ]
 }

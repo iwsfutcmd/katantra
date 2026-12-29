@@ -32,7 +32,7 @@ Options of `realise-token`, `realise`, `paradigm`, `token-morphs`, `find-heads` 
 (`realise-phrase` takes `blocking` alone): `strict` (a cell no rule speaks of is refused, not given the bare
 stem), `blocking: false` (as if no form were listed: *goed*), `pinned: false`, `spellings: false` (pass over forms that
 state a spelling only), `word` (one word of a phrase, from 0), `next` and `nextText` (the word after it), `context`,
-`variant`, `unsaid`, `rivals` (`realise-token`: the word with each of its endings or sound changes come out otherwise). `RealiseOptions` in the engine describes each.
+`variant`, `unsaid`, `rivals` (`realise-token`: the word with a different allomorph of its base or an affix, or with a sound change omitted). `RealiseOptions` in the engine describes each.
 
 ## Phrases
 

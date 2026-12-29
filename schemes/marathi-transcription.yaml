@@ -31,3 +31,27 @@ lang: mr-Latn
 latin: mr-Latn/transcription
 # Devanagari's letters line up with the sounds but for the schwa: one reading over the word.
 ruby: word
+rewrites:
+  # How a reading is said: Dhongade & Wali 2009, pp. 9-16. Vowel length is a matter of spelling, not of speech (pp. 9-10);
+  # ṣ is said ś, and ñ n (pp. 10, 15). The anusvara before a stop or a nasal is the nasal said
+  # where that is, and before v a w (kiwwa). What it is before s and ś (mulāṁsāṭhī) they do not say, so such a word is refused. No stress: they give rules for it (pp. 18-20), by the syllable's weight and its place,
+  # that are not stated here yet. REVIEW.
+  ipa:
+    takes:
+      pieces: "({V}|{C}|ṁ[kgcčjǰṭḍtdpbnmv])"
+      else: a word of the transcription, an anusvara only before a stop, n, m or v
+    sets:
+      V: "[aāiīuūeoêô]"
+      C: "[kgṅcčjǰñṭḍṇtdnpbmyrlvśṣshḷ]"
+    rules:
+      - { find: "ṁ", before: "[kg]", to: ŋ }
+      - { find: "ṁ", before: "[čǰcjtdn]", to: n }
+      - { find: "ṁ", before: "[ṭḍ]", to: ɳ }
+      - { find: "ṁ", before: "[pbm]", to: m }
+      - { find: "ṁ", before: "v", to: w }
+      - { find: "h", after: "[kcčṭtp]", to: ʰ }
+      - { find: "h", after: "[gjǰḍdbmnṇrlvy]", to: ʱ }
+      - find: "({V}|{C})"
+        map:
+          { a: ə, ā: a, ī: i, ū: u, ê: æ, ô: ɔ, g: ɡ, "ṅ": ŋ, c: ts, č: tʃ, j: dz, ǰ: dʒ, ñ: n, "ṭ": ʈ, "ḍ": ɖ, "ṇ": ɳ,
+            t: t̪, d: d̪, y: j, r: ɾ, v: w, ś: ʃ, "ṣ": ʃ, h: ɦ, "ḷ": ɭ }

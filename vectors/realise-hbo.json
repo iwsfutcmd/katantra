@@ -25253,6 +25253,1195 @@
     }
    },
    "note": "tišmərîhû: after the ending -î 'him' is -hû, as after -û (JM § 61-62)."
+  },
+  {
+   "id": "realise/hbo/naa/alah/ipf",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:impf-3fp"
+     },
+     {
+      "lexeme": "lexeme:alah",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:yiqtol"
+     },
+     {
+      "lexeme": "lexeme:fp.verb"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "תַ+עֲלֶ֫י+נָה",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ]
+    }
+   },
+   "note": "The feminine plural -nâ: -ênâ, never the apocopated stem (§ 79c, p. 189). Joüon & Muraoka 2011. REVIEW (#38)."
+  },
+  {
+   "id": "realise/hbo/naa/alah/jus",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:impf-3fp"
+     },
+     {
+      "lexeme": "lexeme:alah",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:jus"
+     },
+     {
+      "lexeme": "lexeme:fp.verb"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "תַ+עֲלֶ֫י+נָה",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ]
+    }
+   },
+   "note": "The feminine plural -nâ: -ênâ, never the apocopated stem (§ 79c, p. 189). Joüon & Muraoka 2011. REVIEW (#38)."
+  },
+  {
+   "id": "realise/hbo/naa/alah/jus-last",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:impf-3fp"
+     },
+     {
+      "lexeme": "lexeme:alah",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:fp.verb"
+     },
+     {
+      "lexeme": "lexeme:jus"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "תַ+עֲלֶ֫י+נָה",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ]
+    }
+   },
+   "note": "The feminine plural -nâ: -ênâ, never the apocopated stem (§ 79c, p. 189). Joüon & Muraoka 2011. REVIEW (#38)."
+  },
+  {
+   "id": "realise/hbo/naa/alah/wayy",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:wayyiqtol"
+     },
+     {
+      "lexeme": "lexeme:impf-3fp"
+     },
+     {
+      "lexeme": "lexeme:alah",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:fp.verb"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "וַ+תַּ+עֲלֶ֫י+נָה",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-wayyiqtol",
+       "branch": "double"
+      },
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ]
+    }
+   },
+   "note": "The feminine plural -nâ: -ênâ, never the apocopated stem (§ 79c, p. 189). Joüon & Muraoka 2011. REVIEW (#38)."
+  },
+  {
+   "id": "realise/hbo/naa/alah/impv",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:alah",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:impv"
+     },
+     {
+      "lexeme": "lexeme:fp.verb"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "עֲלֶ֫י+נָה",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ]
+    }
+   },
+   "note": "The feminine plural -nâ: -ênâ, never the apocopated stem (§ 79c, p. 189). Joüon & Muraoka 2011. REVIEW (#38)."
+  },
+  {
+   "id": "realise/hbo/naa/shuv/ipf",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:impf-3fp"
+     },
+     {
+      "lexeme": "lexeme:shuv",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:yiqtol"
+     },
+     {
+      "lexeme": "lexeme:fp.verb"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "תָ+שֹׁ֫בְ+נָה",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ]
+    }
+   },
+   "note": "The feminine plural -nâ: ō in the closed stressed syllable, whatever the mood (§ 80b-c, pp. 196-197). Joüon & Muraoka 2011. REVIEW (#38)."
+  },
+  {
+   "id": "realise/hbo/naa/shuv/jus",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:impf-3fp"
+     },
+     {
+      "lexeme": "lexeme:shuv",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:jus"
+     },
+     {
+      "lexeme": "lexeme:fp.verb"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "תָ+שֹׁ֫בְ+נָה",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ]
+    }
+   },
+   "note": "The feminine plural -nâ: ō in the closed stressed syllable, whatever the mood (§ 80b-c, pp. 196-197). Joüon & Muraoka 2011. REVIEW (#38)."
+  },
+  {
+   "id": "realise/hbo/naa/shuv/jus-last",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:impf-3fp"
+     },
+     {
+      "lexeme": "lexeme:shuv",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:fp.verb"
+     },
+     {
+      "lexeme": "lexeme:jus"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "תָ+שֹׁ֫בְ+נָה",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ]
+    }
+   },
+   "note": "The feminine plural -nâ: ō in the closed stressed syllable, whatever the mood (§ 80b-c, pp. 196-197). Joüon & Muraoka 2011. REVIEW (#38)."
+  },
+  {
+   "id": "realise/hbo/naa/shuv/wayy",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:wayyiqtol"
+     },
+     {
+      "lexeme": "lexeme:impf-3fp"
+     },
+     {
+      "lexeme": "lexeme:shuv",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:fp.verb"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "וַ+תָּ+שֹׁ֫בְ+נָה",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-wayyiqtol",
+       "branch": "double"
+      },
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ]
+    }
+   },
+   "note": "The feminine plural -nâ: ō in the closed stressed syllable, whatever the mood (§ 80b-c, pp. 196-197). Joüon & Muraoka 2011. REVIEW (#38)."
+  },
+  {
+   "id": "realise/hbo/naa/shuv/impv",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:shuv",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:impv"
+     },
+     {
+      "lexeme": "lexeme:fp.verb"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "שֹׁ֫בְ+נָה",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ]
+    }
+   },
+   "note": "The feminine plural -nâ: ō in the closed stressed syllable, whatever the mood (§ 80b-c, pp. 196-197). Joüon & Muraoka 2011. REVIEW (#38)."
+  },
+  {
+   "id": "realise/hbo/naa/heshiv/ipf",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:impf-3fp"
+     },
+     {
+      "lexeme": "lexeme:heshiv",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:yiqtol"
+     },
+     {
+      "lexeme": "lexeme:fp.verb"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "תָ+שֵׁ֫בְ+נָה",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ]
+    }
+   },
+   "note": "The feminine plural -nâ: ē (§ 80i, pp. 198-199; Jb 20:10); the linking-vowel form is not made. Joüon & Muraoka 2011. REVIEW (#38)."
+  },
+  {
+   "id": "realise/hbo/naa/heshiv/jus",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:impf-3fp"
+     },
+     {
+      "lexeme": "lexeme:heshiv",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:jus"
+     },
+     {
+      "lexeme": "lexeme:fp.verb"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "תָ+שֵׁ֫בְ+נָה",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ]
+    }
+   },
+   "note": "The feminine plural -nâ: ē (§ 80i, pp. 198-199; Jb 20:10); the linking-vowel form is not made. Joüon & Muraoka 2011. REVIEW (#38)."
+  },
+  {
+   "id": "realise/hbo/naa/heshiv/jus-last",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:impf-3fp"
+     },
+     {
+      "lexeme": "lexeme:heshiv",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:fp.verb"
+     },
+     {
+      "lexeme": "lexeme:jus"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "תָ+שֵׁ֫בְ+נָה",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ]
+    }
+   },
+   "note": "The feminine plural -nâ: ē (§ 80i, pp. 198-199; Jb 20:10); the linking-vowel form is not made. Joüon & Muraoka 2011. REVIEW (#38)."
+  },
+  {
+   "id": "realise/hbo/naa/heshiv/wayy",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:wayyiqtol"
+     },
+     {
+      "lexeme": "lexeme:impf-3fp"
+     },
+     {
+      "lexeme": "lexeme:heshiv",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:fp.verb"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "וַ+תָּ+שֵׁ֫בְ+נָה",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-wayyiqtol",
+       "branch": "double"
+      },
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ]
+    }
+   },
+   "note": "The feminine plural -nâ: ē (§ 80i, pp. 198-199; Jb 20:10); the linking-vowel form is not made. Joüon & Muraoka 2011. REVIEW (#38)."
+  },
+  {
+   "id": "realise/hbo/naa/heshiv/impv",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:heshiv",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:impv"
+     },
+     {
+      "lexeme": "lexeme:fp.verb"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "הָשֵׁ֫בְ+נָה",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ]
+    }
+   },
+   "note": "The feminine plural -nâ: ē (§ 80i, pp. 198-199; Jb 20:10); the linking-vowel form is not made. Joüon & Muraoka 2011. REVIEW (#38)."
+  },
+  {
+   "id": "realise/hbo/naa/badal/ipf",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:impf-3fp"
+     },
+     {
+      "lexeme": "lexeme:badal",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:yiqtol"
+     },
+     {
+      "lexeme": "lexeme:fp.verb"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "תַ+בְדֵּ֫לְ+נָה",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-dagesh-lene",
+       "branch": "closed"
+      },
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ]
+    }
+   },
+   "note": "The feminine plural -nâ: always -ēlnâ (§ 54c, p. 150). Joüon & Muraoka 2011. REVIEW (#38)."
+  },
+  {
+   "id": "realise/hbo/naa/badal/jus",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:impf-3fp"
+     },
+     {
+      "lexeme": "lexeme:badal",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:jus"
+     },
+     {
+      "lexeme": "lexeme:fp.verb"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "תַ+בְדֵּ֫לְ+נָה",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-dagesh-lene",
+       "branch": "closed"
+      },
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ]
+    }
+   },
+   "note": "The feminine plural -nâ: always -ēlnâ (§ 54c, p. 150). Joüon & Muraoka 2011. REVIEW (#38)."
+  },
+  {
+   "id": "realise/hbo/naa/badal/jus-last",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:impf-3fp"
+     },
+     {
+      "lexeme": "lexeme:badal",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:fp.verb"
+     },
+     {
+      "lexeme": "lexeme:jus"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "תַ+בְדֵּ֫לְ+נָה",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-dagesh-lene",
+       "branch": "closed"
+      },
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ]
+    }
+   },
+   "note": "The feminine plural -nâ: always -ēlnâ (§ 54c, p. 150). Joüon & Muraoka 2011. REVIEW (#38)."
+  },
+  {
+   "id": "realise/hbo/naa/badal/wayy",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:wayyiqtol"
+     },
+     {
+      "lexeme": "lexeme:impf-3fp"
+     },
+     {
+      "lexeme": "lexeme:badal",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:fp.verb"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "וַ+תַּ+בְדֵּ֫לְ+נָה",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-wayyiqtol",
+       "branch": "double"
+      },
+      {
+       "rule": "rule:hbo-dagesh-lene",
+       "branch": "closed"
+      },
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ]
+    }
+   },
+   "note": "The feminine plural -nâ: always -ēlnâ (§ 54c, p. 150). Joüon & Muraoka 2011. REVIEW (#38)."
+  },
+  {
+   "id": "realise/hbo/naa/badal/impv",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:badal",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:impv"
+     },
+     {
+      "lexeme": "lexeme:fp.verb"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "הַבְדֵּ֫לְ+נָה",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-dagesh-lene",
+       "branch": "closed"
+      },
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ]
+    }
+   },
+   "note": "The feminine plural -nâ: always -ēlnâ (§ 54c, p. 150). Joüon & Muraoka 2011. REVIEW (#38)."
+  },
+  {
+   "id": "realise/hbo/naa/matsa/ipf",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:impf-3fp"
+     },
+     {
+      "lexeme": "lexeme:matsa",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:yiqtol"
+     },
+     {
+      "lexeme": "lexeme:fp.verb"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "תִ+מְצֶ֫א+נָה",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ]
+    }
+   },
+   "note": "The feminine plural -nâ: the quiescent alef after e (§ 78, P10 p. 630). Joüon & Muraoka 2011. REVIEW (#38)."
+  },
+  {
+   "id": "realise/hbo/naa/matsa/impv",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:matsa",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:impv"
+     },
+     {
+      "lexeme": "lexeme:fp.verb"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "מְצֶ֫א+נָה",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ]
+    }
+   },
+   "note": "The feminine plural -nâ: the quiescent alef after e (§ 78, P10 p. 630). Joüon & Muraoka 2011. REVIEW (#38)."
+  },
+  {
+   "id": "realise/hbo/naa/nikbar/ipf",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:impf-3fp"
+     },
+     {
+      "lexeme": "lexeme:nikbar",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:yiqtol"
+     },
+     {
+      "lexeme": "lexeme:fp.verb"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "תִ+קָּבַ֫רְ+נָה",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ]
+    }
+   },
+   "note": "The feminine plural -nâ: a (§ 51, P2 p. 620). Joüon & Muraoka 2011. REVIEW (#38)."
+  },
+  {
+   "id": "realise/hbo/naa/hoshia/ipf",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:impf-3fp"
+     },
+     {
+      "lexeme": "lexeme:hoshia",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:yiqtol"
+     },
+     {
+      "lexeme": "lexeme:fp.verb"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "ת+וֹשַׁ֫עְ+נָה",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ]
+    }
+   },
+   "note": "The feminine plural -nâ: a before a guttural (§ 70, P6 p. 627). Joüon & Muraoka 2011. REVIEW (#38)."
+  },
+  {
+   "id": "realise/hbo/naa/hanan/ipf",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:impf-3fp"
+     },
+     {
+      "lexeme": "lexeme:hanan",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:yiqtol"
+     },
+     {
+      "lexeme": "lexeme:fp.verb"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "תְ+חֻנֶּ֫י+נָה",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ]
+    }
+   },
+   "note": "The feminine plural -nâ: a geminate with a linking vowel (§ 82, P15 p. 638). Joüon & Muraoka 2011. REVIEW (#38)."
+  },
+  {
+   "id": "realise/hbo/impv/badal",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:badal",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:impv"
+     },
+     {
+      "lexeme": "lexeme:ms.verb"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "הַבְדֵּ֫ל",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-dagesh-lene",
+       "branch": "closed"
+      },
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ]
+    }
+   },
+   "note": "הַבְדֵּל: the hiphil imperative has dagesh lene inside its stem (§ 19, 54c). Joüon & Muraoka 2011. REVIEW (#38)."
+  },
+  {
+   "id": "realise/hbo/impv/badal-mp",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:badal",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:impv"
+     },
+     {
+      "lexeme": "lexeme:mp.verb"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "הַבְדִּ֫יל+וּ",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-dagesh-lene",
+       "branch": "closed"
+      },
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ]
+    }
+   },
+   "note": "הַבְדִּילוּ. Joüon & Muraoka 2011. REVIEW (#38)."
+  },
+  {
+   "id": "realise/hbo/impv/heerikh",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:heerikh",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:impv"
+     },
+     {
+      "lexeme": "lexeme:ms.verb"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "הַאֲרֵ֫כ",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ]
+    }
+   },
+   "note": "הַאֲרֵךְ: a guttural first radical has hataf patah (§ 68). Joüon & Muraoka 2011. REVIEW (#38)."
+  },
+  {
+   "id": "realise/hbo/impv/heerikh-inf",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:heerikh",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:inf"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "הַאֲרִ֫יכ",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ]
+    }
+   },
+   "note": "הַאֲרִיךְ (§ 68). Joüon & Muraoka 2011. REVIEW (#38)."
+  },
+  {
+   "id": "realise/hbo/impv/naaf",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:naaf",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:impv"
+     },
+     {
+      "lexeme": "lexeme:ms.verb"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "נְאַ֫פ",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ]
+    }
+   },
+   "note": "נְאַף: a I-nun verb that keeps its nun before a guttural keeps it here (§ 72). Joüon & Muraoka 2011. REVIEW (#38)."
+  },
+  {
+   "id": "realise/hbo/impv/ahav",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:ahav",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:impv"
+     },
+     {
+      "lexeme": "lexeme:ms.verb"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "אֱהַ֫ב",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ]
+    }
+   },
+   "note": "אֱהַב (Ho 3:1), its a kept (§ 73). Joüon & Muraoka 2011. REVIEW (#38)."
+  },
+  {
+   "id": "realise/hbo/impv/ganav-mp",
+   "op": "realise-token",
+   "args": {
+    "lang": "hbo",
+    "spellings": false,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:ganav",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:impv"
+     },
+     {
+      "lexeme": "lexeme:mp.verb"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "גִנְב+וּ֫",
+     "status": "given",
+     "steps": [
+      {
+       "rule": "rule:hbo-stress",
+       "branch": "stress"
+      }
+     ]
+    }
+   },
+   "note": "גִּנְבוּ: the qal imperative has no dagesh there, its shewa medial (§ 8e). Joüon & Muraoka 2011. REVIEW (#38)."
   }
  ]
 }
