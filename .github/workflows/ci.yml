@@ -18,11 +18,10 @@ jobs:
       - run: python -m pip install quickjs-ng==0.18.0.2
       - run: node tools/codegen.ts --check
       - run: npm test
-  # Whoever has Katantra as a submodule checks it out on Windows and macOS too.
+  # Whoever has Katantra as a submodule checks it out on Windows too. (macOS too, but its runners fail too often;
+  # tools/check.ts looks at every path for both.)
   checkout:
-    strategy:
-      matrix: { os: [windows-latest, macos-latest] }
-    runs-on: ${{ matrix.os }}
+    runs-on: windows-latest
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
