@@ -485,6 +485,7 @@ export const compileLanguage = (declared: LanguageDeclaration, lexicon: Lexicon)
 
   const lexemes = new Map<string, Lexeme>();
   for (const lexeme of lexicon.lexemes) {
+    if (lexemes.has(lexeme.id)) errors.push(`${lexeme.id} occurs twice in the lexicon`);
     lexemes.set(lexeme.id, lexeme);
     // A tie is an authoring error unless both forms are free (ADR 0145). Forms that pin spellings
     // only (no form, no stem) are two spellings of a cell, not two lexical forms: no tie.
@@ -687,12 +688,11 @@ const composeAll = (lang: CompiledLanguage): ReadonlyMap<string, Composite> => {
     const free = all.filter((e) => !affix(e));
     if (ownHeads.length === 0 && vowelIds.length === 0 && free.length > 1 && l.form === undefined && all.every((b) => b !== undefined)) {
       if (l.pos === undefined) findings.push({ kind: "underivable", field: "pos", why: "a phrase states its part of speech" });
-      // Its own values (a noun's gender) are those of its one free part of its part of speech (es fin de semana is
-      // fin's masculine, sk Veľká noc noc's feminine), never a default read off the whole phrase's spelling.
+      // Its own values are those of its one free part of its part of speech (es fin de semana is fin's masculine, sk
+      // Veľká noc noc's feminine; fa doost dashtan is imperfective as dashtan is, so what lacks Aspect merges onto
+      // neither), never a default read off the whole phrase's spelling.
       const ofPos = free.filter((e) => e !== undefined && e.pos === l.pos);
-      const lexical = l.pos === undefined ? [] : (lang.declared.lexical?.[l.pos] ?? []);
-      const headOwn = ofPos.length === 1 && ofPos[0] !== undefined ? ownOf(lang.declared, ofPos[0]) : {};
-      const feats = Object.fromEntries(lexical.flatMap((f) => (headOwn[f] === undefined ? [] : [[f, headOwn[f]]])));
+      const feats = ofPos.length === 1 && ofPos[0] !== undefined ? ownOf(lang.declared, ofPos[0]) : {};
       for (const [k, v] of Object.entries(feats)) {
         const stored = l.feats?.[k];
         if (stored !== undefined) findings.push(stored === v ? { kind: "derivable", field: "feats", feature: k } : { kind: "override", field: "feats", feature: k, stored, derived: v });
@@ -1856,6 +1856,8 @@ interface Assessed {
   readonly required: ReadonlySet<string>;
   /** What the word still lacks: its requirements no lexeme meets, then what a lexeme's `on` waits for. */
   readonly missing: readonly string[];
+  /** During search, alternative features that can settle the first waiting host. */
+  readonly alternatives?: readonly string[];
   /** Whether some lexeme's `on` waits (the word has not all it merges onto yet). */
   readonly waiting: boolean;
 }
@@ -1874,9 +1876,12 @@ const assess = (
   base: Lexeme,
   chosen: UdFeatures,
   lexemes: readonly Lexeme[],
-  checked: readonly Lexeme[] = lexemes,
-  blocking = true,
-  unsaid = false,
+  { checked = lexemes, blocking = true, unsaid = false, searching = false }: {
+    readonly checked?: readonly Lexeme[];
+    readonly blocking?: boolean;
+    readonly unsaid?: boolean;
+    readonly searching?: boolean;
+  } = {},
 ): Result<Assessed, RealiseError> => {
   const brought: Record<string, string> = {};
   const by: Record<string, string> = {};
@@ -1895,6 +1900,7 @@ const assess = (
   const required = requiredOf(lang, base, lexemes);
   const missing = [...required].filter((f) => cell[f] === undefined);
   let waiting = false;
+  const alternatives: string[] = [];
   for (const lexeme of checked) {
     const ids = new Set([base.id, ...lexemes.filter((l) => l !== lexeme).map((l) => l.id)]);
     const verdict = verdictOf(base, lexeme, othersOf(cell, by, lexeme), cell, required, blocking, lang.stems, ids);
@@ -1902,6 +1908,14 @@ const assess = (
     const inner = Object.keys(own).filter((f) => writtenOutside(lang, base, lexeme, f));
     if (inner.length > 0) return err({ kind: "attach", lexeme: lexeme.id, lacks: inner });
     if (verdict.kind === "waits") {
+      // When no common requirement remains, each waiting host branch offers a way forward.
+      // For example, fa 2sg.imp can follow the subjunctive or a negative present.
+      if (searching && missing.length === 0 && lexeme.on?.or !== undefined) {
+        for (const host of lexeme.on.or) {
+          const alt = hostVerdict(base, lexeme, host, othersOf(cell, by, lexeme), cell, required, blocking, lang.stems, ids);
+          if (alt.kind === "waits" && alt.features[0] !== undefined) alternatives.push(alt.features[0]);
+        }
+      }
       waiting = true;
       for (const f of verdict.features) if (!missing.includes(f)) missing.push(f);
     }
@@ -1910,9 +1924,10 @@ const assess = (
   // but where the forms a learner mixing registers builds are asked for (`RealiseOptions.unsaid`).
   const scoped = saidInNone(lang, [base, ...lexemes]);
   if (scoped !== undefined && !unsaid) return err({ kind: "scope", lexemes: scoped });
-  // A word in a cell its base lacks (`cells`: a defective paradigm, #368), complete or not, is none of its words.
-  if (!hasCell(base, cell)) return err({ kind: "no-rule", cell });
-  return ok({ cell, brought, required, missing, waiting });
+  // During search a missing ending can still supply a feature required by cells (hay + pres + 3sg).
+  // Check actual tokens, including incomplete ones, and every completed search candidate as before.
+  if ((!searching || missing.length === 0) && !hasCell(base, cell)) return err({ kind: "no-rule", cell });
+  return ok({ cell, brought, required, missing, waiting, ...(alternatives.length > 0 && { alternatives }) });
 };
 
 /**
@@ -2036,6 +2051,10 @@ const inMergeOrder = (lang: CompiledLanguage, written: readonly WrittenLexeme[],
   return [...before, baseWritten, ...after];
 };
 
+/** A required feature, or one feature from each way of satisfying a waiting host. */
+const advances = (word: Assessed, l: Lexeme): boolean =>
+  l.realises !== undefined && (l.realises[word.missing[0] as string] !== undefined || word.alternatives?.some((f) => l.realises?.[f] !== undefined) === true);
+
 /** How many words the search for a completion (`mergeable`) may try for one request before it offers a lexeme unproved. */
 const COMPLETION_BUDGET = 20_000;
 
@@ -2060,15 +2079,14 @@ export const mergeable = (lang: CompiledLanguage, base: string, feats: UdFeature
     const seen = known.get(key);
     if (seen !== undefined) return seen;
     const lexemes = ids.map((id) => lang.lexemes.get(id)).filter((l): l is Lexeme => l !== undefined);
-    const word = assess(lang, baseLexeme, feats, lexemes);
+    const word = assess(lang, baseLexeme, feats, lexemes, { searching: true });
     let found: boolean;
     if (!word.ok) found = false;
     else if (word.value.missing.length === 0) found = true;
     else if (--budget < 0) found = true;
     else {
-      const feature = word.value.missing[0] as string;
       const cell = word.value.cell;
-      found = pool.some((l) => !ids.includes(l.id) && l.realises?.[feature] !== undefined && Object.keys(l.realises).every((f) => cell[f] === undefined) && completes([...ids, l.id]));
+      found = pool.some((l) => !ids.includes(l.id) && advances(word.value, l) && Object.keys(l.realises ?? {}).every((f) => cell[f] === undefined) && completes([...ids, l.id]));
     }
     known.set(key, found);
     return found;
@@ -2114,7 +2132,7 @@ export const mergeFor = (
   const search = (left: readonly string[], chosen: readonly Lexeme[]): readonly Lexeme[] | undefined => {
     const feature = left[0];
     if (feature === undefined) {
-      const word = assess(lang, baseLexeme, {}, chosen, chosen, options.blocking !== false, unsaid);
+      const word = assess(lang, baseLexeme, {}, chosen, { blocking: options.blocking !== false, unsaid });
       return word.ok && !word.value.waiting && (!unsaid || saidInNone(lang, [baseLexeme, ...chosen]) !== undefined) ? chosen : undefined;
     }
     for (const affix of affixes) {
@@ -2148,7 +2166,9 @@ export interface ParadigmMerge {
  * bring values of its category's `dimensions` (language.yaml), merged onto it with no `on` refusing, no value brought
  * twice and nothing still to be met. Found from the bare base by filling what it still needs (`missing`), then from
  * each complete word by adding a lexeme that brings a value it has none of (a plural, a possessive, a negative) and
- * filling again. Lexemes that bring nothing (a clitic of its own) are left out: they make no cell. The words are
+ * filling again. Lexemes that bring nothing (a clitic of its own) are left out: they make no cell. A feature the base
+ * leaves to its tokens (`chooses`) is brought first as well as last, since what the base stores may hang on it (arb
+ * talib's plural ṭullāb is its masculine's). The words are
  * in the order found; `truncated` where the search stopped at its budget.
  */
 export const paradigmMerges = (
@@ -2160,7 +2180,8 @@ export const paradigmMerges = (
   const baseLexeme = lang.lexemes.get(lexemeId(base));
   if (baseLexeme === undefined) return { merges: [], truncated: false };
   const pos = baseLexeme.pos;
-  const allowed = new Set(dimensions);
+  const chooses = baseLexeme.chooses ?? [];
+  const allowed = new Set([...dimensions, ...chooses]);
   const pool = [...lang.lexemes.values()]
     .filter(
       (l) =>
@@ -2180,13 +2201,12 @@ export const paradigmMerges = (
     if (seen.has(key)) return;
     seen.add(key);
     if (--left < 0) return;
-    const word = assess(lang, baseLexeme, {}, chosen);
+    const word = assess(lang, baseLexeme, {}, chosen, { searching: true });
     if (!word.ok) return;
     const { cell, missing } = word.value;
     const fits = (l: Lexeme): boolean => !chosen.includes(l) && Object.keys(l.realises ?? {}).every((f) => cell[f] === undefined);
     if (missing.length > 0) {
-      const feature = missing[0] as string;
-      for (const l of pool) if (l.realises?.[feature] !== undefined && fits(l)) visit([...chosen, l]);
+      for (const l of pool) if ((advances(word.value, l) || chooses.some((f) => l.realises?.[f] !== undefined)) && fits(l)) visit([...chosen, l]);
       return;
     }
     if (chosen.length > 0 && !found.has(key)) {
@@ -2252,7 +2272,7 @@ const mergeOf = (
     const lexeme = lang.lexemes.get(lexemeId(w.lexeme));
     return lexeme === undefined ? [] : [lexeme];
   });
-  const word = assess(lang, baseLexeme, base.feats ?? {}, others, outermost, blocking, unsaid);
+  const word = assess(lang, baseLexeme, base.feats ?? {}, others, { checked: outermost, blocking, unsaid });
   if (!word.ok) return word;
   const { cell, brought, required, missing } = word.value;
   return ok({ cell, merged: { brought, required, ...(selects !== undefined && { selects }) }, ...(missing.length > 0 && { missing }) });
@@ -2667,7 +2687,7 @@ export const realiseToken = (lang: CompiledLanguage, given: readonly WrittenLexe
       if (rival.form !== own && !rivals.some((r) => r.atom === rival.atom && r.form === rival.form)) rivals.push(rival);
     };
     settled.value.picked.forEach((a, k) => {
-      if (a === undefined || k === baseAt) return;
+      if (a === undefined) return;
       const lexeme = lexemes[k] as Lexeme;
       const atom = allomorphAtom(lexeme, a);
       for (const other of choosable(lexeme)) {

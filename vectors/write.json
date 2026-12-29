@@ -932,6 +932,15 @@
    },
    "expected": false,
    "note": "él is another word."
+  },
+  {
+   "id": "write/absent-optional-field",
+   "op": "write-beside",
+   "args": {
+    "orthography": "es-Latn/standard",
+    "words": [{"form": "casa"}]
+   },
+   "expected": [{"spelling": "casa", "plain": null}]
   }
  ]
 }

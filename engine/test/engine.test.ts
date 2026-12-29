@@ -2,7 +2,7 @@
 import assert from "node:assert/strict";
 import { readdirSync, readFileSync } from "node:fs";
 import { test } from "node:test";
-import { createHost, graphemes, openGrammar, type Grammar, type GrammarFile, type Overlay } from "../src/index.ts";
+import { createHost, graphemes, mergeable, openGrammar, type Grammar, type GrammarFile, type Overlay } from "../src/index.ts";
 import { grammarOf } from "../../tools/sources.ts";
 
 const open = (file: GrammarFile, overlay?: Overlay): Grammar => {
@@ -32,6 +32,22 @@ test("an overlay cannot replace an entry", () => {
   assert.ok(!made.ok && made.error[0]?.includes("already"));
 });
 
+test("an overlay cannot give one id two entries", () => {
+  const made = openGrammar(uz, { lexemes: [...tree.lexemes, ...tree.lexemes] });
+  assert.ok(!made.ok && made.error.some((e) => e.includes("lexeme:daraxt")));
+});
+
+test("reopening a grammar invalidates cached spellers using its id", () => {
+  const host = createHost();
+  const request = { op: "spell", form: "bola", orthography: "uz-Latn/standard", notation: uz.language?.notation };
+  host.open(uz);
+  assert.deepEqual(host.ask(request), { spelling: "bola", alternatives: [] });
+  const changed = structuredClone(uz) as { orthographies: Record<string, { spell: { rules: unknown[] } }> } & GrammarFile;
+  changed.orthographies[request.orthography]?.spell.rules.push({ find: "a", to: "á" });
+  host.open(changed);
+  assert.deepEqual(host.ask(request), { spelling: "bolá", alternatives: [] });
+});
+
 test("two versions of a grammar run side by side", () => {
   const changed = structuredClone(uz) as { orthographies: Record<string, { spell: { rules: unknown[] } }> } & GrammarFile;
   changed.orthographies["uz-Latn/standard"]?.spell.rules.push({ find: "a", to: "á" });
@@ -53,7 +69,7 @@ test("every word made is complete, and a phrase is one", () => {
 
 test("a host answers in JSON whatever it is sent", () => {
   const host = createHost();
-  for (const bad of ["", "null", "[]", '{"op":"nothing"}', '{"op":"words","lang":"uz","lexeme":"kitob"}']) assert.equal((JSON.parse(host.call(bad)) as { ok: boolean }).ok, false);
+  for (const bad of ["", "null", "[]", '{"op":"nothing"}', '{"op":"constructor"}', '{"op":"toString"}', '{"op":"words","lang":"uz","lexeme":"kitob"}']) assert.equal((JSON.parse(host.call(bad)) as { ok: boolean }).ok, false);
 });
 
 test("the engine asks nothing of the host's locale data", () => {
@@ -74,4 +90,17 @@ test("the engine's source depends on nothing but itself", () => {
   for (const f of files) {
     for (const [, from] of readFileSync(new URL(`../src/${f}`, import.meta.url), "utf8").matchAll(/^(?:import|export)\b[^;]*? from "([^"]+)"/gmu)) assert.match(from as string, /^\.\.?\//u, f);
   }
+});
+
+test("completing a defective verb can supply its required person later", () => {
+  const es = open(grammarOf("es"));
+  assert.ok(es.language);
+  assert.deepEqual(mergeable(es.language, "hay", {}, [], ["pres", "1sg", "3sg"]), ["pres", "3sg"]);
+  assert.equal(es.words("hay", 1).truncated, true);
+});
+
+test("a phrase takes no lexeme its inflecting word refuses for a value of its own", () => {
+  const fa = open(grammarOf("fa"));
+  const negativeImperative = (id: string): boolean => fa.words(id).words.some((w) => ["lexeme:neg", "lexeme:2sg.imp"].every((l) => w.lexemes.some((x) => x.lexeme === l)));
+  assert.deepEqual(["neveshtan", "kar-kardan", "dashtan", "doost-dashtan"].map(negativeImperative), [true, true, false, false]);
 });

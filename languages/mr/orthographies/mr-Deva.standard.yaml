@@ -48,12 +48,12 @@ spell:
   from: lexical
   rules:
     # ai and au after a consonant are its sign at once (मैत्रीण), so the next rule never reads their i or u as a vowel after a.
-    - { find: "(ai|au)", after: "[kgṅcjñṭḍṇtdnpbmyrlvśṣshḷṟ]", map: { ai: "\u0948", au: "\u094C" } }
+    - { find: "(ai|au)", after: "[kgṅcčjǰñṭḍṇtdnpbmyrlvśṣshḷṟ]", map: { ai: "\u0948", au: "\u094C" } }
     - { find: "(ai|au|[aāiīuūeoṛêô])", at: start, map: { a: "अ", "ā": "आ", i: "इ", "ī": "ई", u: "उ", "ū": "ऊ", e: "ए", ai: "ऐ", o: "ओ", au: "औ", "ṛ": "ऋ", "ê": "ॲ", "ô": "ऑ" } }
     - { find: "(ai|au|[aāiīuūeoṛêô])", after: "[aāiīuūeoṛêôअ-औॲ]", map: { a: "अ", "ā": "आ", i: "इ", "ī": "ई", u: "उ", "ū": "ऊ", e: "ए", ai: "ऐ", o: "ओ", au: "औ", "ṛ": "ऋ", "ê": "ॲ", "ô": "ऑ" } }
-    - find: "(kh|gh|ch|jh|ṭh|ḍh|th|dh|ph|bh|[kgṅcjñṭḍṇtdnpbmyrlvśṣshḷṟ])"
-      map: { kh: "ख", gh: "घ", ch: "छ", jh: "झ", "ṭh": "ठ", "ḍh": "ढ", th: "थ", dh: "ध", ph: "फ", bh: "भ",
-             k: "क", g: "ग", "ṅ": "ङ", c: "च", j: "ज", "ñ": "ञ", "ṭ": "ट", "ḍ": "ड", "ṇ": "ण", t: "त", d: "द", n: "न",
+    - find: "(kh|gh|ch|čh|jh|ǰh|ṭh|ḍh|th|dh|ph|bh|[kgṅcčjǰñṭḍṇtdnpbmyrlvśṣshḷṟ])"
+      map: { kh: "ख", gh: "घ", ch: "छ", "čh": "छ", jh: "झ", "ǰh": "झ", "ṭh": "ठ", "ḍh": "ढ", th: "थ", dh: "ध", ph: "फ", bh: "भ",
+             k: "क", g: "ग", "ṅ": "ङ", c: "च", "č": "च", j: "ज", "ǰ": "ज", "ñ": "ञ", "ṭ": "ट", "ḍ": "ड", "ṇ": "ण", t: "त", d: "द", n: "न",
              p: "प", b: "ब", m: "म", y: "य", r: "र", l: "ल", v: "व", "ś": "श", "ṣ": "ष", s: "स", h: "ह", "ḷ": "ळ", "ṟ": "ऱ" }
     - { find: "_", to: "्" }
     - { find: "(ai|au|[āiīuūeoṛêô])", after: "[क-ह]", map: { "ā": "ा", i: "ि", "ī": "ी", u: "ु", "ū": "ू", e: "े", ai: "ै", o: "ो", au: "ौ", "ṛ": "ृ", "ê": "ॅ", "ô": "ॉ" } }

@@ -729,6 +729,8 @@ Every one REVIEW; vectors `realise/hbo/article/unwritten`, `construct-i/2ms`, `m
   -iyyîm a free allomorph beside it (הָעִבְרִיִּים, Ex 3:18). The Codex: עִבְרִים 17 times to עִבְרִיִּים once,
   פְּלִשְׁתִּים about 250 to פְּלִשְׁתִּיִּים twice (JM § 88Mg). פְּלִשְׁתִּי is class `gentilic`. REVIEW; vectors
   `realise/hbo/gentilic/*-pl`. Listed 58 to 57.
+- **A gentilic that chooses its gender** (עִבְרִי, מִצְרִי, מוֹאָבִי; the owner, 2026-12-29): `mp` after it is what `pl` is, -îm
+  contracted and -iyyîm free. `fp` doubles its yod as `fs` does (הָעִבְרִיֹּת, Ex 1:19). REVIEW; vector `words/hbo/ivri`.
 - Left listed (57): the nouns' irregular plurals and stems (אַחִים, בָּנִים, אֲנָשִׁים, נָשִׁים, אִשְׁתּוֹ, יָמִים, בִּתִּי,
   רֵעֵהוּ, מְלַאכְתְּךָ, הַבַּיְתָה, הַחֲצִי); אַחַת and שְׁתַּיִם (אֶחָד and שְׁנַיִם choose their gender: אַחַת
   needs the old doubled ח and d's assimilation to -t for one word); וַתֵּלַכְנָה; בְּלֶכְתְּךָ (Dt 6:7 has בְּשִׁבְתְּךָ beside
@@ -969,3 +971,20 @@ that one was wrong: הִנֵּה אַב הַמֶּלֶךְ is now אֲבִי. Th
 - **Left as they were**: verbs, as decided. A pronoun on a verb still reads the verb for its vowel (perfect -anî, imperfect
   -ēnî: 55 allomorphs), and the participle's feminine its voice (2). It is a linking vowel (JM § 61d), so a later step can give
   it to the verb's stem.
+
+## The feminine plural -nâ, and some imperatives (2026-12-29, #38)
+
+- **-nâ takes one stem whatever the mood** (stems `impf-n`, `impv-n`), and after the wayyiqtol's vav: its last syllable is closed and
+  stressed, so neither the imperfect's long î or û nor the jussive's apocopated form stands there. From JM's paradigms
+  (pp. 620-639): hollow qal ō (תָּשֹׁבְנָה, § 80b), hiphil ē (תַּבְדֵּלְנָה, § 54c; תָּשֵׁבְנָה, § 80i), niphal a (תִּקָּטַלְנָה), a before a final ח
+  or ע (תְּשַׁלַּחְנָה), e before a final alef (תִּמְצֶאנָה), -ê- in a III-he verb (תִּגְלֶינָה, § 79c) and a geminate (תְּסֻבֶּינָה). The I-yod
+  verbs' own templates for the feminine plural are among them now.
+- **It stands outside the mood** (`fp.verb` `on.outside: [Mood]`), so the order lexemes are given in no longer decides: 41 of
+  the lexicon's verbs came out two ways in the jussive.
+- **Not made**: the linking-vowel forms beside a hollow verb's (תְּשׁוּבֶינָה, תְּקִימֶינָה), which would need a free stem. JM's paradigm
+  has the second as the hiphil's first form (p. 636), and הֵבִיא has only תְּבִיאֶינָה (Lv 7:30), so תָּבֵאנָה here is by rule alone. Nor
+  a final nun written once with the ending's (תִּשְׁכֹּנָּה, Ez 17:23): לִין and נָתַן still write two.
+- **Imperatives mended beside it**: the hiphil's dagesh lene (הַבְדֵּל, not *הַבְדֵל), its hataf under a guttural first radical (הַאֲרֵךְ, and
+  the infinitive הַאֲרִיךְ), נְאַף with its nun, אֱהַב with its a (Ho 3:1).
+
+All REVIEW.

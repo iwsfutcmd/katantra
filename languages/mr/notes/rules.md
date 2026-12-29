@@ -216,3 +216,18 @@ the better proven), as it did beside a noun (*मुलगा आंबा ख�
 same two objects in every tense (NOUN's and PROPN's `on`, `lacks: [Subcat]`). Two
 nouns joined by आणि (*भाजी आणि पोळी*) have no head of their own; one put in for either must do as the object alone (#30), so
 *आम्ही आई आणि पोळी खातो* is not made. REVIEW.
+
+## च, ज and झ: two sounds each (2026-12-29, #21)
+
+Each of the three letters says an alveolar affricate (ts, dz, dzh) or a palatal one (ch, j, jh as in English), and they
+contrast: जुन- *jun* is old and *ǰun* June, चर *car* graze and चार *čar* four (Dhongade & Wali 2009, p. 13). Devanagari does not
+say which, so the lexical form does. The letters are theirs: c, j, jh alveolar, č, ǰ, ǰh palatal.
+
+- **Before i, ī and y only the palatal stands** (Berntsen & Nimbkar 1975, p. 9): माझा *mājhā*, माझी *māǰhī*, माझ्या *māǰhyā*. The
+  transcription's `spell` does it, so the forms keep the word's own sound. Before e either may be said, and the word's own is
+  written (माझे *majhe*, D&W p. 48).
+- **छ is always palatal** (D&W p. 15), written *čh*.
+- **Elsewhere it is the word's.** Palatal, so written in the form: आजोबा, चहा, चार, जेव-, जेवण, पूजा, पाहिजे. Alveolar: the rest. Each is as D&W
+  print it but two they do not have: पोहोच-, from Wiktionary's *poċṇe*, and मांजर, a guess from how it is usually said. REVIEW.
+- **In IPA** (`rewrites.ipa` of the scheme marathi-transcription) from D&W pp. 9-16. Refused, because they do not say it: an
+  anusvara before s or ś.

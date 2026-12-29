@@ -648,11 +648,12 @@ lexemes:
   selects: [ptc-v, ptc]
   gloss: {en: '-ôṯ: several women, several feminine things (an adjective, a participle)'}
   allomorphs:
+  - {form: "ـ\u05BCו\u05B9ת", after: {class: gentilic}}  # REVIEW: its yod doubled, as in `fs`: הָעִבְרִיֹּת (Ex 1:19)
   - {form: "ـו\u05B9ת"}
 - id: lexeme:fp.verb
   realises: {Gender: Fem, Number: Plur}
-  'on': {at: after, has: {Person: '2,3'}}
-  selects: [impv, impf]
+  'on': {at: after, has: {Person: '2,3'}, outside: [Mood]}  # the mood's own stem is not taken before -nâ (stems impf-n, impv-n)
+  selects: [impv-n, impf-n]  # else the stem chosen before it
   gloss: {en: '-nâ: you, they, several women (the imperfect, the imperative)'}
   allomorphs:
   - {form: "נ\u05B8\u05A4ה"}  # unstressed: תִּשְׁמֹרְנָה (JM § 44; REVIEW)
@@ -1428,6 +1429,8 @@ lexemes:
   selects: [ptc-v, ptc]
   gloss: {en: '-îm: several (an adjective, a participle)'}
   allomorphs:
+  - {form: "ם", after: {class: gentilic}}  # as `pl` after a gentilic (the owner, 2026-12-29): עִבְרִים
+  - {form: "ـ\u05B4\u05BCים", after: {class: gentilic}, free: true}  # הָעִבְרִיִּים (Ex 3:18)
   - {form: "ـ\u05B4ים"}
 - id: lexeme:mp.verb
   realises: {Gender: Masc, Number: Plur}

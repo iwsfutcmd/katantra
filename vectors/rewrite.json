@@ -1984,6 +1984,120 @@
     "text": "hǎo"
    },
    "error": "baxter states no rewrite to ipa"
+  },
+  {
+   "id": "rewrite/marathi-transcription/ipa/1",
+   "op": "rewrite",
+   "args": {
+    "scheme": "marathi-transcription",
+    "to": "ipa",
+    "text": "čār"
+   },
+   "expected": "tʃaɾ",
+   "note": "'four', palatal: Dhongade & Wali 2009, pp. 9-16. REVIEW."
+  },
+  {
+   "id": "rewrite/marathi-transcription/ipa/2",
+   "op": "rewrite",
+   "args": {
+    "scheme": "marathi-transcription",
+    "to": "ipa",
+    "text": "cālto"
+   },
+   "expected": "tsalt̪o",
+   "note": "'walks', alveolar."
+  },
+  {
+   "id": "rewrite/marathi-transcription/ipa/3",
+   "op": "rewrite",
+   "args": {
+    "scheme": "marathi-transcription",
+    "to": "ipa",
+    "text": "mājhā"
+   },
+   "expected": "madzʱa"
+  },
+  {
+   "id": "rewrite/marathi-transcription/ipa/4",
+   "op": "rewrite",
+   "args": {
+    "scheme": "marathi-transcription",
+    "to": "ipa",
+    "text": "māǰhī"
+   },
+   "expected": "madʒʱi",
+   "note": "A long vowel's letter is no longer sound."
+  },
+  {
+   "id": "rewrite/marathi-transcription/ipa/5",
+   "op": "rewrite",
+   "args": {
+    "scheme": "marathi-transcription",
+    "to": "ipa",
+    "text": "cāṁglā"
+   },
+   "expected": "tsaŋɡla",
+   "note": "The anusvara is the next stop's nasal."
+  },
+  {
+   "id": "rewrite/marathi-transcription/ipa/6",
+   "op": "rewrite",
+   "args": {
+    "scheme": "marathi-transcription",
+    "to": "ipa",
+    "text": "māṁjar"
+   },
+   "expected": "mandzəɾ"
+  },
+  {
+   "id": "rewrite/marathi-transcription/ipa/7",
+   "op": "rewrite",
+   "args": {
+    "scheme": "marathi-transcription",
+    "to": "ipa",
+    "text": "mhaṇto"
+   },
+   "expected": "mʱəɳt̪o"
+  },
+  {
+   "id": "rewrite/marathi-transcription/ipa/8",
+   "op": "rewrite",
+   "args": {
+    "scheme": "marathi-transcription",
+    "to": "ipa",
+    "text": "dudh"
+   },
+   "expected": "d̪ud̪ʱ"
+  },
+  {
+   "id": "rewrite/marathi-transcription/ipa/9",
+   "op": "rewrite",
+   "args": {
+    "scheme": "marathi-transcription",
+    "to": "ipa",
+    "text": "śāḷā"
+   },
+   "expected": "ʃaɭa"
+  },
+  {
+   "id": "rewrite/marathi-transcription/ipa/10",
+   "op": "rewrite",
+   "args": {
+    "scheme": "marathi-transcription",
+    "to": "ipa",
+    "text": "bêg"
+   },
+   "expected": "bæɡ"
+  },
+  {
+   "id": "rewrite/marathi-transcription/ipa/11",
+   "op": "rewrite",
+   "args": {
+    "scheme": "marathi-transcription",
+    "to": "ipa",
+    "text": "kiṁvā"
+   },
+   "expected": "kiwwa"
   }
  ]
 }

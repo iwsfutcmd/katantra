@@ -135,7 +135,7 @@ lexemes:
   classes: [invariable]
   gloss: {en: grandfather}
   notes: {en: 'Spoken of with respect, in the plural: आजोबा येतात, आजोबांना. Deshpande & Salpekar (1991). REVIEW.'}
-  form: ājobā
+  form: āǰobā
 - id: lexeme:ajun
   pos: ADV
   gloss: {en: still; yet; more}
@@ -402,7 +402,7 @@ lexemes:
   classes: [invariable, mass]
   gloss: {en: tea}
   notes: {en: 'Its ending never changes: चहात साखर. Deshpande & Salpekar (1991). REVIEW.'}
-  form: cahā
+  form: čahā
 - id: lexeme:cal
   pos: VERB
   frame: {nsubj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:ne'], bare: true, alone: true, expects: [person, animal, vehicle]}}  # REVIEW (katantra#8)
@@ -419,7 +419,7 @@ lexemes:
   feats: {NumType: Card}
   gloss: {en: four}
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
-  form: cār
+  form: čār
 - id: lexeme:chan
   pos: ADJ
   requires: []
@@ -833,14 +833,14 @@ lexemes:
   frame: {nsubj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:ne'], bare: true, alone: true, expects: [person]}}  # REVIEW (katantra#8)
   gloss: {en: 'to eat a meal, to dine'}
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
-  form: jev
+  form: ǰev
 - id: lexeme:jevan
   pos: NOUN
   semantic: [food, event]  # REVIEW
   feats: {Gender: Neut}
   gloss: {en: 'meal, food'}
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
-  form: jevaṇ
+  form: ǰevaṇ
 - id: lexeme:jevan-kar
   pos: VERB
   frame: {nsubj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:ne'], bare: true, alone: true, expects: [person]}}  # REVIEW (katantra#8)
@@ -1230,7 +1230,7 @@ lexemes:
   classes: [i-plural]
   gloss: {en: cat}
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
-  form: māṁjar
+  form: māṁjar  # REVIEW: j alveolar (dz), a guess (notes/rules.md)
 - id: lexeme:marathi
   pos: PROPN
   semantic: [saying]  # REVIEW
@@ -1521,7 +1521,7 @@ lexemes:
   requires: []
   gloss: {en: 'is wanted, is needed (मला … पाहिजे: I want …, I need …)'}
   notes: {en: 'मला चहा पाहिजे: I want tea. The thing wanted is the subject; the one who wants takes -ला. Deshpande & Salpekar (1991). REVIEW.'}
-  form: pāhije
+  form: pāhiǰe
 - id: lexeme:paisa
   pos: NOUN
   semantic: [money]  # REVIEW
@@ -1691,7 +1691,7 @@ lexemes:
   feats: {Gender: Fem}
   gloss: {en: 'worship, puja'}
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
-  form: pūjā
+  form: pūǰā
 - id: lexeme:pune
   pos: PROPN
   semantic: [place]  # REVIEW
