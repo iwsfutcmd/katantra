@@ -552,9 +552,6 @@ stems:
 - {id: impf, feats: {Mood: 'Ind,Jus,Opt'}, form: qal, class: i-yod, vowels: {pfx: i}, template: "ـ\u05B412{impf}3"}  # יִירָא (JM § 75d)
 # Before the feminine plural's -nâ a I-yod imperfect's ē is a (תֵּשַׁבְנָה, וַתֵּלַכְנָה, Ru 1:7), and a III-alef one's segol before
 # its quiescent alef (תֵּצֶאנָה, תִּירֶאנָה: JM § 75, 78; P16). REVIEW.
-- {id: impf, feats: {Mood: 'Ind,Jus,Opt', Gender: Fem, Number: Plur}, form: qal, class: i-yod, template: "ـ\u05B52\u05B73"}  # תֵּשַׁבְנָה, תֵּלַכְנָה
-- {id: impf, feats: {Mood: 'Ind,Jus,Opt', Gender: Fem, Number: Plur}, form: qal, class: i-yod, radical: 3, in: "{A}", template: "ـ\u05B52\u05B63"}  # תֵּצֶאנָה
-- {id: impf, feats: {Mood: 'Ind,Jus,Opt', Gender: Fem, Number: Plur}, form: qal, class: i-yod, vowels: {pfx: i}, radical: 3, in: "{A}", template: "ـ\u05B412\u05B63"}  # תִּירֶאנָה
 - {id: impf, feats: {Mood: 'Ind,Jus,Opt'}, form: qal, class: i-nun, template: "ـ\u05B42\u05BC{impf}3"}  # יִתֵּן, יִפֹּל, יִטַּע (JM § 72)
 - {id: impf, feats: {Mood: 'Ind,Jus,Opt'}, form: qal, class: i-nun, radical: 2, in: "{GR}", template: "ـ\u05B41\u05B02{impf}3"}  # תִּנְאַף: no assimilation before a guttural (JM § 72)
 - {id: impf, feats: {Mood: 'Ind,Jus,Opt'}, form: qal, class: geminate, template: "ـ\u05B81\u05B92"}  # יָסֹב, יָחֹן: the geminate's two like radicals one (JM § 82).
@@ -640,14 +637,86 @@ stems:
 - {id: wayy, feats: {Tense: Past}, form: qal, class: i-yod, vowels: {impf: a}, template: "ـ\u05B52\u05B73"}  # וַיֵּדַע
 - {id: wayy, feats: {Tense: Past}, form: qal, class: i-yod, vowels: {pfx: i}, template: "ـ\u05B412{impf}3"}  # וָאִירָא (JM § 75d)
 - {id: wayy, feats: {Tense: Past}, form: qal, class: i-yod, vowels: {pfx: i}, radical: 3, in: "{A}", template: "ـ\u05B412{impf}3"}  # וָאִירָא: a III-alef verb's prefix i kept (JM § 75d, 78)
-- {id: wayy, feats: {Tense: Past, Gender: Fem, Number: Plur}, form: qal, class: i-yod, template: "ـ\u05B52\u05B73"}  # וַתֵּלַכְנָה (Ru 1:7), as the imperfect: the -nâ keeps the stress on the stem. REVIEW
-- {id: wayy, feats: {Tense: Past, Gender: Fem, Number: Plur}, form: qal, class: i-yod, radical: 3, in: "{A}", template: "ـ\u05B52\u05B63"}  # וַתֵּצֶאנָה
 - {id: wayy, feats: {Tense: Past, Person: '3', Gender: Fem}, form: qal, class: iii-he, radical: 2, in: "{A}", template: "ـ\u05B5\u05AB1\u05B62"}  # וַתֵּרֶא: only the third masculine is וַיַּרְא (JM § 79i). REVIEW (#29)
 - {id: wayy, feats: {Tense: Past, Person: '2'}, form: qal, class: iii-he, radical: 2, in: "{A}", template: "ـ\u05B5\u05AB1\u05B62"}  # as the feminine: only the third masculine is וַיַּרְא (JM § 79i). REVIEW (#29)
 - {id: wayy, feats: {Tense: Past, Person: '1'}, form: qal, class: iii-he, radical: 2, in: "{A}", template: "ـ\u05B5\u05AB1\u05B62"}  # וָאֵרֶא: only the third masculine is וַיַּרְא (JM § 79i). REVIEW (#29)
 - {id: wayy, feats: {Tense: Past}, form: qal, class: hollow, radical: 3, in: "[החער]", template: "ـ\u05B8\u05AB1\u05B73"}  # וַיָּסַר, וַיָּנַח: a before a guttural or resh (JM § 80k). REVIEW (#29)
 - {id: wayy, feats: {Tense: Past, Person: '1', Number: Sing}, form: qal, class: i-yod, template: "ـ\u05B52{impf}3"}  # וָאֵשֵׁב, וָאֵרֵד: the first person not drawn back (JM § 47). REVIEW (#29)
 - {id: wayy, feats: {Tense: Past, Person: '1', Number: Sing}, form: qal, class: i-yod, vowels: {pfx: i}, template: "ـ\u05B412{impf}3"}  # וָאִירָא (JM § 75d). REVIEW (#29)
+# Before -nâ (impf-n, impv-n), the stem whatever the mood, and after the wayyiqtol's vav: its last syllable is closed and stressed. A
+# hollow qal has ō, or ē where its imperfect has î, a hiphil ē, a niphal a; before a final ח or ע, a; a III-alef verb has -e-, its alef
+# quiescent, a III-he one -ê-, and a geminate the same before the ending (JM §§ 44, 51, 54c, 70, 78, 79c, 80b-c, 80i, 82; P2, P6, P7,
+# P8, P10, P11, P13, P15, pp. 620-639). Elsewhere it is the imperfect's or the imperative's. REVIEW (#38)
+- {id: impf-n, feats: {Mood: 'Ind,Jus,Opt'}, form: qal, class: iii-he, template: "ـ\u05B41\u05B02\u05B6י"}  # תִּגְלֶינָה, תִּרְאֶינָה
+- {id: impf-n, feats: {Mood: 'Ind,Jus,Opt'}, form: qal, class: iii-he, radical: 1, in: "[ע]", template: "ـ\u05B71\u05B22\u05B6י"}  # תַּעֲלֶינָה, תַּעֲשֶׂינָה
+- {id: impf-n, feats: {Mood: 'Ind,Jus,Opt'}, form: qal, radical: 1, in: "{A}", template: "ـ\u05B912{impf}3"}  # תֹּאמַרְנָה, תֹּאכַלְנָה, and so after the vav
+- {id: impf-n, feats: {Mood: 'Ind,Jus,Opt'}, form: qal, class: alef-e, radical: 1, in: "{A}", template: "ـ\u05B61\u05B12{impf}3"}  # תֶּאֱהַבְנָה
+- {id: impf-n, feats: {Mood: 'Ind,Jus,Opt'}, form: qal, class: iii-alef, template: "ـ\u05B41\u05B02\u05B63"}  # תִּמְצֶאנָה
+- {id: impf-n, feats: {Mood: 'Ind,Jus,Opt'}, form: qal, class: i-nun, radical: 3, in: "{A}", template: "ـ\u05B42\u05B6\u05BC3"}  # תִּשֶּׂאנָה
+- {id: impf-n, feats: {Mood: 'Ind,Jus,Opt'}, form: qal, class: i-yod, template: "ـ\u05B52\u05B73"}  # תֵּשַׁבְנָה, תֵּלַכְנָה (Ru 1:7)
+- {id: impf-n, feats: {Mood: 'Ind,Jus,Opt'}, form: qal, class: i-yod, radical: 3, in: "{A}", template: "ـ\u05B52\u05B63"}  # תֵּצֶאנָה
+- {id: impf-n, feats: {Mood: 'Ind,Jus,Opt'}, form: qal, class: i-yod, vowels: {pfx: i}, radical: 3, in: "{A}", template: "ـ\u05B412\u05B63"}  # תִּירֶאנָה
+- {id: impf-n, feats: {Mood: 'Ind,Jus,Opt'}, form: qal, class: hollow, vowels: {impf: u}, template: "ـ\u05B81\u05B93"}  # תָּשֹׁבְנָה, the normal form (JM § 80b); תְּשׁוּבֶינָה beside it is not made
+- {id: impf-n, feats: {Mood: 'Ind,Jus,Opt'}, form: qal, class: hollow, vowels: {impf: i}, template: "ـ\u05B81\u05B53"}  # תָּשֵׂמְנָה
+- {id: impf-n, feats: {Mood: 'Ind,Jus,Opt'}, form: qal, class: geminate, template: "ـ\u05B01\u05BB2\u05B6\u05BCי"}  # תְּסֻבֶּינָה
+- {id: impv-n, feats: {Mood: Imp}, form: qal, class: iii-he, template: "1\u05B02\u05B6י"}  # גְּלֶינָה
+- {id: impv-n, feats: {Mood: Imp}, form: qal, class: iii-he, radical: 1, in: "{GF}", template: "1\u05B22\u05B6י"}  # עֲלֶינָה
+- {id: impv-n, feats: {Mood: Imp}, form: qal, class: iii-he, radical: 1, in: "{HE}", template: "1\u05B12\u05B6י"}
+- {id: impv-n, feats: {Mood: Imp}, form: qal, class: iii-alef, template: "1\u05B02\u05B63"}  # מְצֶאנָה
+- {id: impv-n, feats: {Mood: Imp}, form: qal, class: i-nun, radical: 3, in: "{A}", template: "2\u05B63"}  # שֶׂאנָה
+- {id: impv-n, feats: {Mood: Imp}, form: qal, class: i-yod, radical: 3, in: "{A}", template: "2\u05B63"}  # צֶאנָה
+- {id: impv-n, feats: {Mood: Imp}, form: qal, class: i-yod, vowels: {pfx: i}, radical: 3, in: "{A}", template: "1\u05B02\u05B63"}  # יְרֶאנָה
+- {id: impv-n, feats: {Mood: Imp}, form: qal, class: hollow, vowels: {impf: u}, template: "1\u05B93"}  # קֹמְנָה (JM § 80c, p. 197)
+- {id: impv-n, feats: {Mood: Imp}, form: qal, class: hollow, vowels: {impf: i}, template: "1\u05B53"}
+- {id: impv-n, feats: {Mood: Imp}, form: qal, class: geminate, template: "1\u05BB2\u05B6\u05BCי"}  # סֻבֶּינָה
+- {id: impf-n, feats: {Mood: 'Ind,Jus,Opt'}, form: piel, class: iii-he, template: "ـ\u05B01\u05B72\u05B6\u05BCי"}  # תְּגַלֶּינָה
+- {id: impf-n, feats: {Mood: 'Ind,Jus,Opt'}, form: piel, class: iii-alef, template: "ـ\u05B01\u05B72\u05B6\u05BC3"}  # תְּמַצֶּאנָה
+- {id: impf-n, feats: {Mood: 'Ind,Jus,Opt'}, form: piel, radical: 3, in: "[החע]", template: "ـ\u05B01\u05B72\u05B7\u05BC3"}  # תְּשַׁלַּחְנָה
+- {id: impv-n, feats: {Mood: Imp}, form: piel, class: iii-he, template: "1\u05B72\u05B6\u05BCי"}
+- {id: impv-n, feats: {Mood: Imp}, form: piel, class: iii-he, radical: 2, in: "{AER}", template: "1\u05B82\u05B6י"}
+- {id: impv-n, feats: {Mood: Imp}, form: piel, class: iii-alef, template: "1\u05B72\u05B6\u05BC3"}
+- {id: impv-n, feats: {Mood: Imp}, form: piel, radical: 3, in: "[החע]", template: "1\u05B72\u05B7\u05BC3"}  # שַׁלַּחְנָה
+- {id: impf-n, feats: {Mood: 'Ind,Jus,Opt'}, form: piel, class: iii-he, radical: 2, in: "{AER}", template: "ـ\u05B01\u05B82\u05B6י"}  # תְּעָרֶינָה: the resh not doubled (JM § 69a)
+- {id: impf-n, feats: {Mood: 'Ind,Jus,Opt'}, form: hithpael, class: iii-he, template: "ـ\u05B4ת\u05B01\u05B72\u05B6\u05BCי"}  # תִּתְגַּלֶּינָה
+- {id: impf-n, feats: {Mood: 'Ind,Jus,Opt'}, form: hithpael, class: iii-alef, template: "ـ\u05B4ת\u05B01\u05B72\u05B6\u05BC3"}  # תִּתְמַצֶּאנָה
+- {id: impf-n, feats: {Mood: 'Ind,Jus,Opt'}, form: hithpael, radical: 3, in: "[החע]", template: "ـ\u05B4ת\u05B01\u05B72\u05B7\u05BC3"}  # תִּשְׁתַּלַּחְנָה
+- {id: impv-n, feats: {Mood: Imp}, form: hithpael, class: iii-he, template: "ה\u05B4ת\u05B01\u05B72\u05B6\u05BCי"}
+- {id: impv-n, feats: {Mood: Imp}, form: hithpael, class: iii-alef, template: "ה\u05B4ת\u05B01\u05B72\u05B6\u05BC3"}
+- {id: impv-n, feats: {Mood: Imp}, form: hithpael, radical: 3, in: "[החע]", template: "ה\u05B4ת\u05B01\u05B72\u05B7\u05BC3"}
+- {id: impf-n, feats: {Mood: 'Ind,Jus,Opt'}, form: hiphil, template: "ـ\u05B71\u05B02\u05B53"}  # תַּבְדֵּלְנָה (JM § 54c, p. 150)
+- {id: impv-n, feats: {Mood: Imp}, form: hiphil, template: "ה\u05B71\u05B02\u05B53"}
+- {id: impf-n, feats: {Mood: 'Ind,Jus,Opt'}, form: hiphil, radical: 1, in: "{G}", template: "ـ\u05B71\u05B22\u05B53"}  # תַּעֲמֵדְנָה
+- {id: impv-n, feats: {Mood: Imp}, form: hiphil, radical: 1, in: "{G}", template: "ה\u05B71\u05B22\u05B53"}
+- {id: impf-n, feats: {Mood: 'Ind,Jus,Opt'}, form: hiphil, radical: 3, in: "[החע]", template: "ـ\u05B71\u05B02\u05B73"}  # תַּשְׁלַחְנָה
+- {id: impv-n, feats: {Mood: Imp}, form: hiphil, radical: 3, in: "[החע]", template: "ה\u05B71\u05B02\u05B73"}
+- {id: impf-n, feats: {Mood: 'Ind,Jus,Opt'}, form: hiphil, class: iii-alef, template: "ـ\u05B71\u05B02\u05B63"}  # תַּמְצֶאנָה
+- {id: impv-n, feats: {Mood: Imp}, form: hiphil, class: iii-alef, template: "ה\u05B71\u05B02\u05B63"}
+- {id: impf-n, feats: {Mood: 'Ind,Jus,Opt'}, form: hiphil, class: i-nun, template: "ـ\u05B72\u05B5\u05BC3"}  # תַּגֵּדְנָה
+- {id: impv-n, feats: {Mood: Imp}, form: hiphil, class: i-nun, template: "ה\u05B72\u05B5\u05BC3"}
+- {id: impf-n, feats: {Mood: 'Ind,Jus,Opt'}, form: hiphil, class: i-nun, radical: 3, in: "[החע]", template: "ـ\u05B72\u05B7\u05BC3"}
+- {id: impv-n, feats: {Mood: Imp}, form: hiphil, class: i-nun, radical: 3, in: "[החע]", template: "ה\u05B72\u05B7\u05BC3"}
+- {id: impf-n, feats: {Mood: 'Ind,Jus,Opt'}, form: hiphil, class: i-nun, radical: 3, in: "{A}", template: "ـ\u05B72\u05B6\u05BC3"}
+- {id: impv-n, feats: {Mood: Imp}, form: hiphil, class: i-nun, radical: 3, in: "{A}", template: "ה\u05B72\u05B6\u05BC3"}
+- {id: impf-n, feats: {Mood: 'Ind,Jus,Opt'}, form: hiphil, class: i-yod, template: "ـו\u05B92\u05B53"}  # תּוֹשֵׁבְנָה
+- {id: impv-n, feats: {Mood: Imp}, form: hiphil, class: i-yod, template: "הו\u05B92\u05B53"}  # הוֹשֵׁבְנָה
+- {id: impf-n, feats: {Mood: 'Ind,Jus,Opt'}, form: hiphil, class: i-yod, radical: 3, in: "[החע]", template: "ـו\u05B92\u05B73"}  # תּוֹשַׁעְנָה
+- {id: impv-n, feats: {Mood: Imp}, form: hiphil, class: i-yod, radical: 3, in: "[החע]", template: "הו\u05B92\u05B73"}
+- {id: impf-n, feats: {Mood: 'Ind,Jus,Opt'}, form: hiphil, class: i-yod, radical: 3, in: "{A}", template: "ـו\u05B92\u05B63"}  # תּוֹצֶאנָה
+- {id: impv-n, feats: {Mood: Imp}, form: hiphil, class: i-yod, radical: 3, in: "{A}", template: "הו\u05B92\u05B63"}
+- {id: impf-n, feats: {Mood: 'Ind,Jus,Opt'}, form: hiphil, class: hollow, template: "ـ\u05B81\u05B53"}  # תָּשֵׁבְנָה (Jb 20:10; JM § 80i, p. 199); with the linking vowel תְּקִימֶינָה, not made
+- {id: impv-n, feats: {Mood: Imp}, form: hiphil, class: hollow, template: "ה\u05B81\u05B53"}
+- {id: impf-n, feats: {Mood: 'Ind,Jus,Opt'}, form: hiphil, class: hollow, radical: 3, in: "[החע]", template: "ـ\u05B81\u05B73"}
+- {id: impv-n, feats: {Mood: Imp}, form: hiphil, class: hollow, radical: 3, in: "[החע]", template: "ה\u05B81\u05B73"}
+- {id: impf-n, feats: {Mood: 'Ind,Jus,Opt'}, form: hiphil, class: iii-he, template: "ـ\u05B71\u05B02\u05B6י"}  # תַּגְלֶינָה
+- {id: impv-n, feats: {Mood: Imp}, form: hiphil, class: iii-he, template: "ה\u05B71\u05B02\u05B6י"}
+- {id: impf-n, feats: {Mood: 'Ind,Jus,Opt'}, form: hiphil, class: iii-he, radical: 1, in: "{G}", template: "ـ\u05B71\u05B22\u05B6י"}  # תַּעֲלֶינָה
+- {id: impv-n, feats: {Mood: Imp}, form: hiphil, class: iii-he, radical: 1, in: "{G}", template: "ה\u05B71\u05B22\u05B6י"}
+- {id: impf-n, feats: {Mood: 'Ind,Jus,Opt'}, form: niphal, template: "ـ\u05B41\u05B8\u05BC2\u05B73"}  # תִּקָּטַלְנָה
+- {id: impf-n, feats: {Mood: 'Ind,Jus,Opt'}, form: niphal, radical: 1, in: "{GR}", template: "ـ\u05B51\u05B82\u05B73"}
+- {id: impf-n, feats: {Mood: 'Ind,Jus,Opt'}, form: niphal, class: iii-alef, template: "ـ\u05B41\u05B8\u05BC2\u05B63"}  # תִּמָּצֶאנָה
+- {id: impf-n, feats: {Mood: 'Ind,Jus,Opt'}, form: niphal, class: iii-alef, radical: 1, in: "{GR}", template: "ـ\u05B51\u05B82\u05B63"}  # תֵּחָבֶאנָה
+- {id: impf-n, feats: {Mood: 'Ind,Jus,Opt'}, form: niphal, class: iii-he, template: "ـ\u05B41\u05B8\u05BC2\u05B6י"}  # תִּגָּלֶינָה
+- {id: impf-n, feats: {Mood: 'Ind,Jus,Opt'}, form: niphal, class: iii-he, radical: 1, in: "{GR}", template: "ـ\u05B51\u05B82\u05B6י"}  # תֵּרָאֶינָה
 # The jussive's short form (JM § 46, p. 127; § 79i, p. 191; § 80): where a verb has none, the imperfect's.
 - {id: jus, feats: {Mood: Jus}, form: qal, class: iii-he, template: "ـ\u05B4\u05AB1\u05B62"}  # יִ֫בֶן: apocopated, the stress on the prefix (JM § 79i)
 - {id: jus, feats: {Mood: Jus}, form: qal, class: iii-he, radical: 1, in: "[ע]", template: "ـ\u05B7\u05AB1\u05B72"}  # יַ֫עַל (JM § 79i)
@@ -664,6 +733,7 @@ stems:
 # Qal: the imperative (JM § 48, P2 p. 620)
 - {id: impv, feats: {Mood: Imp}, form: qal, template: "1\u05B02{impf}3"}  # שְׁמַע, קְרָא
 - {id: impv, feats: {Mood: Imp}, form: qal, radical: 1, in: "{A}", template: "1\u05B12\u05B93"}  # אֱמֹר, אֱכֹל: hatef segol under alef, the imperative's o where the imperfect has a (JM § 73; REVIEW, closed-first track)
+- {id: impv, feats: {Mood: Imp}, form: qal, class: alef-e, radical: 1, in: "{A}", template: "1\u05B12{impf}3"}  # אֱהַב (Ho 3:1), its a kept (JM § 73). REVIEW (#38)
 - {id: impv, feats: {Mood: Imp}, form: qal, class: iii-alef, template: "1\u05B02\u05B83"}  # קְרָא (JM § 78)
 - {id: impv, feats: {Mood: Imp}, form: qal, class: iii-he, template: "1\u05B02\u05B5ה"}  # רְאֵה, הְיֵה, שְׁתֵה (JM § 79)
 - {id: impv, feats: {Mood: Imp}, form: qal, class: iii-he, radical: 1, in: "{GF}", template: "1\u05B22\u05B5ה"}  # עֲלֵה, עֲשֵׂה, עֲנֵה: hatef patah under ח, ע (JM § 79; REVIEW, closed-first track)
@@ -671,6 +741,7 @@ stems:
 - {id: impv, feats: {Mood: Imp}, form: qal, class: hollow, template: "1{long impf}3"}  # קוּם, שׁוּב (JM § 80)
 - {id: impv, feats: {Mood: Imp}, form: qal, class: i-nun, template: "2{impf}3"}  # תֵּן, שַׁל (JM § 72)
 - {id: impv, feats: {Mood: Imp}, form: qal, class: i-nun, vowels: {impf: o}, template: "1\u05B02\u05B93"}  # נְפֹל: an o-verb keeps its nun (JM § 72)
+- {id: impv, feats: {Mood: Imp}, form: qal, class: i-nun, radical: 2, in: "{GR}", template: "1\u05B02{impf}3"}  # נְאַף: its imperfect keeps the nun, so the imperative does (JM § 72). REVIEW (#38)
 - {id: impv, feats: {Mood: Imp}, form: qal, class: i-yod, template: "2{impf}3"}  # שֵׁב, צֵא, דַּע (JM § 75)
 - {id: impv, feats: {Mood: Imp}, form: qal, radical: 1, in: "[חע]", template: "1\u05B22{impf}3"}  # עֲמֹד, חֲזַק: hataf patah under ה, ח, ע (JM § 68). REVIEW (#29)
 - {id: impv, feats: {Mood: Imp}, form: qal, radical: 1, in: "{HE}", template: "1\u05B22{impf}3"}  # הֲרֹג, הֲפֹךְ. REVIEW (#29)
@@ -680,6 +751,7 @@ stems:
 - {id: impv-v, feats: {Mood: Imp}, form: qal, class: iii-he, template: "1\u05B02"}  # רְאִי, רְאוּ, שְׁתוּ
 - {id: impv-v, feats: {Mood: Imp}, form: qal, class: hollow, template: "1{long impf}3"}  # קוּמִי, שׁוּבוּ
 - {id: impv-v, feats: {Mood: Imp}, form: qal, class: i-nun, template: "2\u05B03"}  # תְּנִי, תְּנוּ
+- {id: impv-v, feats: {Mood: Imp}, form: qal, class: i-nun, radical: 2, in: "{G}", template: "1\u05B72\u05B23"}  # נַאֲפוּ, as שַׁאֲלוּ (JM § 69). REVIEW (#38)
 - {id: impv-v, feats: {Mood: Imp}, form: qal, class: i-yod, template: "2\u05B03"}  # שְׁבוּ
 - {id: impv-v, feats: {Mood: Imp}, form: qal, class: i-yod, vowels: {pfx: i}, template: "1\u05B42\u05B03"}  # יִרְאוּ. REVIEW (#29)
 - {id: impv-v, feats: {Mood: Imp}, form: qal, radical: 2, in: "{G}", template: "1\u05B72\u05B23"}  # שַׁאֲלוּ, זַעֲקוּ (JM § 69). REVIEW (#29)
@@ -933,8 +1005,10 @@ stems:
 - {id: wayy, feats: {Tense: Past, Person: '1', Number: Sing}, form: hiphil, class: iii-he, radical: 1, in: "{G}", template: "ـ\u05B71\u05B22\u05B6ה"}  # וָאָבִיא, וָאוֹצִיא, וָאַגִּיד, וָאַעֲלֶה: the first person is not shortened (JM § 47). REVIEW (#29)
 - {id: impv, feats: {Mood: Imp}, form: hiphil, template: "ה\u05B71\u05B02\u05B53"}  # הַבְדֵּל
 - {id: impv, feats: {Mood: Imp}, form: hiphil, class: i-nun, template: "ה\u05B72\u05B5\u05BC3"}  # הַגֵּד
+- {id: impv, feats: {Mood: Imp}, form: hiphil, radical: 1, in: "{G}", template: "ה\u05B71\u05B22\u05B53"}  # הַאֲרֵךְ, הַעֲמֵד (JM § 68, P4 p. 625). REVIEW (#38)
 - {id: impv-v, feats: {Mood: Imp}, form: hiphil, template: "ה\u05B71\u05B02\u05B4י3"}  # הַגְמִיאִי
 - {id: impv-v, feats: {Mood: Imp}, form: hiphil, class: i-nun, template: "ה\u05B72\u05B4\u05BCי3"}  # הַגִּידִי
+- {id: impv-v, feats: {Mood: Imp}, form: hiphil, radical: 1, in: "{G}", template: "ה\u05B71\u05B22\u05B4י3"}  # הַאֲרִיכוּ. REVIEW (#38)
 - {id: impv, feats: {Mood: Imp}, form: hiphil, class: hollow, template: "ה\u05B81\u05B53"}  # הָשֵׁב (JM § 80g). REVIEW
 - {id: impv, feats: {Mood: Imp}, form: hiphil, class: i-yod, template: "הו\u05B92\u05B53"}  # הוֹשֵׁב, הוֹצֵא (JM § 75f). REVIEW
 - {id: impv, feats: {Mood: Imp}, form: hiphil, class: iii-he, template: "ה\u05B71\u05B02\u05B5ה"}  # הַעֲלֵה, הַרְבֵּה (JM § 79). REVIEW
@@ -968,6 +1042,7 @@ stems:
 - {id: impv-s, feats: {Mood: Imp}, form: hiphil, class: iii-he, template: "ה\u05B71\u05B02"}  # הַעֲלֵהוּ (JM § 79)
 - {id: impv-s, feats: {Mood: Imp}, form: hiphil, class: iii-he, radical: 1, in: "{G}", template: "ה\u05B71\u05B22"}  # a guttural first radical: hataf patah (JM § 68, 79). REVIEW
 - {id: inf, form: hiphil, template: "ה\u05B71\u05B02\u05B4י3"}  # הַבְדִּיל
+- {id: inf, form: hiphil, radical: 1, in: "{G}", template: "ה\u05B71\u05B22\u05B4י3"}  # הַאֲרִיךְ, הַעֲמִיד (JM § 68, P4 p. 625). REVIEW (#38)
 - {id: inf, form: hiphil, class: i-nun, template: "ה\u05B72\u05B4\u05BCי3"}  # הַבִּיט
 - {id: inf, form: hiphil, class: iii-he, template: "ה\u05B71\u05B02ו\u05B9ת"}  # הַשְׁקוֹת
 - {id: inf, form: hiphil, class: iii-he, radical: 1, in: "{G}", template: "ה\u05B71\u05B22ו\u05B9ת"}  # הַעֲלוֹת (JM § 68, 79)
@@ -1119,6 +1194,7 @@ phonology:
 # and inside a perfect's stem (הִבְדִּיל, נִקְבַּר, נֶחְבָּא); never in a qal imperative's, whose shewa stood for a vowel (שִׁכְבִי: JM § 8e)
 - {id: 'rule:hbo-dagesh-lene', branch: closed, when: {pos: VERB, with: ['lexeme:qatal']}, find: "{BGD}*", after: ".{SHORT}{L}{SHVND}", to: "{BGD}\u05BC"}  # the perfect's (qatal, weqatal: not the wayyiqtol, perfective too)
 - {id: 'rule:hbo-dagesh-lene', branch: closed, when: {pos: VERB, with: ['lexeme:weqatal']}, find: "{BGD}*", after: ".{SHORT}{L}{SHVND}", to: "{BGD}\u05BC"}
+- {id: 'rule:hbo-dagesh-lene', branch: closed, when: {pos: VERB, feats: {Mood: Imp}}, find: "{BGD}*", after: "ה{PAT}{L}{SHVND}", to: "{BGD}\u05BC"}  # inside the hiphil's imperative: הַבְדֵּל, הַשְׁבִּיתוּ (JM § 19, 54c); not the qal's כִּתְבוּ, its shewa medial
 - {id: 'rule:hbo-dagesh-lene', branch: closed, when: {pos: VERB, feats: {VerbForm: Inf}}, find: "{BGD}*", after: ".{SHORT}{L}{SHVND}", to: "{BGD}\u05BC"}  # inside the infinitive's stem before a suffix: שִׁבְתְּךָ (JM § 19, 75a)
 # A guttural before the 2fs -t takes a helping patah, the -t its shewa (יָדַעַתְּ: JM § 70). The helping
 # vowel never takes the stress (the mahapakh): יָדַ֫עַתְּ (Ruth 2:11).

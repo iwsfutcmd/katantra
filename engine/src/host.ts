@@ -227,7 +227,7 @@ export const createHost = (): Host => {
 
   const ask = (request: Request): unknown => {
     const op = OPS[request.op];
-    if (op === undefined) throw new Error(`no operation ${String(request.op)}`);
+    if (typeof request.op !== "string" || !Object.hasOwn(OPS, request.op) || op === undefined) throw new Error(`no operation ${String(request.op)}`);
     return op(request);
   };
   return {
@@ -235,6 +235,8 @@ export const createHost = (): Host => {
       const read = <T>(x: T | string): T => (typeof x === "string" ? (JSON.parse(x) as T) : x);
       const made = openGrammar(read(file), overlay === undefined ? undefined : read(overlay));
       if (!made.ok) throw new Error(made.error.join("; "));
+      // An id in a request can now refer to different rules, schemes or orthographies.
+      if (opened.has(made.value.id)) given.clear();
       opened.set(made.value.id, made.value);
       return made.value.id;
     },

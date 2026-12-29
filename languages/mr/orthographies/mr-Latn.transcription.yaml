@@ -2,8 +2,11 @@
 # orthography a learner can pick: the mr course shows it as ruby over its Devanagari words (the reading scheme
 # marathi-transcription, off until the learner turns it on) and its alphabet track reads letters and words in it;
 # it is never typed or graded. Proposed by Claude (ADR 0169); every line is REVIEW.
-#  - ISO 15919's letters: a ā i ī u ū e ai o au; k kh g gh ṅ c ch j jh ñ ṭ ṭh ḍ ḍh ṇ t th d dh n p ph b bh m y r l v ś ṣ
+#  - ISO 15919's letters: a ā i ī u ū e ai o au; k kh g gh ṅ c č čh j jh ǰ ǰh ñ ṭ ṭh ḍ ḍh ṇ t th d dh n p ph b bh m y r l v ś ṣ
 #    s h ḷ; ṁ the anusvara, ḥ the visarga; ê ô the vowels of English words (बॅग bêg, ऑफिस ôphis).
+#  - च, ज and झ are two sounds each, and the transcription says which, in Dhongade & Wali's letters (2009, pp. 12-13):
+#    c j jh said with the tongue behind the teeth, as ts and dz (चालणे cālṇe, जुना junā, झाड jhāḍ), č ǰ ǰh as in church
+#    and judge (चार čār, जेवण ǰevaṇ); छ is čh. Before i, ī and y only the second is said (माझा mājhā, माझी māǰhī).
 #  - As the word is said: a schwa the spelling writes and the word does not say is left out (मुलगा mulgā, करतो karto,
 #    बोलला bollā), one it says is written (कमळ kamaḷ, मित्र mitra).
 #  - ऋ is said ru (कृपा krupā), ज्ञ dny (ज्ञान dnyān), the eyelash ra r (दुसऱ्या dusryā).
@@ -12,7 +15,7 @@ id: mr-Latn/transcription
 lang: mr-Latn
 case: { locale: mr }
 exemplars: cldr:en
-exemplarsExtra: ["ā", "ī", "ū", "ṛ", "ṅ", "ñ", "ṭ", "ḍ", "ṇ", "ś", "ṣ", "ḷ", "ṁ", "ḥ", "ê", "ô"]
+exemplarsExtra: ["ā", "ī", "ū", "ṛ", "ṅ", "ñ", "ṭ", "ḍ", "ṇ", "ś", "ṣ", "ḷ", "ṁ", "ḥ", "ê", "ô", "č", "ǰ"]
 # The transcription writes the sound: nothing is lost.
 sound: { from: spelling }
 correspondences: []
@@ -23,3 +26,7 @@ spell:
     - { find: "ṛ", to: "ru" }
     - { find: "ṟ", to: "r" }
     - { find: "_", to: "" }
+    # The palatal alone stands before i, ī and y (Berntsen & Nimbkar 1975, p. 9; before e it is free, and the word's own is
+    # written: माझे mājhe), and aspirated without voice.
+    - { find: "[cj]", before: "h?[iīy]", map: { c: "č", j: "ǰ" } }
+    - { find: "c", before: "h", to: "č" }

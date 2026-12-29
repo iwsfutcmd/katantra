@@ -431,7 +431,7 @@ ownLabels:
 notation:
   sets:
     V: "[aāiīuūeoṛêô]"
-    C: "[kgṅcjñṭḍṇtdnpbmyrlvśṣshḷṟ]"
+    C: "[kgṅcčjǰñṭḍṇtdnpbmyrlvśṣshḷṟ]"
 # A noun's or an adjective's lemma is cited with its ending (घोडा ghoḍā, शाळा śāḷā, खुर्ची khurcī, केळे keḷe, मोठा
 # moṭhā): these rules take it off, and the case and number lexeme puts its own in place (ADR 0158; grc's way). A noun
 # in a consonant, a masculine in -ī (हत्ती) and an invariable noun keep their lemma as their stem. REVIEW.
