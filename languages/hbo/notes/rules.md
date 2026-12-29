@@ -729,6 +729,8 @@ Every one REVIEW; vectors `realise/hbo/article/unwritten`, `construct-i/2ms`, `m
   -iyyîm a free allomorph beside it (הָעִבְרִיִּים, Ex 3:18). The Codex: עִבְרִים 17 times to עִבְרִיִּים once,
   פְּלִשְׁתִּים about 250 to פְּלִשְׁתִּיִּים twice (JM § 88Mg). פְּלִשְׁתִּי is class `gentilic`. REVIEW; vectors
   `realise/hbo/gentilic/*-pl`. Listed 58 to 57.
+- **A gentilic that chooses its gender** (עִבְרִי, מִצְרִי, מוֹאָבִי; the owner, 2026-12-29): `mp` after it is what `pl` is, -îm
+  contracted and -iyyîm free. `fp` doubles its yod as `fs` does (הָעִבְרִיֹּת, Ex 1:19). REVIEW; vector `words/hbo/ivri`.
 - Left listed (57): the nouns' irregular plurals and stems (אַחִים, בָּנִים, אֲנָשִׁים, נָשִׁים, אִשְׁתּוֹ, יָמִים, בִּתִּי,
   רֵעֵהוּ, מְלַאכְתְּךָ, הַבַּיְתָה, הַחֲצִי); אַחַת and שְׁתַּיִם (אֶחָד and שְׁנַיִם choose their gender: אַחַת
   needs the old doubled ח and d's assimilation to -t for one word); וַתֵּלַכְנָה; בְּלֶכְתְּךָ (Dt 6:7 has בְּשִׁבְתְּךָ beside

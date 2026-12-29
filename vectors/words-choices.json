@@ -127,7 +127,7 @@
        }
       ],
       "realisation": {
-       "form": "doñas"
+       "form": "doña+s"
       }
      },
      {
@@ -1198,7 +1198,7 @@
        }
       ],
       "realisation": {
-       "form": "עִבְרִי+וֹ֫ת"
+       "form": "עִבְרִיּ+וֹ֫ת"
       }
      },
      {
@@ -1214,7 +1214,7 @@
        }
       ],
       "realisation": {
-       "form": "הָ+עִבְרִי+וֹ֫ת"
+       "form": "הָ+עִבְרִיּ+וֹ֫ת"
       }
      },
      {
@@ -1256,7 +1256,7 @@
        }
       ],
       "realisation": {
-       "form": "עִבְרִיִ֫+ים"
+       "form": "עִבְרִ֫י+ם"
       }
      },
      {
@@ -1272,7 +1272,7 @@
        }
       ],
       "realisation": {
-       "form": "הָ+עִבְרִיִ֫+ים"
+       "form": "הָ+עִבְרִ֫י+ם"
       }
      },
      {
@@ -1302,35 +1302,6 @@
       ],
       "realisation": {
        "form": "הָ+עִבְרִ֫י"
-      }
-     },
-     {
-      "lexemes": [
-       {
-        "lexeme": "lexeme:ivri"
-       },
-       {
-        "lexeme": "lexeme:pl"
-       }
-      ],
-      "realisation": {
-       "form": "עִבְרִ֫י+ם"
-      }
-     },
-     {
-      "lexemes": [
-       {
-        "lexeme": "lexeme:ha"
-       },
-       {
-        "lexeme": "lexeme:ivri"
-       },
-       {
-        "lexeme": "lexeme:pl"
-       }
-      ],
-      "realisation": {
-       "form": "הָ+עִבְרִ֫י+ם"
       }
      },
      {

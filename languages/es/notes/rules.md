@@ -15,8 +15,9 @@ status draft) until the owner signs it off.
   lexemes). `form.projection` is at zero (724 spellings checked: 721 lemmas, 3 allomorphs).
 - **Lexical forms: 721,** every lexeme's: its spelling (the notation is the orthography), but a reflexive verb's
   (21), which stores its citation's se after a boundary (`levantar+se`).
-- **Listed: 190** forms on 28 lexemes: 111 whole forms (ser, ir, irse, estar, haber, dar, saber's sé, hay's
-  había and habrá, don's doña, decir's di, poder's pudiendo, ir's yendo) and 79 stems (the
+- **Listed: 190** forms on 28 lexemes: 110 whole forms (ser, ir, irse, estar, haber, dar, saber's sé, hay's
+  había and habrá, decir's di, poder's pudiendo, ir's yendo) and 80 stems (don's
+  feminine doña, suppletive: don takes no feminine ending, and doñas is its regular plural (the owner, 2026-12-29); the
   strong pasts, the short futures, the irregular participles, the suppletive subjunctives vay-, se-, sep-, hay-,
   ver's ve-).
 - **Pinned: 0.** palma-real went on 2026-12-05: a listed item whose form is its parts', `form: {parts: [palma, real],

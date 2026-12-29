@@ -1606,8 +1606,7 @@ lexemes:
   notes: {en: 'Doña for a woman: doña Ofelia, don Pepe. Before a first name, never a surname alone, and lowercase inside a sentence. It shows respect, and goes with usted. With an ñ.'}
   form: don
   forms:
-  - {feats: {Gender: Fem, Number: Sing}, form: doña, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  - {feats: {Gender: Fem, Number: Plur}, form: doñas, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}  # REVIEW: not the *dones that fem and pl would write on don
+  - {feats: {Gender: Fem}, stem: doña, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}  # suppletive: don takes no feminine ending (the owner, 2026-12-29); doñas by the plural
 - id: lexeme:donde
   pos: ADV
   feats: {PronType: Rel}
