@@ -658,7 +658,7 @@ stems:
 - {id: impf-n, feats: {Mood: 'Ind,Jus,Opt'}, form: qal, class: i-yod, vowels: {pfx: i}, radical: 3, in: "{A}", template: "ـ\u05B412\u05B63"}  # תִּירֶאנָה
 - {id: impf-n, feats: {Mood: 'Ind,Jus,Opt'}, form: qal, class: hollow, vowels: {impf: u}, template: "ـ\u05B81\u05B93"}  # תָּשֹׁבְנָה, the normal form (JM § 80b); תְּשׁוּבֶינָה beside it is not made
 - {id: impf-n, feats: {Mood: 'Ind,Jus,Opt'}, form: qal, class: hollow, vowels: {impf: i}, template: "ـ\u05B81\u05B53"}  # תָּשֵׂמְנָה
-- {id: impf-n, feats: {Mood: 'Ind,Jus,Opt'}, form: qal, class: geminate, template: "ـ\u05B01\u05BB2\u05BC\u05B6י"}  # תְּסֻבֶּינָה
+- {id: impf-n, feats: {Mood: 'Ind,Jus,Opt'}, form: qal, class: geminate, template: "ـ\u05B01\u05BB2\u05B6\u05BCי"}  # תְּסֻבֶּינָה
 - {id: impv-n, feats: {Mood: Imp}, form: qal, class: iii-he, template: "1\u05B02\u05B6י"}  # גְּלֶינָה
 - {id: impv-n, feats: {Mood: Imp}, form: qal, class: iii-he, radical: 1, in: "{GF}", template: "1\u05B22\u05B6י"}  # עֲלֶינָה
 - {id: impv-n, feats: {Mood: Imp}, form: qal, class: iii-he, radical: 1, in: "{HE}", template: "1\u05B12\u05B6י"}
@@ -668,7 +668,7 @@ stems:
 - {id: impv-n, feats: {Mood: Imp}, form: qal, class: i-yod, vowels: {pfx: i}, radical: 3, in: "{A}", template: "1\u05B02\u05B63"}  # יְרֶאנָה
 - {id: impv-n, feats: {Mood: Imp}, form: qal, class: hollow, vowels: {impf: u}, template: "1\u05B93"}  # קֹמְנָה (JM § 80c, p. 197)
 - {id: impv-n, feats: {Mood: Imp}, form: qal, class: hollow, vowels: {impf: i}, template: "1\u05B53"}
-- {id: impv-n, feats: {Mood: Imp}, form: qal, class: geminate, template: "1\u05BB2\u05BC\u05B6י"}  # סֻבֶּינָה
+- {id: impv-n, feats: {Mood: Imp}, form: qal, class: geminate, template: "1\u05BB2\u05B6\u05BCי"}  # סֻבֶּינָה
 - {id: impf-n, feats: {Mood: 'Ind,Jus,Opt'}, form: piel, class: iii-he, template: "ـ\u05B01\u05B72\u05B6\u05BCי"}  # תְּגַלֶּינָה
 - {id: impf-n, feats: {Mood: 'Ind,Jus,Opt'}, form: piel, class: iii-alef, template: "ـ\u05B01\u05B72\u05B6\u05BC3"}  # תְּמַצֶּאנָה
 - {id: impf-n, feats: {Mood: 'Ind,Jus,Opt'}, form: piel, radical: 3, in: "[החע]", template: "ـ\u05B01\u05B72\u05B7\u05BC3"}  # תְּשַׁלַּחְנָה
