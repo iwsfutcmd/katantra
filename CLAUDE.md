@@ -3,7 +3,7 @@
 Grammars as data, one engine, and built files that other projects copy in. README.md has the layout, spec/ the format.
 
 ## Rules
-- Push straight to `main`.
+- Changes land by pull request, stacked: "Pull requests" below. Never push to `main`.
 - **Everything we know about a language belongs here**, and apps use it (the owner, 2026-12-26). docs/plan.md has the test for
   what is about the language and what is an app's own, and what has yet to move.
 - **The engine is written here**, and Nabu runs `engine/src` as it is: this repository is its submodule (`packages/katantra` there, its
@@ -50,6 +50,28 @@ catalogue grows.
   the page image, `_personal` never touched.
 - **This repository is public.** What goes in is the fact and its citation (author, year, page): never a book's text, its example
   sentences or definitions, a page image or a file. The key is the client's: never print, copy or commit it.
+
+## Pull requests
+As in Nabu (the owner, 2026-12-29).
+
+- Push a branch, open a pull request on top of the open stack, leave merging to the owner. One deliverable each; one that finishes
+  an issue says `Closes #N`. `npm test` passes before each push.
+- **Stack by default**, dependent or not: a new one's base is the head branch of the top of the open stack, and only the lowest
+  targets `main`. Stacks are GitHub's own (REST only). Look right before opening one, not at the session's start: a stack is open
+  while any of its pull requests is (`gh api 'repos/iwsfutcmd/katantra/pulls?state=open'`).
+  - Its number: `gh api repos/iwsfutcmd/katantra/stacks --jq '.[] | select(.open) | .number'` (`number`, not `id`).
+  - Merge its top branch into yours, open yours on it, then append it:
+    `echo '{"pull_requests":[<n>]}' | gh api -X POST repos/iwsfutcmd/katantra/stacks/<number>/add --input -`.
+  - No stack open: base on the newest open pull request and make one of the two (`POST .../stacks`, the bottom first); with none
+    open, target `main`. Never start a second stack while one is open: parallel sessions all append to the one.
+  - One in a stack cannot change its base (`POST .../stacks/<number>/unstack` first). When a lower branch moves, merge it upward
+    branch by branch, and push each by itself, lowest first. Never rebase or force-push a pushed branch.
+  - Straight onto `main` only for a good reason, said in the body.
+  - `Closes #N` fires only for the lowest: close the others' issues by hand once merged, with a comment naming the pull request.
+- **A draft is not ready to merge.** Take one out of draft only when you would be comfortable with it merged, and that includes
+  what Nabu's tests make of it: run them on it (Nabu's `packages/katantra` at its head), and where Nabu must change too, have that
+  pull request ready there, linked. Nabu's names a commit of this `main`, so it stays a draft until this one is merged.
+- Watch one you opened until it is merged or closed, and mend what its CI finds with a new commit.
 
 ## Commands
 - `npm test`: everything (about 80 s). Alone: `npm run typecheck | check | vectors | notes -- --check | build`.
