@@ -134,6 +134,19 @@
         "lexeme": "lexeme:ruz"
        },
        {
+        "lexeme": "lexeme:dual"
+       }
+      ],
+      "realisation": {
+       "form": "رُزّٜ+ين"
+      }
+     },
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ruz"
+       },
+       {
         "lexeme": "lexeme:sg"
        }
       ],
@@ -217,6 +230,149 @@
       ],
       "realisation": {
        "form": "مُوسِيقَى"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "words/apc/basal",
+   "op": "words",
+   "args": {
+    "lang": "apc",
+    "lexeme": "basal"
+   },
+   "expected": {
+    "truncated": false,
+    "words": [
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:basal"
+       },
+       {
+        "lexeme": "lexeme:dual"
+       }
+      ],
+      "realisation": {
+       "form": "بَصَلٜ+ين"
+      }
+     },
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:basal"
+       },
+       {
+        "lexeme": "lexeme:sg"
+       }
+      ],
+      "realisation": {
+       "form": "بَصَل"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "words/apc/khamis",
+   "op": "words",
+   "args": {
+    "lang": "apc",
+    "lexeme": "khamis"
+   },
+   "expected": {
+    "truncated": false,
+    "words": [
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:khamis"
+       },
+       {
+        "lexeme": "lexeme:dual"
+       }
+      ],
+      "realisation": {
+       "form": "خَمِيسٜ+ين"
+      }
+     },
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:khamis"
+       },
+       {
+        "lexeme": "lexeme:sg"
+       }
+      ],
+      "realisation": {
+       "form": "خَمِيس"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "words/apc/3arabe",
+   "op": "words",
+   "args": {
+    "lang": "apc",
+    "lexeme": "3arabe"
+   },
+   "expected": {
+    "truncated": false,
+    "words": [
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:3arabe"
+       },
+       {
+        "lexeme": "lexeme:dual"
+       }
+      ],
+      "realisation": {
+       "form": "عَرَبْيٜ+ين"
+      }
+     },
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:3arabe"
+       },
+       {
+        "lexeme": "lexeme:sg"
+       }
+      ],
+      "realisation": {
+       "form": "عَرَبِي"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "id": "words/apc/hawa",
+   "op": "words",
+   "args": {
+    "lang": "apc",
+    "lexeme": "hawa"
+   },
+   "expected": {
+    "truncated": false,
+    "words": [
+     {
+      "lexemes": [
+       {
+        "lexeme": "lexeme:hawa"
+       },
+       {
+        "lexeme": "lexeme:sg"
+       }
+      ],
+      "realisation": {
+       "form": "هَوَا"
       }
      }
     ]
