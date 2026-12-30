@@ -268,10 +268,12 @@ the file's `uncertain`, 2026-12-30, #22):
   intimate and formal; to several, never (Yousef 2018, p. 62).
 - A noun said of one person is singular beside the plural verb (Yousef p. 185: a good student, said to one).
 
-What the rules do with it: both take the plural verb (شما هستید), the one written Persian has. The colloquial singular is not
-stated, as `fa-Arab/standard` is no colloquial orthography. Nor is the noun's number: nothing here says what number a noun
-said of a subject has, whichever subject (ما مرد هستیم). An adjective never changes (Yousef p. 89). So a sentence with one
-is written as it would be with the other, and only its `lexeme` says which was meant.
+What the rules do with it: both take the plural verb (شما هستید), the one written Persian has; the colloquial singular is not
+stated, as `fa-Arab/standard` is no colloquial orthography. A noun said of the subject after the copula (`xcomp`, stated on
+its token) reads the subject, not the verb (`controller`): singular of `shoma.formal`, and of any other subject as it is
+written, since شما to several people takes the bare noun too (ما مرد هستیم). An adjective never changes (Yousef p. 89).
+So most sentences with one are written as they would be with the other, and only the `lexeme` says which was meant. A swap
+puts in either where another subject stood (من دانشجو هستم), and never one for the other.
 
 -etān (`poss-2pl`, `obj-2pl`) and the ending -id (`2pl`) stay one lexeme each, to several or politely, as Slovak's *váš* and
 *-te* do: nothing they stand on differs. REVIEW.

@@ -111,9 +111,13 @@ phrase:
       - {leave: [Number], where: {Animacy: Inan, Number: Plur}, beside: true}
       or:
       - {rel: 'nmod:poss', at: after, pos: [NOUN, PROPN, ADJ], has: {Ezafe: 'Yes'}}  # whose or which (کتابِ علی). REVIEW
+      # Said of its subject after the copula, stated on its token (UD would make it the head, as with sk's). Of one person
+      # addressed politely it is singular, whatever the verb (شما دانشجو هستید); of any other, as it is written (ما مرد هستیم). REVIEW
+      - {rel: xcomp, at: before, pos: [AUX], controller: nsubj, has: {Polite: Form}, as: {Number: Sing}}
+      - {rel: xcomp, at: before, pos: [AUX], controller: nsubj, lacks: [Polite]}
     realises: {Person: '3'}
     default: {Number: Sing}
-    notes: {en: 'A noun heads a third person''s phrase: as a subject it marks the third person and its number on its verb (بچه‌ها آمدند); with no plural ending it is singular (بچه آمد). An inanimate plural may take a singular verb (کتاب‌ها روی میز است), which Yousef (p. 178) calls the preferred one; a plural verb is not wrong.'}
+    notes: {en: 'A noun heads a third person''s phrase: as a subject it marks the third person and its number on its verb (بچه‌ها آمدند); with no plural ending it is singular (بچه آمد). An inanimate plural may take a singular verb (کتاب‌ها روی میز است), which Yousef (p. 178) calls the preferred one; a plural verb is not wrong. A noun said of the polite شما (`shoma.formal`, one person) is singular though the verb is plural (شما دانشجو هستید; Yousef p. 185).'}
   PROPN:
     'on':
       rel: nsubj

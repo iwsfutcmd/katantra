@@ -2437,7 +2437,7 @@ fa-Latn/transcription: {to} {har} {ruz} {be} {dānešgāh} {mí-ravi}
 fa-Arab/standard: {بله}، {من} {دانشجو} {هستم}. {در} {دانشگاه} {درس} {می\u200cخوانم}.
 fa-Arab/standard~vocalized: {بَلِه}، {مَن} {دانِشجو} {هَستَم}. {دَر} {دانِشگاه} {دَرس} {می\u200cخوانَم}.
 fa-Latn/transcription: {bále} {man} {dānešju} {hástam} {dar} {dānešgāh} {dars} {mí-xānam}
-= bale man>4:nsubj daneshju~7:nsubj *budan,pres,1sg dar daneshgah dars-khandan mi,*dars-khandan,pres,1sg
+= bale man>4:nsubj daneshju *budan,pres,1sg dar daneshgah dars-khandan mi,*dars-khandan,pres,1sg
 
 # fa.story.reza-day#5
 fa-Arab/standard: {ناهار} {کجا} {می\u200cخوری}؟

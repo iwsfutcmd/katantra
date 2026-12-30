@@ -59,6 +59,19 @@ its lexemes apart by commas, the base marked *, then `>head:rel`).
 | bachche-hā | the children | <bdi lang="fa-Arab" dir="rtl">بچه&#x200C;ها هستند</bdi> | **budan** + pres + 3pl (in place of 1sg) |
 | ketab-hā | the books | <bdi lang="fa-Arab" dir="rtl">کتاب&#x200C;ها هستند</bdi> | **budan** + pres + 3pl (in place of 1sg) |
 
+## A noun said of its subject
+
+Two lexemes شما, said and written alike (#10): `shoma` to several people, `shoma.formal` to one politely. Both take the plural
+verb. A noun said of the polite one is singular (Yousef 2018, p. 185); of any other subject the rules leave its number open.
+It is stated on its token (`xcomp` of the copula, whose subject it reads: `controller`).
+
+| | the phrase |
+|---|---|
+| to one person politely: a singular noun | <bdi lang="fa-Arab" dir="rtl">شما دانشجو هستید</bdi> |
+| refused: the polite شما, one person, with a plural noun | ✗ twice Number (pl, budan) |
+| to several people: the noun with no plural ending | <bdi lang="fa-Arab" dir="rtl">شما دانشجو هستید</bdi> |
+| to several people: a plural noun | <bdi lang="fa-Arab" dir="rtl">شما دانشجو&#x200C;ها هستید</bdi> |
+
 ## What the rules refuse
 
 | | |
@@ -107,5 +120,7 @@ joined to its verb, nor the subject another clause has, nor a reflexive (ADR 018
 
 | phrase | the swaps |
 |---|---|
+| polite: I am a student: either شما, to several people or politely to one | <bdi lang="fa-Arab" dir="rtl">ایشان دانشجو هستند</bdi><br><bdi lang="fa-Arab" dir="rtl">ما دانشجو هستیم</bdi><br><bdi lang="fa-Arab" dir="rtl">شما دانشجو هستید</bdi><br><bdi lang="fa-Arab" dir="rtl">شما دانشجو هستید</bdi><br><bdi lang="fa-Arab" dir="rtl">تو دانشجو هستی</bdi><br><bdi lang="fa-Arab" dir="rtl">او دانشجو است</bdi> |
+| polite-verb: you (politely) went: never the plain شما, which would write the same line | <bdi lang="fa-Arab" dir="rtl">ایشان رفتند</bdi><br><bdi lang="fa-Arab" dir="rtl">ما رفتیم</bdi><br><bdi lang="fa-Arab" dir="rtl">من رفتم</bdi><br><bdi lang="fa-Arab" dir="rtl">تو رفتی</bdi><br><bdi lang="fa-Arab" dir="rtl">او رفت</bdi> |
 | contrast: we are men, you are women: never shoma, and never khod, a reflexive | <bdi lang="fa-Arab" dir="rtl">ایشان مرد هستند شما زن هستید</bdi><br><bdi lang="fa-Arab" dir="rtl">من مرد هستم شما زن هستید</bdi><br><bdi lang="fa-Arab" dir="rtl">تو مرد هستی شما زن هستید</bdi><br><bdi lang="fa-Arab" dir="rtl">او مرد است شما زن هستید</bdi> |
 | object: I went with you: never to or shoma | <bdi lang="fa-Arab" dir="rtl">ایشان با تو رفتند</bdi><br><bdi lang="fa-Arab" dir="rtl">ما با تو رفتیم</bdi><br><bdi lang="fa-Arab" dir="rtl">او با تو رفت</bdi> |
