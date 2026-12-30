@@ -128,6 +128,8 @@ though UD would make it the root (REVIEW). Each row is a course sentence's token
 | frame-sense: two nouns for one slot: the one the verb expects, a letter, and the day none | ibu nulis layang saben dina <bdi lang="jv-Java">ꦲꦶꦧꦸꦤꦸꦭꦶꦱ꧀ꦭꦪꦁꦱꦧꦼꦤ꧀ꦢꦶꦤ</bdi> | 1 → 2 nsubj, 3 → 2 obj |  |
 | frame-nearest: one subject before two verbs: the nearer one's, the other told as `across` | Budi mangan banjur turu <bdi lang="jv-Java">ꦧꦸꦢꦶꦩꦔꦤ꧀ꦧꦤ꧀ꦗꦸꦂꦠꦸꦫꦸ</bdi> | 1 → 2 nsubj |  |
 | frame-and: two objects a conjunction joins: one place, two words, unsettled | aku ngombé kopi lan tèh <bdi lang="jv-Java">ꦲꦏꦸꦔꦺꦴꦩ꧀ꦧꦺꦏꦺꦴꦥꦶꦭꦤ꧀ꦠꦺꦃ</bdi> | 1 → 2 nsubj | 3: 2 obj; 5: 2 obj |
+| frame-adjective: an adjective's subject before it | bapakku tuwa <bdi lang="jv-Java">ꦧꦥꦏ꧀ꦏꦸꦠꦸꦮ</bdi> | 1 → 2 nsubj |  |
+| frame-attribute: beside a verb an adjective may describe the noun: there is a big bag | wonten tas ageng <bdi lang="jv-Java">ꦮꦺꦴꦤ꧀ꦠꦼꦤ꧀ꦠꦱ꧀ꦲꦒꦼꦁ</bdi> | none |  |
 | frame-for: -aké: the object is who it is done for, and the verb's frame says nothing of it | ibu nggorengaké adhi iwak <bdi lang="jv-Java">ꦲꦶꦧꦸꦲꦁꦒꦺꦴꦉꦁꦔꦏꦺꦲꦝꦶꦲꦶꦮꦏ꧀</bdi> | 1 → 2 nsubj |  |
 
 ## Left out

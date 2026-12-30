@@ -41,7 +41,9 @@ alone, and nothing is composed from those lines. REVIEW.
 ## What an adjective makes sense of (2026-12-30, #8)
 
 An adjective's frame names the classes of noun it is said of, beside its noun or after *li* (notes/adjectives.md). A noun of
-none of them makes a sentence marked absurd. A noun before *li* is now found to be its subject, as a verb's is; no other head
-is found or lost. *Pimeja* takes time: *tenpo pimeja*, the night. The classes are the ones uz, jv, apc, mnc and chg have for
-the same meanings, and each was held to every line of Nabu's course: none is marked absurd. Adjectives said of nearly
-anything (good, new, big) have no frame. REVIEW.
+none of them makes a sentence marked absurd. What stands before *li* is its subject (*suno li seli*, *linja lawa ona li
+walo*), unless the adjective describes a noun: the one beside it (*kili loje li suwi*: the fruit is what is sweet), past
+another adjective (*waso lili jelo*), or, for all the words show, one beside a verb (*mama meli mi li pali e moku suwi*,
+where the food is sweet and the mother works). *Pimeja* takes time: *tenpo pimeja*, the night. The classes are the ones uz,
+jv, apc, mnc and chg have for the same meanings, and each was held to every line of Nabu's course: none is marked absurd.
+Adjectives said of nearly anything (good, new, big) have no frame. REVIEW.

@@ -4,7 +4,7 @@ Written by tools/notes/tok-adjectives.ts from languages/tok: never by hand. An a
 noun it makes sense of. A noun of none of them, put where the adjective is said of it, makes a sentence marked absurd, never
 refused. That is the noun it describes, or the subject of the copula it stands with. Every frame is REVIEW (#8).
 
-Left with no frame, as they are said of nearly anything: *pona, ike, ante, lili, suli, mute, sin, sama, musi, nasa, jaki, wawa, weka*. *Pimeja* takes time (tenpo pimeja, the night). A noun before li is the subject of a framed adjective after it, as of a verb.
+Left with no frame, as they are said of nearly anything: *pona, ike, ante, lili, suli, mute, sin, sama, musi, nasa, jaki, wawa, weka*. *Pimeja* takes time (tenpo pimeja, the night). With no copula, it is said of what stands before li, its subject.
 
 | why | phrase, and the word replaced | what is put there |
 |---|---|---|

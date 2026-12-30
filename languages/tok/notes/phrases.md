@@ -13,3 +13,7 @@ What stands with a noun (language.yaml's `phrase`) says where it cannot be one. 
 | what la follows is no subject | <bdi lang="tok-Latn">tenpo ni la jan li kama</bdi> | 4 → 6 nsubj | none |
 | where from, by its preposition | <bdi lang="tok-Latn">jan li kama tan ma</bdi> | 1 → 3 nsubj, 5 → 3 obl | none |
 | who gets it, by tawa | <bdi lang="tok-Latn">mi pana e mani tawa jan</bdi> | 1 → 2 nsubj, 4 → 2 obj, 6 → 2 iobj | none |
+| an adjective after li: what it is said of | <bdi lang="tok-Latn">suno li seli</bdi> | 1 → 3 nsubj | none |
+| one that describes the noun beside it is not said of it: the one after li is | <bdi lang="tok-Latn">kili loje li suwi</bdi> | 1 → 4 nsubj | none |
+| nor is one past another | <bdi lang="tok-Latn">waso lili jelo li lon sewi</bdi> | none | none |
+| nor one beside a verb: the subject is the verb's | <bdi lang="tok-Latn">mama meli mi li pali e moku suwi</bdi> | 1 → 5 nsubj | none |

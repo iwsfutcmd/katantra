@@ -212,3 +212,9 @@ lugu and ngoko alus keep that honour is REVIEW (the course keeps it).
 
 UD's `Deixis` says it: iki, kéné and ngriki are with the speaker (Deixis=Prox, DeixisRef=1), kuwi, kono and ngriku with the hearer (Prox, 2), kaé, kana and ngrika away from both
 (Remt): Robson 1992, p. 36. punika says no distance and states none. English that takes kuwi and kaé. REVIEW.
+
+## An adjective beside a verb (2026-12-30, #8)
+
+An adjective's frame finds its subject before it (*bapakku tuwa*), but not in a clause that has a verb, where it may as well
+describe the noun: *wonten tas ageng*, there is a big bag; *bapak kula gadhah montor lami*, my father has an old motorbike.
+Six sentences of Nabu's course had such a noun as the adjective's subject.
