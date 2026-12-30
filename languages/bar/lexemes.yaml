@@ -446,14 +446,14 @@ lexemes:
   gloss: {en: '-n after der and in, to or for (mit der guatn Suppe)'}
   notes: {en: 'Mit der guatn Suppe, in schianen Haus.'}
   allomorphs:
-  - {form: n}  # REVIEW: Claude's; the article sets an adjective's strong or weak ending (Weiß 84)
+  - {form: n}  # REVIEW: Weiß 73, ex. 102b (feminine) and 102c (neuter, -a after an n in his Central Bavarian)
 - id: lexeme:fn.dir.def
   realises: {Case: 'Acc,Nom', Definite: Def, Gender: 'Fem,Neut', Number: Sing}
   'on': {at: after, pos: [ADJ]}
   gloss: {en: '-e after di and ''s (di guate Suppe, ''s schiane Madl)'}
   notes: {en: 'Di guate Suppe, ''s schiane Madl: after di and ''s an adjective takes -e, as the subject and as the object.'}
   allomorphs:
-  - {form: e}  # REVIEW: Claude's; the article sets an adjective's strong or weak ending (Weiß 84)
+  - {form: e}  # REVIEW: Weiß 73, ex. 102b, 102c; Moser: di hålbe Årbit [kreischtn]
 - id: lexeme:fohrn
   pos: VERB
   frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, vehicle]}, obl: {pos: [NOUN, PROPN], case: ['lexeme:noch', 'lexeme:in', 'lexeme:af'], expects: [place, nature, event]}}  # REVIEW (katantra#8)
@@ -1165,7 +1165,7 @@ lexemes:
   gloss: {en: '-e after der (der guate Wein)'}
   notes: {en: 'Der guate Wein: after der the subject takes -e, not -er.'}
   allomorphs:
-  - {form: e}  # REVIEW: Claude's; the article sets an adjective's strong or weak ending (Weiß 84)
+  - {form: e}  # REVIEW: Weiß 73, ex. 102a; Moser: der mittere Bua [mitter]
 - id: lexeme:ms.obl
   realises: {Case: 'Acc,Dat', Gender: Masc, Number: Sing}
   'on': {at: after, pos: [ADJ, DET]}
@@ -1181,7 +1181,7 @@ lexemes:
   gloss: {en: '-n after in (in guatn Wein)'}
   notes: {en: 'In guatn Wein: after in, as after an.'}
   allomorphs:
-  - {form: n}  # REVIEW: Claude's; the article sets an adjective's strong or weak ending (Weiß 84)
+  - {form: n}  # REVIEW: Weiß 73, ex. 102a (dative; the accusative -a after a vowel, his Central Bavarian)
 - id: lexeme:musig
   pos: NOUN
   semantic: [saying, event]  # REVIEW
@@ -1399,7 +1399,7 @@ lexemes:
   gloss: {en: '-n after di, more than one (di gånzn Lehrer)'}
   notes: {en: 'Di gånzn Lehrer: after di every adjective takes -n in the plural.'}
   allomorphs:
-  - {form: n}  # REVIEW: in every case (Moser: di gånzn Lehrer [ganz]; Weiß 84: de roudn Haisa)
+  - {form: n}  # REVIEW: in every case (Moser: di gånzn Lehrer [ganz]; Weiß 73, ex. 102d, and 84)
 - id: lexeme:plotz
   pos: NOUN
   semantic: [place]  # REVIEW

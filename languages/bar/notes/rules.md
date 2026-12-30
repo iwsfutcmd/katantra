@@ -33,7 +33,11 @@ Every ending is REVIEW.
   *schians* on one stem). What sound does make stays one lexeme's: -s is -es after an s-sound (*groaßes*, *frisches*), and -n goes
   after an n (*koan*, *schian*).
 - **Strong and weak are two sets**, for the article is another word: the weak endings bring `Definite=Def`, and an adjective with a
-  strong one is indefinite by default (language.yaml `phrase`). The silent `def` and `ind` are gone. The course writes no weak ending yet.
+  strong one is indefinite by default (language.yaml `phrase`). The silent `def` and `ind` are gone.
+- **The weak endings are attested**: Weiß (1998, p. 73, ex. 102a-d) has every cell of the table, and Moser (2015) *der mittere Bua* (under
+  *mitter*), *di hålbe Årbit* and *di gånzn Lehrer*. In Weiß's Central Bavarian -n is -a after an n or a vowel; here an n takes no second
+  one (*kloan*), as in *an kloan Hund*. That is the course's, and wants a native reader. Nabu's lessons write the endings since
+  2026-12-30 (iwsfutcmd/nabu#763), on adjectives that end in another sound.
 - **The plural keeps its case apart** (`pl`, then `nom`, `acc`, `dat`): -e or -n is the same in every case, so nothing is chosen.
 - **`3sg.past`**: the old preterites' own he, she, it, which writes nothing (*er wor*, *er hatt*, *sie tat*), beside the present's -t. The
   modals' nothing (*er konn*) is their class's, so it is still `3sg`.
@@ -218,7 +222,7 @@ choices).
   adjective agrees in it, through a zero of its own: `def` after der, di, 's (the weak endings), `ind` elsewhere (the
   strong). Weiß (1998, p. 84) states it for Bavarian as a whole (roude Haisa, de roudn Haisa); Moser (2015) has di
   hålbe Årbit, in eigenen Såck, di gånzn Lehrer. UD gives Definite to Scandinavian adjectives so; the zeros are
-  Claude's (REVIEW). notes/phrases.md tables every cell. No sentence writes an adjective after der yet.
+  Claude's (REVIEW). notes/phrases.md tables every cell.
 - **olle** has a class of its own, `plural-det` (a determiner said only of several): `pl` is ∅ after it and `ms`
   none, so its singular cells give nothing (the masculine's zero would have given olle).
 - **The tokens**: a converter listed the lexemes that bring each value set on 1,445 tokens (NOUN 330, AUX 276, PRON
