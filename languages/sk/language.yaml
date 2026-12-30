@@ -55,7 +55,7 @@ closed:
   pos: [ADP, AUX, CCONJ, DET, NUM, PART, PRON, SCONJ]
   also: ['lexeme:ako', 'lexeme:chcieť', 'lexeme:dnes', 'lexeme:ešte', 'lexeme:kam', 'lexeme:kde', 'lexeme:kedy', 'lexeme:koľko', 'lexeme:mať', 'lexeme:možno', 'lexeme:musieť', 'lexeme:málo', 'lexeme:môcť', 'lexeme:niekedy', 'lexeme:nikde', 'lexeme:nikdy', 'lexeme:odkiaľ', 'lexeme:potom', 'lexeme:preto', 'lexeme:prečo', 'lexeme:sem', 'lexeme:tak', 'lexeme:tam', 'lexeme:teraz', 'lexeme:tiež', 'lexeme:treba', 'lexeme:trochu', 'lexeme:tu', 'lexeme:už', 'lexeme:vedieť', 'lexeme:veľa', 'lexeme:veľmi', 'lexeme:viac', 'lexeme:včera', 'lexeme:všade', 'lexeme:vždy', 'lexeme:zajtra']
 # What a word requires before it is whole (ADR 0158; notes/rules.md): a noun, a name, an adjective or a determiner
-# a case and a number, which one ending brings (an agreeing word's gender, and a masculine's animacy, come before it);
+# a case and a number, which one ending brings (an agreeing word's says the gender, and a masculine's animacy, where it shows);
 # a verb or an auxiliary a form (a tense or mood, the command, the -l form, the passive participle, the infinitive),
 # and a tense then a person. A pronoun and a numeral require nothing: the pronouns still choose their values, and
 # most numerals never change. REVIEW.
@@ -409,9 +409,17 @@ phrase:
       rel: det
       at: before
       pos: [NOUN, PROPN]
-      has: {Gender: Masc}
+      has: {Case: Acc, Gender: Masc}  # a masculine's animacy shows in the accusative and the nominative plural alone
       agrees: [Gender, Animacy, Number, Case]
       or:
+      - rel: det
+        pos: [NOUN, PROPN]
+        has: {Case: Nom, Gender: Masc, Number: Plur}
+        agrees: [Gender, Animacy, Number, Case]
+      - rel: det
+        pos: [NOUN, PROPN]
+        has: {Case: 'Dat,Gen,Ins,Loc', Number: Plur}  # these plurals say no gender (Mistrík p. 52, 58-63)
+        agrees: [Number, Case]
       - rel: det
         pos: [NOUN, PROPN]
         agrees: [Gender, Number, Case]
@@ -421,9 +429,17 @@ phrase:
       rel: amod
       at: before
       pos: [NOUN, PROPN]
-      has: {Gender: Masc}
+      has: {Case: Acc, Gender: Masc}  # a masculine's animacy shows in the accusative and the nominative plural alone
       agrees: [Gender, Animacy, Number, Case]
       or:
+      - rel: amod
+        pos: [NOUN, PROPN]
+        has: {Case: Nom, Gender: Masc, Number: Plur}
+        agrees: [Gender, Animacy, Number, Case]
+      - rel: amod
+        pos: [NOUN, PROPN]
+        has: {Case: 'Dat,Gen,Ins,Loc', Number: Plur}  # these plurals say no gender (Mistrík p. 52, 58-63)
+        agrees: [Number, Case]
       - rel: amod
         pos: [NOUN, PROPN]
         agrees: [Gender, Number, Case]
@@ -433,9 +449,17 @@ phrase:
       rel: nummod
       at: before
       pos: [NOUN]
-      has: {Gender: Masc}
+      has: {Case: Acc, Gender: Masc}  # a masculine's animacy shows in the accusative and the nominative plural alone
       agrees: [Gender, Animacy, Number, Case]
       or:
+      - rel: nummod
+        pos: [NOUN]
+        has: {Case: Nom, Gender: Masc, Number: Plur}
+        agrees: [Gender, Animacy, Number, Case]
+      - rel: nummod
+        pos: [NOUN]
+        has: {Case: 'Dat,Gen,Ins,Loc', Number: Plur}  # these plurals say no gender (Mistrík p. 52, 58-63)
+        agrees: [Number, Case]
       - rel: nummod
         pos: [NOUN]
         agrees: [Gender, Number, Case]
@@ -659,7 +683,7 @@ phonology:
 # syllable (krásna, čítam, kúpim, píšu, prácam); not the genitive plural's -í (piesní), nor a verb's -ia (kúpia).
 - {id: 'rule:sk-rhythmic', branch: long, when: {notClass: pronominal-soft, feats: {Case: 'Nom,Dat,Acc,Loc,Ins'}}, find: '{LV}', after: &long ['{LS}++?', '{LS}{C}++?', '{LS}{C}{C}++?', '{LS}{C}{C}{C}++?', 'i[aeu]+', 'i[aeu]{C}+', 'i[aeu]{C}{C}+', 'i[aeu]{C}{C}{C}+'], map: &shorter {á: a, é: e, í: i, ó: o, ú: u, ý: y}}
 - {id: 'rule:sk-rhythmic', branch: long, when: {feats: {Case: Gen, Number: Sing}}, find: '{LV}', after: *long, map: *shorter}
-- {id: 'rule:sk-rhythmic', branch: long, when: {feats: {Case: Gen, Number: Plur}, endsIn: '+[ýyíi]'}, find: '{LV}', after: *long, map: *shorter}
+- {id: 'rule:sk-rhythmic', branch: long, when: {feats: {Case: 'Gen,Loc', Number: Plur}, endsIn: '+[ýyíi]'}, find: '{LV}', after: *long, map: *shorter}
 - {id: 'rule:sk-rhythmic', branch: long, when: {feats: {Mood: 'Ind,Imp'}}, find: '{LV}', after: *long, map: *shorter}
 - {id: 'rule:sk-rhythmic', branch: diphthong, when: {feats: {Case: 'Nom,Dat,Acc,Loc,Ins'}}, find: i, after: *long, before: '[aeu]', to: ''}
 - {id: 'rule:sk-rhythmic', branch: diphthong, when: {feats: {Case: Gen, Number: Sing}}, find: i, after: *long, before: '[aeu]', to: ''}

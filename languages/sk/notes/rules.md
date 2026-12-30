@@ -3,6 +3,46 @@
 Stages 1 to 4 of Nabu's docs/rules-design.md for Nabu's courses/sk, as apc had them. Every rule, branch, class, listed form and the
 profile's `spell` is REVIEW: drafted, not signed off. The sources are cited by page in languages/sk/language.yaml.
 
+## One ending for gender, number and case (Nabu's ADR 0167, #9, 2026-12-30)
+
+This replaces what the sections below say of `masc`, `fem`, `neut`, `anim`, `inan` and of an adjective's `nom.sg` … `ins.pl`, which are
+a noun's alone now. 141 allomorphs read another lexeme of their word: an agreeing word's case ending read its gender and its animacy, and
+the comparative's its degree. Three are left, none an agreeing word's (`npm run neighbours sk`). The owner left the cut to the session
+(2026-12-30: they do not know the language). 12,163 words were written before and after, and none changed. Every line is REVIEW; the
+tables are Mistrík's (1988, p. 52-53 the adjectives, 58-63 the pronouns and numerals, 94 the passive).
+
+| | masculine | neuter | feminine |
+|---|---|---|---|
+| nominative | `ms.nom` -ý | `ns.dir` -é | `fs.nom` -á |
+| accusative | `ms.acc.anim` -ého, `ms.acc.inan` -ý | `ns.dir` | `fs.acc` -ú |
+| genitive | `mn.gen` -ého | `mn.gen` | `fs.obl` -ej |
+| dative | `mn.dat` -ému | `mn.dat` | `fs.obl` |
+| locative | `mn.loc` -om | `mn.loc` | `fs.obl` |
+| instrumental | `mn.ins` -ým | `mn.ins` | `fs.ins` -ou |
+
+| plural | men | other masculines | feminine, neuter |
+|---|---|---|---|
+| nominative | `mp.nom.anim` -í | `mp.dir.inan` -é | `fn.dir.pl` -é |
+| accusative | `mp.acc.anim` -ých | `mp.dir.inan` | `fn.dir.pl` |
+| genitive, locative | `pl.obl` -ých | the same | the same |
+| dative, instrumental | `pl.dat` -ým, `pl.ins` -ými | the same | the same |
+
+- **Two cells are one ending where no agreeing word of any declension tells them apart** (*pekný, cudzí, ten, môj, jeden, dva, tri*, the
+  comparative and the passive). So `mp.dir.inan` and `fn.dir.pl` are two, for *dva domy* is not *dve knihy*, though *nové* is both.
+- **The accusative of men is the genitive in sound but its own lexeme**: which nouns take it is a matter of animacy, and the genitive
+  asks for none.
+- **Why sound does not explain it** (the owner's condition, 2026-12-22): *pekný, pekná, pekné, peknú, peknej* are one stem before endings
+  that share nothing a gender, a number or a case could own. What sound does explain stays one lexeme's: the soft endings after -í and
+  after the comparative's š (*cudzieho, krajšieho*, chosen by the sound before them, no longer by the degree), and the short ones after a
+  long syllable (*krásneho*, `rule:sk-rhythmic`).
+- **Which declension** (*ten*'s -oho, *môj*'s -ho) is the word's own class, as a noun's is.
+- **Animacy is said only where it shows**: the masculine accusative and the plural nominative and accusative. A noun phrase asks for it
+  there alone, and the plural's other cases ask for no gender (language.yaml `phrase`: DET, ADJ, NUM).
+- *Rád* has nominatives alone. `ns.dir`, `mp.dir.inan` and `fn.dir.pl` say the accusative too, so the rules would now also call *rado* and
+  *rady* accusatives; no phrase asks it, since *rád* is said of a subject.
+- **The engine**: a word of a phrase that agrees with the inflecting one takes endings of its own (*Veľkú noc*: `noc` + `acc.sg`, `veľký` +
+  `fs.acc`), by the language's `phrase`. It could only take the very lexemes the noun took (realise/sk/phrase/velka-noc-…).
+
 ## Counts
 
 - **Lexemes:** 459, each with a lexical form; `form.projection` 0 of 459 mismatched.
