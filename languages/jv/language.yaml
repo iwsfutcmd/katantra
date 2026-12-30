@@ -4,7 +4,9 @@
 #
 # A lexical form is the word as it is said in PUJL's letters (é, è and e as PUJL writes them; dh, th, ny, ng one
 # sound each), + where a suffix or prefix joins inside a word, - between the halves of a doubled word, ˆ (U+02C6)
-# before a loan's or a name's vowel that aksara write as its swara (ˆInggris ꦆꦁꦒꦿꦶꦱ꧀; KAJ pp. 6-7, 25). A verb cited in
+# before a loan's or a name's vowel that aksara write as its swara (ˆInggris ꦆꦁꦒꦿꦶꦱ꧀; KAJ pp. 6-7, 25), ˉ (U+02C9) before a
+# vowel said plain where its place would make it another ([a] at a word's end, orˉa; [i] in a closed syllable, pˉit): only
+# the transcription reads it. A verb cited in
 # the active voice is stored as its base (pangan) with `citation: {Voice: Act}`: its lemma is the base with the nasal
 # prefix (mangan), which merges onto it as the lexeme `av`. Profiles' `spell` write a form in aksara (jv-Java,
 # Simplified) and in Latin (jv-Latn, PUJL).

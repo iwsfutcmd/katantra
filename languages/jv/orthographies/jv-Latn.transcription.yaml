@@ -1,0 +1,50 @@
+# Javanese in a Latin transcription, written from each word's lexical form (languages/jv; notes/rules.md, "The transcription").
+# PUJL is a spelling: it writes one a for two vowels and one o, i and u for two each. This says which. It is not an orthography
+# a learner can pick, and is never typed or graded; the reading scheme javanese-transcription takes its readings from it and
+# says them in IPA. Proposed by Claude (2026-12-30, #21); every line is REVIEW.
+#  - PUJL's letters (dh and th the stops said with the tongue's tip behind the gums, ny, ng; e the pepet), and:
+#  - å the a said [ɔ]: at a word's end, and before it in an open syllable (apa åpå, kanca kåncå, sega segå; garwa garwå, whose
+#    first syllable is closed). Before a suffix it is a (kancaku kancaku). Wedhawati et al. 2001, pp. 39-40; Horne 1961, p. 13.
+#  - a grave for the slack one of each pair, as PUJL has è beside é: ò (takòn, kòpi), ì (pitìq), ù (gunùng). i and u are slack in
+#    a closed syllable, and tense again where a suffix opens it (muridé), but for the causative's -aké (tulìsaké): Wedhawati et
+#    al. 2001, pp. 35-39; Horne 1961, pp. 70-71, 176, 208.
+#  - q the k that ends a stem or a prefix, said as a glottal stop (anaq, anaqé, daqwåcå), as Horne writes it.
+#  - No capitals: it stands over each word, names too (jakarta).
+id: jv-Latn/transcription
+lang: jv-Latn
+case: { locale: jv }
+exemplars: cldr:jv
+exemplarsExtra: ["å", "ì", "ò", "ù", "q"]
+letters: [dh, th, ny, ng, a, "å", b, c, d, e, "é", "è", f, g, h, i, "ì", j, k, l, m, n, o, "ò", p, q, r, s, t, u, "ù", v, w, x, y, z]
+# The transcription writes the sound: nothing is lost.
+sound: { from: spelling }
+correspondences: []
+spell:
+  from: lexical
+  boundaries: true
+  sets:
+    V: "[aåeéèioòuAIOU]"
+    C: "[bcdfghjklmnpqrstvwxyz]"
+  rules:
+    - { find: "[A-ZÉÈ]", map: { A: a, B: b, C: c, D: d, E: e, F: f, G: g, H: h, I: i, J: j, K: k, L: l, M: m, N: n, O: o, P: p, Q: q, R: r, S: s, T: t, U: u, V: v, W: w, X: x, Y: y, Z: z, "É": "é", "È": "è" } }
+    # What asks aksara for a swara or a pasangan says nothing.
+    - { find: "[ˆ\u02D0]", to: "" }
+    # From here to the last rule a capital is a vowel settled as the plain one: first those the word itself keeps so (\u02C9, ora, pit).
+    - { find: "\u02C9[aiou]", map: { "\u02C9a": A, "\u02C9i": I, "\u02C9o": O, "\u02C9u": U } }
+    # a at a word's end, or its half's (not before a suffix, nor in the changed half of a word said twice, bola-bali: Horne 1961,
+    # p. 399), then the a before it where its syllable is open: a nasal and a stop, or a stop and r, l, y or w, begin the next one.
+    - { find: "a", before: "($|-{C}|-{V})", to: "å" }
+    - { find: "a", before: "((m|n|ng)?(th|dh|[pbtdkgcj])[rlyw]?|th|dh|ny|ng|[bcdfghjklmnpqrstvwxyz])å", to: "å" }
+    # o is slack in a closed syllable, at a stem's end before -ni, -nana, -kaké and -n (Horne 1961, pp. 176, 208), and in an open
+    # one before a last i or u, before a pepet and before another slack o (kòpi, wòlu, mbòten, gòròh; but dolan, soré, kondùr).
+    - { find: "o", before: "[+=](ni|nana|nånå|kak(é|en)|kn[aå]|n)([+=-]|$)", to: "ò" }
+    - { find: "o", before: "($|[+=-]|((m|n|ng)?(th|dh|[pbtdkgcj])[rlyw]?|th|dh|ny|ng|[bcdfghjklmnpqrstvwxyz])?{V})", to: "O" }
+    - { find: "o", to: "ò" }
+    - { find: "O", before: "((m|n|ng)?(th|dh|[pbtdkgcj])[rlyw]?|th|dh|ny|ng|[bcdfghjklmnpqrstvwxyz])([eò]|[iu]($|[+=-]))", to: "ò" }
+    # i and u are tense in an open syllable, one that a suffix's vowel opens too, and slack in a closed one.
+    - { find: "[iu]", before: "($|[+=-]|((m|n|ng)?(th|dh|[pbtdkgcj])[rlyw]?|th|dh|ny|ng|[bcdfghjklmnpqrstvwxyz])?{V}|(ng|{C})[+=](an|ané|é|i|a|A|å|ana|ånå|en|ipun)([+=-]|$))", map: { i: I, u: U } }
+    - { find: "[iu]", map: { i: "ì", u: "ù" } }
+    # The k that ends a stem or a prefix, and that of -kaké, -kaken and -kna after a vowel.
+    - { find: "k", before: "($|[+=-])", to: q }
+    - { find: "+k", after: "{V}", before: "(ak(é|en)|nå)([+=-]|$)", to: "+q" }
+    - { find: "[AIOU]", map: { A: a, I: i, O: o, U: u } }

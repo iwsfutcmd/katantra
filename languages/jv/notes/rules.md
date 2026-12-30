@@ -38,10 +38,10 @@ ng one sound each; e alone the pepet (sega), é and è the two mid vowels. `+` j
 cited in the active voice is stored as its base (`form: pangan`) with `citation: {Voice: Act}`: its lemma is what the
 nasal prefix makes of it (mangan). language.yaml's `notation` names the vowels V `[aeéèiou]` and the consonants C.
 
-- **jv-Latn/pujl** writes the form as it is, its boundaries dropped, and the ˆ and ː that only aksara write with them. Its `sound` states one
+- **jv-Latn/pujl** writes the form as it is, its boundaries dropped, and with them the ˆ and ː that only aksara write and the ˉ that only the transcription reads. Its `sound` states one
   correspondence (a and o at a word's end both say [ɔ], `fixed`: sega, never sego) and its marks policy requires
   the accents of é and è (the owner, 2026-12-13; as es, ADR 0148): one left out, added or traded is another vowel.
-- **jv-Java/simplified** (`spell`, 30 rules): a capital is lower-cased (the script has none); a doubled word's
+- **jv-Java/simplified** (`spell`, 31 rules): a capital is lower-cased (the script has none); a doubled word's
   halves are each spelled and written together; the root's last consonant is written twice before a suffix that begins
   with a vowel (KAJ pp. 39-51: omahé ꦲꦺꦴꦩꦃꦲꦺ, tulisan ꦠꦸꦭꦶꦱ꧀ꦱꦤ꧀; ng twice as nga, never ga); the n a form marks ː is
   written twice (rule:jv-suffix-pasangan, below: ngandhani ꦔꦤ꧀ꦝꦤ꧀ꦤꦶ, tekanana ꦠꦼꦏꦤ꧀ꦤꦤ), and so is the k of -kaké and
@@ -64,6 +64,30 @@ nasal prefix makes of it (mangan). language.yaml's `notation` names the vowels V
 - The alphabet track reads the profile's letters (ADR 0124): a letter after a pangkon is its pasangan, a letter of its
   own (`scriptTrack.subjoins`: ꦲꦩ꧀ꦧꦺꦴꦠꦼꦤ꧀ mboten needs pasangan ba taught, and shows no pangkon there), and a sign of
   two marks is found whole (ꦮꦺꦴꦁ wong has the taling tarung, never the taling; ADR 0174).
+
+### The transcription (2026-12-30, #21)
+
+PUJL is a spelling: *lara* and *loro* tell no one that both the a's of the first are [ɔ]. So the sounds are not worked out from it. As mr has,
+there is a transcription written from the lexical form (jv-Latn/transcription, the scheme javanese-transcription), and the scheme says it in
+IPA. `pujl` states no IPA: what it writes is not enough. Nothing pins or shows the transcription yet; an app may.
+
+It is PUJL's letters and å, ì, ò, ù, q (the letters are Claude's proposal; REVIEW):
+
+- **a** is å [ɔ] at a word's end, and so is the a before it in an open syllable (*åpå, kåncå, punåpå*), but not one in a closed
+  syllable (*garwå, asmå*) nor a third (*nagårå*): Wedhawati et al. 2001, pp. 39-40. Before any suffix or -ku, -mu both are a
+  (*kancané*): Horne 1961, p. 13. A suffix's own last a is å (*manganå*, p. 343).
+- **o** is ò [ɔ] in a closed syllable (*takòn*), before -ni, -kaké and -na (*nuròqaké*, Horne 1961, pp. 176, 208), and in an open one before a
+  last i or u, a pepet or another ò (*kòpi, wòlu, mbòten, kòbòng*). Else it is o (*soré, sowan, kondùr, socå*). No book states the open-syllable rule: it is
+  Claude's, from the words Horne writes with ô and with o (pp. 469-470, 500) and Wedhawati's *kori, gori, lori, obor, goroh* (p. 39). REVIEW.
+- **i, u** are ì, ù [ɪ ʊ] in a closed syllable (*pitìq, kùrsi*), a nasal and a stop beginning the next one (*minggu*): Wedhawati et al. 2001,
+  pp. 35-37. A suffix that begins with a vowel opens the syllable (*muridé, tulisan*: Horne 1961, pp. 70-71, 124, 176), but not -aké or -aken
+  (*tulìsaké*, p. 208).
+- **k** at a stem's or a prefix's end is q [ʔ] (*anaq, anaqé, daqwåcå*), as Horne writes it.
+- **ˉ** (U+02C9) in the lexical form marks a vowel said plain in spite of its place: *ora* (Wedhawati et al. 2001, p. 40), *pit* (p. 35), and the names
+  *Jakarta, Jogja, Amérika, Indonésia* (names keep [a]: Suharno 1982, p. 6). It is before the vowel, as ˆ is, so that a stem still ends in a vowel. PUJL and aksara leave it out.
+
+For the owner: Horne writes the first i of *ingkang* and *Inggris* slack (*éngkang*, *Énggerés*, p. 504), where the rule gives [i]; the rule stands for now.
+He has *Sôlô* for *Solo* (p. 500), which is *Sala* as PUJL writes it; ours is said as it is spelled.
 
 ## The rules
 

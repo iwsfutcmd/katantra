@@ -2098,6 +2098,145 @@
     "text": "kiṁvā"
    },
    "expected": "kiwwa"
+  },
+  {
+   "id": "rewrite/javanese-transcription/ipa/1",
+   "op": "rewrite",
+   "args": {
+    "scheme": "javanese-transcription",
+    "to": "ipa",
+    "text": "åpå"
+   },
+   "expected": "ʔɔpɔ",
+   "note": "Wedhawati et al. 2001, pp. 40, 64: a glottal stop before a vowel that begins the word. REVIEW."
+  },
+  {
+   "id": "rewrite/javanese-transcription/ipa/2",
+   "op": "rewrite",
+   "args": {
+    "scheme": "javanese-transcription",
+    "to": "ipa",
+    "text": "bali"
+   },
+   "expected": "bʱali",
+   "note": "'return': the breath after b, d, dh, j and g before a vowel (pp. 45, 51-52, 56-58, 61)."
+  },
+  {
+   "id": "rewrite/javanese-transcription/ipa/3",
+   "op": "rewrite",
+   "args": {
+    "scheme": "javanese-transcription",
+    "to": "ipa",
+    "text": "murìd"
+   },
+   "expected": "murɪt̪",
+   "note": "'pupil': a last d is said t (p. 52)."
+  },
+  {
+   "id": "rewrite/javanese-transcription/ipa/4",
+   "op": "rewrite",
+   "args": {
+    "scheme": "javanese-transcription",
+    "to": "ipa",
+    "text": "muridé"
+   },
+   "expected": "murid̪ʱe",
+   "note": "'his pupil': before a suffix d or t (p. 52); the first is written."
+  },
+  {
+   "id": "rewrite/javanese-transcription/ipa/5",
+   "op": "rewrite",
+   "args": {
+    "scheme": "javanese-transcription",
+    "to": "ipa",
+    "text": "griyå"
+   },
+   "expected": "ɡrijɔ",
+   "note": "'house': no breath before a consonant (p. 61)."
+  },
+  {
+   "id": "rewrite/javanese-transcription/ipa/6",
+   "op": "rewrite",
+   "args": {
+    "scheme": "javanese-transcription",
+    "to": "ipa",
+    "text": "pitìq"
+   },
+   "expected": "pit̪ɪʔ",
+   "note": "'chicken'."
+  },
+  {
+   "id": "rewrite/javanese-transcription/ipa/7",
+   "op": "rewrite",
+   "args": {
+    "scheme": "javanese-transcription",
+    "to": "ipa",
+    "text": "kåndhå"
+   },
+   "expected": "kɔɳɖʱɔ",
+   "note": "'say': n before dh (p. 54)."
+  },
+  {
+   "id": "rewrite/javanese-transcription/ipa/8",
+   "op": "rewrite",
+   "args": {
+    "scheme": "javanese-transcription",
+    "to": "ipa",
+    "text": "wònten"
+   },
+   "expected": "wɔnt̪ən"
+  },
+  {
+   "id": "rewrite/javanese-transcription/ipa/9",
+   "op": "rewrite",
+   "args": {
+    "scheme": "javanese-transcription",
+    "to": "ipa",
+    "text": "anggèr"
+   },
+   "expected": "ʔaŋɡʱɛr"
+  },
+  {
+   "id": "rewrite/javanese-transcription/ipa/10",
+   "op": "rewrite",
+   "args": {
+    "scheme": "javanese-transcription",
+    "to": "ipa",
+    "text": "jupùq"
+   },
+   "expected": "ɟʱupʊʔ"
+  },
+  {
+   "id": "rewrite/javanese-transcription/ipa/11",
+   "op": "rewrite",
+   "args": {
+    "scheme": "javanese-transcription",
+    "to": "ipa",
+    "text": "sami-sami"
+   },
+   "expected": "samisami"
+  },
+  {
+   "id": "rewrite/javanese-transcription/ipa/12",
+   "op": "rewrite",
+   "args": {
+    "scheme": "javanese-transcription",
+    "to": "ipa",
+    "text": "kuthå"
+   },
+   "expected": "kuʈɔ",
+   "note": "'town'."
+  },
+  {
+   "id": "rewrite/javanese-transcription/ipa/13",
+   "op": "rewrite",
+   "args": {
+    "scheme": "javanese-transcription",
+    "to": "ipa",
+    "text": "fōto"
+   },
+   "error": "from \"ōto\"",
+   "note": "A letter the transcription does not have."
   }
  ]
 }
