@@ -105,60 +105,60 @@ Each is given bare: the merge finds its gender, animacy, number and case.
 
 | noun | case | the phrase | the demonstrative | the adjective |
 |---|---|---|---|---|
-| brat, brother (masculine, animate) | nom | <bdi lang="sk">ten nový brat</bdi> | **ten** + masc + anim + nom.sg | **nový** + masc + anim + nom.sg |
-| brat, brother (masculine, animate) | gen | <bdi lang="sk">toho nového brata</bdi> | **ten** + masc + anim + gen.sg | **nový** + masc + anim + gen.sg |
-| brat, brother (masculine, animate) | dat | <bdi lang="sk">tomu novému bratovi</bdi> | **ten** + masc + anim + dat.sg | **nový** + masc + anim + dat.sg |
-| brat, brother (masculine, animate) | acc | <bdi lang="sk">toho nového brata</bdi> | **ten** + masc + anim + acc.sg | **nový** + masc + anim + acc.sg |
-| brat, brother (masculine, animate) | loc | <bdi lang="sk">tom novom bratovi</bdi> | **ten** + masc + anim + loc.sg | **nový** + masc + anim + loc.sg |
-| brat, brother (masculine, animate) | ins | <bdi lang="sk">tým novým bratom</bdi> | **ten** + masc + anim + ins.sg | **nový** + masc + anim + ins.sg |
-| dom, house (masculine, inanimate) | nom | <bdi lang="sk">ten nový dom</bdi> | **ten** + masc + inan + nom.sg | **nový** + masc + inan + nom.sg |
-| dom, house (masculine, inanimate) | gen | <bdi lang="sk">toho nového domu</bdi> | **ten** + masc + inan + gen.sg | **nový** + masc + inan + gen.sg |
-| dom, house (masculine, inanimate) | dat | <bdi lang="sk">tomu novému domu</bdi> | **ten** + masc + inan + dat.sg | **nový** + masc + inan + dat.sg |
-| dom, house (masculine, inanimate) | acc | <bdi lang="sk">ten nový dom</bdi> | **ten** + masc + inan + acc.sg | **nový** + masc + inan + acc.sg |
-| dom, house (masculine, inanimate) | loc | <bdi lang="sk">tom novom dome</bdi> | **ten** + masc + inan + loc.sg | **nový** + masc + inan + loc.sg |
-| dom, house (masculine, inanimate) | ins | <bdi lang="sk">tým novým domom</bdi> | **ten** + masc + inan + ins.sg | **nový** + masc + inan + ins.sg |
-| izba, room (feminine) | nom | <bdi lang="sk">tá nová izba</bdi> | **ten** + fem + nom.sg | **nový** + fem + nom.sg |
-| izba, room (feminine) | gen | <bdi lang="sk">tej novej izby</bdi> | **ten** + fem + gen.sg | **nový** + fem + gen.sg |
-| izba, room (feminine) | dat | <bdi lang="sk">tej novej izbe</bdi> | **ten** + fem + dat.sg | **nový** + fem + dat.sg |
-| izba, room (feminine) | acc | <bdi lang="sk">tú novú izbu</bdi> | **ten** + fem + acc.sg | **nový** + fem + acc.sg |
-| izba, room (feminine) | loc | <bdi lang="sk">tej novej izbe</bdi> | **ten** + fem + loc.sg | **nový** + fem + loc.sg |
-| izba, room (feminine) | ins | <bdi lang="sk">tou novou izbou</bdi> | **ten** + fem + ins.sg | **nový** + fem + ins.sg |
-| mesto, town (neuter) | nom | <bdi lang="sk">to nové mesto</bdi> | **ten** + neut + nom.sg | **nový** + neut + nom.sg |
-| mesto, town (neuter) | gen | <bdi lang="sk">toho nového mesta</bdi> | **ten** + neut + gen.sg | **nový** + neut + gen.sg |
-| mesto, town (neuter) | dat | <bdi lang="sk">tomu novému mestu</bdi> | **ten** + neut + dat.sg | **nový** + neut + dat.sg |
-| mesto, town (neuter) | acc | <bdi lang="sk">to nové mesto</bdi> | **ten** + neut + acc.sg | **nový** + neut + acc.sg |
-| mesto, town (neuter) | loc | <bdi lang="sk">tom novom meste</bdi> | **ten** + neut + loc.sg | **nový** + neut + loc.sg |
-| mesto, town (neuter) | ins | <bdi lang="sk">tým novým mestom</bdi> | **ten** + neut + ins.sg | **nový** + neut + ins.sg |
-| bratia, brothers | nom | <bdi lang="sk">tí noví bratia</bdi> | **ten** + masc + anim + nom.pl | **nový** + masc + anim + nom.pl |
-| bratia, brothers | gen | <bdi lang="sk">tých nových bratov</bdi> | **ten** + masc + anim + gen.pl | **nový** + masc + anim + gen.pl |
-| bratia, brothers | dat | <bdi lang="sk">tým novým bratom</bdi> | **ten** + masc + anim + dat.pl | **nový** + masc + anim + dat.pl |
-| bratia, brothers | acc | <bdi lang="sk">tých nových bratov</bdi> | **ten** + masc + anim + acc.pl | **nový** + masc + anim + acc.pl |
-| bratia, brothers | loc | <bdi lang="sk">tých nových bratoch</bdi> | **ten** + masc + anim + loc.pl | **nový** + masc + anim + loc.pl |
-| bratia, brothers | ins | <bdi lang="sk">tými novými bratmi</bdi> | **ten** + masc + anim + ins.pl | **nový** + masc + anim + ins.pl |
-| domy, houses | nom | <bdi lang="sk">tie nové domy</bdi> | **ten** + masc + inan + nom.pl | **nový** + masc + inan + nom.pl |
-| domy, houses | gen | <bdi lang="sk">tých nových domov</bdi> | **ten** + masc + inan + gen.pl | **nový** + masc + inan + gen.pl |
-| domy, houses | dat | <bdi lang="sk">tým novým domom</bdi> | **ten** + masc + inan + dat.pl | **nový** + masc + inan + dat.pl |
-| domy, houses | acc | <bdi lang="sk">tie nové domy</bdi> | **ten** + masc + inan + acc.pl | **nový** + masc + inan + acc.pl |
-| domy, houses | loc | <bdi lang="sk">tých nových domoch</bdi> | **ten** + masc + inan + loc.pl | **nový** + masc + inan + loc.pl |
-| domy, houses | ins | <bdi lang="sk">tými novými domami</bdi> | **ten** + masc + inan + ins.pl | **nový** + masc + inan + ins.pl |
-| izby, rooms | nom | <bdi lang="sk">tie nové izby</bdi> | **ten** + fem + nom.pl | **nový** + fem + nom.pl |
-| izby, rooms | gen | <bdi lang="sk">tých nových izieb</bdi> | **ten** + fem + gen.pl | **nový** + fem + gen.pl |
-| izby, rooms | dat | <bdi lang="sk">tým novým izbám</bdi> | **ten** + fem + dat.pl | **nový** + fem + dat.pl |
-| izby, rooms | acc | <bdi lang="sk">tie nové izby</bdi> | **ten** + fem + acc.pl | **nový** + fem + acc.pl |
-| izby, rooms | loc | <bdi lang="sk">tých nových izbách</bdi> | **ten** + fem + loc.pl | **nový** + fem + loc.pl |
-| izby, rooms | ins | <bdi lang="sk">tými novými izbami</bdi> | **ten** + fem + ins.pl | **nový** + fem + ins.pl |
+| brat, brother (masculine, animate) | nom | <bdi lang="sk">ten nový brat</bdi> | **ten** + ms.nom | **nový** + ms.nom |
+| brat, brother (masculine, animate) | gen | <bdi lang="sk">toho nového brata</bdi> | **ten** + mn.gen | **nový** + mn.gen |
+| brat, brother (masculine, animate) | dat | <bdi lang="sk">tomu novému bratovi</bdi> | **ten** + mn.dat | **nový** + mn.dat |
+| brat, brother (masculine, animate) | acc | <bdi lang="sk">toho nového brata</bdi> | **ten** + ms.acc.anim | **nový** + ms.acc.anim |
+| brat, brother (masculine, animate) | loc | <bdi lang="sk">tom novom bratovi</bdi> | **ten** + mn.loc | **nový** + mn.loc |
+| brat, brother (masculine, animate) | ins | <bdi lang="sk">tým novým bratom</bdi> | **ten** + mn.ins | **nový** + mn.ins |
+| dom, house (masculine, inanimate) | nom | <bdi lang="sk">ten nový dom</bdi> | **ten** + ms.nom | **nový** + ms.nom |
+| dom, house (masculine, inanimate) | gen | <bdi lang="sk">toho nového domu</bdi> | **ten** + mn.gen | **nový** + mn.gen |
+| dom, house (masculine, inanimate) | dat | <bdi lang="sk">tomu novému domu</bdi> | **ten** + mn.dat | **nový** + mn.dat |
+| dom, house (masculine, inanimate) | acc | <bdi lang="sk">ten nový dom</bdi> | **ten** + ms.acc.inan | **nový** + ms.acc.inan |
+| dom, house (masculine, inanimate) | loc | <bdi lang="sk">tom novom dome</bdi> | **ten** + mn.loc | **nový** + mn.loc |
+| dom, house (masculine, inanimate) | ins | <bdi lang="sk">tým novým domom</bdi> | **ten** + mn.ins | **nový** + mn.ins |
+| izba, room (feminine) | nom | <bdi lang="sk">tá nová izba</bdi> | **ten** + fs.nom | **nový** + fs.nom |
+| izba, room (feminine) | gen | <bdi lang="sk">tej novej izby</bdi> | **ten** + fs.obl | **nový** + fs.obl |
+| izba, room (feminine) | dat | <bdi lang="sk">tej novej izbe</bdi> | **ten** + fs.obl | **nový** + fs.obl |
+| izba, room (feminine) | acc | <bdi lang="sk">tú novú izbu</bdi> | **ten** + fs.acc | **nový** + fs.acc |
+| izba, room (feminine) | loc | <bdi lang="sk">tej novej izbe</bdi> | **ten** + fs.obl | **nový** + fs.obl |
+| izba, room (feminine) | ins | <bdi lang="sk">tou novou izbou</bdi> | **ten** + fs.ins | **nový** + fs.ins |
+| mesto, town (neuter) | nom | <bdi lang="sk">to nové mesto</bdi> | **ten** + ns.dir | **nový** + ns.dir |
+| mesto, town (neuter) | gen | <bdi lang="sk">toho nového mesta</bdi> | **ten** + mn.gen | **nový** + mn.gen |
+| mesto, town (neuter) | dat | <bdi lang="sk">tomu novému mestu</bdi> | **ten** + mn.dat | **nový** + mn.dat |
+| mesto, town (neuter) | acc | <bdi lang="sk">to nové mesto</bdi> | **ten** + ns.dir | **nový** + ns.dir |
+| mesto, town (neuter) | loc | <bdi lang="sk">tom novom meste</bdi> | **ten** + mn.loc | **nový** + mn.loc |
+| mesto, town (neuter) | ins | <bdi lang="sk">tým novým mestom</bdi> | **ten** + mn.ins | **nový** + mn.ins |
+| bratia, brothers | nom | <bdi lang="sk">tí noví bratia</bdi> | **ten** + mp.nom.anim | **nový** + mp.nom.anim |
+| bratia, brothers | gen | <bdi lang="sk">tých nových bratov</bdi> | **ten** + pl.obl | **nový** + pl.obl |
+| bratia, brothers | dat | <bdi lang="sk">tým novým bratom</bdi> | **ten** + pl.dat | **nový** + pl.dat |
+| bratia, brothers | acc | <bdi lang="sk">tých nových bratov</bdi> | **ten** + mp.acc.anim | **nový** + mp.acc.anim |
+| bratia, brothers | loc | <bdi lang="sk">tých nových bratoch</bdi> | **ten** + pl.obl | **nový** + pl.obl |
+| bratia, brothers | ins | <bdi lang="sk">tými novými bratmi</bdi> | **ten** + pl.ins | **nový** + pl.ins |
+| domy, houses | nom | <bdi lang="sk">tie nové domy</bdi> | **ten** + mp.dir.inan | **nový** + mp.dir.inan |
+| domy, houses | gen | <bdi lang="sk">tých nových domov</bdi> | **ten** + pl.obl | **nový** + pl.obl |
+| domy, houses | dat | <bdi lang="sk">tým novým domom</bdi> | **ten** + pl.dat | **nový** + pl.dat |
+| domy, houses | acc | <bdi lang="sk">tie nové domy</bdi> | **ten** + mp.dir.inan | **nový** + mp.dir.inan |
+| domy, houses | loc | <bdi lang="sk">tých nových domoch</bdi> | **ten** + pl.obl | **nový** + pl.obl |
+| domy, houses | ins | <bdi lang="sk">tými novými domami</bdi> | **ten** + pl.ins | **nový** + pl.ins |
+| izby, rooms | nom | <bdi lang="sk">tie nové izby</bdi> | **ten** + fn.dir.pl | **nový** + fn.dir.pl |
+| izby, rooms | gen | <bdi lang="sk">tých nových izieb</bdi> | **ten** + pl.obl | **nový** + pl.obl |
+| izby, rooms | dat | <bdi lang="sk">tým novým izbám</bdi> | **ten** + pl.dat | **nový** + pl.dat |
+| izby, rooms | acc | <bdi lang="sk">tie nové izby</bdi> | **ten** + fn.dir.pl | **nový** + fn.dir.pl |
+| izby, rooms | loc | <bdi lang="sk">tých nových izbách</bdi> | **ten** + pl.obl | **nový** + pl.obl |
+| izby, rooms | ins | <bdi lang="sk">tými novými izbami</bdi> | **ten** + pl.ins | **nový** + pl.ins |
 
 ## Possessives and numerals
 
 | | the phrase | the first word |
 |---|---|---|
-| môj before men: moji | <bdi lang="sk">moji bratia</bdi> | **môj** + masc + anim + nom.pl |
-| môj in the locative | <bdi lang="sk">mojom dome</bdi> | **môj** + masc + inan + loc.sg |
-| náš before a feminine, instrumental | <bdi lang="sk">našou izbou</bdi> | **náš** + fem + ins.sg |
-| dva before things | <bdi lang="sk">dva domy</bdi> | **dva** + masc + inan + nom.pl |
-| dva before men: dvaja | <bdi lang="sk">dvaja bratia</bdi> | **dva** + masc + anim + nom.pl |
-| dva before a feminine: dve | <bdi lang="sk">dve izby</bdi> | **dva** + fem + nom.pl |
-| dva in the instrumental (pred dvoma týždňami) | <bdi lang="sk">dvoma týždňami</bdi> | **dva** + masc + inan + ins.pl |
+| môj before men: moji | <bdi lang="sk">moji bratia</bdi> | **môj** + mp.nom.anim |
+| môj in the locative | <bdi lang="sk">mojom dome</bdi> | **môj** + mn.loc |
+| náš before a feminine, instrumental | <bdi lang="sk">našou izbou</bdi> | **náš** + fs.ins |
+| dva before things | <bdi lang="sk">dva domy</bdi> | **dva** + mp.dir.inan |
+| dva before men: dvaja | <bdi lang="sk">dvaja bratia</bdi> | **dva** + mp.nom.anim |
+| dva before a feminine: dve | <bdi lang="sk">dve izby</bdi> | **dva** + fn.dir.pl |
+| dva in the instrumental (pred dvoma týždňami) | <bdi lang="sk">dvoma týždňami</bdi> | **dva** + pl.ins |
 
 ## Prepositions govern the case
 
@@ -182,9 +182,9 @@ Each is given bare: the merge finds its gender, animacy, number and case.
 |---|---|
 | ✗ twice Case (s, brat) | s with a genitive: s governs the instrumental. |
 | ✗ twice Case (do, mesto) | do with an accusative: do governs the genitive. |
-| ✗ twice Gender (fem, dom) | A feminine demonstrative before a masculine noun: it takes its noun's gender. |
-| ✗ twice Animacy (anim, dom) | An animate adjective before a thing: it takes its noun's animacy. |
-| ✗ twice Number (nom.sg, dom) | A singular demonstrative before a plural noun. |
+| ✗ twice Gender (fs.nom, dom) | A feminine demonstrative before a masculine noun: it takes its noun's gender. |
+| ✗ twice Animacy (mp.nom.anim, dom) | An animate adjective before a thing: it takes its noun's animacy. |
+| ✗ twice Number (ms.nom, dom) | A singular demonstrative before a plural noun. |
 | ✗ twice Case (acc, robiť) | A subject in the accusative: a subject is nominative. |
 | ✗ twice Person (1, 2) | Two subjects marking two persons on one verb: the person is marked twice. |
 

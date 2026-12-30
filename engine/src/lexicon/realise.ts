@@ -1557,7 +1557,10 @@ const phraseOfParts = (lang: CompiledLanguage, given: readonly WrittenLexeme[], 
     if (!got.ok || got.value.morphs === undefined) return got;
     return ok({ ...got.value, morphs: got.value.morphs.map((m) => (m.lexeme === part ? { ...m, lexeme: phrase.id } : m)) });
   };
-  if (word !== undefined) return wordOf(word);
+  if (word !== undefined) {
+    const own = wordOf(word);
+    if (own.ok) return own;
+  }
   const onToken = new Set(given.flatMap((w, i) => (i === baseAt ? [] : [lexemeId(w.lexeme)])));
   // A word of the phrase the token lists itself is written fused onto its neighbour in the phrase (bar vergelt's: the
   // 's of [vergeltn, es.it, gott] onto vergelt), as an affix joins its host (`phraseWords`): the word after it where it
@@ -1577,10 +1580,28 @@ const phraseOfParts = (lang: CompiledLanguage, given: readonly WrittenLexeme[], 
   // The token lists an affix the phrase joins to one word (dargāh-i's ezafe): that word is the one it writes.
   const claimed = takers.filter((g) => affixesOf(g).some((a) => onToken.has(lexemeId(a))));
   const at = claimed.length === 1 ? claimed[0] : takers.length === 1 ? takers[0] : ofPos.length === 1 ? ofPos[0] : undefined;
-  if (at === undefined) return err({ kind: "form", lexeme: phrase.id });
+  if (at === undefined) return word === undefined ? err({ kind: "form", lexeme: phrase.id }) : wordOf(word);
   const first = wordOf(at);
   if (!first.ok) return first;
   const inflecting = first.value;
+  // A word that agrees with the inflecting one by the language's own `phrase`, in endings of its own (sk Veľkú noc: the
+  // noun's acc.sg, the adjective's fs.acc): the lexemes that bring it the values it shares.
+  const agreeing = (g: number): Result<Realisation, RealiseError> | undefined => {
+    const host = entryOf(freeOf(at));
+    const lexeme = entryOf(freeOf(g));
+    if (host === undefined || lexeme === undefined) return undefined;
+    const cell = sharedWith(lang, lexeme, host, { ...citationOf(host), ...(lang.own.get(host.id) ?? host.feats), ...phrase.feats, ...inflecting.feats });
+    if (cell === undefined) return undefined;
+    const found = mergeFor(lang, lexeme.id, cell) ?? mergeFor(lang, lexeme.id, cell, { several: true });
+    if (found === undefined || found.before.length + found.after.length === 0) return undefined;
+    return realiseToken(lang, [...found.before.map((l) => ({ lexeme: l })), { lexeme: lexeme.id, base: true }, ...found.after.map((l) => ({ lexeme: l }))], rest);
+  };
+  if (word !== undefined) {
+    const got = agreeing(word);
+    if (got === undefined || !got.ok || got.value.morphs === undefined) return got ?? wordOf(word);
+    const part = parts[freeOf(word)];
+    return ok({ ...got.value, morphs: got.value.morphs.map((m) => (m.lexeme === part ? { ...m, lexeme: phrase.id } : m)) });
+  }
   const words: Realisation[] = [];
   for (let g = 0; g < groups.length; g++) {
     if (fusedOnto.has(g)) continue;
@@ -1595,9 +1616,9 @@ const phraseOfParts = (lang: CompiledLanguage, given: readonly WrittenLexeme[], 
         ? first
         : affixes.length > 0
           ? realiseToken(lang, [{ lexeme: part, base: true }, ...affixes.map((a) => ({ lexeme: a }))], rest)
-          : takers.includes(g)
+          : takers.includes(g) && merged
             ? realise(lang, part, { ...citationOf(lexeme), ...agreement(lang, lexeme, inflecting.feats, phrase.feats) }, rest)
-            : realise(lang, part, citationOf(lexeme), rest);
+            : (agreeing(g) ?? realise(lang, part, { ...citationOf(lexeme), ...(takers.includes(g) && agreement(lang, lexeme, inflecting.feats, phrase.feats)) }, rest));
     if (!got.ok) return got;
     words.push(got.value);
   }
@@ -1627,7 +1648,7 @@ const phraseOfParts = (lang: CompiledLanguage, given: readonly WrittenLexeme[], 
  * What a word of a phrase takes from the word it agrees with (ADR 0170; issue #120): of `cell` (the inflecting word's
  * values), those its category requires (an es adjective's gender and number); of `own` (the phrase's own values, its
  * word of its part of speech's: noc's feminine), those some bound lexeme of its language brings onto its part of speech
- * (a Slovak adjective's gender and a masculine's animacy, brought by masc, fem, neut, anim, inan before its case). Never
+ * (an adjective's gender, where a lexeme of its own brings it before the number). Never
  * a value of its own (one it stores or a default gives it). From the lexicon's `on`, never a list.
  */
 const agreement = (lang: CompiledLanguage, word: Lexeme, cell: UdFeatures | undefined, own: UdFeatures | undefined): UdFeatures => {
@@ -1637,6 +1658,20 @@ const agreement = (lang: CompiledLanguage, word: Lexeme, cell: UdFeatures | unde
   for (const f of baseRequires(lang, word)) if (cell?.[f] !== undefined) out[f] = cell[f];
   for (const f of Object.keys(out)) if (its[f] !== undefined) delete out[f];
   return out;
+};
+
+/**
+ * The values a word shares with a host of its phrase, by the language's `phrase`: those of the first host its part of
+ * speech states that this one is (its part of speech, the values it `has`, those it `lacks`) and that it agrees with.
+ */
+const sharedWith = (lang: CompiledLanguage, word: Lexeme, host: Lexeme, values: UdFeatures): UdFeatures | undefined => {
+  const on = word.pos === undefined ? undefined : lang.declared.phrase?.[word.pos]?.on;
+  if (on === undefined || host.pos === undefined) return undefined;
+  const pos = host.pos;
+  const role = [on, ...(on.or ?? [])].find((c) => c.agrees !== undefined && c.pos?.includes(pos) === true && hasValues(values, c.has) && !(c.lacks ?? []).some((f) => values[f] !== undefined));
+  if (role?.agrees === undefined) return undefined;
+  const its = lang.own.get(word.id) ?? word.feats ?? {};
+  return Object.fromEntries(role.agrees.flatMap((f) => (values[f] === undefined || its[f] !== undefined ? [] : [[f, values[f]]])));
 };
 
 /** Per part of speech, the features some bound lexeme brings onto a word of it (its `on`, or one of its `or`). */

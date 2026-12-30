@@ -3759,9 +3759,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:masc",
-       "lexeme:anim",
-       "lexeme:nom.sg"
+       "lexeme:ms.nom"
       ],
       "removed": [],
       "realisation": {
@@ -3771,9 +3769,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:masc",
-       "lexeme:anim",
-       "lexeme:nom.sg"
+       "lexeme:ms.nom"
       ],
       "removed": [],
       "realisation": {
@@ -3838,9 +3834,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:masc",
-       "lexeme:anim",
-       "lexeme:gen.sg"
+       "lexeme:mn.gen"
       ],
       "removed": [],
       "realisation": {
@@ -3850,9 +3844,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:masc",
-       "lexeme:anim",
-       "lexeme:gen.sg"
+       "lexeme:mn.gen"
       ],
       "removed": [],
       "realisation": {
@@ -3917,9 +3909,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:masc",
-       "lexeme:anim",
-       "lexeme:dat.sg"
+       "lexeme:mn.dat"
       ],
       "removed": [],
       "realisation": {
@@ -3929,9 +3919,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:masc",
-       "lexeme:anim",
-       "lexeme:dat.sg"
+       "lexeme:mn.dat"
       ],
       "removed": [],
       "realisation": {
@@ -3996,9 +3984,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:masc",
-       "lexeme:anim",
-       "lexeme:acc.sg"
+       "lexeme:ms.acc.anim"
       ],
       "removed": [],
       "realisation": {
@@ -4008,9 +3994,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:masc",
-       "lexeme:anim",
-       "lexeme:acc.sg"
+       "lexeme:ms.acc.anim"
       ],
       "removed": [],
       "realisation": {
@@ -4075,9 +4059,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:masc",
-       "lexeme:anim",
-       "lexeme:loc.sg"
+       "lexeme:mn.loc"
       ],
       "removed": [],
       "realisation": {
@@ -4087,9 +4069,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:masc",
-       "lexeme:anim",
-       "lexeme:loc.sg"
+       "lexeme:mn.loc"
       ],
       "removed": [],
       "realisation": {
@@ -4154,9 +4134,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:masc",
-       "lexeme:anim",
-       "lexeme:ins.sg"
+       "lexeme:mn.ins"
       ],
       "removed": [],
       "realisation": {
@@ -4166,9 +4144,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:masc",
-       "lexeme:anim",
-       "lexeme:ins.sg"
+       "lexeme:mn.ins"
       ],
       "removed": [],
       "realisation": {
@@ -4233,9 +4209,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:masc",
-       "lexeme:inan",
-       "lexeme:nom.sg"
+       "lexeme:ms.nom"
       ],
       "removed": [],
       "realisation": {
@@ -4245,9 +4219,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:masc",
-       "lexeme:inan",
-       "lexeme:nom.sg"
+       "lexeme:ms.nom"
       ],
       "removed": [],
       "realisation": {
@@ -4312,9 +4284,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:masc",
-       "lexeme:inan",
-       "lexeme:gen.sg"
+       "lexeme:mn.gen"
       ],
       "removed": [],
       "realisation": {
@@ -4324,9 +4294,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:masc",
-       "lexeme:inan",
-       "lexeme:gen.sg"
+       "lexeme:mn.gen"
       ],
       "removed": [],
       "realisation": {
@@ -4391,9 +4359,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:masc",
-       "lexeme:inan",
-       "lexeme:dat.sg"
+       "lexeme:mn.dat"
       ],
       "removed": [],
       "realisation": {
@@ -4403,9 +4369,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:masc",
-       "lexeme:inan",
-       "lexeme:dat.sg"
+       "lexeme:mn.dat"
       ],
       "removed": [],
       "realisation": {
@@ -4470,9 +4434,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:masc",
-       "lexeme:inan",
-       "lexeme:acc.sg"
+       "lexeme:ms.acc.inan"
       ],
       "removed": [],
       "realisation": {
@@ -4482,9 +4444,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:masc",
-       "lexeme:inan",
-       "lexeme:acc.sg"
+       "lexeme:ms.acc.inan"
       ],
       "removed": [],
       "realisation": {
@@ -4549,9 +4509,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:masc",
-       "lexeme:inan",
-       "lexeme:loc.sg"
+       "lexeme:mn.loc"
       ],
       "removed": [],
       "realisation": {
@@ -4561,9 +4519,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:masc",
-       "lexeme:inan",
-       "lexeme:loc.sg"
+       "lexeme:mn.loc"
       ],
       "removed": [],
       "realisation": {
@@ -4628,9 +4584,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:masc",
-       "lexeme:inan",
-       "lexeme:ins.sg"
+       "lexeme:mn.ins"
       ],
       "removed": [],
       "realisation": {
@@ -4640,9 +4594,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:masc",
-       "lexeme:inan",
-       "lexeme:ins.sg"
+       "lexeme:mn.ins"
       ],
       "removed": [],
       "realisation": {
@@ -4707,8 +4659,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:fem",
-       "lexeme:nom.sg"
+       "lexeme:fs.nom"
       ],
       "removed": [],
       "realisation": {
@@ -4718,8 +4669,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:fem",
-       "lexeme:nom.sg"
+       "lexeme:fs.nom"
       ],
       "removed": [],
       "realisation": {
@@ -4784,8 +4734,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:fem",
-       "lexeme:gen.sg"
+       "lexeme:fs.obl"
       ],
       "removed": [],
       "realisation": {
@@ -4795,8 +4744,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:fem",
-       "lexeme:gen.sg"
+       "lexeme:fs.obl"
       ],
       "removed": [],
       "realisation": {
@@ -4861,8 +4809,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:fem",
-       "lexeme:dat.sg"
+       "lexeme:fs.obl"
       ],
       "removed": [],
       "realisation": {
@@ -4872,8 +4819,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:fem",
-       "lexeme:dat.sg"
+       "lexeme:fs.obl"
       ],
       "removed": [],
       "realisation": {
@@ -4938,8 +4884,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:fem",
-       "lexeme:acc.sg"
+       "lexeme:fs.acc"
       ],
       "removed": [],
       "realisation": {
@@ -4949,8 +4894,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:fem",
-       "lexeme:acc.sg"
+       "lexeme:fs.acc"
       ],
       "removed": [],
       "realisation": {
@@ -5015,8 +4959,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:fem",
-       "lexeme:loc.sg"
+       "lexeme:fs.obl"
       ],
       "removed": [],
       "realisation": {
@@ -5026,8 +4969,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:fem",
-       "lexeme:loc.sg"
+       "lexeme:fs.obl"
       ],
       "removed": [],
       "realisation": {
@@ -5092,8 +5034,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:fem",
-       "lexeme:ins.sg"
+       "lexeme:fs.ins"
       ],
       "removed": [],
       "realisation": {
@@ -5103,8 +5044,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:fem",
-       "lexeme:ins.sg"
+       "lexeme:fs.ins"
       ],
       "removed": [],
       "realisation": {
@@ -5169,8 +5109,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:neut",
-       "lexeme:nom.sg"
+       "lexeme:ns.dir"
       ],
       "removed": [],
       "realisation": {
@@ -5180,8 +5119,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:neut",
-       "lexeme:nom.sg"
+       "lexeme:ns.dir"
       ],
       "removed": [],
       "realisation": {
@@ -5246,8 +5184,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:neut",
-       "lexeme:gen.sg"
+       "lexeme:mn.gen"
       ],
       "removed": [],
       "realisation": {
@@ -5257,8 +5194,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:neut",
-       "lexeme:gen.sg"
+       "lexeme:mn.gen"
       ],
       "removed": [],
       "realisation": {
@@ -5323,8 +5259,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:neut",
-       "lexeme:dat.sg"
+       "lexeme:mn.dat"
       ],
       "removed": [],
       "realisation": {
@@ -5334,8 +5269,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:neut",
-       "lexeme:dat.sg"
+       "lexeme:mn.dat"
       ],
       "removed": [],
       "realisation": {
@@ -5400,8 +5334,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:neut",
-       "lexeme:acc.sg"
+       "lexeme:ns.dir"
       ],
       "removed": [],
       "realisation": {
@@ -5411,8 +5344,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:neut",
-       "lexeme:acc.sg"
+       "lexeme:ns.dir"
       ],
       "removed": [],
       "realisation": {
@@ -5477,8 +5409,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:neut",
-       "lexeme:loc.sg"
+       "lexeme:mn.loc"
       ],
       "removed": [],
       "realisation": {
@@ -5488,8 +5419,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:neut",
-       "lexeme:loc.sg"
+       "lexeme:mn.loc"
       ],
       "removed": [],
       "realisation": {
@@ -5554,8 +5484,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:neut",
-       "lexeme:ins.sg"
+       "lexeme:mn.ins"
       ],
       "removed": [],
       "realisation": {
@@ -5565,8 +5494,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:neut",
-       "lexeme:ins.sg"
+       "lexeme:mn.ins"
       ],
       "removed": [],
       "realisation": {
@@ -5631,9 +5559,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:masc",
-       "lexeme:anim",
-       "lexeme:nom.pl"
+       "lexeme:mp.nom.anim"
       ],
       "removed": [],
       "realisation": {
@@ -5643,9 +5569,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:masc",
-       "lexeme:anim",
-       "lexeme:nom.pl"
+       "lexeme:mp.nom.anim"
       ],
       "removed": [],
       "realisation": {
@@ -5710,9 +5634,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:masc",
-       "lexeme:anim",
-       "lexeme:gen.pl"
+       "lexeme:pl.obl"
       ],
       "removed": [],
       "realisation": {
@@ -5722,9 +5644,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:masc",
-       "lexeme:anim",
-       "lexeme:gen.pl"
+       "lexeme:pl.obl"
       ],
       "removed": [],
       "realisation": {
@@ -5789,9 +5709,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:masc",
-       "lexeme:anim",
-       "lexeme:dat.pl"
+       "lexeme:pl.dat"
       ],
       "removed": [],
       "realisation": {
@@ -5801,9 +5719,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:masc",
-       "lexeme:anim",
-       "lexeme:dat.pl"
+       "lexeme:pl.dat"
       ],
       "removed": [],
       "realisation": {
@@ -5868,9 +5784,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:masc",
-       "lexeme:anim",
-       "lexeme:acc.pl"
+       "lexeme:mp.acc.anim"
       ],
       "removed": [],
       "realisation": {
@@ -5880,9 +5794,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:masc",
-       "lexeme:anim",
-       "lexeme:acc.pl"
+       "lexeme:mp.acc.anim"
       ],
       "removed": [],
       "realisation": {
@@ -5947,9 +5859,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:masc",
-       "lexeme:anim",
-       "lexeme:loc.pl"
+       "lexeme:pl.obl"
       ],
       "removed": [],
       "realisation": {
@@ -5959,9 +5869,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:masc",
-       "lexeme:anim",
-       "lexeme:loc.pl"
+       "lexeme:pl.obl"
       ],
       "removed": [],
       "realisation": {
@@ -6026,9 +5934,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:masc",
-       "lexeme:anim",
-       "lexeme:ins.pl"
+       "lexeme:pl.ins"
       ],
       "removed": [],
       "realisation": {
@@ -6038,9 +5944,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:masc",
-       "lexeme:anim",
-       "lexeme:ins.pl"
+       "lexeme:pl.ins"
       ],
       "removed": [],
       "realisation": {
@@ -6105,9 +6009,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:masc",
-       "lexeme:inan",
-       "lexeme:nom.pl"
+       "lexeme:mp.dir.inan"
       ],
       "removed": [],
       "realisation": {
@@ -6117,9 +6019,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:masc",
-       "lexeme:inan",
-       "lexeme:nom.pl"
+       "lexeme:mp.dir.inan"
       ],
       "removed": [],
       "realisation": {
@@ -6184,9 +6084,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:masc",
-       "lexeme:inan",
-       "lexeme:gen.pl"
+       "lexeme:pl.obl"
       ],
       "removed": [],
       "realisation": {
@@ -6196,9 +6094,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:masc",
-       "lexeme:inan",
-       "lexeme:gen.pl"
+       "lexeme:pl.obl"
       ],
       "removed": [],
       "realisation": {
@@ -6263,9 +6159,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:masc",
-       "lexeme:inan",
-       "lexeme:dat.pl"
+       "lexeme:pl.dat"
       ],
       "removed": [],
       "realisation": {
@@ -6275,9 +6169,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:masc",
-       "lexeme:inan",
-       "lexeme:dat.pl"
+       "lexeme:pl.dat"
       ],
       "removed": [],
       "realisation": {
@@ -6342,9 +6234,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:masc",
-       "lexeme:inan",
-       "lexeme:acc.pl"
+       "lexeme:mp.dir.inan"
       ],
       "removed": [],
       "realisation": {
@@ -6354,9 +6244,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:masc",
-       "lexeme:inan",
-       "lexeme:acc.pl"
+       "lexeme:mp.dir.inan"
       ],
       "removed": [],
       "realisation": {
@@ -6421,9 +6309,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:masc",
-       "lexeme:inan",
-       "lexeme:loc.pl"
+       "lexeme:pl.obl"
       ],
       "removed": [],
       "realisation": {
@@ -6433,9 +6319,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:masc",
-       "lexeme:inan",
-       "lexeme:loc.pl"
+       "lexeme:pl.obl"
       ],
       "removed": [],
       "realisation": {
@@ -6500,9 +6384,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:masc",
-       "lexeme:inan",
-       "lexeme:ins.pl"
+       "lexeme:pl.ins"
       ],
       "removed": [],
       "realisation": {
@@ -6512,9 +6394,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:masc",
-       "lexeme:inan",
-       "lexeme:ins.pl"
+       "lexeme:pl.ins"
       ],
       "removed": [],
       "realisation": {
@@ -6579,8 +6459,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:fem",
-       "lexeme:nom.pl"
+       "lexeme:fn.dir.pl"
       ],
       "removed": [],
       "realisation": {
@@ -6590,8 +6469,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:fem",
-       "lexeme:nom.pl"
+       "lexeme:fn.dir.pl"
       ],
       "removed": [],
       "realisation": {
@@ -6656,8 +6534,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:fem",
-       "lexeme:gen.pl"
+       "lexeme:pl.obl"
       ],
       "removed": [],
       "realisation": {
@@ -6667,8 +6544,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:fem",
-       "lexeme:gen.pl"
+       "lexeme:pl.obl"
       ],
       "removed": [],
       "realisation": {
@@ -6733,8 +6609,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:fem",
-       "lexeme:dat.pl"
+       "lexeme:pl.dat"
       ],
       "removed": [],
       "realisation": {
@@ -6744,8 +6619,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:fem",
-       "lexeme:dat.pl"
+       "lexeme:pl.dat"
       ],
       "removed": [],
       "realisation": {
@@ -6810,8 +6684,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:fem",
-       "lexeme:acc.pl"
+       "lexeme:fn.dir.pl"
       ],
       "removed": [],
       "realisation": {
@@ -6821,8 +6694,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:fem",
-       "lexeme:acc.pl"
+       "lexeme:fn.dir.pl"
       ],
       "removed": [],
       "realisation": {
@@ -6887,8 +6759,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:fem",
-       "lexeme:loc.pl"
+       "lexeme:pl.obl"
       ],
       "removed": [],
       "realisation": {
@@ -6898,8 +6769,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:fem",
-       "lexeme:loc.pl"
+       "lexeme:pl.obl"
       ],
       "removed": [],
       "realisation": {
@@ -6964,8 +6834,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:fem",
-       "lexeme:ins.pl"
+       "lexeme:pl.ins"
       ],
       "removed": [],
       "realisation": {
@@ -6975,8 +6844,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:fem",
-       "lexeme:ins.pl"
+       "lexeme:pl.ins"
       ],
       "removed": [],
       "realisation": {
@@ -7031,9 +6899,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:masc",
-       "lexeme:anim",
-       "lexeme:nom.pl"
+       "lexeme:mp.nom.anim"
       ],
       "removed": [],
       "realisation": {
@@ -7088,9 +6954,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:masc",
-       "lexeme:inan",
-       "lexeme:loc.sg"
+       "lexeme:mn.loc"
       ],
       "removed": [],
       "realisation": {
@@ -7145,8 +7009,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:fem",
-       "lexeme:ins.sg"
+       "lexeme:fs.ins"
       ],
       "removed": [],
       "realisation": {
@@ -7201,9 +7064,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:masc",
-       "lexeme:inan",
-       "lexeme:nom.pl"
+       "lexeme:mp.dir.inan"
       ],
       "removed": [],
       "realisation": {
@@ -7258,9 +7119,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:masc",
-       "lexeme:anim",
-       "lexeme:nom.pl"
+       "lexeme:mp.nom.anim"
       ],
       "removed": [],
       "realisation": {
@@ -7315,8 +7174,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:fem",
-       "lexeme:nom.pl"
+       "lexeme:fn.dir.pl"
       ],
       "removed": [],
       "realisation": {
@@ -7371,9 +7229,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:masc",
-       "lexeme:inan",
-       "lexeme:ins.pl"
+       "lexeme:pl.ins"
       ],
       "removed": [],
       "realisation": {
@@ -8083,10 +7939,7 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:fem"
-       },
-       {
-        "lexeme": "lexeme:nom.sg"
+        "lexeme": "lexeme:fs.nom"
        }
       ],
       "head": 2,
@@ -8115,13 +7968,13 @@
       "kind": "twice",
       "feature": "Gender",
       "lexemes": [
-       "lexeme:fem",
+       "lexeme:fs.nom",
        "lexeme:dom"
       ]
      }
     }
    },
-   "note": "*ten,fem,nom.sg>2:det *dom,nom.sg: word."
+   "note": "*ten,fs.nom>2:det *dom,nom.sg: word."
   },
   {
    "id": "realise/sk/phrase/refused/animacy",
@@ -8137,13 +7990,7 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:masc"
-       },
-       {
-        "lexeme": "lexeme:anim"
-       },
-       {
-        "lexeme": "lexeme:nom.pl"
+        "lexeme": "lexeme:mp.nom.anim"
        }
       ],
       "head": 2,
@@ -8172,13 +8019,13 @@
       "kind": "twice",
       "feature": "Animacy",
       "lexemes": [
-       "lexeme:anim",
+       "lexeme:mp.nom.anim",
        "lexeme:dom"
       ]
      }
     }
    },
-   "note": "*nový,masc,anim,nom.pl>2:amod *dom,nom.pl: word."
+   "note": "*nový,mp.nom.anim>2:amod *dom,nom.pl: word."
   },
   {
    "id": "realise/sk/phrase/refused/number",
@@ -8194,13 +8041,7 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:masc"
-       },
-       {
-        "lexeme": "lexeme:inan"
-       },
-       {
-        "lexeme": "lexeme:nom.sg"
+        "lexeme": "lexeme:ms.nom"
        }
       ],
       "head": 2,
@@ -8229,13 +8070,13 @@
       "kind": "twice",
       "feature": "Number",
       "lexemes": [
-       "lexeme:nom.sg",
+       "lexeme:ms.nom",
        "lexeme:dom"
       ]
      }
     }
    },
-   "note": "*ten,masc,inan,nom.sg>2:det *dom,nom.pl: word."
+   "note": "*ten,ms.nom>2:det *dom,nom.pl: word."
   },
   {
    "id": "realise/sk/phrase/refused/subject-case",
@@ -11130,13 +10971,7 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:masc"
-       },
-       {
-        "lexeme": "lexeme:anim"
-       },
-       {
-        "lexeme": "lexeme:acc.sg"
+        "lexeme": "lexeme:ms.acc.anim"
        }
       ],
       "head": 4,
@@ -11503,7 +11338,7 @@
      }
     ]
    },
-   "note": "*ty,nom>2:nsubj *vidieť,pres,2sg *môj,masc,anim,acc.sg>4:det *brat,acc.sg: ty vidíš môjho brata: never ja, whose own brother would be svojho; my may, since my and our are two owners (#601)."
+   "note": "*ty,nom>2:nsubj *vidieť,pres,2sg *môj,ms.acc.anim>4:det *brat,acc.sg: ty vidíš môjho brata: never ja, whose own brother would be svojho; my may, since my and our are two owners (#601)."
   },
   {
    "id": "phrase-swaps/sk/on-jej-brat",
@@ -14938,13 +14773,7 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:masc"
-       },
-       {
-        "lexeme": "lexeme:inan"
-       },
-       {
-        "lexeme": "lexeme:nom.sg"
+        "lexeme": "lexeme:ms.nom"
        }
       ],
       "head": 2,
@@ -14998,7 +14827,7 @@
      }
     ]
    },
-   "note": "*ten,masc,inan,nom.sg>2:det *dom,nom.sg: asked by this: tento too."
+   "note": "*ten,ms.nom>2:det *dom,nom.sg: asked by this: tento too."
   },
   {
    "id": "phrase-variants/sk/that",
@@ -15014,13 +14843,7 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:masc"
-       },
-       {
-        "lexeme": "lexeme:inan"
-       },
-       {
-        "lexeme": "lexeme:nom.sg"
+        "lexeme": "lexeme:ms.nom"
        }
       ],
       "head": 2,
@@ -15049,7 +14872,7 @@
     "ok": true,
     "value": []
    },
-   "note": "*ten,masc,inan,nom.sg>2:det *dom,nom.sg: asked by that: ten alone."
+   "note": "*ten,ms.nom>2:det *dom,nom.sg: asked by that: ten alone."
   }
  ]
 }

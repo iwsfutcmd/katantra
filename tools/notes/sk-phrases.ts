@@ -192,9 +192,9 @@ out += `\n## What the rules refuse\n\n| | |\n|---|---|\n`;
 const refused = [
   ["s-gen", "s>2:case *brat,gen.sg", "s with a genitive: s governs the instrumental."],
   ["do-acc", "do>2:case *mesto,acc.sg", "do with an accusative: do governs the genitive."],
-  ["gender", "*ten,fem,nom.sg>2:det *dom,nom.sg", "A feminine demonstrative before a masculine noun: it takes its noun's gender."],
-  ["animacy", "*nový,masc,anim,nom.pl>2:amod *dom,nom.pl", "An animate adjective before a thing: it takes its noun's animacy."],
-  ["number", "*ten,masc,inan,nom.sg>2:det *dom,nom.pl", "A singular demonstrative before a plural noun."],
+  ["gender", "*ten,fs.nom>2:det *dom,nom.sg", "A feminine demonstrative before a masculine noun: it takes its noun's gender."],
+  ["animacy", "*nový,mp.nom.anim>2:amod *dom,nom.pl", "An animate adjective before a thing: it takes its noun's animacy."],
+  ["number", "*ten,ms.nom>2:det *dom,nom.pl", "A singular demonstrative before a plural noun."],
   ["subject-case", "*ja,acc>2:nsubj *robiť,pres,1sg", "A subject in the accusative: a subject is nominative."],
   ["two-subjects", "*ja,nom>3:nsubj *ty,nom>3:nsubj *robiť,pres,1sg", "Two subjects marking two persons on one verb: the person is marked twice."],
 ] as const;
@@ -243,7 +243,7 @@ const SWAPPED = [
   ["on-dominik", "*on@Number=Sing,nom>2:nsubj *byť,pres,3sg *dominik,nom.sg>2:xcomp", "on je Dominik: ja, ty and a polite vy alone may be Dominik too"],
   ["on-tu", "*on@Number=Sing;Animacy=Anim,nom>2:nsubj *byť,pres,3sg", "on je: ja, ty, my and vy choose no number or animacy, so on's stay behind (#509)"],
   ["oni-tu", "*on@Number=Plur;Animacy=Anim,nom>2:nsubj *byť,pres,3pl", "oni sú: ona chooses its number too, so it is ony"],
-  ["ty-môj-brat", "*ty,nom>2:nsubj *vidieť,pres,2sg *môj,masc,anim,acc.sg>4:det *brat,acc.sg", "ty vidíš môjho brata: never ja, whose own brother would be svojho; my may, since my and our are two owners (#601)"],
+  ["ty-môj-brat", "*ty,nom>2:nsubj *vidieť,pres,2sg *môj,ms.acc.anim>4:det *brat,acc.sg", "ty vidíš môjho brata: never ja, whose own brother would be svojho; my may, since my and our are two owners (#601)"],
   ["on-jej-brat", "*on@Number=Sing;Animacy=Anim,nom>2:nsubj *vidieť,pres,3sg jej.poss *brat,acc.sg", "on vidí jej brata: ona too, another woman's brother (#601)"],
   ["ja-ty-object", "*ja,nom>2:nsubj *vidieť,pres,1sg *ty@Variant=Short,acc", "ja vidím ťa: never ty or vy, one person twice or perhaps (#601)"],
   ["on-ale-ona", "*on@Number=Sing;Animacy=Anim,nom>2:nsubj *byť,pres,3sg tu ale *ona@Number=Sing,nom nie", "on je tu, ale ona nie: never ona, who is said not to be (#601)"],
@@ -364,8 +364,8 @@ const VARIANTS = [
   ["vy-polite-brat", "*vy.formal,nom>2:nsubj *byť,pres,2pl *brat,nom.sg>2:xcomp", "a polite vy with a singular noun: left out, the noun kept (ADR 0187)"],
   ["vy-bratia", "*vy,nom>2:nsubj *byť,pres,2pl *brat,nom.pl>2:xcomp", "a plain vy with a plural noun: left out"],
   // What the sentence was asked by, last: a demonstrative of another distance it does not rule out.
-  ["this-new", "*ten,masc,inan,nom.sg>2:det *dom,nom.sg", "asked by this: tento too", "this house"],
-  ["that", "*ten,masc,inan,nom.sg>2:det *dom,nom.sg", "asked by that: ten alone", "that house"],
+  ["this-new", "*ten,ms.nom>2:det *dom,nom.sg", "asked by this: tento too", "this house"],
+  ["that", "*ten,ms.nom>2:det *dom,nom.sg", "asked by that: ten alone", "that house"],
 ] as const;
 for (const [id, spec, why, asked] of VARIANTS as readonly (readonly [string, string, string, string?])[]) {
   const said = asked === undefined ? {} : { said: { lang: "en", text: asked } };
