@@ -89,6 +89,7 @@ features:
   Person[psor]: ['1', '2', '3']
   Person[subj]: ['2']  # the doer's person there: only तू and तुम्ही have an ending of their own (#458, #5)
   Polarity: [Neg]
+  Polite: [Form]
   Poss: ['Yes']
   PronType: [Prs, Dem, Int, Ind, Tot, Neg]
   Reflex: ['Yes']

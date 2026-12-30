@@ -198,7 +198,13 @@ lexemes:
   pos: PRON
   feats: {Clusivity: In, Number: Plur, Person: '1', PronType: Prs}
   gloss: {en: we (you and I); let's}
-  notes: {en: 'आपण जाऊ: let''s go. Our: आपला. Also a very polite you (REVIEW: not taught). Deshpande & Salpekar (1991); Pandharipande (2007).'}
+  notes: {en: 'आपण जाऊ: let''s go. Our: आपला. आपण as a very polite you is a word of its own, apan.formal. Deshpande & Salpekar (1991); Pandharipande (2007).'}
+  form: āpaṇ
+- id: lexeme:apan.formal
+  pos: PRON
+  feats: {Number: Plur, Person: '2', Polite: Form, PronType: Prs}
+  gloss: {en: 'you (very politely, to one or several)'}
+  notes: {en: 'Politer than तुम्ही, on a first meeting or to one shown special respect (Berntsen & Nimbkar 1975, p. 43; Dhongade & Wali 2009, pp. 48-49). Its verb is तुम्ही''s: आपण जाता, where आपण as we takes आम्ही''s, आपण जातो (Berntsen & Nimbkar, p. 56). REVIEW.'}
   form: āpaṇ
 - id: lexeme:apla
   pos: DET
@@ -2040,7 +2046,7 @@ lexemes:
   pos: PRON
   feats: {Number: Plur, Person: '2', PronType: Prs}
   gloss: {en: 'you (to several, or politely to one)'}
-  notes: {en: 'तुम्हाला: to you. Your: तुमचा. The verb is plural. Deshpande & Salpekar (1991). REVIEW.'}
+  notes: {en: 'तुम्हाला: to you. Your: तुमचा. The verb and an adjective said of it are plural, to one person too (Navalkar 1894, p. 270). Deshpande & Salpekar (1991). REVIEW.'}
   form: tum_hī
   forms:
   - {feats: {Case: Obl}, form: tum_hā, status: listed, statement: {author: 'llm:claude@mr-draft-v1', status: draft}}
