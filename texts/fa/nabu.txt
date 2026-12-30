@@ -5615,6 +5615,30 @@ fa-Arab/standard~vocalized: {او} {کار} {نِمی\u200cجویَد}.
 fa-Latn/transcription: {u} {kār} {né-mi-juyad}
 = u~3:nsubj kar~3:obj neg,mi,*jostan,pres,3sg
 
+# s.past.571
+fa-Arab/standard: {آن\u200cها} {فارسی} {نیاموختند}.
+fa-Arab/standard~vocalized: {آن\u200cها} {فارسی} {نَیاموختَند}.
+fa-Latn/transcription: {ān-hā} {fārsi} {ná-yāmuxtand}
+= *an,pl farsi~3:obj neg,*amukhtan,past,3pl
+
+# s.past.572
+fa-Arab/standard: {من} {فارسی} {نیاموخته\u200cام}.
+fa-Arab/standard~vocalized: {مَن} {فارسی} {نَیاموختِه\u200cاَم}.
+fa-Latn/transcription: {man} {fārsi} {ná-yāmuxte-am}
+= man~3:nsubj farsi~3:obj neg,*amukhtan,ptcp,1sg
+
+# s.past.573
+fa-Arab/standard: {من} {می\u200cتوانم} {فارسی} {بیاموزم}.
+fa-Arab/standard~vocalized: {مَن} {می\u200cتَوانَم} {فارسی} {بیاموزَم}.
+fa-Latn/transcription: {man} {mí-tavānam} {fārsi} {bí-yāmuzam}
+= man>2:nsubj mi,*tavanestan,pres,1sg farsi~4:obj subj,*amukhtan,pres,1sg
+
+# s.past.574
+fa-Arab/standard: {او} {می\u200cتواند} {فارسی} {بیاموزد}.
+fa-Arab/standard~vocalized: {او} {می\u200cتَوانَد} {فارسی} {بیاموزَد}.
+fa-Latn/transcription: {u} {mí-tavānad} {fārsi} {bí-yāmuzad}
+= u>2:nsubj mi,*tavanestan,pres,3sg farsi~4:obj subj,*amukhtan,pres,3sg
+
 # fa.story.weekend#0
 fa-Arab/standard: {سلام} {علی}! {آخرِ} {هفته} {کجا} {بودی}؟
 fa-Arab/standard~vocalized: {سَلام} {عَلی}! {آخَرِ} {هَفتِه} {کُجا} {بودی}؟
@@ -12936,6 +12960,24 @@ fa-Arab/standard: {مادر} {پشم} {نمی\u200cریسد}.
 fa-Arab/standard~vocalized: {مادَر} {} {نِمی\u200cریسَد}.
 fa-Latn/transcription: {mādar} {pašm} {né-mi-risad}
 = madar~3:nsubj pashm~3:obj neg,mi,*reshtan,pres,3sg
+
+# s.cv08.228
+fa-Arab/standard: {شما} {فارسی} {نیاموختید}.
+fa-Arab/standard~vocalized: {شُما} {فارسی} {نَیاموختید}.
+fa-Latn/transcription: {šomā} {fārsi} {ná-yāmuxtid}
+= shoma~3:nsubj farsi~3:obj neg,*amukhtan,past,2pl
+
+# s.cv08.229
+fa-Arab/standard: {شما} {می\u200cخواهید} {فارسی} {بیاموزید}.
+fa-Arab/standard~vocalized: {شُما} {می\u200cخواهید} {فارسی} {}.
+fa-Latn/transcription: {šomā} {mí-xāhid} {fārsi} {bí-yāmuzid}
+= shoma>2:nsubj mi,*khastan,pres,2pl farsi~4:obj subj,*amukhtan,pres,2pl
+
+# s.cv08.230
+fa-Arab/standard: {آن\u200cها} {فارسی} {نیاموخته\u200cاند}.
+fa-Arab/standard~vocalized: {آن\u200cها} {فارسی} {نَیاموختِه\u200cاَند}.
+fa-Latn/transcription: {ān-hā} {fārsi} {ná-yāmuxte-and}
+= *an,pl farsi~3:obj neg,*amukhtan,ptcp,3pl
 
 # fa.story.cv08#0
 fa-Arab/standard: {کاوه}، {سفرت} {چطور} {بود}؟

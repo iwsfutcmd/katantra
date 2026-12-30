@@ -2291,6 +2291,16 @@ chg-Arab/standard: {ایلغه} {کلدوق}.
 chg-Latn/schluessel: {elgä} {kälduq}
 = *el,dat~2:obl *kal,past,pp1p
 
+# s.06.127
+chg-Arab/standard: {من} {روزه\u200cنی} {توتتوم}.
+chg-Latn/schluessel: {män} {roza·ni} {tuttum}
+= *man,nom~3:nsubj *roza,acc~3:obj *tut,past,pp1s
+
+# s.06.128
+chg-Arab/standard: {اولار} {روزه\u200cنی} {توتتیلار}.
+chg-Latn/schluessel: {ular} {roza·ni} {tuttilar}
+= *ular,nom~3:nsubj *roza,acc~3:obj *tut,past,p3,p3pl
+
 # chg.story.king-at-twelve#0
 chg-Arab/standard: {رمضان} {ایی}، {تاریخ} {سیکیز} {یوز} {توقسان} {توقوزدا}، {فرغانه} {ولایتی\u200cده} {اون} {ایکی} {یاشته} {بادشاه} {بولدوم}.
 chg-Latn/schluessel: {Ramżān} {ayi} {tārīḫ-i} {säkkiz} {yüz} {toqsan} {toqquzda} {Farǧāna} {wilāyati·dä} {on} {ikki} {yašta} {pādišāh} {boldum}
@@ -9720,6 +9730,16 @@ chg-Latn/schluessel: {biz} {Türkčä} {sözläsäk} {ul} {bilädur}
 chg-Arab/standard: {کونکوللار} {یخشی\u200cدور}.
 chg-Latn/schluessel: {köŋüllär} {yaḫši·dur}
 = *kongul,pl,nom *yakhshi,dur
+
+# s.cv04.37
+chg-Arab/standard: {بیز} {روزه\u200cنی} {توتتوق}.
+chg-Latn/schluessel: {biz} {roza·ni} {tuttuq}
+= *biz,nom~3:nsubj *roza,acc~3:obj *tut,past,pp1p
+
+# s.cv04.38
+chg-Arab/standard: {اول} {روزه\u200cنی} {توتتی}.
+chg-Latn/schluessel: {ul} {roza·ni} {tutti}
+= *ul,nom~3:nsubj *roza,acc~3:obj *tut,past,p3
 
 # s.cv05.1
 chg-Arab/standard: {آی}.
