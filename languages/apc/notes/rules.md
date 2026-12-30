@@ -167,3 +167,8 @@ UD's `Deixis` says it: هيدا, هيدي, هيدول, هالـ and هون are n
 ولاد, جيران, شباب, ناس, أهل, مصاري and تياب are the class `plural-only`, as sk's and bar's are: `sg` never merges onto them, and
 their tokens take `pl.noun`, so what agrees with them is plural. Before this a swap wrote *wlade zghir*, my children is small.
 Whether أهل and مصاري may ever take a singular is REVIEW.
+
+## The vocalization: check first
+
+The drafter of `vocalizations/apc-Arab.standard.yaml` was unsure of these, so a reviewer should look at them first (moved here from
+the file's `uncertain`, 2026-12-30, #22): هيدا, هيدي, وهيدا, وهيدي, بهيدا; عيلة, عيلتي, عيلتك; الضهر, عالضهر; ترويقة; مية; تمانة; الليلة.

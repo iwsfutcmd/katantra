@@ -91,53 +91,53 @@ glossLabels:
   Aspect=Perf: {label: PRF, why: 'grc''s perf is the Greek perfect, not a perfective'}
   Tense=Past+Aspect=Perf: {label: AOR, why: 'the aorist is Tense=Past with Aspect=Perf, as UD''s PROIEL treebank tags it; its perfect has no Tense'}
 labels:
-- {feats: {Mood: Imp, Number: Sing, Person: '2', VerbForm: Fin}, gloss: {en: 'the imperative, to one person: do!'}, was: 'form:impv-2s'}
-- {feats: {Mood: Imp, Number: Plur, Person: '2', VerbForm: Fin}, gloss: {en: 'the imperative, to several people: do!'}, was: 'form:impv-2p'}
-- {feats: {Mood: Ind, Number: Sing, Person: '1', Tense: Pres, VerbForm: Fin}, gloss: {en: 'the present, I: I do, I am doing'}, was: 'form:pres-1s'}
-- {feats: {Mood: Ind, Number: Sing, Person: '2', Tense: Pres, VerbForm: Fin}, gloss: {en: 'the present, you (one person): you do, you are doing'}, was: 'form:pres-2s'}
-- {feats: {Mood: Ind, Number: Sing, Person: '3', Tense: Pres, VerbForm: Fin}, gloss: {en: 'the present, he, she, it: does, is doing'}, was: 'form:pres-3s'}
-- {feats: {Aspect: Perf, Mood: Ind, Number: Sing, Person: '2', VerbForm: Fin}, gloss: {en: 'the perfect, you (one person): you have done (and so it stands)'}, was: 'form:perf-2s'}
-- {feats: {Case: Nom, Gender: Fem, Number: Sing}, gloss: {en: 'feminine, as subject: ἡ μήτηρ, the mother; νεωτέρα, younger (of a woman)'}, was: 'form:f'}
-- {feats: {Case: Voc, Gender: Fem, Number: Sing}, gloss: {en: 'feminine vocative: calling a woman (ὦ Ξανθίππη); in -η and -α as the subject form'}, was: 'form:f-voc'}
-- {feats: {Case: Voc, Gender: Masc, Number: Sing}, gloss: {en: 'the vocative (masculine): the form for calling someone (Σώκρατες, from Σωκράτης)'}, was: 'form:voc'}
-- {feats: {Mood: Ind, Number: Plur, Person: '3', Tense: Pres, VerbForm: Fin}, gloss: {en: 'the present, they: they do, they are doing'}, was: 'form:pres-3p'}
-- {feats: {Case: Acc, Gender: Fem, Number: Sing}, gloss: {en: 'feminine accusative: the object (ἀδελφὴν ἔχω, I have a sister; εἰς τὴν ἀγοράν)'}, was: 'form:f-acc'}
-- {feats: {Case: Gen, Gender: Fem, Number: Sing}, gloss: {en: 'feminine genitive: of, from (ἐκ τῆς οἰκίας, out of the house; Παρυσάτιδος, of Parysatis)'}, was: 'form:f-gen'}
-- {feats: {Case: Acc, Gender: Fem, Number: Plur}, gloss: {en: 'feminine accusative plural: the objects (ἀδελφὰς, sisters)'}, was: 'form:f-acc-pl'}
-- {feats: {Case: 'Acc,Nom,Voc', Gender: Neut, Number: Sing}, gloss: {en: 'neuter: one form as subject, as object and when called (τὸ τέκνον, the child; ἐπὶ τὸ ὄρος, onto the mountain)'}, was: 'form:n'}
-- {feats: {Case: Acc, Gender: Masc, Number: Sing}, gloss: {en: 'the accusative (masculine; also με, σε): the object of a verb (ἀδελφὸν ἔχω, I have a brother)'}, was: 'form:acc'}
-- {feats: {Case: Gen, Gender: Masc, Number: Sing}, gloss: {en: 'the genitive (masculine): of, ''s (Δαρείου, of Darius)'}, was: 'form:gen'}
-- {feats: {Case: 'Nom,Voc', Gender: Masc, Number: Plur}, gloss: {en: 'the plural (masculine; also ἡμεῖς, ὑμεῖς), as subject or called: -οι, -ες (ἀδελφοί, brothers)'}, was: 'form:pl'}
-- {feats: {Case: Acc, Gender: Masc, Number: Plur}, gloss: {en: 'the accusative plural (masculine; also ἡμᾶς, ὑμᾶς): the objects (παῖδας, children)'}, was: 'form:acc-pl'}
-- {feats: {Case: Dat, Gender: Fem, Number: Sing}, gloss: {en: 'feminine dative: to, for; on (a day); after ἐν, in (ἐν τῇ ἀγορᾷ, in the market place)'}, was: 'form:f-dat'}
-- {feats: {Case: Gen, Gender: Neut, Number: Sing}, gloss: {en: 'neuter genitive: of; after ἔξω, outside (ἔξω τείχους, outside the wall)'}, was: 'form:n-gen'}
-- {feats: {Case: Dat, Gender: Neut, Number: Sing}, gloss: {en: 'neuter dative: to, for; after ἐν, in (ἐν τῷ ἄστει, in the town)'}, was: 'form:n-dat'}
-- {feats: {Mood: Ind, Number: Plur, Person: '1', Tense: Pres, VerbForm: Fin}, gloss: {en: 'the present, we: we do, we are doing'}, was: 'form:pres-1p'}
-- {feats: {Mood: Ind, Number: Plur, Person: '2', Tense: Pres, VerbForm: Fin}, gloss: {en: 'the present, you (several people): you do, you are doing'}, was: 'form:pres-2p'}
-- {feats: {Aspect: Perf, Mood: Ind, Number: Sing, Person: '1', Tense: Past, VerbForm: Fin}, gloss: {en: 'the aorist, I: I did (once, in the past)'}, was: 'form:aor-1s'}
-- {feats: {Aspect: Imp, Mood: Ind, Number: Sing, Person: '3', Tense: Past, VerbForm: Fin}, gloss: {en: 'the imperfect, he, she, it: was doing, did'}, was: 'form:impf-3s'}
-- {feats: {VerbForm: Inf}, gloss: {en: 'the infinitive: to do (κελεύει περιμεῖναι, he tells (you) to wait)'}, was: 'form:inf'}
-- {feats: {Mood: Ind, Number: Plur, Person: '1', Tense: Fut, VerbForm: Fin}, gloss: {en: 'the future, we: we will do'}, was: 'form:fut-1p'}
-- {feats: {Case: 'Nom,Voc', Gender: Fem, Number: Plur}, gloss: {en: 'feminine plural, as subject or called: αἱ γυναῖκες, the women'}, was: 'form:f-pl'}
-- {feats: {Mood: Ind, Number: Plur, Person: '3', Tense: Pres, VerbForm: Fin, Voice: Mid}, gloss: {en: 'the present, they, with middle endings: -ονται (πορεύονται, they go)'}, was: 'form:pres-3p-mid'}
-- {feats: {VerbForm: Part}, gloss: {en: 'the participle: -ing (βοώντων, shouting)'}, was: 'form:ptc'}
-- {feats: {Aspect: Imp, Mood: Ind, Number: Plur, Person: '3', Tense: Past, VerbForm: Fin}, gloss: {en: 'the imperfect, they: they were doing, they did'}, was: 'form:impf-3p'}
-- {feats: {Case: Dat, Gender: Masc, Number: Sing}, gloss: {en: 'the dative (masculine; also μοι, σοι): to, for (τῷ Ἀσκληπιῷ, to Asclepius; ὄνομά μοι, my name is)'}, was: 'form:dat'}
-- {feats: {Case: Gen, Gender: Masc, Number: Plur}, gloss: {en: 'the genitive plural (masculine): of (the) … (τῶν στρατιωτῶν, of the soldiers); also after ἀκούω, hear'}, was: 'form:gen-pl'}
-- {feats: {Aspect: Perf, Mood: Sub, Number: Plur, Person: '2', Tense: Past, VerbForm: Fin}, gloss: {en: 'the aorist subjunctive, you (several): after μή, "don''t (do it)!"'}, was: 'form:aor-subj-2p'}
-- {feats: {Mood: Ind, Number: Sing, Person: '3', Tense: Fut, VerbForm: Fin}, gloss: {en: 'the future, he, she, it: will do, will be'}, was: 'form:fut-3s'}
-- {feats: {Case: 'Acc,Nom', Gender: Neut, Number: Plur}, gloss: {en: 'neuter plural: one form as subject and as object, in -α (τὰ ἄνω, the upstairs; ταῦτα, these things)'}, was: 'form:n-pl'}
-- {feats: {Aspect: Perf, Mood: Ind, Number: Sing, Person: '3', Tense: Past, VerbForm: Fin}, gloss: {en: 'the aorist, he, she, it: did (once, in the past)'}, was: 'form:aor-3s'}
-- {feats: {Aspect: Imp, Mood: Ind, Number: Sing, Person: '1', Tense: Past, VerbForm: Fin}, gloss: {en: 'the imperfect, I: I was doing, I used to do'}, was: 'form:impf-1s'}
-- {feats: {Case: Dat, Gender: Neut, Number: Plur}, gloss: {en: 'neuter dative plural: to, for (τοῖς κάτω, to the downstairs rooms)'}, was: 'form:n-dat-pl'}
-- {feats: {Case: Dat, Gender: Masc, Number: Plur}, gloss: {en: 'the dative plural (masculine; also ἡμῖν): to, for (ἡμῖν, to us)'}, was: 'form:dat-pl'}
-- {feats: {Case: Nom, Degree: Cmp, Gender: Masc, Number: Sing}, gloss: {en: 'the comparative: more …, -er (σοφώτερος, wiser); the one compared in the genitive (than)'}, was: 'form:comp'}
-- {feats: {Case: Nom, Degree: Cmp, Gender: Fem, Number: Sing}, gloss: {en: 'the comparative, feminine: more …, -er (σοφωτέρα, wiser, of a woman)'}, was: 'form:comp-f'}
-- {feats: {Case: 'Nom,Voc', Number: Plur}, gloss: {en: 'the plural (masculine; also ἡμεῖς, ὑμεῖς), as subject or called: -οι, -ες (ἀδελφοί, brothers)'}, was: 'form:pl'}
-- {feats: {Case: Acc, Number: Plur}, gloss: {en: 'the accusative plural (masculine; also ἡμᾶς, ὑμᾶς): the objects (παῖδας, children)'}, was: 'form:acc-pl'}
-- {feats: {Case: Acc, Number: Sing}, gloss: {en: 'the accusative (masculine; also με, σε): the object of a verb (ἀδελφὸν ἔχω, I have a brother)'}, was: 'form:acc'}
-- {feats: {Case: Dat, Number: Sing}, gloss: {en: 'the dative (masculine; also μοι, σοι): to, for (τῷ Ἀσκληπιῷ, to Asclepius; ὄνομά μοι, my name is)'}, was: 'form:dat'}
-- {feats: {Case: Dat, Number: Plur}, gloss: {en: 'the dative plural (masculine; also ἡμῖν): to, for (ἡμῖν, to us)'}, was: 'form:dat-pl'}
+- {feats: {Mood: Imp, Number: Sing, Person: '2', VerbForm: Fin}, gloss: {en: 'the imperative, to one person: do!'}}
+- {feats: {Mood: Imp, Number: Plur, Person: '2', VerbForm: Fin}, gloss: {en: 'the imperative, to several people: do!'}}
+- {feats: {Mood: Ind, Number: Sing, Person: '1', Tense: Pres, VerbForm: Fin}, gloss: {en: 'the present, I: I do, I am doing'}}
+- {feats: {Mood: Ind, Number: Sing, Person: '2', Tense: Pres, VerbForm: Fin}, gloss: {en: 'the present, you (one person): you do, you are doing'}}
+- {feats: {Mood: Ind, Number: Sing, Person: '3', Tense: Pres, VerbForm: Fin}, gloss: {en: 'the present, he, she, it: does, is doing'}}
+- {feats: {Aspect: Perf, Mood: Ind, Number: Sing, Person: '2', VerbForm: Fin}, gloss: {en: 'the perfect, you (one person): you have done (and so it stands)'}}
+- {feats: {Case: Nom, Gender: Fem, Number: Sing}, gloss: {en: 'feminine, as subject: ἡ μήτηρ, the mother; νεωτέρα, younger (of a woman)'}}
+- {feats: {Case: Voc, Gender: Fem, Number: Sing}, gloss: {en: 'feminine vocative: calling a woman (ὦ Ξανθίππη); in -η and -α as the subject form'}}
+- {feats: {Case: Voc, Gender: Masc, Number: Sing}, gloss: {en: 'the vocative (masculine): the form for calling someone (Σώκρατες, from Σωκράτης)'}}
+- {feats: {Mood: Ind, Number: Plur, Person: '3', Tense: Pres, VerbForm: Fin}, gloss: {en: 'the present, they: they do, they are doing'}}
+- {feats: {Case: Acc, Gender: Fem, Number: Sing}, gloss: {en: 'feminine accusative: the object (ἀδελφὴν ἔχω, I have a sister; εἰς τὴν ἀγοράν)'}}
+- {feats: {Case: Gen, Gender: Fem, Number: Sing}, gloss: {en: 'feminine genitive: of, from (ἐκ τῆς οἰκίας, out of the house; Παρυσάτιδος, of Parysatis)'}}
+- {feats: {Case: Acc, Gender: Fem, Number: Plur}, gloss: {en: 'feminine accusative plural: the objects (ἀδελφὰς, sisters)'}}
+- {feats: {Case: 'Acc,Nom,Voc', Gender: Neut, Number: Sing}, gloss: {en: 'neuter: one form as subject, as object and when called (τὸ τέκνον, the child; ἐπὶ τὸ ὄρος, onto the mountain)'}}
+- {feats: {Case: Acc, Gender: Masc, Number: Sing}, gloss: {en: 'the accusative (masculine; also με, σε): the object of a verb (ἀδελφὸν ἔχω, I have a brother)'}}
+- {feats: {Case: Gen, Gender: Masc, Number: Sing}, gloss: {en: 'the genitive (masculine): of, ''s (Δαρείου, of Darius)'}}
+- {feats: {Case: 'Nom,Voc', Gender: Masc, Number: Plur}, gloss: {en: 'the plural (masculine; also ἡμεῖς, ὑμεῖς), as subject or called: -οι, -ες (ἀδελφοί, brothers)'}}
+- {feats: {Case: Acc, Gender: Masc, Number: Plur}, gloss: {en: 'the accusative plural (masculine; also ἡμᾶς, ὑμᾶς): the objects (παῖδας, children)'}}
+- {feats: {Case: Dat, Gender: Fem, Number: Sing}, gloss: {en: 'feminine dative: to, for; on (a day); after ἐν, in (ἐν τῇ ἀγορᾷ, in the market place)'}}
+- {feats: {Case: Gen, Gender: Neut, Number: Sing}, gloss: {en: 'neuter genitive: of; after ἔξω, outside (ἔξω τείχους, outside the wall)'}}
+- {feats: {Case: Dat, Gender: Neut, Number: Sing}, gloss: {en: 'neuter dative: to, for; after ἐν, in (ἐν τῷ ἄστει, in the town)'}}
+- {feats: {Mood: Ind, Number: Plur, Person: '1', Tense: Pres, VerbForm: Fin}, gloss: {en: 'the present, we: we do, we are doing'}}
+- {feats: {Mood: Ind, Number: Plur, Person: '2', Tense: Pres, VerbForm: Fin}, gloss: {en: 'the present, you (several people): you do, you are doing'}}
+- {feats: {Aspect: Perf, Mood: Ind, Number: Sing, Person: '1', Tense: Past, VerbForm: Fin}, gloss: {en: 'the aorist, I: I did (once, in the past)'}}
+- {feats: {Aspect: Imp, Mood: Ind, Number: Sing, Person: '3', Tense: Past, VerbForm: Fin}, gloss: {en: 'the imperfect, he, she, it: was doing, did'}}
+- {feats: {VerbForm: Inf}, gloss: {en: 'the infinitive: to do (κελεύει περιμεῖναι, he tells (you) to wait)'}}
+- {feats: {Mood: Ind, Number: Plur, Person: '1', Tense: Fut, VerbForm: Fin}, gloss: {en: 'the future, we: we will do'}}
+- {feats: {Case: 'Nom,Voc', Gender: Fem, Number: Plur}, gloss: {en: 'feminine plural, as subject or called: αἱ γυναῖκες, the women'}}
+- {feats: {Mood: Ind, Number: Plur, Person: '3', Tense: Pres, VerbForm: Fin, Voice: Mid}, gloss: {en: 'the present, they, with middle endings: -ονται (πορεύονται, they go)'}}
+- {feats: {VerbForm: Part}, gloss: {en: 'the participle: -ing (βοώντων, shouting)'}}
+- {feats: {Aspect: Imp, Mood: Ind, Number: Plur, Person: '3', Tense: Past, VerbForm: Fin}, gloss: {en: 'the imperfect, they: they were doing, they did'}}
+- {feats: {Case: Dat, Gender: Masc, Number: Sing}, gloss: {en: 'the dative (masculine; also μοι, σοι): to, for (τῷ Ἀσκληπιῷ, to Asclepius; ὄνομά μοι, my name is)'}}
+- {feats: {Case: Gen, Gender: Masc, Number: Plur}, gloss: {en: 'the genitive plural (masculine): of (the) … (τῶν στρατιωτῶν, of the soldiers); also after ἀκούω, hear'}}
+- {feats: {Aspect: Perf, Mood: Sub, Number: Plur, Person: '2', Tense: Past, VerbForm: Fin}, gloss: {en: 'the aorist subjunctive, you (several): after μή, "don''t (do it)!"'}}
+- {feats: {Mood: Ind, Number: Sing, Person: '3', Tense: Fut, VerbForm: Fin}, gloss: {en: 'the future, he, she, it: will do, will be'}}
+- {feats: {Case: 'Acc,Nom', Gender: Neut, Number: Plur}, gloss: {en: 'neuter plural: one form as subject and as object, in -α (τὰ ἄνω, the upstairs; ταῦτα, these things)'}}
+- {feats: {Aspect: Perf, Mood: Ind, Number: Sing, Person: '3', Tense: Past, VerbForm: Fin}, gloss: {en: 'the aorist, he, she, it: did (once, in the past)'}}
+- {feats: {Aspect: Imp, Mood: Ind, Number: Sing, Person: '1', Tense: Past, VerbForm: Fin}, gloss: {en: 'the imperfect, I: I was doing, I used to do'}}
+- {feats: {Case: Dat, Gender: Neut, Number: Plur}, gloss: {en: 'neuter dative plural: to, for (τοῖς κάτω, to the downstairs rooms)'}}
+- {feats: {Case: Dat, Gender: Masc, Number: Plur}, gloss: {en: 'the dative plural (masculine; also ἡμῖν): to, for (ἡμῖν, to us)'}}
+- {feats: {Case: Nom, Degree: Cmp, Gender: Masc, Number: Sing}, gloss: {en: 'the comparative: more …, -er (σοφώτερος, wiser); the one compared in the genitive (than)'}}
+- {feats: {Case: Nom, Degree: Cmp, Gender: Fem, Number: Sing}, gloss: {en: 'the comparative, feminine: more …, -er (σοφωτέρα, wiser, of a woman)'}}
+- {feats: {Case: 'Nom,Voc', Number: Plur}, gloss: {en: 'the plural (masculine; also ἡμεῖς, ὑμεῖς), as subject or called: -οι, -ες (ἀδελφοί, brothers)'}}
+- {feats: {Case: Acc, Number: Plur}, gloss: {en: 'the accusative plural (masculine; also ἡμᾶς, ὑμᾶς): the objects (παῖδας, children)'}}
+- {feats: {Case: Acc, Number: Sing}, gloss: {en: 'the accusative (masculine; also με, σε): the object of a verb (ἀδελφὸν ἔχω, I have a brother)'}}
+- {feats: {Case: Dat, Number: Sing}, gloss: {en: 'the dative (masculine; also μοι, σοι): to, for (τῷ Ἀσκληπιῷ, to Asclepius; ὄνομά μοι, my name is)'}}
+- {feats: {Case: Dat, Number: Plur}, gloss: {en: 'the dative plural (masculine; also ἡμῖν): to, for (ἡμῖν, to us)'}}
 - {feats: {Case: Nom, Number: Sing}, gloss: {en: 'the nominative: the subject (ὁ ἀδελφός, the brother; σοφός, wise)'}}
 - {feats: {Case: Voc, Number: Sing}, gloss: {en: 'the vocative: the form for calling someone (ὦ παῖ, child!)'}}
 - {feats: {Case: Gen, Number: Sing}, gloss: {en: 'the genitive: of, ''s (τοῦ παιδός, of the child)'}}
@@ -247,7 +247,7 @@ phrase:
       agrees: [Case]
     notes: {en: 'A preposition stands before its noun or pronoun, which takes the case it governs (its own Case, as UD gives one): εἰς, πρός, κατά the accusative; ἐκ, μετά, ἔξω, πλήν the genitive; ἐν the dative; ἐπί and παρά either, by meaning (CGCG 31.8).'}
 rules:
-- {id: 'rule:esti-moi', gloss: {en: 'ἔστι μοι + a noun: I have (word for word, there is to me)'}, was: 'construction:esti-moi'}
+- {id: 'rule:esti-moi', gloss: {en: 'ἔστι μοι + a noun: I have (word for word, there is to me)'}}
 # What a learner is shown for each rewrite and realisation rule (core gateNames), as chg's. Drafted 2026-12-18 (#58),
 # REVIEW: a rule's name says what it is for; a branch's says where it acts. CGCG sections as the rules' comments give.
 - id: 'rule:grc-accent'

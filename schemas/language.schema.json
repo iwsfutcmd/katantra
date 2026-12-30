@@ -1301,10 +1301,6 @@
             "type": "string",
             "minLength": 1
           }
-        },
-        "was": {
-          "description": "The KC whose gloss and notes these were (Nabu's docs/migration-design.md): kept so a reviewer can trace it. It goes with the switch.",
-          "$ref": "common.schema.json#/$defs/KcId"
         }
       }
     },
@@ -1362,10 +1358,6 @@
             "type": "string",
             "minLength": 1
           }
-        },
-        "was": {
-          "description": "The KC whose gloss and notes these were (Nabu's docs/migration-design.md): kept so a reviewer can trace it. It goes with the switch.",
-          "$ref": "common.schema.json#/$defs/KcId"
         }
       }
     },

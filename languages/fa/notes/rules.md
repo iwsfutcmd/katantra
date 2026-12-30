@@ -231,6 +231,14 @@ its vowel too: sukht → suz, dukht → duz keep theirs), and budan's نیست a
 `khod` stores Reflex=Yes, as the other languages' reflexives do: no swap puts it in as a subject, and a sentence that has it
 is not swapped (its ending is its antecedent's: خودم, خودش; Yousef 2018, pp. 67-68).
 
+## The vocalization: check first
+
+The drafter of `vocalizations/fa-Arab.standard.yaml` was unsure of these, so a reviewer should look at them first (moved here from
+the file's `uncertain`, 2026-12-30, #22):
+
+- و is left bare: between words it is -o (bist-o panj, dah-o nim, pedar-o mādar), and va only in careful speech between clauses.
+- اتاقت and تولدت take the written -at; speech says -et.
+
 ## For the owner
 
 1. Verb tokens choosing Tense (Pres or Past), and the gap-fill pools that split by it.

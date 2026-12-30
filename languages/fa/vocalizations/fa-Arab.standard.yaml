@@ -1,4 +1,4 @@
-# fa-Arab/standard's words with their vowel marks (schemas/vocalization.schema.json). Drafted by an LLM: every entry awaits a native reviewer; check `uncertain` first.
+# fa-Arab/standard's words with their vowel marks (schemas/vocalization.schema.json). Drafted by an LLM: every entry awaits a native reviewer; those to check first are in notes/rules.md ("The vocalization: check first").
 orthography: fa-Arab/standard
 license: CC-BY-4.0
 provenance: {author: 'llm:claude@vocalization-v1', status: draft}
@@ -602,6 +602,3 @@ ambiguous:
   نه: [نَه, نُه]
   # کی who, کِی when (ADR 0162's closed-first track): each token pins its own.
   کی: [کی, کِی]
-# و is left bare: between words it is -o (bist-o panj, dah-o nim, pedar-o mādar), and va only in careful
-# speech between clauses. اتاقت and تولدت take the written -at that form:poss-2sg teaches; speech says -et.
-uncertain: [و, اتاقت, تولدت]

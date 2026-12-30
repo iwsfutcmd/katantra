@@ -134,8 +134,8 @@ phrase:
     'on': {rel: case, at: after, among: ['lexeme:ra'], pos: [NOUN, PROPN, PRON, DET]}
     notes: {en: 'را follows a definite object (کتاب را خواندم) and marks it, as an adposition does (UD case). REVIEW.'}
 rules:
-- {id: 'rule:past', gloss: {en: 'the simple past: past stem + ending (رفتم, I went)'}, notes: {en: 'Each verb has a past stem: رفت- (go), آمد- (come), خورد- (eat), کرد- (do), خرید- (buy), دید- (see). He/she has no ending: رفت, he went. The negative adds na-: نرفتم.'}, was: 'construction:past'}
-- {id: 'rule:subjunctive', gloss: {en: 'the subjunctive: be- + present stem + ending after ''want'' and ''can'''}, notes: {en: "می\u200cخواهم یک کتاب بخرم: I want to buy a book. می\u200cتوانم ببینم؟ Can I see?"}, was: 'construction:subjunctive'}
+- {id: 'rule:past', gloss: {en: 'the simple past: past stem + ending (رفتم, I went)'}, notes: {en: 'Each verb has a past stem: رفت- (go), آمد- (come), خورد- (eat), کرد- (do), خرید- (buy), دید- (see). He/she has no ending: رفت, he went. The negative adds na-: نرفتم.'}}
+- {id: 'rule:subjunctive', gloss: {en: 'the subjunctive: be- + present stem + ending after ''want'' and ''can'''}, notes: {en: "می\u200cخواهم یک کتاب بخرم: I want to buy a book. می\u200cتوانم ببینم؟ Can I see?"}}
 # What a learner is shown for each rewrite and realisation rule (core gateNames), as chg's. Drafted 2026-12-16 (#52),
 # every one REVIEW (Yousef 2018, the pages the rules below cite).
 - id: 'rule:fa-past'

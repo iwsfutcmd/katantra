@@ -1,4 +1,4 @@
-# apc-Arab/standard's words with their vowel marks (schemas/vocalization.schema.json). Drafted by an LLM: every entry awaits a native reviewer; check `uncertain` first.
+# apc-Arab/standard's words with their vowel marks (schemas/vocalization.schema.json). Drafted by an LLM: every entry awaits a native reviewer; those to check first are in notes/rules.md ("The vocalization: check first").
 orthography: apc-Arab/standard
 license: CC-BY-4.0
 provenance:
@@ -1445,18 +1445,3 @@ ambiguous:
   بيتك:
   - بيتَك
   - بيتِك
-uncertain:
-- هيدا
-- هيدي
-- وهيدا
-- وهيدي
-- بهيدا
-- عيلة
-- عيلتي
-- عيلتك
-- الضهر
-- عالضهر
-- ترويقة
-- مية
-- تمانة
-- الليلة

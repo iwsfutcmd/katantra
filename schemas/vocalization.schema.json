@@ -51,14 +51,6 @@
           "minLength": 1
         }
       }
-    },
-    "uncertain": {
-      "description": "Spellings the drafter was unsure of: a reviewer checks these first.",
-      "type": "array",
-      "items": {
-        "type": "string",
-        "minLength": 1
-      }
     }
   }
 }

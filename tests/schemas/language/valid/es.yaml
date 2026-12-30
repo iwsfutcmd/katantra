@@ -31,5 +31,5 @@ classes:
   - {id: short-future, pos: VERB, gloss: {en: "short future stem"}}
 # What a learner is shown for a set of feature values.
 labels:
-  - {feats: {Tense: Past, Person: "3", Number: Sing}, gloss: {en: "past tense (preterite): he, she, it"}, notes: {en: "-ó, -ió: compró, comió."}, was: 'form:pret-3s'}
+  - {feats: {Tense: Past, Person: "3", Number: Sing}, gloss: {en: "past tense (preterite): he, she, it"}, notes: {en: "-ó, -ió: compró, comió."}}
   - {feats: {Gender: Fem}, pos: PROPN, gloss: {en: "feminine"}}

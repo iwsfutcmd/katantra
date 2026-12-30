@@ -28,13 +28,6 @@ export type OrthographyId = string & {readonly __brand: "OrthographyId"};
  */
 export type SchemeId = string & {readonly __brand: "SchemeId"};
 /**
- * A knowledge-component id: its kind (§7.1), a colon, and an authored slug.
- *
- * This interface was referenced by `SchemaIndex`'s JSON-Schema
- * via the `definition` "KcId".
- */
-export type KcId = string & {readonly __brand: "KcId"};
-/**
  * A word's part of speech: a Universal Dependencies UPOS tag (ADR 0132). A word question offers only words of the answer's part of speech.
  *
  * This interface was referenced by `SchemaIndex`'s JSON-Schema
@@ -265,14 +258,6 @@ export type UdFeatures8 = Readonly<Record<string, string>>;
  * Of a token: it stands in this context, which changes how it is said or written and is no feature value (hbo: `pause` and `nesiga`, as its `context` says; `bound`, joined to the next word by a maqaf). Read by a rewrite's `when`.
  */
 export type Slug5 = string;
-/**
- * A knowledge-component id: its kind (§7.1), a colon, and an authored slug.
- */
-export type KcId1 = string & {readonly __brand: "KcId"};
-/**
- * A knowledge-component id: its kind (§7.1), a colon, and an authored slug.
- */
-export type KcId2 = string & {readonly __brand: "KcId"};
 /**
  * A word's lexical features as Universal Dependencies spells them, feature name to value (ADR 0132): NounType Clf for a classifier, PronType Dem, PartType Mod. Inflection is not here: it is the token's form signature. A word question offers only words with the answer's features, exactly.
  */
@@ -553,7 +538,6 @@ export interface SchemaIndex {
   readonly ScriptedLangTag: ScriptedLangTag;
   readonly OrthographyId: OrthographyId;
   readonly SchemeId: SchemeId;
-  readonly KcId: KcId;
   readonly PartOfSpeech: PartOfSpeech;
   readonly UdFeatures: UdFeatures;
   readonly LanguageCode: LanguageCode;
@@ -1350,7 +1334,6 @@ export interface FeatureLabel {
   readonly notes?: {
     readonly [k: string]: string;
   };
-  readonly was?: KcId1;
 }
 /**
  * A rule by its name, with what a learner is shown for it. It says nothing of what the rule does: that is the rule's own file, once it is written.
@@ -1383,7 +1366,6 @@ export interface NamedRule {
   readonly notes?: {
     readonly [k: string]: string;
   };
-  readonly was?: KcId2;
 }
 /**
  * How the language writes a lexical form (ADR 0145; Nabu's docs/lexical-forms/<lang>.md): the signs for its vowels, its long vowels and no vowel, the marks a letter carries in the order the notation names them, and the named sets a profile's `spell` refers to as {name}. Read by the engine (`compileSpeller`); never shipped in a bundle.
@@ -3506,10 +3488,6 @@ export interface Vocalization {
      */
     readonly [k: string]: readonly string[];
   };
-  /**
-   * Spellings the drafter was unsure of: a reviewer checks these first.
-   */
-  readonly uncertain?: readonly string[];
 }
 /**
  * What the lists of a language's words beside it hold (words/<id>/lists.json). A list is UTF-8 text in NFC, a word a line, its columns separated by tabs; nothing is quoted.
