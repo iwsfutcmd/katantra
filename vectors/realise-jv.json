@@ -1766,7 +1766,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "ˆAmérika",
+     "form": "ˆAmérikˉa",
      "status": "given",
      "steps": [],
      "feats": {}
@@ -1814,7 +1814,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "ˆIndonésia",
+     "form": "ˆIndonésiˉa",
      "status": "given",
      "steps": [],
      "feats": {}

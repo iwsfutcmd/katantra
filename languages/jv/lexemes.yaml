@@ -120,7 +120,7 @@ lexemes:
   pos: PROPN
   semantic: [place]  # REVIEW
   gloss: {en: America}
-  form: ˆAmérika
+  form: ˆAmérikˉa
 - id: lexeme:an
   head: {takes: [VERB], makes: NOUN}
   gloss: {en: '-an: makes a noun of what is done (a thing written, read, played with)'}
@@ -810,7 +810,7 @@ lexemes:
   pos: PROPN
   semantic: [place]  # REVIEW
   gloss: {en: Indonesia}
-  form: ˆIndonésia
+  form: ˆIndonésiˉa
 - id: lexeme:ing
   pos: ADP
   gloss: {en: 'in, at, on'}
@@ -874,7 +874,7 @@ lexemes:
   pos: PROPN
   semantic: [place]  # REVIEW
   gloss: {en: Jakarta}
-  form: Jakarta
+  form: Jakartˉa
 - id: lexeme:jam
   pos: NOUN
   semantic: [time, artefact]  # REVIEW
@@ -919,7 +919,7 @@ lexemes:
   pos: PROPN
   semantic: [place]  # REVIEW
   gloss: {en: Yogyakarta (Jogja)}
-  form: Jogja
+  form: Jogjˉa
 - id: lexeme:ka
   realises: {Voice: Pass, Style: Form}
   'on': {at: before, pos: [VERB]}
@@ -2073,7 +2073,7 @@ lexemes:
   feats: {Polite: Infm}
   concept: concept:not
   gloss: {en: not}
-  form: ora
+  form: orˉa
 - id: lexeme:pak
   pos: PROPN
   gloss: {en: Mr (before a name)}
@@ -2207,7 +2207,7 @@ lexemes:
   pos: NOUN
   semantic: [vehicle]  # REVIEW
   gloss: {en: bicycle}
-  form: pit
+  form: pˉit
 - id: lexeme:pitik
   pos: NOUN
   semantic: [animal, food]  # REVIEW

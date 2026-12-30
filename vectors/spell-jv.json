@@ -1,5 +1,5 @@
 {
- "$comment": "Spelling Javanese's lexical forms (languages/jv/notes/rules.md): jv-Java/simplified writes the PUJL letters in aksara Jawa as the Simplified convention of the KAJ 2021 does (the pangkon, pasangan, cakra, keret, pa cerek and nga lelet, a nasal before a stop at a word's start after ha, the last consonant doubled before a vowel that begins a suffix, ha between a and a vowel), jv-Latn/pujl the PUJL spelling (é è for the e's). From the forms realise-jv.json gives.",
+ "$comment": "Spelling Javanese's lexical forms (languages/jv/notes/rules.md): jv-Java/simplified writes the PUJL letters in aksara Jawa as the Simplified convention of the KAJ 2021 does (the pangkon, pasangan, cakra, keret, pa cerek and nga lelet, a nasal before a stop at a word's start after ha, the last consonant doubled before a vowel that begins a suffix, ha between a and a vowel), jv-Latn/pujl the PUJL spelling (é è for the e's). jv-Latn/transcription the word as it is said (å, the slack vowels, a last k as q). From the forms realise-jv.json gives.",
  "vectors": [
   {
    "id": "spell/jv/script/verb/av/nasal-w",
@@ -3344,6 +3344,338 @@
     "alternatives": []
    },
    "note": "-i's command -ana (rule jv-imperative|loc; not in the course yet)."
+  },
+  {
+   "id": "spell/jv/transcription/final-a",
+   "op": "spell",
+   "args": {
+    "orthography": "jv-Latn/transcription",
+    "form": "apa"
+   },
+   "expected": {
+    "spelling": "åpå",
+    "alternatives": []
+   },
+   "note": "The last a, and the one before it in an open syllable: [ɔpɔ] (Wedhawati et al. 2001, p. 40)."
+  },
+  {
+   "id": "spell/jv/transcription/final-a-nasal",
+   "op": "spell",
+   "args": {
+    "orthography": "jv-Latn/transcription",
+    "form": "kanca"
+   },
+   "expected": {
+    "spelling": "kåncå",
+    "alternatives": []
+   },
+   "note": "A nasal and a stop begin the next syllable (Horne 1961, p. 13)."
+  },
+  {
+   "id": "spell/jv/transcription/final-a-closed",
+   "op": "spell",
+   "args": {
+    "orthography": "jv-Latn/transcription",
+    "form": "garwa"
+   },
+   "expected": {
+    "spelling": "garwå",
+    "alternatives": []
+   },
+   "note": "r closes the first syllable, so its a stays (as asma, Wedhawati et al. 2001, p. 40)."
+  },
+  {
+   "id": "spell/jv/transcription/final-a-third",
+   "op": "spell",
+   "args": {
+    "orthography": "jv-Latn/transcription",
+    "form": "punapa"
+   },
+   "expected": {
+    "spelling": "punåpå",
+    "alternatives": []
+   },
+   "note": "An open syllable before (as nagara, Wedhawati et al. 2001, p. 40)."
+  },
+  {
+   "id": "spell/jv/transcription/final-a-plain",
+   "op": "spell",
+   "args": {
+    "orthography": "jv-Latn/transcription",
+    "form": "orˉa"
+   },
+   "expected": {
+    "spelling": "ora",
+    "alternatives": []
+   },
+   "note": "ˉ: the word keeps its a (Wedhawati et al. 2001, p. 40; Suharno 1982, p. 6)."
+  },
+  {
+   "id": "spell/jv/transcription/a-before-suffix",
+   "op": "spell",
+   "args": {
+    "orthography": "jv-Latn/transcription",
+    "form": "kanca+né"
+   },
+   "expected": {
+    "spelling": "kancané",
+    "alternatives": []
+   },
+   "note": "Before a suffix both are a (Horne 1961, p. 13)."
+  },
+  {
+   "id": "spell/jv/transcription/a-before-clitic",
+   "op": "spell",
+   "args": {
+    "orthography": "jv-Latn/transcription",
+    "form": "kanca=ku"
+   },
+   "expected": {
+    "spelling": "kancaku",
+    "alternatives": []
+   },
+   "note": "And before a clitic."
+  },
+  {
+   "id": "spell/jv/transcription/a-of-suffix",
+   "op": "spell",
+   "args": {
+    "orthography": "jv-Latn/transcription",
+    "form": "mangan+a"
+   },
+   "expected": {
+    "spelling": "manganå",
+    "alternatives": []
+   },
+   "note": "A suffix's own last a (Horne 1961, p. 343)."
+  },
+  {
+   "id": "spell/jv/transcription/a-of-suffix-two",
+   "op": "spell",
+   "args": {
+    "orthography": "jv-Latn/transcription",
+    "form": "teka+nːana"
+   },
+   "expected": {
+    "spelling": "tekanånå",
+    "alternatives": []
+   },
+   "note": "Its two, and not the stem's."
+  },
+  {
+   "id": "spell/jv/transcription/a-of-changed-half",
+   "op": "spell",
+   "args": {
+    "orthography": "jv-Latn/transcription",
+    "form": "moca-+maca"
+   },
+   "expected": {
+    "spelling": "moca-måcå",
+    "alternatives": []
+   },
+   "note": "The changed half of a word said twice ends in a plain a (Horne 1961, p. 314)."
+  },
+  {
+   "id": "spell/jv/transcription/o-closed",
+   "op": "spell",
+   "args": {
+    "orthography": "jv-Latn/transcription",
+    "form": "takon"
+   },
+   "expected": {
+    "spelling": "takòn",
+    "alternatives": []
+   },
+   "note": "Slack in a closed syllable."
+  },
+  {
+   "id": "spell/jv/transcription/o-open",
+   "op": "spell",
+   "args": {
+    "orthography": "jv-Latn/transcription",
+    "form": "soré"
+   },
+   "expected": {
+    "spelling": "soré",
+    "alternatives": []
+   },
+   "note": "Tense in an open one (Horne 1961, p. 500)."
+  },
+  {
+   "id": "spell/jv/transcription/o-before-i",
+   "op": "spell",
+   "args": {
+    "orthography": "jv-Latn/transcription",
+    "form": "kopi"
+   },
+   "expected": {
+    "spelling": "kòpi",
+    "alternatives": []
+   },
+   "note": "Slack before a last i or u (Horne 1961, p. 469)."
+  },
+  {
+   "id": "spell/jv/transcription/o-before-pepet",
+   "op": "spell",
+   "args": {
+    "orthography": "jv-Latn/transcription",
+    "form": "mboten"
+   },
+   "expected": {
+    "spelling": "mbòten",
+    "alternatives": []
+   },
+   "note": "And before a pepet."
+  },
+  {
+   "id": "spell/jv/transcription/o-before-slack-u",
+   "op": "spell",
+   "args": {
+    "orthography": "jv-Latn/transcription",
+    "form": "kondur"
+   },
+   "expected": {
+    "spelling": "kondùr",
+    "alternatives": []
+   },
+   "note": "Not before a slack u (Horne 1961, p. 469)."
+  },
+  {
+   "id": "spell/jv/transcription/o-before-kake",
+   "op": "spell",
+   "args": {
+    "orthography": "jv-Latn/transcription",
+    "form": "ng+turo+kaké"
+   },
+   "expected": {
+    "spelling": "ngturòqaké",
+    "alternatives": []
+   },
+   "note": "At a stem's end before -kaké (Horne 1961, p. 208). The nasal is written as given."
+  },
+  {
+   "id": "spell/jv/transcription/i-closed",
+   "op": "spell",
+   "args": {
+    "orthography": "jv-Latn/transcription",
+    "form": "pitik"
+   },
+   "expected": {
+    "spelling": "pitìq",
+    "alternatives": []
+   },
+   "note": "Slack in a closed syllable, and k at the end a glottal stop."
+  },
+  {
+   "id": "spell/jv/transcription/i-plain",
+   "op": "spell",
+   "args": {
+    "orthography": "jv-Latn/transcription",
+    "form": "pˉit"
+   },
+   "expected": {
+    "spelling": "pit",
+    "alternatives": []
+   },
+   "note": "ˉ: tense all the same (Wedhawati et al. 2001, p. 35)."
+  },
+  {
+   "id": "spell/jv/transcription/i-opened",
+   "op": "spell",
+   "args": {
+    "orthography": "jv-Latn/transcription",
+    "form": "murid+é"
+   },
+   "expected": {
+    "spelling": "muridé",
+    "alternatives": []
+   },
+   "note": "A suffix's vowel opens the syllable (Horne 1961, pp. 70-71)."
+  },
+  {
+   "id": "spell/jv/transcription/i-ake",
+   "op": "spell",
+   "args": {
+    "orthography": "jv-Latn/transcription",
+    "form": "di+tulis+aké"
+   },
+   "expected": {
+    "spelling": "ditulìsaké",
+    "alternatives": []
+   },
+   "note": "But for -aké (Horne 1961, p. 208)."
+  },
+  {
+   "id": "spell/jv/transcription/u-closed-first",
+   "op": "spell",
+   "args": {
+    "orthography": "jv-Latn/transcription",
+    "form": "kursi"
+   },
+   "expected": {
+    "spelling": "kùrsi",
+    "alternatives": []
+   },
+   "note": "Slack in a closed first syllable (Wedhawati et al. 2001, p. 35)."
+  },
+  {
+   "id": "spell/jv/transcription/k-prefix",
+   "op": "spell",
+   "args": {
+    "orthography": "jv-Latn/transcription",
+    "form": "dak+waca"
+   },
+   "expected": {
+    "spelling": "daqwåcå",
+    "alternatives": []
+   },
+   "note": "A prefix's k (Horne 1961, p. 469, kôq-)."
+  },
+  {
+   "id": "spell/jv/transcription/swara",
+   "op": "spell",
+   "args": {
+    "orthography": "jv-Latn/transcription",
+    "form": "ˆInggris"
+   },
+   "expected": {
+    "spelling": "inggrìs",
+    "alternatives": []
+   },
+   "note": "No capital, and ˆ says nothing."
+  },
+  {
+   "id": "spell/jv/latin/plain-vowel",
+   "op": "spell",
+   "args": {
+    "orthography": "jv-Latn/pujl",
+    "form": "orˉa"
+   },
+   "expected": {
+    "spelling": "ora",
+    "alternatives": []
+   },
+   "note": "ˉ, which says that a vowel is said plain, is not written."
+  },
+  {
+   "id": "spell/jv/script/plain-vowel",
+   "op": "spell",
+   "args": {
+    "orthography": "jv-Java/simplified",
+    "form": "orˉa"
+   },
+   "expected": {
+    "spelling": "ꦲꦺꦴꦫ",
+    "alternatives": [],
+    "atoms": [
+     "spell:jv-Java/simplified|find={V};at=start",
+     "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):h",
+     "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):r",
+     "spell:jv-Java/simplified|find={V}:o",
+     "spell:jv-Java/simplified|find={V}:a"
+    ]
+   },
+   "note": "ˉ, which says that a vowel is said plain, is not written."
   }
  ]
 }

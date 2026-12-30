@@ -48,3 +48,5 @@ spell:
     - { find: "ˆ", to: "" }
     # ː: aksara write the consonant before it twice (languages/jv/language.yaml, rule:jv-suffix-pasangan); Latin once.
     - { find: "\u02D0", to: "" }
+    # \u02C9: the vowel after it is said plain (ora, pit), which PUJL does not write.
+    - { find: "\u02C9", to: "" }
