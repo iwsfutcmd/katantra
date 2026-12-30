@@ -341,7 +341,6 @@ lexemes:
   notes: {en: 'ἀφῖξαι, "you have come" (you are here), is its perfect: a deed done and its result now.'}
   form: ᾰ̓φ-ῑκνέομαι
   cells: [{Voice: Mid}]  # REVIEW: a middle verb
-  citation: {Mood: Ind, Number: Sing, Person: '1', Tense: Pres, VerbForm: Fin, Voice: Mid}
   readings: {attic: ᾰ̓φῑκνέομαι}
   forms:
   - {feats: {Aspect: Perf, Tense: Past, Voice: Mid}, stem: ᾰ̓φ-ῐκ, status: listed, statement: {author: 'llm:claude@grc-rules-v1', status: draft}}
@@ -529,7 +528,6 @@ lexemes:
   notes: {en: 'REVIEW (#225): a second middle verb with a -σ- aorist beside διαιτάομαι (ἐδεξάμην, I received: CGCG 13.5).'}
   form: -δέχομαι
   cells: [{Voice: Mid}]  # REVIEW: a middle verb
-  citation: {Mood: Ind, Number: Sing, Person: '1', Tense: Pres, VerbForm: Fin, Voice: Mid}
 - id: lexeme:deuro
   pos: ADV
   feats: {PronType: Dem}  # no Deixis: it differs from ἐνταῦθα in motion, not in distance
@@ -548,7 +546,6 @@ lexemes:
   notes: {en: 'διῃτώμην, "I was living", is its imperfect.'}
   form: δῐ-αιτᾰ́ομαι
   cells: [{Voice: Mid}]  # REVIEW: a middle verb
-  citation: {Mood: Ind, Number: Sing, Person: '1', Tense: Pres, VerbForm: Fin, Voice: Mid}
 - id: lexeme:diplous
   pos: ADJ
   classes: [contracted]
@@ -719,7 +716,6 @@ lexemes:
   gloss: {en: 'to come out, go out'}
   form: ἐξ-έρχομαι
   cells: [{Mood: Ind, Tense: Pres, VerbForm: Fin, Voice: Mid}, {Voice: Act}]  # REVIEW: middle in the present indicative alone: its aorist, and the forms of εἶμι that serve as its future, imperfect, command and infinitive, are stored, and active (CGCG 22.9)
-  citation: {Mood: Ind, Number: Sing, Person: '1', Tense: Pres, VerbForm: Fin, Voice: Mid}
   forms:
   - {feats: {Aspect: Perf, Tense: Past}, stem: ἐξ-ελθ, status: listed, statement: {author: 'llm:claude@grc-rules-v1', status: draft}}
   - {feats: {Mood: Ind, Number: Sing, Person: '1', Tense: Fut, VerbForm: Fin}, form: ἔξειμῐ, status: listed, statement: {author: 'llm:claude@grc-rules-v1', status: draft}}
@@ -925,7 +921,6 @@ lexemes:
   gloss: {en: to become; to be born; to happen}
   form: -γῐ́γνομαι
   cells: [{Voice: Mid}]  # REVIEW: a middle verb
-  citation: {Mood: Ind, Number: Sing, Person: '1', Tense: Pres, VerbForm: Fin, Voice: Mid}
   readings: {attic: γῐ́γνομαι}
   forms:
   - {feats: {Aspect: Perf, Tense: Past, Voice: Mid}, stem: -γεν, status: listed, statement: {author: 'llm:claude@grc-rules-v1', status: draft}}
@@ -1574,7 +1569,6 @@ lexemes:
   gloss: {en: 'to think, suppose, believe'}
   form: -οἴομαι
   cells: [{Voice: Mid}]  # REVIEW: a middle verb, whose aorist, stored, has the active endings (CGCG 14.2)
-  citation: {Mood: Ind, Number: Sing, Person: '1', Tense: Pres, VerbForm: Fin, Voice: Mid}
   forms:
   - {feats: {Aspect: Perf, Tense: Past}, stem: -οἰηθη, status: listed, statement: {author: 'llm:claude@grc-rules-v1', status: draft}}
   - {feats: {Tense: Fut, Voice: Mid}, stem: -οἰη, status: listed, statement: {author: 'llm:claude@grc-rules-v1', status: draft}}
@@ -1812,7 +1806,6 @@ lexemes:
   notes: {en: 'A middle verb: its endings are -ομαι, -ῃ (or -ει), -εται, but it means a plain "I go".'}
   form: -πορεύομαι
   cells: [{Voice: Mid}]  # REVIEW: a middle verb, whose aorist, stored, has the active endings (CGCG 14.2)
-  citation: {Mood: Ind, Number: Sing, Person: '1', Tense: Pres, VerbForm: Fin, Voice: Mid}
   forms:
   - {feats: {Aspect: Perf, Tense: Past}, stem: -πορευθη, status: listed, statement: {author: 'llm:claude@grc-rules-v1', status: draft}}
 - id: lexeme:pothen
@@ -1857,7 +1850,6 @@ lexemes:
   notes: {en: 'πρόσελθε, "come here!", is its aorist imperative: one act of coming, not a habit.'}
   form: προσ-έρχομαι
   cells: [{Mood: Ind, Tense: Pres, VerbForm: Fin, Voice: Mid}, {Voice: Act}]  # REVIEW: middle in the present indicative alone: its aorist, and the forms of εἶμι that serve as its future, imperfect, command and infinitive, are stored, and active (CGCG 22.9)
-  citation: {Mood: Ind, Number: Sing, Person: '1', Tense: Pres, VerbForm: Fin, Voice: Mid}
   forms:
   - {feats: {Aspect: Perf, Tense: Past}, stem: προσ-ελθ, status: listed, statement: {author: 'llm:claude@grc-rules-v1', status: draft}}
   - {feats: {Mood: Ind, Number: Sing, Person: '1', Tense: Fut, VerbForm: Fin}, form: πρόσειμῐ, status: listed, statement: {author: 'llm:claude@grc-rules-v1', status: draft}}
