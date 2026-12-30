@@ -293,6 +293,200 @@
     ]
    },
    "note": "The phrase is imperfective of itself, as its verb dashtan is: 2sg.imp, which lacks Aspect after a negative present, merges onto neither."
+  },
+  {
+   "id": "words/grc/oiomai",
+   "op": "words",
+   "args": {
+    "lang": "grc",
+    "lexeme": "oiomai"
+   },
+   "expected": {
+    "truncated": false,
+    "words": [
+     {
+      "realisation": {
+       "form": "+ᾠ-ήθη+μεν"
+      }
+     },
+     {
+      "realisation": {
+       "form": "+ᾠ-ήθη+ν"
+      }
+     },
+     {
+      "realisation": {
+       "form": "+ᾠ-ήθη+τε"
+      }
+     },
+     {
+      "realisation": {
+       "form": "+ᾠ-ήθη+ς"
+      }
+     },
+     {
+      "realisation": {
+       "form": "+ᾠ-ήθη+σᾰν"
+      }
+     },
+     {
+      "realisation": {
+       "form": "+ᾠ-ήθη"
+      }
+     },
+     {
+      "realisation": {
+       "form": "-οἰηθ+ῶ+μεν"
+      }
+     },
+     {
+      "realisation": {
+       "form": "-οἰηθ++ῶ"
+      }
+     },
+     {
+      "realisation": {
+       "form": "-οἰηθ+ῆ+τε"
+      }
+     },
+     {
+      "realisation": {
+       "form": "-οἰηθ++ῇς"
+      }
+     },
+     {
+      "realisation": {
+       "form": "-οἰηθ+ῶ+σῐ(ν)"
+      }
+     },
+     {
+      "realisation": {
+       "form": "-οἰηθ++ῇ"
+      }
+     },
+     {
+      "realisation": {
+       "form": "-οἰη+σό+μεθᾰ"
+      }
+     },
+     {
+      "realisation": {
+       "form": "-οἰή+σο+μαι"
+      }
+     },
+     {
+      "realisation": {
+       "form": "-οἰή+σε+σθε"
+      }
+     },
+     {
+      "realisation": {
+       "form": "-οἰή+σ+ῃ"
+      }
+     },
+     {
+      "realisation": {
+       "form": "-οἰή+σο+νται"
+      }
+     },
+     {
+      "realisation": {
+       "form": "-οἰή+σε+ται"
+      }
+     },
+     {
+      "realisation": {
+       "form": "-οἰήθη+τε"
+      }
+     },
+     {
+      "realisation": {
+       "form": "-οἴ+εσθε"
+      }
+     },
+     {
+      "realisation": {
+       "form": "-οἰήθη+τῐ"
+      }
+     },
+     {
+      "realisation": {
+       "form": "-οἴ+ου"
+      }
+     },
+     {
+      "realisation": {
+       "form": "+ᾠ-+ό+μεθᾰ"
+      }
+     },
+     {
+      "realisation": {
+       "form": "+ᾠ-+ό+μην"
+      }
+     },
+     {
+      "realisation": {
+       "form": "+ᾤ-+ε+σθε"
+      }
+     },
+     {
+      "realisation": {
+       "form": "+ᾤ-++ου"
+      }
+     },
+     {
+      "realisation": {
+       "form": "+ᾤ-+ο+ντο"
+      }
+     },
+     {
+      "realisation": {
+       "form": "+ᾤ-+ε+το"
+      }
+     },
+     {
+      "realisation": {
+       "form": "-οἰηθῆ+ναι"
+      }
+     },
+     {
+      "realisation": {
+       "form": "-οἴ+εσθαι"
+      }
+     },
+     {
+      "realisation": {
+       "form": "-οἰ+ό+μεθᾰ"
+      }
+     },
+     {
+      "realisation": {
+       "form": "-οἴ+ο+μαι"
+      }
+     },
+     {
+      "realisation": {
+       "form": "-οἴ+ε+σθε"
+      }
+     },
+     {
+      "realisation": {
+       "form": "-οἴ++ῃ"
+      }
+     },
+     {
+      "realisation": {
+       "form": "-οἴ+ο+νται"
+      }
+     },
+     {
+      "realisation": {
+       "form": "-οἴ+ε+ται"
+      }
+     }
+    ]
+   },
+   "note": "A defective paradigm: its bare command and infinitive are only the middle's, yet the aorist's active ones are found."
   }
  ]
 }

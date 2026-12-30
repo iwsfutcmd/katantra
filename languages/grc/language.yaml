@@ -7,7 +7,7 @@ varieties: [grc]
 registers: [neutral]
 dimensions:
   VERB: [Mood, Tense, Aspect, Voice, Person, Number, VerbForm]
-  AUX: [Mood, Tense, Aspect, Person, Number, VerbForm]
+  AUX: [Mood, Tense, Aspect, Voice, Person, Number, VerbForm]
   NOUN: [Case, Number]
   PROPN: [Case, Number]
   ADJ: [Gender, Case, Number, Degree]
@@ -283,6 +283,9 @@ rules:
 - id: 'rule:grc-sigma'
   name: {en: "a stem's last consonant before σ"}
   branches: {dental: {en: "a dental: τ, δ, θ or ζ (ἐλπίς, ἐλπίσι)"}, labial: {en: "a labial: π, β or φ (πέμπω, πέμψω)"}, velar: {en: "a velar: κ, γ or χ (φύλαξ; ἄγω, ἄξω)"}, nasal: {en: "ν in a noun or adjective (δαίμοσι)"}}
+- id: 'rule:grc-theme'
+  name: {en: "the vowel between a verb's stem and its ending"}
+  branches: {o: {en: "ε is ο, and η is ω, before μ or ν (λέγετε, λέγομεν)"}, ou: {en: "it is ου, or ω, before they's -σι(ν) (λέγουσι)"}, drop: {en: "-ω, -εις, -ει, -ῃ, -ου and -ε(ν) take its place (λέγω, λέγεις)"}, alpha: {en: "the aorist's α gives way to -ε(ν), -ω, -ον and -αι (ἔγραψα, ἔγραψε)"}}
 - id: 'rule:grc-third-stem'
   name: {en: "a third-declension noun's stem"}
   branches: {delta: {en: "a stem in δ before an ending (ἐλπίς, ἐλπίδος)"}, delta-nu: {en: "a stem in δ before the accusative's -ν (χάρις, χάριν)"}, kappa: {en: "a stem in κ before an ending (φύλαξ, φύλακος)"}, short: {en: "a stem in ν, outside the nominative (δαίμων, δαίμονος)"}, zero-grade: {en: "πατήρ, μήτηρ, θυγάτηρ in the genitive and dative singular (πατρός)"}, e-grade: {en: "πατήρ, μήτηρ, θυγάτηρ before another ending (πατέρα)"}, mat: {en: "a neuter in -μα before an ending (ὄνομα, ὀνόματος)"}, es: {en: "a neuter in -ος before an ending (γένος, γένους)"}}
@@ -320,13 +323,10 @@ classes:
 - {id: syncopated, pos: NOUN, gloss: {en: 'πατήρ, μήτηρ, θυγάτηρ: no ε in the genitive and dative singular, which take the accent on the ending (πατρός, μητρί)'}, notes: {en: 'REVIEW: CGCG 4.62-4.63. The stems are listed on each noun.'}}
 - {id: contract, pos: VERB, gloss: {en: 'a contract stem: its last vowel merges with an ending''s (ὁράω, ὁρῶ; ἀμελέω, ἀμελῶ)'}, notes: {en: 'REVIEW: CGCG 12.15-12.17, 1.58-1.63. Also the third-declension stems in σ, which lose it before a vowel (τείχε-ος, τείχους: 4.65), and a verb whose future stem contracts (μενῶ, ἐρῶ, ἑλληνιῶ: 15.32).'}}
 - {id: second-aorist, pos: VERB, gloss: {en: 'a thematic (second) aorist: the endings of the imperfect on a stem of its own (εἶπον, ἔσχον, ἦλθον)'}, notes: {en: 'REVIEW: CGCG 13.27-13.38. The stem is listed on each verb.'}}
-- {id: second-aorist-middle, pos: VERB, gloss: {en: 'a thematic aorist in the middle (ἐγενόμην, ἀφικόμην)'}, notes: {en: 'REVIEW: CGCG 13.28. Not every middle verb''s aorist is middle: ἔρχομαι''s is ἦλθον (22.9, no. 66), πορεύομαι''s ἐπορεύθην.'}}
 - {id: root-aorist, pos: VERB, gloss: {en: 'an aorist on a long-vowel stem with the endings -ν, -ς, -, -μεν, -τε, -σαν (κατέβην, ἐχάρην, ἐπορεύθην)'}, notes: {en: 'REVIEW: CGCG 13.39-13.50 (root aorists), 14 (the passive-form aorists of χαίρω, οἴομαι, πορεύομαι, which have the same endings).'}}
 - {id: liquid-aorist, pos: VERB, gloss: {en: 'an aorist with no σ: a stem in λ, μ, ν or ρ lengthens its vowel instead (ἔμεινα)'}, notes: {en: 'REVIEW: CGCG 13.24-13.26 (pseudo-sigmatic aorists).'}}
-- {id: future-middle, pos: VERB, gloss: {en: 'an active verb whose future is middle (ἀκούω, ἀκούσομαι)'}, notes: {en: 'REVIEW: CGCG 15.14, 15.40.'}}
 - {id: preposition, pos: ADP, gloss: {en: 'a preposition: one form, whose case is the case it governs (πρός + the accusative)'}, notes: {en: 'REVIEW (#59): a preposition stores the case it governs (UD''s convention), so the phrase can read it; the class keeps the nominal stems'' rules, which read a word''s Case, off it (πρός is no o-stem).'}}
 - {id: attic-future, pos: VERB, gloss: {en: 'a future with no σ, contracted (μενῶ, ἐρῶ, ἑλληνιῶ)'}, notes: {en: 'REVIEW: CGCG 15.32-15.38; the stem is listed on each verb.'}}
-- {id: attic-future-middle, pos: VERB, gloss: {en: 'a contracted future, and middle (βαδιοῦμαι)'}, notes: {en: 'REVIEW: CGCG 15.36, 15.40.'}}
 - {id: pronominal, pos: PRON, gloss: {en: 'declined as an adjective, but the neuter singular ends in -ο (αὐτό, ἄλλο, τό)'}, notes: {en: 'REVIEW: CGCG 7.10; the article (3.1) and ἄλλος (an adjective, its neuter ἄλλο) too.'}}
 - {id: two-ending, pos: ADJ, gloss: {en: 'one form for masculine and feminine (ὁ καὶ ἡ βάρβαρος)'}, notes: {en: 'REVIEW: CGCG 5.7-5.10.'}}
 - {id: sigma-stem, pos: ADJ, gloss: {en: 'a stem in σ: -ής, -ές, genitive -οῦς (ἀληθής, οἰκογενής)'}, notes: {en: 'REVIEW: CGCG 5.28-5.29; the contracted endings as the grammar gives them.'}}
@@ -472,7 +472,7 @@ phonology:  # in order, each once over the whole form
 - {id: 'rule:grc-sigma', branch: velar, find: '{VEL}+σ', to: '+ξ'}
 - {id: 'rule:grc-sigma', branch: nasal, when: {feats: {Case: 'Acc,Dat,Gen,Nom,Voc'}}, find: 'ν+σ', to: '+σ'}
 # A contract stem's vowel is long before σ: ποιησ-, τιμησ- (CGCG 13.16, 15.16). Not written yet: ᾱ after ε, ι, ρ.
-- {id: 'rule:grc-contract-length', branch: long, when: {pos: VERB, class: contract}, find: '{EA}*', before: '+σ', map: {ε: η, έ: η, ᾰ: η}}
+- {id: 'rule:grc-contract-length', branch: long, when: {pos: VERB, class: contract}, find: '{EA}*', before: '+σ[εᾰη]', map: {ε: η, έ: η, ᾰ: η}}
 # ᾱ for η after ε, ι or ρ in a first-declension ending (CGCG 4.5, 4.9, 5.3).
 - {id: 'rule:grc-alpha', branch: pure, when: {feats: {Case: 'Acc,Dat,Gen,Nom,Voc'}}, find: '+η', after: '{ER}*', to: '+ᾱ'}
 - {id: 'rule:grc-alpha', branch: pure, when: {feats: {Case: 'Acc,Dat,Gen,Nom,Voc'}}, find: '+ῃ', after: '{ER}*', to: '+ᾳ'}
@@ -480,6 +480,25 @@ phonology:  # in order, each once over the whole form
 - {id: 'rule:grc-first-vocative', branch: short-a, when: {feats: {Case: Voc}, endsIn: 'τ{FA}*ς'}, find: '+η', at: end, to: '+ᾰ'}
 # -ώτερος after a short syllable (a short vowel and one consonant): σοφώτερος, but δεινότερος (CGCG 5.38).
 - {id: 'rule:grc-comparative', branch: omega, when: {feats: {Degree: Cmp}}, find: '+ο', after: '{SH}*{C}', before: 'τερ', to: '+ω'}
+# The vowel a tense or the subjunctive writes before the person's ending (CGCG 11.19, 11.22-11.28): ο before μ or ν, and
+# ου before they's -σι(ν), where ντ was; -ω, -εις, -ει, -ῃ, -ου and the past's -ε(ν) take its place, and εις and ει on
+# the subjunctive's η are ῃς and ῃ. The aorist's α gives way to -ε(ν), -ω, -ον and -αι (CGCG 13.4).
+- {id: 'rule:grc-theme', branch: drop, when: {pos: VERB, feats: {VerbForm: Fin, Mood: Sub}}, find: 'η+ει', to: '+ῃ'}
+- {id: 'rule:grc-theme', branch: drop, when: {pos: VERB, feats: {VerbForm: Fin, Mood: Sub}}, find: 'η+ῃ', to: '+ῃ'}
+- {id: 'rule:grc-theme', branch: drop, when: {pos: VERB, feats: {VerbForm: Fin, Mood: Sub}}, find: 'η+ω', to: '+ω'}
+- {id: 'rule:grc-theme', branch: drop, when: {pos: VERB, feats: {VerbForm: Fin}}, find: 'ε+ω', to: '+ω'}
+- {id: 'rule:grc-theme', branch: drop, when: {pos: VERB, feats: {VerbForm: Fin}}, find: 'ε+ει', to: '+ει'}
+- {id: 'rule:grc-theme', branch: drop, when: {pos: VERB, feats: {VerbForm: Fin}}, find: 'ε+ῃ', to: '+ῃ'}
+- {id: 'rule:grc-theme', branch: drop, when: {pos: VERB, feats: {VerbForm: Fin}}, find: 'ε+ου', to: '+ου'}
+- {id: 'rule:grc-theme', branch: drop, when: {pos: VERB, feats: {VerbForm: Fin}}, find: 'ε+ε(ν)', to: '+ε(ν)'}
+- {id: 'rule:grc-theme', branch: o, when: {pos: VERB, feats: {VerbForm: Fin}}, find: 'ε', before: '+[μν]', to: 'ο'}
+- {id: 'rule:grc-theme', branch: o, when: {pos: VERB, feats: {VerbForm: Fin, Mood: Sub}}, find: 'η', before: '+[μν]', to: 'ω'}
+- {id: 'rule:grc-theme', branch: ou, when: {pos: VERB, feats: {VerbForm: Fin}}, find: 'ε', before: '+σῐ', to: 'ου'}
+- {id: 'rule:grc-theme', branch: ou, when: {pos: VERB, feats: {VerbForm: Fin, Mood: Sub}}, find: 'η', before: '+σῐ', to: 'ω'}
+- {id: 'rule:grc-theme', branch: alpha, when: {pos: VERB, feats: {Aspect: Perf, Tense: Past}}, find: 'ᾰ+ε(ν)', to: '+ε(ν)'}
+- {id: 'rule:grc-theme', branch: alpha, when: {pos: VERB, feats: {Aspect: Perf, Tense: Past}}, find: 'ᾰ+ω', to: '+ω'}
+- {id: 'rule:grc-theme', branch: alpha, when: {pos: VERB, feats: {Aspect: Perf, Tense: Past}}, find: 'ᾰ+ον', to: '+ον'}
+- {id: 'rule:grc-theme', branch: alpha, when: {pos: VERB, feats: {Aspect: Perf, Tense: Past}}, find: 'ᾰ+αι', to: '+αι'}
 # The accent (CGCG 24): a finite verb's is recessive (24.16-24.19), and so are comparatives (24.32); a noun's,
 # an adjective's, a pronoun's and the article's persistent (24.14, 24.21), on the ending in the genitive and dative of
 # an oxytone of the first and second declension (a circumflex: 24.22) and of a one-syllable stem (24.23); an oxytone
@@ -489,11 +508,12 @@ phonology:  # in order, each once over the whole form
 - {id: 'rule:grc-accent', branch: recessive, accent: recessive, when: {pos: VERB}}
 # The aorist infinitive is accented on its second-to-last syllable (CGCG 24.18: παιδεῦσαι, μεῖναι, γενέσθαι,
 # βῆναι), but the sigmatic middle's (παιδεύσασθαι, recessive); a second aorist's -εῖν on its last (ἐλθεῖν).
-- {id: 'rule:grc-accent', branch: aorist-infinitive, accent: penult, when: {pos: VERB, ends: ω, feats: {VerbForm: Inf, Aspect: Perf}}}
-- {id: 'rule:grc-accent', branch: aorist-infinitive, accent: penult, when: {pos: VERB, class: second-aorist-middle, feats: {VerbForm: Inf, Aspect: Perf}}}
+- {id: 'rule:grc-accent', branch: aorist-infinitive, accent: penult, when: {pos: VERB, feats: {VerbForm: Inf, Aspect: Perf}}}
+- {id: 'rule:grc-accent', branch: recessive, accent: recessive, when: {pos: VERB, feats: {VerbForm: Inf, Aspect: Perf, Voice: Mid}}}
 - {id: 'rule:grc-accent', branch: second-aorist-infinitive, accent: ultima, when: {pos: VERB, class: second-aorist, feats: {VerbForm: Inf, Aspect: Perf}}}
+- {id: 'rule:grc-accent', branch: aorist-infinitive, accent: penult, when: {pos: VERB, class: second-aorist, feats: {VerbForm: Inf, Aspect: Perf, Voice: Mid}}}
 # A thematic aorist middle's 2sg imperative in -οῦ is perispomenon, not recessive (CGCG 24.17: ἀφικοῦ, γενοῦ; REVIEW).
-- {id: 'rule:grc-accent', branch: second-aorist-imperative, accent: ultima, when: {pos: VERB, class: second-aorist-middle, feats: {VerbForm: Fin, Mood: Imp, Number: Sing, Person: '2', Aspect: Perf}}}
+- {id: 'rule:grc-accent', branch: second-aorist-imperative, accent: ultima, when: {pos: VERB, class: second-aorist, feats: {VerbForm: Fin, Mood: Imp, Number: Sing, Person: '2', Aspect: Perf, Voice: Mid}}}
 # A participle's feminine genitive plural is first-declension: -ουσῶν (CGCG 24.24, 5.17).
 - {id: 'rule:grc-accent', branch: participle-feminine, accent: ultima, when: {pos: VERB, feats: {VerbForm: Part, Gender: Fem, Case: Gen, Number: Plur}}}
 - {id: 'rule:grc-accent', branch: comparative, accent: recessive, when: {feats: {Degree: Cmp}}}
@@ -522,48 +542,48 @@ phonology:  # in order, each once over the whole form
 # result; on the second, an acute; on neither, none. A stem's ᾰ with e-sounds is ᾱ, with genuine ει or ῃ ᾳ, with
 # o-sounds ω; ε with ε or ει is ει, with ο or ου ου, and goes into a long vowel. The infinitive's ει is spurious: ᾶν.
 # εε and εει contract in every verb (θεῖς, of θέω: 12.17); the rest only in a contract stem (class contract).
-- {id: 'rule:grc-contraction', branch: a-ein, when: {pos: VERB, class: contract, feats: {VerbForm: Inf}}, find: 'ᾰ́+ειν', to: '+ᾶν'}
-- {id: 'rule:grc-contraction', branch: a-ein, when: {pos: VERB, class: contract, feats: {VerbForm: Inf}}, find: 'ᾰ+ειν', to: '+ᾱν'}
-- {id: 'rule:grc-contraction', branch: a-o, when: {class: contract}, find: 'ᾰ́+ου', to: '+ῶ'}
-- {id: 'rule:grc-contraction', branch: a-o, when: {class: contract}, find: 'ᾰ+ου', to: '+ω'}
-- {id: 'rule:grc-contraction', branch: a-o, when: {class: contract}, find: 'ᾰ́+[οω]', to: '+ῶ'}
-- {id: 'rule:grc-contraction', branch: a-o, when: {class: contract}, find: 'ᾰ+[όώ]', to: '+ώ'}
-- {id: 'rule:grc-contraction', branch: a-o, when: {class: contract}, find: 'ᾰ+[οω]', to: '+ω'}
-- {id: 'rule:grc-contraction', branch: a-ei, when: {class: contract}, find: 'ᾰ́+ει', to: '+ᾷ'}
-- {id: 'rule:grc-contraction', branch: a-ei, when: {class: contract}, find: 'ᾰ+ει', to: '+ᾳ'}
-- {id: 'rule:grc-contraction', branch: a-ei, when: {class: contract}, find: 'ᾰ́+ῃ', to: '+ᾷ'}
-- {id: 'rule:grc-contraction', branch: a-ei, when: {class: contract}, find: 'ᾰ+ῃ', to: '+ᾳ'}
+- {id: 'rule:grc-contraction', branch: a-ein, when: {pos: VERB, class: contract, feats: {VerbForm: Inf}}, find: 'ᾰ́+?+ειν', to: '+?+ᾶν'}
+- {id: 'rule:grc-contraction', branch: a-ein, when: {pos: VERB, class: contract, feats: {VerbForm: Inf}}, find: 'ᾰ+?+ειν', to: '+?+ᾱν'}
+- {id: 'rule:grc-contraction', branch: a-o, when: {class: contract}, find: 'ᾰ́+?+ου', to: '+?+ῶ'}
+- {id: 'rule:grc-contraction', branch: a-o, when: {class: contract}, find: 'ᾰ+?+ου', to: '+?+ω'}
+- {id: 'rule:grc-contraction', branch: a-o, when: {class: contract}, find: 'ᾰ́+?+[οω]', to: '+?+ῶ'}
+- {id: 'rule:grc-contraction', branch: a-o, when: {class: contract}, find: 'ᾰ+?+[όώ]', to: '+?+ώ'}
+- {id: 'rule:grc-contraction', branch: a-o, when: {class: contract}, find: 'ᾰ+?+[οω]', to: '+?+ω'}
+- {id: 'rule:grc-contraction', branch: a-ei, when: {class: contract}, find: 'ᾰ́+?+ει', to: '+?+ᾷ'}
+- {id: 'rule:grc-contraction', branch: a-ei, when: {class: contract}, find: 'ᾰ+?+ει', to: '+?+ᾳ'}
+- {id: 'rule:grc-contraction', branch: a-ei, when: {class: contract}, find: 'ᾰ́+?+ῃ', to: '+?+ᾷ'}
+- {id: 'rule:grc-contraction', branch: a-ei, when: {class: contract}, find: 'ᾰ+?+ῃ', to: '+?+ᾳ'}
 # A 3sg's -ε(ν) contracted takes no movable ν (ἐτίμα, ἐποίει: CGCG 1.39, 12.3).
-- {id: 'rule:grc-contraction', branch: a-e, when: {class: contract}, find: 'ᾰ́+ε(ν)', to: '+ᾶ'}
-- {id: 'rule:grc-contraction', branch: a-e, when: {class: contract}, find: 'ᾰ+ε(ν)', to: '+ᾱ'}
-- {id: 'rule:grc-contraction', branch: a-e, when: {class: contract}, find: 'ᾰ́+[εη]', to: '+ᾶ'}
-- {id: 'rule:grc-contraction', branch: a-e, when: {class: contract}, find: 'ᾰ+[εη]', to: '+ᾱ'}
-- {id: 'rule:grc-contraction', branch: e-e, when: {pos: VERB}, find: 'έ+ε(ν)', to: '+εῖ'}
-- {id: 'rule:grc-contraction', branch: e-e, when: {pos: VERB}, find: 'ε+ε(ν)', to: '+ει'}
-- {id: 'rule:grc-contraction', branch: e-e, when: {pos: VERB}, find: 'έ+ει', to: '+εῖ'}
-- {id: 'rule:grc-contraction', branch: e-e, when: {pos: VERB}, find: 'ε+ει', to: '+ει'}
-- {id: 'rule:grc-contraction', branch: e-e, when: {pos: VERB}, find: 'έ+ε', to: '+εῖ'}
-- {id: 'rule:grc-contraction', branch: e-e, when: {pos: VERB}, find: 'ε+ε', to: '+ει'}
-- {id: 'rule:grc-contraction', branch: e-o, when: {class: contract}, find: 'έ+ου', to: '+οῦ'}
-- {id: 'rule:grc-contraction', branch: e-o, when: {class: contract}, find: 'ε+ου', to: '+ου'}
-- {id: 'rule:grc-contraction', branch: e-o, when: {class: contract}, find: 'έ+ο', to: '+οῦ'}
-- {id: 'rule:grc-contraction', branch: e-o, when: {class: contract}, find: 'ε+ό', to: '+ού'}
-- {id: 'rule:grc-contraction', branch: e-o, when: {class: contract}, find: 'ε+ο', to: '+ου'}
-- {id: 'rule:grc-contraction', branch: e-long, when: {class: contract}, find: 'έ+ω', to: '+ῶ'}
-- {id: 'rule:grc-contraction', branch: e-long, when: {class: contract}, find: 'ε+ώ', to: '+ώ'}
-- {id: 'rule:grc-contraction', branch: e-long, when: {class: contract}, find: 'ε+ω', to: '+ω'}
-- {id: 'rule:grc-contraction', branch: e-long, when: {class: contract}, find: 'έ+ῃ', to: '+ῇ'}
-- {id: 'rule:grc-contraction', branch: e-long, when: {class: contract}, find: 'ε+ῃ', to: '+ῃ'}
-- {id: 'rule:grc-contraction', branch: e-long, when: {class: contract}, find: 'έ+η', to: '+ῆ'}
-- {id: 'rule:grc-contraction', branch: e-long, when: {class: contract}, find: 'ε+η', to: '+η'}
+- {id: 'rule:grc-contraction', branch: a-e, when: {class: contract}, find: 'ᾰ́+?+ε(ν)', to: '+?+ᾶ'}
+- {id: 'rule:grc-contraction', branch: a-e, when: {class: contract}, find: 'ᾰ+?+ε(ν)', to: '+?+ᾱ'}
+- {id: 'rule:grc-contraction', branch: a-e, when: {class: contract}, find: 'ᾰ́+?+[εη]', to: '+?+ᾶ'}
+- {id: 'rule:grc-contraction', branch: a-e, when: {class: contract}, find: 'ᾰ+?+[εη]', to: '+?+ᾱ'}
+- {id: 'rule:grc-contraction', branch: e-e, when: {pos: VERB}, find: 'έ+?+?ε(ν)', to: '+?+?εῖ'}
+- {id: 'rule:grc-contraction', branch: e-e, when: {pos: VERB}, find: 'ε+?+?ε(ν)', to: '+?+?ει'}
+- {id: 'rule:grc-contraction', branch: e-e, when: {pos: VERB}, find: 'έ+?+?ει', to: '+?+?εῖ'}
+- {id: 'rule:grc-contraction', branch: e-e, when: {pos: VERB}, find: 'ε+?+?ει', to: '+?+?ει'}
+- {id: 'rule:grc-contraction', branch: e-e, when: {pos: VERB}, find: 'έ+?+?ε', to: '+?+?εῖ'}
+- {id: 'rule:grc-contraction', branch: e-e, when: {pos: VERB}, find: 'ε+?+?ε', to: '+?+?ει'}
+- {id: 'rule:grc-contraction', branch: e-o, when: {class: contract}, find: 'έ+?+?ου', to: '+?+?οῦ'}
+- {id: 'rule:grc-contraction', branch: e-o, when: {class: contract}, find: 'ε+?+?ου', to: '+?+?ου'}
+- {id: 'rule:grc-contraction', branch: e-o, when: {class: contract}, find: 'έ+?+?ο', to: '+?+?οῦ'}
+- {id: 'rule:grc-contraction', branch: e-o, when: {class: contract}, find: 'ε+?+?ό', to: '+?+?ού'}
+- {id: 'rule:grc-contraction', branch: e-o, when: {class: contract}, find: 'ε+?+?ο', to: '+?+?ου'}
+- {id: 'rule:grc-contraction', branch: e-long, when: {class: contract}, find: 'έ+?+?ω', to: '+?+?ῶ'}
+- {id: 'rule:grc-contraction', branch: e-long, when: {class: contract}, find: 'ε+?+?ώ', to: '+?+?ώ'}
+- {id: 'rule:grc-contraction', branch: e-long, when: {class: contract}, find: 'ε+?+?ω', to: '+?+?ω'}
+- {id: 'rule:grc-contraction', branch: e-long, when: {class: contract}, find: 'έ+?+?ῃ', to: '+?+?ῇ'}
+- {id: 'rule:grc-contraction', branch: e-long, when: {class: contract}, find: 'ε+?+?ῃ', to: '+?+?ῃ'}
+- {id: 'rule:grc-contraction', branch: e-long, when: {class: contract}, find: 'έ+?+?η', to: '+?+?ῆ'}
+- {id: 'rule:grc-contraction', branch: e-long, when: {class: contract}, find: 'ε+?+?η', to: '+?+?η'}
 # A stem in σ that lost it (τείχε-, ὄρε-: CGCG 4.65-4.66): ε with ᾰ is η, with ῐ ει (and with ο ου, ω ω, above).
 - {id: 'rule:grc-contraction', branch: e-a, when: {class: contract, feats: {Case: 'Acc,Dat,Gen,Nom,Voc'}}, find: 'ε+ᾰ', to: '+η'}
 - {id: 'rule:grc-contraction', branch: e-i, when: {class: contract, feats: {Case: 'Acc,Dat,Gen,Nom,Voc'}}, find: 'ε+ῐ', to: '+ει'}
 # A root aorist's subjunctive (CGCG 13.40, 24.18): βῶ, βῆτε.
-- {id: 'rule:grc-contraction', branch: eta, when: {class: root-aorist, feats: {Mood: Sub}}, find: 'ή+ω', to: '+ῶ'}
-- {id: 'rule:grc-contraction', branch: eta, when: {class: root-aorist, feats: {Mood: Sub}}, find: 'ή+ῃ', to: '+ῇ'}
-- {id: 'rule:grc-contraction', branch: eta, when: {class: root-aorist, feats: {Mood: Sub}}, find: 'ή+η', to: '+ῆ'}
-- {id: 'rule:grc-contraction', branch: eta, when: {class: root-aorist, feats: {Mood: Sub}}, find: 'η+ώ', to: '+ώ'}
-- {id: 'rule:grc-contraction', branch: eta, when: {class: root-aorist, feats: {Mood: Sub}}, find: 'η+[ωῃη]', to: '+[ωῃη]'}
+- {id: 'rule:grc-contraction', branch: eta, when: {class: root-aorist, feats: {Mood: Sub}}, find: 'ή+?+ω', to: '+?+ῶ'}
+- {id: 'rule:grc-contraction', branch: eta, when: {class: root-aorist, feats: {Mood: Sub}}, find: 'ή+?+ῃ', to: '+?+ῇ'}
+- {id: 'rule:grc-contraction', branch: eta, when: {class: root-aorist, feats: {Mood: Sub}}, find: 'ή+?+η', to: '+?+ῆ'}
+- {id: 'rule:grc-contraction', branch: eta, when: {class: root-aorist, feats: {Mood: Sub}}, find: 'η+?+ώ', to: '+?+ώ'}
+- {id: 'rule:grc-contraction', branch: eta, when: {class: root-aorist, feats: {Mood: Sub}}, find: 'η+?+[ωῃη]', to: '+?+[ωῃη]'}
 # A word ends in no stop but κ (ἐκ, οὐκ): a stem's last stop goes where nothing follows it (παῖ, ἐλπί: CGCG 1.73, 4.44).
 - {id: 'rule:grc-final-stop', branch: drop, when: {feats: {Case: Voc}}, find: '{STOP}', at: end, to: ''}

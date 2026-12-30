@@ -5,166 +5,160 @@ provenance: {author: 'llm:claude@grc-draft-v1', status: draft}
 lexemes:
 - id: lexeme:1pl
   realises: {Number: Plur, Person: '1'}
-  'on': {at: after, pos: [VERB, AUX], has: {VerbForm: Fin}, outside: [Voice]}
-  gloss: {en: 'we: the verb''s ending (-ομεν, -ομεθα)'}
+  'on': {at: after, pos: [VERB, AUX], has: {VerbForm: Fin}}
+  gloss: {en: 'we, in every tense: -μεν'}
+  notes: {en: 'One of the active endings (and an aorist in -ην, -θην). ADR 0167: it is the same after every tense, whose own vowel stands before it (CGCG 11.25).'}
   allomorphs:
-  - {form: ομεθᾰ, after: {pos: VERB, feats: {Aspect: Imp, Tense: Past}}, base: {ends: ομαι}}  # REVIEW: rule:grc-imperfect-middle|1pl (CGCG 11.22-11.30, 12.4)
-  - {form: ομεν, after: {pos: VERB, feats: {Aspect: Imp, Tense: Past}}}  # REVIEW: rule:grc-imperfect|1pl (CGCG 12.3, 12.8)
-  - {form: μεν, after: {class: root-aorist, feats: {Mood: Ind, Tense: Past}}}  # REVIEW: rule:grc-root-aorist|1pl (CGCG 13.39-13.40 (ἔβην), 14.2-14.3 (ἐπαιδεύθην, ἐχάρην))
-  - {form: ωμεν, after: {class: root-aorist, feats: {Mood: Sub, Tense: Past}}}  # REVIEW: rule:grc-root-aorist|sub-1pl (CGCG 13.39-13.40 (ἔβην), 14.2-14.3 (ἐπαιδεύθην, ἐχάρην))
-  - {form: ομεθᾰ, after: {class: second-aorist-middle, feats: {Mood: Ind, Tense: Past}}}  # REVIEW: rule:grc-second-aorist-middle|1pl (CGCG 13.28)
-  - {form: ωμεθᾰ, after: {class: second-aorist-middle, feats: {Mood: Sub, Tense: Past}}}  # REVIEW: rule:grc-second-aorist-middle|sub-1pl (CGCG 13.28)
-  - {form: ομεν, after: {class: second-aorist, feats: {Mood: Ind, Tense: Past}}}  # REVIEW: rule:grc-second-aorist|1pl (CGCG 13.27)
-  - {form: ωμεν, after: {class: second-aorist, feats: {Mood: Sub, Tense: Past}}}  # REVIEW: rule:grc-second-aorist|sub-1pl (CGCG 13.27)
-  - {form: ᾰμεν, after: {class: liquid-aorist, feats: {Mood: Ind, Tense: Past}}}  # REVIEW: rule:grc-liquid-aorist|1pl (CGCG 13.24-13.26)
-  - {form: ωμεν, after: {class: liquid-aorist, feats: {Mood: Sub, Tense: Past}}}  # REVIEW: rule:grc-liquid-aorist|sub-1pl (CGCG 13.24-13.26)
-  - {form: ᾰμεθᾰ, after: {pos: VERB, feats: {Mood: Ind, Tense: Past}}, base: {ends: ομαι}}  # REVIEW: rule:grc-aorist-middle|1pl (CGCG 13.5)
-  - {form: ωμεθᾰ, after: {pos: VERB, feats: {Mood: Sub, Tense: Past}}, base: {ends: ομαι}}  # REVIEW: rule:grc-aorist-middle|sub-1pl (CGCG 13.5)
-  - {form: ᾰμεν, after: {pos: VERB, feats: {Mood: Ind, Tense: Past}}}  # REVIEW: rule:grc-aorist|1pl (CGCG 13.4, 13.6-13.7)
-  - {form: ωμεν, after: {pos: VERB, feats: {Mood: Sub, Tense: Past}}}  # REVIEW: rule:grc-aorist|sub-1pl (CGCG 13.4, 13.6-13.7)
-  - {form: ομεθᾰ, after: {class: attic-future-middle, feats: {Mood: Ind, Tense: Fut}}}  # REVIEW: rule:grc-attic-future-middle|1pl (CGCG 15.32-15.36)
-  - {form: ομεν, after: {class: attic-future, feats: {Mood: Ind, Tense: Fut}}}  # REVIEW: rule:grc-attic-future|1pl (CGCG 15.32-15.36)
-  - {form: ομεθᾰ, after: {pos: VERB, feats: {Mood: Ind, Tense: Fut}}, base: {ends: ομαι}}  # REVIEW: rule:grc-future-middle|1pl (CGCG 15.3)
-  - {form: ομεθᾰ, after: {class: future-middle, feats: {Mood: Ind, Tense: Fut}}}  # REVIEW: rule:grc-middle-future|1pl (CGCG 15.14, 15.40)
-  - {form: ομεν, after: {pos: VERB, feats: {Mood: Ind, Tense: Fut}}}  # REVIEW: rule:grc-future|1pl (CGCG 15.2)
-  - {form: ομεθᾰ, after: {pos: VERB, feats: {Mood: Ind, Tense: Pres}}, base: {ends: ομαι}}  # REVIEW: rule:grc-present-middle|1pl (CGCG 12.4)
-  - {form: ομεθᾰ, after: {pos: VERB, feats: {Mood: Ind, Tense: Pres, Voice: Mid}}}  # REVIEW: rule:grc-present-mp|1pl (CGCG 12.4)
-  - {form: ομεν, after: {pos: VERB, feats: {Mood: Ind, Tense: Pres}}}  # REVIEW: rule:grc-present|1pl (CGCG 12.3, 12.7)
+  - {form: 'μεν'}  # REVIEW: CGCG 11.25: παιδεύο-μεν, ἐπαιδεύσα-μεν, ἔβη-μεν
+- id: lexeme:1pl.mid
+  realises: {Number: Plur, Person: '1', Voice: Mid}
+  'on': {at: after, pos: [VERB, AUX], has: {VerbForm: Fin}}
+  gloss: {en: 'we, in every tense: -μεθα (middle)'}
+  notes: {en: 'One of the middle endings (a verb cited in -ομαι, or a middle or passive). ADR 0167: it is the same after every tense, whose own vowel stands before it (CGCG 11.25).'}
+  allomorphs:
+  - {none: true, after: {endsIn: '[ηή]+η+?'}}  # REVIEW: an aorist on a long vowel (ἔβην, ἐπορεύθην) has no middle (CGCG 13.39-13.40, 14.2)
+  - {none: true, after: {endsIn: '[βγδζθκλμνξπρφχψῥ][ηή]+?'}}  # REVIEW: an aorist on a long vowel (ἔβην, ἐπορεύθην) has no middle (CGCG 13.39-13.40, 14.2)
+  - {form: 'μεθᾰ'}  # REVIEW: CGCG 11.25: παιδευό-μεθα, ἐπαιδευσά-μεθα
 - id: lexeme:1sg
   realises: {Number: Sing, Person: '1'}
-  'on': {at: after, pos: [VERB, AUX], has: {VerbForm: Fin}, outside: [Voice]}
-  gloss: {en: 'I: the verb''s ending (-ω, -ομαι; -ον, -ᾰ in the past)'}
+  'on': {at: after, pos: [VERB, AUX], has: {VerbForm: Fin, Mood: Ind, Tense: 'Fut,Pres'}, or: [{pos: [VERB, AUX], has: {VerbForm: Fin, Mood: Sub}}, {pos: [VERB, AUX], has: {VerbForm: Fin, Mood: Ind, Aspect: Perf}, lacks: [Tense]}]}
+  gloss: {en: 'I, in the present, the future and the subjunctive: -ω'}
+  notes: {en: 'One of the active endings (and an aorist in -ην, -θην). ADR 0167: it is the same after every tense, whose own vowel stands before it (CGCG 11.22).'}
   allomorphs:
-  - {form: ομην, after: {pos: VERB, feats: {Aspect: Imp, Tense: Past}}, base: {ends: ομαι}}  # REVIEW: rule:grc-imperfect-middle|1sg (CGCG 11.22-11.30, 12.4)
-  - {form: ον, after: {pos: VERB, feats: {Aspect: Imp, Tense: Past}}}  # REVIEW: rule:grc-imperfect|1sg (CGCG 12.3, 12.8)
-  - {form: ν, after: {class: root-aorist, feats: {Mood: Ind, Tense: Past}}}  # REVIEW: rule:grc-root-aorist|1sg (CGCG 13.39-13.40 (ἔβην), 14.2-14.3 (ἐπαιδεύθην, ἐχάρην))
-  - {form: ω, after: {class: root-aorist, feats: {Mood: Sub, Tense: Past}}}  # REVIEW: rule:grc-root-aorist|sub-1sg (CGCG 13.39-13.40 (ἔβην), 14.2-14.3 (ἐπαιδεύθην, ἐχάρην))
-  - {form: ομην, after: {class: second-aorist-middle, feats: {Mood: Ind, Tense: Past}}}  # REVIEW: rule:grc-second-aorist-middle|1sg (CGCG 13.28)
-  - {form: ωμαι, after: {class: second-aorist-middle, feats: {Mood: Sub, Tense: Past}}}  # REVIEW: rule:grc-second-aorist-middle|sub-1sg (CGCG 13.28)
-  - {form: ον, after: {class: second-aorist, feats: {Mood: Ind, Tense: Past}}}  # REVIEW: rule:grc-second-aorist|1sg (CGCG 13.27)
-  - {form: ω, after: {class: second-aorist, feats: {Mood: Sub, Tense: Past}}}  # REVIEW: rule:grc-second-aorist|sub-1sg (CGCG 13.27)
-  - {form: ᾰ, after: {class: liquid-aorist, feats: {Mood: Ind, Tense: Past}}}  # REVIEW: rule:grc-liquid-aorist|1sg (CGCG 13.24-13.26)
-  - {form: ω, after: {class: liquid-aorist, feats: {Mood: Sub, Tense: Past}}}  # REVIEW: rule:grc-liquid-aorist|sub-1sg (CGCG 13.24-13.26)
-  - {form: ᾰμην, after: {pos: VERB, feats: {Mood: Ind, Tense: Past}}, base: {ends: ομαι}}  # REVIEW: rule:grc-aorist-middle|1sg (CGCG 13.5)
-  - {form: ωμαι, after: {pos: VERB, feats: {Mood: Sub, Tense: Past}}, base: {ends: ομαι}}  # REVIEW: rule:grc-aorist-middle|sub-1sg (CGCG 13.5)
-  - {form: ᾰ, after: {pos: VERB, feats: {Mood: Ind, Tense: Past}}}  # REVIEW: rule:grc-aorist|1sg (CGCG 13.4, 13.6-13.7)
-  - {form: ω, after: {pos: VERB, feats: {Mood: Sub, Tense: Past}}}  # REVIEW: rule:grc-aorist|sub-1sg (CGCG 13.4, 13.6-13.7)
-  - {form: ομαι, after: {class: attic-future-middle, feats: {Mood: Ind, Tense: Fut}}}  # REVIEW: rule:grc-attic-future-middle|1sg (CGCG 15.32-15.36)
-  - {form: ω, after: {class: attic-future, feats: {Mood: Ind, Tense: Fut}}}  # REVIEW: rule:grc-attic-future|1sg (CGCG 15.32-15.36)
-  - {form: ομαι, after: {pos: VERB, feats: {Mood: Ind, Tense: Fut}}, base: {ends: ομαι}}  # REVIEW: rule:grc-future-middle|1sg (CGCG 15.3)
-  - {form: ομαι, after: {class: future-middle, feats: {Mood: Ind, Tense: Fut}}}  # REVIEW: rule:grc-middle-future|1sg (CGCG 15.14, 15.40)
-  - {form: ω, after: {pos: VERB, feats: {Mood: Ind, Tense: Fut}}}  # REVIEW: rule:grc-future|1sg (CGCG 15.2)
-  - {form: ομαι, after: {pos: VERB, feats: {Mood: Ind, Tense: Pres}}, base: {ends: ομαι}}  # REVIEW: rule:grc-present-middle|1sg (CGCG 12.4)
-  - {form: ομαι, after: {pos: VERB, feats: {Mood: Ind, Tense: Pres, Voice: Mid}}}  # REVIEW: rule:grc-present-mp|1sg (CGCG 12.4)
-  - {form: ω, after: {pos: VERB, feats: {Mood: Ind, Tense: Pres}}}  # REVIEW: rule:grc-present|1sg (CGCG 12.3, 12.7)
+  - {form: 'ω'}  # REVIEW: CGCG 11.22: παιδεύ-ω; it takes the thematic vowel's place
+- id: lexeme:1sg.mid
+  realises: {Number: Sing, Person: '1', Voice: Mid}
+  'on': {at: after, pos: [VERB, AUX], has: {VerbForm: Fin, Mood: Ind, Tense: 'Fut,Pres'}, or: [{pos: [VERB, AUX], has: {VerbForm: Fin, Mood: Sub}}, {pos: [VERB, AUX], has: {VerbForm: Fin, Mood: Ind, Aspect: Perf}, lacks: [Tense]}]}
+  gloss: {en: 'I, in the present, the future and the subjunctive: -μαι (middle)'}
+  notes: {en: 'One of the middle endings (a verb cited in -ομαι, or a middle or passive). ADR 0167: it is the same after every tense, whose own vowel stands before it (CGCG 11.22).'}
+  allomorphs:
+  - {none: true, after: {endsIn: '[ηή]+η+?'}}  # REVIEW: an aorist on a long vowel (ἔβην, ἐπορεύθην) has no middle (CGCG 13.39-13.40, 14.2)
+  - {form: 'μαι'}  # REVIEW: CGCG 11.22: παιδεύο-μαι
+- id: lexeme:1sg.mid.past
+  realises: {Number: Sing, Person: '1', Voice: Mid}
+  'on': {at: after, pos: [VERB, AUX], has: {VerbForm: Fin, Mood: Ind, Tense: Past}}
+  gloss: {en: 'I, in the past: the imperfect and the aorist: -μην (middle)'}
+  notes: {en: 'One of the middle endings (a verb cited in -ομαι, or a middle or passive). ADR 0167: it is the same after every tense, whose own vowel stands before it (CGCG 11.22).'}
+  allomorphs:
+  - {none: true, after: {endsIn: '[ηή]+?'}}  # REVIEW: an aorist on a long vowel (ἔβην, ἐπορεύθην) has no middle (CGCG 13.39-13.40, 14.2)
+  - {form: 'μην'}  # REVIEW: CGCG 11.22: ἐπαιδευό-μην, ἐπαιδευσά-μην
+- id: lexeme:1sg.past
+  realises: {Number: Sing, Person: '1'}
+  'on': {at: after, pos: [VERB, AUX], has: {VerbForm: Fin, Mood: Ind, Tense: Past}}
+  gloss: {en: 'I, in the past: the imperfect and the aorist: -ν'}
+  notes: {en: 'One of the active endings (and an aorist in -ην, -θην). ADR 0167: it is the same after every tense, whose own vowel stands before it (CGCG 11.22).'}
+  allomorphs:
+  - {form: '', after: {endsIn: 'ᾰ+?'}}  # REVIEW: the aorist's α alone (ἐπαίδευσα: CGCG 13.4, 13.6)
+  - {form: 'ν'}  # REVIEW: CGCG 11.22: ἐπαίδευο-ν, ἔβη-ν
 - id: lexeme:2pl
   realises: {Number: Plur, Person: '2'}
-  'on': {at: after, pos: [VERB, AUX], has: {VerbForm: Fin}, outside: [Voice]}
-  gloss: {en: 'you (several people): the verb''s ending (-ετε, -εσθε)'}
+  'on': {at: after, pos: [VERB, AUX], has: {VerbForm: Fin}}
+  gloss: {en: 'you (several), in every tense: -τε'}
+  notes: {en: 'One of the active endings (and an aorist in -ην, -θην). ADR 0167: it is the same after every tense, whose own vowel stands before it (CGCG 11.26).'}
   allomorphs:
-  - {form: εσθε, after: {pos: VERB, feats: {Aspect: Imp, Tense: Past}}, base: {ends: ομαι}}  # REVIEW: rule:grc-imperfect-middle|2pl (CGCG 11.22-11.30, 12.4)
-  - {form: ετε, after: {pos: VERB, feats: {Aspect: Imp, Tense: Past}}}  # REVIEW: rule:grc-imperfect|2pl (CGCG 12.3, 12.8)
-  - {form: τε, after: {class: root-aorist, feats: {Mood: Ind, Tense: Past}}}  # REVIEW: rule:grc-root-aorist|2pl (CGCG 13.39-13.40 (ἔβην), 14.2-14.3 (ἐπαιδεύθην, ἐχάρην))
-  - {form: ητε, after: {class: root-aorist, feats: {Mood: Sub, Tense: Past}}}  # REVIEW: rule:grc-root-aorist|sub-2pl (CGCG 13.39-13.40 (ἔβην), 14.2-14.3 (ἐπαιδεύθην, ἐχάρην))
-  - {form: εσθε, after: {class: second-aorist-middle, feats: {Mood: Ind, Tense: Past}}}  # REVIEW: rule:grc-second-aorist-middle|2pl (CGCG 13.28)
-  - {form: ησθε, after: {class: second-aorist-middle, feats: {Mood: Sub, Tense: Past}}}  # REVIEW: rule:grc-second-aorist-middle|sub-2pl (CGCG 13.28)
-  - {form: ετε, after: {class: second-aorist, feats: {Mood: Ind, Tense: Past}}}  # REVIEW: rule:grc-second-aorist|2pl (CGCG 13.27)
-  - {form: ητε, after: {class: second-aorist, feats: {Mood: Sub, Tense: Past}}}  # REVIEW: rule:grc-second-aorist|sub-2pl (CGCG 13.27)
-  - {form: ᾰτε, after: {class: liquid-aorist, feats: {Mood: Ind, Tense: Past}}}  # REVIEW: rule:grc-liquid-aorist|2pl (CGCG 13.24-13.26)
-  - {form: ητε, after: {class: liquid-aorist, feats: {Mood: Sub, Tense: Past}}}  # REVIEW: rule:grc-liquid-aorist|sub-2pl (CGCG 13.24-13.26)
-  - {form: ᾰσθε, after: {pos: VERB, feats: {Mood: Ind, Tense: Past}}, base: {ends: ομαι}}  # REVIEW: rule:grc-aorist-middle|2pl (CGCG 13.5)
-  - {form: ησθε, after: {pos: VERB, feats: {Mood: Sub, Tense: Past}}, base: {ends: ομαι}}  # REVIEW: rule:grc-aorist-middle|sub-2pl (CGCG 13.5)
-  - {form: ᾰτε, after: {pos: VERB, feats: {Mood: Ind, Tense: Past}}}  # REVIEW: rule:grc-aorist|2pl (CGCG 13.4, 13.6-13.7)
-  - {form: ητε, after: {pos: VERB, feats: {Mood: Sub, Tense: Past}}}  # REVIEW: rule:grc-aorist|sub-2pl (CGCG 13.4, 13.6-13.7)
-  - {form: εσθε, after: {class: attic-future-middle, feats: {Mood: Ind, Tense: Fut}}}  # REVIEW: rule:grc-attic-future-middle|2pl (CGCG 15.32-15.36)
-  - {form: ετε, after: {class: attic-future, feats: {Mood: Ind, Tense: Fut}}}  # REVIEW: rule:grc-attic-future|2pl (CGCG 15.32-15.36)
-  - {form: εσθε, after: {pos: VERB, feats: {Mood: Ind, Tense: Fut}}, base: {ends: ομαι}}  # REVIEW: rule:grc-future-middle|2pl (CGCG 15.3)
-  - {form: εσθε, after: {class: future-middle, feats: {Mood: Ind, Tense: Fut}}}  # REVIEW: rule:grc-middle-future|2pl (CGCG 15.14, 15.40)
-  - {form: ετε, after: {pos: VERB, feats: {Mood: Ind, Tense: Fut}}}  # REVIEW: rule:grc-future|2pl (CGCG 15.2)
-  - {form: εσθε, after: {pos: VERB, feats: {Mood: Ind, Tense: Pres}}, base: {ends: ομαι}}  # REVIEW: rule:grc-present-middle|2pl (CGCG 12.4)
-  - {form: εσθε, after: {pos: VERB, feats: {Mood: Ind, Tense: Pres, Voice: Mid}}}  # REVIEW: rule:grc-present-mp|2pl (CGCG 12.4)
-  - {form: ετε, after: {pos: VERB, feats: {Mood: Ind, Tense: Pres}}}  # REVIEW: rule:grc-present|2pl (CGCG 12.3, 12.7)
+  - {form: 'τε'}  # REVIEW: CGCG 11.26: παιδεύε-τε, ἐπαιδεύσα-τε, ἔβη-τε
+- id: lexeme:2pl.mid
+  realises: {Number: Plur, Person: '2', Voice: Mid}
+  'on': {at: after, pos: [VERB, AUX], has: {VerbForm: Fin}}
+  gloss: {en: 'you (several), in every tense: -σθε (middle)'}
+  notes: {en: 'One of the middle endings (a verb cited in -ομαι, or a middle or passive). ADR 0167: it is the same after every tense, whose own vowel stands before it (CGCG 11.26).'}
+  allomorphs:
+  - {none: true, after: {endsIn: '[ηή]+η+?'}}  # REVIEW: an aorist on a long vowel (ἔβην, ἐπορεύθην) has no middle (CGCG 13.39-13.40, 14.2)
+  - {none: true, after: {endsIn: '[βγδζθκλμνξπρφχψῥ][ηή]+?'}}  # REVIEW: an aorist on a long vowel (ἔβην, ἐπορεύθην) has no middle (CGCG 13.39-13.40, 14.2)
+  - {form: 'σθε'}  # REVIEW: CGCG 11.26: παιδεύε-σθε, ἐπαιδεύσα-σθε
 - id: lexeme:2sg
   realises: {Number: Sing, Person: '2'}
-  'on': {at: after, pos: [VERB, AUX], has: {VerbForm: Fin}, outside: [Voice]}
-  gloss: {en: 'you (one person): the verb''s ending (-εις, -ῃ; -ες, -ᾰς in the past)'}
+  'on': {at: after, pos: [VERB, AUX], has: {VerbForm: Fin, Mood: Ind, Tense: 'Fut,Pres'}, or: [{pos: [VERB, AUX], has: {VerbForm: Fin, Mood: Sub}}, {pos: [VERB, AUX], has: {VerbForm: Fin, Mood: Ind, Aspect: Perf}, lacks: [Tense]}]}
+  gloss: {en: 'you (one person), in the present, the future and the subjunctive: -εις'}
+  notes: {en: 'One of the active endings (and an aorist in -ην, -θην). ADR 0167: it is the same after every tense, whose own vowel stands before it (CGCG 11.23).'}
   allomorphs:
-  - {form: ου, after: {pos: VERB, feats: {Aspect: Imp, Tense: Past}}, base: {ends: ομαι}}  # REVIEW: rule:grc-imperfect-middle|2sg (CGCG 11.22-11.30, 12.4)
-  - {form: ες, after: {pos: VERB, feats: {Aspect: Imp, Tense: Past}}}  # REVIEW: rule:grc-imperfect|2sg (CGCG 12.3, 12.8)
-  - {form: ς, after: {class: root-aorist, feats: {Mood: Ind, Tense: Past}}}  # REVIEW: rule:grc-root-aorist|2sg (CGCG 13.39-13.40 (ἔβην), 14.2-14.3 (ἐπαιδεύθην, ἐχάρην))
-  - {form: ῃς, after: {class: root-aorist, feats: {Mood: Sub, Tense: Past}}}  # REVIEW: rule:grc-root-aorist|sub-2sg (CGCG 13.39-13.40 (ἔβην), 14.2-14.3 (ἐπαιδεύθην, ἐχάρην))
-  - {form: ου, after: {class: second-aorist-middle, feats: {Mood: Ind, Tense: Past}}}  # REVIEW: rule:grc-second-aorist-middle|2sg (CGCG 13.28)
-  - {form: ῃ, after: {class: second-aorist-middle, feats: {Mood: Sub, Tense: Past}}}  # REVIEW: rule:grc-second-aorist-middle|sub-2sg (CGCG 13.28)
-  - {form: ες, after: {class: second-aorist, feats: {Mood: Ind, Tense: Past}}}  # REVIEW: rule:grc-second-aorist|2sg (CGCG 13.27)
-  - {form: ῃς, after: {class: second-aorist, feats: {Mood: Sub, Tense: Past}}}  # REVIEW: rule:grc-second-aorist|sub-2sg (CGCG 13.27)
-  - {form: ᾰς, after: {class: liquid-aorist, feats: {Mood: Ind, Tense: Past}}}  # REVIEW: rule:grc-liquid-aorist|2sg (CGCG 13.24-13.26)
-  - {form: ῃς, after: {class: liquid-aorist, feats: {Mood: Sub, Tense: Past}}}  # REVIEW: rule:grc-liquid-aorist|sub-2sg (CGCG 13.24-13.26)
-  - {form: ω, after: {pos: VERB, feats: {Mood: Ind, Tense: Past}}, base: {ends: ομαι}}  # REVIEW: rule:grc-aorist-middle|2sg (CGCG 13.5)
-  - {form: ῃ, after: {pos: VERB, feats: {Mood: Sub, Tense: Past}}, base: {ends: ομαι}}  # REVIEW: rule:grc-aorist-middle|sub-2sg (CGCG 13.5)
-  - {form: ᾰς, after: {pos: VERB, feats: {Mood: Ind, Tense: Past}}}  # REVIEW: rule:grc-aorist|2sg (CGCG 13.4, 13.6-13.7)
-  - {form: ῃς, after: {pos: VERB, feats: {Mood: Sub, Tense: Past}}}  # REVIEW: rule:grc-aorist|sub-2sg (CGCG 13.4, 13.6-13.7)
-  - {form: ῃ, after: {class: attic-future-middle, feats: {Mood: Ind, Tense: Fut}}}  # REVIEW: rule:grc-attic-future-middle|2sg (CGCG 15.32-15.36)
-  - {form: εις, after: {class: attic-future, feats: {Mood: Ind, Tense: Fut}}}  # REVIEW: rule:grc-attic-future|2sg (CGCG 15.32-15.36)
-  - {form: ῃ, after: {pos: VERB, feats: {Mood: Ind, Tense: Fut}}, base: {ends: ομαι}}  # REVIEW: rule:grc-future-middle|2sg (CGCG 15.3)
-  - {form: ῃ, after: {class: future-middle, feats: {Mood: Ind, Tense: Fut}}}  # REVIEW: rule:grc-middle-future|2sg (CGCG 15.14, 15.40)
-  - {form: εις, after: {pos: VERB, feats: {Mood: Ind, Tense: Fut}}}  # REVIEW: rule:grc-future|2sg (CGCG 15.2)
-  - {form: ῃ, after: {pos: VERB, feats: {Mood: Ind, Tense: Pres}}, base: {ends: ομαι}}  # REVIEW: rule:grc-present-middle|2sg (CGCG 12.4)
-  - {form: ῃ, after: {pos: VERB, feats: {Mood: Ind, Tense: Pres, Voice: Mid}}}  # REVIEW: rule:grc-present-mp|2sg (CGCG 12.4)
-  - {form: εις, after: {pos: VERB, feats: {Mood: Ind, Tense: Pres}}}  # REVIEW: rule:grc-present|2sg (CGCG 12.3, 12.7)
+  - {form: 'εις'}  # REVIEW: CGCG 11.23: παιδεύ-εις; it takes the thematic vowel's place, and with the subjunctive's η is -ῃς
+- id: lexeme:2sg.mid
+  realises: {Number: Sing, Person: '2', Voice: Mid}
+  'on': {at: after, pos: [VERB, AUX], has: {VerbForm: Fin, Mood: Ind, Tense: 'Fut,Pres'}, or: [{pos: [VERB, AUX], has: {VerbForm: Fin, Mood: Sub}}, {pos: [VERB, AUX], has: {VerbForm: Fin, Mood: Ind, Aspect: Perf}, lacks: [Tense]}]}
+  gloss: {en: 'you (one person), in the present, the future and the subjunctive: -ῃ (middle)'}
+  notes: {en: 'One of the middle endings (a verb cited in -ομαι, or a middle or passive). ADR 0167: it is the same after every tense, whose own vowel stands before it (CGCG 11.23).'}
+  allomorphs:
+  - {none: true, after: {endsIn: '[ηή]+η+?'}}  # REVIEW: an aorist on a long vowel (ἔβην, ἐπορεύθην) has no middle (CGCG 13.39-13.40, 14.2)
+  - {form: 'ῃ'}  # REVIEW: CGCG 11.23: παιδεύ-ῃ, from *-ε-σαι; it takes the thematic vowel's place
+- id: lexeme:2sg.mid.past
+  realises: {Number: Sing, Person: '2', Voice: Mid}
+  'on': {at: after, pos: [VERB, AUX], has: {VerbForm: Fin, Mood: Ind, Tense: Past}}
+  gloss: {en: 'you (one person), in the past: the imperfect and the aorist: -ω / -ου (middle)'}
+  notes: {en: 'One of the middle endings (a verb cited in -ομαι, or a middle or passive). ADR 0167: it is the same after every tense, whose own vowel stands before it (CGCG 11.23).'}
+  allomorphs:
+  - {none: true, after: {endsIn: '[ηή]+?'}}  # REVIEW: an aorist on a long vowel (ἔβην, ἐπορεύθην) has no middle (CGCG 13.39-13.40, 14.2)
+  - {form: 'ω', after: {endsIn: 'ᾰ+?'}}  # REVIEW: CGCG 11.23: ἐπαιδεύσ-ω, from *-σα-σο; it takes the α's place
+  - {form: 'ου'}  # REVIEW: CGCG 11.23: ἐπαιδεύ-ου, from *-ε-σο; it takes the thematic vowel's place
+- id: lexeme:2sg.past
+  realises: {Number: Sing, Person: '2'}
+  'on': {at: after, pos: [VERB, AUX], has: {VerbForm: Fin, Mood: Ind, Tense: Past}}
+  gloss: {en: 'you (one person), in the past: the imperfect and the aorist: -ς'}
+  notes: {en: 'One of the active endings (and an aorist in -ην, -θην). ADR 0167: it is the same after every tense, whose own vowel stands before it (CGCG 11.23).'}
+  allomorphs:
+  - {form: 'ς'}  # REVIEW: CGCG 11.23: ἐπαίδευε-ς, ἐπαίδευσα-ς, ἔβη-ς
 - id: lexeme:3pl
   realises: {Number: Plur, Person: '3'}
-  'on': {at: after, pos: [VERB, AUX], has: {VerbForm: Fin}, outside: [Voice]}
-  gloss: {en: 'they: the verb''s ending (-ουσι(ν), -ονται; -ον, -ᾰν in the past)'}
+  'on': {at: after, pos: [VERB, AUX], has: {VerbForm: Fin, Mood: Ind, Tense: 'Fut,Pres'}, or: [{pos: [VERB, AUX], has: {VerbForm: Fin, Mood: Sub}}, {pos: [VERB, AUX], has: {VerbForm: Fin, Mood: Ind, Aspect: Perf}, lacks: [Tense]}]}
+  gloss: {en: 'they, in the present, the future and the subjunctive: -σι(ν)'}
+  notes: {en: 'One of the active endings (and an aorist in -ην, -θην). ADR 0167: it is the same after every tense, whose own vowel stands before it (CGCG 11.27).'}
   allomorphs:
-  - {form: οντο, after: {pos: VERB, feats: {Aspect: Imp, Tense: Past}}, base: {ends: ομαι}}  # REVIEW: rule:grc-imperfect-middle|3pl (CGCG 11.22-11.30, 12.4)
-  - {form: ον, after: {pos: VERB, feats: {Aspect: Imp, Tense: Past}}}  # REVIEW: rule:grc-imperfect|3pl (CGCG 12.3, 12.8)
-  - {form: σᾰν, after: {class: root-aorist, feats: {Mood: Ind, Tense: Past}}}  # REVIEW: rule:grc-root-aorist|3pl (CGCG 13.39-13.40 (ἔβην), 14.2-14.3 (ἐπαιδεύθην, ἐχάρην))
-  - {form: ωσῐ(ν), after: {class: root-aorist, feats: {Mood: Sub, Tense: Past}}}  # REVIEW: rule:grc-root-aorist|sub-3pl (CGCG 13.39-13.40 (ἔβην), 14.2-14.3 (ἐπαιδεύθην, ἐχάρην))
-  - {form: οντο, after: {class: second-aorist-middle, feats: {Mood: Ind, Tense: Past}}}  # REVIEW: rule:grc-second-aorist-middle|3pl (CGCG 13.28)
-  - {form: ωνται, after: {class: second-aorist-middle, feats: {Mood: Sub, Tense: Past}}}  # REVIEW: rule:grc-second-aorist-middle|sub-3pl (CGCG 13.28)
-  - {form: ον, after: {class: second-aorist, feats: {Mood: Ind, Tense: Past}}}  # REVIEW: rule:grc-second-aorist|3pl (CGCG 13.27)
-  - {form: ωσῐ(ν), after: {class: second-aorist, feats: {Mood: Sub, Tense: Past}}}  # REVIEW: rule:grc-second-aorist|sub-3pl (CGCG 13.27)
-  - {form: ᾰν, after: {class: liquid-aorist, feats: {Mood: Ind, Tense: Past}}}  # REVIEW: rule:grc-liquid-aorist|3pl (CGCG 13.24-13.26)
-  - {form: ωσῐ(ν), after: {class: liquid-aorist, feats: {Mood: Sub, Tense: Past}}}  # REVIEW: rule:grc-liquid-aorist|sub-3pl (CGCG 13.24-13.26)
-  - {form: ᾰντο, after: {pos: VERB, feats: {Mood: Ind, Tense: Past}}, base: {ends: ομαι}}  # REVIEW: rule:grc-aorist-middle|3pl (CGCG 13.5)
-  - {form: ωνται, after: {pos: VERB, feats: {Mood: Sub, Tense: Past}}, base: {ends: ομαι}}  # REVIEW: rule:grc-aorist-middle|sub-3pl (CGCG 13.5)
-  - {form: ᾰν, after: {pos: VERB, feats: {Mood: Ind, Tense: Past}}}  # REVIEW: rule:grc-aorist|3pl (CGCG 13.4, 13.6-13.7)
-  - {form: ωσῐ(ν), after: {pos: VERB, feats: {Mood: Sub, Tense: Past}}}  # REVIEW: rule:grc-aorist|sub-3pl (CGCG 13.4, 13.6-13.7)
-  - {form: ονται, after: {class: attic-future-middle, feats: {Mood: Ind, Tense: Fut}}}  # REVIEW: rule:grc-attic-future-middle|3pl (CGCG 15.32-15.36)
-  - {form: ουσῐ(ν), after: {class: attic-future, feats: {Mood: Ind, Tense: Fut}}}  # REVIEW: rule:grc-attic-future|3pl (CGCG 15.32-15.36)
-  - {form: ονται, after: {pos: VERB, feats: {Mood: Ind, Tense: Fut}}, base: {ends: ομαι}}  # REVIEW: rule:grc-future-middle|3pl (CGCG 15.3)
-  - {form: ονται, after: {class: future-middle, feats: {Mood: Ind, Tense: Fut}}}  # REVIEW: rule:grc-middle-future|3pl (CGCG 15.14, 15.40)
-  - {form: ουσῐ(ν), after: {pos: VERB, feats: {Mood: Ind, Tense: Fut}}}  # REVIEW: rule:grc-future|3pl (CGCG 15.2)
-  - {form: ονται, after: {pos: VERB, feats: {Mood: Ind, Tense: Pres}}, base: {ends: ομαι}}  # REVIEW: rule:grc-present-middle|3pl (CGCG 12.4)
-  - {form: ονται, after: {pos: VERB, feats: {Mood: Ind, Tense: Pres, Voice: Mid}}}  # REVIEW: rule:grc-present-mp|3pl (CGCG 12.4)
-  - {form: ουσῐ(ν), after: {pos: VERB, feats: {Mood: Ind, Tense: Pres}}}  # REVIEW: rule:grc-present|3pl (CGCG 12.3, 12.7)
+  - {form: 'σῐ(ν)'}  # REVIEW: CGCG 11.27: παιδεύ-ου-σι(ν), from *-ο-ντι
+- id: lexeme:3pl.mid
+  realises: {Number: Plur, Person: '3', Voice: Mid}
+  'on': {at: after, pos: [VERB, AUX], has: {VerbForm: Fin, Mood: Ind, Tense: 'Fut,Pres'}, or: [{pos: [VERB, AUX], has: {VerbForm: Fin, Mood: Sub}}, {pos: [VERB, AUX], has: {VerbForm: Fin, Mood: Ind, Aspect: Perf}, lacks: [Tense]}]}
+  gloss: {en: 'they, in the present, the future and the subjunctive: -νται (middle)'}
+  notes: {en: 'One of the middle endings (a verb cited in -ομαι, or a middle or passive). ADR 0167: it is the same after every tense, whose own vowel stands before it (CGCG 11.27).'}
+  allomorphs:
+  - {none: true, after: {endsIn: '[ηή]+η+?'}}  # REVIEW: an aorist on a long vowel (ἔβην, ἐπορεύθην) has no middle (CGCG 13.39-13.40, 14.2)
+  - {form: 'νται'}  # REVIEW: CGCG 11.27: παιδεύο-νται
+- id: lexeme:3pl.mid.past
+  realises: {Number: Plur, Person: '3', Voice: Mid}
+  'on': {at: after, pos: [VERB, AUX], has: {VerbForm: Fin, Mood: Ind, Tense: Past}}
+  gloss: {en: 'they, in the past: the imperfect and the aorist: -ντο (middle)'}
+  notes: {en: 'One of the middle endings (a verb cited in -ομαι, or a middle or passive). ADR 0167: it is the same after every tense, whose own vowel stands before it (CGCG 11.27).'}
+  allomorphs:
+  - {none: true, after: {endsIn: '[ηή]+?'}}  # REVIEW: an aorist on a long vowel (ἔβην, ἐπορεύθην) has no middle (CGCG 13.39-13.40, 14.2)
+  - {form: 'ντο'}  # REVIEW: CGCG 11.27: ἐπαιδεύο-ντο, ἐπαιδεύσα-ντο
+- id: lexeme:3pl.past
+  realises: {Number: Plur, Person: '3'}
+  'on': {at: after, pos: [VERB, AUX], has: {VerbForm: Fin, Mood: Ind, Tense: Past}}
+  gloss: {en: 'they, in the past: the imperfect and the aorist: -σαν / -ν'}
+  notes: {en: 'One of the active endings (and an aorist in -ην, -θην). ADR 0167: it is the same after every tense, whose own vowel stands before it (CGCG 11.27).'}
+  allomorphs:
+  - {form: 'σᾰν', after: {endsIn: '[ηή]+?'}}  # REVIEW: CGCG 11.27, 13.40: ἔβη-σαν, ἐπορεύθη-σαν
+  - {form: 'ν'}  # REVIEW: CGCG 11.27: ἐπαίδευο-ν, ἐπαίδευσα-ν
 - id: lexeme:3sg
   realises: {Number: Sing, Person: '3'}
-  'on': {at: after, pos: [VERB, AUX], has: {VerbForm: Fin}, outside: [Voice]}
-  gloss: {en: 'he, she, it: the verb''s ending (-ει, -εται; -ε(ν) in the past)'}
+  'on': {at: after, pos: [VERB, AUX], has: {VerbForm: Fin, Mood: Ind, Tense: 'Fut,Pres'}, or: [{pos: [VERB, AUX], has: {VerbForm: Fin, Mood: Sub}}, {pos: [VERB, AUX], has: {VerbForm: Fin, Mood: Ind, Aspect: Perf}, lacks: [Tense]}]}
+  gloss: {en: 'he, she, it, in the present, the future and the subjunctive: -ει'}
+  notes: {en: 'One of the active endings (and an aorist in -ην, -θην). ADR 0167: it is the same after every tense, whose own vowel stands before it (CGCG 11.24).'}
   allomorphs:
-  - {form: ετο, after: {pos: VERB, feats: {Aspect: Imp, Tense: Past}}, base: {ends: ομαι}}  # REVIEW: rule:grc-imperfect-middle|3sg (CGCG 11.22-11.30, 12.4)
-  - {form: ε(ν), after: {pos: VERB, feats: {Aspect: Imp, Tense: Past}}}  # REVIEW: rule:grc-imperfect|3sg (CGCG 12.3, 12.8)
-  - {form: '', after: {class: root-aorist, feats: {Mood: Ind, Tense: Past}}}  # REVIEW: rule:grc-root-aorist|3sg (CGCG 13.39-13.40 (ἔβην), 14.2-14.3 (ἐπαιδεύθην, ἐχάρην))
-  - {form: ῃ, after: {class: root-aorist, feats: {Mood: Sub, Tense: Past}}}  # REVIEW: rule:grc-root-aorist|sub-3sg (CGCG 13.39-13.40 (ἔβην), 14.2-14.3 (ἐπαιδεύθην, ἐχάρην))
-  - {form: ετο, after: {class: second-aorist-middle, feats: {Mood: Ind, Tense: Past}}}  # REVIEW: rule:grc-second-aorist-middle|3sg (CGCG 13.28)
-  - {form: ηται, after: {class: second-aorist-middle, feats: {Mood: Sub, Tense: Past}}}  # REVIEW: rule:grc-second-aorist-middle|sub-3sg (CGCG 13.28)
-  - {form: ε(ν), after: {class: second-aorist, feats: {Mood: Ind, Tense: Past}}}  # REVIEW: rule:grc-second-aorist|3sg (CGCG 13.27)
-  - {form: ῃ, after: {class: second-aorist, feats: {Mood: Sub, Tense: Past}}}  # REVIEW: rule:grc-second-aorist|sub-3sg (CGCG 13.27)
-  - {form: ε(ν), after: {class: liquid-aorist, feats: {Mood: Ind, Tense: Past}}}  # REVIEW: rule:grc-liquid-aorist|3sg (CGCG 13.24-13.26)
-  - {form: ῃ, after: {class: liquid-aorist, feats: {Mood: Sub, Tense: Past}}}  # REVIEW: rule:grc-liquid-aorist|sub-3sg (CGCG 13.24-13.26)
-  - {form: ᾰτο, after: {pos: VERB, feats: {Mood: Ind, Tense: Past}}, base: {ends: ομαι}}  # REVIEW: rule:grc-aorist-middle|3sg (CGCG 13.5)
-  - {form: ηται, after: {pos: VERB, feats: {Mood: Sub, Tense: Past}}, base: {ends: ομαι}}  # REVIEW: rule:grc-aorist-middle|sub-3sg (CGCG 13.5)
-  - {form: ε(ν), after: {pos: VERB, feats: {Mood: Ind, Tense: Past}}}  # REVIEW: rule:grc-aorist|3sg (CGCG 13.4, 13.6-13.7)
-  - {form: ῃ, after: {pos: VERB, feats: {Mood: Sub, Tense: Past}}}  # REVIEW: rule:grc-aorist|sub-3sg (CGCG 13.4, 13.6-13.7)
-  - {form: εται, after: {class: attic-future-middle, feats: {Mood: Ind, Tense: Fut}}}  # REVIEW: rule:grc-attic-future-middle|3sg (CGCG 15.32-15.36)
-  - {form: ει, after: {class: attic-future, feats: {Mood: Ind, Tense: Fut}}}  # REVIEW: rule:grc-attic-future|3sg (CGCG 15.32-15.36)
-  - {form: εται, after: {pos: VERB, feats: {Mood: Ind, Tense: Fut}}, base: {ends: ομαι}}  # REVIEW: rule:grc-future-middle|3sg (CGCG 15.3)
-  - {form: εται, after: {class: future-middle, feats: {Mood: Ind, Tense: Fut}}}  # REVIEW: rule:grc-middle-future|3sg (CGCG 15.14, 15.40)
-  - {form: ει, after: {pos: VERB, feats: {Mood: Ind, Tense: Fut}}}  # REVIEW: rule:grc-future|3sg (CGCG 15.2)
-  - {form: εται, after: {pos: VERB, feats: {Mood: Ind, Tense: Pres}}, base: {ends: ομαι}}  # REVIEW: rule:grc-present-middle|3sg (CGCG 12.4)
-  - {form: εται, after: {pos: VERB, feats: {Mood: Ind, Tense: Pres, Voice: Mid}}}  # REVIEW: rule:grc-present-mp|3sg (CGCG 12.4)
-  - {form: ει, after: {pos: VERB, feats: {Mood: Ind, Tense: Pres}}}  # REVIEW: rule:grc-present|3sg (CGCG 12.3, 12.7)
+  - {form: 'ει'}  # REVIEW: CGCG 11.24: παιδεύ-ει; it takes the thematic vowel's place, and with the subjunctive's η is -ῃ
+- id: lexeme:3sg.mid
+  realises: {Number: Sing, Person: '3', Voice: Mid}
+  'on': {at: after, pos: [VERB, AUX], has: {VerbForm: Fin, Mood: Ind, Tense: 'Fut,Pres'}, or: [{pos: [VERB, AUX], has: {VerbForm: Fin, Mood: Sub}}, {pos: [VERB, AUX], has: {VerbForm: Fin, Mood: Ind, Aspect: Perf}, lacks: [Tense]}]}
+  gloss: {en: 'he, she, it, in the present, the future and the subjunctive: -ται (middle)'}
+  notes: {en: 'One of the middle endings (a verb cited in -ομαι, or a middle or passive). ADR 0167: it is the same after every tense, whose own vowel stands before it (CGCG 11.24).'}
+  allomorphs:
+  - {none: true, after: {endsIn: '[ηή]+η+?'}}  # REVIEW: an aorist on a long vowel (ἔβην, ἐπορεύθην) has no middle (CGCG 13.39-13.40, 14.2)
+  - {form: 'ται'}  # REVIEW: CGCG 11.24: παιδεύε-ται
+- id: lexeme:3sg.mid.past
+  realises: {Number: Sing, Person: '3', Voice: Mid}
+  'on': {at: after, pos: [VERB, AUX], has: {VerbForm: Fin, Mood: Ind, Tense: Past}}
+  gloss: {en: 'he, she, it, in the past: the imperfect and the aorist: -το (middle)'}
+  notes: {en: 'One of the middle endings (a verb cited in -ομαι, or a middle or passive). ADR 0167: it is the same after every tense, whose own vowel stands before it (CGCG 11.24).'}
+  allomorphs:
+  - {none: true, after: {endsIn: '[ηή]+?'}}  # REVIEW: an aorist on a long vowel (ἔβην, ἐπορεύθην) has no middle (CGCG 13.39-13.40, 14.2)
+  - {form: 'το'}  # REVIEW: CGCG 11.24: ἐπαιδεύε-το, ἐπαιδεύσα-το
+- id: lexeme:3sg.past
+  realises: {Number: Sing, Person: '3'}
+  'on': {at: after, pos: [VERB, AUX], has: {VerbForm: Fin, Mood: Ind, Tense: Past}}
+  gloss: {en: 'he, she, it, in the past: the imperfect and the aorist: -ε(ν)'}
+  notes: {en: 'One of the active endings (and an aorist in -ην, -θην). ADR 0167: it is the same after every tense, whose own vowel stands before it (CGCG 11.24).'}
+  allomorphs:
+  - {form: '', after: {endsIn: '[ηή]+?'}}  # REVIEW: no ending: ἔβη, ἐπορεύθη (CGCG 11.24, 13.40)
+  - {form: 'ε(ν)'}  # REVIEW: ἐπαίδευε(ν), ἐπαίδευσε(ν): no ending but the vowel, which takes the place of the aorist's α (CGCG 11.24, 13.4)
 - id: lexeme:acc
   realises: {Case: Acc}
   'on': {at: after, pos: [PRON], lacks: [Gender]}
@@ -227,9 +221,9 @@ lexemes:
 - id: lexeme:akouo
   pos: VERB
   frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}, expects: [saying, event]}}  # REVIEW (katantra#8)
-  classes: [future-middle]
   gloss: {en: 'to hear, listen'}
   form: -ᾰ̓κούω
+  cells: [{Tense: Pres}, {Tense: Past}, {Mood: Imp}, {VerbForm: Inf}, {VerbForm: Part}, {Tense: Fut, Voice: Mid}]  # REVIEW: its future is middle (CGCG 15.14, 15.40)
 - id: lexeme:alektryon
   pos: NOUN
   semantic: [animal]  # REVIEW
@@ -271,13 +265,14 @@ lexemes:
 - id: lexeme:anabaino
   pos: VERB
   frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal]}, obl: {pos: [NOUN, PROPN], case: ['lexeme:eis', 'lexeme:epi', 'lexeme:pros', 'lexeme:ek'], expects: [person, place, nature, event]}}  # REVIEW (katantra#8)
-  classes: [future-middle, root-aorist]
+  classes: [root-aorist]
   gloss: {en: 'to go up (inland, up a mountain, up to Athens)'}
   notes: {en: 'ἀνέβην, "I went up", is its aorist, as κατέβην is κατα-βαίνω''s; Xenophon''s Ἀνάβασις is its noun. REVIEW: a second verb whose prefix loses its vowel to the augment (#58).'}
   form: ᾰ̓νᾰ-βαίνω
+  cells: [{Tense: Pres}, {Tense: Past}, {Mood: Imp}, {VerbForm: Inf}, {VerbForm: Part}, {Tense: Fut, Voice: Mid}]  # REVIEW: its future is middle (CGCG 15.14, 15.40)
   forms:
   - {feats: {Aspect: Perf, Tense: Past}, stem: ᾰ̓νᾰ-βη, status: listed, statement: {author: 'llm:claude@grc-atoms-v1', status: draft}}
-  - {feats: {Tense: Fut}, stem: ᾰ̓νᾰ-βη, status: listed, statement: {author: 'llm:claude@grc-atoms-v1', status: draft}}
+  - {feats: {Tense: Fut, Voice: Mid}, stem: ᾰ̓νᾰ-βη, status: listed, statement: {author: 'llm:claude@grc-atoms-v1', status: draft}}
 - id: lexeme:andronitis
   pos: NOUN
   semantic: [place]  # REVIEW
@@ -310,55 +305,54 @@ lexemes:
   realises: {Aspect: Perf, Mood: Ind, Tense: Past, VerbForm: Fin}
   'on': {at: after, pos: [VERB, AUX]}
   requires: [Number, Person]
-  gloss: {en: 'the aorist: did (once): -σ- (ἐπαίδευσα), or a stem of its own (εἶπον, κατέβην)'}
-  notes: {en: 'REVIEW: the aorist indicative, Aspect=Perf and Tense=Past as UD''s PROIEL treebank tags it (the owner, 2026-12-04); the imperfect is Aspect=Imp. A second, root or liquid aorist has its own stem, listed on the verb, and no σ (CGCG 13.4-13.50). Outside the indicative and subjunctive: aor.stem.'}
+  gloss: {en: 'the aorist: did (once): -σα- (ἐπαιδεύσαμεν), or a stem of its own (εἶπον, κατέβην)'}
+  notes: {en: "REVIEW: the aorist indicative, Aspect=Perf and Tense=Past as UD's PROIEL treebank tags it (the owner, 2026-12-04); the imperfect is Aspect=Imp. A second or root aorist has its stem listed on the verb. The augment is a rule's (CGCG 11.35-11.42)."}
   allomorphs:
-  - {form: '', after: {class: root-aorist}}  # REVIEW: rule:grc-root-aorist (CGCG 13.39-13.40 (ἔβην), 14.2-14.3 (ἐπαιδεύθην, ἐχάρην))
-  - {form: '', after: {class: second-aorist-middle}}  # REVIEW: rule:grc-second-aorist-middle (CGCG 13.28)
-  - {form: '', after: {class: second-aorist}}  # REVIEW: rule:grc-second-aorist (CGCG 13.27)
-  - {form: '', after: {class: liquid-aorist}}  # REVIEW: rule:grc-liquid-aorist (CGCG 13.24-13.26)
-  - {form: σ, after: {pos: VERB}}  # REVIEW: rule:grc-aorist|s (CGCG 13.4, 13.6-13.7)
+  - {form: '', after: {class: root-aorist}}  # REVIEW: CGCG 13.39-13.40 (ἔβην), 14.2-14.3 (ἐπαιδεύθην, ἐχάρην)
+  - {form: 'ε', after: {class: second-aorist}}  # REVIEW: the thematic vowel (CGCG 13.27-13.28)
+  - {form: 'ᾰ', after: {class: liquid-aorist}}  # REVIEW: CGCG 13.24-13.26
+  - {form: 'σᾰ', after: {pos: VERB}}  # REVIEW: CGCG 13.4, 13.6-13.7
 - id: lexeme:aor.stem
   realises: {Aspect: Perf, Tense: Past}
   'on': {at: after, pos: [VERB, AUX], has: {Mood: Imp}, or: [{pos: [VERB, AUX], has: {VerbForm: Inf}}]}
   gloss: {en: 'the aorist in a command or an infinitive: -σ- (παίδευσον, παιδεῦσαι), or a stem of its own (πρόσελθε, περιμεῖναι)'}
-  notes: {en: 'REVIEW: the aorist''s stem without the augment, for the imperative (imp.2sg, imp.2pl) and the infinitive (inf), which bring the rest (CGCG 13.4, 13.24-13.28, 13.39).'}
+  notes: {en: "REVIEW: the aorist's stem without the augment, for the imperative (imp.2sg, imp.2pl) and the infinitive (inf), which bring the rest (CGCG 13.4, 13.24-13.28, 13.39)."}
   allomorphs:
-  - {form: '', after: {class: root-aorist}}  # REVIEW: rule:grc-root-aorist (CGCG 13.39-13.40 (ἔβην), 14.2-14.3 (ἐπαιδεύθην, ἐχάρην))
-  - {form: '', after: {class: second-aorist-middle}}  # REVIEW: rule:grc-second-aorist-middle (CGCG 13.28)
-  - {form: '', after: {class: second-aorist}}  # REVIEW: rule:grc-second-aorist (CGCG 13.27)
-  - {form: '', after: {class: liquid-aorist}}  # REVIEW: rule:grc-liquid-aorist (CGCG 13.24-13.26)
-  - {form: σ, after: {pos: VERB}}  # REVIEW: rule:grc-aorist|s (CGCG 13.4, 13.6-13.7)
+  - {form: '', after: {class: root-aorist}}  # REVIEW: CGCG 13.39-13.40 (ἔβην), 14.2-14.3 (ἐπαιδεύθην, ἐχάρην)
+  - {form: '', after: {class: second-aorist}}  # REVIEW: the endings bring the vowel, as in the present (CGCG 13.27-13.28)
+  - {form: 'ᾰ', after: {class: liquid-aorist}}  # REVIEW: CGCG 13.24-13.26
+  - {form: 'σᾰ', after: {pos: VERB}}  # REVIEW: CGCG 13.4, 13.6-13.7
 - id: lexeme:aor.sub
   realises: {Aspect: Perf, Mood: Sub, Tense: Past, VerbForm: Fin}
   'on': {at: after, pos: [VERB, AUX]}
   requires: [Number, Person]
-  gloss: {en: 'the aorist subjunctive: -σ- with long-vowel endings (μὴ ποιήσητε, don''t do it!)'}
-  notes: {en: 'REVIEW: with μή, a prohibition (CGCG 13.4, 38.34); tagged Tense=Past, as the aorist is.'}
+  gloss: {en: "the aorist subjunctive: (don't) do: a long vowel before the ending (μὴ ἀμελήσητε)"}
+  notes: {en: "REVIEW: the subjunctive's vowel is long, η, and ω before μ and ν (CGCG 11.28, 13.4); its endings are the present's."}
   allomorphs:
-  - {form: '', after: {class: root-aorist}}  # REVIEW: rule:grc-root-aorist (CGCG 13.39-13.40 (ἔβην), 14.2-14.3 (ἐπαιδεύθην, ἐχάρην))
-  - {form: '', after: {class: second-aorist-middle}}  # REVIEW: rule:grc-second-aorist-middle (CGCG 13.28)
-  - {form: '', after: {class: second-aorist}}  # REVIEW: rule:grc-second-aorist (CGCG 13.27)
-  - {form: '', after: {class: liquid-aorist}}  # REVIEW: rule:grc-liquid-aorist (CGCG 13.24-13.26)
-  - {form: σ, after: {pos: VERB}}  # REVIEW: rule:grc-aorist|s (CGCG 13.4, 13.6-13.7)
+  - {form: 'η', after: {class: root-aorist}}  # REVIEW: CGCG 13.39-13.40 (ἔβην), 14.2-14.3 (ἐπαιδεύθην, ἐχάρην)
+  - {form: 'η', after: {class: second-aorist}}  # REVIEW: CGCG 13.27-13.28
+  - {form: 'η', after: {class: liquid-aorist}}  # REVIEW: CGCG 13.24-13.26
+  - {form: 'ση', after: {pos: VERB}}  # REVIEW: CGCG 13.4
 - id: lexeme:aphikneomai
   pos: VERB
   frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal]}, obl: {pos: [NOUN, PROPN], case: ['lexeme:eis', 'lexeme:epi', 'lexeme:pros', 'lexeme:ek'], expects: [person, place, nature, event]}}  # REVIEW (katantra#8)
-  classes: [contract, second-aorist-middle]
+  classes: [contract, second-aorist]
   gloss: {en: 'to arrive, come'}
   notes: {en: 'ἀφῖξαι, "you have come" (you are here), is its perfect: a deed done and its result now.'}
   form: ᾰ̓φ-ῑκνέομαι
+  cells: [{Voice: Mid}]  # REVIEW: a middle verb
   readings: {attic: ᾰ̓φῑκνέομαι}
   forms:
-  - {feats: {Aspect: Perf, Tense: Past}, stem: ᾰ̓φ-ῐκ, status: listed, statement: {author: 'llm:claude@grc-rules-v1', status: draft}}
-  - {feats: {Tense: Fut}, stem: ᾰ̓φ-ῑκ, status: listed, statement: {author: 'llm:claude@grc-rules-v1', status: draft}}
-  - {feats: {Aspect: Perf, Mood: Ind, Number: Sing, Person: '2', VerbForm: Fin}, lacks: [Tense], form: ᾰ̓φῖξαι, status: listed, statement: {author: 'llm:claude@grc-rules-v1', status: draft}}
+  - {feats: {Aspect: Perf, Tense: Past, Voice: Mid}, stem: ᾰ̓φ-ῐκ, status: listed, statement: {author: 'llm:claude@grc-rules-v1', status: draft}}
+  - {feats: {Tense: Fut, Voice: Mid}, stem: ᾰ̓φ-ῑκ, status: listed, statement: {author: 'llm:claude@grc-rules-v1', status: draft}}
+  - {feats: {Aspect: Perf, Mood: Ind, Number: Sing, Person: '2', VerbForm: Fin, Voice: Mid}, lacks: [Tense], form: ᾰ̓φῖξαι, status: listed, statement: {author: 'llm:claude@grc-rules-v1', status: draft}}
 - id: lexeme:apodidomi
   pos: VERB
   frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}}, iobj: {pos: [NOUN, PROPN], as: {Case: Dat}, expects: [person]}}  # REVIEW (katantra#8)
   gloss: {en: 'to give back, pay (what is owed)'}
   notes: {en: 'ἀπόδοτε, "pay (it)!" to several people, is its aorist imperative.'}
   form: ᾰ̓πο-δῐ́δωμι
+  cells: [{Voice: Act}]  # REVIEW: every form it has here is stored, and active
   forms:
   - {feats: {Aspect: Perf, Mood: Imp, Number: Sing, Person: '2', Tense: Past, VerbForm: Fin}, form: ᾰ̓πόδος, status: listed, statement: {author: 'llm:claude@grc-rules-v1', status: draft}}
   - {feats: {Aspect: Perf, Mood: Imp, Number: Plur, Person: '2', Tense: Past, VerbForm: Fin}, form: ᾰ̓πόδοτε, status: listed, statement: {author: 'llm:claude@grc-rules-v1', status: draft}}
@@ -412,9 +406,10 @@ lexemes:
 - id: lexeme:badizo
   pos: VERB
   frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal]}}  # REVIEW (katantra#8)
-  classes: [attic-future-middle, contract]
+  classes: [attic-future, contract]
   gloss: {en: 'to walk, go'}
   form: -βᾰδῐ́ζω
+  cells: [{Tense: Pres}, {Tense: Past}, {Mood: Imp}, {VerbForm: Inf}, {VerbForm: Part}, {Tense: Fut, Voice: Mid}]  # REVIEW: its future is middle (CGCG 15.14, 15.40)
 - id: lexeme:barbaros
   pos: ADJ
   classes: [comparable, two-ending]
@@ -441,9 +436,10 @@ lexemes:
 - id: lexeme:boao
   pos: VERB
   frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal]}}  # REVIEW (katantra#8)
-  classes: [contract, future-middle]
+  classes: [contract]
   gloss: {en: 'to shout, cry out'}
   form: -βοᾰ́ω
+  cells: [{Tense: Pres}, {Tense: Past}, {Mood: Imp}, {VerbForm: Inf}, {VerbForm: Part}, {Tense: Fut, Voice: Mid}]  # REVIEW: its future is middle (CGCG 15.14, 15.40)
 - id: lexeme:chairo
   pos: VERB
   frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal]}}  # REVIEW (katantra#8)
@@ -531,6 +527,7 @@ lexemes:
   gloss: {en: 'to receive, accept; to welcome'}
   notes: {en: 'REVIEW (#225): a second middle verb with a -σ- aorist beside διαιτάομαι (ἐδεξάμην, I received: CGCG 13.5).'}
   form: -δέχομαι
+  cells: [{Voice: Mid}]  # REVIEW: a middle verb
 - id: lexeme:deuro
   pos: ADV
   feats: {PronType: Dem}  # no Deixis: it differs from ἐνταῦθα in motion, not in distance
@@ -548,6 +545,7 @@ lexemes:
   gloss: {en: 'to live, spend one''s days'}
   notes: {en: 'διῃτώμην, "I was living", is its imperfect.'}
   form: δῐ-αιτᾰ́ομαι
+  cells: [{Voice: Mid}]  # REVIEW: a middle verb
 - id: lexeme:diplous
   pos: ADJ
   classes: [contracted]
@@ -633,6 +631,7 @@ lexemes:
   gloss: {en: to be}
   notes: {en: 'εἰμί I am, εἶ you are, ἐστί(ν) he, she, it is. εἰμί and ἐστί lean on the word before them (they are enclitics) and lose their own accent after many words: νύξ ἐστιν; after οὐκ it is ἔστιν.'}
   form: εἰμῐ́
+  cells: [{Voice: Act}, {Tense: Fut, Voice: Mid}]  # REVIEW: every form it has here is stored, and active but its future (CGCG 12.36)
   # The enclitic present (CGCG 24.34) cited with its accent, as a grammar's table gives it (12.36: εἰμί, ἐστί(ν),
   # ἐσμέν, ἐστέ, εἰσί(ν)), and beside each, free, the form whose accent the sentence decides (the notation's grave).
   forms:
@@ -648,7 +647,7 @@ lexemes:
   - {feats: {Mood: Ind, Number: Plur, Person: '3', Tense: Pres, VerbForm: Fin}, form: εἰσῐ́(ν), status: listed, free: true, statement: {author: 'llm:claude@grc-rules-v1', status: draft}}
   - {feats: {Mood: Ind, Number: Plur, Person: '3', Tense: Pres, VerbForm: Fin}, form: εἰσῐ̀(ν), status: listed, free: true, enclitic: true, statement: {author: 'llm:claude@grc-rules-v1', status: draft}}
   - {feats: {Aspect: Imp, Mood: Ind, Number: Sing, Person: '3', Tense: Past, VerbForm: Fin}, form: ἦν, status: listed, statement: {author: 'llm:claude@grc-rules-v1', status: draft}}
-  - {feats: {Mood: Ind, Number: Sing, Person: '3', Tense: Fut, VerbForm: Fin}, form: ἔσται, status: listed, statement: {author: 'llm:claude@grc-rules-v1', status: draft}}
+  - {feats: {Mood: Ind, Number: Sing, Person: '3', Tense: Fut, VerbForm: Fin, Voice: Mid}, form: ἔσται, status: listed, statement: {author: 'llm:claude@grc-rules-v1', status: draft}}
   allomorphs:
   - {spelled: {grc-Grek/polytonic: [εἰμι]}}
 - id: lexeme:eis
@@ -670,6 +669,7 @@ lexemes:
   frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person]}}  # REVIEW (katantra#8)
   gloss: {en: 'said (only in ἦ δ’ ὅς, "said he")'}
   form: ἦ
+  cells: [{Voice: Act}]  # REVIEW: every form it has here is stored, and active
   forms:
   - {feats: {Aspect: Imp, Mood: Ind, Number: Sing, Person: '3', Tense: Past, VerbForm: Fin}, form: ἦ, status: listed, statement: {author: 'llm:claude@grc-rules-v1', status: draft}}
 - id: lexeme:emos
@@ -715,6 +715,7 @@ lexemes:
   classes: [second-aorist]
   gloss: {en: 'to come out, go out'}
   form: ἐξ-έρχομαι
+  cells: [{Mood: Ind, Tense: Pres, VerbForm: Fin, Voice: Mid}, {Voice: Act}]  # REVIEW: middle in the present indicative alone: its aorist, and the forms of εἶμι that serve as its future, imperfect, command and infinitive, are stored, and active (CGCG 22.9)
   forms:
   - {feats: {Aspect: Perf, Tense: Past}, stem: ἐξ-ελθ, status: listed, statement: {author: 'llm:claude@grc-rules-v1', status: draft}}
   - {feats: {Mood: Ind, Number: Sing, Person: '1', Tense: Fut, VerbForm: Fin}, form: ἔξειμῐ, status: listed, statement: {author: 'llm:claude@grc-rules-v1', status: draft}}
@@ -859,12 +860,11 @@ lexemes:
   realises: {Mood: Ind, Tense: Fut, VerbForm: Fin}
   'on': {at: after, pos: [VERB, AUX]}
   requires: [Number, Person]
-  gloss: {en: 'the future: will do: -σ- (παιδεύσω); no σ in a contracted future (μενῶ, ἐρῶ)'}
-  notes: {en: 'An active verb whose future is middle (ἀκούω, ἀκούσομαι) is stated so by its class (CGCG 15.2-15.40).'}
+  gloss: {en: "the future: will do: -σ- and the present's vowel (παιδεύσομεν), or a contracted ε (μενῶ)"}
+  notes: {en: 'CGCG 15.2-15.3, 15.32-15.36.'}
   allomorphs:
-  - {form: ε, after: {class: attic-future-middle}}  # the Attic future's ε, contracted (CGCG 15.32-15.33)
-  - {form: ε, after: {class: attic-future}}  # the Attic future's ε, contracted (CGCG 15.32-15.33)
-  - {form: σ, after: {pos: VERB}}  # REVIEW: rule:grc-future|s (CGCG 15.2)
+  - {form: 'εε', after: {class: attic-future}}  # REVIEW: the Attic future's ε and the thematic vowel, contracted (CGCG 15.32-15.33)
+  - {form: 'σε', after: {pos: VERB}}  # REVIEW: CGCG 15.2-15.3; the vowel is ο before μ and ν (CGCG 11.19)
 - id: lexeme:ge
   pos: ADV
   postpositive: true
@@ -917,13 +917,14 @@ lexemes:
   - {form: ου, base: {endsIn: '{OS}*ν'}}  # REVIEW: rule:grc-second-neuter|gen-sg (CGCG 4.24)
 - id: lexeme:gignomai
   pos: VERB
-  classes: [second-aorist-middle]
+  classes: [second-aorist]
   gloss: {en: to become; to be born; to happen}
   form: -γῐ́γνομαι
+  cells: [{Voice: Mid}]  # REVIEW: a middle verb
   readings: {attic: γῐ́γνομαι}
   forms:
-  - {feats: {Aspect: Perf, Tense: Past}, stem: -γεν, status: listed, statement: {author: 'llm:claude@grc-rules-v1', status: draft}}
-  - {feats: {Tense: Fut}, stem: -γενη, status: listed, statement: {author: 'llm:claude@grc-rules-v1', status: draft}}
+  - {feats: {Aspect: Perf, Tense: Past, Voice: Mid}, stem: -γεν, status: listed, statement: {author: 'llm:claude@grc-rules-v1', status: draft}}
+  - {feats: {Tense: Fut, Voice: Mid}, stem: -γενη, status: listed, statement: {author: 'llm:claude@grc-rules-v1', status: draft}}
 - id: lexeme:glaukon
   pos: PROPN
   semantic: [person]  # REVIEW
@@ -1045,14 +1046,15 @@ lexemes:
 - id: lexeme:horao
   pos: VERB
   frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}}}  # REVIEW (katantra#8)
-  classes: [contract, future-middle, second-aorist]
+  classes: [contract, second-aorist]
   gloss: {en: 'to see, look'}
   notes: {en: 'ὅρα, "look!, see!", is its imperative.'}
   form: -ὁρᾰ́ω
+  cells: [{Tense: Pres}, {Tense: Past}, {Mood: Imp}, {VerbForm: Inf}, {VerbForm: Part}, {Tense: Fut, Voice: Mid}]  # REVIEW: its future is middle (CGCG 15.14, 15.40)
   forms:
   - {feats: {Aspect: Perf, Mood: Ind, Tense: Past}, stem: εἰδ, status: listed, statement: {author: 'llm:claude@grc-rules-v1', status: draft}}
   - {feats: {Aspect: Perf, Tense: Past}, stem: -ἰδ, status: listed, statement: {author: 'llm:claude@grc-rules-v1', status: draft}}
-  - {feats: {Tense: Fut}, stem: -ὀπ, status: listed, statement: {author: 'llm:claude@grc-rules-v1', status: draft}}
+  - {feats: {Tense: Fut, Voice: Mid}, stem: -ὀπ, status: listed, statement: {author: 'llm:claude@grc-rules-v1', status: draft}}
   - {feats: {Aspect: Imp, Mood: Ind, Tense: Past}, stem: ἑωρᾰ, status: listed, statement: {author: 'llm:claude@grc-rules-v1', status: draft}}
   allomorphs:
   - {spelled: {grc-Grek/polytonic: [ὁρῶ]}}
@@ -1098,52 +1100,72 @@ lexemes:
 - id: lexeme:imp.2pl
   realises: {Mood: Imp, Number: Plur, Person: '2', VerbForm: Fin}
   'on': {at: after, pos: [VERB, AUX], outside: ['lexeme:aor.stem']}
-  gloss: {en: 'a command to several people: -ετε, -εσθε (λέγετε, πορεύεσθε)'}
-  notes: {en: 'REVIEW: the present''s endings, as imp.2sg''s (CGCG 11.29).'}
+  gloss: {en: 'a command to several people: -ετε (χαίρετε); in the aorist -σατε'}
+  notes: {en: 'CGCG 11.29, 12.3, 13.4.'}
   allomorphs:
-  - {form: τε, after: {class: root-aorist, feats: {Aspect: Perf}}}  # REVIEW: the root aorist's (κατάβητε: CGCG 13.39-13.40)
-  - {form: εσθε, after: {class: second-aorist-middle, feats: {Aspect: Perf}}}  # REVIEW: the second aorist middle's, the present's ending on the aorist stem (γένεσθε, λάβεσθε: CGCG 13.28)
-  - {form: ετε, after: {class: second-aorist, feats: {Aspect: Perf}}}  # REVIEW: the second aorist's (προσέλθετε: CGCG 13.27)
-  - {form: ᾰτε, after: {class: liquid-aorist, feats: {Aspect: Perf}}}  # REVIEW: the liquid aorist's (μείνατε: CGCG 13.24-13.26)
-  - {form: ᾰσθε, after: {pos: VERB, feats: {Aspect: Perf}}, base: {ends: ομαι}}  # REVIEW: the aorist middle's (παιδεύσασθε: CGCG 13.5)
-  - {form: ᾰτε, after: {pos: VERB, feats: {Aspect: Perf}}}  # REVIEW: the aorist's (παιδεύσατε: CGCG 13.4)
-  - {form: εσθε, after: {pos: VERB}, base: {ends: ομαι}}  # REVIEW: rule:grc-imperative-middle|2pl (CGCG 11.29)
-  - {form: ετε, after: {pos: VERB}}  # REVIEW: rule:grc-imperative|2pl (CGCG 11.29)
+  - {form: 'τε', after: {endsIn: '[ηή]+?'}}  # REVIEW: the root aorist's (κατάβητε: CGCG 13.40)
+  - {form: 'τε', after: {endsIn: '+σᾰ+?'}}  # REVIEW: after the aorist's α (παιδεύσατε: CGCG 13.4)
+  - {form: 'τε', after: {endsIn: '+ᾰ+?'}}  # REVIEW: after the aorist's α (παιδεύσατε: CGCG 13.4)
+  - {form: 'ετε', after: {pos: VERB}}  # REVIEW: the present's and the second aorist's (παιδεύετε, προσέλθετε: CGCG 12.3, 13.27)
+- id: lexeme:imp.2pl.mid
+  realises: {Mood: Imp, Number: Plur, Person: '2', VerbForm: Fin, Voice: Mid}
+  'on': {at: after, pos: [VERB, AUX], outside: ['lexeme:aor.stem']}
+  gloss: {en: 'a command to several people, middle: -εσθε (πορεύεσθε); in the aorist -σασθε'}
+  notes: {en: 'CGCG 11.29, 12.3, 13.4.'}
+  allomorphs:
+  - {none: true, after: {endsIn: '[ηή]+?'}}  # REVIEW: an aorist on a long vowel has no middle (CGCG 13.39-13.40, 14.2)
+  - {form: 'σθε', after: {endsIn: '+σᾰ+?'}}  # REVIEW: after the aorist's α (παιδεύσασθε: CGCG 13.4)
+  - {form: 'σθε', after: {endsIn: '+ᾰ+?'}}  # REVIEW: after the aorist's α (παιδεύσασθε: CGCG 13.4)
+  - {form: 'εσθε', after: {pos: VERB}}  # REVIEW: the present's and the second aorist's (παιδεύεσθε, γένεσθε: CGCG 12.3, 13.28)
 - id: lexeme:imp.2sg
   realises: {Mood: Imp, Number: Sing, Person: '2', VerbForm: Fin}
   'on': {at: after, pos: [VERB, AUX], outside: ['lexeme:aor.stem']}
-  gloss: {en: 'a command to one person: -ε, -ου (λέγε, say!; πορεύου, go!)'}
-  notes: {en: 'REVIEW: the present''s endings (CGCG 11.29), and with aor.stem the aorist''s (πρόσελθε, παίδευσον).'}
+  gloss: {en: 'a command to one person: -ε (χαῖρε, πρόσελθε); in the aorist -σον (περίμεινον: -ον)'}
+  notes: {en: 'CGCG 11.29, 12.3, 13.4.'}
   allomorphs:
-  - {form: θῐ, after: {class: root-aorist, feats: {Aspect: Perf}}}  # REVIEW: the root aorist's (κατάβηθι: CGCG 13.39-13.40)
-  - {form: ου, after: {class: second-aorist-middle, feats: {Aspect: Perf}}}  # REVIEW: the second aorist middle's, the present's ending on the aorist stem, accented on it (ἀφικοῦ, γενοῦ: CGCG 13.28, 24.17)
-  - {form: ε, after: {class: second-aorist, feats: {Aspect: Perf}}}  # REVIEW: the second aorist's, the present's ending on the aorist stem (πρόσελθε: CGCG 13.27)
-  - {form: ον, after: {class: liquid-aorist, feats: {Aspect: Perf}}}  # REVIEW: the liquid aorist's (μεῖνον: CGCG 13.24-13.26)
-  - {form: αι, after: {pos: VERB, feats: {Aspect: Perf}}, base: {ends: ομαι}}  # REVIEW: the aorist middle's (παίδευσαι: CGCG 13.5)
-  - {form: ον, after: {pos: VERB, feats: {Aspect: Perf}}}  # REVIEW: the aorist's (παίδευσον: CGCG 13.4)
-  - {form: ου, after: {pos: VERB}, base: {ends: ομαι}}  # REVIEW: rule:grc-imperative-middle|2sg (CGCG 11.29)
-  - {form: ε, after: {pos: VERB}}  # REVIEW: rule:grc-imperative|2sg (CGCG 11.29)
+  - {form: 'τῐ', after: {endsIn: 'θη+?'}}  # REVIEW: after -θη-, where θ is not said twice (πορεύθητι: CGCG 14.2)
+  - {form: 'θῐ', after: {endsIn: '[ηή]+?'}}  # REVIEW: the root aorist's (κατάβηθι: CGCG 13.40)
+  - {form: 'ον', after: {endsIn: '+σᾰ+?'}}  # REVIEW: the sigmatic and liquid aorist's: it takes the α's place (παίδευσον: CGCG 13.4)
+  - {form: 'ον', after: {endsIn: '+ᾰ+?'}}  # REVIEW: the sigmatic and liquid aorist's: it takes the α's place (παίδευσον: CGCG 13.4)
+  - {form: 'ε', after: {pos: VERB}}  # REVIEW: the present's and the second aorist's (παίδευε, πρόσελθε: CGCG 12.3, 13.27)
+- id: lexeme:imp.2sg.mid
+  realises: {Mood: Imp, Number: Sing, Person: '2', VerbForm: Fin, Voice: Mid}
+  'on': {at: after, pos: [VERB, AUX], outside: ['lexeme:aor.stem']}
+  gloss: {en: 'a command to one person, middle: -ου (πορεύου); in the aorist -σαι'}
+  notes: {en: 'CGCG 11.29, 12.3, 13.4.'}
+  allomorphs:
+  - {none: true, after: {endsIn: '[ηή]+?'}}  # REVIEW: an aorist on a long vowel has no middle (CGCG 13.39-13.40, 14.2)
+  - {form: 'αι', after: {endsIn: '+σᾰ+?'}}  # REVIEW: the sigmatic aorist's: it takes the α's place (παίδευσαι: CGCG 13.4)
+  - {form: 'αι', after: {endsIn: '+ᾰ+?'}}  # REVIEW: the sigmatic aorist's: it takes the α's place (παίδευσαι: CGCG 13.4)
+  - {form: 'ου', after: {pos: VERB}}  # REVIEW: the present's and the second aorist's (παιδεύου, ἀφικοῦ: CGCG 12.3, 13.28)
 - id: lexeme:impf
   realises: {Aspect: Imp, Mood: Ind, Tense: Past, VerbForm: Fin}
   'on': {at: after, pos: [VERB, AUX]}
   requires: [Number, Person]
-  gloss: {en: 'the imperfect: was doing, used to do (ἔλεγον); no ending of its own'}
-  notes: {en: 'The augment ἐ- before the stem (ἔλεγον, ἤκουον) is a rule of the past indicative''s (rule:grc-augment), and the past endings say the person (CGCG 11.35-11.40, 12.3).'}
+  gloss: {en: 'the imperfect: was doing: ἐ- before the verb, ε or ο before the ending (ἔλεγον, ἔλεγες)'}
+  notes: {en: "REVIEW: Aspect=Imp and Tense=Past, as UD's PROIEL treebank tags it (the owner, 2026-12-04). The augment is a rule's (CGCG 11.35-11.42), the vowel the present's (CGCG 12.3-12.7)."}
   allomorphs:
-  - {form: '', after: {pos: VERB}}  # REVIEW: rule:grc-imperfect (CGCG 12.3, 12.8)
+  - {form: 'ε', after: {pos: VERB}}  # REVIEW: CGCG 12.3, 12.7; the vowel is ο before μ and ν (CGCG 11.19)
 - id: lexeme:inf
   realises: {VerbForm: Inf}
   'on': {at: after, pos: [VERB, AUX], outside: ['lexeme:aor.stem']}
-  gloss: {en: 'the infinitive: to do: -ειν, -εσθαι (λέγειν, to say; πορεύεσθαι, to go)'}
+  gloss: {en: 'the infinitive: to do: -ειν (λέγειν); in the aorist -σαι'}
+  notes: {en: 'CGCG 11.31, 12.3, 13.4.'}
   allomorphs:
-  - {form: ναι, after: {class: root-aorist, feats: {Aspect: Perf}}}  # REVIEW: the root aorist's (καταβῆναι: CGCG 13.39-13.40)
-  - {form: εσθαι, after: {class: second-aorist-middle, feats: {Aspect: Perf}}}  # REVIEW: the second aorist middle's (γενέσθαι: CGCG 13.28)
-  - {form: ειν, after: {class: second-aorist, feats: {Aspect: Perf}}}  # REVIEW: the second aorist's (προσελθεῖν: CGCG 13.27)
-  - {form: αι, after: {class: liquid-aorist, feats: {Aspect: Perf}}}  # REVIEW: the liquid aorist's (περιμεῖναι: CGCG 13.24-13.26)
-  - {form: ᾰσθαι, after: {pos: VERB, feats: {Aspect: Perf}}, base: {ends: ομαι}}  # REVIEW: the aorist middle's (παιδεύσασθαι: CGCG 13.5)
-  - {form: αι, after: {pos: VERB, feats: {Aspect: Perf}}}  # REVIEW: the aorist's (παιδεῦσαι: CGCG 13.4)
-  - {form: εσθαι, after: {pos: VERB}, base: {ends: ομαι}}  # REVIEW: rule:grc-infinitive-middle|present (CGCG 11.32)
-  - {form: ειν, after: {pos: VERB}}  # REVIEW: rule:grc-infinitive|present (CGCG 11.31)
+  - {form: 'ναι', after: {endsIn: '[ηή]+?'}}  # REVIEW: the root aorist's (καταβῆναι: CGCG 13.40)
+  - {form: 'αι', after: {endsIn: '+σᾰ+?'}}  # REVIEW: the sigmatic and liquid aorist's: it takes the α's place (παιδεῦσαι, περιμεῖναι: CGCG 13.4)
+  - {form: 'αι', after: {endsIn: '+ᾰ+?'}}  # REVIEW: the sigmatic and liquid aorist's: it takes the α's place (παιδεῦσαι, περιμεῖναι: CGCG 13.4)
+  - {form: 'ειν', after: {pos: VERB}}  # REVIEW: the present's and the second aorist's (παιδεύειν, προσελθεῖν: CGCG 12.3, 13.27)
+- id: lexeme:inf.mid
+  realises: {VerbForm: Inf, Voice: Mid}
+  'on': {at: after, pos: [VERB, AUX], outside: ['lexeme:aor.stem']}
+  gloss: {en: 'the infinitive, middle: -εσθαι (πορεύεσθαι, to go); in the aorist -σασθαι'}
+  notes: {en: 'CGCG 11.31, 12.3, 13.4.'}
+  allomorphs:
+  - {none: true, after: {endsIn: '[ηή]+?'}}  # REVIEW: an aorist on a long vowel has no middle (CGCG 13.39-13.40, 14.2)
+  - {form: 'σθαι', after: {endsIn: '+σᾰ+?'}}  # REVIEW: after the aorist's α (παιδεύσασθαι: CGCG 13.4)
+  - {form: 'σθαι', after: {endsIn: '+ᾰ+?'}}  # REVIEW: after the aorist's α (παιδεύσασθαι: CGCG 13.4)
+  - {form: 'εσθαι', after: {pos: VERB}}  # REVIEW: the present's and the second aorist's (παιδεύεσθαι, γενέσθαι: CGCG 12.3, 13.28)
 - id: lexeme:isos
   pos: ADJ
   gloss: {en: 'equal, the same (as: with the dative)'}
@@ -1166,13 +1188,14 @@ lexemes:
 - id: lexeme:katabaino
   pos: VERB
   frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal]}, obl: {pos: [NOUN, PROPN], case: ['lexeme:eis', 'lexeme:epi', 'lexeme:pros', 'lexeme:ek'], expects: [person, place, nature, event]}}  # REVIEW (katantra#8)
-  classes: [future-middle, root-aorist]
+  classes: [root-aorist]
   gloss: {en: 'to go down (from Athens to the sea, from the hills to the plain)'}
   notes: {en: 'κατέβην, "I went down", is its aorist: one journey, told as done.'}
   form: κᾰτᾰ-βαίνω
+  cells: [{Tense: Pres}, {Tense: Past}, {Mood: Imp}, {VerbForm: Inf}, {VerbForm: Part}, {Tense: Fut, Voice: Mid}]  # REVIEW: its future is middle (CGCG 15.14, 15.40)
   forms:
   - {feats: {Aspect: Perf, Tense: Past}, stem: κᾰτᾰ-βη, status: listed, statement: {author: 'llm:claude@grc-rules-v1', status: draft}}
-  - {feats: {Tense: Fut}, stem: κᾰτᾰ-βη, status: listed, statement: {author: 'llm:claude@grc-rules-v1', status: draft}}
+  - {feats: {Tense: Fut, Voice: Mid}, stem: κᾰτᾰ-βη, status: listed, statement: {author: 'llm:claude@grc-rules-v1', status: draft}}
 - id: lexeme:katameno
   pos: VERB
   frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal]}}  # REVIEW (katantra#8)
@@ -1239,12 +1262,13 @@ lexemes:
 - id: lexeme:manthano
   pos: VERB
   frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}, expects: [text, saying, event]}}  # REVIEW (katantra#8)
-  classes: [future-middle, second-aorist]
+  classes: [second-aorist]
   gloss: {en: to learn; to understand}
   form: -μᾰνθᾰ́νω
+  cells: [{Tense: Pres}, {Tense: Past}, {Mood: Imp}, {VerbForm: Inf}, {VerbForm: Part}, {Tense: Fut, Voice: Mid}]  # REVIEW: its future is middle (CGCG 15.14, 15.40)
   forms:
   - {feats: {Aspect: Perf, Tense: Past}, stem: -μᾰθ, status: listed, statement: {author: 'llm:claude@grc-rules-v1', status: draft}}
-  - {feats: {Tense: Fut}, stem: -μᾰθη, status: listed, statement: {author: 'llm:claude@grc-rules-v1', status: draft}}
+  - {feats: {Tense: Fut, Voice: Mid}, stem: -μᾰθη, status: listed, statement: {author: 'llm:claude@grc-rules-v1', status: draft}}
 - id: lexeme:masc
   realises: {Gender: Masc}
   'on': {at: after, pos: [NOUN]}
@@ -1294,13 +1318,6 @@ lexemes:
   forms:
   - {feats: {Case: Dat, Number: Plur}, form: μητρᾰ́σῐ(ν), status: listed, statement: {author: 'llm:claude@grc-rules-v1', status: draft}}
   - {feats: {Case: Voc, Number: Sing}, form: μῆτερ, status: listed, statement: {author: 'llm:claude@grc-rules-v1', status: draft}}
-- id: lexeme:mid
-  realises: {Voice: Mid}
-  'on': {at: after, pos: [VERB], has: {Tense: Pres}}
-  gloss: {en: 'the middle-passive: the middle endings on an active verb (-ονται)'}
-  notes: {en: 'REVIEW: the course tags Voice=Mid only where an active verb takes the middle endings; a verb cited in -ομαι takes them of itself (CGCG 12.4).'}
-  allomorphs:
-  - {form: ''}  # REVIEW: rule:grc-present-mp: the person's middle ending says it (CGCG 12.4)
 - id: lexeme:mn.dat
   realises: {Case: Dat, Gender: 'Masc,Neut', Number: Sing}
   'on': {at: after, pos: [ADJ, DET, PRON], outside: [Degree], or: [{pos: [VERB], has: {VerbForm: Part}}]}
@@ -1515,6 +1532,7 @@ lexemes:
   gloss: {en: to know}
   notes: {en: 'οἶδα is a perfect ("I have seen, and so know") used as a present: οἶδα I know, οἶσθα you know; to know εἰδέναι, knowing εἰδώς. REVIEW: tagged by form, as the treebanks tag it: οἶδα and οἶσθα are both perfects (the owner, 2026-12-20, #266; CGCG 18.23).'}
   form: οἶδᾰ
+  cells: [{Voice: Act}]  # REVIEW: every form it has here is stored, and active
   forms:
   - {feats: {Aspect: Perf, Mood: Ind, Number: Sing, Person: '1', VerbForm: Fin}, lacks: [Tense], form: οἶδᾰ, status: listed, statement: {author: 'llm:claude@grc-rules-v1', status: draft}}
   - {feats: {Aspect: Perf, Mood: Ind, Number: Sing, Person: '2', VerbForm: Fin}, lacks: [Tense], form: οἶσθᾰ, status: listed, statement: {author: 'llm:claude@grc-rules-v1', status: draft}}
@@ -1550,9 +1568,10 @@ lexemes:
   classes: [root-aorist]
   gloss: {en: 'to think, suppose, believe'}
   form: -οἴομαι
+  cells: [{Voice: Mid}]  # REVIEW: a middle verb, whose aorist, stored, has the active endings (CGCG 14.2)
   forms:
   - {feats: {Aspect: Perf, Tense: Past}, stem: -οἰηθη, status: listed, statement: {author: 'llm:claude@grc-rules-v1', status: draft}}
-  - {feats: {Tense: Fut}, stem: -οἰη, status: listed, statement: {author: 'llm:claude@grc-rules-v1', status: draft}}
+  - {feats: {Tense: Fut, Voice: Mid}, stem: -οἰη, status: listed, statement: {author: 'llm:claude@grc-rules-v1', status: draft}}
 - id: lexeme:onoma
   pos: NOUN
   semantic: [saying]  # REVIEW
@@ -1652,6 +1671,7 @@ lexemes:
   frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}}}  # REVIEW (katantra#8)
   gloss: {en: 'to be here, be present'}
   form: πᾰ́ρ-ειμῐ
+  cells: [{Voice: Act}]  # REVIEW: every form it has here is stored, and active
   forms:
   - {feats: {Mood: Ind, Number: Sing, Person: '1', Tense: Pres, VerbForm: Fin}, form: πᾰ́ρειμῐ, status: listed, statement: {author: 'llm:claude@grc-rules-v1', status: draft}}
   - {feats: {Mood: Ind, Number: Sing, Person: '2', Tense: Pres, VerbForm: Fin}, form: πᾰ́ρει, status: listed, statement: {author: 'llm:claude@grc-rules-v1', status: draft}}
@@ -1739,6 +1759,7 @@ lexemes:
   gloss: {en: to say}
   notes: {en: 'ἔφη, "he said" or "she said", often stands inside the words it reports: οὗτος, ἔφη, ὄπισθεν προσέρχεται.'}
   form: φημί
+  cells: [{Voice: Act}]  # REVIEW: every form it has here is stored, and active
   forms:
   - {feats: {Aspect: Imp, Mood: Ind, Number: Sing, Person: '3', Tense: Past, VerbForm: Fin}, form: ἔφη, status: listed, statement: {author: 'llm:claude@grc-rules-v1', status: draft}}
 - id: lexeme:philos
@@ -1784,6 +1805,7 @@ lexemes:
   gloss: {en: 'to go, travel, walk'}
   notes: {en: 'A middle verb: its endings are -ομαι, -ῃ (or -ει), -εται, but it means a plain "I go".'}
   form: -πορεύομαι
+  cells: [{Voice: Mid}]  # REVIEW: a middle verb, whose aorist, stored, has the active endings (CGCG 14.2)
   forms:
   - {feats: {Aspect: Perf, Tense: Past}, stem: -πορευθη, status: listed, statement: {author: 'llm:claude@grc-rules-v1', status: draft}}
 - id: lexeme:pothen
@@ -1800,10 +1822,10 @@ lexemes:
   realises: {Mood: Ind, Tense: Pres, VerbForm: Fin}
   'on': {at: after, pos: [VERB, AUX]}
   requires: [Number, Person]
-  gloss: {en: 'the present: no ending of its own (λέγω, λέγεις)'}
-  notes: {en: 'The person''s ending says it: λέγω, λέγεις, λέγει; πορεύομαι, πορεύῃ, πορεύεται (CGCG 12.3-12.7).'}
+  gloss: {en: 'the present: ε or ο before the ending (λέγετε, λέγομεν); -ω, -εις, -ει take its place'}
+  notes: {en: 'The thematic vowel (CGCG 11.18-11.19, 12.3-12.7): λέγ-ο-μεν, λέγ-ε-τε, πορεύ-ε-ται.'}
   allomorphs:
-  - {form: '', after: {pos: VERB}}  # REVIEW: rule:grc-present (CGCG 12.3, 12.7)
+  - {form: 'ε', after: {pos: VERB}}  # REVIEW: CGCG 12.3, 12.7; the vowel is ο before μ and ν (CGCG 11.19)
 - id: lexeme:presbyteros
   pos: ADJ
   gloss: {en: 'older, the elder'}
@@ -1827,6 +1849,7 @@ lexemes:
   gloss: {en: 'to come up to, come near'}
   notes: {en: 'πρόσελθε, "come here!", is its aorist imperative: one act of coming, not a habit.'}
   form: προσ-έρχομαι
+  cells: [{Mood: Ind, Tense: Pres, VerbForm: Fin, Voice: Mid}, {Voice: Act}]  # REVIEW: middle in the present indicative alone: its aorist, and the forms of εἶμι that serve as its future, imperfect, command and infinitive, are stored, and active (CGCG 22.9)
   forms:
   - {feats: {Aspect: Perf, Tense: Past}, stem: προσ-ελθ, status: listed, statement: {author: 'llm:claude@grc-rules-v1', status: draft}}
   - {feats: {Mood: Ind, Number: Sing, Person: '1', Tense: Fut, VerbForm: Fin}, form: πρόσειμῐ, status: listed, statement: {author: 'llm:claude@grc-rules-v1', status: draft}}
@@ -1905,7 +1928,7 @@ lexemes:
   forms:
   - {feats: {Aspect: Perf, Tense: Past}, stem: σῠν-τᾰρᾰχ, status: listed, statement: {author: 'llm:claude@grc-rules-v1', status: draft}}
   - {feats: {Tense: Fut}, stem: σῠν-τᾰρᾰχ, status: listed, statement: {author: 'llm:claude@grc-rules-v1', status: draft}}
-  - {feats: {Aspect: Perf, Mood: Ind, Number: Sing, Person: '2', VerbForm: Fin}, lacks: [Tense], form: σῠντετᾰ́ρᾰξαι, status: listed, statement: {author: 'llm:claude@grc-rules-v1', status: draft}}
+  - {feats: {Aspect: Perf, Mood: Ind, Number: Sing, Person: '2', VerbForm: Fin, Voice: Mid}, lacks: [Tense], form: σῠντετᾰ́ρᾰξαι, status: listed, statement: {author: 'llm:claude@grc-rules-v1', status: draft}}
 - id: lexeme:tacha
   pos: ADV
   gloss: {en: soon; quickly}
@@ -1954,12 +1977,12 @@ lexemes:
 - id: lexeme:theo
   pos: VERB
   frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal]}}  # REVIEW (katantra#8)
-  classes: [future-middle]
   gloss: {en: to run}
   form: -θέω
+  cells: [{Tense: Pres}, {Tense: Past}, {Mood: Imp}, {VerbForm: Inf}, {VerbForm: Part}, {Tense: Fut, Voice: Mid}]  # REVIEW: its future is middle (CGCG 15.14, 15.40)
   forms:
   - {feats: {Aspect: Perf, Tense: Past}, stem: -θευ, status: listed, statement: {author: 'llm:claude@grc-rules-v1', status: draft}}
-  - {feats: {Tense: Fut}, stem: -θευ, status: listed, statement: {author: 'llm:claude@grc-rules-v1', status: draft}}
+  - {feats: {Tense: Fut, Voice: Mid}, stem: -θευ, status: listed, statement: {author: 'llm:claude@grc-rules-v1', status: draft}}
 - id: lexeme:theos
   pos: NOUN
   semantic: [person]  # REVIEW

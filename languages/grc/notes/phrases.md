@@ -78,16 +78,16 @@ a grave before the next word is the course's, not the rules' (#226).
 
 | subject | | the phrase | the verb |
 |---|---|---|---|
-| ἐγώ | I | <bdi lang="grc">ἐγώ ἔλεγον</bdi> | **lego** + impf + 1sg |
-| σύ | you (one) | <bdi lang="grc">σύ ἔλεγες</bdi> | **lego** + impf + 2sg (in place of 1sg) |
-| αὐτός | he (himself) | <bdi lang="grc">αὐτός ἔλεγεν</bdi> | **lego** + impf + 3sg (in place of 1sg) |
-| οὗτος | this man, he | <bdi lang="grc">οὗτος ἔλεγεν</bdi> | **lego** + impf + 3sg (in place of 1sg) |
+| ἐγώ | I | <bdi lang="grc">ἐγώ ἔλεγον</bdi> | **lego** + impf + 1sg.past (in place of 1sg) |
+| σύ | you (one) | <bdi lang="grc">σύ ἔλεγες</bdi> | **lego** + impf + 2sg.past (in place of 1sg) |
+| αὐτός | he (himself) | <bdi lang="grc">αὐτός ἔλεγεν</bdi> | **lego** + impf + 3sg.past (in place of 1sg) |
+| οὗτος | this man, he | <bdi lang="grc">οὗτος ἔλεγεν</bdi> | **lego** + impf + 3sg.past (in place of 1sg) |
 | ἡμεῖς | we | <bdi lang="grc">ἡμεῖς ἐλέγομεν</bdi> | **lego** + impf + 1pl (in place of 1sg) |
 | ὑμεῖς | you (several) | <bdi lang="grc">ὑμεῖς ἐλέγετε</bdi> | **lego** + impf + 2pl (in place of 1sg) |
-| οὗτοι | these men, they | <bdi lang="grc">οὗτοι ἔλεγον</bdi> | **lego** + impf + 3pl (in place of 1sg) |
-| πατήρ | father | <bdi lang="grc">πατήρ ἔλεγεν</bdi> | **lego** + impf + 3sg (in place of 1sg) |
-| παῖδες | children | <bdi lang="grc">παῖδες ἔλεγον</bdi> | **lego** + impf + 3pl (in place of 1sg) |
-| παιδίον | baby (neuter) | <bdi lang="grc">παιδίον ἔλεγεν</bdi> | **lego** + impf + 3sg (in place of 1sg) |
+| οὗτοι | these men, they | <bdi lang="grc">οὗτοι ἔλεγον</bdi> | **lego** + impf + 3pl.past (in place of 1sg) |
+| πατήρ | father | <bdi lang="grc">πατήρ ἔλεγεν</bdi> | **lego** + impf + 3sg.past (in place of 1sg) |
+| παῖδες | children | <bdi lang="grc">παῖδες ἔλεγον</bdi> | **lego** + impf + 3pl.past (in place of 1sg) |
+| παιδίον | baby (neuter) | <bdi lang="grc">παιδίον ἔλεγεν</bdi> | **lego** + impf + 3sg.past (in place of 1sg) |
 
 ## The noun phrase: the article takes the noun's values
 
@@ -178,16 +178,16 @@ sentence's tokens.
 |---|---|---|---|
 | s.01.16: the verb's ending marks its subject | `tis,ms.nom *eimi,pres,2sg *sy,nom` | 3 → 2 nsubj |  |
 | s.01.22: a pronoun subject before its verb | <bdi lang="grc">ἐγώ εἰμί</bdi> | 1 → 2 nsubj |  |
-| s.10.27: a subject two verbs would take: unsettled | <bdi lang="grc">ἐγώ δέ ὥσπερ οὖν οὐ οἶδα οὐδέ οἴομαι</bdi> | none | 1: 6 nsubj or 8 nsubj |
+| s.10.27: a subject two verbs would take: unsettled | `*ego,nom de hosper oun ou *oida,perf,1sg oude *oiomai,pres,1sg` | 1 → 6 nsubj |  |
 | s.02.20: a noun subject, its case and number in one lexeme | `ho,ms.nom *pater,nom.sg *hyios,acc.sg *echo,pres,3sg` | 2 → 4 nsubj, 3 → 4 obj |  |
 | s.08.28: two nominatives beside εἰμί: the one with the article is described | `ho,ms.nom *asklepios,nom.sg *theos,nom.sg *eimi,pres,3sg` | 2 → 4 nsubj, 3 → 4 xcomp |  |
 | s.02.11: two nominatives with no article: the name is described | <bdi lang="grc">Ξανθίππη μήτηρ ἐστίν</bdi> | 1 → 3 nsubj, 2 → 3 xcomp |  |
 | s.01.44: two joined by a conjunction: unsettled | <bdi lang="grc">ἡμέρα ἐστίν ἤ νύξ</bdi> | none | 1: 2 nsubj; 4: 2 nsubj |
 | s.10.285: a neuter plural fits both slots of εἰμί and agrees in neither: no predicate | `ho,np.dir *oikidion,dir.pl entautha *eimi,pres,3sg` | none |  |
-| s.10.43: a nominative beside a neuter's Acc,Nom,Voc: the nominative alone is the subject | `ho,fs.nom *meter,nom.sg ho,ns.dir *paidion,dir.sg *thelazo,aor,3sg` | 2 → 5 nsubj |  |
+| s.10.43: a nominative beside a neuter's Acc,Nom,Voc: the nominative alone is the subject | `ho,fs.nom *meter,nom.sg ho,ns.dir *paidion,dir.sg *thelazo,aor,3sg` | none |  |
 | frame-obj: the object by its case | <bdi lang="grc">ὁρῶ τήν οἰκίαν</bdi> | 3 → 1 obj |  |
 | frame-dative: whom one tells stands in the dative | <bdi lang="grc">λέγω τῷ πολίτῃ</bdi> | 3 → 1 iobj |  |
-| frame-where: where to, by its preposition | <bdi lang="grc">εἰς Πειραιᾶ κατέβην</bdi> | 2 → 3 obl |  |
+| frame-where: where to, by its preposition | `eis *peiraieus,acc.sg *katabaino,aor,1sg` | none |  |
 
 ## Left out, and left unmarked
 

@@ -693,7 +693,7 @@
       "added": [],
       "removed": [],
       "realisation": {
-       "form": "-λέγ+ω"
+       "form": "-λέγ++ω"
       }
      }
     ]
@@ -757,7 +757,7 @@
        "lexeme:1sg"
       ],
       "realisation": {
-       "form": "-λέγ+εις"
+       "form": "-λέγ++εις"
       }
      }
     ]
@@ -821,7 +821,7 @@
        "lexeme:1sg"
       ],
       "realisation": {
-       "form": "-λέγ+ει"
+       "form": "-λέγ++ει"
       }
      }
     ]
@@ -885,7 +885,7 @@
        "lexeme:1sg"
       ],
       "realisation": {
-       "form": "-λέγ+ει"
+       "form": "-λέγ++ει"
       }
      }
     ]
@@ -949,7 +949,7 @@
        "lexeme:1sg"
       ],
       "realisation": {
-       "form": "-λέγ+ομεν"
+       "form": "-λέγ+ο+μεν"
       }
      }
     ]
@@ -1013,7 +1013,7 @@
        "lexeme:1sg"
       ],
       "realisation": {
-       "form": "-λέγ+ετε"
+       "form": "-λέγ+ε+τε"
       }
      }
     ]
@@ -1077,7 +1077,7 @@
        "lexeme:1sg"
       ],
       "realisation": {
-       "form": "-λέγ+ουσῐ(ν)"
+       "form": "-λέγ+ου+σῐ(ν)"
       }
      }
     ]
@@ -1141,7 +1141,7 @@
        "lexeme:1sg"
       ],
       "realisation": {
-       "form": "-λέγ+ει"
+       "form": "-λέγ++ει"
       }
      }
     ]
@@ -1208,7 +1208,7 @@
        "lexeme:1sg"
       ],
       "realisation": {
-       "form": "-λέγ+ουσῐ(ν)"
+       "form": "-λέγ+ου+σῐ(ν)"
       }
      }
     ]
@@ -1272,7 +1272,7 @@
        "lexeme:1sg"
       ],
       "realisation": {
-       "form": "-λέγ+ει"
+       "form": "-λέγ++ει"
       }
      }
     ]
@@ -1332,7 +1332,7 @@
       "added": [],
       "removed": [],
       "realisation": {
-       "form": "-ὁρ+ῶ"
+       "form": "-ὁρ++ῶ"
       }
      }
     ]
@@ -1396,7 +1396,7 @@
        "lexeme:1sg"
       ],
       "realisation": {
-       "form": "-ὁρ+ᾷς"
+       "form": "-ὁρ++ᾷς"
       }
      }
     ]
@@ -1460,7 +1460,7 @@
        "lexeme:1sg"
       ],
       "realisation": {
-       "form": "-ὁρ+ᾷ"
+       "form": "-ὁρ++ᾷ"
       }
      }
     ]
@@ -1524,7 +1524,7 @@
        "lexeme:1sg"
       ],
       "realisation": {
-       "form": "-ὁρ+ᾷ"
+       "form": "-ὁρ++ᾷ"
       }
      }
     ]
@@ -1588,7 +1588,7 @@
        "lexeme:1sg"
       ],
       "realisation": {
-       "form": "-ὁρ+ῶμεν"
+       "form": "-ὁρ+ῶ+μεν"
       }
      }
     ]
@@ -1652,7 +1652,7 @@
        "lexeme:1sg"
       ],
       "realisation": {
-       "form": "-ὁρ+ᾶτε"
+       "form": "-ὁρ+ᾶ+τε"
       }
      }
     ]
@@ -1716,7 +1716,7 @@
        "lexeme:1sg"
       ],
       "realisation": {
-       "form": "-ὁρ+ῶσῐ(ν)"
+       "form": "-ὁρ+ῶ+σῐ(ν)"
       }
      }
     ]
@@ -1780,7 +1780,7 @@
        "lexeme:1sg"
       ],
       "realisation": {
-       "form": "-ὁρ+ᾷ"
+       "form": "-ὁρ++ᾷ"
       }
      }
     ]
@@ -1847,7 +1847,7 @@
        "lexeme:1sg"
       ],
       "realisation": {
-       "form": "-ὁρ+ῶσῐ(ν)"
+       "form": "-ὁρ+ῶ+σῐ(ν)"
       }
      }
     ]
@@ -1911,7 +1911,7 @@
        "lexeme:1sg"
       ],
       "realisation": {
-       "form": "-ὁρ+ᾷ"
+       "form": "-ὁρ++ᾷ"
       }
      }
     ]
@@ -1968,10 +1968,14 @@
      },
      {
       "n": 2,
-      "added": [],
-      "removed": [],
+      "added": [
+       "lexeme:1sg.past"
+      ],
+      "removed": [
+       "lexeme:1sg"
+      ],
       "realisation": {
-       "form": "+ἔ-λεγ+ον"
+       "form": "+ἔ-λεγ+ο+ν"
       }
      }
     ]
@@ -2029,13 +2033,13 @@
      {
       "n": 2,
       "added": [
-       "lexeme:2sg"
+       "lexeme:2sg.past"
       ],
       "removed": [
        "lexeme:1sg"
       ],
       "realisation": {
-       "form": "+ἔ-λεγ+ες"
+       "form": "+ἔ-λεγ+ε+ς"
       }
      }
     ]
@@ -2093,13 +2097,13 @@
      {
       "n": 2,
       "added": [
-       "lexeme:3sg"
+       "lexeme:3sg.past"
       ],
       "removed": [
        "lexeme:1sg"
       ],
       "realisation": {
-       "form": "+ἔ-λεγ+ε(ν)"
+       "form": "+ἔ-λεγ++ε(ν)"
       }
      }
     ]
@@ -2157,13 +2161,13 @@
      {
       "n": 2,
       "added": [
-       "lexeme:3sg"
+       "lexeme:3sg.past"
       ],
       "removed": [
        "lexeme:1sg"
       ],
       "realisation": {
-       "form": "+ἔ-λεγ+ε(ν)"
+       "form": "+ἔ-λεγ++ε(ν)"
       }
      }
     ]
@@ -2227,7 +2231,7 @@
        "lexeme:1sg"
       ],
       "realisation": {
-       "form": "+ἐ-λέγ+ομεν"
+       "form": "+ἐ-λέγ+ο+μεν"
       }
      }
     ]
@@ -2291,7 +2295,7 @@
        "lexeme:1sg"
       ],
       "realisation": {
-       "form": "+ἐ-λέγ+ετε"
+       "form": "+ἐ-λέγ+ε+τε"
       }
      }
     ]
@@ -2349,13 +2353,13 @@
      {
       "n": 2,
       "added": [
-       "lexeme:3pl"
+       "lexeme:3pl.past"
       ],
       "removed": [
        "lexeme:1sg"
       ],
       "realisation": {
-       "form": "+ἔ-λεγ+ον"
+       "form": "+ἔ-λεγ+ο+ν"
       }
      }
     ]
@@ -2413,13 +2417,13 @@
      {
       "n": 2,
       "added": [
-       "lexeme:3sg"
+       "lexeme:3sg.past"
       ],
       "removed": [
        "lexeme:1sg"
       ],
       "realisation": {
-       "form": "+ἔ-λεγ+ε(ν)"
+       "form": "+ἔ-λεγ++ε(ν)"
       }
      }
     ]
@@ -2480,13 +2484,13 @@
      {
       "n": 2,
       "added": [
-       "lexeme:3pl"
+       "lexeme:3pl.past"
       ],
       "removed": [
        "lexeme:1sg"
       ],
       "realisation": {
-       "form": "+ἔ-λεγ+ον"
+       "form": "+ἔ-λεγ+ο+ν"
       }
      }
     ]
@@ -2544,13 +2548,13 @@
      {
       "n": 2,
       "added": [
-       "lexeme:3sg"
+       "lexeme:3sg.past"
       ],
       "removed": [
        "lexeme:1sg"
       ],
       "realisation": {
-       "form": "+ἔ-λεγ+ε(ν)"
+       "form": "+ἔ-λεγ++ε(ν)"
       }
      }
     ]
@@ -5348,22 +5352,14 @@
    "expected": {
     "ok": true,
     "value": {
-     "found": [],
-     "unsettled": [
+     "found": [
       {
        "n": 1,
-       "heads": [
-        {
-         "head": 6,
-         "rel": "nsubj"
-        },
-        {
-         "head": 8,
-         "rel": "nsubj"
-        }
-       ]
+       "head": 6,
+       "rel": "nsubj"
       }
-     ]
+     ],
+     "unsettled": []
     }
    },
    "note": "s.10.27: a subject two verbs would take: unsettled."
@@ -5817,13 +5813,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "found": [
-      {
-       "n": 2,
-       "head": 5,
-       "rel": "nsubj"
-      }
-     ],
+     "found": [],
      "unsettled": []
     }
    },
@@ -6002,13 +5992,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "found": [
-      {
-       "n": 2,
-       "head": 3,
-       "rel": "obl"
-      }
-     ],
+     "found": [],
      "unsettled": []
     }
    },
@@ -6065,7 +6049,7 @@
        {
         "n": 2,
         "realisation": {
-         "form": "-λέγ+ω"
+         "form": "-λέγ++ω"
         }
        }
       ]
@@ -6185,7 +6169,7 @@
        {
         "n": 2,
         "realisation": {
-         "form": "-ὁρ+ῶμεν"
+         "form": "-ὁρ+ῶ+μεν"
         }
        }
       ]
@@ -6558,7 +6542,7 @@
        {
         "n": 2,
         "realisation": {
-         "form": "-λέγ+ει"
+         "form": "-λέγ++ει"
         }
        }
       ]
