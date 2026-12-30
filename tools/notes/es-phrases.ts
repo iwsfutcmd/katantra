@@ -10,7 +10,7 @@ import { readFileSync } from "node:fs";
 import { resolve } from "node:path";
 import type { LanguageDeclaration, Lexicon } from "../../engine/src/index.ts";
 import { parse } from "yaml";
-import { compileLanguage, compileSpeller, findHeads, phraseVariants, putsAt, realisePhrase, spell, swapsAt, type PhraseRealisedWord, type PhraseWord } from "../../engine/src/index.ts";
+import { compileLanguage, compileSpeller, disagreements, findHeads, phraseVariants, putsAt, realisePhrase, spell, swapsAt, type PhraseRealisedWord, type PhraseWord } from "../../engine/src/index.ts";
 import { readOrthography, writeNote, writeVectors } from "../sources.ts";
 
 const ROOT = resolve(import.meta.dirname, "../..");
@@ -246,6 +246,26 @@ for (const [id, spec, why] of FOUND) {
 }
 
 out += `
+## An adjective its article refuses
+
+Between an article or a preposition and its noun an adjective can only be the noun's, and core \`disagreements\` names one
+those two refuse. A noun there may be another's.
+
+| the words | refused |
+|---|---|
+`;
+for (const [id, spec, why] of [
+  ["masc-after-la", "*el,fem,sg *bueno,masc,sg *casa,sg", "la buen casa: a masculine adjective"],
+  ["fem-after-la", "*el,fem,sg *bueno,fem,sg *casa,sg", "la buena casa"],
+  ["noun-between", "*el,masc,sg *fin,sg de *semana,sg", "el fin de semana: el is fin's"],
+] as const) {
+  const words = parsePhrase(spec);
+  const r = disagreements(lang.value, words, { spellings: false });
+  vectors.push({ id: `disagreements/es/${id}`, op: "disagreements", args: { lang: "es", words, spellings: false }, expected: r, note: `${id}: ${why}.` });
+  out += `| ${why} | ${r.map((x) => `word ${String(x.n)}, ${x.rel} of ${String(x.head)}`).join("; ") || "none"} |\n`;
+}
+
+out += `
 ## Left out
 
 What the prompt does not decide, the learner may choose (ADR 0085): the phrase says what a sentence may leave out (core
@@ -383,7 +403,7 @@ for (const [id, spec, n, offered, why] of PUTS) {
 writeNote("es", "phrases", out);
 writeVectors("realise-es-phrases", {
       $comment:
-        "Cuban Spanish subjects marking their person and number on their verb, determiners and adjectives agreeing with their noun (merging across words: `marks`, `agrees`), a noun or adjective said of the subject taking its number unless it is a group noun (`notSemantic`), heads found by the merge (`find-heads`), and a pronoun subject left out, never one with words of its own (`phrase-variants`, `drop`), and a subject swapped, never for a clitic, remaking what is said of it (`phrase-swaps`), and another noun in a noun's place, one that nothing determines only within its class (`phrase-puts`, `bare`); languages/es/notes/phrases.md, written with these by tools/notes/es-phrases.ts. Every form is REVIEW.",
+        "Cuban Spanish subjects marking their person and number on their verb, determiners and adjectives agreeing with their noun (merging across words: `marks`, `agrees`), a noun or adjective said of the subject taking its number unless it is a group noun (`notSemantic`), heads found by the merge (`find-heads`), an adjective its article refuses (`disagreements`), and a pronoun subject left out, never one with words of its own (`phrase-variants`, `drop`), and a subject swapped, never for a clitic, remaking what is said of it (`phrase-swaps`), and another noun in a noun's place, one that nothing determines only within its class (`phrase-puts`, `bare`); languages/es/notes/phrases.md, written with these by tools/notes/es-phrases.ts. Every form is REVIEW.",
       vectors,
     });
 console.log(`${String(vectors.length)} vectors`);

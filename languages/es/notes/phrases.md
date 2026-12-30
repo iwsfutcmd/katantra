@@ -200,6 +200,17 @@ a course sentence's tokens.
 | frame-title: a name after a noun stands under its preposition too | <bdi lang="es-Latn-CU">yo voy con doña Ofelia</bdi> | 1 → 2 nsubj |  |
 | frame-list: so does a list | <bdi lang="es-Latn-CU">yo hago sofrito con ajo y cebolla</bdi> | 1 → 2 nsubj, 3 → 2 obj |  |
 
+## An adjective its article refuses
+
+Between an article or a preposition and its noun an adjective can only be the noun's, and core `disagreements` names one
+those two refuse. A noun there may be another's.
+
+| the words | refused |
+|---|---|
+| la buen casa: a masculine adjective | word 2, amod of 3 |
+| la buena casa | none |
+| el fin de semana: el is fin's | none |
+
 ## Left out
 
 What the prompt does not decide, the learner may choose (ADR 0085): the phrase says what a sentence may leave out (core

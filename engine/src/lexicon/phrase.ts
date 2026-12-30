@@ -788,14 +788,16 @@ export interface Disagreement {
 
 /** The relations that open a noun's phrase from its far side: what stands between such a word and the noun is the noun's. */
 const OPENS_PHRASE = ["det", "case"];
+/** The relation of a word that describes the noun. */
+const DESCRIBES = "amod";
 
 /**
  * The words a phrase holds that it refuses. Agreement proves no relation (`findHeads`), so a word written in the wrong
  * form finds no head and nothing says so. Place proves one: a word between an article or a preposition and the noun it
  * goes with is that noun's (bar *'s kloans Haus*: *kloans* is no predicate there). Each such word is merged with those
  * two alone; one they refuse, where the two without it are a phrase, disagrees (bar *'s*, definite, beside -s, which is
- * not). Every word between must be one its part of speech lets merge onto the noun from that side, so a clause's own
- * words end the search. A word the merge would only add a lexeme to is let through, and so is one after its noun.
+ * not). Only what describes a noun (`amod`) is judged, and any other word between ends the search: a noun there may be
+ * another's (grc ἡ μήτηρ Παρύσατις, es el fin de semana). A word the merge would only add a lexeme to is let through, and so is one after its noun.
  */
 export const disagreements = (lang: CompiledLanguage, words: readonly PhraseWord[], options: Pick<RealiseOptions, "blocking" | "pinned" | "spellings"> = {}): readonly Disagreement[] => {
   const posOf = (w: PhraseWord): string | undefined => {
@@ -822,7 +824,7 @@ export const disagreements = (lang: CompiledLanguage, words: readonly PhraseWord
     if (hostPos === undefined) return;
     const host: PhraseWord = { n: h.n, lexemes: h.lexemes };
     const under = (w: PhraseWord, rel: string): PhraseWord => ({ n: w.n, lexemes: w.lexemes, head: h.n, rel });
-    const inside: { readonly word: PhraseWord; readonly rel: string }[] = [];
+    const inside: PhraseWord[] = [];
     for (let i = at - 1; i >= 0; i--) {
       const w = words[i] as PhraseWord;
       // A word stated to be another's, or no one's here, ends the phrase.
@@ -832,16 +834,15 @@ export const disagreements = (lang: CompiledLanguage, words: readonly PhraseWord
       if (opens !== undefined) {
         const first = under(w, opens);
         if (inside.length > 0 && refused([first, host]) === undefined) {
-          for (const { word, rel } of [...inside].reverse()) {
-            const error = refused([first, under(word, rel), host]);
-            if (error !== undefined) out.push({ n: word.n, head: h.n, rel, from: w.n, error });
+          for (const word of [...inside].reverse()) {
+            const error = refused([first, under(word, DESCRIBES), host]);
+            if (error !== undefined) out.push({ n: word.n, head: h.n, rel: DESCRIBES, from: w.n, error });
           }
         }
         return;
       }
-      const rel = w.rel ?? rels[0];
-      if (rel === undefined || !rels.includes(rel)) return;
-      inside.push({ word: w, rel });
+      if (!rels.includes(DESCRIBES) || (w.rel !== undefined && w.rel !== DESCRIBES)) return;
+      inside.push(w);
     }
   });
   return out;
