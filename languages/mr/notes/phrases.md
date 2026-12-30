@@ -43,6 +43,7 @@ each its lexemes apart by commas, the base marked *, then `>head:rel`).
 | amhi | we (not you) | <bdi lang="mr-Deva">आम्ही जातो</bdi> | **ja** + m + prs + 1pl (in place of 1sg) |
 | apan | we (you and I) | <bdi lang="mr-Deva">आपण जातो</bdi> | **ja** + m + prs + 1pl (in place of 1sg) |
 | tumhi | you (several, or polite) | <bdi lang="mr-Deva">तुम्ही जाता</bdi> | **ja** + m + prs + 2pl (in place of 1sg) |
+| apan.formal | you (very polite) | <bdi lang="mr-Deva">आपण जाता</bdi> | **ja** + m + prs + 2pl (in place of 1sg) |
 | mulga | the boy | <bdi lang="mr-Deva">मुलगा जातो</bdi> | **ja** + m + prs + 3sg (in place of 1sg) |
 | mulgi | the girl | <bdi lang="mr-Deva">मुलगी जाते</bdi> | **ja** + f + prs + 3sg (in place of m, 1sg) |
 | mul | the child | <bdi lang="mr-Deva">मूल जाते</bdi> | **ja** + n + prs + 3sg (in place of m, 1sg) |
@@ -58,6 +59,7 @@ each its lexemes apart by commas, the base marked *, then `>head:rel`).
 | amhi | we (not you) | <bdi lang="mr-Deva">आम्ही गेलो</bdi> | **ja** + m + pst + 1pl (in place of 1sg) |
 | apan | we (you and I) | <bdi lang="mr-Deva">आपण गेलो</bdi> | **ja** + m + pst + 1pl (in place of 1sg) |
 | tumhi | you (several, or polite) | <bdi lang="mr-Deva">तुम्ही गेलात</bdi> | **ja** + m + pst + 2pl (in place of 1sg) |
+| apan.formal | you (very polite) | <bdi lang="mr-Deva">आपण गेलात</bdi> | **ja** + m + pst + 2pl (in place of 1sg) |
 | mulga | the boy | <bdi lang="mr-Deva">मुलगा गेला</bdi> | **ja** + m + pst + 3sg (in place of 1sg) |
 | mulgi | the girl | <bdi lang="mr-Deva">मुलगी गेली</bdi> | **ja** + f + pst + 3sg (in place of m, 1sg) |
 | mul | the child | <bdi lang="mr-Deva">मूल गेले</bdi> | **ja** + n + pst + 3sg (in place of m, 1sg) |
@@ -73,6 +75,7 @@ each its lexemes apart by commas, the base marked *, then `>head:rel`).
 | amhi | we (not you) | <bdi lang="mr-Deva">आम्ही जाऊ</bdi> | **ja** + fut + 1pl (in place of 1sg) |
 | apan | we (you and I) | <bdi lang="mr-Deva">आपण जाऊ</bdi> | **ja** + fut + 1pl (in place of 1sg) |
 | tumhi | you (several, or polite) | <bdi lang="mr-Deva">तुम्ही जाल</bdi> | **ja** + fut + 2pl (in place of 1sg) |
+| apan.formal | you (very polite) | <bdi lang="mr-Deva">आपण जाल</bdi> | **ja** + fut + 2pl (in place of 1sg) |
 | mulga | the boy | <bdi lang="mr-Deva">मुलगा जाईल</bdi> | **ja** + m + fut + 3sg (in place of 1sg) |
 | mulgi | the girl | <bdi lang="mr-Deva">मुलगी जाईल</bdi> | **ja** + f + fut + 3sg (in place of 1sg) |
 | mul | the child | <bdi lang="mr-Deva">मूल जाईल</bdi> | **ja** + n + fut + 3sg (in place of 1sg) |
@@ -88,6 +91,7 @@ each its lexemes apart by commas, the base marked *, then `>head:rel`).
 | amhi | we (not you) | <bdi lang="mr-Deva">आम्ही आहोत</bdi> | **as** + prs + 1pl (in place of 1sg) |
 | apan | we (you and I) | <bdi lang="mr-Deva">आपण आहोत</bdi> | **as** + prs + 1pl (in place of 1sg) |
 | tumhi | you (several, or polite) | <bdi lang="mr-Deva">तुम्ही आहात</bdi> | **as** + prs + 2pl (in place of 1sg) |
+| apan.formal | you (very polite) | <bdi lang="mr-Deva">आपण आहात</bdi> | **as** + prs + 2pl (in place of 1sg) |
 | mulga | the boy | <bdi lang="mr-Deva">मुलगा आहे</bdi> | **as** + m + prs + 3sg (in place of 1sg) |
 | mulgi | the girl | <bdi lang="mr-Deva">मुलगी आहे</bdi> | **as** + f + prs + 3sg (in place of 1sg) |
 | mul | the child | <bdi lang="mr-Deva">मूल आहे</bdi> | **as** + n + prs + 3sg (in place of 1sg) |

@@ -83,6 +83,7 @@ const SUBJECTS = [
   ["*amhi,dir", "we (not you)"],
   ["*apan", "we (you and I)"],
   ["*tumhi,dir", "you (several, or polite)"],
+  ["*apan.formal", "you (very polite)"],
   ["*mulga,dir.sg", "the boy"],
   ["*mulgi,dir.sg", "the girl"],
   ["*mul,dir.sg", "the child"],

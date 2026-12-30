@@ -231,3 +231,17 @@ say which, so the lexical form does. The letters are theirs: c, j, jh alveolar, 
   print it but two they do not have: पोहोच-, from Wiktionary's *poċṇe*, and मांजर, a guess from how it is usually said. REVIEW.
 - **In IPA** (`rewrites.ipa` of the scheme marathi-transcription) from D&W pp. 9-16. Refused, because they do not say it: an
   anusvara before s or ś.
+
+## The three words for you (2026-12-30, #10)
+
+The owner's test (2026-12-22): one form with two meanings that also differ in grammar is two lexemes, said alike.
+
+- **तुम्ही stays one**, to several or to one with respect. The grammar is the same: a respectful form is a plural form (Berntsen & Nimbkar 1975,
+  p. 44, note). It holds past the verb: a noun that names one respected person counts as plural, and an adjective said of one
+  woman addressed as तुम्ही is plural (Navalkar 1894, p. 270; a name with -राव too, Berntsen & Nimbkar p. 193). So nothing here is
+  as in Slovak, whose polite *vy ste brat* has a singular noun.
+- **आपण is two**: `apan`, we (you and I), and `apan.formal`, you, politer than तुम्ही. The person differs, so the verb does: आपण जातो,
+  we go, takes आम्ही's; आपण जाता, you go, takes तुम्ही's (Berntsen & Nimbkar 1975, p. 56, note; the use, p. 43 and Dhongade & Wali 2009, pp.
+  48-49). Where the two are written alike in the sentence, nothing tells them apart but who is spoken to.
+- Not made: आपला as *your*, politely (Dhongade & Wali, p. 270). No role yet says what a noun or an adjective after आहे agrees in, so
+  the plural above is written on its tokens, not checked. REVIEW.

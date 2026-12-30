@@ -331,6 +331,71 @@
    "note": "*tumhi,dir>2:nsubj *ja,prs,m,1sg."
   },
   {
+   "id": "realise/mr/phrase/present/apan.formal",
+   "op": "realise-phrase",
+   "args": {
+    "lang": "mr",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:apan.formal"
+       }
+      ],
+      "head": 2,
+      "rel": "nsubj"
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ja",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:prs"
+       },
+       {
+        "lexeme": "lexeme:m"
+       },
+       {
+        "lexeme": "lexeme:1sg"
+       }
+      ]
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": [
+     {
+      "n": 1,
+      "added": [
+       "lexeme:dir"
+      ],
+      "removed": [],
+      "realisation": {
+       "form": "āpaṇ"
+      }
+     },
+     {
+      "n": 2,
+      "added": [
+       "lexeme:2pl"
+      ],
+      "removed": [
+       "lexeme:1sg"
+      ],
+      "realisation": {
+       "form": "jā+t+ā"
+      }
+     }
+    ]
+   },
+   "note": "*apan.formal>2:nsubj *ja,prs,m,1sg."
+  },
+  {
    "id": "realise/mr/phrase/present/mulga",
    "op": "realise-phrase",
    "args": {
@@ -1001,6 +1066,71 @@
    "note": "*tumhi,dir>2:nsubj *ja,pst,m,1sg."
   },
   {
+   "id": "realise/mr/phrase/past/apan.formal",
+   "op": "realise-phrase",
+   "args": {
+    "lang": "mr",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:apan.formal"
+       }
+      ],
+      "head": 2,
+      "rel": "nsubj"
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ja",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:pst"
+       },
+       {
+        "lexeme": "lexeme:m"
+       },
+       {
+        "lexeme": "lexeme:1sg"
+       }
+      ]
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": [
+     {
+      "n": 1,
+      "added": [
+       "lexeme:dir"
+      ],
+      "removed": [],
+      "realisation": {
+       "form": "āpaṇ"
+      }
+     },
+     {
+      "n": 2,
+      "added": [
+       "lexeme:2pl"
+      ],
+      "removed": [
+       "lexeme:1sg"
+      ],
+      "realisation": {
+       "form": "ge+l+āt"
+      }
+     }
+    ]
+   },
+   "note": "*apan.formal>2:nsubj *ja,pst,m,1sg."
+  },
+  {
    "id": "realise/mr/phrase/past/mulga",
    "op": "realise-phrase",
    "args": {
@@ -1656,6 +1786,68 @@
    "note": "*tumhi,dir>2:nsubj *ja,fut,1sg."
   },
   {
+   "id": "realise/mr/phrase/future/apan.formal",
+   "op": "realise-phrase",
+   "args": {
+    "lang": "mr",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:apan.formal"
+       }
+      ],
+      "head": 2,
+      "rel": "nsubj"
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ja",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:fut"
+       },
+       {
+        "lexeme": "lexeme:1sg"
+       }
+      ]
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": [
+     {
+      "n": 1,
+      "added": [
+       "lexeme:dir"
+      ],
+      "removed": [],
+      "realisation": {
+       "form": "āpaṇ"
+      }
+     },
+     {
+      "n": 2,
+      "added": [
+       "lexeme:2pl"
+      ],
+      "removed": [
+       "lexeme:1sg"
+      ],
+      "realisation": {
+       "form": "jā+l"
+      }
+     }
+    ]
+   },
+   "note": "*apan.formal>2:nsubj *ja,fut,1sg."
+  },
+  {
    "id": "realise/mr/phrase/future/mulga",
    "op": "realise-phrase",
    "args": {
@@ -2293,6 +2485,68 @@
     ]
    },
    "note": "*tumhi,dir>2:nsubj *as,prs,1sg."
+  },
+  {
+   "id": "realise/mr/phrase/copula/apan.formal",
+   "op": "realise-phrase",
+   "args": {
+    "lang": "mr",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:apan.formal"
+       }
+      ],
+      "head": 2,
+      "rel": "nsubj"
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:as",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:prs"
+       },
+       {
+        "lexeme": "lexeme:1sg"
+       }
+      ]
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": [
+     {
+      "n": 1,
+      "added": [
+       "lexeme:dir"
+      ],
+      "removed": [],
+      "realisation": {
+       "form": "āpaṇ"
+      }
+     },
+     {
+      "n": 2,
+      "added": [
+       "lexeme:2pl"
+      ],
+      "removed": [
+       "lexeme:1sg"
+      ],
+      "realisation": {
+       "form": "āhāt"
+      }
+     }
+    ]
+   },
+   "note": "*apan.formal>2:nsubj *as,prs,1sg."
   },
   {
    "id": "realise/mr/phrase/copula/mulga",
