@@ -279,6 +279,9 @@
             "$ref": "#/$defs/PartOfSpeech"
           }
         },
+        "before": {
+          "$ref": "#/$defs/BeforeWord"
+        },
         "has": {
           "description": "Values the word ends up with from its base or its other lexemes (hbo's perfect endings onto Aspect=Perf). Another value is an error; none yet, the word still needs it.",
           "$ref": "#/$defs/UdFeatures"
@@ -342,6 +345,9 @@
                 "items": {
                   "$ref": "#/$defs/PartOfSpeech"
                 }
+              },
+              "before": {
+                "$ref": "#/$defs/BeforeWord"
               },
               "has": {
                 "$ref": "#/$defs/UdFeatures"
@@ -444,7 +450,7 @@
           "$ref": "#/$defs/UdRelation"
         },
         "controller": {
-          "description": "In a phrase, with `rel`: the relation of its head's dependent whose phrase its `has`, `lacks`, `needs` and `agrees` are read off, in place of its head's (ADR 0187, Proposed: UD's controlled subject, an `xcomp` said of its head's `nsubj`; sk's predicate noun takes its subject's number, never the verb's, so a polite vy, Polite=Form, takes a singular: vy ste brat). Where the head has no such dependent (a subject left out), they are read off its head, which marks the dependent's values.",
+          "description": "In a phrase, with `rel`: the relation of its head's dependent whose phrase its `has`, `lacks`, `needs` and `agrees` are read off, in place of its head's (ADR 0187, Proposed: UD's controlled subject, an `xcomp` said of its head's `nsubj`; sk's predicate noun takes its subject's number, never the verb's, so a polite vy, Polite=Form, takes a singular: vy ste brat). Where the head has no such dependent (a subject left out), they are read off its head, which marks the dependent's values. A head that marks none of them, an infinitive, has the subject of the word it depends on, and so up: es yo estoy orgullosa de ser tu abuela.",
           "$ref": "#/$defs/UdRelation"
         },
         "opens": {
@@ -524,6 +530,21 @@
             "before",
             "after"
           ]
+        }
+      }
+    },
+    "BeforeWord": {
+      "title": "BeforeWord",
+      "description": "In a phrase, what the word right after it is, by its base: its part of speech, its class (an allomorph's `before`, for a word that is written alike whatever follows). es al and del, which hold el, stand before a feminine noun where el does: del alma (class stressed-a), never del casa, nor del bella alma.",
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": false,
+      "properties": {
+        "pos": {
+          "$ref": "#/$defs/PartOfSpeech"
+        },
+        "class": {
+          "$ref": "#/$defs/Slug"
         }
       }
     },

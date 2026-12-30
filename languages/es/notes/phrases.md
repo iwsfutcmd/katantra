@@ -34,6 +34,12 @@ its lexemes apart by commas, the base marked *, then `>head:rel`).
 | someone called by name (nabu#715) (#13) | <bdi lang="es-Latn-CU">Daniel cantas</bdi> |
 | one noun said of another, by a preposition (nabu#715) (#13) | <bdi lang="es-Latn-CU">una casa con patio</bdi> |
 | a reflexive pronoun of another person is no reflexive (#13) | ✗ twice Person (te, levantarse) |
+| al before a feminine noun that takes el (#13) | <bdi lang="es-Latn-CU">al alma</bdi> |
+| and del (#13) | <bdi lang="es-Latn-CU">del alma</bdi> |
+| its adjective is feminine (#13) | <bdi lang="es-Latn-CU">del alma cubana</bdi> |
+| never before another feminine noun (#13) | ✗ twice Gender (al, casa) |
+| nor before its plural (#13) | ✗ twice Number (al, agua) |
+| nor with a word between (#13) | ✗ twice Gender (del, alma) |
 
 ## hablo, hablas, habla: a regular verb (hablar, to speak)
 
@@ -141,6 +147,15 @@ the owner on #453). An adjective, and a noun that names someone by sex (class `s
 | a noun that names someone by sex (class `sexed`) | <bdi lang="es-Latn-CU">ella es mi hermana</bdi> |
 | any other noun keeps its own gender | <bdi lang="es-Latn-CU">él es una molestia</bdi> |
 | said of a noun | <bdi lang="es-Latn-CU">la casa es blanca</bdi> |
+| an infinitive's subject is that of what it belongs to (#13) | <bdi lang="es-Latn-CU">yo estoy orgullosa de ser tu abuela</bdi> |
+| or what the verb says, the subject left out (#13) | <bdi lang="es-Latn-CU">queremos ser amigos</bdi> |
+| beside a whole verb (`advcl`; #13) | <bdi lang="es-Latn-CU">ustedes comen juntos</bdi> |
+| and beside an infinitive (#13) | <bdi lang="es-Latn-CU">podemos hablar juntos</bdi> |
+| a noun beside a whole verb: yo has no gender (#13) | <bdi lang="es-Latn-CU">de niña yo vivía</bdi> |
+| abuela has one (#13) | <bdi lang="es-Latn-CU">vivía abuela de niña</bdi> |
+| refused: niña said of él (nabu#586) | ✗ twice Gender (fem, vivir) |
+| refused: one friend said of us (#13) | ✗ twice Number (sg, ser) |
+| refused: juntos of one (class `mutual`; #13) | ✗ attach junto |
 | refused: a feminine adjective said of él (#12) | ✗ twice Gender (fem, ser) |
 | refused: abuela said of él | ✗ twice Gender (abuela, ser) |
 | refused: a singular adjective said of a plural subject | ✗ twice Number (sg, ser) |
@@ -274,6 +289,9 @@ A value a token chose is kept only where the new lexeme `chooses` it too (#478):
 | <bdi lang="es-Latn-CU">ella quiere ducharse</bdi>: never where its se is in the word: yo quiero ducharme (#13) | none |
 | <bdi lang="es-Latn-CU">ella va a ducharse</bdi>: nor here (#13) | none |
 | <bdi lang="es-Latn-CU">tú te llamas</bdi>: nor with a pronoun no relation joins to its verb (#13) | none |
+| <bdi lang="es-Latn-CU">yo estoy orgullosa de ser tu abuela</bdi>: what an infinitive below says of the subject: never tú (#13) | <bdi lang="es-Latn-CU">ella está orgullosa de ser tu abuela</bdi><br><bdi lang="es-Latn-CU">ellas están orgullosas de ser tus abuelas</bdi><br><bdi lang="es-Latn-CU">nosotras estamos orgullosas de ser tus abuelas</bdi><br><bdi lang="es-Latn-CU">usted está orgullosa de ser tu abuela</bdi><br><bdi lang="es-Latn-CU">ustedes están orgullosas de ser tus abuelas</bdi> |
+| <bdi lang="es-Latn-CU">ustedes comen juntos</bdi>: juntos of several alone (#13) | <bdi lang="es-Latn-CU">ellas comen juntas</bdi><br><bdi lang="es-Latn-CU">nosotras comemos juntas</bdi><br><bdi lang="es-Latn-CU">nosotros comemos juntos</bdi> |
+| <bdi lang="es-Latn-CU">de niña yo vivía</bdi>: de niña goes with its subject (nabu#586) | <bdi lang="es-Latn-CU">de niña ella vivía</bdi><br><bdi lang="es-Latn-CU">de niñas ellas vivían</bdi><br><bdi lang="es-Latn-CU">de niños ellos vivían</bdi><br><bdi lang="es-Latn-CU">de niñas nosotras vivíamos</bdi><br><bdi lang="es-Latn-CU">de niños nosotros vivíamos</bdi><br><bdi lang="es-Latn-CU">de niña tú vivías</bdi><br><bdi lang="es-Latn-CU">de niña usted vivía</bdi><br><bdi lang="es-Latn-CU">de niñas ustedes vivían</bdi><br><bdi lang="es-Latn-CU">de niño él vivía</bdi> |
 | <bdi lang="es-Latn-CU">nosotros comíamos</bdi>: the imperfect: yo, él and usted take sg.verb (comía) | <bdi lang="es-Latn-CU">ella comía</bdi><br><bdi lang="es-Latn-CU">ellas comían</bdi><br><bdi lang="es-Latn-CU">ellos comían</bdi><br><bdi lang="es-Latn-CU">tú comías</bdi><br><bdi lang="es-Latn-CU">usted comía</bdi><br><bdi lang="es-Latn-CU">ustedes comían</bdi><br><bdi lang="es-Latn-CU">yo comía</bdi><br><bdi lang="es-Latn-CU">él comía</bdi> |
 
 ## Another noun in a noun's place

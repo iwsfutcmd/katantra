@@ -2,7 +2,7 @@
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join, resolve } from "node:path";
 import { parse } from "yaml";
-import type { GrammarFile } from "../engine/src/grammar.ts";
+import { FORMAT, type GrammarFile } from "../engine/src/grammar.ts";
 import type { GlossLabels, LanguageDeclaration, Lexicon, Orthography, ReadingScheme } from "../engine/src/generated/schema.ts";
 
 export const ROOT = resolve(import.meta.dirname, "..");
@@ -80,7 +80,7 @@ export const grammarOf = (id: string, docs: ReturnType<typeof documents> = docum
   const used = new Set(orthographies.flatMap((o) => [...(o.layers ?? []).flatMap((l) => (l.scheme === undefined ? [] : [l.scheme])), ...(o.sound?.from === "reading" ? [o.sound.scheme] : [])]) as string[]);
   const schemes = docs.filter((d) => d.schema === "reading-scheme").map((d) => d.data as ReadingScheme).filter((s) => used.has(s.id) || s.language === id);
   return {
-    format: 1,
+    format: FORMAT,
     id,
     ...(language !== undefined && { language }),
     ...(lexicon !== undefined && { lexicon }),

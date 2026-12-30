@@ -175,6 +175,33 @@ const writtenFeats = (lang: CompiledLanguage, word: PhraseWord, options: Pick<Re
 };
 
 /**
+ * Whose values a word said of `relation`'s word reads (`controller`, ADR 0187): `subject`, the dependent by that relation,
+ * and `over`, the word that has it. That is its head's dependent (sk ja som brat: brat's number is ja's), or, with none
+ * there, its head, where that marks what it left out (som brat). A head that marks nothing of it, an infinitive, has the
+ * subject of the word it depends on, and so up (es yo estoy orgullosa de ser tu abuela: abuela's is yo); none found, its
+ * head's.
+ */
+const controlOf = (lang: CompiledLanguage, words: readonly PhraseWord[], word: PhraseWord, relation: string, written: (w: PhraseWord) => UdFeatures): { readonly subject?: PhraseWord; readonly over?: PhraseWord } => {
+  const at = (n: number | undefined): PhraseWord | undefined => (n === undefined ? undefined : words.find((w) => w.n === n));
+  const marks = Object.values(lang.declared.phrase ?? {}).flatMap(({ on }) => (on === undefined ? [] : [on, ...(on.or ?? [])]).filter((c) => c.rel === relation && c.marks !== undefined));
+  const saysItself = (h: PhraseWord): boolean => {
+    const pos = lang.lexemes.get(lexemeId(baseOf(h)?.lexeme ?? ""))?.pos;
+    const values = written(h);
+    return marks.some((c) => (c.pos === undefined || c.pos.some((p) => p === pos)) && Object.values(c.marks ?? {}).some((f) => values[f] !== undefined));
+  };
+  const first = at(word.head);
+  const seen = new Set([word.n]);
+  for (let h = first; h !== undefined && !seen.has(h.n); h = at(h.head)) {
+    seen.add(h.n);
+    const over = h;
+    const subject = words.find((d) => !seen.has(d.n) && d.head === over.n && d.rel === relation);
+    if (subject !== undefined) return { subject, over };
+    if (saysItself(over)) return { over };
+  }
+  return first === undefined ? {} : { over: first };
+};
+
+/**
  * A phrase realised (ADR 0158 carried to phrases): every word, in the order given, with the lexemes it is written with.
  * `options` are each word's (blocking, pinned forms, forms that pin spellings only); `next` is set to the base of the word after it.
  * `leave` names, by word, features it marks that it leaves unmarked (its host's `unmarked`: `phraseVariants`): the
@@ -288,10 +315,12 @@ export const realisePhrase = (lang: CompiledLanguage, words: readonly PhraseWord
     }
   };
 
-  // The word a host's conditions and agreement are read off where it names a `controller` (ADR 0187): the head's other
-  // dependent by that relation (sk ja som brat: brat's number is ja's). None: they are read off the head.
-  const controlling = (word: PhraseWord, c: MergeOn): PhraseWord | undefined =>
-    c.controller === undefined || word.head === undefined ? undefined : words.find((d) => d.n !== word.n && d.head === word.head && d.rel === c.controller);
+  // The words a host's conditions and agreement are read off where it names a `controller` (`controlOf`), else the head.
+  const controlling = (word: PhraseWord, c: MergeOn): { readonly subject?: PhraseWord; readonly over?: PhraseWord } => {
+    if (c.controller !== undefined) return controlOf(lang, words, word, c.controller, written);
+    const over = word.head === undefined ? undefined : byN.get(word.head);
+    return over === undefined ? {} : { over };
+  };
 
   // The host a dependent merges by: the first of its part of speech's hosts for its relation that takes its head's phrase
   // (read as the word merge reads a word), else the first that waits (the phrase lacks what it reads), else the first
@@ -331,6 +360,16 @@ export const realisePhrase = (lang: CompiledLanguage, words: readonly PhraseWord
           judged.push({ host, kind: "refuses", error: { kind: "attach", lexeme: base.value.id, at: host.conditions.at } });
           continue;
         }
+        // What stands right after it, as an allomorph's `before` reads the next word (es del before alma).
+        const { before } = host.conditions;
+        if (before !== undefined) {
+          const beside = words[words.indexOf(word) + 1];
+          const next = beside === undefined ? undefined : lang.lexemes.get(lexemeId(baseOf(beside)?.lexeme ?? ""));
+          if (next === undefined || (before.pos !== undefined && next.pos !== before.pos) || (before.class !== undefined && !(next.classes ?? []).includes(before.class))) {
+            judged.push({ host, kind: "refuses", error: { kind: "attach", lexeme: base.value.id, before } });
+            continue;
+          }
+        }
         const { semantic, notSemantic } = host.conditions;
         if ((semantic !== undefined && !classes.includes(semantic)) || (notSemantic !== undefined && classes.includes(notSemantic))) {
           judged.push({ host, kind: "refuses", error: { kind: "attach", lexeme: base.value.id, ...(semantic !== undefined && { semantic }), ...(notSemantic !== undefined && { notSemantic }) } });
@@ -338,18 +377,19 @@ export const realisePhrase = (lang: CompiledLanguage, words: readonly PhraseWord
         }
         const others: Record<string, string> = {};
         // Read off the head's dependent by `controller` (ADR 0187: sk's predicate noun, its head's subject), else the head.
-        const from = controlling(word, host.conditions) ?? head;
+        const { subject, over = head } = controlling(word, host.conditions);
+        const from = subject ?? over;
         for (const f of mentioned(host.conditions)) {
           // A host the word marks is read as written: what it marks would change what its conditions read.
           if (marksAny) {
-            const v = written(from)[f] ?? written(head)[f];
+            const v = written(from)[f] ?? written(over)[f];
             if (v !== undefined) others[f] = v;
             continue;
           }
-          const v = phraseValue(from.n, f, from === head ? word.n : undefined);
+          const v = phraseValue(from.n, f, from === over ? word.n : undefined);
           if (!v.ok) return v;
           // A value the controller leaves open is read off the head, which marks it.
-          const w = v.value.value === undefined && from !== head ? phraseValue(head.n, f, word.n) : v;
+          const w = v.value.value === undefined && from !== over ? phraseValue(over.n, f, word.n) : v;
           if (!w.ok) return w;
           if (w.value.value !== undefined) others[f] = w.value.value;
         }
@@ -365,7 +405,9 @@ export const realisePhrase = (lang: CompiledLanguage, words: readonly PhraseWord
       if (takes !== undefined) return ok(takes.host);
       const waits = judged.find((j) => j.kind === "waits");
       if (waits !== undefined) return err({ kind: "incomplete", n: head.n, missing: waits.waits ?? [] });
-      return err({ kind: "word", n: word.n, error: judged[0]?.error as RealiseError });
+      // Said of a host it might have had, before one kept for other lexemes (`among`).
+      const refused = judged.find((j) => j.host.conditions.among?.some((l) => lexemeId(l) === base.value.id) !== false) ?? judged[0];
+      return err({ kind: "word", n: word.n, error: refused?.error as RealiseError });
     })();
     hosts.set(word.n, found);
     return found;
@@ -425,16 +467,18 @@ export const realisePhrase = (lang: CompiledLanguage, words: readonly PhraseWord
     if (c !== undefined && word.head !== undefined) {
       // Its head's dependent by `controller` where there is one (ADR 0187), else its head.
       // A value the controller leaves open (sk on, its number its token's to choose) is its head's, which marks it.
-      const controller = controlling(word, c)?.n;
-      if (c.unmarked !== undefined && c.agrees !== undefined) instead = insteadFor(word, controller ?? word.head, c, (f) => f);
-      for (const [f, v] of Object.entries(instead)) agrees.push({ feature: f, value: v, by: "as", from: controller ?? word.head });
+      const control = controlling(word, c);
+      const controller = control.subject?.n;
+      const over = control.over?.n ?? word.head;
+      if (c.unmarked !== undefined && c.agrees !== undefined) instead = insteadFor(word, controller ?? over, c, (f) => f);
+      for (const [f, v] of Object.entries(instead)) agrees.push({ feature: f, value: v, by: "as", from: controller ?? over });
       for (const f of c.agrees ?? []) {
         if (instead[f] !== undefined) continue;
         if (c.as?.[f] !== undefined) return err({ kind: "word", n, error: { kind: "twice", feature: f, lexemes: ["agrees", "as"] } });
         const theirs = controller === undefined ? undefined : phraseValue(controller, f);
         if (theirs !== undefined && !theirs.ok) return theirs;
-        const from = theirs?.value.value !== undefined && controller !== undefined ? controller : word.head;
-        const v = from === word.head ? phraseValue(word.head, f) : (theirs as Result<{ readonly value?: string }, PhraseError>);
+        const from = theirs?.value.value !== undefined && controller !== undefined ? controller : over;
+        const v = from === over ? phraseValue(over, f) : (theirs as Result<{ readonly value?: string }, PhraseError>);
         if (!v.ok) return v;
         if (v.value.value === undefined) return err({ kind: "incomplete", n: from, missing: [f] });
         agrees.push({ feature: f, value: v.value.value, by: "agrees", from });
@@ -1694,7 +1738,7 @@ export const swapsAt = (lang: CompiledLanguage, words: readonly PhraseWord[], n:
     return person === undefined ? undefined : { person, number: feats["Number[psor]"] };
   };
   const possessors = words
-    .filter((w) => w.head === word.head && w.rel !== undefined && predicative.has(w.rel))
+    .filter((w) => w.rel !== undefined && predicative.has(w.rel) && controlOf(lang, words, w, word.rel ?? "", (x) => writtenFeats(lang, x, options)).subject === word)
     .flatMap((w) => [
       ...w.lexemes,
       ...words.filter((d) => d.head === w.n).flatMap((d) => { const b = baseOf(d); return b !== undefined && (lang.lexemes.get(lexemeId(b.lexeme))?.feats?.["Poss"] === "Yes") ? [b] : []; }),

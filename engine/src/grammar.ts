@@ -13,7 +13,7 @@ import { err, ok, type Result } from "./result.ts";
 import { caseFold } from "./text/case.ts";
 
 /** The shape of a built grammar file. The number grows when a file of the old shape no longer reads as the new one. */
-export const FORMAT = 1;
+export const FORMAT = 2;
 
 export interface GrammarFile {
   readonly format: typeof FORMAT;

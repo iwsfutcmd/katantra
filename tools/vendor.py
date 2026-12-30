@@ -100,7 +100,7 @@ def changed(root: Path, lock: dict[str, Any]) -> list[tuple[str, str]]:
 def copy(source: Path, root: Path, languages: list[str], parts: list[str], *, over: bool = False) -> None:
     read = reader(source)
     manifest = json.loads(read("manifest.json"))
-    if manifest["format"] != 1:
+    if manifest["format"] != 2:
         raise SystemExit(f"a release of format {manifest['format']}: take the vendor.py that comes with it")
     unknown = [x for x in languages if x not in manifest["languages"]]
     if unknown:
