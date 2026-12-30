@@ -12965,13 +12965,13 @@ fa-Latn/transcription: {mādar} {pašm} {né-mi-risad}
 fa-Arab/standard: {شما} {فارسی} {نیاموختید}.
 fa-Arab/standard~vocalized: {شُما} {فارسی} {نَیاموختید}.
 fa-Latn/transcription: {šomā} {fārsi} {ná-yāmuxtid}
-= shoma~3:nsubj farsi~3:obj neg,*amukhtan,past,2pl
+= shoma.formal~3:nsubj farsi~3:obj neg,*amukhtan,past,2pl
 
 # s.cv08.229
 fa-Arab/standard: {شما} {می\u200cخواهید} {فارسی} {بیاموزید}.
 fa-Arab/standard~vocalized: {شُما} {می\u200cخواهید} {فارسی} {}.
 fa-Latn/transcription: {šomā} {mí-xāhid} {fārsi} {bí-yāmuzid}
-= shoma>2:nsubj mi,*khastan,pres,2pl farsi~4:obj subj,*amukhtan,pres,2pl
+= shoma.formal>2:nsubj mi,*khastan,pres,2pl farsi~4:obj subj,*amukhtan,pres,2pl
 
 # s.cv08.230
 fa-Arab/standard: {آن\u200cها} {فارسی} {نیاموخته\u200cاند}.
