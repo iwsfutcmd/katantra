@@ -129,6 +129,12 @@ const SET = [
   ["daniel-cantas", "daniel>2:vocative *cantar,pres,2sg", "someone called by name (nabu#715)"],
   ["una-casa-con-patio", "*un,fem,sg>2:det *casa,sg con>4:case *patio,sg>2:nmod", "one noun said of another, by a preposition (nabu#715)"],
   ["yo-te-levanto", "yo>3:nsubj te>3:expl:pv *levantarse,pres.1sg", "a reflexive pronoun of another person is no reflexive"],
+  ["al-alma", "al>2:case *alma,sg", "al before a feminine noun that takes el"],
+  ["del-alma", "del>2:case *alma,sg", "and del"],
+  ["del-alma-cubana", "del>2:case *alma,sg *cubano,fem,sg>2:amod", "its adjective is feminine"],
+  ["al-casa", "al>2:case *casa,sg", "never before another feminine noun"],
+  ["al-aguas", "al>2:case *agua,pl", "nor before its plural"],
+  ["del-buen-alma", "del>3:case *bueno,fem,sg>3:amod *alma,sg", "nor with a word between"],
 ] as const;
 out += `\n## Set phrases, names, como\n\n| | the phrase |\n|---|---|\n`;
 for (const [id, spec, why] of SET) out += `| ${why} (#13) | ${phrase(id, spec).text} |\n`;
@@ -166,6 +172,15 @@ const PREDICATES = [
   ["ella-hermana", "ella>2:nsubj *ser,pres,3sg *mi,fem,sg>4:det *hermano,fem,sg>2:xcomp", "a noun that names someone by sex (class `sexed`)"],
   ["él-molestia", "él>2:nsubj *ser,pres,3sg *un,fem,sg>4:det *molestia,sg>2:xcomp", "any other noun keeps its own gender"],
   ["la-casa-blanca", "*el,fem,sg>2:det *casa,sg>3:nsubj *ser,pres,3sg *blanco,fem,sg>3:xcomp", "said of a noun"],
+  ["orgullosa-de-ser", "yo>2:nsubj *estar,pres.1sg *orgulloso,fem,sg>2:xcomp de *ser,inf>3:advcl *tu,fem,sg>7:det *abuela,sg>5:xcomp", "an infinitive's subject is that of what it belongs to (#13)"],
+  ["queremos-ser-amigos", "*querer,pres,1pl *ser,inf>1:xcomp *amigo,pl>2:xcomp", "or what the verb says, the subject left out (#13)"],
+  ["comen-juntos", "ustedes>2:nsubj *comer,pres,3pl *junto,masc,pl>2:advcl", "beside a whole verb (`advcl`; #13)"],
+  ["podemos-hablar-juntos", "*poder,pres,1pl *hablar,inf>1:xcomp *junto,masc,pl>2:advcl", "and beside an infinitive (#13)"],
+  ["de-niña-yo", "de>2:case *niño,fem,sg>4:advcl yo>4:nsubj *vivir,impf,sg.verb", "a noun beside a whole verb: yo has no gender (#13)"],
+  ["vivía-abuela-de-niña", "*vivir,impf,sg.verb *abuela,sg>1:nsubj de>4:case *niño,fem,sg>1:advcl", "abuela has one (#13)"],
+  ["refused/de-niña-él", "de>2:case *niño,fem,sg>4:advcl él>4:nsubj *vivir,impf,sg.verb", "refused: niña said of él (nabu#586)"],
+  ["refused/queremos-ser-amigo", "*querer,pres,1pl *ser,inf>1:xcomp *amigo,sg>2:xcomp", "refused: one friend said of us (#13)"],
+  ["refused/como-junto", "yo>2:nsubj *comer,pres.1sg *junto,masc,sg>2:advcl", "refused: juntos of one (class `mutual`; #13)"],
   ["refused/él-cubana", "él>2:nsubj *ser,pres,3sg *cubano,fem,sg>2:xcomp", "refused: a feminine adjective said of él (#12)"],
   ["refused/él-abuela", "él>2:nsubj *ser,pres,3sg *mi,fem,sg>4:det *abuela,sg>2:xcomp", "refused: abuela said of él"],
   ["refused/nosotros-cubano", "nosotros>2:nsubj *ser,pres,1pl *cubano,masc,sg>2:xcomp", "refused: a singular adjective said of a plural subject"],
@@ -345,13 +360,16 @@ const SWAPS = [
   ["ella-ducharse", "ella>2:nsubj *querer,pres,3sg *ducharse,inf", "never where its se is in the word: yo quiero ducharme (#13)"],
   ["ella-ir-a-ducharse", "ella>2:nsubj *ir,pres,3sg a *ducharse,inf", "nor here (#13)"],
   ["tú-te-veo", "tú>3:nsubj te *llamarse,pres,2sg", "nor with a pronoun no relation joins to its verb (#13)"],
+  ["yo-orgullosa-de-ser", "yo>2:nsubj *estar,pres.1sg *orgulloso,fem,sg>2:xcomp de *ser,inf>3:advcl *tu,fem,sg>7:det *abuela,sg>5:xcomp", "what an infinitive below says of the subject: never tú (#13)"],
+  ["ustedes-juntos", "ustedes>2:nsubj *comer,pres,3pl *junto,masc,pl>2:advcl", "juntos of several alone (#13)"],
+  ["de-niña-yo", "de>2:case *niño,fem,sg>4:advcl yo>4:nsubj *vivir,impf,sg.verb", "de niña goes with its subject (nabu#586)", 3],
   ["nosotros-impf", "nosotros>2:nsubj *comer,impf,1pl", "the imperfect: yo, él and usted take sg.verb (comía)"],
 ] as const;
-for (const [id, spec, why] of SWAPS) {
+for (const [id, spec, why, n = 1] of SWAPS) {
   const words = parsePhrase(spec);
-  const r = swapsAt(lang.value, words, 1, { spellings: false });
+  const r = swapsAt(lang.value, words, n, { spellings: false });
   const shown = r.ok ? r.value.map((x) => ({ lexeme: x.lexeme, words: x.words.map((w) => ({ n: w.n, added: w.added, removed: w.removed, realisation: { form: w.realisation.form } })) })) : [];
-  vectors.push({ id: `phrase-swaps/es/${id}`, op: "phrase-swaps", args: { lang: "es", words, n: 1, spellings: false }, expected: r.ok ? { ok: true, value: shown } : { ok: false, error: r.error }, note: `${spec}: ${why}.` });
+  vectors.push({ id: `phrase-swaps/es/${id}`, op: "phrase-swaps", args: { lang: "es", words, n, spellings: false }, expected: r.ok ? { ok: true, value: shown } : { ok: false, error: r.error }, note: `${spec}: ${why}.` });
   const made = realisePhrase(lang.value, words, { spellings: false });
   const self = made.ok ? spelled(made.value) : "✗";
   const text = !r.ok ? `✗ ${r.error.kind}` : r.value.length === 0 ? "none" : r.value.map((x) => spelled(x.words)).join("<br>");

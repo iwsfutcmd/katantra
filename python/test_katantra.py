@@ -128,7 +128,7 @@ class VendorTest(unittest.TestCase):
             home, to = Path(folder) / "katantra", Path(folder) / "copy"
             subprocess.run(["git", "clone", "-q", "--no-hardlinks", str(ROOT), str(home)], check=True, capture_output=True)
             shutil.copytree(ROOT / "node_modules", home / "node_modules", symlinks=True)
-            for name in (sources := ("tools", "languages", "schemes", "keyboards", "characters", "numbers", "transforms", "words", "schemas")):  # what is not committed yet, too
+            for name in (sources := ("tools", "engine", "languages", "schemes", "keyboards", "characters", "numbers", "transforms", "words", "schemas")):  # what is not committed yet, too
                 shutil.copytree(ROOT / name, home / name, dirs_exist_ok=True)
             shutil.copy(ROOT / ".gitignore", home / ".gitignore")
             for licence in ROOT.glob("LICENSE-*"):

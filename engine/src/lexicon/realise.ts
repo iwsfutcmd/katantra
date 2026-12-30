@@ -140,6 +140,8 @@ export type RealiseError =
       readonly pos?: readonly string[];
       readonly has?: UdFeatures;
       readonly at?: "before" | "after";
+      /** In a phrase: what the word right after it is not (`before`: es del alma, never del casa). */
+      readonly before?: { readonly pos?: string | undefined; readonly class?: string | undefined };
       readonly lacks?: readonly string[];
       readonly stored?: boolean;
       /** In a phrase: the key of the host's entry that does not list it (`listed`: a classifier its noun does not take). */

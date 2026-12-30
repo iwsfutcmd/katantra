@@ -2564,6 +2564,7 @@ lexemes:
   form: julio
 - id: lexeme:junto
   pos: ADJ
+  semantic: [mutual]  # REVIEW (#13): said of several
   gloss: {en: together (juntos)}
   notes: {en: 'It agrees with who is together: juntos, juntas (todas juntas: all the women together). Junto a: next to.'}
   form: junto

@@ -132,11 +132,25 @@ phrase:
         agrees: [Gender, Number]
       - rel: xcomp
         pos: [AUX]
+        controller: nsubj
         notSemantic: group
         agrees: [Number]
       - rel: xcomp
         pos: [AUX]
         semantic: group
+      # Said of the subject beside a whole verb (de niña, yo vivía aquí; vivía Abuela de niña), stated on the token: one
+      # that names someone by sex takes the subject's gender, where it has one, and its number. REVIEW (#13).
+      - rel: advcl
+        pos: [VERB, AUX]
+        controller: nsubj
+        semantic: sexed
+        has: {Gender: 'Fem,Masc'}
+        agrees: [Gender, Number]
+      - rel: advcl
+        pos: [VERB, AUX]
+        controller: nsubj
+        semantic: sexed
+        agrees: [Number]
       # An object marks nothing on its verb, so the merge finds none; stated on its token where the verb's ending says no
       # person and it would be taken for the subject (pero tenía un patio grande: the house had it). REVIEW (#472).
       - rel: obj
@@ -211,13 +225,26 @@ phrase:
       at: before
       pos: [NOUN, PROPN, PRON, ADJ, DET, NUM]
     notes: {en: 'A subordinator ends the clause it stands in: in él sabe que ella está aquí each verb has its own subject.'}
+  # An infinitive stated under what it belongs to has that word's subject for its own, which what is said of it agrees
+  # with (yo estoy orgullosa de ser tu abuela; queremos ser médicos). REVIEW (#13).
+  VERB: &infinitive
+    'on':
+      rel: xcomp
+      pos: [VERB, AUX]
+      or: [{rel: advcl, pos: [VERB, AUX, ADJ]}]
+    notes: {en: 'An infinitive under the word it completes (podemos hablar; orgullosa de ser tu abuela), stated on its token: it marks nothing, and its subject, left out, is that word''s.'}
+  AUX: *infinitive
   ADP:
     'on':
       rel: case
       at: before
-      pos: [NOUN, PROPN, PRON, ADJ, DET, NUM]
-      fits: [Gender, Number]
-    notes: {en: 'A preposition stands before the noun, name, pronoun or numeral it is said of, or a word standing as one (de la vieja, a las dos), and any determiner of it: en la cocina, de Cuba, con él. It takes and gives nothing: a noun shows no case. Yo and tú have a form of their own after it (para mí, contigo), chosen on their tokens. Al and del are words of their own that hold the article el, so they store its gender and number, which their noun must have (`fits`: al parque, never al casa). Al alma, a feminine noun that takes el, is not made by the rules (#560). No grammar of Spanish is in the reference library. REVIEW.'}
+      # Al and del before a feminine noun that takes el (al alma, del agua): only right before it, as el is. REVIEW (#13).
+      among: ['lexeme:al', 'lexeme:del']
+      before: {pos: NOUN, class: stressed-a}
+      pos: [NOUN]
+      fits: [Number]
+      or: [{rel: case, pos: [NOUN, PROPN, PRON, ADJ, DET, NUM], fits: [Gender, Number]}]
+    notes: {en: 'A preposition stands before the noun, name, pronoun or numeral it is said of, or a word standing as one (de la vieja, a las dos), and any determiner of it: en la cocina, de Cuba, con él. It takes and gives nothing: a noun shows no case. Yo and tú have a form of their own after it (para mí, contigo), chosen on their tokens. Al and del are words of their own that hold the article el, so they store its gender and number, which their noun must have (`fits`: al parque, never al casa), but its number alone right before a feminine noun that takes el (al alma, del agua; never del bella alma). No grammar of Spanish is in the reference library. REVIEW.'}
   ADJ:
     'on':
       rel: amod
@@ -231,6 +258,32 @@ phrase:
         agrees: [Gender, Number]
       - rel: xcomp
         pos: [AUX]
+        controller: nsubj
+        agrees: [Number]
+      # Said of the subject beside a whole verb (comen juntos; llegó cansada), stated on the token. Juntos (`mutual`) is said
+      # of several alone; a group's (la familia come junta) is not made. REVIEW (#13).
+      - rel: advcl
+        pos: [VERB, AUX]
+        controller: nsubj
+        semantic: mutual
+        has: {Gender: 'Fem,Masc', Number: Plur}
+        agrees: [Gender, Number]
+      - rel: advcl
+        pos: [VERB, AUX]
+        controller: nsubj
+        semantic: mutual
+        has: {Number: Plur}
+        agrees: [Number]
+      - rel: advcl
+        pos: [VERB, AUX]
+        controller: nsubj
+        notSemantic: mutual
+        has: {Gender: 'Fem,Masc'}
+        agrees: [Gender, Number]
+      - rel: advcl
+        pos: [VERB, AUX]
+        controller: nsubj
+        notSemantic: mutual
         agrees: [Number]
     notes: {en: 'An adjective beside its noun takes its gender and number, after it (una casa blanca) or before it (una buena amiga). After ser or estar it takes the subject''s (la casa es blanca, nosotros somos cubanos): stated on its token (`xcomp` of the copula, as a noun said of the subject), so far only where a pronoun subject says who, and its number and its gender (ella es cubana, nosotras somos cubanas); a subject swapped remakes it (#318). Yo, tú, usted and ustedes have no gender: the adjective keeps its own (yo soy cubana), which says whose it is (#12). REVIEW.'}
 rules:
@@ -327,7 +380,7 @@ semanticClasses:
   # Read by `phrase`'s NOUN: which nouns said of a subject take its gender (#12; REVIEW). Not cliente, poeta or turista, said of either.
   sexed: {gloss: {en: 'names someone by sex: its gender is theirs (hermano, hermana; abuela; mujer)'}}
   group: {gloss: {en: 'a group noun: said of several, it keeps its own number (somos familia, never somos familias)'}}
-  mutual: {gloss: {en: 'a relation each has to the other: bare only of several (somos hermanos; soy su hermano, never soy hermano)'}}
+  mutual: {gloss: {en: 'a relation each has to the other: bare only of several (somos hermanos; soy su hermano, never soy hermano), or what several are together (comen juntos)'}}
   # Which nouns stand with no determiner, and as what (`bare`, #588; the owner, 2026-12-23). Read off the course's own lines:
   # abuela, abuelo, mami and papi stand as a name does; tía only before a name, primo, asere, mi'jo and señora only as an
   # address, hermano, hijo and nieto never, so none of those is marked. No Spanish grammar is in the reference library.

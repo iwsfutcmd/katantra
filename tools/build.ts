@@ -11,7 +11,7 @@ import { cpSync, mkdirSync, readdirSync, readFileSync, rmSync, statSync, writeFi
 import { availableParallelism } from "node:os";
 import { dirname, join } from "node:path";
 import { build } from "esbuild";
-import type { GrammarFile } from "../engine/src/index.ts";
+import { FORMAT, type GrammarFile } from "../engine/src/grammar.ts";
 import { documents, grammarOf, languages, ROOT, version } from "./sources.ts";
 import { joined, leftOut, sliceOf, type Sliced } from "./tables.ts";
 
@@ -63,7 +63,7 @@ const walk = (dir: string): readonly string[] =>
     return statSync(join(DIST, path)).isDirectory() ? walk(path) : [path];
   });
 const files = Object.fromEntries(walk("").map((path) => [path, { sha256: createHash("sha256").update(readFileSync(join(DIST, path))).digest("hex"), bytes: statSync(join(DIST, path)).size }]));
-write("manifest.json", `${JSON.stringify({ format: 1, version: version(), commit: commit(), languages: Object.fromEntries(Object.entries(lines).sort(([a], [b]) => (a < b ? -1 : 1))), files }, null, 1)}\n`);
+write("manifest.json", `${JSON.stringify({ format: FORMAT, version: version(), commit: commit(), languages: Object.fromEntries(Object.entries(lines).sort(([a], [b]) => (a < b ? -1 : 1))), files }, null, 1)}\n`);
 console.log(`${SOURCE ? "dist-source" : "dist"}/: ${Object.keys(files).length} files, ${Object.keys(lines).length} languages`);
 }
 

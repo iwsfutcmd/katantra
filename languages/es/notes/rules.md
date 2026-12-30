@@ -454,7 +454,23 @@ stored one is (fin de semana, fruta bomba and olla de presión gain theirs, alwa
   subject swapped in it: the infinitive's -se would have to change too (yo no quiero ducharme), which is not made yet.
 - Como and que of a comparison stand before what is compared as a preposition does (como él). REVIEW.
 - Industriales and Marlins are plural names, so their article is los. REVIEW.
-- Still refused: *el Buena Vista Social Club*, masculine for the club, while its own words are vista's feminine.
+- *El Buena Vista Social Club* is masculine for the club: its article hangs on *Club*, not on *Buena* (Nabu's token, 2026-12-28).
+
+## Al alma, and what is said of the subject (2026-12-30, #13)
+
+- **Al and del hold el**, which also stands right before a feminine noun in a stressed a- (el alma, el agua). So their noun is
+  masculine, or it is one of the class `stressed-a` in the singular with nothing between (*al alma*, *del agua*; never *al casa*,
+  *al aguas*). The role asks that of the next word (`before`), as the article's own allomorph does.
+- **Beside a whole verb** a noun or an adjective may say something of its subject (`advcl`, stated on its token): *de niña, yo vivía
+  aquí*, *ustedes comen juntos*. It agrees as one after ser does: in number, and in gender where the subject has one. So a new
+  subject remakes it (*de niño, él vivía*). UD hangs it on the verb by the same relation.
+- *Juntos* is said of several (class `mutual`): never *yo como junto*. A group's singular (*la familia come junta*) is right and is
+  not made: such a word's token states no head.
+- **An infinitive's subject** is that of the word it belongs to, or what that verb's ending says: *yo estoy orgullosa de ser tu
+  abuela*, *queremos ser amigos*. The infinitive's token states what it belongs to (`xcomp`, `advcl`). One whose subject is that word's
+  object (*te ayudo a ser médico*) is not told apart, and would be held to the wrong one: leave its head unstated.
+
+All REVIEW: no Spanish grammar in the library says these, so no page is cited.
 
 ## Sources
 

@@ -57,8 +57,8 @@ test("two versions of a grammar run side by side", () => {
 });
 
 test("a file of another format is refused", () => {
-  const made = openGrammar({ ...uz, format: 2 } as unknown as GrammarFile);
-  assert.ok(!made.ok && /format 2/u.test(made.error[0] ?? ""));
+  const made = openGrammar({ ...uz, format: 1 } as unknown as GrammarFile);
+  assert.ok(!made.ok && /format 1/u.test(made.error[0] ?? ""));
 });
 
 test("every word made is complete, and a phrase is one", () => {

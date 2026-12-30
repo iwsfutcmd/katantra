@@ -552,6 +552,7 @@ export interface SchemaIndex {
   readonly MarksOnly: MarksOnly;
   readonly Unmarked: Unmarked;
   readonly MergeOn: MergeOn;
+  readonly BeforeWord: BeforeWord;
   readonly Among: Among;
   readonly UdRelation: UdRelation;
   readonly ThetaRole: ThetaRole;
@@ -719,6 +720,7 @@ export interface MergeOn {
    * @minItems 1
    */
   readonly pos?: readonly PartOfSpeech[];
+  readonly before?: BeforeWord;
   readonly has?: UdFeatures1;
   /**
    * Features the word ends up with some value for, from its base or its other lexemes, whatever the value (arb's mood with a number ending: needs Number). None yet, the word still needs it.
@@ -760,6 +762,7 @@ export interface MergeOn {
      * @minItems 1
      */
     readonly pos?: readonly PartOfSpeech[];
+    readonly before?: BeforeWord;
     readonly has?: UdFeatures;
     /**
      * @minItems 1
@@ -844,6 +847,16 @@ export interface MergeOn {
    * Which side of its base it stands (a prefix or proclitic before, a suffix, ending or zero morpheme after): merged on the other side it is an error.
    */
   readonly at?: "before" | "after";
+}
+/**
+ * In a phrase, what the word right after it is, by its base: its part of speech, its class (an allomorph's `before`, for a word that is written alike whatever follows). es al and del, which hold el, stand before a feminine noun where el does: del alma (class stressed-a), never del casa, nor del bella alma.
+ *
+ * This interface was referenced by `SchemaIndex`'s JSON-Schema
+ * via the `definition` "BeforeWord".
+ */
+export interface BeforeWord {
+  readonly pos?: PartOfSpeech;
+  readonly class?: Slug;
 }
 /**
  * Who wrote it and whether it has been reviewed (§7.1). LLM authors are llm:<model>@<prompt-hash>; generated content (RBNF drills) is generated:<generator>@<version>; a text quoted from a book or a manuscript (an authentic passage, issue #16) is text:<slug>, the slug naming the text or edition it is quoted from (text:wlc), whose `source` says which (TextSource). The status is the course's: whether a reviewer has checked the quotation and what the course adds to it.

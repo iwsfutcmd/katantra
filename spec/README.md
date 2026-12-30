@@ -1,4 +1,4 @@
-# The Katantra format, version 1
+# The Katantra format, version 2
 
 A grammar is data: one JSON file a language, which says how its words are built, joined and written. This folder says
 what the data means, so that an engine can be written in any language. The engine in `engine/` is one such.
@@ -23,7 +23,7 @@ command are Nabu's: what is said of them is what one app does with the data.
 
 | Key | What it holds |
 | --- | --- |
-| `format` | 1. An engine refuses a number it does not know. |
+| `format` | 2. An engine refuses a number it does not know. |
 | `id` | The language: ISO 639-3, or 639-1 where BCP 47 prefers it (`uz`, `yue`, `lzh`) |
 | `version` | The release it came with |
 | `language` | How words are built: categories, features, stems, allomorphs' conditions, sound changes, phrases (`language.schema.json`). Absent where only the spelling is described. |
@@ -72,6 +72,9 @@ marks what no source gives in that form. Prasun's file is
 **Versions.** `format` grows only when a file no longer means to an old engine what it means to a new one: a key an old
 engine would pass over wrongly counts, a word more in a lexicon does not. Releases are numbered apart from it. A release
 holds data, engine and tables that were tested together.
+
+Version 2 (2026-12-30): a `phrase` role may state what the word right after it is (`before`: es *del alma*, never *del casa*). An engine of
+version 1 would pass over it and take both.
 
 **Words of one's own** are entries of the lexicon's shape given to the engine beside the file (an overlay), never edits
 to a copied file. An overlay cannot replace an entry.
