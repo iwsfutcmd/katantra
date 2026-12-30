@@ -1,0 +1,2702 @@
+% The sentences and stories of Nabu's course tok: CC BY-SA 4.0.
+% Written by Nabu's `nabu texts`, then `npm run texts -- --write` here.
+
+# s.u01.1
+tok-Latn/standard: {toki}!
+tok-Qaap/sitelen-pona: {󱥬}
+= toki
+
+# s.u01.2
+tok-Latn/standard: {pona}!
+tok-Qaap/sitelen-pona: {󱥔}
+= pona
+
+# s.u01.3
+tok-Latn/standard: {mi} {pona}.
+tok-Qaap/sitelen-pona: {󱤴}{󱥔}
+= mi pona
+
+# s.u01.4
+tok-Latn/standard: {sina} {pona}.
+tok-Qaap/sitelen-pona: {󱥞}{󱥔}
+= sina pona
+
+# s.u01.5
+tok-Latn/standard: {mi} {toki}.
+tok-Qaap/sitelen-pona: {󱤴}{󱥬}
+= mi~2:nsubj toki
+
+# s.u01.6
+tok-Latn/standard: {sina} {toki}.
+tok-Qaap/sitelen-pona: {󱥞}{󱥬}
+= sina~2:nsubj toki
+
+# s.u01.7
+tok-Latn/standard: {mi} {toki} {pona}.
+tok-Qaap/sitelen-pona: {󱤴}{󱥬}{󱥔}
+= mi~2:nsubj toki pona
+
+# s.u01.8
+tok-Latn/standard: {sina} {toki} {pona}.
+tok-Qaap/sitelen-pona: {󱥞}{󱥬}{󱥔}
+= sina~2:nsubj toki pona
+
+# s.u01.9
+tok-Latn/standard: {mi} {jan}.
+tok-Qaap/sitelen-pona: {󱤴}{󱤑}
+= mi jan
+
+# s.u01.10
+tok-Latn/standard: {sina} {jan} {pona}.
+tok-Qaap/sitelen-pona: {󱥞}{󱤑}{󱥔}
+= sina jan pona
+
+# s.u01.11
+tok-Latn/standard: {mi} {jan} {Lina}.
+tok-Qaap/sitelen-pona: {󱤴}{󱤑}{󱦐󱤩󱤎󱤿󱤀󱦑}
+= mi jan lina
+
+# s.u01.12
+tok-Latn/standard: {sina} {jan} {Pita}.
+tok-Qaap/sitelen-pona: {󱥞}{󱤑}{󱦐󱥑󱤎󱥭󱤀󱦑}
+= sina jan pita
+
+# s.u01.13
+tok-Latn/standard: {toki}, {jan} {Pita}!
+tok-Qaap/sitelen-pona: {󱥬}{󱤑}{󱦐󱥑󱤎󱥭󱤀󱦑}
+= toki jan pita
+
+# s.u01.14
+tok-Latn/standard: {toki}, {jan} {Lina}! {mi} {jan} {Pita}.
+tok-Qaap/sitelen-pona: {󱥬}{󱤑}{󱦐󱤩󱤎󱤿󱤀󱦑}　{󱤴}{󱤑}{󱦐󱥑󱤎󱥭󱤀󱦑}
+= toki jan lina mi jan pita
+
+# s.u01.15
+tok-Latn/standard: {jan} {Lina}!
+tok-Qaap/sitelen-pona: {󱤑}{󱦐󱤩󱤎󱤿󱤀󱦑}
+= jan lina
+
+# s.u01.16
+tok-Latn/standard: {mi} {moku}.
+tok-Qaap/sitelen-pona: {󱤴}{󱤶}
+= mi~2:nsubj moku
+
+# s.u01.17
+tok-Latn/standard: {sina} {moku}.
+tok-Qaap/sitelen-pona: {󱥞}{󱤶}
+= sina~2:nsubj moku
+
+# s.u01.18
+tok-Latn/standard: {mi} {lape}.
+tok-Qaap/sitelen-pona: {󱤴}{󱤢}
+= mi~2:nsubj lape
+
+# s.u01.19
+tok-Latn/standard: {sina} {lape}.
+tok-Qaap/sitelen-pona: {󱥞}{󱤢}
+= sina~2:nsubj lape
+
+# s.u01.20
+tok-Latn/standard: {moku} {pona}!
+tok-Qaap/sitelen-pona: {󱤶}{󱥔}
+= moku pona
+
+# s.u01.21
+tok-Latn/standard: {lape} {pona}!
+tok-Qaap/sitelen-pona: {󱤢}{󱥔}
+= lape pona
+
+# s.u01.22
+tok-Latn/standard: {mi} {moku} {pona}.
+tok-Qaap/sitelen-pona: {󱤴}{󱤶}{󱥔}
+= mi~2:nsubj moku pona
+
+# s.u01.23
+tok-Latn/standard: {jan} {Pita}, {sina} {moku}.
+tok-Qaap/sitelen-pona: {󱤑}{󱦐󱥑󱤎󱥭󱤀󱦑}{󱥞}{󱤶}
+= jan~4:nsubj pita sina moku
+
+# s.u01.24
+tok-Latn/standard: {mi} {suli}.
+tok-Qaap/sitelen-pona: {󱤴}{󱥣}
+= mi suli
+
+# s.u01.25
+tok-Latn/standard: {sina} {lili}.
+tok-Qaap/sitelen-pona: {󱥞}{󱤨}
+= sina lili
+
+# s.u01.26
+tok-Latn/standard: {mi} {ike}.
+tok-Qaap/sitelen-pona: {󱤴}{󱤍}
+= mi ike
+
+# s.u01.27
+tok-Latn/standard: {sina} {wawa}.
+tok-Qaap/sitelen-pona: {󱥞}{󱥵}
+= sina wawa
+
+# s.u01.28
+tok-Latn/standard: {mi} {jan} {lili}.
+tok-Qaap/sitelen-pona: {󱤴}{󱤑}{󱤨}
+= mi jan lili
+
+# s.u01.29
+tok-Latn/standard: {sina} {jan} {suli}.
+tok-Qaap/sitelen-pona: {󱥞}{󱤑}{󱥣}
+= sina jan suli
+
+# s.u01.30
+tok-Latn/standard: {mi} {lape} {lili}.
+tok-Qaap/sitelen-pona: {󱤴}{󱤢}{󱤨}
+= mi~2:nsubj lape lili
+
+# s.u01.31
+tok-Latn/standard: {jan} {Lina}, {sina} {jan} {wawa}.
+tok-Qaap/sitelen-pona: {󱤑}{󱦐󱤩󱤎󱤿󱤀󱦑}{󱥞}{󱤑}{󱥵}
+= jan lina sina jan wawa
+
+# s.u01.32
+tok-Latn/standard: {a}!
+tok-Qaap/sitelen-pona: {󱤀}
+= a
+
+# s.u01.33
+tok-Latn/standard: {a} {a} {a}!
+tok-Qaap/sitelen-pona: {󱤀}{󱤀}{󱤀}
+= a a a
+
+# s.u01.34
+tok-Latn/standard: {a}, {sina} {suli}!
+tok-Qaap/sitelen-pona: {󱤀}{󱥞}{󱥣}
+= a sina suli
+
+# s.u01.35
+tok-Latn/standard: {pona} {a}!
+tok-Qaap/sitelen-pona: {󱥔}{󱤀}
+= pona a
+
+# s.u01.36
+tok-Latn/standard: {sina} {wawa} {a}!
+tok-Qaap/sitelen-pona: {󱥞}{󱥵}{󱤀}
+= sina wawa a
+
+# s.u01.37
+tok-Latn/standard: {a}, {mi} {ike}!
+tok-Qaap/sitelen-pona: {󱤀}{󱤴}{󱤍}
+= a mi ike
+
+# s.u01.38
+tok-Latn/standard: {mi} {moku} {a}!
+tok-Qaap/sitelen-pona: {󱤴}{󱤶}{󱤀}
+= mi~2:nsubj moku a
+
+# s.u01.40
+tok-Latn/standard: {mi} {wawa}.
+tok-Qaap/sitelen-pona: {󱤴}{󱥵}
+= mi wawa
+
+# s.u01.43
+tok-Latn/standard: {sina} {ike}.
+tok-Qaap/sitelen-pona: {󱥞}{󱤍}
+= sina ike
+
+# s.u01.45
+tok-Latn/standard: {a}, {sina} {wawa}!
+tok-Qaap/sitelen-pona: {󱤀}{󱥞}{󱥵}
+= a sina wawa
+
+# tok.story.hello#1
+tok-Latn/standard: {toki}! {mi} {jan} {Pita}.
+tok-Qaap/sitelen-pona: {󱥬}　{󱤴}{󱤑}{󱦐󱥑󱤎󱥭󱤀󱦑}
+= toki mi jan pita
+
+# tok.story.hello#4
+tok-Latn/standard: {jan} {Lina}, {sina} {moku}.
+tok-Qaap/sitelen-pona: {󱤑}{󱦐󱤩󱤎󱤿󱤀󱦑}{󱥞}{󱤶}
+= jan~4:nsubj lina sina moku
+
+# tok.story.hello#5
+tok-Latn/standard: {mi} {moku}. {moku} {pona}!
+tok-Qaap/sitelen-pona: {󱤴}{󱤶}　{󱤶}{󱥔}
+= mi~2:nsubj moku moku pona
+
+# tok.story.hello#6
+tok-Latn/standard: {mi} {lili}. {sina} {suli}.
+tok-Qaap/sitelen-pona: {󱤴}{󱤨}　{󱥞}{󱥣}
+= mi lili sina suli
+
+# tok.story.hello#7
+tok-Latn/standard: {a} {a} {a}! {sina} {jan} {wawa}!
+tok-Qaap/sitelen-pona: {󱤀}{󱤀}{󱤀}　{󱥞}{󱤑}{󱥵}
+= a a a sina jan wawa
+
+# tok.story.hello#10
+tok-Latn/standard: {lape} {pona}, {jan} {Pita}!
+tok-Qaap/sitelen-pona: {󱤢}{󱥔}{󱤑}{󱦐󱥑󱤎󱥭󱤀󱦑}
+= lape pona jan pita
+
+# s.u02.1
+tok-Latn/standard: {ona} {li} {lape}.
+tok-Qaap/sitelen-pona: {󱥆}{󱤧}{󱤢}
+= ona~3:nsubj li lape
+
+# s.u02.2
+tok-Latn/standard: {ona} {li} {moku}.
+tok-Qaap/sitelen-pona: {󱥆}{󱤧}{󱤶}
+= ona~3:nsubj li moku
+
+# s.u02.3
+tok-Latn/standard: {jan} {li} {toki}.
+tok-Qaap/sitelen-pona: {󱤑}{󱤧}{󱥬}
+= jan~3:nsubj li toki
+
+# s.u02.4
+tok-Latn/standard: {jan} {Lina} {li} {pona}.
+tok-Qaap/sitelen-pona: {󱤑}{󱦐󱤩󱤎󱤿󱤀󱦑}{󱤧}{󱥔}
+= jan lina li pona
+
+# s.u02.5
+tok-Latn/standard: {mi} {moku}. {ona} {li} {lape}.
+tok-Qaap/sitelen-pona: {󱤴}{󱤶}　{󱥆}{󱤧}{󱤢}
+= mi~2:nsubj moku ona~5:nsubj li lape
+
+# s.u02.6
+tok-Latn/standard: {ona} {li} {suli} {li} {wawa}.
+tok-Qaap/sitelen-pona: {󱥆}{󱤧}{󱥣}{󱤧}{󱥵}
+= ona li suli li wawa
+
+# s.u02.7
+tok-Latn/standard: {jan} {Pita} {li} {jan} {pona}.
+tok-Qaap/sitelen-pona: {󱤑}{󱦐󱥑󱤎󱥭󱤀󱦑}{󱤧}{󱤑}{󱥔}
+= jan pita li jan pona
+
+# s.u02.8
+tok-Latn/standard: {soweli} {li} {lape}.
+tok-Qaap/sitelen-pona: {󱥢}{󱤧}{󱤢}
+= soweli~3:nsubj li lape
+
+# s.u02.9
+tok-Latn/standard: {soweli} {lili} {li} {moku}.
+tok-Qaap/sitelen-pona: {󱥢}{󱤨}{󱤧}{󱤶}
+= soweli~4:nsubj lili li moku
+
+# s.u02.10
+tok-Latn/standard: {waso} {li} {toki}.
+tok-Qaap/sitelen-pona: {󱥴}{󱤧}{󱥬}
+= waso li toki
+
+# s.u02.11
+tok-Latn/standard: {ona} {li} {waso} {lili}.
+tok-Qaap/sitelen-pona: {󱥆}{󱤧}{󱥴}{󱤨}
+= ona li waso lili
+
+# s.u02.12
+tok-Latn/standard: {kala} {li} {moku}.
+tok-Qaap/sitelen-pona: {󱤔}{󱤧}{󱤶}
+= kala~3:nsubj li moku
+
+# s.u02.13
+tok-Latn/standard: {a} {a} {a}! {mi} {kala}!
+tok-Qaap/sitelen-pona: {󱤀}{󱤀}{󱤀}　{󱤴}{󱤔}
+= a a a mi kala
+
+# s.u02.14
+tok-Latn/standard: {kala} {suli} {li} {wawa}.
+tok-Qaap/sitelen-pona: {󱤔}{󱥣}{󱤧}{󱥵}
+= kala suli li wawa
+
+# s.u02.15
+tok-Latn/standard: {waso} {li} {lili}. {soweli} {li} {suli}.
+tok-Qaap/sitelen-pona: {󱥴}{󱤧}{󱤨}　{󱥢}{󱤧}{󱥣}
+= waso li lili soweli li suli
+
+# s.u02.16
+tok-Latn/standard: {toki}, {jan} {Mila}!
+tok-Qaap/sitelen-pona: {󱥬}{󱤑}{󱦐󱤱󱤎󱤪󱤀󱦑}
+= toki jan mila
+
+# s.u02.17
+tok-Latn/standard: {pipi} {li} {lili}.
+tok-Qaap/sitelen-pona: {󱥑}{󱤧}{󱤨}
+= pipi li lili
+
+# s.u02.18
+tok-Latn/standard: {jan} {Mila} {li} {jan} {lili}.
+tok-Qaap/sitelen-pona: {󱤑}{󱦐󱤱󱤎󱤪󱤀󱦑}{󱤧}{󱤑}{󱤨}
+= jan mila li jan lili
+
+# s.u02.19
+tok-Latn/standard: {a}, {pipi} {li} {suli}!
+tok-Qaap/sitelen-pona: {󱤀}{󱥑}{󱤧}{󱥣}
+= a pipi li suli
+
+# s.u02.20
+tok-Latn/standard: {akesi} {li} {lape}.
+tok-Qaap/sitelen-pona: {󱤁}{󱤧}{󱤢}
+= akesi~3:nsubj li lape
+
+# s.u02.21
+tok-Latn/standard: {akesi} {suli} {li} {wawa}.
+tok-Qaap/sitelen-pona: {󱤁}{󱥣}{󱤧}{󱥵}
+= akesi suli li wawa
+
+# s.u02.22
+tok-Latn/standard: {jan} {Mila} {li} {lili} {li} {wawa}.
+tok-Qaap/sitelen-pona: {󱤑}{󱦐󱤱󱤎󱤪󱤀󱦑}{󱤧}{󱤨}{󱤧}{󱥵}
+= jan mila li lili li wawa
+
+# s.u02.23
+tok-Latn/standard: {pipi} {li} {moku}. {akesi} {li} {lape}.
+tok-Qaap/sitelen-pona: {󱥑}{󱤧}{󱤶}　{󱤁}{󱤧}{󱤢}
+= pipi~3:nsubj li moku akesi~6:nsubj li lape
+
+# s.u02.24
+tok-Latn/standard: {ni} {li} {tomo}.
+tok-Qaap/sitelen-pona: {󱥁}{󱤧}{󱥭}
+= ni li tomo
+
+# s.u02.25
+tok-Latn/standard: {ni} {li} {jan} {Lina}.
+tok-Qaap/sitelen-pona: {󱥁}{󱤧}{󱤑}{󱦐󱤩󱤎󱤿󱤀󱦑}
+= ni li jan lina
+
+# s.u02.26
+tok-Latn/standard: {tomo} {ni} {li} {suli}.
+tok-Qaap/sitelen-pona: {󱥭}{󱥁}{󱤧}{󱥣}
+= tomo ni li suli
+
+# s.u02.27
+tok-Latn/standard: {soweli} {ni} {li} {suwi}.
+tok-Qaap/sitelen-pona: {󱥢}{󱥁}{󱤧}{󱥦}
+= soweli~4:nsubj ni li suwi
+
+# s.u02.28
+tok-Latn/standard: {ni} {li} {moku} {suwi}.
+tok-Qaap/sitelen-pona: {󱥁}{󱤧}{󱤶}{󱥦}
+= ni li moku suwi
+
+# s.u02.29
+tok-Latn/standard: {tomo} {mi} {li} {lili}.
+tok-Qaap/sitelen-pona: {󱥭}{󱤴}{󱤧}{󱤨}
+= tomo mi li lili
+
+# s.u02.30
+tok-Latn/standard: {jan} {Mila} {li} {suwi}. {ona} {li} {jan} {lili}.
+tok-Qaap/sitelen-pona: {󱤑}{󱦐󱤱󱤎󱤪󱤀󱦑}{󱤧}{󱥦}　{󱥆}{󱤧}{󱤑}{󱤨}
+= jan~4:nsubj mila li suwi ona li jan lili
+
+# s.u02.31
+tok-Latn/standard: {telo} {li} {pona}.
+tok-Qaap/sitelen-pona: {󱥪}{󱤧}{󱥔}
+= telo li pona
+
+# s.u02.32
+tok-Latn/standard: {telo} {li} {lete}.
+tok-Qaap/sitelen-pona: {󱥪}{󱤧}{󱤦}
+= telo~3:nsubj li lete
+
+# s.u02.33
+tok-Latn/standard: {mi} {lete}.
+tok-Qaap/sitelen-pona: {󱤴}{󱤦}
+= mi lete
+
+# s.u02.34
+tok-Latn/standard: {telo} {lete} {li} {pona}.
+tok-Qaap/sitelen-pona: {󱥪}{󱤦}{󱤧}{󱥔}
+= telo lete li pona
+
+# s.u02.35
+tok-Latn/standard: {seli} {li} {suli}.
+tok-Qaap/sitelen-pona: {󱥗}{󱤧}{󱥣}
+= seli li suli
+
+# s.u02.36
+tok-Latn/standard: {tomo} {li} {seli}.
+tok-Qaap/sitelen-pona: {󱥭}{󱤧}{󱥗}
+= tomo~3:nsubj li seli
+
+# s.u02.37
+tok-Latn/standard: {moku} {seli} {li} {pona}.
+tok-Qaap/sitelen-pona: {󱤶}{󱥗}{󱤧}{󱥔}
+= moku seli li pona
+
+# s.u02.38
+tok-Latn/standard: {soweli} {li} {seli}. {kala} {li} {lete}.
+tok-Qaap/sitelen-pona: {󱥢}{󱤧}{󱥗}　{󱤔}{󱤧}{󱤦}
+= soweli~3:nsubj li seli kala~6:nsubj li lete
+
+# s.u02.40
+tok-Latn/standard: {ona} {li} {suli}.
+tok-Qaap/sitelen-pona: {󱥆}{󱤧}{󱥣}
+= ona li suli
+
+# s.u02.41
+tok-Latn/standard: {waso} {li} {lili}.
+tok-Qaap/sitelen-pona: {󱥴}{󱤧}{󱤨}
+= waso li lili
+
+# s.u02.42
+tok-Latn/standard: {kala} {li} {lape}.
+tok-Qaap/sitelen-pona: {󱤔}{󱤧}{󱤢}
+= kala~3:nsubj li lape
+
+# s.u02.44
+tok-Latn/standard: {ni} {li} {pona}.
+tok-Qaap/sitelen-pona: {󱥁}{󱤧}{󱥔}
+= ni li pona
+
+# s.u02.45
+tok-Latn/standard: {soweli} {li} {suli} {a}!
+tok-Qaap/sitelen-pona: {󱥢}{󱤧}{󱥣}{󱤀}
+= soweli li suli a
+
+# s.u02.46
+tok-Latn/standard: {moku} {ni} {li} {pona} {a}!
+tok-Qaap/sitelen-pona: {󱤶}{󱥁}{󱤧}{󱥔}{󱤀}
+= moku ni li pona a
+
+# tok.story.milas-animals#0
+tok-Latn/standard: {toki}, {jan} {Lina}! {toki}, {jan} {Pita}!
+tok-Qaap/sitelen-pona: {󱥬}{󱤑}{󱦐󱤩󱤎󱤿󱤀󱦑}　{󱥬}{󱤑}{󱦐󱥑󱤎󱥭󱤀󱦑}
+= toki jan~4:nsubj lina toki jan pita
+
+# tok.story.milas-animals#1
+tok-Latn/standard: {toki}, {jan} {Mila}! {tomo} {sina} {li} {suli}!
+tok-Qaap/sitelen-pona: {󱥬}{󱤑}{󱦐󱤱󱤎󱤪󱤀󱦑}　{󱥭}{󱥞}{󱤧}{󱥣}
+= toki jan mila tomo sina li suli
+
+# tok.story.milas-animals#2
+tok-Latn/standard: {tomo} {mi} {li} {suli} {li} {seli}.
+tok-Qaap/sitelen-pona: {󱥭}{󱤴}{󱤧}{󱥣}{󱤧}{󱥗}
+= tomo~6:nsubj mi li suli li seli
+
+# tok.story.milas-animals#3
+tok-Latn/standard: {a}! {soweli} {li} {lape}.
+tok-Qaap/sitelen-pona: {󱤀}　{󱥢}{󱤧}{󱤢}
+= a soweli~4:nsubj li lape
+
+# tok.story.milas-animals#4
+tok-Latn/standard: {soweli} {mi} {li} {lili} {li} {suwi}.
+tok-Qaap/sitelen-pona: {󱥢}{󱤴}{󱤧}{󱤨}{󱤧}{󱥦}
+= soweli~6:nsubj mi li lili li suwi
+
+# tok.story.milas-animals#6
+tok-Latn/standard: {a}, {waso} {li} {toki}!
+tok-Qaap/sitelen-pona: {󱤀}{󱥴}{󱤧}{󱥬}
+= a waso li toki
+
+# tok.story.milas-animals#7
+tok-Latn/standard: {waso} {mi} {li} {toki} {pona}.
+tok-Qaap/sitelen-pona: {󱥴}{󱤴}{󱤧}{󱥬}{󱥔}
+= waso mi~4:nsubj li toki pona
+
+# tok.story.milas-animals#8
+tok-Latn/standard: {a} {a} {a}! {waso} {sina} {li} {jan}!
+tok-Qaap/sitelen-pona: {󱤀}{󱤀}{󱤀}　{󱥴}{󱥞}{󱤧}{󱤑}
+= a a a waso sina li jan
+
+# tok.story.milas-animals#9
+tok-Latn/standard: {ni} {li} {akesi} {mi}. {ona} {li} {lili}.
+tok-Qaap/sitelen-pona: {󱥁}{󱤧}{󱤁}{󱤴}　{󱥆}{󱤧}{󱤨}
+= ni li akesi mi ona li lili
+
+# tok.story.milas-animals#10
+tok-Latn/standard: {a}! {akesi} {li} {lili} {li} {wawa}!
+tok-Qaap/sitelen-pona: {󱤀}　{󱤁}{󱤧}{󱤨}{󱤧}{󱥵}
+= a akesi li lili li wawa
+
+# tok.story.milas-animals#12
+tok-Latn/standard: {ni} {li} {moku} {suwi}. {moku} {suwi} {li} {pona}!
+tok-Qaap/sitelen-pona: {󱥁}{󱤧}{󱤶}{󱥦}　{󱤶}{󱥦}{󱤧}{󱥔}
+= ni li moku suwi moku suwi li pona
+
+# tok.story.milas-animals#13
+tok-Latn/standard: {jan} {Mila}, {sina} {jan} {pona}!
+tok-Qaap/sitelen-pona: {󱤑}{󱦐󱤱󱤎󱤪󱤀󱦑}{󱥞}{󱤑}{󱥔}
+= jan mila sina jan pona
+
+# s.u03.1
+tok-Latn/standard: {mi} {moku} {e} {kili}.
+tok-Qaap/sitelen-pona: {󱤴}{󱤶}{󱤉}{󱤚}
+= mi~2:nsubj moku e kili~2:obj
+
+# s.u03.2
+tok-Latn/standard: {sina} {moku} {e} {kili}.
+tok-Qaap/sitelen-pona: {󱥞}{󱤶}{󱤉}{󱤚}
+= sina~2:nsubj moku e kili~2:obj
+
+# s.u03.3
+tok-Latn/standard: {soweli} {li} {moku} {e} {kili}.
+tok-Qaap/sitelen-pona: {󱥢}{󱤧}{󱤶}{󱤉}{󱤚}
+= soweli~3:nsubj li moku e kili~3:obj
+
+# s.u03.4
+tok-Latn/standard: {jan} {Lina} {li} {moku} {e} {telo}.
+tok-Qaap/sitelen-pona: {󱤑}{󱦐󱤩󱤎󱤿󱤀󱦑}{󱤧}{󱤶}{󱤉}{󱥪}
+= jan~4:nsubj lina li moku e telo~4:obj
+
+# s.u03.5
+tok-Latn/standard: {waso} {li} {moku} {e} {pipi}.
+tok-Qaap/sitelen-pona: {󱥴}{󱤧}{󱤶}{󱤉}{󱥑}
+= waso~3:nsubj li moku e pipi
+
+# s.u03.6
+tok-Latn/standard: {ona} {li} {moku} {e} {kili} {e} {telo}.
+tok-Qaap/sitelen-pona: {󱥆}{󱤧}{󱤶}{󱤉}{󱤚}{󱤉}{󱥪}
+= ona~3:nsubj li moku e kili>3:obj e telo>3:obj
+
+# s.u03.7
+tok-Latn/standard: {mi} {moku} {e} {pan}.
+tok-Qaap/sitelen-pona: {󱤴}{󱤶}{󱤉}{󱥋}
+= mi~2:nsubj moku e pan~2:obj
+
+# s.u03.8
+tok-Latn/standard: {mi} {wile} {e} {pan}.
+tok-Qaap/sitelen-pona: {󱤴}{󱥷}{󱤉}{󱥋}
+= mi~2:nsubj wile e pan~2:obj
+
+# s.u03.9
+tok-Latn/standard: {jan} {Mila} {li} {wile} {e} {telo}.
+tok-Qaap/sitelen-pona: {󱤑}{󱦐󱤱󱤎󱤪󱤀󱦑}{󱤧}{󱥷}{󱤉}{󱥪}
+= jan~4:nsubj mila li wile e telo~4:obj
+
+# s.u03.10
+tok-Latn/standard: {jan} {Pita} {li} {wile} {e} {kili} {e} {pan}.
+tok-Qaap/sitelen-pona: {󱤑}{󱦐󱥑󱤎󱥭󱤀󱦑}{󱤧}{󱥷}{󱤉}{󱤚}{󱤉}{󱥋}
+= jan~4:nsubj pita li wile e kili>4:obj e pan>4:obj
+
+# s.u03.11
+tok-Latn/standard: {mi} {wile} {moku}.
+tok-Qaap/sitelen-pona: {󱤴}{󱥷}{󱤶}
+= mi~2:nsubj wile moku
+
+# s.u03.12
+tok-Latn/standard: {soweli} {lili} {li} {wile} {lape}.
+tok-Qaap/sitelen-pona: {󱥢}{󱤨}{󱤧}{󱥷}{󱤢}
+= soweli~4:nsubj lili li wile lape
+
+# s.u03.13
+tok-Latn/standard: {mi} {jo} {e} {soweli}.
+tok-Qaap/sitelen-pona: {󱤴}{󱤓}{󱤉}{󱥢}
+= mi~2:nsubj jo e soweli~2:obj
+
+# s.u03.14
+tok-Latn/standard: {jan} {Mila} {li} {jo} {e} {waso}.
+tok-Qaap/sitelen-pona: {󱤑}{󱦐󱤱󱤎󱤪󱤀󱦑}{󱤧}{󱤓}{󱤉}{󱥴}
+= jan~4:nsubj mila li jo e waso~4:obj
+
+# s.u03.15
+tok-Latn/standard: {ona} {li} {jo} {e} {ijo}.
+tok-Qaap/sitelen-pona: {󱥆}{󱤧}{󱤓}{󱤉}{󱤌}
+= ona~3:nsubj li jo e ijo~3:obj
+
+# s.u03.16
+tok-Latn/standard: {ijo} {ni} {li} {suli}.
+tok-Qaap/sitelen-pona: {󱤌}{󱥁}{󱤧}{󱥣}
+= ijo ni li suli
+
+# s.u03.17
+tok-Latn/standard: {sina} {jo} {e} {ijo} {suwi}.
+tok-Qaap/sitelen-pona: {󱥞}{󱤓}{󱤉}{󱤌}{󱥦}
+= sina~2:nsubj jo e ijo~2:obj suwi
+
+# s.u03.18
+tok-Latn/standard: {jan} {Lina} {li} {jo} {e} {soweli} {e} {waso} {e} {kala}.
+tok-Qaap/sitelen-pona: {󱤑}{󱦐󱤩󱤎󱤿󱤀󱦑}{󱤧}{󱤓}{󱤉}{󱥢}{󱤉}{󱥴}{󱤉}{󱤔}
+= jan~4:nsubj lina li jo e soweli>4:obj e waso>4:obj e kala>4:obj
+
+# s.u03.19
+tok-Latn/standard: {mi} {wile} {jo} {e} {tomo} {suli}.
+tok-Qaap/sitelen-pona: {󱤴}{󱥷}{󱤓}{󱤉}{󱥭}{󱥣}
+= mi~2:nsubj wile jo e tomo~3:obj suli
+
+# s.u03.20
+tok-Latn/standard: {mi} {lukin} {e} {soweli}.
+tok-Qaap/sitelen-pona: {󱤴}{󱤮}{󱤉}{󱥢}
+= mi~2:nsubj lukin e soweli~2:obj
+
+# s.u03.21
+tok-Latn/standard: {sina} {lukin} {e} {mi}.
+tok-Qaap/sitelen-pona: {󱥞}{󱤮}{󱤉}{󱤴}
+= sina~2:nsubj lukin e mi
+
+# s.u03.22
+tok-Latn/standard: {jan} {Pita} {li} {lukin} {e} {lipu}.
+tok-Qaap/sitelen-pona: {󱤑}{󱦐󱥑󱤎󱥭󱤀󱦑}{󱤧}{󱤮}{󱤉}{󱤪}
+= jan~4:nsubj pita li lukin e lipu~4:obj
+
+# s.u03.23
+tok-Latn/standard: {lipu} {ni} {li} {pona}.
+tok-Qaap/sitelen-pona: {󱤪}{󱥁}{󱤧}{󱥔}
+= lipu ni li pona
+
+# s.u03.24
+tok-Latn/standard: {mi} {wile} {lukin} {e} {lipu}.
+tok-Qaap/sitelen-pona: {󱤴}{󱥷}{󱤮}{󱤉}{󱤪}
+= mi~2:nsubj wile lukin e lipu~3:obj
+
+# s.u03.25
+tok-Latn/standard: {waso} {li} {lukin} {e} {pipi}.
+tok-Qaap/sitelen-pona: {󱥴}{󱤧}{󱤮}{󱤉}{󱥑}
+= waso~3:nsubj li lukin e pipi~3:obj
+
+# s.u03.26
+tok-Latn/standard: {mi} {pali}.
+tok-Qaap/sitelen-pona: {󱤴}{󱥉}
+= mi~2:nsubj pali
+
+# s.u03.27
+tok-Latn/standard: {jan} {Pita} {li} {pali} {e} {tomo}.
+tok-Qaap/sitelen-pona: {󱤑}{󱦐󱥑󱤎󱥭󱤀󱦑}{󱤧}{󱥉}{󱤉}{󱥭}
+= jan~4:nsubj pita li pali e tomo~4:obj
+
+# s.u03.28
+tok-Latn/standard: {ilo} {ni} {li} {pona}.
+tok-Qaap/sitelen-pona: {󱤎}{󱥁}{󱤧}{󱥔}
+= ilo ni li pona
+
+# s.u03.29
+tok-Latn/standard: {sina} {pali} {e} {ilo}.
+tok-Qaap/sitelen-pona: {󱥞}{󱥉}{󱤉}{󱤎}
+= sina~2:nsubj pali e ilo~2:obj
+
+# s.u03.30
+tok-Latn/standard: {jan} {Lina} {li} {pali} {e} {moku}.
+tok-Qaap/sitelen-pona: {󱤑}{󱦐󱤩󱤎󱤿󱤀󱦑}{󱤧}{󱥉}{󱤉}{󱤶}
+= jan~4:nsubj lina li pali e moku
+
+# s.u03.31
+tok-Latn/standard: {ona} {li} {jo} {e} {ilo} {li} {pali} {e} {ijo}.
+tok-Qaap/sitelen-pona: {󱥆}{󱤧}{󱤓}{󱤉}{󱤎}{󱤧}{󱥉}{󱤉}{󱤌}
+= ona~3:nsubj li jo e ilo~3:obj li pali e ijo~7:obj
+
+# s.u03.32
+tok-Latn/standard: {mi} {olin} {e} {sina}.
+tok-Qaap/sitelen-pona: {󱤴}{󱥅}{󱤉}{󱥞}
+= mi~2:nsubj olin e sina
+
+# s.u03.33
+tok-Latn/standard: {ona} {li} {olin} {e} {mi}.
+tok-Qaap/sitelen-pona: {󱥆}{󱤧}{󱥅}{󱤉}{󱤴}
+= ona~3:nsubj li olin e mi
+
+# s.u03.34
+tok-Latn/standard: {kasi} {li} {suli}.
+tok-Qaap/sitelen-pona: {󱤗}{󱤧}{󱥣}
+= kasi li suli
+
+# s.u03.35
+tok-Latn/standard: {jan} {Mila} {li} {olin} {e} {kasi}.
+tok-Qaap/sitelen-pona: {󱤑}{󱦐󱤱󱤎󱤪󱤀󱦑}{󱤧}{󱥅}{󱤉}{󱤗}
+= jan~4:nsubj mila li olin e kasi~4:obj
+
+# s.u03.36
+tok-Latn/standard: {soweli} {li} {moku} {e} {kasi}.
+tok-Qaap/sitelen-pona: {󱥢}{󱤧}{󱤶}{󱤉}{󱤗}
+= soweli~3:nsubj li moku e kasi~3:obj
+
+# s.u03.37
+tok-Latn/standard: {mi} {olin} {e} {soweli} {mi}.
+tok-Qaap/sitelen-pona: {󱤴}{󱥅}{󱤉}{󱥢}{󱤴}
+= mi~2:nsubj olin e soweli~2:obj mi
+
+# s.u03.38
+tok-Latn/standard: {jan} {Lina} {li} {olin} {e} {lipu} {e} {kasi}.
+tok-Qaap/sitelen-pona: {󱤑}{󱦐󱤩󱤎󱤿󱤀󱦑}{󱤧}{󱥅}{󱤉}{󱤪}{󱤉}{󱤗}
+= jan~4:nsubj lina li olin e lipu>4:obj e kasi>4:obj
+
+# s.u03.39
+tok-Latn/standard: {jan} {li} {olin} {e} {mi}.
+tok-Qaap/sitelen-pona: {󱤑}{󱤧}{󱥅}{󱤉}{󱤴}
+= jan~3:nsubj li olin e mi
+
+# s.u03.41
+tok-Latn/standard: {ona} {li} {moku} {e} {pan}.
+tok-Qaap/sitelen-pona: {󱥆}{󱤧}{󱤶}{󱤉}{󱥋}
+= ona~3:nsubj li moku e pan~3:obj
+
+# s.u03.42
+tok-Latn/standard: {mi} {lukin} {e} {lipu}.
+tok-Qaap/sitelen-pona: {󱤴}{󱤮}{󱤉}{󱤪}
+= mi~2:nsubj lukin e lipu~2:obj
+
+# s.u03.43
+tok-Latn/standard: {sina} {jo} {e} {ilo}.
+tok-Qaap/sitelen-pona: {󱥞}{󱤓}{󱤉}{󱤎}
+= sina~2:nsubj jo e ilo~2:obj
+
+# s.u03.44
+tok-Latn/standard: {ona} {li} {pali} {e} {tomo}.
+tok-Qaap/sitelen-pona: {󱥆}{󱤧}{󱥉}{󱤉}{󱥭}
+= ona~3:nsubj li pali e tomo~3:obj
+
+# s.u03.45
+tok-Latn/standard: {jan} {li} {moku} {e} {kili}.
+tok-Qaap/sitelen-pona: {󱤑}{󱤧}{󱤶}{󱤉}{󱤚}
+= jan~3:nsubj li moku e kili~3:obj
+
+# s.u03.46
+tok-Latn/standard: {kili} {ni} {li} {suwi}.
+tok-Qaap/sitelen-pona: {󱤚}{󱥁}{󱤧}{󱥦}
+= kili~4:nsubj ni li suwi
+
+# s.u03.47
+tok-Latn/standard: {ni} {li} {ilo}.
+tok-Qaap/sitelen-pona: {󱥁}{󱤧}{󱤎}
+= ni li ilo
+
+# tok.story.lunch#0
+tok-Latn/standard: {mi} {pali} {e} {moku}.
+tok-Qaap/sitelen-pona: {󱤴}{󱥉}{󱤉}{󱤶}
+= mi~2:nsubj pali e moku
+
+# tok.story.lunch#1
+tok-Latn/standard: {pona}! {mi} {wile} {moku} {a}!
+tok-Qaap/sitelen-pona: {󱥔}　{󱤴}{󱥷}{󱤶}{󱤀}
+= pona mi~3:nsubj wile moku a
+
+# tok.story.lunch#2
+tok-Latn/standard: {mi} {jo} {e} {kili} {e} {pan} {e} {telo}.
+tok-Qaap/sitelen-pona: {󱤴}{󱤓}{󱤉}{󱤚}{󱤉}{󱥋}{󱤉}{󱥪}
+= mi~2:nsubj jo e kili>2:obj e pan>2:obj e telo>2:obj
+
+# tok.story.lunch#3
+tok-Latn/standard: {jan} {Mila}, {kasi} {sina} {li} {suli} {a}!
+tok-Qaap/sitelen-pona: {󱤑}{󱦐󱤱󱤎󱤪󱤀󱦑}{󱤗}{󱥞}{󱤧}{󱥣}{󱤀}
+= jan mila kasi sina li suli a
+
+# tok.story.lunch#4
+tok-Latn/standard: {mi} {olin} {e} {kasi}.
+tok-Qaap/sitelen-pona: {󱤴}{󱥅}{󱤉}{󱤗}
+= mi~2:nsubj olin e kasi~2:obj
+
+# tok.story.lunch#6
+tok-Latn/standard: {a}! {soweli} {sina} {li} {lukin} {e} {pan}!
+tok-Qaap/sitelen-pona: {󱤀}　{󱥢}{󱥞}{󱤧}{󱤮}{󱤉}{󱥋}
+= a soweli~5:nsubj sina li lukin e pan~5:obj
+
+# tok.story.lunch#7
+tok-Latn/standard: {soweli} {mi} {li} {wile} {moku} {e} {pan}.
+tok-Qaap/sitelen-pona: {󱥢}{󱤴}{󱤧}{󱥷}{󱤶}{󱤉}{󱥋}
+= soweli~4:nsubj mi li wile moku e pan~5:obj
+
+# tok.story.lunch#8
+tok-Latn/standard: {a} {a} {a}! {soweli} {li} {moku} {e} {pan}!
+tok-Qaap/sitelen-pona: {󱤀}{󱤀}{󱤀}　{󱥢}{󱤧}{󱤶}{󱤉}{󱥋}
+= a a a soweli~6:nsubj li moku e pan~6:obj
+
+# tok.story.lunch#9
+tok-Latn/standard: {soweli} {ike}! {pan} {li} {moku} {mi}!
+tok-Qaap/sitelen-pona: {󱥢}{󱤍}　{󱥋}{󱤧}{󱤶}{󱤴}
+= soweli~5:nsubj ike pan li moku mi
+
+# tok.story.lunch#10
+tok-Latn/standard: {pona}. {mi} {jo} {e} {kili}. {kili} {li} {pona}.
+tok-Qaap/sitelen-pona: {󱥔}　{󱤴}{󱤓}{󱤉}{󱤚}　{󱤚}{󱤧}{󱥔}
+= pona mi~3:nsubj jo e kili~3:obj kili li pona
+
+# tok.story.lunch#12
+tok-Latn/standard: {waso} {mi} {li} {wile} {e} {pan} {lili}.
+tok-Qaap/sitelen-pona: {󱥴}{󱤴}{󱤧}{󱥷}{󱤉}{󱥋}{󱤨}
+= waso~4:nsubj mi li wile e pan~4:obj lili
+
+# s.u04.1
+tok-Latn/standard: {mi} {moku} {ala}.
+tok-Qaap/sitelen-pona: {󱤴}{󱤶}{󱤂}
+= mi~2:nsubj moku ala
+
+# s.u04.2
+tok-Latn/standard: {ona} {li} {lape} {ala}.
+tok-Qaap/sitelen-pona: {󱥆}{󱤧}{󱤢}{󱤂}
+= ona~3:nsubj li lape ala
+
+# s.u04.3
+tok-Latn/standard: {jan} {Pita} {li} {suli} {ala}. {ona} {li} {lili}.
+tok-Qaap/sitelen-pona: {󱤑}{󱦐󱥑󱤎󱥭󱤀󱦑}{󱤧}{󱥣}{󱤂}　{󱥆}{󱤧}{󱤨}
+= jan pita li suli ala ona li lili
+
+# s.u04.4
+tok-Latn/standard: {ni} {li} {pona} {ala}.
+tok-Qaap/sitelen-pona: {󱥁}{󱤧}{󱥔}{󱤂}
+= ni li pona ala
+
+# s.u04.5
+tok-Latn/standard: {ni} {li} {jaki}!
+tok-Qaap/sitelen-pona: {󱥁}{󱤧}{󱤐}
+= ni li jaki
+
+# s.u04.6
+tok-Latn/standard: {telo} {ni} {li} {jaki}.
+tok-Qaap/sitelen-pona: {󱥪}{󱥁}{󱤧}{󱤐}
+= telo ni li jaki
+
+# s.u04.7
+tok-Latn/standard: {mi} {moku} {ala} {e} {kili} {jaki}.
+tok-Qaap/sitelen-pona: {󱤴}{󱤶}{󱤂}{󱤉}{󱤚}{󱤐}
+= mi~2:nsubj moku ala e kili~2:obj jaki
+
+# s.u04.8
+tok-Latn/standard: {sina} {pona} {ala} {pona}?
+tok-Qaap/sitelen-pona: {󱥞}{󱥔}{󱤂}{󱥔}
+= sina pona ala pona
+
+# s.u04.9
+tok-Latn/standard: {sina} {moku} {ala} {moku}? {moku}.
+tok-Qaap/sitelen-pona: {󱥞}{󱤶}{󱤂}{󱤶}　{󱤶}
+= sina~2:nsubj moku ala moku moku
+
+# s.u04.10
+tok-Latn/standard: {ona} {li} {lape} {ala} {lape}? {lape} {ala}.
+tok-Qaap/sitelen-pona: {󱥆}{󱤧}{󱤢}{󱤂}{󱤢}　{󱤢}{󱤂}
+= ona~3:nsubj li lape ala lape lape ala
+
+# s.u04.11
+tok-Latn/standard: {sina} {sona} {ala} {sona}? {mi} {sona} {ala}.
+tok-Qaap/sitelen-pona: {󱥞}{󱥡}{󱤂}{󱥡}　{󱤴}{󱥡}{󱤂}
+= sina~2:nsubj sona ala sona mi~6:nsubj sona ala
+
+# s.u04.12
+tok-Latn/standard: {jan} {Mila} {li} {sona} {e} {toki} {pona}.
+tok-Qaap/sitelen-pona: {󱤑}{󱦐󱤱󱤎󱤪󱤀󱦑}{󱤧}{󱥡}{󱤉}{󱥬}{󱥔}
+= jan~4:nsubj mila li sona e toki pona
+
+# s.u04.13
+tok-Latn/standard: {mi} {pilin} {pona}.
+tok-Qaap/sitelen-pona: {󱤴}{󱥎}{󱥔}
+= mi~2:nsubj pilin pona
+
+# s.u04.14
+tok-Latn/standard: {jan} {Pita} {li} {sona} {ala}. {ona} {li} {pilin} {ike}.
+tok-Qaap/sitelen-pona: {󱤑}{󱦐󱥑󱤎󱥭󱤀󱦑}{󱤧}{󱥡}{󱤂}　{󱥆}{󱤧}{󱥎}{󱤍}
+= jan>4:nsubj pita>1:flat li sona ala ona~8:nsubj li pilin ike
+
+# s.u04.15
+tok-Latn/standard: {pilin} {sina} {li} {pona} {ala} {pona}?
+tok-Qaap/sitelen-pona: {󱥎}{󱥞}{󱤧}{󱥔}{󱤂}{󱥔}
+= pilin sina li pona ala pona
+
+# s.u04.16
+tok-Latn/standard: {ni} {li} {seme}?
+tok-Qaap/sitelen-pona: {󱥁}{󱤧}{󱥙}
+= ni li seme
+
+# s.u04.17
+tok-Latn/standard: {seme} {li} {moku} {e} {kili}?
+tok-Qaap/sitelen-pona: {󱥙}{󱤧}{󱤶}{󱤉}{󱤚}
+= seme~3:nsubj li moku e kili~3:obj
+
+# s.u04.18
+tok-Latn/standard: {sina} {wile} {e} {seme}?
+tok-Qaap/sitelen-pona: {󱥞}{󱥷}{󱤉}{󱥙}
+= sina~2:nsubj wile e seme
+
+# s.u04.19
+tok-Latn/standard: {sina} {wile} {e} {kili} {anu} {pan}?
+tok-Qaap/sitelen-pona: {󱥞}{󱥷}{󱤉}{󱤚}{󱤇}{󱥋}
+= sina~2:nsubj wile e kili anu pan
+
+# s.u04.20
+tok-Latn/standard: {ona} {li} {soweli} {anu} {waso}?
+tok-Qaap/sitelen-pona: {󱥆}{󱤧}{󱥢}{󱤇}{󱥴}
+= ona li soweli anu waso
+
+# s.u04.21
+tok-Latn/standard: {jan} {Lina} {li} {lape}, {anu} {seme}?
+tok-Qaap/sitelen-pona: {󱤑}{󱦐󱤩󱤎󱤿󱤀󱦑}{󱤧}{󱤢}{󱤇}{󱥙}
+= jan~4:nsubj lina li lape anu seme
+
+# s.u04.22
+tok-Latn/standard: {kili} {anu} {pan}? {kili}!
+tok-Qaap/sitelen-pona: {󱤚}{󱤇}{󱥋}　{󱤚}
+= kili anu pan kili
+
+# s.u04.23
+tok-Latn/standard: {mi} {kama}.
+tok-Qaap/sitelen-pona: {󱤴}{󱤖}
+= mi~2:nsubj kama
+
+# s.u04.24
+tok-Latn/standard: {jan} {Mila} {li} {kama}.
+tok-Qaap/sitelen-pona: {󱤑}{󱦐󱤱󱤎󱤪󱤀󱦑}{󱤧}{󱤖}
+= jan~4:nsubj mila li kama
+
+# s.u04.25
+tok-Latn/standard: {kama} {pona}, {jan} {Lina}!
+tok-Qaap/sitelen-pona: {󱤖}{󱥔}{󱤑}{󱦐󱤩󱤎󱤿󱤀󱦑}
+= kama pona jan lina
+
+# s.u04.26
+tok-Latn/standard: {mi} {tawa}.
+tok-Qaap/sitelen-pona: {󱤴}{󱥩}
+= mi tawa
+
+# s.u04.27
+tok-Latn/standard: {ona} {li} {tawa} {tomo}.
+tok-Qaap/sitelen-pona: {󱥆}{󱤧}{󱥩}{󱥭}
+= ona li tawa tomo
+
+# s.u04.28
+tok-Latn/standard: {sina} {kama} {ala} {kama}?
+tok-Qaap/sitelen-pona: {󱥞}{󱤖}{󱤂}{󱤖}
+= sina~2:nsubj kama ala kama
+
+# s.u04.29
+tok-Latn/standard: {tawa} {pona}, {jan} {Pita}!
+tok-Qaap/sitelen-pona: {󱥩}{󱥔}{󱤑}{󱦐󱥑󱤎󱥭󱤀󱦑}
+= tawa pona jan pita
+
+# s.u04.30
+tok-Latn/standard: {jan} {Lina} {li} {tawa}. {jan} {Pita} {li} {kama}.
+tok-Qaap/sitelen-pona: {󱤑}{󱦐󱤩󱤎󱤿󱤀󱦑}{󱤧}{󱥩}　{󱤑}{󱦐󱥑󱤎󱥭󱤀󱦑}{󱤧}{󱤖}
+= jan~8:nsubj lina li tawa jan pita li kama
+
+# s.u04.31
+tok-Latn/standard: {mi} {musi}.
+tok-Qaap/sitelen-pona: {󱤴}{󱤻}
+= mi musi
+
+# s.u04.32
+tok-Latn/standard: {ni} {li} {musi}!
+tok-Qaap/sitelen-pona: {󱥁}{󱤧}{󱤻}
+= ni li musi
+
+# s.u04.33
+tok-Latn/standard: {sina} {musi} {ala} {musi}?
+tok-Qaap/sitelen-pona: {󱥞}{󱤻}{󱤂}{󱤻}
+= sina musi ala musi
+
+# s.u04.34
+tok-Latn/standard: {jan} {Pita} {li} {nasa}.
+tok-Qaap/sitelen-pona: {󱤑}{󱦐󱥑󱤎󱥭󱤀󱦑}{󱤧}{󱤾}
+= jan pita li nasa
+
+# s.u04.35
+tok-Latn/standard: {waso} {ni} {li} {nasa} {a}!
+tok-Qaap/sitelen-pona: {󱥴}{󱥁}{󱤧}{󱤾}{󱤀}
+= waso ni li nasa a
+
+# s.u04.36
+tok-Latn/standard: {soweli} {li} {mu}.
+tok-Qaap/sitelen-pona: {󱥢}{󱤧}{󱤹}
+= soweli li mu
+
+# s.u04.37
+tok-Latn/standard: {waso} {li} {mu} {ala}. {ona} {li} {toki}!
+tok-Qaap/sitelen-pona: {󱥴}{󱤧}{󱤹}{󱤂}　{󱥆}{󱤧}{󱥬}
+= waso li mu ala ona~7:nsubj li toki
+
+# s.u04.38
+tok-Latn/standard: {mu}! {soweli} {nasa} {li} {musi}.
+tok-Qaap/sitelen-pona: {󱤹}　{󱥢}{󱤾}{󱤧}{󱤻}
+= mu soweli nasa li musi
+
+# s.u04.39
+tok-Latn/standard: {seme} {li} {lili}?
+tok-Qaap/sitelen-pona: {󱥙}{󱤧}{󱤨}
+= seme li lili
+
+# s.u04.41
+tok-Latn/standard: {jan} {seme} {li} {kama}?
+tok-Qaap/sitelen-pona: {󱤑}{󱥙}{󱤧}{󱤖}
+= jan~4:nsubj seme li kama
+
+# s.u04.42
+tok-Latn/standard: {sina} {lukin} {e} {seme}?
+tok-Qaap/sitelen-pona: {󱥞}{󱤮}{󱤉}{󱥙}
+= sina~2:nsubj lukin e seme
+
+# s.u04.43
+tok-Latn/standard: {mi} {wile} {ala}.
+tok-Qaap/sitelen-pona: {󱤴}{󱥷}{󱤂}
+= mi~2:nsubj wile ala
+
+# s.u04.45
+tok-Latn/standard: {kili} {li} {suwi} {ala}.
+tok-Qaap/sitelen-pona: {󱤚}{󱤧}{󱥦}{󱤂}
+= kili~3:nsubj li suwi ala
+
+# s.u04.46
+tok-Latn/standard: {mi} {sona} {ala}.
+tok-Qaap/sitelen-pona: {󱤴}{󱥡}{󱤂}
+= mi~2:nsubj sona ala
+
+# s.u04.48
+tok-Latn/standard: {soweli} {anu} {waso}?
+tok-Qaap/sitelen-pona: {󱥢}{󱤇}{󱥴}
+= soweli anu waso
+
+# s.u04.49
+tok-Latn/standard: {ona} {li} {pona} {anu} {ike}?
+tok-Qaap/sitelen-pona: {󱥆}{󱤧}{󱥔}{󱤇}{󱤍}
+= ona li pona anu ike
+
+# s.u04.50
+tok-Latn/standard: {mi} {tawa} {tomo}.
+tok-Qaap/sitelen-pona: {󱤴}{󱥩}{󱥭}
+= mi tawa tomo
+
+# tok.story.animal-game#0
+tok-Latn/standard: {jan} {Mila}, {sina} {wile} {ala} {wile} {musi}?
+tok-Qaap/sitelen-pona: {󱤑}{󱦐󱤱󱤎󱤪󱤀󱦑}{󱥞}{󱥷}{󱤂}{󱥷}{󱤻}
+= jan~4:nsubj mila sina wile ala wile musi
+
+# tok.story.animal-game#1
+tok-Latn/standard: {wile}! {musi} {li} {pona} {a}!
+tok-Qaap/sitelen-pona: {󱥷}　{󱤻}{󱤧}{󱥔}{󱤀}
+= wile musi li pona a
+
+# tok.story.animal-game#2
+tok-Latn/standard: {mi} {soweli} {seme}? {mu}! {mu}!
+tok-Qaap/sitelen-pona: {󱤴}{󱥢}{󱥙}　{󱤹}　{󱤹}
+= mi soweli seme mu mu
+
+# tok.story.animal-game#3
+tok-Latn/standard: {a} {a} {a}! {sina} {nasa} {a}!
+tok-Qaap/sitelen-pona: {󱤀}{󱤀}{󱤀}　{󱥞}{󱤾}{󱤀}
+= a a a sina nasa a
+
+# tok.story.animal-game#5
+tok-Latn/standard: {sina} {soweli} {suli}, {anu} {seme}?
+tok-Qaap/sitelen-pona: {󱥞}{󱥢}{󱥣}{󱤇}{󱥙}
+= sina soweli suli anu seme
+
+# tok.story.animal-game#6
+tok-Latn/standard: {ala}! {mi} {soweli} {lili}!
+tok-Qaap/sitelen-pona: {󱤂}　{󱤴}{󱥢}{󱤨}
+= ala mi soweli lili
+
+# tok.story.animal-game#7
+tok-Latn/standard: {a}! {soweli} {sina} {li} {kama}!
+tok-Qaap/sitelen-pona: {󱤀}　{󱥢}{󱥞}{󱤧}{󱤖}
+= a soweli~5:nsubj sina li kama
+
+# tok.story.animal-game#8
+tok-Latn/standard: {soweli} {sina} {li} {wile} {ala} {wile} {moku}?
+tok-Qaap/sitelen-pona: {󱥢}{󱥞}{󱤧}{󱥷}{󱤂}{󱥷}{󱤶}
+= soweli~4:nsubj sina li wile ala wile moku
+
+# tok.story.animal-game#9
+tok-Latn/standard: {wile} {ala}. {ona} {li} {wile} {musi}!
+tok-Qaap/sitelen-pona: {󱥷}{󱤂}　{󱥆}{󱤧}{󱥷}{󱤻}
+= wile ala ona~5:nsubj li wile musi
+
+# tok.story.animal-game#10
+tok-Latn/standard: {a}! {ni} {li} {seme}? {ni} {li} {jaki}!
+tok-Qaap/sitelen-pona: {󱤀}　{󱥁}{󱤧}{󱥙}　{󱥁}{󱤧}{󱤐}
+= a ni li seme ni li jaki
+
+# tok.story.animal-game#11
+tok-Latn/standard: {ni} {li} {pan}. {soweli} {mi} {li} {olin} {e} {ona}.
+tok-Qaap/sitelen-pona: {󱥁}{󱤧}{󱥋}　{󱥢}{󱤴}{󱤧}{󱥅}{󱤉}{󱥆}
+= ni li pan soweli~7:nsubj mi li olin e ona
+
+# tok.story.animal-game#13
+tok-Latn/standard: {tawa} {pona}, {jan} {Lina}! {tawa} {pona}, {jan} {Pita}!
+tok-Qaap/sitelen-pona: {󱥩}{󱥔}{󱤑}{󱦐󱤩󱤎󱤿󱤀󱦑}　{󱥩}{󱥔}{󱤑}{󱦐󱥑󱤎󱥭󱤀󱦑}
+= tawa pona jan lina tawa pona jan pita
+
+# s.u05.1
+tok-Latn/standard: {mi} {mute} {li} {moku}.
+tok-Qaap/sitelen-pona: {󱤴}{󱤼}{󱤧}{󱤶}
+= mi~4:nsubj mute li moku
+
+# s.u05.2
+tok-Latn/standard: {sina} {mute} {li} {lape}.
+tok-Qaap/sitelen-pona: {󱥞}{󱤼}{󱤧}{󱤢}
+= sina~4:nsubj mute li lape
+
+# s.u05.3
+tok-Latn/standard: {ona} {mute} {li} {toki}.
+tok-Qaap/sitelen-pona: {󱥆}{󱤼}{󱤧}{󱥬}
+= ona~4:nsubj mute li toki
+
+# s.u05.4
+tok-Latn/standard: {ni} {li} {pona} {mute}!
+tok-Qaap/sitelen-pona: {󱥁}{󱤧}{󱥔}{󱤼}
+= ni li pona mute
+
+# s.u05.5
+tok-Latn/standard: {ale} {li} {pona}.
+tok-Qaap/sitelen-pona: {󱤄}{󱤧}{󱥔}
+= ale li pona
+
+# s.u05.6
+tok-Latn/standard: {mi} {olin} {e} {ijo} {ale}.
+tok-Qaap/sitelen-pona: {󱤴}{󱥅}{󱤉}{󱤌}{󱤄}
+= mi~2:nsubj olin e ijo~2:obj ale
+
+# s.u05.7
+tok-Latn/standard: {jan} {ale} {li} {wile} {moku}.
+tok-Qaap/sitelen-pona: {󱤑}{󱤄}{󱤧}{󱥷}{󱤶}
+= jan~4:nsubj ale li wile moku
+
+# s.u05.8
+tok-Latn/standard: {mama} {mi} {li} {olin} {e} {mi}.
+tok-Qaap/sitelen-pona: {󱤱}{󱤴}{󱤧}{󱥅}{󱤉}{󱤴}
+= mama~4:nsubj mi li olin e mi
+
+# s.u05.9
+tok-Latn/standard: {mama} {meli} {mi} {li} {toki} {pona}.
+tok-Qaap/sitelen-pona: {󱤱}{󱤳}{󱤴}{󱤧}{󱥬}{󱥔}
+= mama~5:nsubj meli mi li toki pona
+
+# s.u05.10
+tok-Latn/standard: {mama} {mije} {mi} {li} {jo} {e} {soweli}.
+tok-Qaap/sitelen-pona: {󱤱}{󱤵}{󱤴}{󱤧}{󱤓}{󱤉}{󱥢}
+= mama~5:nsubj mije mi li jo e soweli~5:obj
+
+# s.u05.11
+tok-Latn/standard: {jan} {meli} {li} {lukin} {e} {lipu}.
+tok-Qaap/sitelen-pona: {󱤑}{󱤳}{󱤧}{󱤮}{󱤉}{󱤪}
+= jan~4:nsubj meli li lukin e lipu~4:obj
+
+# s.u05.12
+tok-Latn/standard: {jan} {mije} {li} {wawa}.
+tok-Qaap/sitelen-pona: {󱤑}{󱤵}{󱤧}{󱥵}
+= jan mije li wawa
+
+# s.u05.13
+tok-Latn/standard: {mije} {ni} {li} {mama} {mije} {mi}.
+tok-Qaap/sitelen-pona: {󱤵}{󱥁}{󱤧}{󱤱}{󱤵}{󱤴}
+= mije ni li mama mije mi
+
+# s.u05.14
+tok-Latn/standard: {mama} {meli} {mi} {li} {pali} {e} {moku} {suwi}.
+tok-Qaap/sitelen-pona: {󱤱}{󱤳}{󱤴}{󱤧}{󱥉}{󱤉}{󱤶}{󱥦}
+= mama~5:nsubj meli mi li pali e moku suwi
+
+# s.u05.15
+tok-Latn/standard: {nimi} {mi} {li} {Lina}.
+tok-Qaap/sitelen-pona: {󱥂}{󱤴}{󱤧}{󱦐󱤩󱤎󱤿󱤀󱦑}
+= nimi mi li lina
+
+# s.u05.16
+tok-Latn/standard: {nimi} {sina} {li} {seme}?
+tok-Qaap/sitelen-pona: {󱥂}{󱥞}{󱤧}{󱥙}
+= nimi sina li seme
+
+# s.u05.17
+tok-Latn/standard: {nimi} {mi} {li} {Tomasi}.
+tok-Qaap/sitelen-pona: {󱥂}{󱤴}{󱤧}{󱦐󱥭󱥅󱤲󱤈󱥡󱤎󱦑}
+= nimi mi li tomasi
+
+# s.u05.18
+tok-Latn/standard: {jan} {Tomasi} {li} {jan} {pona} {mi}.
+tok-Qaap/sitelen-pona: {󱤑}{󱦐󱥭󱥅󱤲󱤈󱥡󱤎󱦑}{󱤧}{󱤑}{󱥔}{󱤴}
+= jan tomasi li jan pona mi
+
+# s.u05.19
+tok-Latn/standard: {jan} {Lina} {en} {jan} {Pita} {li} {moku}.
+tok-Qaap/sitelen-pona: {󱤑}{󱦐󱤩󱤎󱤿󱤀󱦑}{󱤊}{󱤑}{󱦐󱥑󱤎󱥭󱤀󱦑}{󱤧}{󱤶}
+= jan lina en jan pita li moku
+
+# s.u05.20
+tok-Latn/standard: {mi} {en} {sina} {li} {jan} {pona}.
+tok-Qaap/sitelen-pona: {󱤴}{󱤊}{󱥞}{󱤧}{󱤑}{󱥔}
+= mi en sina li jan pona
+
+# s.u05.21
+tok-Latn/standard: {jan} {Mila} {en} {jan} {Tomasi} {li} {toki} {pona}.
+tok-Qaap/sitelen-pona: {󱤑}{󱦐󱤱󱤎󱤪󱤀󱦑}{󱤊}{󱤑}{󱦐󱥭󱥅󱤲󱤈󱥡󱤎󱦑}{󱤧}{󱥬}{󱥔}
+= jan mila en jan tomasi li toki pona
+
+# s.u05.22
+tok-Latn/standard: {mi} {sona} {ala} {e} {nimi} {ni}.
+tok-Qaap/sitelen-pona: {󱤴}{󱥡}{󱤂}{󱤉}{󱥂}{󱥁}
+= mi~2:nsubj sona ala e nimi~2:obj ni
+
+# s.u05.23
+tok-Latn/standard: {mi} {jan} {pi} {toki} {pona}.
+tok-Qaap/sitelen-pona: {󱤴}{󱤑}{󱥍}{󱥬}{󱥔}
+= mi~4:nsubj jan pi toki pona
+
+# s.u05.24
+tok-Latn/standard: {tomo} {pi} {jan} {Lina} {li} {suli}.
+tok-Qaap/sitelen-pona: {󱥭}{󱥍}{󱤑}{󱦐󱤩󱤎󱤿󱤀󱦑}{󱤧}{󱥣}
+= tomo pi jan lina li suli
+
+# s.u05.25
+tok-Latn/standard: {kulupu} {mi} {li} {pona}.
+tok-Qaap/sitelen-pona: {󱤟}{󱤴}{󱤧}{󱥔}
+= kulupu mi li pona
+
+# s.u05.26
+tok-Latn/standard: {kulupu} {pi} {toki} {pona} {li} {suli}.
+tok-Qaap/sitelen-pona: {󱤟}{󱥍}{󱥬}{󱥔}{󱤧}{󱥣}
+= kulupu~3:nsubj pi toki pona li suli
+
+# s.u05.27
+tok-Latn/standard: {soweli} {pi} {jan} {Mila} {li} {lape}.
+tok-Qaap/sitelen-pona: {󱥢}{󱥍}{󱤑}{󱦐󱤱󱤎󱤪󱤀󱦑}{󱤧}{󱤢}
+= soweli>6:nsubj pi jan>1:nmod mila li lape
+
+# s.u05.28
+tok-Latn/standard: {mi} {wile} {lukin} {e} {tomo} {pi} {mama} {mi}.
+tok-Qaap/sitelen-pona: {󱤴}{󱥷}{󱤮}{󱤉}{󱥭}{󱥍}{󱤱}{󱤴}
+= mi~2:nsubj wile lukin e tomo~3:obj pi mama mi
+
+# s.u05.29
+tok-Latn/standard: {mi} {jan} {pi} {kulupu} {ni}.
+tok-Qaap/sitelen-pona: {󱤴}{󱤑}{󱥍}{󱤟}{󱥁}
+= mi jan pi kulupu ni
+
+# s.u05.30
+tok-Latn/standard: {jan} {Pita} {li} {jan} {sama} {mi}.
+tok-Qaap/sitelen-pona: {󱤑}{󱦐󱥑󱤎󱥭󱤀󱦑}{󱤧}{󱤑}{󱥖}{󱤴}
+= jan pita li jan sama mi
+
+# s.u05.31
+tok-Latn/standard: {mi} {sama} {sina}.
+tok-Qaap/sitelen-pona: {󱤴}{󱥖}{󱥞}
+= mi sama sina
+
+# s.u05.32
+tok-Latn/standard: {ni} {li} {sama}.
+tok-Qaap/sitelen-pona: {󱥁}{󱤧}{󱥖}
+= ni li sama
+
+# s.u05.33
+tok-Latn/standard: {jan} {ante} {li} {kama}.
+tok-Qaap/sitelen-pona: {󱤑}{󱤆}{󱤧}{󱤖}
+= jan~4:nsubj ante li kama
+
+# s.u05.34
+tok-Latn/standard: {mi} {wile} {ante} {e} {tomo} {mi}.
+tok-Qaap/sitelen-pona: {󱤴}{󱥷}{󱤆}{󱤉}{󱥭}{󱤴}
+= mi~2:nsubj wile ante e tomo~2:obj mi
+
+# s.u05.35
+tok-Latn/standard: {jan} {Lina} {en} {jan} {sama} {ona} {li} {sama}.
+tok-Qaap/sitelen-pona: {󱤑}{󱦐󱤩󱤎󱤿󱤀󱦑}{󱤊}{󱤑}{󱥖}{󱥆}{󱤧}{󱥖}
+= jan lina en jan sama ona li sama
+
+# s.u05.36
+tok-Latn/standard: {kulupu} {ante} {li} {toki} {ante}.
+tok-Qaap/sitelen-pona: {󱤟}{󱤆}{󱤧}{󱥬}{󱤆}
+= kulupu~4:nsubj ante li toki ante
+
+# s.u05.37
+tok-Latn/standard: {jan} {pi} {toki} {pona}.
+tok-Qaap/sitelen-pona: {󱤑}{󱥍}{󱥬}{󱥔}
+= jan~3:nsubj pi toki pona
+
+# s.u05.38
+tok-Latn/standard: {tomo} {pi} {telo} {nasa}.
+tok-Qaap/sitelen-pona: {󱥭}{󱥍}{󱥪}{󱤾}
+= tomo pi telo nasa
+
+# s.u05.39
+tok-Latn/standard: {lipu} {pi} {toki} {pona}.
+tok-Qaap/sitelen-pona: {󱤪}{󱥍}{󱥬}{󱥔}
+= lipu pi toki pona
+
+# s.u05.40
+tok-Latn/standard: {jan} {ale} {li} {kama}.
+tok-Qaap/sitelen-pona: {󱤑}{󱤄}{󱤧}{󱤖}
+= jan~4:nsubj ale li kama
+
+# s.u05.41
+tok-Latn/standard: {soweli} {ale} {li} {lape}.
+tok-Qaap/sitelen-pona: {󱥢}{󱤄}{󱤧}{󱤢}
+= soweli~4:nsubj ale li lape
+
+# s.u05.43
+tok-Latn/standard: {mama} {en} {meli} {li} {kama}.
+tok-Qaap/sitelen-pona: {󱤱}{󱤊}{󱤳}{󱤧}{󱤖}
+= mama en meli li kama
+
+# s.u05.44
+tok-Latn/standard: {soweli} {en} {waso} {li} {lape}.
+tok-Qaap/sitelen-pona: {󱥢}{󱤊}{󱥴}{󱤧}{󱤢}
+= soweli en waso li lape
+
+# s.u05.45
+tok-Latn/standard: {Pita} {en} {Lina} {li} {toki}.
+tok-Qaap/sitelen-pona: {󱦐󱥑󱤎󱥭󱤀󱦑}{󱤊}{󱦐󱤩󱤎󱤿󱤀󱦑}{󱤧}{󱥬}
+= pita en lina li toki
+
+# tok.story.tomasi-joins#0
+tok-Latn/standard: {toki}, {jan} {Lina}! {toki}, {jan} {Mila}!
+tok-Qaap/sitelen-pona: {󱥬}{󱤑}{󱦐󱤩󱤎󱤿󱤀󱦑}　{󱥬}{󱤑}{󱦐󱤱󱤎󱤪󱤀󱦑}
+= toki jan~4:nsubj lina toki jan mila
+
+# tok.story.tomasi-joins#1
+tok-Latn/standard: {toki}, {jan} {Pita}! {nimi} {pi} {jan} {ni} {li} {seme}?
+tok-Qaap/sitelen-pona: {󱥬}{󱤑}{󱦐󱥑󱤎󱥭󱤀󱦑}　{󱥂}{󱥍}{󱤑}{󱥁}{󱤧}{󱥙}
+= toki jan pita nimi pi jan ni li seme
+
+# tok.story.tomasi-joins#3
+tok-Latn/standard: {jan} {Tomasi} {li} {jan} {sama} {mi}.
+tok-Qaap/sitelen-pona: {󱤑}{󱦐󱥭󱥅󱤲󱤈󱥡󱤎󱦑}{󱤧}{󱤑}{󱥖}{󱤴}
+= jan tomasi li jan sama mi
+
+# tok.story.tomasi-joins#5
+tok-Latn/standard: {pona}! {sina} {wile} {ala} {wile} {toki} {pona}?
+tok-Qaap/sitelen-pona: {󱥔}　{󱥞}{󱥷}{󱤂}{󱥷}{󱥬}{󱥔}
+= pona sina~3:nsubj wile ala wile toki pona
+
+# tok.story.tomasi-joins#6
+tok-Latn/standard: {wile}! {mi} {sona} {lili} {e} {toki} {pona}.
+tok-Qaap/sitelen-pona: {󱥷}　{󱤴}{󱥡}{󱤨}{󱤉}{󱥬}{󱥔}
+= wile mi~3:nsubj sona lili e toki pona
+
+# tok.story.tomasi-joins#7
+tok-Latn/standard: {a}, {sina} {jan} {pi} {toki} {pona}!
+tok-Qaap/sitelen-pona: {󱤀}{󱥞}{󱤑}{󱥍}{󱥬}{󱥔}
+= a sina~5:nsubj jan pi toki pona
+
+# tok.story.tomasi-joins#8
+tok-Latn/standard: {jan} {Lina} {en} {jan} {Mila} {li} {jan} {pona} {mi}.
+tok-Qaap/sitelen-pona: {󱤑}{󱦐󱤩󱤎󱤿󱤀󱦑}{󱤊}{󱤑}{󱦐󱤱󱤎󱤪󱤀󱦑}{󱤧}{󱤑}{󱥔}{󱤴}
+= jan lina en jan mila li jan pona mi
+
+# tok.story.tomasi-joins#9
+tok-Latn/standard: {kulupu} {sina} {li} {pona} {mute}!
+tok-Qaap/sitelen-pona: {󱤟}{󱥞}{󱤧}{󱥔}{󱤼}
+= kulupu sina li pona mute
+
+# tok.story.tomasi-joins#10
+tok-Latn/standard: {sina} {jan} {pi} {kulupu} {mi} {mute}!
+tok-Qaap/sitelen-pona: {󱥞}{󱤑}{󱥍}{󱤟}{󱤴}{󱤼}
+= sina jan pi kulupu mi mute
+
+# tok.story.tomasi-joins#12
+tok-Latn/standard: {a} {a} {a}! {ale} {li} {pona}!
+tok-Qaap/sitelen-pona: {󱤀}{󱤀}{󱤀}　{󱤄}{󱤧}{󱥔}
+= a a a ale li pona
+
+# s.u06.1
+tok-Latn/standard: {mi} {lon} {tomo}.
+tok-Qaap/sitelen-pona: {󱤴}{󱤬}{󱥭}
+= mi lon tomo
+
+# s.u06.2
+tok-Latn/standard: {kili} {li} {lon} {supa}.
+tok-Qaap/sitelen-pona: {󱤚}{󱤧}{󱤬}{󱥥}
+= kili li lon supa
+
+# s.u06.3
+tok-Latn/standard: {pan} {li} {lon} {poki}.
+tok-Qaap/sitelen-pona: {󱥋}{󱤧}{󱤬}{󱥓}
+= pan li lon poki
+
+# s.u06.4
+tok-Latn/standard: {telo} {li} {lon} {poki} {ni}.
+tok-Qaap/sitelen-pona: {󱥪}{󱤧}{󱤬}{󱥓}{󱥁}
+= telo li lon poki ni
+
+# s.u06.5
+tok-Latn/standard: {ilo} {toki} {sina} {li} {lon} {ala} {lon} {supa}?
+tok-Qaap/sitelen-pona: {󱤎}{󱥬}{󱥞}{󱤧}{󱤬}{󱤂}{󱤬}{󱥥}
+= ilo toki sina li lon ala lon supa
+
+# s.u06.6
+tok-Latn/standard: {lon}. {ona} {li} {lon} {supa}.
+tok-Qaap/sitelen-pona: {󱤬}　{󱥆}{󱤧}{󱤬}{󱥥}
+= lon ona li lon supa
+
+# s.u06.7
+tok-Latn/standard: {ilo} {toki} {mi} {li} {lon} {poki}.
+tok-Qaap/sitelen-pona: {󱤎}{󱥬}{󱤴}{󱤧}{󱤬}{󱥓}
+= ilo toki mi li lon poki
+
+# s.u06.8
+tok-Latn/standard: {kala} {li} {lon} {insa} {telo}.
+tok-Qaap/sitelen-pona: {󱤔}{󱤧}{󱤬}{󱤏}{󱥪}
+= kala li lon insa telo
+
+# s.u06.9
+tok-Latn/standard: {jan} {Mila} {li} {lon} {insa} {tomo}.
+tok-Qaap/sitelen-pona: {󱤑}{󱦐󱤱󱤎󱤪󱤀󱦑}{󱤧}{󱤬}{󱤏}{󱥭}
+= jan mila li lon insa tomo
+
+# s.u06.10
+tok-Latn/standard: {waso} {li} {lon} {sewi} {tomo}.
+tok-Qaap/sitelen-pona: {󱥴}{󱤧}{󱤬}{󱥚}{󱥭}
+= waso li lon sewi tomo
+
+# s.u06.11
+tok-Latn/standard: {soweli} {li} {lon} {anpa} {supa}.
+tok-Qaap/sitelen-pona: {󱥢}{󱤧}{󱤬}{󱤅}{󱥥}
+= soweli li lon anpa supa
+
+# s.u06.12
+tok-Latn/standard: {pipi} {li} {lon} {anpa} {kasi}.
+tok-Qaap/sitelen-pona: {󱥑}{󱤧}{󱤬}{󱤅}{󱤗}
+= pipi li lon anpa kasi
+
+# s.u06.13
+tok-Latn/standard: {ona} {li} {lape} {lon} {anpa}.
+tok-Qaap/sitelen-pona: {󱥆}{󱤧}{󱤢}{󱤬}{󱤅}
+= ona~3:nsubj li lape lon anpa
+
+# s.u06.14
+tok-Latn/standard: {mi} {lukin} {e} {waso} {lon} {sewi}.
+tok-Qaap/sitelen-pona: {󱤴}{󱤮}{󱤉}{󱥴}{󱤬}{󱥚}
+= mi~2:nsubj lukin e waso~2:obj lon sewi
+
+# s.u06.15
+tok-Latn/standard: {kili} {li} {lon} {insa} {poki} {lon} {sewi} {supa}.
+tok-Qaap/sitelen-pona: {󱤚}{󱤧}{󱤬}{󱤏}{󱥓}{󱤬}{󱥚}{󱥥}
+= kili li lon insa poki lon sewi supa
+
+# s.u06.16
+tok-Latn/standard: {jan} {Pita} {li} {lon} {poka} {mi}.
+tok-Qaap/sitelen-pona: {󱤑}{󱦐󱥑󱤎󱥭󱤀󱦑}{󱤧}{󱤬}{󱥒}{󱤴}
+= jan pita li lon poka mi
+
+# s.u06.17
+tok-Latn/standard: {soweli} {li} {lape} {lon} {poka} {sina}.
+tok-Qaap/sitelen-pona: {󱥢}{󱤧}{󱤢}{󱤬}{󱥒}{󱥞}
+= soweli~3:nsubj li lape lon poka sina
+
+# s.u06.18
+tok-Latn/standard: {kasi} {li} {lon} {monsi} {tomo}.
+tok-Qaap/sitelen-pona: {󱤗}{󱤧}{󱤬}{󱤸}{󱥭}
+= kasi li lon monsi tomo
+
+# s.u06.19
+tok-Latn/standard: {jan} {Lina} {li} {lon} {sinpin} {tomo}.
+tok-Qaap/sitelen-pona: {󱤑}{󱦐󱤩󱤎󱤿󱤀󱦑}{󱤧}{󱤬}{󱥟}{󱥭}
+= jan lina li lon sinpin tomo
+
+# s.u06.20
+tok-Latn/standard: {soweli} {li} {lon} {monsi} {sina}!
+tok-Qaap/sitelen-pona: {󱥢}{󱤧}{󱤬}{󱤸}{󱥞}
+= soweli li lon monsi sina
+
+# s.u06.21
+tok-Latn/standard: {lupa} {li} {lon} {sinpin} {tomo}.
+tok-Qaap/sitelen-pona: {󱤯}{󱤧}{󱤬}{󱥟}{󱥭}
+= lupa li lon sinpin tomo
+
+# s.u06.22
+tok-Latn/standard: {lupa} {tomo} {li} {lon} {monsi} {sina}.
+tok-Qaap/sitelen-pona: {󱤯}{󱥭}{󱤧}{󱤬}{󱤸}{󱥞}
+= lupa tomo li lon monsi sina
+
+# s.u06.23
+tok-Latn/standard: {lipu} {li} {lon} {sinpin} {lon} {poka} {lupa}.
+tok-Qaap/sitelen-pona: {󱤪}{󱤧}{󱤬}{󱥟}{󱤬}{󱥒}{󱤯}
+= lipu li lon sinpin lon poka lupa
+
+# s.u06.24
+tok-Latn/standard: {mi} {kama} {tan} {tomo}.
+tok-Qaap/sitelen-pona: {󱤴}{󱤖}{󱥧}{󱥭}
+= mi~2:nsubj kama tan tomo~2:obl
+
+# s.u06.25
+tok-Latn/standard: {jan} {Tomasi} {li} {kama} {tan} {ma} {Kanata}.
+tok-Qaap/sitelen-pona: {󱤑}{󱦐󱥭󱥅󱤲󱤈󱥡󱤎󱦑}{󱤧}{󱤖}{󱥧}{󱤰}{󱦐󱤗󱤃󱤿󱤈󱥪󱤀󱦑}
+= jan~4:nsubj tomasi li kama tan ma~4:obl kanata
+
+# s.u06.26
+tok-Latn/standard: {mi} {tawa} {ma} {Kanata}.
+tok-Qaap/sitelen-pona: {󱤴}{󱥩}{󱤰}{󱦐󱤗󱤃󱤿󱤈󱥪󱤀󱦑}
+= mi tawa ma kanata
+
+# s.u06.27
+tok-Latn/standard: {ona} {li} {toki} {tawa} {mi}.
+tok-Qaap/sitelen-pona: {󱥆}{󱤧}{󱥬}{󱥩}{󱤴}
+= ona~3:nsubj li toki tawa mi
+
+# s.u06.28
+tok-Latn/standard: {mi} {pilin} {pona} {tan} {sina}.
+tok-Qaap/sitelen-pona: {󱤴}{󱥎}{󱥔}{󱥧}{󱥞}
+= mi~2:nsubj pilin pona tan sina
+
+# s.u06.29
+tok-Latn/standard: {mi} {jan} {pi} {ma} {Kanata}.
+tok-Qaap/sitelen-pona: {󱤴}{󱤑}{󱥍}{󱤰}{󱦐󱤗󱤃󱤿󱤈󱥪󱤀󱦑}
+= mi jan pi ma kanata
+
+# s.u06.30
+tok-Latn/standard: {sina} {kama} {tan} {ma} {seme}?
+tok-Qaap/sitelen-pona: {󱥞}{󱤖}{󱥧}{󱤰}{󱥙}
+= sina~2:nsubj kama tan ma~2:obl seme
+
+# s.u06.31
+tok-Latn/standard: {nasin} {ni} {li} {suli}.
+tok-Qaap/sitelen-pona: {󱤿}{󱥁}{󱤧}{󱥣}
+= nasin ni li suli
+
+# s.u06.32
+tok-Latn/standard: {mi} {moku} {kepeken} {ilo}.
+tok-Qaap/sitelen-pona: {󱤴}{󱤶}{󱤙}{󱤎}
+= mi~2:nsubj moku kepeken ilo
+
+# s.u06.33
+tok-Latn/standard: {jan} {Pita} {li} {pali} {kepeken} {ilo}.
+tok-Qaap/sitelen-pona: {󱤑}{󱦐󱥑󱤎󱥭󱤀󱦑}{󱤧}{󱥉}{󱤙}{󱤎}
+= jan~4:nsubj pita li pali kepeken ilo
+
+# s.u06.34
+tok-Latn/standard: {kili} {li} {pona} {tawa} {mi}.
+tok-Qaap/sitelen-pona: {󱤚}{󱤧}{󱥔}{󱥩}{󱤴}
+= kili li pona tawa mi
+
+# s.u06.35
+tok-Latn/standard: {nasin} {pi} {toki} {pona} {li} {pona} {tawa} {mi}.
+tok-Qaap/sitelen-pona: {󱤿}{󱥍}{󱥬}{󱥔}{󱤧}{󱥔}{󱥩}{󱤴}
+= nasin pi toki pona li pona tawa mi
+
+# s.u06.36
+tok-Latn/standard: {ma} {Kanata} {li} {pona} {tawa} {sina}, {anu} {seme}?
+tok-Qaap/sitelen-pona: {󱤰}{󱦐󱤗󱤃󱤿󱤈󱥪󱤀󱦑}{󱤧}{󱥔}{󱥩}{󱥞}{󱤇}{󱥙}
+= ma kanata li pona tawa sina anu seme
+
+# s.u06.37
+tok-Latn/standard: {mi} {tawa} {ma} {tomo} {kepeken} {tomo} {tawa}.
+tok-Qaap/sitelen-pona: {󱤴}{󱥩}{󱤰}{󱥭}{󱤙}{󱥭}{󱥩}
+= mi tawa ma tomo kepeken tomo tawa
+
+# s.u06.38
+tok-Latn/standard: {nasin} {ni} {li} {tawa} {tomo} {sina}.
+tok-Qaap/sitelen-pona: {󱤿}{󱥁}{󱤧}{󱥩}{󱥭}{󱥞}
+= nasin ni li tawa tomo sina
+
+# s.u06.40
+tok-Latn/standard: {pipi} {li} {lon} {supa}.
+tok-Qaap/sitelen-pona: {󱥑}{󱤧}{󱤬}{󱥥}
+= pipi li lon supa
+
+# s.u06.41
+tok-Latn/standard: {kala} {li} {lon} {telo}.
+tok-Qaap/sitelen-pona: {󱤔}{󱤧}{󱤬}{󱥪}
+= kala li lon telo
+
+# s.u06.42
+tok-Latn/standard: {ona} {li} {kama} {tan} {ma} {Kanata}.
+tok-Qaap/sitelen-pona: {󱥆}{󱤧}{󱤖}{󱥧}{󱤰}{󱦐󱤗󱤃󱤿󱤈󱥪󱤀󱦑}
+= ona~3:nsubj li kama tan ma~3:obl kanata
+
+# s.u06.44
+tok-Latn/standard: {ona} {li} {tawa} {ma}.
+tok-Qaap/sitelen-pona: {󱥆}{󱤧}{󱥩}{󱤰}
+= ona li tawa ma
+
+# s.u06.45
+tok-Latn/standard: {a}, {waso} {li} {lon}!
+tok-Qaap/sitelen-pona: {󱤀}{󱥴}{󱤧}{󱤬}
+= a waso li lon
+
+# s.u06.46
+tok-Latn/standard: {jan} {li} {toki} {kepeken} {toki} {pona}.
+tok-Qaap/sitelen-pona: {󱤑}{󱤧}{󱥬}{󱤙}{󱥬}{󱥔}
+= jan~3:nsubj li toki kepeken toki pona
+
+# s.u06.47
+tok-Latn/standard: {mi} {pilin} {ike} {tan} {ni}.
+tok-Qaap/sitelen-pona: {󱤴}{󱥎}{󱤍}{󱥧}{󱥁}
+= mi~2:nsubj pilin ike tan ni
+
+# s.u06.48
+tok-Latn/standard: {jan} {li} {kama} {tan} {ma} {ante}.
+tok-Qaap/sitelen-pona: {󱤑}{󱤧}{󱤖}{󱥧}{󱤰}{󱤆}
+= jan~3:nsubj li kama tan ma~3:obl ante
+
+# s.u06.49
+tok-Latn/standard: {soweli} {li} {tawa} {tan} {tomo}.
+tok-Qaap/sitelen-pona: {󱥢}{󱤧}{󱥩}{󱥧}{󱥭}
+= soweli li tawa tan tomo
+
+# tok.story.lina-shows-the-town#0
+tok-Latn/standard: {toki}, {jan} {Tomasi}! {ma} {tomo} {ni} {li} {pona} {tawa} {sina}, {anu} {seme}?
+tok-Qaap/sitelen-pona: {󱥬}{󱤑}{󱦐󱥭󱥅󱤲󱤈󱥡󱤎󱦑}　{󱤰}{󱥭}{󱥁}{󱤧}{󱥔}{󱥩}{󱥞}{󱤇}{󱥙}
+= toki jan tomasi ma tomo ni li pona tawa sina anu seme
+
+# tok.story.lina-shows-the-town#1
+tok-Latn/standard: {pona}! {ma} {tomo} {ni} {li} {suli}. {mi} {kama} {tan} {ma} {tomo} {lili}.
+tok-Qaap/sitelen-pona: {󱥔}　{󱤰}{󱥭}{󱥁}{󱤧}{󱥣}　{󱤴}{󱤖}{󱥧}{󱤰}{󱥭}{󱤨}
+= pona ma>6:nsubj tomo ni li suli mi>8:nsubj kama tan ma~8:obl tomo lili
+
+# tok.story.lina-shows-the-town#2
+tok-Latn/standard: {ma} {tomo} {sina} {li} {lon} {ma} {Kanata}, {anu} {seme}?
+tok-Qaap/sitelen-pona: {󱤰}{󱥭}{󱥞}{󱤧}{󱤬}{󱤰}{󱦐󱤗󱤃󱤿󱤈󱥪󱤀󱦑}{󱤇}{󱥙}
+= ma tomo sina li lon ma kanata anu seme
+
+# tok.story.lina-shows-the-town#3
+tok-Latn/standard: {lon}. {ma} {Kanata} {li} {suli} {li} {lete}.
+tok-Qaap/sitelen-pona: {󱤬}　{󱤰}{󱦐󱤗󱤃󱤿󱤈󱥪󱤀󱦑}{󱤧}{󱥣}{󱤧}{󱤦}
+= lon ma kanata li suli li lete
+
+# tok.story.lina-shows-the-town#5
+tok-Latn/standard: {tomo} {mi} {li} {lon} {poka} {nasin} {ni}.
+tok-Qaap/sitelen-pona: {󱥭}{󱤴}{󱤧}{󱤬}{󱥒}{󱤿}{󱥁}
+= tomo mi li lon poka nasin ni
+
+# tok.story.lina-shows-the-town#6
+tok-Latn/standard: {kasi} {suli} {li} {lon} {sinpin} {tomo} {sina}!
+tok-Qaap/sitelen-pona: {󱤗}{󱥣}{󱤧}{󱤬}{󱥟}{󱥭}{󱥞}
+= kasi suli li lon sinpin tomo sina
+
+# tok.story.lina-shows-the-town#7
+tok-Latn/standard: {lon}. {soweli} {mi} {li} {lape} {lon} {anpa} {kasi}.
+tok-Qaap/sitelen-pona: {󱤬}　{󱥢}{󱤴}{󱤧}{󱤢}{󱤬}{󱤅}{󱤗}
+= lon soweli mi~5:nsubj li lape lon anpa kasi
+
+# tok.story.lina-shows-the-town#8
+tok-Latn/standard: {seme} {li} {lon} {monsi} {tomo}?
+tok-Qaap/sitelen-pona: {󱥙}{󱤧}{󱤬}{󱤸}{󱥭}
+= seme li lon monsi tomo
+
+# tok.story.lina-shows-the-town#9
+tok-Latn/standard: {ma} {kasi} {lili} {li} {lon} {monsi} {tomo}.
+tok-Qaap/sitelen-pona: {󱤰}{󱤗}{󱤨}{󱤧}{󱤬}{󱤸}{󱥭}
+= ma kasi lili li lon monsi tomo
+
+# tok.story.lina-shows-the-town#11
+tok-Latn/standard: {mi} {wile} {lukin} {e} {ma} {kasi}! {ma} {tomo} {ni} {li} {pona} {tawa} {mi}.
+tok-Qaap/sitelen-pona: {󱤴}{󱥷}{󱤮}{󱤉}{󱤰}{󱤗}　{󱤰}{󱥭}{󱥁}{󱤧}{󱥔}{󱥩}{󱤴}
+= mi~2:nsubj wile lukin e ma~3:obj kasi ma tomo ni li pona tawa mi
+
+# s.u07.1
+tok-Latn/standard: {tenpo} {ni} {la} {mi} {moku}.
+tok-Qaap/sitelen-pona: {󱥫}{󱥁}{󱤡}{󱤴}{󱤶}
+= tenpo ni la mi~5:nsubj moku
+
+# s.u07.2
+tok-Latn/standard: {tenpo} {ni} {la} {sina} {lape}.
+tok-Qaap/sitelen-pona: {󱥫}{󱥁}{󱤡}{󱥞}{󱤢}
+= tenpo ni la sina~5:nsubj lape
+
+# s.u07.3
+tok-Latn/standard: {tenpo} {kama} {la} {mi} {tawa} {ma} {Kanata}.
+tok-Qaap/sitelen-pona: {󱥫}{󱤖}{󱤡}{󱤴}{󱥩}{󱤰}{󱦐󱤗󱤃󱤿󱤈󱥪󱤀󱦑}
+= tenpo kama la mi tawa ma kanata
+
+# s.u07.4 absurd
+tok-Latn/standard: {tenpo} {kama} {la} {jan} {Lina} {li} {kama}.
+tok-Qaap/sitelen-pona: {󱥫}{󱤖}{󱤡}{󱤑}{󱦐󱤩󱤎󱤿󱤀󱦑}{󱤧}{󱤖}
+= tenpo>7:obl kama la jan>7:nsubj lina li kama
+
+# s.u07.5
+tok-Latn/standard: {tenpo} {ni} {la} {ona} {li} {lon} {tomo}.
+tok-Qaap/sitelen-pona: {󱥫}{󱥁}{󱤡}{󱥆}{󱤧}{󱤬}{󱥭}
+= tenpo ni la ona li lon tomo
+
+# s.u07.6
+tok-Latn/standard: {mi} {jo} {ala} {e} {tenpo}.
+tok-Qaap/sitelen-pona: {󱤴}{󱤓}{󱤂}{󱤉}{󱥫}
+= mi~2:nsubj jo ala e tenpo~2:obj
+
+# s.u07.7 absurd
+tok-Latn/standard: {tenpo} {seme} {la} {sina} {kama}?
+tok-Qaap/sitelen-pona: {󱥫}{󱥙}{󱤡}{󱥞}{󱤖}
+= tenpo>5:obl seme la sina>5:nsubj kama
+
+# s.u07.8
+tok-Latn/standard: {suno} {li} {seli}.
+tok-Qaap/sitelen-pona: {󱥤}{󱤧}{󱥗}
+= suno~3:nsubj li seli
+
+# s.u07.9
+tok-Latn/standard: {tenpo} {suno} {ni} {la} {mi} {pali}.
+tok-Qaap/sitelen-pona: {󱥫}{󱥤}{󱥁}{󱤡}{󱤴}{󱥉}
+= tenpo suno ni la mi~6:nsubj pali
+
+# s.u07.10
+tok-Latn/standard: {tenpo} {suno} {kama} {la} {mi} {mute} {li} {musi}.
+tok-Qaap/sitelen-pona: {󱥫}{󱥤}{󱤖}{󱤡}{󱤴}{󱤼}{󱤧}{󱤻}
+= tenpo suno kama la mi mute li musi
+
+# s.u07.11
+tok-Latn/standard: {mun} {li} {lon} {sewi}.
+tok-Qaap/sitelen-pona: {󱤺}{󱤧}{󱤬}{󱥚}
+= mun li lon sewi
+
+# s.u07.12
+tok-Latn/standard: {mun} {mute} {li} {suno}.
+tok-Qaap/sitelen-pona: {󱤺}{󱤼}{󱤧}{󱥤}
+= mun mute li suno
+
+# s.u07.13
+tok-Latn/standard: {tenpo} {sike} {ni} {la} {mi} {tawa} {ma} {Kanata}.
+tok-Qaap/sitelen-pona: {󱥫}{󱥜}{󱥁}{󱤡}{󱤴}{󱥩}{󱤰}{󱦐󱤗󱤃󱤿󱤈󱥪󱤀󱦑}
+= tenpo sike ni la mi tawa ma kanata
+
+# s.u07.14
+tok-Latn/standard: {soweli} {li} {musi} {kepeken} {sike}.
+tok-Qaap/sitelen-pona: {󱥢}{󱤧}{󱤻}{󱤙}{󱥜}
+= soweli li musi kepeken sike
+
+# s.u07.15
+tok-Latn/standard: {mun} {li} {sike}.
+tok-Qaap/sitelen-pona: {󱤺}{󱤧}{󱥜}
+= mun li sike
+
+# s.u07.16
+tok-Latn/standard: {mi} {pini} {moku}.
+tok-Qaap/sitelen-pona: {󱤴}{󱥐}{󱤶}
+= mi~2:nsubj pini moku
+
+# s.u07.17
+tok-Latn/standard: {tenpo} {pini} {la} {mi} {lili}.
+tok-Qaap/sitelen-pona: {󱥫}{󱥐}{󱤡}{󱤴}{󱤨}
+= tenpo pini la mi lili
+
+# s.u07.18
+tok-Latn/standard: {ni} {li} {pini}.
+tok-Qaap/sitelen-pona: {󱥁}{󱤧}{󱥐}
+= ni li pini
+
+# s.u07.19
+tok-Latn/standard: {mi} {open} {e} {lupa}.
+tok-Qaap/sitelen-pona: {󱤴}{󱥇}{󱤉}{󱤯}
+= mi~2:nsubj open e lupa~2:obj
+
+# s.u07.20
+tok-Latn/standard: {jan} {Pita} {li} {open} {pali}.
+tok-Qaap/sitelen-pona: {󱤑}{󱦐󱥑󱤎󱥭󱤀󱦑}{󱤧}{󱥇}{󱥉}
+= jan~4:nsubj pita li open pali
+
+# s.u07.21
+tok-Latn/standard: {tenpo} {suno} {pini} {la} {mi} {open} {lukin} {e} {lipu} {ni}.
+tok-Qaap/sitelen-pona: {󱥫}{󱥤}{󱥐}{󱤡}{󱤴}{󱥇}{󱤮}{󱤉}{󱤪}{󱥁}
+= tenpo~6:nsubj suno pini la mi~7:nsubj open lukin e lipu~7:obj ni
+
+# s.u07.22
+tok-Latn/standard: {tomo} {moku} {li} {open} {ala}.
+tok-Qaap/sitelen-pona: {󱥭}{󱤶}{󱤧}{󱥇}{󱤂}
+= tomo~4:nsubj moku li open ala
+
+# s.u07.23
+tok-Latn/standard: {mi} {jo} {e} {tomo} {sin}.
+tok-Qaap/sitelen-pona: {󱤴}{󱤓}{󱤉}{󱥭}{󱥝}
+= mi~2:nsubj jo e tomo~2:obj sin
+
+# s.u07.24
+tok-Latn/standard: {jan} {Mila} {li} {kama} {sin}.
+tok-Qaap/sitelen-pona: {󱤑}{󱦐󱤱󱤎󱤪󱤀󱦑}{󱤧}{󱤖}{󱥝}
+= jan~4:nsubj mila li kama sin
+
+# s.u07.25
+tok-Latn/standard: {mi} {awen} {lon} {tomo}.
+tok-Qaap/sitelen-pona: {󱤴}{󱤈}{󱤬}{󱥭}
+= mi~2:nsubj awen lon tomo
+
+# s.u07.26
+tok-Latn/standard: {ona} {li} {awen} {lape}.
+tok-Qaap/sitelen-pona: {󱥆}{󱤧}{󱤈}{󱤢}
+= ona~3:nsubj li awen lape
+
+# s.u07.27
+tok-Latn/standard: {jan} {Lina} {li} {awen} {e} {moku}.
+tok-Qaap/sitelen-pona: {󱤑}{󱦐󱤩󱤎󱤿󱤀󱦑}{󱤧}{󱤈}{󱤉}{󱤶}
+= jan~4:nsubj lina li awen e moku
+
+# s.u07.28
+tok-Latn/standard: {tenpo} {kama} {la} {mi} {awen} {olin} {e} {sina}.
+tok-Qaap/sitelen-pona: {󱥫}{󱤖}{󱤡}{󱤴}{󱤈}{󱥅}{󱤉}{󱥞}
+= tenpo~5:nsubj kama la mi~6:nsubj awen olin e sina
+
+# s.u07.29
+tok-Latn/standard: {lipu} {sin} {li} {pona} {tawa} {mi}.
+tok-Qaap/sitelen-pona: {󱤪}{󱥝}{󱤧}{󱥔}{󱥩}{󱤴}
+= lipu sin li pona tawa mi
+
+# s.u07.30
+tok-Latn/standard: {mi} {wile} {moku}. {taso} {mi} {jo} {ala} {e} {pan}.
+tok-Qaap/sitelen-pona: {󱤴}{󱥷}{󱤶}　{󱥨}{󱤴}{󱤓}{󱤂}{󱤉}{󱥋}
+= mi~2:nsubj wile moku taso mi~6:nsubj jo ala e pan~6:obj
+
+# s.u07.31
+tok-Latn/standard: {mi} {taso} {li} {lon} {tomo}.
+tok-Qaap/sitelen-pona: {󱤴}{󱥨}{󱤧}{󱤬}{󱥭}
+= mi taso li lon tomo
+
+# s.u07.32
+tok-Latn/standard: {ona} {li} {wile} {e} {telo} {taso}.
+tok-Qaap/sitelen-pona: {󱥆}{󱤧}{󱥷}{󱤉}{󱥪}{󱥨}
+= ona~3:nsubj li wile e telo~3:obj taso
+
+# s.u07.33
+tok-Latn/standard: {jan} {Pita} {li} {weka}.
+tok-Qaap/sitelen-pona: {󱤑}{󱦐󱥑󱤎󱥭󱤀󱦑}{󱤧}{󱥶}
+= jan pita li weka
+
+# s.u07.34
+tok-Latn/standard: {mi} {weka} {e} {jaki}.
+tok-Qaap/sitelen-pona: {󱤴}{󱥶}{󱤉}{󱤐}
+= mi weka e jaki
+
+# s.u07.35
+tok-Latn/standard: {sina} {wile} {la} {mi} {kama}.
+tok-Qaap/sitelen-pona: {󱥞}{󱥷}{󱤡}{󱤴}{󱤖}
+= sina~2:nsubj wile la mi~5:nsubj kama
+
+# s.u07.36
+tok-Latn/standard: {sina} {pilin} {ike} {la} {mi} {awen} {lon} {poka} {sina}.
+tok-Qaap/sitelen-pona: {󱥞}{󱥎}{󱤍}{󱤡}{󱤴}{󱤈}{󱤬}{󱥒}{󱥞}
+= sina~2:nsubj pilin ike la mi~6:nsubj awen lon poka sina
+
+# s.u07.37
+tok-Latn/standard: {suno} {li} {weka} {la} {mun} {li} {kama}.
+tok-Qaap/sitelen-pona: {󱥤}{󱤧}{󱥶}{󱤡}{󱤺}{󱤧}{󱤖}
+= suno>3:nsubj li weka la mun>7:nsubj li kama
+
+# s.u07.38
+tok-Latn/standard: {tenpo} {ni} {la} {mi} {lape}.
+tok-Qaap/sitelen-pona: {󱥫}{󱥁}{󱤡}{󱤴}{󱤢}
+= tenpo ni la mi~5:nsubj lape
+
+# s.u07.39
+tok-Latn/standard: {tenpo} {pini} {la} {mi} {moku}.
+tok-Qaap/sitelen-pona: {󱥫}{󱥐}{󱤡}{󱤴}{󱤶}
+= tenpo pini la mi~5:nsubj moku
+
+# s.u07.41
+tok-Latn/standard: {ona} {taso} {li} {lon}.
+tok-Qaap/sitelen-pona: {󱥆}{󱥨}{󱤧}{󱤬}
+= ona taso li lon
+
+# s.u07.42
+tok-Latn/standard: {taso} {mi} {wile} {ala}.
+tok-Qaap/sitelen-pona: {󱥨}{󱤴}{󱥷}{󱤂}
+= taso mi~3:nsubj wile ala
+
+# tok.story.plans-and-memories#0
+tok-Latn/standard: {toki}, {jan} {Lina}! {tenpo} {suno} {kama} {la} {sina} {pali} {ala} {pali}?
+tok-Qaap/sitelen-pona: {󱥬}{󱤑}{󱦐󱤩󱤎󱤿󱤀󱦑}　{󱥫}{󱥤}{󱤖}{󱤡}{󱥞}{󱥉}{󱤂}{󱥉}
+= toki jan>9:vocative lina~11:nsubj tenpo suno kama la sina>9:nsubj pali ala pali
+
+# tok.story.plans-and-memories#1
+tok-Latn/standard: {pali} {ala}. {mi} {wile} {musi}.
+tok-Qaap/sitelen-pona: {󱥉}{󱤂}　{󱤴}{󱥷}{󱤻}
+= pali ala mi~4:nsubj wile musi
+
+# tok.story.plans-and-memories#2
+tok-Latn/standard: {pona}! {tenpo} {suno} {kama} {la} {mi} {mute} {li} {tawa} {ma} {kasi}.
+tok-Qaap/sitelen-pona: {󱥔}　{󱥫}{󱥤}{󱤖}{󱤡}{󱤴}{󱤼}{󱤧}{󱥩}{󱤰}{󱤗}
+= pona tenpo suno kama la mi mute li tawa ma kasi
+
+# tok.story.plans-and-memories#3
+tok-Latn/standard: {a}! {tenpo} {sike} {pini} {la} {mi} {lon} {ma} {kasi} {suli}.
+tok-Qaap/sitelen-pona: {󱤀}　{󱥫}{󱥜}{󱥐}{󱤡}{󱤴}{󱤬}{󱤰}{󱤗}{󱥣}
+= a tenpo sike pini la mi lon ma kasi suli
+
+# tok.story.plans-and-memories#4
+tok-Latn/standard: {sina} {lukin} {e} {seme} {lon} {ma} {kasi}?
+tok-Qaap/sitelen-pona: {󱥞}{󱤮}{󱤉}{󱥙}{󱤬}{󱤰}{󱤗}
+= sina~2:nsubj lukin e seme lon ma kasi
+
+# tok.story.plans-and-memories#5
+tok-Latn/standard: {mi} {lukin} {e} {soweli} {suli}. {taso} {ona} {li} {weka}.
+tok-Qaap/sitelen-pona: {󱤴}{󱤮}{󱤉}{󱥢}{󱥣}　{󱥨}{󱥆}{󱤧}{󱥶}
+= mi~2:nsubj lukin e soweli~2:obj suli taso ona li weka
+
+# tok.story.plans-and-memories#7
+tok-Latn/standard: {suno} {li} {weka} {la} {mi} {mute} {li} {lukin} {e} {mun}.
+tok-Qaap/sitelen-pona: {󱥤}{󱤧}{󱥶}{󱤡}{󱤴}{󱤼}{󱤧}{󱤮}{󱤉}{󱤺}
+= suno li weka la mi~8:nsubj mute li lukin e mun~8:obj
+
+# tok.story.plans-and-memories#8
+tok-Latn/standard: {sina} {wile} {la} {mi} {pali} {e} {moku}.
+tok-Qaap/sitelen-pona: {󱥞}{󱥷}{󱤡}{󱤴}{󱥉}{󱤉}{󱤶}
+= sina~2:nsubj wile la mi~5:nsubj pali e moku
+
+# tok.story.plans-and-memories#9
+tok-Latn/standard: {mi} {jo} {e} {ilo} {suno} {sin}!
+tok-Qaap/sitelen-pona: {󱤴}{󱤓}{󱤉}{󱤎}{󱥤}{󱥝}
+= mi~2:nsubj jo e ilo~2:obj suno sin
+
+# tok.story.plans-and-memories#10
+tok-Latn/standard: {tenpo} {suno} {kama} {li} {pona} {a}!
+tok-Qaap/sitelen-pona: {󱥫}{󱥤}{󱤖}{󱤧}{󱥔}{󱤀}
+= tenpo suno kama li pona a
+
+# s.u08.1
+tok-Latn/standard: {o} {kama}!
+tok-Qaap/sitelen-pona: {󱥄}{󱤖}
+= o kama
+
+# s.u08.2
+tok-Latn/standard: {o} {moku} {e} {ni}!
+tok-Qaap/sitelen-pona: {󱥄}{󱤶}{󱤉}{󱥁}
+= o moku e ni
+
+# s.u08.3
+tok-Latn/standard: {o} {pana} {e} {telo} {tawa} {mi}!
+tok-Qaap/sitelen-pona: {󱥄}{󱥌}{󱤉}{󱥪}{󱥩}{󱤴}
+= o pana e telo~2:obj tawa mi
+
+# s.u08.4
+tok-Latn/standard: {jan} {Lina} {o}, {sina} {pona}.
+tok-Qaap/sitelen-pona: {󱤑}{󱦐󱤩󱤎󱤿󱤀󱦑}{󱥄}{󱥞}{󱥔}
+= jan lina o sina pona
+
+# s.u08.5
+tok-Latn/standard: {sina} {o} {lape}.
+tok-Qaap/sitelen-pona: {󱥞}{󱥄}{󱤢}
+= sina~3:nsubj o lape
+
+# s.u08.6
+tok-Latn/standard: {jan} {Pita} {o} {pana} {e} {lipu} {tawa} {jan} {Mila}!
+tok-Qaap/sitelen-pona: {󱤑}{󱦐󱥑󱤎󱥭󱤀󱦑}{󱥄}{󱥌}{󱤉}{󱤪}{󱥩}{󱤑}{󱦐󱤱󱤎󱤪󱤀󱦑}
+= jan~4:nsubj pita o pana e lipu~4:obj tawa jan~4:iobj mila
+
+# s.u08.7
+tok-Latn/standard: {mi} {mute} {o} {moku}!
+tok-Qaap/sitelen-pona: {󱤴}{󱤼}{󱥄}{󱤶}
+= mi~4:nsubj mute o moku
+
+# s.u08.8
+tok-Latn/standard: {o} {pana} {ala} {e} {moku} {tawa} {soweli}!
+tok-Qaap/sitelen-pona: {󱥄}{󱥌}{󱤂}{󱤉}{󱤶}{󱥩}{󱥢}
+= o pana ala e moku tawa soweli~2:iobj
+
+# s.u08.9
+tok-Latn/standard: {mi} {ken} {toki}.
+tok-Qaap/sitelen-pona: {󱤴}{󱤘}{󱥬}
+= mi~2:nsubj ken toki
+
+# s.u08.10
+tok-Latn/standard: {sina} {ken} {ala} {ken} {kama}?
+tok-Qaap/sitelen-pona: {󱥞}{󱤘}{󱤂}{󱤘}{󱤖}
+= sina~2:nsubj ken ala ken kama
+
+# s.u08.11
+tok-Latn/standard: {mi} {kama} {sona} {e} {toki} {pona}.
+tok-Qaap/sitelen-pona: {󱤴}{󱤖}{󱥡}{󱤉}{󱥬}{󱥔}
+= mi~2:nsubj kama sona e toki pona
+
+# s.u08.12
+tok-Latn/standard: {ken} {la} {jan} {Tomasi} {li} {kama}.
+tok-Qaap/sitelen-pona: {󱤘}{󱤡}{󱤑}{󱦐󱥭󱥅󱤲󱤈󱥡󱤎󱦑}{󱤧}{󱤖}
+= ken la jan~6:nsubj tomasi li kama
+
+# s.u08.13
+tok-Latn/standard: {mi} {alasa} {e} {kala}.
+tok-Qaap/sitelen-pona: {󱤴}{󱤃}{󱤉}{󱤔}
+= mi~2:nsubj alasa e kala~2:obj
+
+# s.u08.14
+tok-Latn/standard: {jan} {Mila} {li} {alasa} {e} {kili} {lon} {ma} {kasi}.
+tok-Qaap/sitelen-pona: {󱤑}{󱦐󱤱󱤎󱤪󱤀󱦑}{󱤧}{󱤃}{󱤉}{󱤚}{󱤬}{󱤰}{󱤗}
+= jan~4:nsubj mila li alasa e kili~4:obj lon ma kasi
+
+# s.u08.15
+tok-Latn/standard: {mi} {alasa} {toki} {pona}.
+tok-Qaap/sitelen-pona: {󱤴}{󱤃}{󱥬}{󱥔}
+= mi~2:nsubj alasa toki pona
+
+# s.u08.16
+tok-Latn/standard: {mi} {tawa} {esun}.
+tok-Qaap/sitelen-pona: {󱤴}{󱥩}{󱤋}
+= mi tawa esun
+
+# s.u08.17
+tok-Latn/standard: {ona} {li} {esun} {e} {kili} {e} {pan}.
+tok-Qaap/sitelen-pona: {󱥆}{󱤧}{󱤋}{󱤉}{󱤚}{󱤉}{󱥋}
+= ona li esun e kili e pan
+
+# s.u08.18
+tok-Latn/standard: {mi} {jo} {ala} {e} {mani}.
+tok-Qaap/sitelen-pona: {󱤴}{󱤓}{󱤂}{󱤉}{󱤲}
+= mi~2:nsubj jo ala e mani~2:obj
+
+# s.u08.19
+tok-Latn/standard: {mi} {pana} {e} {mani} {tawa} {jan} {esun}.
+tok-Qaap/sitelen-pona: {󱤴}{󱥌}{󱤉}{󱤲}{󱥩}{󱤑}{󱤋}
+= mi~2:nsubj pana e mani~2:obj tawa jan~2:iobj esun
+
+# s.u08.20
+tok-Latn/standard: {len} {sina} {li} {pona}.
+tok-Qaap/sitelen-pona: {󱤥}{󱥞}{󱤧}{󱥔}
+= len sina li pona
+
+# s.u08.21
+tok-Latn/standard: {len} {ni} {li} {wile} {e} {mani} {mute}.
+tok-Qaap/sitelen-pona: {󱤥}{󱥁}{󱤧}{󱥷}{󱤉}{󱤲}{󱤼}
+= len~4:nsubj ni li wile e mani~4:obj mute
+
+# s.u08.22
+tok-Latn/standard: {jan} {Tomasi} {o} {esun} {ala} {e} {len} {jaki}!
+tok-Qaap/sitelen-pona: {󱤑}{󱦐󱥭󱥅󱤲󱤈󱥡󱤎󱦑}{󱥄}{󱤋}{󱤂}{󱤉}{󱤥}{󱤐}
+= jan tomasi o esun ala e len jaki
+
+# s.u08.23
+tok-Latn/standard: {mi} {sona} {pali} {e} {len}.
+tok-Qaap/sitelen-pona: {󱤴}{󱥡}{󱥉}{󱤉}{󱤥}
+= mi~2:nsubj sona pali e len~3:obj
+
+# s.u08.24
+tok-Latn/standard: {kon} {li} {lete}.
+tok-Qaap/sitelen-pona: {󱤝}{󱤧}{󱤦}
+= kon~3:nsubj li lete
+
+# s.u08.25
+tok-Latn/standard: {kon} {li} {tawa}.
+tok-Qaap/sitelen-pona: {󱤝}{󱤧}{󱥩}
+= kon li tawa
+
+# s.u08.26
+tok-Latn/standard: {o} {open} {e} {lupa}! {mi} {wile} {e} {kon}.
+tok-Qaap/sitelen-pona: {󱥄}{󱥇}{󱤉}{󱤯}　{󱤴}{󱥷}{󱤉}{󱤝}
+= o open e lupa>2:obj mi~6:nsubj wile e kon>6:obj
+
+# s.u08.27
+tok-Latn/standard: {ko} {jaki} {li} {lon} {len} {mi}.
+tok-Qaap/sitelen-pona: {󱤜}{󱤐}{󱤧}{󱤬}{󱤥}{󱤴}
+= ko jaki li lon len mi
+
+# s.u08.28
+tok-Latn/standard: {jan} {lili} {li} {musi} {lon} {ko}.
+tok-Qaap/sitelen-pona: {󱤑}{󱤨}{󱤧}{󱤻}{󱤬}{󱤜}
+= jan lili li musi lon ko
+
+# s.u08.29
+tok-Latn/standard: {mi} {lukin} {pali} {e} {pan} {kepeken} {ko}.
+tok-Qaap/sitelen-pona: {󱤴}{󱤮}{󱥉}{󱤉}{󱥋}{󱤙}{󱤜}
+= mi~2:nsubj lukin pali e pan~3:obj kepeken ko
+
+# s.u08.30
+tok-Latn/standard: {kon} {li} {seli}. {soweli} {mi} {li} {awen} {lape}.
+tok-Qaap/sitelen-pona: {󱤝}{󱤧}{󱥗}　{󱥢}{󱤴}{󱤧}{󱤈}{󱤢}
+= kon>3:nsubj li seli soweli>7:nsubj mi~8:nsubj li awen lape
+
+# s.u08.31
+tok-Latn/standard: {kasi} {mi} {li} {moli}.
+tok-Qaap/sitelen-pona: {󱤗}{󱤴}{󱤧}{󱤷}
+= kasi~4:nsubj mi li moli
+
+# s.u08.32
+tok-Latn/standard: {o} {moli} {ala} {e} {pipi}!
+tok-Qaap/sitelen-pona: {󱥄}{󱤷}{󱤂}{󱤉}{󱥑}
+= o moli ala e pipi
+
+# s.u08.33
+tok-Latn/standard: {jan} {Mila} {o}, {pipi} {li} {moli} {ala}. {ona} {li} {lape} {taso}.
+tok-Qaap/sitelen-pona: {󱤑}{󱦐󱤱󱤎󱤪󱤀󱦑}{󱥄}{󱥑}{󱤧}{󱤷}{󱤂}　{󱥆}{󱤧}{󱤢}{󱥨}
+= jan>6:vocative mila>1:flat o pipi>6:nsubj li moli ala ona~10:nsubj li lape taso
+
+# s.u08.34
+tok-Latn/standard: {sina} {mute} {o} {utala} {ala}!
+tok-Qaap/sitelen-pona: {󱥞}{󱤼}{󱥄}{󱥱}{󱤂}
+= sina~4:nsubj mute o utala ala
+
+# s.u08.35
+tok-Latn/standard: {mije} {en} {meli} {li} {utala} {kepeken} {toki}.
+tok-Qaap/sitelen-pona: {󱤵}{󱤊}{󱤳}{󱤧}{󱥱}{󱤙}{󱥬}
+= mije en meli li utala kepeken toki
+
+# s.u08.36
+tok-Latn/standard: {mi} {sona} {ala} {utala}.
+tok-Qaap/sitelen-pona: {󱤴}{󱥡}{󱤂}{󱥱}
+= mi~2:nsubj sona ala utala
+
+# s.u08.37
+tok-Latn/standard: {jan} {utala} {li} {wawa}.
+tok-Qaap/sitelen-pona: {󱤑}{󱥱}{󱤧}{󱥵}
+= jan utala li wawa
+
+# s.u08.39
+tok-Latn/standard: {o} {lukin}!
+tok-Qaap/sitelen-pona: {󱥄}{󱤮}
+= o lukin
+
+# s.u08.40
+tok-Latn/standard: {o} {moku} {e} {kili}!
+tok-Qaap/sitelen-pona: {󱥄}{󱤶}{󱤉}{󱤚}
+= o moku e kili~2:obj
+
+# tok.story.at-the-market#0
+tok-Latn/standard: {kama} {pona}! {sina} {wile} {e} {seme}?
+tok-Qaap/sitelen-pona: {󱤖}{󱥔}　{󱥞}{󱥷}{󱤉}{󱥙}
+= kama pona sina~4:nsubj wile e seme
+
+# tok.story.at-the-market#1
+tok-Latn/standard: {toki}! {mi} {wile} {esun} {e} {len}.
+tok-Qaap/sitelen-pona: {󱥬}　{󱤴}{󱥷}{󱤋}{󱤉}{󱤥}
+= toki mi~3:nsubj wile esun e len~3:obj
+
+# tok.story.at-the-market#2
+tok-Latn/standard: {pona}! {len} {mute} {li} {lon} {ni}. {o} {lukin}!
+tok-Qaap/sitelen-pona: {󱥔}　{󱤥}{󱤼}{󱤧}{󱤬}{󱥁}　{󱥄}{󱤮}
+= pona len mute li lon ni o lukin
+
+# tok.story.at-the-market#3
+tok-Latn/standard: {jan} {Lina} {o}, {len} {ni} {li} {pona} {tawa} {sina}, {anu} {seme}?
+tok-Qaap/sitelen-pona: {󱤑}{󱦐󱤩󱤎󱤿󱤀󱦑}{󱥄}{󱤥}{󱥁}{󱤧}{󱥔}{󱥩}{󱥞}{󱤇}{󱥙}
+= jan lina o len ni li pona tawa sina anu seme
+
+# tok.story.at-the-market#5
+tok-Latn/standard: {len} {ni} {li} {pona} {a}! {ona} {li} {wile} {e} {mani} {mute}, {anu} {seme}?
+tok-Qaap/sitelen-pona: {󱤥}{󱥁}{󱤧}{󱥔}{󱤀}　{󱥆}{󱤧}{󱥷}{󱤉}{󱤲}{󱤼}{󱤇}{󱥙}
+= len>4:nsubj ni li pona a ona>8:nsubj li wile e mani~8:obj mute anu seme
+
+# tok.story.at-the-market#6
+tok-Latn/standard: {ala}. {ona} {li} {wile} {e} {mani} {lili} {taso}.
+tok-Qaap/sitelen-pona: {󱤂}　{󱥆}{󱤧}{󱥷}{󱤉}{󱤲}{󱤨}{󱥨}
+= ala ona~4:nsubj li wile e mani~4:obj lili taso
+
+# tok.story.at-the-market#7
+tok-Latn/standard: {pona}! {mi} {pana} {e} {mani} {tawa} {sina}.
+tok-Qaap/sitelen-pona: {󱥔}　{󱤴}{󱥌}{󱤉}{󱤲}{󱥩}{󱥞}
+= pona mi~3:nsubj pana e mani~3:obj tawa sina
+
+# tok.story.at-the-market#8
+tok-Latn/standard: {jan} {pona} {sina} {li} {wile} {ala} {wile} {e} {len} {sin}?
+tok-Qaap/sitelen-pona: {󱤑}{󱥔}{󱥞}{󱤧}{󱥷}{󱤂}{󱥷}{󱤉}{󱤥}{󱥝}
+= jan>5:nsubj pona sina~7:nsubj li wile ala wile e len~7:obj sin
+
+# tok.story.at-the-market#9
+tok-Latn/standard: {mi} {wile}. {taso} {mi} {jo} {ala} {e} {mani}.
+tok-Qaap/sitelen-pona: {󱤴}{󱥷}　{󱥨}{󱤴}{󱤓}{󱤂}{󱤉}{󱤲}
+= mi~2:nsubj wile taso mi~5:nsubj jo ala e mani~5:obj
+
+# tok.story.at-the-market#10
+tok-Latn/standard: {a} {a} {a}! {jan} {Tomasi} {o}, {mi} {ken} {pana} {e} {mani} {lili} {tawa} {sina}.
+tok-Qaap/sitelen-pona: {󱤀}{󱤀}{󱤀}　{󱤑}{󱦐󱥭󱥅󱤲󱤈󱥡󱤎󱦑}{󱥄}{󱤴}{󱤘}{󱥌}{󱤉}{󱤲}{󱤨}{󱥩}{󱥞}
+= a a a jan>8:vocative tomasi~9:nsubj o mi>8:nsubj ken pana e mani~9:obj lili tawa sina
+
+# tok.story.at-the-market#11
+tok-Latn/standard: {sina} {jan} {pona} {a}!
+tok-Qaap/sitelen-pona: {󱥞}{󱤑}{󱥔}{󱤀}
+= sina jan pona a
+
+# tok.story.at-the-market#13
+tok-Latn/standard: {esun} {pona}! {o} {kama} {sin}!
+tok-Qaap/sitelen-pona: {󱤋}{󱥔}　{󱥄}{󱤖}{󱥝}
+= esun~4:nsubj pona o kama sin
+
+# s.u09.1
+tok-Latn/standard: {sijelo} {mi} {li} {wawa}.
+tok-Qaap/sitelen-pona: {󱥛}{󱤴}{󱤧}{󱥵}
+= sijelo mi li wawa
+
+# s.u09.2
+tok-Latn/standard: {sijelo} {sina} {li} {pilin} {ike}, {anu} {seme}?
+tok-Qaap/sitelen-pona: {󱥛}{󱥞}{󱤧}{󱥎}{󱤍}{󱤇}{󱥙}
+= sijelo~4:nsubj sina li pilin ike anu seme
+
+# s.u09.3
+tok-Latn/standard: {lawa} {mi} {li} {pilin} {ike}.
+tok-Qaap/sitelen-pona: {󱤤}{󱤴}{󱤧}{󱥎}{󱤍}
+= lawa~4:nsubj mi li pilin ike
+
+# s.u09.4
+tok-Latn/standard: {o} {open} {e} {uta} {sina}!
+tok-Qaap/sitelen-pona: {󱥄}{󱥇}{󱤉}{󱥰}{󱥞}
+= o open e uta~2:obj sina
+
+# s.u09.5
+tok-Latn/standard: {soweli} {ni} {li} {jo} {e} {lawa} {suli} {e} {uta} {lili}.
+tok-Qaap/sitelen-pona: {󱥢}{󱥁}{󱤧}{󱤓}{󱤉}{󱤤}{󱥣}{󱤉}{󱥰}{󱤨}
+= soweli~4:nsubj ni li jo e lawa>4:obj suli e uta>4:obj lili
+
+# s.u09.6
+tok-Latn/standard: {uta} {mi} {li} {seli} {tan} {moku} {ni}.
+tok-Qaap/sitelen-pona: {󱥰}{󱤴}{󱤧}{󱥗}{󱥧}{󱤶}{󱥁}
+= uta mi~6:nsubj li seli tan moku ni
+
+# s.u09.7
+tok-Latn/standard: {jan} {lawa} {pi} {kulupu} {ni} {li} {jo} {e} {sijelo} {wawa}.
+tok-Qaap/sitelen-pona: {󱤑}{󱤤}{󱥍}{󱤟}{󱥁}{󱤧}{󱤓}{󱤉}{󱥛}{󱥵}
+= jan>7:nsubj lawa pi kulupu>1:nmod ni li jo e sijelo~7:obj wawa
+
+# s.u09.8
+tok-Latn/standard: {luka} {mi} {en} {noka} {mi} {li} {lete}.
+tok-Qaap/sitelen-pona: {󱤭}{󱤴}{󱤊}{󱥃}{󱤴}{󱤧}{󱤦}
+= luka mi en noka mi li lete
+
+# s.u09.9
+tok-Latn/standard: {pipi} {li} {jo} {e} {noka} {mute}. {ona} {li} {jo} {ala} {e} {luka}.
+tok-Qaap/sitelen-pona: {󱥑}{󱤧}{󱤓}{󱤉}{󱥃}{󱤼}　{󱥆}{󱤧}{󱤓}{󱤂}{󱤉}{󱤭}
+= pipi~3:nsubj li jo e noka~3:obj mute ona~9:nsubj li jo ala e luka~9:obj
+
+# s.u09.10
+tok-Latn/standard: {mi} {mute} {li} {tawa} {kepeken} {noka}.
+tok-Qaap/sitelen-pona: {󱤴}{󱤼}{󱤧}{󱥩}{󱤙}{󱥃}
+= mi mute li tawa kepeken noka
+
+# s.u09.11
+tok-Latn/standard: {selo} {mi} {li} {seli} {tan} {suno}.
+tok-Qaap/sitelen-pona: {󱥘}{󱤴}{󱤧}{󱥗}{󱥧}{󱥤}
+= selo~4:nsubj mi li seli tan suno
+
+# s.u09.12
+tok-Latn/standard: {o} {pilin} {e} {selo} {soweli} {kepeken} {luka}!
+tok-Qaap/sitelen-pona: {󱥄}{󱥎}{󱤉}{󱥘}{󱥢}{󱤙}{󱤭}
+= o pilin e selo soweli kepeken luka
+
+# s.u09.13
+tok-Latn/standard: {o} {moku} {ala} {e} {selo} {kili}!
+tok-Qaap/sitelen-pona: {󱥄}{󱤶}{󱤂}{󱤉}{󱥘}{󱤚}
+= o moku ala e selo kili
+
+# s.u09.14
+tok-Latn/standard: {kasi} {kule} {li} {pona} {lukin}.
+tok-Qaap/sitelen-pona: {󱤗}{󱤞}{󱤧}{󱥔}{󱤮}
+= kasi kule~5:nsubj li pona lukin
+
+# s.u09.15
+tok-Latn/standard: {len} {sina} {li} {kule} {seme}?
+tok-Qaap/sitelen-pona: {󱤥}{󱥞}{󱤧}{󱤞}{󱥙}
+= len sina li kule seme
+
+# s.u09.16
+tok-Latn/standard: {len} {mi} {li} {loje}.
+tok-Qaap/sitelen-pona: {󱤥}{󱤴}{󱤧}{󱤫}
+= len~4:nsubj mi li loje
+
+# s.u09.17
+tok-Latn/standard: {kili} {loje} {li} {suwi}.
+tok-Qaap/sitelen-pona: {󱤚}{󱤫}{󱤧}{󱥦}
+= kili~4:nsubj loje li suwi
+
+# s.u09.18
+tok-Latn/standard: {tenpo} {suno} {li} {pini} {la} {suno} {li} {kama} {loje}.
+tok-Qaap/sitelen-pona: {󱥫}{󱥤}{󱤧}{󱥐}{󱤡}{󱥤}{󱤧}{󱤖}{󱤫}
+= tenpo>4:nsubj suno li pini la suno>8:nsubj li kama loje
+
+# s.u09.19
+tok-Latn/standard: {kule} {loje} {li} {pona} {tawa} {mi}.
+tok-Qaap/sitelen-pona: {󱤞}{󱤫}{󱤧}{󱥔}{󱥩}{󱤴}
+= kule loje li pona tawa mi
+
+# s.u09.20
+tok-Latn/standard: {suno} {li} {jelo}.
+tok-Qaap/sitelen-pona: {󱥤}{󱤧}{󱤒}
+= suno~3:nsubj li jelo
+
+# s.u09.21
+tok-Latn/standard: {sewi} {li} {laso}.
+tok-Qaap/sitelen-pona: {󱥚}{󱤧}{󱤣}
+= sewi~3:nsubj li laso
+
+# s.u09.22
+tok-Latn/standard: {kasi} {li} {laso}.
+tok-Qaap/sitelen-pona: {󱤗}{󱤧}{󱤣}
+= kasi~3:nsubj li laso
+
+# s.u09.23
+tok-Latn/standard: {mi} {lukin} {e} {kala} {jelo} {lon} {telo} {laso}.
+tok-Qaap/sitelen-pona: {󱤴}{󱤮}{󱤉}{󱤔}{󱤒}{󱤬}{󱥪}{󱤣}
+= mi~2:nsubj lukin e kala~2:obj jelo lon telo laso
+
+# s.u09.24
+tok-Latn/standard: {len} {laso} {li} {pona} {tawa} {jan} {Tomasi}.
+tok-Qaap/sitelen-pona: {󱤥}{󱤣}{󱤧}{󱥔}{󱥩}{󱤑}{󱦐󱥭󱥅󱤲󱤈󱥡󱤎󱦑}
+= len laso li pona tawa jan tomasi
+
+# s.u09.25
+tok-Latn/standard: {waso} {lili} {jelo} {li} {lon} {sewi} {kasi}.
+tok-Qaap/sitelen-pona: {󱥴}{󱤨}{󱤒}{󱤧}{󱤬}{󱥚}{󱤗}
+= waso lili jelo li lon sewi kasi
+
+# s.u09.26
+tok-Latn/standard: {mun} {li} {walo}.
+tok-Qaap/sitelen-pona: {󱤺}{󱤧}{󱥲}
+= mun~3:nsubj li walo
+
+# s.u09.27
+tok-Latn/standard: {len} {walo} {li} {kama} {jaki}.
+tok-Qaap/sitelen-pona: {󱤥}{󱥲}{󱤧}{󱤖}{󱤐}
+= len~4:nsubj walo li kama jaki
+
+# s.u09.28
+tok-Latn/standard: {tenpo} {pimeja} {li} {kama}.
+tok-Qaap/sitelen-pona: {󱥫}{󱥏}{󱤧}{󱤖}
+= tenpo~4:nsubj pimeja li kama
+
+# s.u09.29
+tok-Latn/standard: {tenpo} {pimeja} {la} {mi} {lape}.
+tok-Qaap/sitelen-pona: {󱥫}{󱥏}{󱤡}{󱤴}{󱤢}
+= tenpo pimeja la mi~5:nsubj lape
+
+# s.u09.30
+tok-Latn/standard: {soweli} {pimeja} {li} {lape} {lon} {supa}.
+tok-Qaap/sitelen-pona: {󱥢}{󱥏}{󱤧}{󱤢}{󱤬}{󱥥}
+= soweli~4:nsubj pimeja li lape lon supa
+
+# s.u09.31
+tok-Latn/standard: {pimeja} {en} {walo} {li} {kule} {pona}.
+tok-Qaap/sitelen-pona: {󱥏}{󱤊}{󱥲}{󱤧}{󱤞}{󱥔}
+= pimeja en walo li kule pona
+
+# s.u09.32
+tok-Latn/standard: {mi} {jo} {e} {soweli} {wan}.
+tok-Qaap/sitelen-pona: {󱤴}{󱤓}{󱤉}{󱥢}{󱥳}
+= mi~2:nsubj jo e soweli~2:obj wan
+
+# s.u09.33
+tok-Latn/standard: {jan} {tu} {li} {kama}.
+tok-Qaap/sitelen-pona: {󱤑}{󱥮}{󱤧}{󱤖}
+= jan~4:nsubj tu li kama
+
+# s.u09.34
+tok-Latn/standard: {soweli} {li} {jo} {e} {noka} {tu} {tu}.
+tok-Qaap/sitelen-pona: {󱥢}{󱤧}{󱤓}{󱤉}{󱥃}{󱥮}{󱥮}
+= soweli~3:nsubj li jo e noka~3:obj tu tu
+
+# s.u09.35
+tok-Latn/standard: {waso} {tu} {wan} {li} {lon} {sewi} {tomo}.
+tok-Qaap/sitelen-pona: {󱥴}{󱥮}{󱥳}{󱤧}{󱤬}{󱥚}{󱥭}
+= waso tu wan li lon sewi tomo
+
+# s.u09.36
+tok-Latn/standard: {jan} {Lina} {li} {nanpa} {wan}!
+tok-Qaap/sitelen-pona: {󱤑}{󱦐󱤩󱤎󱤿󱤀󱦑}{󱤧}{󱤽}{󱥳}
+= jan lina li nanpa wan
+
+# s.u09.37
+tok-Latn/standard: {nanpa} {pi} {ilo} {toki} {sina} {li} {seme}?
+tok-Qaap/sitelen-pona: {󱤽}{󱥍}{󱤎}{󱥬}{󱥞}{󱤧}{󱥙}
+= nanpa pi ilo toki sina li seme
+
+# s.u09.38
+tok-Latn/standard: {ni} {li} {lipu} {nanpa} {tu}.
+tok-Qaap/sitelen-pona: {󱥁}{󱤧}{󱤪}{󱤽}{󱥮}
+= ni li lipu nanpa tu
+
+# s.u09.39
+tok-Latn/standard: {ona} {li} {pali} {kepeken} {luka}.
+tok-Qaap/sitelen-pona: {󱥆}{󱤧}{󱥉}{󱤙}{󱤭}
+= ona~3:nsubj li pali kepeken luka
+
+# s.u09.40
+tok-Latn/standard: {soweli} {wan} {li} {lon}.
+tok-Qaap/sitelen-pona: {󱥢}{󱥳}{󱤧}{󱤬}
+= soweli wan li lon
+
+# s.u09.41
+tok-Latn/standard: {jan} {tu} {li} {toki}.
+tok-Qaap/sitelen-pona: {󱤑}{󱥮}{󱤧}{󱥬}
+= jan~4:nsubj tu li toki
+
+# s.u09.42
+tok-Latn/standard: {mi} {jo} {e} {kili} {tu}.
+tok-Qaap/sitelen-pona: {󱤴}{󱤓}{󱤉}{󱤚}{󱥮}
+= mi~2:nsubj jo e kili~2:obj tu
+
+# s.u09.43
+tok-Latn/standard: {waso} {wan} {li} {lape}.
+tok-Qaap/sitelen-pona: {󱥴}{󱥳}{󱤧}{󱤢}
+= waso~4:nsubj wan li lape
+
+# s.u09.44
+tok-Latn/standard: {ona} {li} {tawa} {kepeken} {noka}.
+tok-Qaap/sitelen-pona: {󱥆}{󱤧}{󱥩}{󱤙}{󱥃}
+= ona li tawa kepeken noka
+
+# tok.story.lost-cat#0
+tok-Latn/standard: {jan} {Pita} {o}, {soweli} {mi} {li} {weka}!
+tok-Qaap/sitelen-pona: {󱤑}{󱦐󱥑󱤎󱥭󱤀󱦑}{󱥄}{󱥢}{󱤴}{󱤧}{󱥶}
+= jan pita o soweli mi li weka
+
+# tok.story.lost-cat#1
+tok-Latn/standard: {a}! {soweli} {sina} {li} {kule} {seme}?
+tok-Qaap/sitelen-pona: {󱤀}　{󱥢}{󱥞}{󱤧}{󱤞}{󱥙}
+= a soweli sina li kule seme
+
+# tok.story.lost-cat#2
+tok-Latn/standard: {ona} {li} {pimeja}. {taso} {noka} {ona} {li} {walo}.
+tok-Qaap/sitelen-pona: {󱥆}{󱤧}{󱥏}　{󱥨}{󱥃}{󱥆}{󱤧}{󱥲}
+= ona li pimeja taso noka~8:nsubj ona li walo
+
+# tok.story.lost-cat#4
+tok-Latn/standard: {lukin} {ona} {li} {kule} {seme}?
+tok-Qaap/sitelen-pona: {󱤮}{󱥆}{󱤧}{󱤞}{󱥙}
+= lukin ona li kule seme
+
+# tok.story.lost-cat#5
+tok-Latn/standard: {lukin} {ona} {li} {laso}.
+tok-Qaap/sitelen-pona: {󱤮}{󱥆}{󱤧}{󱤣}
+= lukin ona li laso
+
+# tok.story.lost-cat#6
+tok-Latn/standard: {tenpo} {pimeja} {li} {kama}. {mi} {mute} {o} {alasa} {e} {ona}!
+tok-Qaap/sitelen-pona: {󱥫}{󱥏}{󱤧}{󱤖}　{󱤴}{󱤼}{󱥄}{󱤃}{󱤉}{󱥆}
+= tenpo~4:nsubj pimeja li kama mi~8:nsubj mute o alasa e ona
+
+# tok.story.lost-cat#7
+tok-Latn/standard: {a}! {mi} {lukin} {e} {soweli} {tu} {wan} {lon} {poka} {tomo}!
+tok-Qaap/sitelen-pona: {󱤀}　{󱤴}{󱤮}{󱤉}{󱥢}{󱥮}{󱥳}{󱤬}{󱥒}{󱥭}
+= a mi~3:nsubj lukin e soweli~3:obj tu wan lon poka tomo
+
+# tok.story.lost-cat#9
+tok-Latn/standard: {soweli} {nanpa} {wan} {li} {jelo}. {soweli} {nanpa} {tu} {li} {walo}.
+tok-Qaap/sitelen-pona: {󱥢}{󱤽}{󱥳}{󱤧}{󱤒}　{󱥢}{󱤽}{󱥮}{󱤧}{󱥲}
+= soweli~5:nsubj nanpa wan li jelo soweli~10:nsubj nanpa tu li walo
+
+# tok.story.lost-cat#10
+tok-Latn/standard: {soweli} {nanpa} {tu} {wan} {li} {pimeja} {li} {jo} {e} {noka} {walo}.
+tok-Qaap/sitelen-pona: {󱥢}{󱤽}{󱥮}{󱥳}{󱤧}{󱥏}{󱤧}{󱤓}{󱤉}{󱥃}{󱥲}
+= soweli~8:nsubj nanpa tu wan li pimeja li jo e noka~8:obj walo
+
+# tok.story.lost-cat#11
+tok-Latn/standard: {ona} {li} {soweli} {sina}!
+tok-Qaap/sitelen-pona: {󱥆}{󱤧}{󱥢}{󱥞}
+= ona li soweli sina
+
+# tok.story.lost-cat#12
+tok-Latn/standard: {jan} {Pita} {o}, {sina} {pona} {a}! {mi} {mute} {o} {tawa} {tomo}.
+tok-Qaap/sitelen-pona: {󱤑}{󱦐󱥑󱤎󱥭󱤀󱦑}{󱥄}{󱥞}{󱥔}{󱤀}　{󱤴}{󱤼}{󱥄}{󱥩}{󱥭}
+= jan pita o sina pona a mi mute o tawa tomo
+
+# s.u10.1
+tok-Latn/standard: {o} {kute}!
+tok-Qaap/sitelen-pona: {󱥄}{󱤠}
+= o kute
+
+# s.u10.2
+tok-Latn/standard: {mi} {kute} {e} {kalama}.
+tok-Qaap/sitelen-pona: {󱤴}{󱤠}{󱤉}{󱤕}
+= mi~2:nsubj kute e kalama~2:obj
+
+# s.u10.3
+tok-Latn/standard: {sina} {kute} {ala} {kute} {e} {mi}?
+tok-Qaap/sitelen-pona: {󱥞}{󱤠}{󱤂}{󱤠}{󱤉}{󱤴}
+= sina~2:nsubj kute ala kute e mi
+
+# s.u10.4
+tok-Latn/standard: {kalama} {musi} {li} {pona} {tawa} {mi}.
+tok-Qaap/sitelen-pona: {󱤕}{󱤻}{󱤧}{󱥔}{󱥩}{󱤴}
+= kalama musi li pona tawa mi
+
+# s.u10.5
+tok-Latn/standard: {jan} {Pita} {li} {kalama} {musi} {kepeken} {ilo}.
+tok-Qaap/sitelen-pona: {󱤑}{󱦐󱥑󱤎󱥭󱤀󱦑}{󱤧}{󱤕}{󱤻}{󱤙}{󱤎}
+= jan pita li kalama musi kepeken ilo
+
+# s.u10.6
+tok-Latn/standard: {kute} {mi} {li} {pilin} {ike} {tan} {kalama} {suli}.
+tok-Qaap/sitelen-pona: {󱤠}{󱤴}{󱤧}{󱥎}{󱤍}{󱥧}{󱤕}{󱥣}
+= kute mi~4:nsubj li pilin ike tan kalama suli
+
+# s.u10.7
+tok-Latn/standard: {tenpo} {pimeja} {la} {o} {kalama} {ala}!
+tok-Qaap/sitelen-pona: {󱥫}{󱥏}{󱤡}{󱥄}{󱤕}{󱤂}
+= tenpo pimeja la o kalama ala
+
+# s.u10.8
+tok-Latn/standard: {mi} {sitelen} {e} {soweli}.
+tok-Qaap/sitelen-pona: {󱤴}{󱥠}{󱤉}{󱥢}
+= mi sitelen e soweli
+
+# s.u10.9
+tok-Latn/standard: {jan} {Lina} {li} {sitelen} {e} {lipu} {tawa} {mama} {ona}.
+tok-Qaap/sitelen-pona: {󱤑}{󱦐󱤩󱤎󱤿󱤀󱦑}{󱤧}{󱥠}{󱤉}{󱤪}{󱥩}{󱤱}{󱥆}
+= jan lina li sitelen e lipu tawa mama ona
+
+# s.u10.10
+tok-Latn/standard: {sitelen} {pona} {li} {musi}.
+tok-Qaap/sitelen-pona: {󱥠}{󱥔}{󱤧}{󱤻}
+= sitelen pona li musi
+
+# s.u10.11
+tok-Latn/standard: {jan} {Sonja} {li} {pali} {e} {toki} {pona}.
+tok-Qaap/sitelen-pona: {󱤑}{󱦐󱥡󱥅󱤿󱤑󱤀󱦑}{󱤧}{󱥉}{󱤉}{󱥬}{󱥔}
+= jan~4:nsubj sonja li pali e toki pona
+
+# s.u10.12
+tok-Latn/standard: {toki} {pona} {li} {tan} {jan} {Sonja}.
+tok-Qaap/sitelen-pona: {󱥬}{󱥔}{󱤧}{󱥧}{󱤑}{󱦐󱥡󱥅󱤿󱤑󱤀󱦑}
+= toki pona li tan jan sonja
+
+# s.u10.13
+tok-Latn/standard: {jan} {Sonja} {li} {pali} {e} {lipu} {pu}.
+tok-Qaap/sitelen-pona: {󱤑}{󱦐󱥡󱥅󱤿󱤑󱤀󱦑}{󱤧}{󱥉}{󱤉}{󱤪}{󱥕}
+= jan~4:nsubj sonja li pali e lipu~4:obj pu
+
+# s.u10.14
+tok-Latn/standard: {mi} {pu}.
+tok-Qaap/sitelen-pona: {󱤴}{󱥕}
+= mi pu
+
+# s.u10.15
+tok-Latn/standard: {jan} {Mila} {li} {pu} {lon} {tomo}.
+tok-Qaap/sitelen-pona: {󱤑}{󱦐󱤱󱤎󱤪󱤀󱦑}{󱤧}{󱥕}{󱤬}{󱥭}
+= jan mila li pu lon tomo
+
+# s.u10.16
+tok-Latn/standard: {kiwen} {suli} {li} {lon} {nasin}.
+tok-Qaap/sitelen-pona: {󱤛}{󱥣}{󱤧}{󱤬}{󱤿}
+= kiwen suli li lon nasin
+
+# s.u10.17
+tok-Latn/standard: {pan} {ni} {li} {kiwen}.
+tok-Qaap/sitelen-pona: {󱥋}{󱥁}{󱤧}{󱤛}
+= pan ni li kiwen
+
+# s.u10.18
+tok-Latn/standard: {mama} {mi} {li} {jo} {e} {tomo} {kiwen}.
+tok-Qaap/sitelen-pona: {󱤱}{󱤴}{󱤧}{󱤓}{󱤉}{󱥭}{󱤛}
+= mama~4:nsubj mi li jo e tomo~4:obj kiwen
+
+# s.u10.19
+tok-Latn/standard: {jan} {Pita} {li} {pana} {e} {kiwen} {tawa} {telo}.
+tok-Qaap/sitelen-pona: {󱤑}{󱦐󱥑󱤎󱥭󱤀󱦑}{󱤧}{󱥌}{󱤉}{󱤛}{󱥩}{󱥪}
+= jan~4:nsubj pita li pana e kiwen~4:obj tawa telo
+
+# s.u10.20
+tok-Latn/standard: {mi} {jo} {e} {palisa} {tu}.
+tok-Qaap/sitelen-pona: {󱤴}{󱤓}{󱤉}{󱥊}{󱥮}
+= mi~2:nsubj jo e palisa~2:obj tu
+
+# s.u10.21
+tok-Latn/standard: {o} {pana} {e} {palisa} {tawa} {soweli}!
+tok-Qaap/sitelen-pona: {󱥄}{󱥌}{󱤉}{󱥊}{󱥩}{󱥢}
+= o pana e palisa~2:obj tawa soweli~2:iobj
+
+# s.u10.22
+tok-Latn/standard: {jan} {lili} {li} {sitelen} {e} {soweli} {lon} {ma} {kepeken} {palisa}.
+tok-Qaap/sitelen-pona: {󱤑}{󱤨}{󱤧}{󱥠}{󱤉}{󱥢}{󱤬}{󱤰}{󱤙}{󱥊}
+= jan lili li sitelen e soweli lon ma kepeken palisa
+
+# s.u10.23
+tok-Latn/standard: {linja} {lawa} {sina} {li} {pona} {lukin}.
+tok-Qaap/sitelen-pona: {󱤩}{󱤤}{󱥞}{󱤧}{󱥔}{󱤮}
+= linja lawa sina~6:nsubj li pona lukin
+
+# s.u10.24
+tok-Latn/standard: {linja} {lawa} {ona} {li} {walo}.
+tok-Qaap/sitelen-pona: {󱤩}{󱤤}{󱥆}{󱤧}{󱥲}
+= linja~5:nsubj lawa ona li walo
+
+# s.u10.25
+tok-Latn/standard: {mi} {pali} {e} {len} {kepeken} {linja}.
+tok-Qaap/sitelen-pona: {󱤴}{󱥉}{󱤉}{󱤥}{󱤙}{󱤩}
+= mi~2:nsubj pali e len~2:obj kepeken linja
+
+# s.u10.26
+tok-Latn/standard: {mi} {mute} {li} {tawa} {sewi} {nena}.
+tok-Qaap/sitelen-pona: {󱤴}{󱤼}{󱤧}{󱥩}{󱥚}{󱥀}
+= mi mute li tawa sewi nena
+
+# s.u10.27
+tok-Latn/standard: {nena} {mi} {li} {loje} {tan} {lete}.
+tok-Qaap/sitelen-pona: {󱥀}{󱤴}{󱤧}{󱤫}{󱥧}{󱤦}
+= nena~4:nsubj mi li loje tan lete
+
+# s.u10.28
+tok-Latn/standard: {soweli} {ni} {li} {jo} {e} {nena} {suli}.
+tok-Qaap/sitelen-pona: {󱥢}{󱥁}{󱤧}{󱤓}{󱤉}{󱥀}{󱥣}
+= soweli~4:nsubj ni li jo e nena~4:obj suli
+
+# s.u10.29
+tok-Latn/standard: {lon} {sewi} {nena} {la} {kon} {li} {tawa} {e} {linja} {lawa} {mi}.
+tok-Qaap/sitelen-pona: {󱤬}{󱥚}{󱥀}{󱤡}{󱤝}{󱤧}{󱥩}{󱤉}{󱤩}{󱤤}{󱤴}
+= lon sewi nena la kon li tawa e linja lawa mi
+
+# s.u10.30
+tok-Latn/standard: {pakala}!
+tok-Qaap/sitelen-pona: {󱥈}
+= pakala
+
+# s.u10.31
+tok-Latn/standard: {mi} {pakala} {e} {ilo}.
+tok-Qaap/sitelen-pona: {󱤴}{󱥈}{󱤉}{󱤎}
+= mi~2:nsubj pakala e ilo~2:obj
+
+# s.u10.32
+tok-Latn/standard: {pakala}! {mi} {pakala} {e} {sitelen} {sina}.
+tok-Qaap/sitelen-pona: {󱥈}　{󱤴}{󱥈}{󱤉}{󱥠}{󱥞}
+= pakala mi~3:nsubj pakala e sitelen~3:obj sina
+
+# s.u10.33
+tok-Latn/standard: {mi} {kin}.
+tok-Qaap/sitelen-pona: {󱤴}{󱥹}
+= mi kin
+
+# s.u10.34
+tok-Latn/standard: {kalama} {musi} {li} {pona} {tawa} {mi}. {sitelen} {kin} {li} {pona} {tawa} {mi}.
+tok-Qaap/sitelen-pona: {󱤕}{󱤻}{󱤧}{󱥔}{󱥩}{󱤴}　{󱥠}{󱥹}{󱤧}{󱥔}{󱥩}{󱤴}
+= kalama musi li pona tawa mi sitelen kin li pona tawa mi
+
+# s.u10.35
+tok-Latn/standard: {ona} {li} {toki} {e} {ni}: {toki} {pona} {li} {pona}.
+tok-Qaap/sitelen-pona: {󱥆}{󱤧}{󱥬}{󱤉}{󱥁}:{󱥬}{󱥔}{󱤧}{󱥔}
+= ona~3:nsubj li toki e ni toki pona li pona
+
+# s.u10.36
+tok-Latn/standard: {jan} {Mila} {li} {toki} {e} {ni}: {mi} {wile} {kama} {kin}.
+tok-Qaap/sitelen-pona: {󱤑}{󱦐󱤱󱤎󱤪󱤀󱦑}{󱤧}{󱥬}{󱤉}{󱥁}:{󱤴}{󱥷}{󱤖}{󱥹}
+= jan~4:nsubj mila li toki e ni mi wile kama kin
+
+# s.u10.37
+tok-Latn/standard: {jan} {Lina} {li} {toki} {e} {ni}: {sina} {ken} {pali} {e} {ijo} {mute} {kepeken} {nimi} {lili}.
+tok-Qaap/sitelen-pona: {󱤑}{󱦐󱤩󱤎󱤿󱤀󱦑}{󱤧}{󱥬}{󱤉}{󱥁}:{󱥞}{󱤘}{󱥉}{󱤉}{󱤌}{󱤼}{󱤙}{󱥂}{󱤨}
+= jan~4:nsubj lina li toki e ni sina ken pali e ijo~9:obj mute kepeken nimi lili
+
+# s.u10.38
+tok-Latn/standard: {jan} {Lina} {o}, {o} {kute}!
+tok-Qaap/sitelen-pona: {󱤑}{󱦐󱤩󱤎󱤿󱤀󱦑}{󱥄}{󱥄}{󱤠}
+= jan~5:nsubj lina o o kute
+
+# s.u10.39
+tok-Latn/standard: {ona} {kin} {li} {kama}.
+tok-Qaap/sitelen-pona: {󱥆}{󱥹}{󱤧}{󱤖}
+= ona~4:nsubj kin li kama
+
+# s.u10.40
+tok-Latn/standard: {jan} {kin} {li} {wile}.
+tok-Qaap/sitelen-pona: {󱤑}{󱥹}{󱤧}{󱥷}
+= jan~4:nsubj kin li wile
+
+# s.u10.41
+tok-Latn/standard: {mi} {sitelen} {kepeken} {ilo}.
+tok-Qaap/sitelen-pona: {󱤴}{󱥠}{󱤙}{󱤎}
+= mi sitelen kepeken ilo
+
+# tok.story.lipu-pu#0
+tok-Latn/standard: {o} {kute}! {mi} {jo} {e} {lipu} {sin}.
+tok-Qaap/sitelen-pona: {󱥄}{󱤠}　{󱤴}{󱤓}{󱤉}{󱤪}{󱥝}
+= o kute mi~4:nsubj jo e lipu~4:obj sin
+
+# tok.story.lipu-pu#1
+tok-Latn/standard: {lipu} {seme}?
+tok-Qaap/sitelen-pona: {󱤪}{󱥙}
+= lipu seme
+
+# tok.story.lipu-pu#2
+tok-Latn/standard: {ni} {li} {lipu} {pu}. {jan} {Sonja} {li} {pali} {e} {ona}.
+tok-Qaap/sitelen-pona: {󱥁}{󱤧}{󱤪}{󱥕}　{󱤑}{󱦐󱥡󱥅󱤿󱤑󱤀󱦑}{󱤧}{󱥉}{󱤉}{󱥆}
+= ni li lipu pu jan~8:nsubj sonja li pali e ona
+
+# tok.story.lipu-pu#3
+tok-Latn/standard: {a}! {jan} {Sonja} {li} {mama} {pi} {toki} {pona}.
+tok-Qaap/sitelen-pona: {󱤀}　{󱤑}{󱦐󱥡󱥅󱤿󱤑󱤀󱦑}{󱤧}{󱤱}{󱥍}{󱥬}{󱥔}
+= a jan>5:nsubj sonja>2:flat li mama~7:nsubj pi toki>5:nmod pona
+
+# tok.story.lipu-pu#5
+tok-Latn/standard: {lipu} {ni} {li} {jo} {e} {sitelen} {pona}, {anu} {seme}?
+tok-Qaap/sitelen-pona: {󱤪}{󱥁}{󱤧}{󱤓}{󱤉}{󱥠}{󱥔}{󱤇}{󱥙}
+= lipu~4:nsubj ni li jo e sitelen~4:obj pona anu seme
+
+# tok.story.lipu-pu#6
+tok-Latn/standard: {jo}. {mi} {pilin} {e} {ni}: {sitelen} {pona} {li} {musi}.
+tok-Qaap/sitelen-pona: {󱤓}　{󱤴}{󱥎}{󱤉}{󱥁}:{󱥠}{󱥔}{󱤧}{󱤻}
+= jo mi~3:nsubj pilin e ni sitelen~1:obj pona li musi
+
+# tok.story.lipu-pu#7
+tok-Latn/standard: {mi} {kin}! {mi} {sitelen} {e} {nimi} {mi} {kepeken} {sitelen} {pona}.
+tok-Qaap/sitelen-pona: {󱤴}{󱥹}　{󱤴}{󱥠}{󱤉}{󱥂}{󱤴}{󱤙}{󱥠}{󱥔}
+= mi kin mi sitelen e nimi mi kepeken sitelen pona
+
+# tok.story.lipu-pu#8
+tok-Latn/standard: {o} {pana} {e} {lipu} {tawa} {mi}! {mi} {wile} {pu}.
+tok-Qaap/sitelen-pona: {󱥄}{󱥌}{󱤉}{󱤪}{󱥩}{󱤴}　{󱤴}{󱥷}{󱥕}
+= o pana e lipu~2:obj tawa mi mi~8:nsubj wile pu
+
+# tok.story.lipu-pu#9
+tok-Latn/standard: {o} {awen}! {lipu} {ni} {li} {suli} {tawa} {mi}. {o} {pakala} {ala} {e} {ona}!
+tok-Qaap/sitelen-pona: {󱥄}{󱤈}　{󱤪}{󱥁}{󱤧}{󱥣}{󱥩}{󱤴}　{󱥄}{󱥈}{󱤂}{󱤉}{󱥆}
+= o awen lipu~10:nsubj ni li suli tawa mi o pakala ala e ona
+
+# tok.story.lipu-pu#10
+tok-Latn/standard: {pona}. {mi} {pakala} {ala} {e} {ona}.
+tok-Qaap/sitelen-pona: {󱥔}　{󱤴}{󱥈}{󱤂}{󱤉}{󱥆}
+= pona mi~3:nsubj pakala ala e ona
+
+# tok.story.lipu-pu#11
+tok-Latn/standard: {toki} {pona} {li} {lili}. {taso} {ona} {li} {pona} {mute}.
+tok-Qaap/sitelen-pona: {󱥬}{󱥔}{󱤧}{󱤨}　{󱥨}{󱥆}{󱤧}{󱥔}{󱤼}
+= toki pona li lili taso ona li pona mute
+
+# tok.story.lipu-pu#13
+tok-Latn/standard: {lon}. {toki} {pona} {li} {pona}!
+tok-Qaap/sitelen-pona: {󱤬}　{󱥬}{󱥔}{󱤧}{󱥔}
+= lon toki pona li pona

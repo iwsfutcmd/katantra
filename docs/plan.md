@@ -17,7 +17,8 @@ The test for a piece of data: is it true of the language whoever asks, or a choi
 
 1. **Nearly all of the data is here** (2026-12-26), and how a reading is said (2026-12-27: `rewrites` in `schemes/`, for the four
    schemes something says aloud), how words change beside each other, and how a sentence is made from another (spec/sentences.md).
-   Which words to try and which sentences to teach stay Nabu's.
+   Which words to try and which sentences to teach stay Nabu's. `texts/` has a copy of its sentences, to test the rules by
+   (2026-12-30): no list of what to teach.
    - Not stated anywhere yet: how the other schemes' readings are said (Pinyin, Baxter, Möllendorff, Schluessel, PUJL, the
      Persian and Marathi transcriptions).
    - Nabu's docs/rules/*-closed.md stay there: they say in what order its courses teach the closed classes.

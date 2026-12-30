@@ -19,10 +19,12 @@
     "vectors": "node tools/vectors.ts",
     "neighbours": "node tools/neighbours.ts",
     "notes": "node tools/notes.ts",
+    "texts": "node tools/texts.ts",
+    "changes": "node tools/changes.ts",
     "characters": "node tools/characters.ts",
     "transforms": "node tools/transforms.ts",
     "build": "node tools/build.ts",
-    "test": "npm run typecheck && npm run check && npm run neighbours -- --check && npm run vectors && node tools/notes.ts --check && node --test engine/test/*.test.ts && npm run build && python3 -m unittest discover -s python -p 'test_*.py'"
+    "test": "npm run typecheck && npm run check && npm run neighbours -- --check && npm run vectors && npm run texts && node tools/notes.ts --check && node --test engine/test/*.test.ts && npm run build && python3 -m unittest discover -s python -p 'test_*.py'"
   },
   "devDependencies": {
     "@types/node": "^22.20.5",

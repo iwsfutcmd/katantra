@@ -1,0 +1,6730 @@
+% The sentences and stories of Nabu's course lzh: CC BY-SA 4.0.
+% Written by Nabu's `nabu texts`, then `npm run texts -- --write` here.
+
+# s.01.1
+lzh-Hant/standard: {善}。
+= 善
+
+# s.01.2
+lzh-Hant/standard: {善}{哉}！
+= 善 哉
+
+# s.01.3
+lzh-Hant/standard: {曰}：「{善}。」
+= 曰 善
+
+# s.01.4
+lzh-Hant/standard: {王}{曰}：「{善}。」
+= 王~2:nsubj 曰 善
+
+# s.01.5
+lzh-Hant/standard: {王}{曰}：「{善}{哉}！」
+= 王~2:nsubj 曰 善 哉
+
+# s.01.6
+lzh-Hant/standard: {然}。
+= 然
+
+# s.01.7
+lzh-Hant/standard: {王}{曰}：「{然}。」
+= 王~2:nsubj 曰 然
+
+# s.01.8
+lzh-Hant/standard: {王}{也}。
+= 王 也
+
+# s.01.9
+lzh-Hant/standard: {我}{也}。
+= 我 也
+
+# s.01.10
+lzh-Hant/standard: {我}，{王}{也}。
+= 我 王 也
+
+# s.01.11
+lzh-Hant/standard: {王}，{人}{也}。
+= 王 人 也
+
+# s.01.12
+lzh-Hant/standard: {我}，{人}{也}。
+= 我 人 也
+
+# s.01.13
+lzh-Hant/standard: {我}{非}{王}{也}。
+= 我 非 王 也
+
+# s.01.14
+lzh-Hant/standard: {非}{我}{也}。
+= 非 我 也
+
+# s.01.15
+lzh-Hant/standard: {王}{曰}：「{我}，{人}{也}。」
+= 王~2:nsubj 曰 我 人 也
+
+# s.01.16
+lzh-Hant/standard: {子}{曰}：「{善}。」
+= 子~2:nsubj 曰 善
+
+# s.01.17
+lzh-Hant/standard: {孔子}{曰}：「{善}{哉}！」
+= 孔子~2:nsubj 曰 善 哉
+
+# s.01.18
+lzh-Hant/standard: {子}{曰}：「{非}{我}{也}。」
+= 子~2:nsubj 曰 非 我 也
+
+# s.01.19
+lzh-Hant/standard: {孔子}，{魯}{人}{也}。
+= 孔子 魯 人 也
+
+# s.01.20
+lzh-Hant/standard: {我}，{魯}{人}{也}。
+= 我 魯 人 也
+
+# s.01.21
+lzh-Hant/standard: {孔子}，{君子}{也}。
+= 孔子 君子 也
+
+# s.01.22
+lzh-Hant/standard: {我}{非}{君子}{也}。
+= 我 非 君子 也
+
+# s.01.23
+lzh-Hant/standard: {王}{非}{魯}{人}{也}。
+= 王 非 魯 人 也
+
+# s.01.24
+lzh-Hant/standard: {不}{善}。
+= 不 善
+
+# s.01.25
+lzh-Hant/standard: {我}{知}。
+= 我~2:nsubj 知
+
+# s.01.26
+lzh-Hant/standard: {我}{不}{知}。
+= 我~3:nsubj 不 知
+
+# s.01.27
+lzh-Hant/standard: {王}{知}{乎}？
+= 王~2:nsubj 知 乎
+
+# s.01.28
+lzh-Hant/standard: {我}{知}{之}。
+= 我~2:nsubj 知 之
+
+# s.01.29
+lzh-Hant/standard: {王}{知}{之}{乎}？
+= 王~2:nsubj 知 之 乎
+
+# s.01.30
+lzh-Hant/standard: {王}{不}{我}{知}。
+= 王>4:nsubj 不 我>4:obj 知
+
+# s.01.31
+lzh-Hant/standard: {子}{曰}：「{不}{知}{也}。」
+= 子~2:nsubj 曰 不 知 也
+
+# s.01.32
+lzh-Hant/standard: {我}{學}{之}。
+= 我~2:nsubj 學 之
+
+# s.01.33
+lzh-Hant/standard: {學}{而}{知}{之}。
+= 學 而 知 之
+
+# s.01.34
+lzh-Hant/standard: {非}{時}{也}。
+= 非 時 也
+
+# s.01.35
+lzh-Hant/standard: {我}{習}{之}。
+= 我~2:nsubj 習 之
+
+# s.01.36
+lzh-Hant/standard: {學}{而}{時}{習}{之}。
+= 學 而 時 習 之
+
+# s.01.37
+lzh-Hant/standard: {我}{亦}{知}{之}。
+= 我~3:nsubj 亦 知 之
+
+# s.01.38
+lzh-Hant/standard: {王}{說}。
+= 王~2:nsubj 說.yue
+
+# s.01.39
+lzh-Hant/standard: {不}{亦}{說}{乎}？
+= 不 亦 說.yue 乎
+
+# s.01.40
+lzh-Hant/standard: {學}{而}{時}{習}{之}，{不}{亦}{說}{乎}？
+= 學 而 時 習 之~8:nsubj 不 亦 說.yue 乎
+
+# s.01.41
+lzh-Hant/standard: {有}{人}。
+= 有 人~1:obj
+
+# s.01.42
+lzh-Hant/standard: {王}{來}。
+= 王~2:nsubj 來
+
+# s.01.43
+lzh-Hant/standard: {有}{朋}{來}。
+= 有 朋>1:obj 來
+
+# s.01.44
+lzh-Hant/standard: {自}{魯}{來}。
+= 自 魯 來
+
+# s.01.45
+lzh-Hant/standard: {魯}{遠}{乎}？
+= 魯~2:nsubj 遠 乎
+
+# s.01.46
+lzh-Hant/standard: {自}{遠}{方}{來}。
+= 自 遠 方 來
+
+# s.01.47
+lzh-Hant/standard: {有}{朋}{自}{遠}{方}{來}。
+= 有 朋>1:obj 自 遠 方 來
+
+# s.01.48
+lzh-Hant/standard: {我}{亦}{樂}。
+= 我~3:nsubj 亦 樂
+
+# s.01.49
+lzh-Hant/standard: {有}{朋}{自}{遠}{方}{來}，{不}{亦}{樂}{乎}？
+= 有 朋>1:obj 自 遠 方 來 不 亦 樂 乎
+
+# s.01.50
+lzh-Hant/standard: {王}{慍}。
+= 王~2:nsubj 慍
+
+# s.01.51
+lzh-Hant/standard: {人}{不}{知}{而}{不}{慍}。
+= 人~3:nsubj 不 知 而 不 慍
+
+# s.01.52
+lzh-Hant/standard: {君子}{不}{慍}。
+= 君子~3:nsubj 不 慍
+
+# s.01.55
+lzh-Hant/standard: {人}{不}{知}{我}。
+= 人~3:nsubj 不 知 我
+
+# s.01.56
+lzh-Hant/standard: {王}{不}{來}。
+= 王~3:nsubj 不 來
+
+# s.01.58
+lzh-Hant/standard: {子}{來}{乎}？
+= 子~2:nsubj 來 乎
+
+# s.01.59
+lzh-Hant/standard: {君子}{學}{乎}？
+= 君子~2:nsubj 學 乎
+
+# s.01.62
+lzh-Hant/standard: {樂}{哉}！
+= 樂 哉
+
+# s.01.63
+lzh-Hant/standard: {君子}{哉}！
+= 君子 哉
+
+# s.01.67
+lzh-Hant/standard: {子}{曰}：「{然}。」
+= 子~2:nsubj 曰 然
+
+# s.01.68
+lzh-Hant/standard: {王}{亦}{樂}。
+= 王~3:nsubj 亦 樂
+
+# s.01.69
+lzh-Hant/standard: {魯}{有}{君子}。
+= 魯~2:nsubj 有 君子~2:obj
+
+# s.01.70
+lzh-Hant/standard: {朋}{自}{遠}{方}{來}。
+= 朋~5:nsubj 自 遠 方 來
+
+# lzh.story.analects-1-1#0
+lzh-Hant/standard: {子}{曰}：
+= 子~2:nsubj 曰
+
+# lzh.story.analects-1-1#4
+lzh-Hant/standard: {人}{不}{知}{而}{不}{慍}，
+= 人~3:nsubj 不 知 而 不 慍
+
+# lzh.story.analects-1-1#5
+lzh-Hant/standard: {不}{亦}{君子}{乎}？
+= 不 亦 君子 乎
+
+# s.02.1
+lzh-Hant/standard: {吾}{知}{之}。
+= 吾~2:nsubj 知 之
+
+# s.02.2
+lzh-Hant/standard: {汝}{知}{之}{乎}？
+= 汝~2:nsubj 知 之 乎
+
+# s.02.3
+lzh-Hant/standard: {吾}{不}{汝}{知}。
+= 吾>4:nsubj 不 汝>4:obj 知
+
+# s.02.4
+lzh-Hant/standard: {爾}，{魯}{人}{也}。
+= 爾 魯 人 也
+
+# s.02.5
+lzh-Hant/standard: {爾}{非}{王}{也}。
+= 爾 非 王 也
+
+# s.02.6
+lzh-Hant/standard: {其}{朋}{來}。
+= 其 朋~3:nsubj 來
+
+# s.02.7
+lzh-Hant/standard: {吾}{知}{其}{人}。
+= 吾~2:nsubj 知 其 人~2:obj
+
+# s.02.8
+lzh-Hant/standard: {吾}{朋}{亦}{知}{之}。
+= 吾~4:nsubj 朋 亦 知 之
+
+# s.02.9
+lzh-Hant/standard: {是}{王}{也}。
+= 是 王 也
+
+# s.02.10
+lzh-Hant/standard: {是}{吾}{朋}{也}。
+= 是 吾 朋 也
+
+# s.02.11
+lzh-Hant/standard: {此}{魯}{人}{也}。
+= 此 魯 人 也
+
+# s.02.12
+lzh-Hant/standard: {此}{非}{吾}{朋}{也}。
+= 此 非 吾 朋 也
+
+# s.02.13
+lzh-Hant/standard: {吾}{為}{之}。
+= 吾~2:nsubj 為 之
+
+# s.02.14
+lzh-Hant/standard: {王}{為}{之}。
+= 王~2:nsubj 為 之
+
+# s.02.15
+lzh-Hant/standard: {誰}{知}{之}？
+= 誰~2:nsubj 知 之
+
+# s.02.16
+lzh-Hant/standard: {誰}{來}？
+= 誰~2:nsubj 來
+
+# s.02.17
+lzh-Hant/standard: {何}{也}？
+= 何 也
+
+# s.02.18
+lzh-Hant/standard: {此}{何}{人}{也}？
+= 此 何 人 也
+
+# s.02.19
+lzh-Hant/standard: {汝}{何}{學}？
+= 汝~3:nsubj 何 學
+
+# s.02.20
+lzh-Hant/standard: {吾}{問}{之}。
+= 吾~2:nsubj 問 之
+
+# s.02.21
+lzh-Hant/standard: {王}{問}{孔子}。
+= 王~2:nsubj 問 孔子~2:obj
+
+# s.02.22
+lzh-Hant/standard: {孔子}{對}{曰}：「{然}。」
+= 孔子~2:nsubj 對 曰 然
+
+# s.02.23
+lzh-Hant/standard: {諾}。
+= 諾
+
+# s.02.24
+lzh-Hant/standard: {否}。
+= 否
+
+# s.02.25
+lzh-Hant/standard: {王}{問}{曰}：「{汝}{知}{之}{乎}？」{對}{曰}：「{否}。」
+= 王~2:nsubj 問 曰 汝~5:nsubj 知 之~8:nsubj 乎 對 曰 否
+
+# s.02.26
+lzh-Hant/standard: {吾}，{孔子}{弟子}{也}。
+= 吾 孔子 弟子 也
+
+# s.02.27
+lzh-Hant/standard: {子路}，{孔子}{弟子}{也}。
+= 子路 孔子 弟子 也
+
+# s.02.28
+lzh-Hant/standard: {子}{曰}：「{由}！」
+= 子~2:nsubj 曰 由
+
+# s.02.29
+lzh-Hant/standard: {由}，{吾}{弟子}{也}。
+= 由 吾 弟子 也
+
+# s.02.30
+lzh-Hant/standard: {是}{小人}{也}。
+= 是 小人 也
+
+# s.02.31
+lzh-Hant/standard: {吾}{不}{言}。
+= 吾~3:nsubj 不 言
+
+# s.02.32
+lzh-Hant/standard: {子路}{問}，{子}{不}{言}。
+= 子路~2:nsubj 問 子>5:nsubj 不 言
+
+# s.02.33
+lzh-Hant/standard: {孔子}{誨}{子路}。
+= 孔子~2:nsubj 誨 子路~2:obj
+
+# s.02.34
+lzh-Hant/standard: {吾}{誨}{女}。
+= 吾~2:nsubj 誨 女.ru
+
+# s.02.35
+lzh-Hant/standard: {誨}{女}{知}{之}{乎}？
+= 誨 女.ru~3:nsubj 知 之 乎
+
+# s.02.36
+lzh-Hant/standard: {是}{知}{也}。
+= 是~2:nsubj 知.zhi 也
+
+# s.02.37
+lzh-Hant/standard: {知}{之}{為}{知}{之}，{不}{知}{為}{不}{知}。
+= 知 之~3:nsubj 為 知 之~7:nsubj 不 知 為 不 知
+
+# s.02.38
+lzh-Hant/standard: {吾}{思}{之}。
+= 吾~2:nsubj 思 之
+
+# s.02.39
+lzh-Hant/standard: {學}{而}{不}{思}。
+= 學 而 不 思
+
+# s.02.40
+lzh-Hant/standard: {不}{學}{則}{不}{知}。
+= 不 學 則 不 知
+
+# s.02.41
+lzh-Hant/standard: {學}{而}{不}{思}{則}{罔}。
+= 學 而 不 思 則 罔
+
+# s.02.42
+lzh-Hant/standard: {思}{而}{不}{學}{則}{殆}。
+= 思 而 不 學 則 殆
+
+# s.02.43
+lzh-Hant/standard: {學}{而}{不}{思}{則}{罔}，{思}{而}{不}{學}{則}{殆}。
+= 學 而 不 思 則 罔 思 而 不 學 則 殆
+
+# s.02.44
+lzh-Hant/standard: {子路}，{弟子}{也}。
+= 子路 弟子 也
+
+# s.02.45
+lzh-Hant/standard: {此}{魯}{王}{也}。
+= 此 魯 王 也
+
+# s.02.46
+lzh-Hant/standard: {此}{吾}{朋}{也}。
+= 此 吾 朋 也
+
+# s.02.47
+lzh-Hant/standard: {由}{非}{小人}{也}。
+= 由 非 小人 也
+
+# s.02.48
+lzh-Hant/standard: {是}{吾}{子}{也}。
+= 是 吾 子 也
+
+# s.02.49
+lzh-Hant/standard: {王}{問}{我}。
+= 王~2:nsubj 問 我
+
+# s.02.50
+lzh-Hant/standard: {吾}{問}{子路}。
+= 吾~2:nsubj 問 子路~2:obj
+
+# s.02.51
+lzh-Hant/standard: {王}{不}{吾}{知}。
+= 王>4:nsubj 不 吾>4:obj 知
+
+# s.02.53
+lzh-Hant/standard: {汝}{非}{王}{也}。
+= 汝 非 王 也
+
+# s.02.54
+lzh-Hant/standard: {吾}{誨}{汝}。
+= 吾~2:nsubj 誨 汝
+
+# s.02.55
+lzh-Hant/standard: {女}{知}{之}{乎}？
+= 女.ru~2:nsubj 知 之 乎
+
+# s.02.56
+lzh-Hant/standard: {由}，{誨}{女}{知}{之}{乎}？
+= 由~2:nsubj 誨 女.ru~4:nsubj 知 之 乎
+
+# s.02.57
+lzh-Hant/standard: {王}{問}{女}。
+= 王~2:nsubj 問 女.ru
+
+# s.02.58
+lzh-Hant/standard: {其}{子}{學}。
+= 其 子~3:nsubj 學
+
+# s.02.59
+lzh-Hant/standard: {王}{問}{之}。
+= 王~2:nsubj 問 之
+
+# s.02.60
+lzh-Hant/standard: {子路}{學}{之}。
+= 子路~2:nsubj 學 之
+
+# s.02.62
+lzh-Hant/standard: {子路}{曰}：「{諾}。」
+= 子路~2:nsubj 曰 諾
+
+# s.02.63
+lzh-Hant/standard: {弟子}{曰}：「{否}。」
+= 弟子~2:nsubj 曰 否
+
+# s.02.64
+lzh-Hant/standard: {子路}{對}{曰}：「{否}。」
+= 子路~2:nsubj 對 曰 否
+
+# s.02.65
+lzh-Hant/standard: {學}{而}{思}。
+= 學 而 思
+
+# s.02.66
+lzh-Hant/standard: {子路}{學}{而}{不}{思}。
+= 子路~2:nsubj 學 而 不 思
+
+# s.02.67
+lzh-Hant/standard: {王}{來}{而}{問}{之}。
+= 王~2:nsubj 來 而 問 之
+
+# s.02.68
+lzh-Hant/standard: {吾}{亦}{學}。
+= 吾~3:nsubj 亦 學
+
+# s.02.69
+lzh-Hant/standard: {子路}{亦}{來}。
+= 子路~3:nsubj 亦 來
+
+# s.02.70
+lzh-Hant/standard: {子路}{自}{魯}{來}。
+= 子路~4:nsubj 自 魯 來
+
+# s.02.73
+lzh-Hant/standard: {汝}{何}{為}？
+= 汝~3:nsubj 何 為
+
+# s.02.74
+lzh-Hant/standard: {王}{何}{言}？
+= 王~3:nsubj 何 言
+
+# s.02.75
+lzh-Hant/standard: {何}{為}{不}{學}？
+= 何~2:nsubj 為 不 學
+
+# s.02.76
+lzh-Hant/standard: {吾}{為}{王}。
+= 吾~2:nsubj 為 王~2:obj
+
+# s.02.77
+lzh-Hant/standard: {子路}{為}{弟子}。
+= 子路~2:nsubj 為 弟子~2:obj
+
+# s.02.78
+lzh-Hant/standard: {君子}{為}{善}。
+= 君子~2:nsubj 為 善
+
+# s.02.79
+lzh-Hant/standard: {學}{則}{不}{罔}。
+= 學 則 不 罔
+
+# s.02.80
+lzh-Hant/standard: {思}{則}{不}{殆}。
+= 思 則 不 殆
+
+# s.02.81
+lzh-Hant/standard: {不}{學}{則}{罔}。
+= 不 學 則 罔
+
+# s.02.82
+lzh-Hant/standard: {王}{來}{則}{吾}{問}{之}。
+= 王~2:nsubj 來 則 吾~5:nsubj 問 之
+
+# s.02.83
+lzh-Hant/standard: {子路}{曰}：「{然}。」
+= 子路~2:nsubj 曰 然
+
+# s.02.84
+lzh-Hant/standard: {王}{問}{之}，{對}{曰}：「{然}。」
+= 王~2:nsubj 問 之~4:nsubj 對 曰 然
+
+# s.02.85
+lzh-Hant/standard: {然}，{吾}{不}{知}{也}。
+= 然 吾~4:nsubj 不 知 也
+
+# s.02.86
+lzh-Hant/standard: {是}{非}{君子}{也}。
+= 是 非 君子 也
+
+# lzh.story.analects-2-17#1
+lzh-Hant/standard: {由}！
+= 由
+
+# lzh.story.analects-2-17#3
+lzh-Hant/standard: {知}{之}{為}{知}{之}，{不}{知}{為}{不}{知}，
+= 知 之~3:nsubj 為 知 之~7:nsubj 不 知 為 不 知
+
+# lzh.story.analects-2-17#7
+lzh-Hant/standard: {學}{而}{不}{思}{則}{罔}，
+= 學 而 不 思 則 罔
+
+# s.03.1
+lzh-Hant/standard: {有}{一}{人}。
+= 有 一 人~1:obj
+
+# s.03.2
+lzh-Hant/standard: {有}{二}{人}。
+= 有 二 人~1:obj
+
+# s.03.3
+lzh-Hant/standard: {三}{人}{來}。
+= 三 人~3:nsubj 來
+
+# s.03.4
+lzh-Hant/standard: {四}{人}{學}{之}。
+= 四 人~3:nsubj 學 之
+
+# s.03.5
+lzh-Hant/standard: {五}{人}{問}{之}。
+= 五 人~3:nsubj 問 之
+
+# s.03.6
+lzh-Hant/standard: {有}{六}{人}。
+= 有 六 人~1:obj
+
+# s.03.7
+lzh-Hant/standard: {七}{人}{不}{知}。
+= 七 人~4:nsubj 不 知
+
+# s.03.8
+lzh-Hant/standard: {八}{人}{來}。
+= 八 人~3:nsubj 來
+
+# s.03.9
+lzh-Hant/standard: {九}{人}{學}{之}。
+= 九 人~3:nsubj 學 之
+
+# s.03.10
+lzh-Hant/standard: {弟子}{十}{人}。
+= 弟子 十 人
+
+# s.03.11
+lzh-Hant/standard: {百}{人}{來}。
+= 百 人~3:nsubj 來
+
+# s.03.12
+lzh-Hant/standard: {弟子}{二}{十}{人}。
+= 弟子 二 十 人
+
+# s.03.13
+lzh-Hant/standard: {十}{有}{五}{人}。
+= 十 有.you 五 人
+
+# s.03.14
+lzh-Hant/standard: {吾}{年}{十}{有}{五}。
+= 吾 年 十 有.you 五
+
+# s.03.15
+lzh-Hant/standard: {孔子}{年}{七}{十}。
+= 孔子 年 七 十
+
+# s.03.16
+lzh-Hant/standard: {吾}{年}{三}{十}。
+= 吾 年 三 十
+
+# s.03.17
+lzh-Hant/standard: {吾}{朋}{年}{二}{十}。
+= 吾 朋 年 二 十
+
+# s.03.18
+lzh-Hant/standard: {吾}{有}{志}。
+= 吾~2:nsubj 有 志
+
+# s.03.19
+lzh-Hant/standard: {志}{于}{學}。
+= 志 于 學
+
+# s.03.20
+lzh-Hant/standard: {吾}{十}{有}{五}{而}{志}{于}{學}。
+= 吾~8:nsubj 十 有.you 五 而 志 于 學
+
+# s.03.21
+lzh-Hant/standard: {三}{十}{而}{立}。
+= 三 十 而 立
+
+# s.03.22
+lzh-Hant/standard: {吾}{不}{惑}。
+= 吾~3:nsubj 不 惑
+
+# s.03.23
+lzh-Hant/standard: {四}{十}{而}{不}{惑}。
+= 四 十 而 不 惑
+
+# s.03.24
+lzh-Hant/standard: {天}{不}{言}。
+= 天 不 言
+
+# s.03.25
+lzh-Hant/standard: {天}{何}{言}{哉}？
+= 天 何~3:nsubj 言 哉
+
+# s.03.26
+lzh-Hant/standard: {王}{命}{之}。
+= 王~2:nsubj 命 之
+
+# s.03.27
+lzh-Hant/standard: {吾}{知}{天命}。
+= 吾~2:nsubj 知 天命~2:obj
+
+# s.03.28
+lzh-Hant/standard: {五}{十}{而}{知}{天命}。
+= 五 十 而 知 天命~4:obj
+
+# s.03.29
+lzh-Hant/standard: {人}{有}{耳}。
+= 人~2:nsubj 有 耳~2:obj
+
+# s.03.30
+lzh-Hant/standard: {六}{十}{而}{耳}{順}。
+= 六 十 而 耳~5:nsubj 順
+
+# s.03.31
+lzh-Hant/standard: {吾}{從}{之}。
+= 吾~2:nsubj 從 之
+
+# s.03.32
+lzh-Hant/standard: {其}{心}{善}。
+= 其 心~3:nsubj 善
+
+# s.03.33
+lzh-Hant/standard: {吾}{欲}{學}。
+= 吾~2:nsubj 欲 學
+
+# s.03.34
+lzh-Hant/standard: {吾}{欲}{從}{之}。
+= 吾~2:nsubj 欲 從 之
+
+# s.03.35
+lzh-Hant/standard: {是}{吾}{所}{欲}{也}。
+= 是~4:nsubj 吾 所 欲 也
+
+# s.03.36
+lzh-Hant/standard: {從}{心}{所}{欲}。
+= 從 心~1:obj 所 欲
+
+# s.03.37
+lzh-Hant/standard: {吾}{不}{踰}。
+= 吾~3:nsubj 不 踰
+
+# s.03.38
+lzh-Hant/standard: {不}{踰}{矩}。
+= 不 踰 矩
+
+# s.03.39
+lzh-Hant/standard: {七}{十}{而}{從}{心}{所}{欲}，{不}{踰}{矩}。
+= 七 十 而 從 心~4:obj 所 欲 不 踰 矩~7:obj
+
+# s.03.40
+lzh-Hant/standard: {吾}{心}{樂}。
+= 吾~3:nsubj 心 樂
+
+# s.03.41
+lzh-Hant/standard: {吾}{知}{其}{心}。
+= 吾~2:nsubj 知 其 心~2:obj
+
+# s.03.42
+lzh-Hant/standard: {君子}{志}{于}{學}。
+= 君子~4:nsubj 志 于 學
+
+# s.03.44
+lzh-Hant/standard: {子路}{欲}{問}{之}。
+= 子路~2:nsubj 欲 問 之
+
+# s.03.45
+lzh-Hant/standard: {王}{所}{欲}。
+= 王~3:nsubj 所 欲
+
+# s.03.46
+lzh-Hant/standard: {吾}{所}{知}。
+= 吾~3:nsubj 所 知
+
+# s.03.48
+lzh-Hant/standard: {王}{所}{言}{善}。
+= 王~3:nsubj 所 言 善
+
+# s.03.49
+lzh-Hant/standard: {一}{人}。
+= 一 人
+
+# s.03.50
+lzh-Hant/standard: {二}{人}。
+= 二 人
+
+# s.03.51
+lzh-Hant/standard: {三}{人}。
+= 三 人
+
+# s.03.52
+lzh-Hant/standard: {四}{年}。
+= 四 年
+
+# s.03.53
+lzh-Hant/standard: {五}{年}。
+= 五 年
+
+# s.03.54
+lzh-Hant/standard: {六}{年}。
+= 六 年
+
+# s.03.55
+lzh-Hant/standard: {七}{年}。
+= 七 年
+
+# s.03.56
+lzh-Hant/standard: {八}{年}。
+= 八 年
+
+# s.03.57
+lzh-Hant/standard: {九}{年}。
+= 九 年
+
+# s.03.58
+lzh-Hant/standard: {十}{年}。
+= 十 年
+
+# s.03.59
+lzh-Hant/standard: {百}{年}。
+= 百 年
+
+# s.03.60
+lzh-Hant/standard: {十}{有}{五}。
+= 十 有.you 五
+
+# s.03.61
+lzh-Hant/standard: {十}{有}{二}{年}。
+= 十 有.you 二 年
+
+# s.03.62
+lzh-Hant/standard: {三}{十}{年}。
+= 三 十 年
+
+# s.03.63
+lzh-Hant/standard: {弟子}{九}{人}。
+= 弟子 九 人
+
+# s.03.64
+lzh-Hant/standard: {子路}{學}{六}{年}。
+= 子路~2:nsubj 學 六 年
+
+# s.03.66
+lzh-Hant/standard: {十}{有}{三}{年}。
+= 十 有.you 三 年
+
+# s.03.67
+lzh-Hant/standard: {二}{十}{有}{五}{人}。
+= 二 十 有.you 五 人
+
+# s.03.68
+lzh-Hant/standard: {三}{十}{有}{七}。
+= 三 十 有.you 七
+
+# s.03.69
+lzh-Hant/standard: {百}{有}{十}{年}。
+= 百 有.you 十 年
+
+# lzh.story.analects-2-4#1
+lzh-Hant/standard: {吾}{十}{有}{五}{而}{志}{于}{學}，
+= 吾~8:nsubj 十 有.you 五 而 志 于 學
+
+# lzh.story.analects-2-4#2
+lzh-Hant/standard: {三}{十}{而}{立}，
+= 三 十 而 立
+
+# lzh.story.analects-2-4#3
+lzh-Hant/standard: {四}{十}{而}{不}{惑}，
+= 四 十 而 不 惑
+
+# lzh.story.analects-2-4#5
+lzh-Hant/standard: {五}{十}{而}{知}{天命}，
+= 五 十 而 知 天命~4:obj
+
+# lzh.story.analects-2-4#6
+lzh-Hant/standard: {六}{十}{而}{耳}{順}，
+= 六 十 而 耳~5:nsubj 順
+
+# s.04.1
+lzh-Hant/standard: {孔子}{問}{老子}。
+= 孔子~2:nsubj 問 老子~2:obj
+
+# s.04.2
+lzh-Hant/standard: {吾}{學}{道}。
+= 吾~2:nsubj 學 道~2:obj
+
+# s.04.3 absurd
+lzh-Hant/standard: {道}{不}{遠}{人}。
+= 道 不 遠 人
+
+# s.04.4
+lzh-Hant/standard: {君子}{有}{德}。
+= 君子~2:nsubj 有 德~2:obj
+
+# s.04.5
+lzh-Hant/standard: {王}{不}{知}{德}。
+= 王~3:nsubj 不 知 德~3:obj
+
+# s.04.6
+lzh-Hant/standard: {知}{者}{不}{惑}。
+= 知.zhi 者 不 惑
+
+# s.04.7
+lzh-Hant/standard: {學}{者}{知}{之}。
+= 學 者 知 之
+
+# s.04.8
+lzh-Hant/standard: {是}{孔子}{之}{道}{也}。
+= 是 孔子 之.de 道 也
+
+# s.04.9
+lzh-Hant/standard: {王}{之}{心}{善}。
+= 王 之.de 心~4:nsubj 善
+
+# s.04.10
+lzh-Hant/standard: {吾}{知}{之}{矣}。
+= 吾~2:nsubj 知 之 矣
+
+# s.04.11
+lzh-Hant/standard: {王}{來}{矣}。
+= 王~2:nsubj 來 矣
+
+# s.04.12
+lzh-Hant/standard: {魯}{大}{乎}？
+= 魯~2:nsubj 大 乎
+
+# s.04.13
+lzh-Hant/standard: {魯}{小}。
+= 魯~2:nsubj 小
+
+# s.04.14
+lzh-Hant/standard: {人}{多}。
+= 人~2:nsubj 多
+
+# s.04.15
+lzh-Hant/standard: {君子}{少}。
+= 君子~2:nsubj 少
+
+# s.04.16
+lzh-Hant/standard: {弟子}{多}{矣}。
+= 弟子~2:nsubj 多 矣
+
+# s.04.17
+lzh-Hant/standard: {王}{有}{天下}。
+= 王~2:nsubj 有 天下~2:obj
+
+# s.04.18
+lzh-Hant/standard: {子路}{學}{於}{孔子}。
+= 子路~2:nsubj 學 於 孔子
+
+# s.04.19
+lzh-Hant/standard: {天}{大}{於}{人}。
+= 天~2:nsubj 大 於 人
+
+# s.04.20
+lzh-Hant/standard: {吾}{志}{於}{道}。
+= 吾 志 於 道
+
+# s.04.21
+lzh-Hant/standard: {知}{人}{者}{智}。
+= 知 人>1:obj 者 智
+
+# s.04.22
+lzh-Hant/standard: {君子}{自}{知}。
+= 君子~3:nsubj 自.self 知
+
+# s.04.23
+lzh-Hant/standard: {自}{知}{者}{明}。
+= 自.self~2:nsubj 知 者 明
+
+# s.04.24
+lzh-Hant/standard: {吾}{勝}{之}。
+= 吾~2:nsubj 勝 之
+
+# s.04.25
+lzh-Hant/standard: {王}{有}{力}。
+= 王~2:nsubj 有 力~2:obj
+
+# s.04.26
+lzh-Hant/standard: {勝}{人}{者}{有}{力}。
+= 勝 人>1:obj 者 有 力~4:obj
+
+# s.04.27
+lzh-Hant/standard: {自}{勝}{者}{強}。
+= 自.self~2:nsubj 勝 者 強
+
+# s.04.28
+lzh-Hant/standard: {吾}{足}{矣}。
+= 吾~2:nsubj 足 矣
+
+# s.04.29
+lzh-Hant/standard: {魯}{人}{富}。
+= 魯 人~3:nsubj 富
+
+# s.04.30
+lzh-Hant/standard: {知}{足}{者}{富}。
+= 知 足 者 富
+
+# s.04.31
+lzh-Hant/standard: {吾}{行}{矣}。
+= 吾~2:nsubj 行 矣
+
+# s.04.32
+lzh-Hant/standard: {吾}{不}{欲}{行}。
+= 吾~3:nsubj 不 欲 行
+
+# s.04.33
+lzh-Hant/standard: {學}{而}{行}{之}。
+= 學 而 行 之
+
+# s.04.34
+lzh-Hant/standard: {強}{行}{者}{有}{志}。
+= 強.qiang 行 者 有 志
+
+# s.04.36
+lzh-Hant/standard: {大}{哉}！
+= 大 哉
+
+# s.04.37
+lzh-Hant/standard: {志}{于}{道}。
+= 志 于 道
+
+# s.04.38
+lzh-Hant/standard: {王}{問}{於}{孔子}。
+= 王~2:nsubj 問 於 孔子
+
+# s.04.40
+lzh-Hant/standard: {學}{者}。
+= 學 者
+
+# s.04.43
+lzh-Hant/standard: {來}{者}{誰}？
+= 來 者 誰
+
+# s.04.44
+lzh-Hant/standard: {君子}{之}{道}。
+= 君子 之.de 道
+
+# s.04.45
+lzh-Hant/standard: {天}{之}{命}。
+= 天 之.de 命
+
+# s.04.47
+lzh-Hant/standard: {子路}{知}{之}{矣}。
+= 子路~2:nsubj 知 之 矣
+
+# s.04.48
+lzh-Hant/standard: {王}{自}{知}。
+= 王~3:nsubj 自.self 知
+
+# s.04.49
+lzh-Hant/standard: {君子}{自}{強}。
+= 君子 自.self 強.qiang
+
+# s.04.52
+lzh-Hant/standard: {吾}{力}{不}{足}。
+= 吾~4:nsubj 力 不 足
+
+# s.04.53
+lzh-Hant/standard: {王}{之}{力}{足}。
+= 王 之.de 力~4:nsubj 足
+
+# lzh.story.laozi-33#0
+lzh-Hant/standard: {老子}{曰}：
+= 老子~2:nsubj 曰
+
+# lzh.story.laozi-33#1
+lzh-Hant/standard: {知}{人}{者}{智}，{自}{知}{者}{明}。
+= 知 人>1:obj 者 智 自.self~6:nsubj 知 者 明
+
+# lzh.story.laozi-33#2
+lzh-Hant/standard: {勝}{人}{者}{有}{力}，{自}{勝}{者}{強}。
+= 勝 人>1:obj 者 有 力>4:obj 自.self~7:nsubj 勝 者 強
+
+# s.05.1
+lzh-Hant/standard: {莊子}{曰}：「{善}。」
+= 莊子~2:nsubj 曰 善
+
+# s.05.2
+lzh-Hant/standard: {惠子}{曰}：「{然}。」
+= 惠子~2:nsubj 曰 然
+
+# s.05.3
+lzh-Hant/standard: {惠子}，{莊子}{之}{朋}{也}。
+= 惠子 莊子 之.de 朋 也
+
+# s.05.4
+lzh-Hant/standard: {莊子}{與}{惠子}{來}。
+= 莊子 與 惠子 來
+
+# s.05.5
+lzh-Hant/standard: {我}{與}{子路}，{朋}{也}。
+= 我 與 子路 朋 也
+
+# s.05.6
+lzh-Hant/standard: {莊子}{與}{惠子}{遊}。
+= 莊子 與 惠子 遊
+
+# s.05.7
+lzh-Hant/standard: {吾}{與}{汝}{遊}。
+= 吾 與 汝 遊
+
+# s.05.8
+lzh-Hant/standard: {孔子}{遊}{於}{魯}。
+= 孔子~2:nsubj 遊 於 魯
+
+# s.05.9
+lzh-Hant/standard: {有}{水}。
+= 有 水~1:obj
+
+# s.05.10
+lzh-Hant/standard: {有}{山}{有}{水}。
+= 有 山>1:obj 有 水~3:obj
+
+# s.05.11
+lzh-Hant/standard: {山}{上}{有}{水}。
+= 山 上 有 水~3:obj
+
+# s.05.12
+lzh-Hant/standard: {山}{下}{有}{人}。
+= 山 下 有 人~3:obj
+
+# s.05.13
+lzh-Hant/standard: {天}{上}{有}{日}。
+= 天 上 有 日~3:obj
+
+# s.05.14
+lzh-Hant/standard: {日}{出}。
+= 日~2:nsubj 出
+
+# s.05.15
+lzh-Hant/standard: {王}{出}。
+= 王~2:nsubj 出
+
+# s.05.16
+lzh-Hant/standard: {水}{自}{山}{上}{來}。
+= 水~5:nsubj 自 山 上 來
+
+# s.05.17
+lzh-Hant/standard: {我}{見}{之}。
+= 我~2:nsubj 見 之
+
+# s.05.18
+lzh-Hant/standard: {有}{魚}。
+= 有 魚~1:obj
+
+# s.05.19
+lzh-Hant/standard: {我}{見}{魚}。
+= 我~2:nsubj 見 魚~2:obj
+
+# s.05.20
+lzh-Hant/standard: {魚}{出}{遊}。
+= 魚~2:nsubj 出 遊
+
+# s.05.21 absurd
+lzh-Hant/standard: {魚}{樂}{乎}？
+= 魚 樂 乎
+
+# s.05.22
+lzh-Hant/standard: {濠}，{水}{也}。
+= 濠 水 也
+
+# s.05.23
+lzh-Hant/standard: {濠}{上}{有}{梁}。
+= 濠 上 有 梁~3:obj
+
+# s.05.24
+lzh-Hant/standard: {莊子}{與}{惠子}{遊}{於}{濠}{梁}{之}{上}。
+= 莊子 與 惠子 遊 於 濠 梁 之.de 上
+
+# s.05.25
+lzh-Hant/standard: {鯈}{魚}{出}{遊}。
+= 鯈 魚~3:nsubj 出 遊
+
+# s.05.26
+lzh-Hant/standard: {鯈}{魚}{出}{遊}{從容}。
+= 鯈 魚~3:nsubj 出 遊 從容
+
+# s.05.27
+lzh-Hant/standard: {君子}{從容}。
+= 君子~2:nsubj 從容
+
+# s.05.28
+lzh-Hant/standard: {是}{魚}{之}{樂}{也}。
+= 是~4:nsubj 魚 之.de 樂 也
+
+# s.05.29
+lzh-Hant/standard: {鯈}{魚}{出}{遊}{從容}，{是}{魚}{之}{樂}{也}。
+= 鯈 魚~3:nsubj 出 遊 從容 是~9:nsubj 魚 之.de 樂 也
+
+# s.05.30
+lzh-Hant/standard: {子}{知}{之}{乎}？
+= 子.you~2:nsubj 知 之 乎
+
+# s.05.31
+lzh-Hant/standard: {子}{非}{魚}。
+= 子.you 非 魚
+
+# s.05.32
+lzh-Hant/standard: {子}{安}{知}{之}？
+= 子.you~3:nsubj 安 知 之
+
+# s.05.33
+lzh-Hant/standard: {吾}{安}{知}{之}？
+= 吾~3:nsubj 安 知 之
+
+# s.05.34 absurd
+lzh-Hant/standard: {魚}{亦}{樂}{乎}？
+= 魚 亦 樂 乎
+
+# s.05.35
+lzh-Hant/standard: {子}{非}{魚}，{安}{知}{魚}{之}{樂}？
+= 子.you~8:nsubj 非 魚~5:nsubj 安 知 魚 之.de 樂
+
+# s.05.36
+lzh-Hant/standard: {子}{非}{我}，{安}{知}{我}{不}{知}{魚}{之}{樂}？
+= 子.you>3:nsubj 非 我~5:nsubj 安 知 我~8:nsubj 不 知 魚 之.de 樂
+
+# s.05.37
+lzh-Hant/standard: {惠子}{不}{樂}。
+= 惠子~3:nsubj 不 樂
+
+# s.05.39
+lzh-Hant/standard: {莊子}{非}{魚}{也}。
+= 莊子 非 魚 也
+
+# s.05.40
+lzh-Hant/standard: {吾}{見}{王}。
+= 吾~2:nsubj 見 王~2:obj
+
+# s.05.42
+lzh-Hant/standard: {子}{知}{魚}{之}{樂}{乎}？
+= 子.you~2:nsubj 知 魚 之.de 樂 乎
+
+# s.05.43
+lzh-Hant/standard: {王}{見}{其}{子}。
+= 王~2:nsubj 見 其 子~2:obj
+
+# s.05.44
+lzh-Hant/standard: {王}{見}{之}。
+= 王~2:nsubj 見 之
+
+# s.05.45 absurd
+lzh-Hant/standard: {魚}{不}{樂}。
+= 魚 不 樂
+
+# s.05.47
+lzh-Hant/standard: {惠子}{曰}：「{子}{非}{魚}。」
+= 惠子~2:nsubj 曰 子.you 非 魚
+
+# s.05.49
+lzh-Hant/standard: {子}{誰}{也}？
+= 子.you 誰 也
+
+# s.05.50
+lzh-Hant/standard: {王}{欲}{見}{孔子}。
+= 王~2:nsubj 欲 見 孔子~3:obj
+
+# s.05.51
+lzh-Hant/standard: {魚}{欲}{遊}。
+= 魚~2:nsubj 欲 遊
+
+# s.05.52 absurd
+lzh-Hant/standard: {魚}{之}{樂}。
+= 魚 之.de 樂
+
+# s.05.53
+lzh-Hant/standard: {日}{出}{矣}。
+= 日~2:nsubj 出 矣
+
+# s.05.55
+lzh-Hant/standard: {王}{與}{子路}{言}。
+= 王 與 子路 言
+
+# s.05.56
+lzh-Hant/standard: {吾}{與}{汝}{學}。
+= 吾 與 汝 學
+
+# s.05.57
+lzh-Hant/standard: {山}{上}。
+= 山 上
+
+# s.05.58
+lzh-Hant/standard: {王}{立}{於}{山}{下}。
+= 王~2:nsubj 立 於 山 下
+
+# s.05.60
+lzh-Hant/standard: {王}{安}{知}{吾}{心}？
+= 王~3:nsubj 安 知 吾 心~3:obj
+
+# s.05.61
+lzh-Hant/standard: {爾}{知}{魚}{之}{樂}{乎}？
+= 爾~2:nsubj 知 魚 之.de 樂 乎
+
+# s.05.62
+lzh-Hant/standard: {日}{出}{山}{上}。
+= 日~2:nsubj 出 山 上
+
+# s.05.63
+lzh-Hant/standard: {王}{立}{於}{山}{上}。
+= 王~2:nsubj 立 於 山 上
+
+# lzh.story.zhuangzi-fish#1
+lzh-Hant/standard: {莊子}{曰}：
+= 莊子~2:nsubj 曰
+
+# lzh.story.zhuangzi-fish#2
+lzh-Hant/standard: 「{鯈}{魚}{出}{遊}{從容}，{是}{魚}{之}{樂}{也}。」
+= 鯈 魚~3:nsubj 出 遊 從容 是~9:nsubj 魚 之.de 樂 也
+
+# lzh.story.zhuangzi-fish#4
+lzh-Hant/standard: {惠子}{曰}：
+= 惠子~2:nsubj 曰
+
+# lzh.story.zhuangzi-fish#5
+lzh-Hant/standard: 「{子}{非}{魚}，{安}{知}{魚}{之}{樂}？」
+= 子.you~8:nsubj 非 魚~5:nsubj 安 知 魚 之.de 樂
+
+# lzh.story.zhuangzi-fish#7
+lzh-Hant/standard: 「{子}{非}{我}，{安}{知}{我}{不}{知}{魚}{之}{樂}？」
+= 子.you>3:nsubj 非 我~5:nsubj 安 知 我~8:nsubj 不 知 魚 之.de 樂
+
+# s.06.1
+lzh-Hant/standard: {我}，{楚}{人}{也}。
+= 我 楚 人 也
+
+# s.06.2
+lzh-Hant/standard: {楚}{遠}{乎}？
+= 楚~2:nsubj 遠 乎
+
+# s.06.3
+lzh-Hant/standard: {楚}{有}{江}。
+= 楚~2:nsubj 有 江~2:obj
+
+# s.06.4
+lzh-Hant/standard: {江}{上}{有}{舟}。
+= 江 上 有 舟~3:obj
+
+# s.06.5
+lzh-Hant/standard: {吾}{有}{劍}。
+= 吾~2:nsubj 有 劍~2:obj
+
+# s.06.6
+lzh-Hant/standard: {此}{其}{劍}{也}。
+= 此 其 劍 也
+
+# s.06.7
+lzh-Hant/standard: {吾}{劍}，{楚}{劍}{也}。
+= 吾 劍 楚 劍 也
+
+# s.06.8
+lzh-Hant/standard: {舟}{中}{有}{人}。
+= 舟 中 有 人~3:obj
+
+# s.06.9
+lzh-Hant/standard: {水}{中}{有}{魚}。
+= 水 中 有 魚~3:obj
+
+# s.06.10
+lzh-Hant/standard: {魚}{入}{水}。
+= 魚~2:nsubj 入 水
+
+# s.06.11
+lzh-Hant/standard: {舟}{止}。
+= 舟 止
+
+# s.06.12
+lzh-Hant/standard: {吾}{求}{之}。
+= 吾~2:nsubj 求 之
+
+# s.06.13
+lzh-Hant/standard: {入}{水}{求}{之}。
+= 入 水 求 之
+
+# s.06.14
+lzh-Hant/standard: {吾}{失}{吾}{劍}。
+= 吾~2:nsubj 失 吾 劍~2:obj
+
+# s.06.15
+lzh-Hant/standard: {子}{何}{求}？
+= 子.you~3:nsubj 何 求
+
+# s.06.16
+lzh-Hant/standard: {吾}{求}{劍}。
+= 吾~2:nsubj 求 劍~2:obj
+
+# s.06.17
+lzh-Hant/standard: {吾}{涉}{江}。
+= 吾~2:nsubj 涉 江~2:obj
+
+# s.06.18
+lzh-Hant/standard: {楚}{人}{有}{涉}{江}{者}。
+= 楚 人~3:nsubj 有 涉 江~4:obj 者
+
+# s.06.19
+lzh-Hant/standard: {魯}{人}{有}{知}{之}{者}。
+= 魯 人~3:nsubj 有 知 之 者
+
+# s.06.20
+lzh-Hant/standard: {其}{劍}{墜}{於}{水}。
+= 其 劍~3:nsubj 墜 於 水
+
+# s.06.21
+lzh-Hant/standard: {其}{劍}{自}{舟}{中}{墜}{於}{水}。
+= 其 劍~6:nsubj 自 舟 中 墜 於 水
+
+# s.06.22
+lzh-Hant/standard: {遽}{入}{水}。
+= 遽 入 水
+
+# s.06.23
+lzh-Hant/standard: {王}{遽}{出}。
+= 王~3:nsubj 遽 出
+
+# s.06.24
+lzh-Hant/standard: {契}{其}{舟}。
+= 契 其 舟~1:obj
+
+# s.06.25
+lzh-Hant/standard: {遽}{契}{其}{舟}。
+= 遽 契 其 舟~2:obj
+
+# s.06.26
+lzh-Hant/standard: {刻}{舟}{求}{劍}。
+= 刻 舟~1:obj 求 劍~3:obj
+
+# s.06.27
+lzh-Hant/standard: {從}{魯}{來}。
+= 從.from 魯 來
+
+# s.06.28
+lzh-Hant/standard: {是}{吾}{劍}{之}{所}{從}{墜}。
+= 是~7:nsubj 吾 劍 之.de 所 從.from 墜
+
+# s.06.29
+lzh-Hant/standard: {從}{其}{所}{契}{者}{入}{水}{求}{之}。
+= 從.from 其 所 契 者 入 水~4:obj 求 之
+
+# s.06.30
+lzh-Hant/standard: {舟}{已}{行}{矣}。
+= 舟~3:nsubj 已 行 矣
+
+# s.06.31
+lzh-Hant/standard: {劍}{不}{行}。
+= 劍 不 行
+
+# s.06.32
+lzh-Hant/standard: {舟}{已}{行}{矣}，{而}{劍}{不}{行}。
+= 舟~3:nsubj 已 行 矣 而 劍 不 行
+
+# s.06.33
+lzh-Hant/standard: {求}{劍}{若}{此}，{不}{亦}{惑}{乎}？
+= 求 劍>1:obj 若 此~7:nsubj 不 亦 惑 乎
+
+# s.06.34
+lzh-Hant/standard: {上}{善}{若}{水}。
+= 上 善 若 水~3:obj
+
+# s.06.35
+lzh-Hant/standard: {吾}{若}{魚}。
+= 吾~2:nsubj 若 魚~2:obj
+
+# s.06.36
+lzh-Hant/standard: {此}{非}{劍}{也}。
+= 此 非 劍 也
+
+# s.06.38
+lzh-Hant/standard: {其}{舟}{小}。
+= 其 舟~3:nsubj 小
+
+# s.06.39
+lzh-Hant/standard: {楚}{人}{求}{之}。
+= 楚 人~3:nsubj 求 之
+
+# s.06.40
+lzh-Hant/standard: {王}{有}{劍}。
+= 王~2:nsubj 有 劍~2:obj
+
+# s.06.41
+lzh-Hant/standard: {王}{自}{楚}{來}。
+= 王~4:nsubj 自 楚 來
+
+# s.06.42
+lzh-Hant/standard: {楚}{人}{從}{舟}{中}{墜}{劍}。
+= 楚 人~6:nsubj 從.from 舟 中 墜 劍
+
+# s.06.43
+lzh-Hant/standard: {劍}{從}{舟}{中}{墜}。
+= 劍~5:nsubj 從.from 舟 中 墜
+
+# s.06.44
+lzh-Hant/standard: {劍}{墜}{於}{江}。
+= 劍~2:nsubj 墜 於 江
+
+# s.06.45
+lzh-Hant/standard: {山}{大}{於}{舟}。
+= 山~2:nsubj 大 於 舟
+
+# s.06.46
+lzh-Hant/standard: {誰}{有}{劍}？
+= 誰~2:nsubj 有 劍~2:obj
+
+# s.06.47
+lzh-Hant/standard: {王}{何}{求}？
+= 王~3:nsubj 何 求
+
+# s.06.48
+lzh-Hant/standard: {王}{之}{劍}。
+= 王 之.de 劍
+
+# s.06.49
+lzh-Hant/standard: {楚}{人}{之}{舟}。
+= 楚 人 之.de 舟
+
+# s.06.51
+lzh-Hant/standard: {王}{已}{來}。
+= 王~3:nsubj 已 來
+
+# s.06.52
+lzh-Hant/standard: {日}{已}{出}。
+= 日~3:nsubj 已 出
+
+# s.06.53
+lzh-Hant/standard: {劍}{已}{墜}。
+= 劍~3:nsubj 已 墜
+
+# s.06.54
+lzh-Hant/standard: {魚}{遊}{於}{水}{中}。
+= 魚~2:nsubj 遊 於 水 中
+
+# s.06.55
+lzh-Hant/standard: {舟}{中}{有}{劍}。
+= 舟 中 有 劍~3:obj
+
+# s.06.56
+lzh-Hant/standard: {楚}{人}{遽}{契}{其}{舟}。
+= 楚 人~4:nsubj 遽 契 其 舟~4:obj
+
+# s.06.57
+lzh-Hant/standard: {王}{遽}{問}{之}。
+= 王~3:nsubj 遽 問 之
+
+# s.06.58
+lzh-Hant/standard: {子路}{遽}{對}。
+= 子路~3:nsubj 遽 對
+
+# s.06.59
+lzh-Hant/standard: {王}{若}{天}。
+= 王~2:nsubj 若 天~2:obj
+
+# s.06.60
+lzh-Hant/standard: {君子}{若}{水}。
+= 君子~2:nsubj 若 水~2:obj
+
+# s.06.62
+lzh-Hant/standard: {王}{有}{劍}{一}。
+= 王~2:nsubj 有 劍~2:obj 一
+
+# s.06.63
+lzh-Hant/standard: {舟}{中}{有}{人}{三}。
+= 舟 中 有 人~3:obj 三
+
+# s.06.64
+lzh-Hant/standard: {王}{有}{劍}{八}。
+= 王~2:nsubj 有 劍~2:obj 八
+
+# s.06.65
+lzh-Hant/standard: {爾}{何}{求}？
+= 爾~3:nsubj 何 求
+
+# s.06.66
+lzh-Hant/standard: {爾}{之}{舟}{小}。
+= 爾 之.de 舟~4:nsubj 小
+
+# s.06.67
+lzh-Hant/standard: {爾}{有}{劍}{乎}？
+= 爾~2:nsubj 有 劍~2:obj 乎
+
+# s.06.68
+lzh-Hant/standard: {子路}{從}{魯}{來}。
+= 子路~4:nsubj 從.from 魯 來
+
+# s.06.69
+lzh-Hant/standard: {王}{從}{楚}{來}。
+= 王~4:nsubj 從.from 楚 來
+
+# s.06.70
+lzh-Hant/standard: {是}{王}{之}{舟}{也}。
+= 是 王 之.de 舟 也
+
+# lzh.story.sword-and-boat#0
+lzh-Hant/standard: {楚}{人}{有}{涉}{江}{者}，
+= 楚 人~3:nsubj 有 涉 江~4:obj 者
+
+# lzh.story.sword-and-boat#1
+lzh-Hant/standard: {其}{劍}{自}{舟}{中}{墜}{於}{水}，
+= 其 劍~6:nsubj 自 舟 中 墜 於 水
+
+# lzh.story.sword-and-boat#2
+lzh-Hant/standard: {遽}{契}{其}{舟}，{曰}：
+= 遽 契 其 舟~2:obj 曰
+
+# lzh.story.sword-and-boat#3
+lzh-Hant/standard: 「{是}{吾}{劍}{之}{所}{從}{墜}。」
+= 是~7:nsubj 吾 劍 之.de 所 從.from 墜
+
+# lzh.story.sword-and-boat#5
+lzh-Hant/standard: {舟}{止}，{從}{其}{所}{契}{者}{入}{水}{求}{之}。
+= 舟~8:nsubj 止 從.from 其 所 契 者 入 水~6:obj 求 之
+
+# s.07.1
+lzh-Hant/standard: {莊子}，{宋}{人}{也}。
+= 莊子 宋 人 也
+
+# s.07.2
+lzh-Hant/standard: {宋}，{小}{國}{也}。
+= 宋 小 國 也
+
+# s.07.3
+lzh-Hant/standard: {楚}，{大}{國}{也}。
+= 楚 大 國 也
+
+# s.07.4
+lzh-Hant/standard: {宋}{人}{有}{田}。
+= 宋 人~3:nsubj 有 田~3:obj
+
+# s.07.5
+lzh-Hant/standard: {我}{耕}{田}。
+= 我~2:nsubj 耕 田~2:obj
+
+# s.07.6
+lzh-Hant/standard: {宋}{人}{有}{耕}{田}{者}。
+= 宋 人~3:nsubj 有 耕 田~4:obj 者
+
+# s.07.7
+lzh-Hant/standard: {田}{中}{有}{人}。
+= 田 中 有 人~3:obj
+
+# s.07.8
+lzh-Hant/standard: {田}{中}{有}{兔}。
+= 田 中 有 兔~3:obj
+
+# s.07.9
+lzh-Hant/standard: {兔}{走}。
+= 兔~2:nsubj 走
+
+# s.07.10
+lzh-Hant/standard: {兔}{死}。
+= 兔~2:nsubj 死
+
+# s.07.11
+lzh-Hant/standard: {吾}{得}{兔}。
+= 吾~2:nsubj 得 兔~2:obj
+
+# s.07.12
+lzh-Hant/standard: {可}。
+= 可
+
+# s.07.13
+lzh-Hant/standard: {不}{可}。
+= 不 可
+
+# s.07.14
+lzh-Hant/standard: {兔}{不}{可}{得}。
+= 兔~4:nsubj 不 可 得
+
+# s.07.15
+lzh-Hant/standard: {兔}{走}{而}{死}。
+= 兔~2:nsubj 走 而 死
+
+# s.07.16
+lzh-Hant/standard: {王}{復}{來}。
+= 王~3:nsubj 復 來
+
+# s.07.17
+lzh-Hant/standard: {不}{復}{來}。
+= 不 復 來
+
+# s.07.18
+lzh-Hant/standard: {吾}{待}{之}。
+= 吾~2:nsubj 待 之
+
+# s.07.19
+lzh-Hant/standard: {吾}{守}{之}。
+= 吾~2:nsubj 守 之
+
+# s.07.20
+lzh-Hant/standard: {田}{中}{有}{株}。
+= 田 中 有 株~3:obj
+
+# s.07.21
+lzh-Hant/standard: {守}{株}{待}{兔}。
+= 守 株~1:obj 待 兔~3:obj
+
+# s.07.22
+lzh-Hant/standard: {吾}{復}{得}{兔}。
+= 吾~3:nsubj 復 得 兔~3:obj
+
+# s.07.23
+lzh-Hant/standard: {兔}{走}{觸}{株}。
+= 兔~2:nsubj 走 觸 株~3:obj
+
+# s.07.24
+lzh-Hant/standard: {折}{之}。
+= 折 之
+
+# s.07.25
+lzh-Hant/standard: {折}{頸}{而}{死}。
+= 折 頸~1:obj 而 死
+
+# s.07.26
+lzh-Hant/standard: {兔}{走}{觸}{株}，{折}{頸}{而}{死}。
+= 兔~2:nsubj 走 觸 株>3:obj 折 頸~5:obj 而 死
+
+# s.07.27
+lzh-Hant/standard: {因}{守}{株}。
+= 因 守 株~2:obj
+
+# s.07.28
+lzh-Hant/standard: {因}{復}{來}。
+= 因 復 來
+
+# s.07.29
+lzh-Hant/standard: {釋}{其}{劍}。
+= 釋 其 劍~1:obj
+
+# s.07.30
+lzh-Hant/standard: {釋}{其}{耒}。
+= 釋 其 耒~1:obj
+
+# s.07.31
+lzh-Hant/standard: {因}{釋}{其}{耒}{而}{守}{株}。
+= 因 釋 其 耒~2:obj 而 守 株~6:obj
+
+# s.07.32
+lzh-Hant/standard: {冀}{復}{得}{兔}。
+= 冀 復 得 兔~3:obj
+
+# s.07.33
+lzh-Hant/standard: {兔}{身}{小}。
+= 兔 身~3:nsubj 小
+
+# s.07.34
+lzh-Hant/standard: {惠子}{笑}。
+= 惠子~2:nsubj 笑
+
+# s.07.35
+lzh-Hant/standard: {為}{人}{笑}。
+= 為 人>3:nsubj 笑
+
+# s.07.36
+lzh-Hant/standard: {身}{為}{宋}{國}{笑}。
+= 身~2:nsubj 為 宋 國~2:obj 笑
+
+# s.07.37
+lzh-Hant/standard: {兔}{不}{可}{復}{得}，{而}{身}{為}{宋}{國}{笑}。
+= 兔~5:nsubj 不 可 復 得 而 身>8:nsubj 為 宋 國~8:obj 笑
+
+# s.07.38
+lzh-Hant/standard: {此}{宋}{人}{也}。
+= 此 宋 人 也
+
+# s.07.39
+lzh-Hant/standard: {此}{楚}{國}{之}{劍}{也}。
+= 此 楚 國 之.de 劍 也
+
+# s.07.40
+lzh-Hant/standard: {王}{笑}{而}{不}{言}。
+= 王~2:nsubj 笑 而 不 言
+
+# s.07.41
+lzh-Hant/standard: {子路}{立}{而}{待}。
+= 子路~2:nsubj 立 而 待
+
+# s.07.43
+lzh-Hant/standard: {兔}{從}{田}{中}{走}。
+= 兔~5:nsubj 從.from 田 中 走
+
+# s.07.44
+lzh-Hant/standard: {笑}{者}{宋}{人}{也}。
+= 笑 者 宋 人 也
+
+# s.07.45
+lzh-Hant/standard: {魚}{死}{矣}。
+= 魚~2:nsubj 死 矣
+
+# s.07.46
+lzh-Hant/standard: {山}{下}{有}{田}。
+= 山 下 有 田~3:obj
+
+# s.07.47
+lzh-Hant/standard: {安}{得}{魚}？
+= 安 得 魚~2:obj
+
+# s.07.48
+lzh-Hant/standard: {吾}{得}{魚}。
+= 吾~2:nsubj 得 魚~2:obj
+
+# s.07.49
+lzh-Hant/standard: {宋}{人}{得}{兔}。
+= 宋 人~3:nsubj 得 兔~3:obj
+
+# s.07.50
+lzh-Hant/standard: {劍}{不}{可}{得}。
+= 劍 不 可 得
+
+# s.07.51
+lzh-Hant/standard: {兔}{不}{可}{復}{得}。
+= 兔~5:nsubj 不 可 復 得
+
+# s.07.52
+lzh-Hant/standard: {魚}{可}{得}{也}。
+= 魚~3:nsubj 可 得 也
+
+# s.07.53
+lzh-Hant/standard: {王}{不}{復}{來}。
+= 王~4:nsubj 不 復 來
+
+# s.07.54
+lzh-Hant/standard: {兔}{復}{來}。
+= 兔~3:nsubj 復 來
+
+# s.07.55
+lzh-Hant/standard: {吾}{復}{問}{之}。
+= 吾~3:nsubj 復 問 之
+
+# s.07.56
+lzh-Hant/standard: {宋}{人}{因}{釋}{其}{耒}。
+= 宋 人~4:nsubj 因 釋 其 耒~4:obj
+
+# s.07.57
+lzh-Hant/standard: {王}{因}{問}{之}。
+= 王~3:nsubj 因 問 之
+
+# s.07.58
+lzh-Hant/standard: {子路}{因}{笑}。
+= 子路~3:nsubj 因 笑
+
+# s.07.59
+lzh-Hant/standard: {田}{中}{有}{兔}{二}。
+= 田 中 有 兔~3:obj 二
+
+# s.07.60
+lzh-Hant/standard: {是}{宋}{國}{也}。
+= 是 宋 國 也
+
+# lzh.story.waiting-for-rabbits#1
+lzh-Hant/standard: {田}{中}{有}{株}，
+= 田 中 有 株~3:obj
+
+# lzh.story.waiting-for-rabbits#4
+lzh-Hant/standard: {因}{釋}{其}{耒}{而}{守}{株}，{冀}{復}{得}{兔}。
+= 因 釋 其 耒~2:obj 而 守 株~6:obj 冀 復 得 兔~10:obj
+
+# s.08.1
+lzh-Hant/standard: {此}，{矛}{也}。
+= 此 矛 也
+
+# s.08.2
+lzh-Hant/standard: {此}，{盾}{也}。
+= 此 盾 也
+
+# s.08.3
+lzh-Hant/standard: {吾}{有}{矛}{與}{盾}。
+= 吾~2:nsubj 有 矛 與 盾
+
+# s.08.4
+lzh-Hant/standard: {此}{矛}{利}。
+= 此~3:nsubj 矛 利
+
+# s.08.5
+lzh-Hant/standard: {吾}{盾}{堅}。
+= 吾~3:nsubj 盾 堅
+
+# s.08.6
+lzh-Hant/standard: {楚}{人}{鬻}{矛}。
+= 楚 人~3:nsubj 鬻 矛~3:obj
+
+# s.08.7
+lzh-Hant/standard: {楚}{人}{有}{鬻}{盾}{與}{矛}{者}。
+= 楚 人~3:nsubj 有 鬻 盾 與 矛 者
+
+# s.08.8
+lzh-Hant/standard: {其}{矛}{利}，{其}{盾}{堅}。
+= 其 矛>3:nsubj 利 其 盾~6:nsubj 堅
+
+# s.08.9
+lzh-Hant/standard: {楚}{人}{譽}{其}{盾}。
+= 楚 人~3:nsubj 譽 其 盾~3:obj
+
+# s.08.10
+lzh-Hant/standard: {此}{何}{物}{也}？
+= 此 何 物 也
+
+# s.08.11
+lzh-Hant/standard: {吾}{能}{學}{之}。
+= 吾~2:nsubj 能 學 之
+
+# s.08.12
+lzh-Hant/standard: {吾}{不}{能}{也}。
+= 吾~3:nsubj 不 能 也
+
+# s.08.13
+lzh-Hant/standard: {人}{莫}{之}{能}{知}{也}。
+= 人~4:nsubj 莫 之 能 知 也
+
+# s.08.14
+lzh-Hant/standard: {吾}{無}{矛}。
+= 吾~2:nsubj 無 矛~2:obj
+
+# s.08.15
+lzh-Hant/standard: {無}{人}{知}{之}。
+= 無 人>1:obj 知 之
+
+# s.08.16
+lzh-Hant/standard: {人}{皆}{知}{之}。
+= 人~3:nsubj 皆 知 之
+
+# s.08.17
+lzh-Hant/standard: {人}{皆}{譽}{之}。
+= 人~3:nsubj 皆 譽 之
+
+# s.08.18
+lzh-Hant/standard: {楚}{人}{又}{譽}{其}{矛}。
+= 楚 人~4:nsubj 又 譽 其 矛~4:obj
+
+# s.08.19
+lzh-Hant/standard: {或}{曰}：「{善}。」
+= 或~2:nsubj 曰 善
+
+# s.08.20
+lzh-Hant/standard: {或}{問}{之}。
+= 或~2:nsubj 問 之
+
+# s.08.21
+lzh-Hant/standard: {知}{者}{無}{不}{知}{也}。
+= 知.zhi 者 無 不 知 也
+
+# s.08.22
+lzh-Hant/standard: {以}{劍}{刻}{舟}。
+= 以 劍 刻 舟~3:obj
+
+# s.08.23
+lzh-Hant/standard: {矛}{陷}{盾}。
+= 矛~2:nsubj 陷 盾~2:obj
+
+# s.08.24
+lzh-Hant/standard: {吾}{盾}{之}{堅}，{物}{莫}{能}{陷}{也}。
+= 吾>2:nmod:poss 盾 之.de 堅 物>7:nsubj 莫~8:nsubj 能 陷 也
+
+# s.08.25
+lzh-Hant/standard: {吾}{矛}{之}{利}，{於}{物}{無}{不}{陷}{也}。
+= 吾~4:nsubj 矛 之.de 利 於 物 無 不 陷 也
+
+# s.08.26
+lzh-Hant/standard: {此}{矛}{何如}？
+= 此 矛 何如
+
+# s.08.27
+lzh-Hant/standard: {以}{子}{之}{矛}，{陷}{子}{之}{盾}，{何如}？
+= 以 子.you 之.de 矛~5:nsubj 陷 子.you 之.de 盾~5:obj 何如
+
+# s.08.28
+lzh-Hant/standard: {其}{人}{弗}{知}{也}。
+= 其 人~4:nsubj 弗 知 也
+
+# s.08.29
+lzh-Hant/standard: {或}{問}{之}，{不}{應}。
+= 或~2:nsubj 問 之~5:nsubj 不 應
+
+# s.08.30
+lzh-Hant/standard: {其}{人}{弗}{能}{應}{也}。
+= 其 人~4:nsubj 弗 能 應 也
+
+# s.08.31
+lzh-Hant/standard: {子}{之}{劍}{利}。
+= 子.you 之.de 劍~4:nsubj 利
+
+# s.08.32
+lzh-Hant/standard: {其}{劍}{利}。
+= 其 劍~3:nsubj 利
+
+# s.08.33
+lzh-Hant/standard: {吾}{求}{之}，{弗}{得}。
+= 吾~2:nsubj 求 之~5:nsubj 弗 得
+
+# s.08.34
+lzh-Hant/standard: {子路}{問}{之}，{子}{弗}{對}。
+= 子路~2:nsubj 問 之~6:nsubj 子~2:obj 弗 對
+
+# s.08.35
+lzh-Hant/standard: {王}{弗}{應}。
+= 王~3:nsubj 弗 應
+
+# s.08.36
+lzh-Hant/standard: {舟}{中}{無}{人}。
+= 舟 中 無 人~3:obj
+
+# s.08.37
+lzh-Hant/standard: {王}{無}{朋}。
+= 王~2:nsubj 無 朋~2:obj
+
+# s.08.38
+lzh-Hant/standard: {天下}{無}{道}。
+= 天下~2:nsubj 無 道~2:obj
+
+# s.08.39
+lzh-Hant/standard: {田}{中}{無}{兔}。
+= 田 中 無 兔~3:obj
+
+# s.08.40
+lzh-Hant/standard: {吾}{能}{言}。
+= 吾~2:nsubj 能 言
+
+# s.08.41
+lzh-Hant/standard: {王}{不}{能}{言}。
+= 王~3:nsubj 不 能 言
+
+# s.08.42
+lzh-Hant/standard: {子路}{能}{行}。
+= 子路~2:nsubj 能 行
+
+# s.08.43
+lzh-Hant/standard: {莫}{能}{陷}。
+= 莫~2:nsubj 能 陷
+
+# s.08.44
+lzh-Hant/standard: {莫}{知}{吾}。
+= 莫~2:nsubj 知 吾
+
+# s.08.46
+lzh-Hant/standard: {人}{莫}{能}{應}。
+= 人~3:nsubj 莫 能 應
+
+# s.08.47
+lzh-Hant/standard: {弟子}{皆}{學}。
+= 弟子~3:nsubj 皆 學
+
+# s.08.49 absurd
+lzh-Hant/standard: {魚}{皆}{樂}。
+= 魚 皆 樂
+
+# s.08.52
+lzh-Hant/standard: {或}{笑}{之}。
+= 或~2:nsubj 笑 之
+
+# s.08.54
+lzh-Hant/standard: {子路}{又}{問}。
+= 子路~3:nsubj 又 問
+
+# s.08.55
+lzh-Hant/standard: {吾}{又}{見}{之}。
+= 吾~3:nsubj 又 見 之
+
+# s.08.56
+lzh-Hant/standard: {以}{劍}。
+= 以 劍
+
+# s.08.57
+lzh-Hant/standard: {王}{以}{劍}{刻}{舟}。
+= 王~4:nsubj 以 劍 刻 舟~4:obj
+
+# s.08.58
+lzh-Hant/standard: {以}{汝}{之}{矛}{陷}{汝}{之}{盾}。
+= 以 汝 之.de 矛~5:nsubj 陷 汝 之.de 盾~5:obj
+
+# s.08.60
+lzh-Hant/standard: {王}{何如}？
+= 王 何如
+
+# s.08.61
+lzh-Hant/standard: {子路}{何如}？
+= 子路 何如
+
+# s.08.62
+lzh-Hant/standard: {此}{劍}{何如}？
+= 此 劍 何如
+
+# s.08.63
+lzh-Hant/standard: {四}{人}{皆}{學}。
+= 四 人~4:nsubj 皆 學
+
+# s.08.64
+lzh-Hant/standard: {百}{人}{皆}{笑}。
+= 百 人~4:nsubj 皆 笑
+
+# s.08.65
+lzh-Hant/standard: {或}{問}{孔子}。
+= 或~2:nsubj 問 孔子~2:obj
+
+# s.08.66
+lzh-Hant/standard: {或}{見}{兔}。
+= 或~2:nsubj 見 兔~2:obj
+
+# s.08.67
+lzh-Hant/standard: {或}{不}{知}。
+= 或~3:nsubj 不 知
+
+# lzh.story.spear-and-shield#0
+lzh-Hant/standard: {楚}{人}{有}{鬻}{盾}{與}{矛}{者}，{譽}{之}{曰}：
+= 楚 人~3:nsubj 有 鬻 盾 與 矛 者 譽 之~11:nsubj 曰
+
+# lzh.story.spear-and-shield#2
+lzh-Hant/standard: {又}{譽}{其}{矛}{曰}：
+= 又 譽 其 矛~2:obj 曰
+
+# lzh.story.spear-and-shield#5
+lzh-Hant/standard: {或}{曰}：
+= 或~2:nsubj 曰
+
+# s.09.1
+lzh-Hant/standard: {孟子}{曰}：「{善}。」
+= 孟子~2:nsubj 曰 善
+
+# s.09.2
+lzh-Hant/standard: {孟子}，{君子}{也}。
+= 孟子 君子 也
+
+# s.09.3
+lzh-Hant/standard: {孟子}{見}{王}。
+= 孟子~2:nsubj 見.meet 王~2:obj
+
+# s.09.4
+lzh-Hant/standard: {孟子}{見}{梁惠王}。
+= 孟子~2:nsubj 見.meet 梁惠王~2:obj
+
+# s.09.5
+lzh-Hant/standard: {梁惠王}{問}{孟子}。
+= 梁惠王~2:nsubj 問 孟子~2:obj
+
+# s.09.6
+lzh-Hant/standard: {叟}{自}{遠}{方}{來}。
+= 叟~5:nsubj 自 遠 方 來
+
+# s.09.7
+lzh-Hant/standard: {有}{千}{人}。
+= 有 千 人~1:obj
+
+# s.09.8
+lzh-Hant/standard: {行}{百}{里}。
+= 行 百 里
+
+# s.09.9 absurd
+lzh-Hant/standard: {叟}{不}{遠}{千}{里}{而}{來}。
+= 叟>3:nsubj 不 遠 千 里>3:obj 而 來
+
+# s.09.10
+lzh-Hant/standard: {王}{將}{來}。
+= 王~3:nsubj 將 來
+
+# s.09.11
+lzh-Hant/standard: {吾}{將}{學}{之}。
+= 吾~3:nsubj 將 學 之
+
+# s.09.12
+lzh-Hant/standard: {何}{以}{利}{吾}{國}？
+= 何 以 利.profit 吾 國
+
+# s.09.13
+lzh-Hant/standard: {亦}{將}{有}{以}{利}{吾}{國}{乎}？
+= 亦 將 有 以 利.profit 吾 國~3:obj 乎
+
+# s.09.14 absurd
+lzh-Hant/standard: {叟}{不}{遠}{千}{里}{而}{來}，{亦}{將}{有}{以}{利}{吾}{國}{乎}？
+= 叟>3:nsubj 不 遠 千 里>3:obj 而 來 亦 將 有 以 利.profit 吾 國~10:obj 乎
+
+# s.09.15
+lzh-Hant/standard: {何必}{問}？
+= 何必 問
+
+# s.09.16
+lzh-Hant/standard: {王}{何必}{曰}{利}？
+= 王~3:nsubj 何必 曰 利.profit
+
+# s.09.17
+lzh-Hant/standard: {仁}{者}，{人}{也}。
+= 仁 者 人 也
+
+# s.09.18
+lzh-Hant/standard: {此}{非}{義}{也}。
+= 此 非 義 也
+
+# s.09.19
+lzh-Hant/standard: {孟子}{言}{仁}{義}。
+= 孟子~2:nsubj 言 仁 義
+
+# s.09.20
+lzh-Hant/standard: {仁}{義}{而已}。
+= 仁 義 而已
+
+# s.09.21
+lzh-Hant/standard: {亦}{有}{仁}{義}{而已}{矣}。
+= 亦 有 仁 義~2:obj 而已 矣
+
+# s.09.22
+lzh-Hant/standard: {孟子}{對}{曰}：「{王}{何必}{曰}{利}？」
+= 孟子~2:nsubj 對 曰 王>6:nsubj 何必 曰 利.profit
+
+# s.09.23
+lzh-Hant/standard: {王}{何必}{曰}{利}？{亦}{有}{仁}{義}{而已}{矣}。
+= 王~3:nsubj 何必 曰 利.profit~6:nsubj 亦 有 仁 義~6:obj 而已 矣
+
+# s.09.24
+lzh-Hant/standard: {魚}，{我}{所}{欲}{也}。
+= 魚~4:nsubj 我 所 欲 也
+
+# s.09.25
+lzh-Hant/standard: {熊掌}，{亦}{我}{所}{欲}{也}。
+= 熊掌 亦 我~5:nsubj 所 欲 也
+
+# s.09.26
+lzh-Hant/standard: {二}{者}{不}{可}{得}{兼}。
+= 二 者 不 可 得 兼
+
+# s.09.27
+lzh-Hant/standard: {吾}{舍}{魚}。
+= 吾~2:nsubj 舍 魚~2:obj
+
+# s.09.28
+lzh-Hant/standard: {吾}{取}{熊掌}。
+= 吾~2:nsubj 取 熊掌~2:obj
+
+# s.09.29
+lzh-Hant/standard: {舍}{魚}{而}{取}{熊掌}{者}{也}。
+= 舍 魚>1:obj 而 取 熊掌~4:obj 者 也
+
+# s.09.30
+lzh-Hant/standard: {生}，{亦}{我}{所}{欲}{也}。
+= 生 亦 我~5:nsubj 所 欲 也
+
+# s.09.31
+lzh-Hant/standard: {義}，{亦}{我}{所}{欲}{也}。
+= 義>5:nsubj:outer 亦 我>5:nsubj 所 欲 也
+
+# s.09.32
+lzh-Hant/standard: {舍}{生}{而}{取}{義}{者}{也}。
+= 舍 生~1:obj 而 取 義~4:obj 者 也
+
+# s.09.33
+lzh-Hant/standard: {二}{者}{不}{可}{得}{兼}，{舍}{生}{而}{取}{義}{者}{也}。
+= 二 者 不 可 得 兼 舍 生~7:obj 而 取 義~10:obj 者 也
+
+# s.09.34
+lzh-Hant/standard: {孟子}{曰}：「{何必}{曰}{利}？」
+= 孟子~2:nsubj 曰 何必 曰 利
+
+# s.09.35
+lzh-Hant/standard: {魚}{與}{熊掌}。
+= 魚 與 熊掌
+
+# s.09.36
+lzh-Hant/standard: {君子}{以}{義}{行}。
+= 君子~4:nsubj 以 義 行
+
+# s.09.38
+lzh-Hant/standard: {吾}{將}{問}{之}。
+= 吾~3:nsubj 將 問 之
+
+# s.09.39
+lzh-Hant/standard: {日}{將}{出}。
+= 日~3:nsubj 將 出
+
+# s.09.40
+lzh-Hant/standard: {叟}{將}{何}{以}{利}{吾}{國}？
+= 叟 將 何~5:nsubj 以 利 吾 國
+
+# s.09.42
+lzh-Hant/standard: {學}{而已}。
+= 學 而已
+
+# s.09.43
+lzh-Hant/standard: {吾}{知}{之}{而已}。
+= 吾~2:nsubj 知 之 而已
+
+# s.09.44
+lzh-Hant/standard: {千}{里}。
+= 千 里
+
+# s.09.45
+lzh-Hant/standard: {千}{里}{而}{來}。
+= 千 里~4:nsubj 而 來
+
+# s.09.46
+lzh-Hant/standard: {叟}{從}{遠}{方}{來}。
+= 叟~5:nsubj 從.from 遠 方 來
+
+# lzh.story.fish-and-bears-paw#0
+lzh-Hant/standard: {孟子}{曰}：
+= 孟子~2:nsubj 曰
+
+# lzh.story.fish-and-bears-paw#1
+lzh-Hant/standard: {魚}，{我}{所}{欲}{也}；
+= 魚~4:nsubj 我 所 欲 也
+
+# lzh.story.fish-and-bears-paw#3
+lzh-Hant/standard: {二}{者}{不}{可}{得}{兼}，{舍}{魚}{而}{取}{熊掌}{者}{也}。
+= 二 者 不 可 得 兼 舍 魚>7:obj 而 取 熊掌~10:obj 者 也
+
+# lzh.story.fish-and-bears-paw#5
+lzh-Hant/standard: {生}，{亦}{我}{所}{欲}{也}；{義}，{亦}{我}{所}{欲}{也}。
+= 生 亦 我~5:nsubj 所 欲 也 義~5:obj 亦 我~11:nsubj 所 欲 也
+
+# s.10.1
+lzh-Hant/standard: {月}{明}。
+= 月~2:nsubj 明
+
+# s.10.2
+lzh-Hant/standard: {月}{光}{明}。
+= 月 光~3:nsubj 明
+
+# s.10.3
+lzh-Hant/standard: {月}{出}。
+= 月~2:nsubj 出
+
+# s.10.4
+lzh-Hant/standard: {夜}，{月}{明}。
+= 夜 月~3:nsubj 明
+
+# s.10.5
+lzh-Hant/standard: {道}{大}，{天}{大}，{地}{大}，{王}{亦}{大}。
+= 道>2:nsubj 大 天>4:nsubj 大 地>6:nsubj 大 王>9:nsubj 亦 大
+
+# s.10.6
+lzh-Hant/standard: {地}{上}{有}{霜}。
+= 地 上 有 霜~3:obj
+
+# s.10.7
+lzh-Hant/standard: {此}，{吾}{床}{也}。
+= 此 吾 床 也
+
+# s.10.8
+lzh-Hant/standard: {床}{前}{有}{月}{光}。
+= 床 前 有 月 光~3:obj
+
+# s.10.9
+lzh-Hant/standard: {此}{是}{霜}。
+= 此 是.cop 霜
+
+# s.10.10
+lzh-Hant/standard: {吾}{疑}{之}。
+= 吾~2:nsubj 疑 之
+
+# s.10.11
+lzh-Hant/standard: {疑}{是}{地}{上}{霜}。
+= 疑 是.cop 地 上 霜~1:obj
+
+# s.10.12
+lzh-Hant/standard: {床}{前}{明}{月}{光}。
+= 床 前 明 月 光
+
+# s.10.13
+lzh-Hant/standard: {床}{前}{明}{月}{光}，{疑}{是}{地}{上}{霜}。
+= 床 前 明 月 光 疑 是.cop 地 上 霜~6:obj
+
+# s.10.14
+lzh-Hant/standard: {舉}{之}。
+= 舉 之
+
+# s.10.15
+lzh-Hant/standard: {舉}{頭}。
+= 舉 頭~1:obj
+
+# s.10.16
+lzh-Hant/standard: {望}{山}。
+= 望 山~1:obj
+
+# s.10.17
+lzh-Hant/standard: {舉}{頭}{望}{明}{月}。
+= 舉 頭~1:obj 望 明 月~3:obj
+
+# s.10.18
+lzh-Hant/standard: {低}{頭}。
+= 低 頭
+
+# s.10.19
+lzh-Hant/standard: {思}{故鄉}。
+= 思 故鄉~1:obj
+
+# s.10.20
+lzh-Hant/standard: {低}{頭}{思}{故鄉}。
+= 低 頭 思 故鄉~3:obj
+
+# s.10.21
+lzh-Hant/standard: {吾}{故鄉}{遠}{矣}。
+= 吾~3:nsubj 故鄉 遠 矣
+
+# s.10.22
+lzh-Hant/standard: {舉}{頭}{望}{明}{月}，{低}{頭}{思}{故鄉}。
+= 舉 頭>1:obj 望 明 月>3:obj 低 頭 思 故鄉~8:obj
+
+# s.10.23
+lzh-Hant/standard: {春}{來}。
+= 春~2:nsubj 來
+
+# s.10.24
+lzh-Hant/standard: {春}{有}{花}。
+= 春~2:nsubj 有 花~2:obj
+
+# s.10.25
+lzh-Hant/standard: {山}{中}{有}{鳥}。
+= 山 中 有 鳥~3:obj
+
+# s.10.26
+lzh-Hant/standard: {山}{上}{有}{風}。
+= 山 上 有 風~3:obj
+
+# s.10.27
+lzh-Hant/standard: {風}{雨}{來}。
+= 風 雨~3:nsubj 來
+
+# s.10.28
+lzh-Hant/standard: {此}{何}{聲}{也}？
+= 此 何 聲 也
+
+# s.10.29
+lzh-Hant/standard: {吾}{夜}{不}{眠}。
+= 吾~4:nsubj 夜 不 眠
+
+# s.10.30
+lzh-Hant/standard: {吾}{不}{覺}。
+= 吾~3:nsubj 不 覺
+
+# s.10.31
+lzh-Hant/standard: {春}{眠}{不}{覺}{曉}。
+= 春 眠 不 覺 曉~4:obj
+
+# s.10.32
+lzh-Hant/standard: {處}{處}{有}{鳥}。
+= 處 處~3:nsubj 有 鳥~3:obj
+
+# s.10.33
+lzh-Hant/standard: {吾}{聞}{之}。
+= 吾~2:nsubj 聞 之
+
+# s.10.34
+lzh-Hant/standard: {鳥}{啼}。
+= 鳥~2:nsubj 啼
+
+# s.10.35
+lzh-Hant/standard: {處}{處}{聞}{啼}{鳥}。
+= 處 處 聞 啼 鳥
+
+# s.10.36
+lzh-Hant/standard: {夜來}{風}{雨}{聲}。
+= 夜來 風 雨 聲
+
+# s.10.37
+lzh-Hant/standard: {花}{落}。
+= 花~2:nsubj 落
+
+# s.10.38
+lzh-Hant/standard: {花}{落}{知}{多少}。
+= 花~2:nsubj 落 知 多少
+
+# s.10.39
+lzh-Hant/standard: {月}{落}。
+= 月~2:nsubj 落
+
+# s.10.40
+lzh-Hant/standard: {弟子}{聞}{之}。
+= 弟子~2:nsubj 聞 之
+
+# s.10.42
+lzh-Hant/standard: {床}{前}{有}{花}。
+= 床 前 有 花~3:obj
+
+# s.10.44
+lzh-Hant/standard: {吾}{立}{於}{王}{前}。
+= 吾~2:nsubj 立 於 王 前
+
+# s.10.46
+lzh-Hant/standard: {床}{前}{是}{月}{光}。
+= 床 前 是.cop 月 光
+
+# s.10.47
+lzh-Hant/standard: {此}{是}{吾}{故鄉}。
+= 此 是.cop 吾 故鄉
+
+# s.10.49
+lzh-Hant/standard: {魚}{多少}？
+= 魚 多少
+
+# s.10.50
+lzh-Hant/standard: {人}{多少}？
+= 人 多少
+
+# s.10.51
+lzh-Hant/standard: {山}{上}{有}{鳥}{七}。
+= 山 上 有 鳥~3:obj 七
+
+# s.10.52
+lzh-Hant/standard: {鳥}{啼}{於}{山}{上}。
+= 鳥~2:nsubj 啼 於 山 上
+
+# s.10.53
+lzh-Hant/standard: {此}{是}{月}{光}。
+= 此 是.cop 月 光
+
+# s.10.54
+lzh-Hant/standard: {此}{是}{王}{之}{劍}。
+= 此 是.cop 王 之.de 劍
+
+# s.10.55
+lzh-Hant/standard: {花}{是}{春}{之}{花}。
+= 花 是.cop 春 之.de 花
+
+# lzh.story.moonlight#0
+lzh-Hant/standard: {床}{前}{明}{月}{光}，
+= 床 前 明 月 光
+
+# lzh.story.moonlight#2
+lzh-Hant/standard: {舉}{頭}{望}{明}{月}，
+= 舉 頭~1:obj 望 明 月~3:obj
+
+# lzh.story.moonlight#6
+lzh-Hant/standard: {春}{眠}{不}{覺}{曉}，
+= 春 眠 不 覺 曉~4:obj
+
+# lzh.story.moonlight#8
+lzh-Hant/standard: {夜來}{風}{雨}{聲}，
+= 夜來 風 雨 聲
+
+# s.cf01.1
+lzh-Hant/standard: {王}。
+= 王
+
+# s.cf01.4
+lzh-Hant/standard: {人}{也}。
+= 人 也
+
+# s.cf01.9
+lzh-Hant/standard: {君子}{也}。
+= 君子 也
+
+# s.cf01.10
+lzh-Hant/standard: {吾}{王}{也}。
+= 吾 王 也
+
+# s.cf01.11
+lzh-Hant/standard: {汝}，{君子}{也}。
+= 汝 君子 也
+
+# s.cf01.12
+lzh-Hant/standard: {小人}{也}。
+= 小人 也
+
+# s.cf01.13
+lzh-Hant/standard: {汝}{非}{小人}{也}。
+= 汝 非 小人 也
+
+# s.cf01.14
+lzh-Hant/standard: {子}{也}。
+= 子 也
+
+# s.cf01.15
+lzh-Hant/standard: {汝}，{吾}{子}{也}。
+= 汝 吾 子 也
+
+# s.cf01.16
+lzh-Hant/standard: {吾}{子}{非}{小人}{也}。
+= 吾 子 非 小人 也
+
+# s.cf01.17
+lzh-Hant/standard: {爾}，{王}{也}。
+= 爾 王 也
+
+# s.cf01.18
+lzh-Hant/standard: {爾}{非}{君子}{也}。
+= 爾 非 君子 也
+
+# s.cf01.19
+lzh-Hant/standard: {女}，{吾}{子}{也}。
+= 女.ru 吾 子 也
+
+# s.cf01.20
+lzh-Hant/standard: {弟子}{也}。
+= 弟子 也
+
+# s.cf01.21
+lzh-Hant/standard: {女}{非}{吾}{弟子}{也}。
+= 女.ru 非 吾 弟子 也
+
+# s.cf01.22
+lzh-Hant/standard: {子}，{君子}{也}。
+= 子.you 君子 也
+
+# s.cf01.23
+lzh-Hant/standard: {子}{非}{吾}{弟子}{也}。
+= 子.you 非 吾 弟子 也
+
+# s.cf01.24
+lzh-Hant/standard: {魚}{也}。
+= 魚 也
+
+# s.cf01.25
+lzh-Hant/standard: {此}{魚}{也}。
+= 此 魚 也
+
+# s.cf01.26
+lzh-Hant/standard: {此}{非}{魚}{也}。
+= 此 非 魚 也
+
+# s.cf01.27
+lzh-Hant/standard: {鳥}{也}。
+= 鳥 也
+
+# s.cf01.28
+lzh-Hant/standard: {是}{鳥}{也}。
+= 是 鳥 也
+
+# s.cf01.29
+lzh-Hant/standard: {彼}，{小人}{也}。
+= 彼 小人 也
+
+# s.cf01.30
+lzh-Hant/standard: {彼}{君子}{也}，{我}{小人}{也}。
+= 彼 君子 也 我 小人 也
+
+# s.cf01.31
+lzh-Hant/standard: {此}{非}{鳥}，{魚}{也}。
+= 此 非 鳥 魚 也
+
+# s.cf01.32
+lzh-Hant/standard: {國}{也}。
+= 國 也
+
+# s.cf01.33
+lzh-Hant/standard: {吾}{國}{也}。
+= 吾 國 也
+
+# s.cf01.34
+lzh-Hant/standard: {其}{國}{也}。
+= 其 國 也
+
+# s.cf01.35
+lzh-Hant/standard: {道}{也}。
+= 道 也
+
+# s.cf01.36
+lzh-Hant/standard: {王}{之}{道}{也}。
+= 王 之.de 道 也
+
+# s.cf01.37
+lzh-Hant/standard: {心}{也}。
+= 心 也
+
+# s.cf01.38
+lzh-Hant/standard: {此}{君子}{之}{心}{也}。
+= 此 君子 之.de 心 也
+
+# s.cf01.39
+lzh-Hant/standard: {是}{非}{小人}{之}{道}{也}。
+= 是 非 小人 之.de 道 也
+
+# s.cf01.40
+lzh-Hant/standard: {此}{非}{鳥}{也}。
+= 此 非 鳥 也
+
+# s.cf02.2
+lzh-Hant/standard: {無}{人}。
+= 無 人~1:obj
+
+# s.cf02.3
+lzh-Hant/standard: {吾}{無}{子}。
+= 吾~2:nsubj 無 子~2:obj
+
+# s.cf02.4
+lzh-Hant/standard: {國}{有}{道}。
+= 國~2:nsubj 有 道~2:obj
+
+# s.cf02.5
+lzh-Hant/standard: {國}{無}{道}。
+= 國~2:nsubj 無 道~2:obj
+
+# s.cf02.6
+lzh-Hant/standard: {此}{天}{之}{道}{也}。
+= 此 天 之.de 道 也
+
+# s.cf02.7
+lzh-Hant/standard: {山}{有}{鳥}。
+= 山~2:nsubj 有 鳥~2:obj
+
+# s.cf02.8
+lzh-Hant/standard: {地}{有}{山}，{山}{有}{鳥}。
+= 地~2:nsubj 有 山>2:obj 山~5:nsubj 有 鳥~5:obj
+
+# s.cf02.9
+lzh-Hant/standard: {王}{有}{子}{一}{人}。
+= 王~2:nsubj 有 子>2:obj 一 人>3:nmod
+
+# s.cf02.10
+lzh-Hant/standard: {王}{有}{子}{二}{人}。
+= 王~2:nsubj 有 子>2:obj 二 人>3:nmod
+
+# s.cf02.11
+lzh-Hant/standard: {有}{弟子}{三}{人}。
+= 有 弟子>1:obj 三 人>2:nmod
+
+# s.cf02.12
+lzh-Hant/standard: {吾}{有}{弟子}{四}{人}。
+= 吾~2:nsubj 有 弟子>2:obj 四 人>3:nmod
+
+# s.cf02.13
+lzh-Hant/standard: {其}{子}{五}{人}。
+= 其 子 五 人
+
+# s.cf02.14
+lzh-Hant/standard: {此}{三}{王}{之}{道}{也}。
+= 此 三 王 之.de 道 也
+
+# s.cf02.15
+lzh-Hant/standard: {國}{無}{二}{王}。
+= 國~2:nsubj 無 二 王~2:obj
+
+# s.cf02.16
+lzh-Hant/standard: {王}{有}{子}{六}{人}。
+= 王~2:nsubj 有 子>2:obj 六 人>3:nmod
+
+# s.cf02.17
+lzh-Hant/standard: {有}{弟子}{七}{人}。
+= 有 弟子>1:obj 七 人>2:nmod
+
+# s.cf02.18
+lzh-Hant/standard: {其}{弟子}{八}{人}。
+= 其 弟子 八 人
+
+# s.cf02.19
+lzh-Hant/standard: {其}{子}{九}{人}。
+= 其 子 九 人
+
+# s.cf02.20
+lzh-Hant/standard: {吾}{有}{弟子}{十}{人}。
+= 吾~2:nsubj 有 弟子>2:obj 十 人>3:nmod
+
+# s.cf02.21
+lzh-Hant/standard: {王}{有}{子}{十}{二}{人}。
+= 王~2:nsubj 有 子>2:obj 十 二 人>3:nmod
+
+# s.cf02.22
+lzh-Hant/standard: {有}{弟子}{七}{十}{人}。
+= 有 弟子>1:obj 七 十 人>2:nmod
+
+# s.cf02.23
+lzh-Hant/standard: {王}{有}{子}{八}{人}，{吾}{有}{子}{一}{人}。
+= 王~2:nsubj 有 子>2:obj 八 人>3:nmod 吾~7:nsubj 有 子>7:obj 一 人>8:nmod
+
+# s.cf02.24
+lzh-Hant/standard: {吾}{年}{五}{十}。
+= 吾 年 五 十
+
+# s.cf02.25
+lzh-Hant/standard: {有}{弟子}{百}{人}。
+= 有 弟子>1:obj 百 人>2:nmod
+
+# s.cf02.26
+lzh-Hant/standard: {千}{年}{之}{國}{也}。
+= 千 年 之.de 國 也
+
+# s.cf02.27
+lzh-Hant/standard: {王}{有}{萬}{人}。
+= 王~2:nsubj 有 萬 人~2:obj
+
+# s.cf02.29
+lzh-Hant/standard: {吾}{年}{七}{十}{有}{三}。
+= 吾 年 七 十 有.you 三
+
+# s.cf02.30
+lzh-Hant/standard: {有}{弟子}{三}{千}{人}。
+= 有 弟子>1:obj 三 千 人>2:nmod
+
+# s.cf02.31
+lzh-Hant/standard: {國}{有}{人}{千}，{王}{有}{萬}{人}。
+= 國~2:nsubj 有 人>2:obj 千 王>6:nsubj 有 萬 人~6:obj
+
+# s.cf02.32
+lzh-Hant/standard: {人}{皆}{有}{心}。
+= 人~3:nsubj 皆 有 心~3:obj
+
+# s.cf02.33
+lzh-Hant/standard: {兩}{國}{皆}{有}{王}。
+= 兩 國~4:nsubj 皆 有 王~4:obj
+
+# s.cf02.34
+lzh-Hant/standard: {或}{有}{子}，{或}{無}{子}。
+= 或~2:nsubj 有 子~2:obj 或~5:nsubj 無 子~5:obj
+
+# s.cf02.35
+lzh-Hant/standard: {或}{君子}{也}，{或}{小人}{也}。
+= 或 君子 也 或 小人 也
+
+# s.cf02.36
+lzh-Hant/standard: {半}{人}{半}{魚}{也}。
+= 半 人 半 魚 也
+
+# s.cf02.37
+lzh-Hant/standard: {吾}{年}{半}{百}。
+= 吾 年 半 百
+
+# s.cf02.39
+lzh-Hant/standard: {王}{再}{來}。
+= 王~3:nsubj 再 來
+
+# s.cf02.40
+lzh-Hant/standard: {弟子}{皆}{來}。
+= 弟子~3:nsubj 皆 來
+
+# s.cf02.41
+lzh-Hant/standard: {二}{鳥}。
+= 二 鳥
+
+# s.cf02.42
+lzh-Hant/standard: {三}{國}。
+= 三 國
+
+# s.cf02.43
+lzh-Hant/standard: {五}{人}。
+= 五 人
+
+# s.cf02.45
+lzh-Hant/standard: {九}{鳥}。
+= 九 鳥
+
+# s.cf02.47
+lzh-Hant/standard: {千}{人}。
+= 千 人
+
+# s.cf02.48
+lzh-Hant/standard: {萬}{人}。
+= 萬 人
+
+# s.cf02.49
+lzh-Hant/standard: {十}{有}{八}{年}。
+= 十 有.you 八 年
+
+# s.cf02.50
+lzh-Hant/standard: {十}{有}{一}{人}。
+= 十 有.you 一 人
+
+# s.cf02.51
+lzh-Hant/standard: {二}{十}{有}{三}。
+= 二 十 有.you 三
+
+# s.cf02.52
+lzh-Hant/standard: {兩}{人}。
+= 兩 人
+
+# s.cf02.53
+lzh-Hant/standard: {兩}{國}。
+= 兩 國
+
+# s.cf02.54
+lzh-Hant/standard: {半}{國}。
+= 半 國
+
+# s.cf02.55
+lzh-Hant/standard: {弟子}{七}{人}。
+= 弟子 七 人
+
+# s.cf02.56
+lzh-Hant/standard: {八}{人}。
+= 八 人
+
+# s.cf02.57
+lzh-Hant/standard: {百}{人}。
+= 百 人
+
+# s.cf02.58
+lzh-Hant/standard: {十}{有}{九}{年}。
+= 十 有.you 九 年
+
+# s.cf02.59
+lzh-Hant/standard: {百}{有}{二}{十}。
+= 百 有.you 二 十
+
+# s.cf03.1
+lzh-Hant/standard: {王}{知}{我}。
+= 王~2:nsubj 知 我
+
+# s.cf03.2
+lzh-Hant/standard: {王}{知}{之}。
+= 王~2:nsubj 知 之
+
+# s.cf03.4
+lzh-Hant/standard: {王}{不}{知}。
+= 王~3:nsubj 不 知
+
+# s.cf03.5
+lzh-Hant/standard: {吾}{見}{之}。
+= 吾~2:nsubj 見 之
+
+# s.cf03.6
+lzh-Hant/standard: {君子}{學}{道}。
+= 君子~2:nsubj 學 道~2:obj
+
+# s.cf03.7
+lzh-Hant/standard: {小人}{不}{學}。
+= 小人~3:nsubj 不 學
+
+# s.cf03.8
+lzh-Hant/standard: {吾}{不}{見}{其}{子}。
+= 吾~3:nsubj 不 見 其 子~3:obj
+
+# s.cf03.12
+lzh-Hant/standard: {王}{弗}{知}。
+= 王~3:nsubj 弗 知
+
+# s.cf03.14
+lzh-Hant/standard: {吾}{聞}{道}{矣}。
+= 吾~2:nsubj 聞 道~2:obj 矣
+
+# s.cf03.15
+lzh-Hant/standard: {小人}{聞}{道}，{弗}{行}。
+= 小人~2:nsubj 聞 道~2:obj 弗 行
+
+# s.cf03.16
+lzh-Hant/standard: {弟子}{弗}{聞}。
+= 弟子~3:nsubj 弗 聞
+
+# s.cf03.18
+lzh-Hant/standard: {吾}{未}{之}{見}{也}。
+= 吾>4:nsubj 未 之>4:obj 見 也
+
+# s.cf03.19
+lzh-Hant/standard: {未}{之}{有}{也}。
+= 未 之~3:nsubj 有 也
+
+# s.cf03.20
+lzh-Hant/standard: {王}{未}{來}。
+= 王~3:nsubj 未 來
+
+# s.cf03.21
+lzh-Hant/standard: {弟子}{問}{君子}。
+= 弟子~2:nsubj 問 君子~2:obj
+
+# s.cf03.22
+lzh-Hant/standard: {吾}{已}{知}{之}{矣}。
+= 吾~3:nsubj 已 知 之 矣
+
+# s.cf03.23
+lzh-Hant/standard: {王}{已}{來}{矣}。
+= 王~3:nsubj 已 來 矣
+
+# s.cf03.24
+lzh-Hant/standard: {王}{既}{來}，{吾}{見}{之}。
+= 王~3:nsubj 既 來 吾~5:nsubj 見 之
+
+# s.cf03.25
+lzh-Hant/standard: {汝}{不}{我}{知}。
+= 汝>4:nsubj 不 我>4:obj 知
+
+# s.cf03.26
+lzh-Hant/standard: {吾}{嘗}{見}{之}。
+= 吾~3:nsubj 嘗 見 之
+
+# s.cf03.27
+lzh-Hant/standard: {王}{未}{嘗}{來}。
+= 王~4:nsubj 未 嘗 來
+
+# s.cf03.28
+lzh-Hant/standard: {王}{曾}{不}{知}。
+= 王~4:nsubj 曾 不 知
+
+# s.cf03.29
+lzh-Hant/standard: {吾}{將}{行}。
+= 吾~3:nsubj 將 行
+
+# s.cf03.31
+lzh-Hant/standard: {王}{死}{矣}。
+= 王~2:nsubj 死 矣
+
+# s.cf03.32
+lzh-Hant/standard: {人}{皆}{有}{死}。
+= 人~3:nsubj 皆 有 死
+
+# s.cf03.33
+lzh-Hant/standard: {其}{子}{為}{王}。
+= 其 子~3:nsubj 為 王~3:obj
+
+# s.cf03.34
+lzh-Hant/standard: {吾}{將}{為}{之}。
+= 吾~3:nsubj 將 為 之
+
+# s.cf03.35
+lzh-Hant/standard: {有}{生}，{有}{死}。
+= 有 生>1:obj 有 死
+
+# s.cf03.36
+lzh-Hant/standard: {王}{猶}{生}。
+= 王 猶 生
+
+# s.cf03.37
+lzh-Hant/standard: {彼}{猶}{吾}{子}{也}。
+= 彼 猶 吾 子 也
+
+# s.cf03.38
+lzh-Hant/standard: {吾}{子}{尚}{生}。
+= 吾 子 尚 生
+
+# s.cf03.39
+lzh-Hant/standard: {王}{方}{學}。
+= 王 方~3:nsubj 學
+
+# s.cf03.40
+lzh-Hant/standard: {吾}{年}{十}{有}{五}，{始}{學}。
+= 吾~7:nsubj 年 十 有.you 五 始 學
+
+# s.cf03.41
+lzh-Hant/standard: {吾}{始}{知}{之}{矣}。
+= 吾~3:nsubj 始 知 之 矣
+
+# s.cf03.42
+lzh-Hant/standard: {王}{已}{死}，{其}{子}{猶}{生}。
+= 王~3:nsubj 已 死 其 子 猶 生
+
+# s.cf03.44
+lzh-Hant/standard: {彼}{不}{知}{我}。
+= 彼~3:nsubj 不 知 我
+
+# s.cf03.45
+lzh-Hant/standard: {四}{方}。
+= 四 方
+
+# s.cf03.46
+lzh-Hant/standard: {再}{問}。
+= 再 問
+
+# s.cf03.47
+lzh-Hant/standard: {王}{再}{問}{之}。
+= 王~3:nsubj 再 問 之
+
+# s.cf03.48
+lzh-Hant/standard: {吾}{未}{見}{之}。
+= 吾~3:nsubj 未 見 之
+
+# s.cf03.49
+lzh-Hant/standard: {未}{之}{見}。
+= 未 之~3:nsubj 見
+
+# s.cf03.51
+lzh-Hant/standard: {未}{嘗}{不}{學}。
+= 未 嘗 不 學
+
+# s.cf03.52
+lzh-Hant/standard: {曾}{不}{知}{之}。
+= 曾 不 知 之
+
+# s.cf03.53
+lzh-Hant/standard: {王}{猶}{不}{知}。
+= 王~4:nsubj 猶 不 知
+
+# s.cf03.54
+lzh-Hant/standard: {吾}{始}{學}。
+= 吾~3:nsubj 始 學
+
+# s.cf04.1
+lzh-Hant/standard: {王}{來}{乎}？
+= 王~2:nsubj 來 乎
+
+# s.cf04.4
+lzh-Hant/standard: {君子}{求}{道}。
+= 君子~2:nsubj 求 道~2:obj
+
+# s.cf04.6
+lzh-Hant/standard: {子}{為}{誰}？
+= 子.you~2:nsubj 為 誰
+
+# s.cf04.7
+lzh-Hant/standard: {王}{誰}{見}？
+= 王~3:nsubj 誰 見
+
+# s.cf04.8
+lzh-Hant/standard: {此}{誰}{之}{言}{也}？
+= 此~4:nsubj 誰 之.de 言 也
+
+# s.cf04.9
+lzh-Hant/standard: {是}{何}{言}{也}？
+= 是~3:nsubj 何 言 也
+
+# s.cf04.10
+lzh-Hant/standard: {王}{之}{言}{善}。
+= 王 之.de 言 善
+
+# s.cf04.11
+lzh-Hant/standard: {兩}{王}{孰}{善}？
+= 兩 王~4:nsubj 孰 善
+
+# s.cf04.12
+lzh-Hant/standard: {弟子}{孰}{知}{之}？
+= 弟子~3:nsubj 孰 知 之
+
+# s.cf04.13
+lzh-Hant/standard: {汝}{安}{知}{之}？
+= 汝~3:nsubj 安 知 之
+
+# s.cf04.14
+lzh-Hant/standard: {吾}{安}{求}{之}？
+= 吾~3:nsubj 安 求 之
+
+# s.cf04.15
+lzh-Hant/standard: {未}{知}{生}，{焉}{知}{死}？
+= 未 知 生~2:obj 焉 知 死
+
+# s.cf04.16
+lzh-Hant/standard: {吾}{焉}{知}{之}？
+= 吾~3:nsubj 焉 知 之
+
+# s.cf04.17
+lzh-Hant/standard: {王}{之}{道}{善}，{孰}{不}{知}？
+= 王 之.de 道~4:nsubj 善 孰~7:nsubj 不 知
+
+# s.cf04.20
+lzh-Hant/standard: {此}{王}{之}{子}{與}？
+= 此 王 之.de 子 與.yu
+
+# s.cf04.21
+lzh-Hant/standard: {是}{魚}{邪}？
+= 是 魚 邪
+
+# s.cf04.22
+lzh-Hant/standard: {彼}{非}{君子}{與}？
+= 彼 非 君子 與.yu
+
+# s.cf04.23
+lzh-Hant/standard: {曰}：「{否}。」
+= 曰 否
+
+# s.cf04.24
+lzh-Hant/standard: {弟子}{問}{曰}：「{何}{也}？」
+= 弟子~2:nsubj 問 曰 何 也
+
+# s.cf04.25
+lzh-Hant/standard: {王}{曰}：「{子}{知}{之}{乎}？」{曰}：「{否}。」
+= 王~2:nsubj 曰 子.you~4:nsubj 知 之~7:nsubj 乎 曰 否
+
+# s.cf04.26
+lzh-Hant/standard: {子}{奚}{求}？
+= 子.you~3:nsubj 奚 求
+
+# s.cf04.27
+lzh-Hant/standard: {王}{奚}{不}{來}？
+= 王~4:nsubj 奚 不 來
+
+# s.cf04.28
+lzh-Hant/standard: {子}{胡}{不}{行}？
+= 子.you~4:nsubj 胡 不 行
+
+# s.cf04.29
+lzh-Hant/standard: {王}{曷}{來}？
+= 王~3:nsubj 曷 來
+
+# s.cf04.30
+lzh-Hant/standard: {子}{盍}{學}？
+= 子.you~3:nsubj 盍 學
+
+# s.cf04.31
+lzh-Hant/standard: {吾}{惡}{知}{之}？
+= 吾~3:nsubj 惡 知 之
+
+# s.cf04.32
+lzh-Hant/standard: {汝}{惡}{知}{吾}{心}？
+= 汝~3:nsubj 惡 知 吾 心~3:obj
+
+# s.cf04.33
+lzh-Hant/standard: {其}{子}{何如}？
+= 其 子 何如
+
+# s.cf04.34
+lzh-Hant/standard: {此}{人}{何如}？
+= 此 人 何如
+
+# s.cf04.35
+lzh-Hant/standard: {學}{道}{如何}？
+= 學 道~1:obj 如何
+
+# s.cf04.36
+lzh-Hant/standard: {吾}{將}{如何}？
+= 吾 將 如何
+
+# s.cf04.37
+lzh-Hant/standard: {子}{何}{以}{知}{之}？
+= 子.you~4:nsubj 何 以 知 之
+
+# s.cf04.38
+lzh-Hant/standard: {王}{何}{以}{不}{來}？
+= 王~5:nsubj 何 以 不 來
+
+# s.cf04.39
+lzh-Hant/standard: {子}{年}{幾何}？
+= 子.you 年 幾何
+
+# s.cf04.40
+lzh-Hant/standard: {人}{生}{幾何}？
+= 人 生 幾何
+
+# s.cf04.41
+lzh-Hant/standard: {其}{弟子}{幾何}？
+= 其 弟子 幾何
+
+# s.cf04.43
+lzh-Hant/standard: {女}{聞}{之}{乎}？
+= 女.ru~2:nsubj 聞 之 乎
+
+# s.cf04.45
+lzh-Hant/standard: {彼}{何}{人}{也}？
+= 彼 何 人 也
+
+# s.cf04.46
+lzh-Hant/standard: {何}{以}{知}{之}？
+= 何~3:nsubj 以 知 之
+
+# s.cf04.47
+lzh-Hant/standard: {孰}{知}{之}？
+= 孰~2:nsubj 知 之
+
+# s.cf04.48
+lzh-Hant/standard: {安}{知}{之}？
+= 安 知 之
+
+# s.cf04.49
+lzh-Hant/standard: {焉}{知}{之}？
+= 焉 知 之
+
+# s.cf04.50
+lzh-Hant/standard: {惡}{知}{之}？
+= 惡 知 之
+
+# s.cf04.51
+lzh-Hant/standard: {子}{惡}{知}{吾}{心}？
+= 子.you~3:nsubj 惡 知 吾 心~3:obj
+
+# s.cf04.52
+lzh-Hant/standard: {子}{奚}{不}{學}？
+= 子.you~4:nsubj 奚 不 學
+
+# s.cf04.53
+lzh-Hant/standard: {奚}{以}{知}{之}？
+= 奚~3:nsubj 以 知 之
+
+# s.cf04.54
+lzh-Hant/standard: {盍}{學}{之}？
+= 盍 學 之
+
+# s.cf04.55
+lzh-Hant/standard: {善}{哉}{言}{乎}！
+= 善 哉 言 乎
+
+# s.cf04.56
+lzh-Hant/standard: {其}{人}{何如}？
+= 其 人 何如
+
+# s.cf04.57
+lzh-Hant/standard: {此}{如何}？
+= 此 如何
+
+# s.cf04.59
+lzh-Hant/standard: {年}{幾何}？
+= 年 幾何
+
+# s.cf05.1
+lzh-Hant/standard: {吾}{見}{而}{知}{之}。
+= 吾~2:nsubj 見 而 知 之
+
+# s.cf05.2
+lzh-Hant/standard: {此}{水}{也}。
+= 此 水 也
+
+# s.cf05.3
+lzh-Hant/standard: {吾}{與}{汝}{皆}{弟子}{也}。
+= 吾 與 汝 皆 弟子 也
+
+# s.cf05.4
+lzh-Hant/standard: {吾}{與}{之}{言}。
+= 吾 與 之 言
+
+# s.cf05.5
+lzh-Hant/standard: {王}{與}{弟子}{言}。
+= 王 與 弟子 言
+
+# s.cf05.6
+lzh-Hant/standard: {吾}{無}{舟}。
+= 吾~2:nsubj 無 舟~2:obj
+
+# s.cf05.8
+lzh-Hant/standard: {王}{及}{其}{子}{皆}{來}。
+= 王 及 其 子 皆 來
+
+# s.cf05.10
+lzh-Hant/standard: {王}{來}{則}{吾}{行}。
+= 王~2:nsubj 來 則 吾~5:nsubj 行
+
+# s.cf05.13
+lzh-Hant/standard: {思}{之}，{斯}{知}{之}{矣}。
+= 思 之~4:nsubj 斯 知 之 矣
+
+# s.cf05.14
+lzh-Hant/standard: {聞}{斯}{行}{之}。
+= 聞 斯~3:nsubj 行 之
+
+# s.cf05.15
+lzh-Hant/standard: {王}{聞}{之}，{即}{來}。
+= 王~2:nsubj 聞 之~5:nsubj 即 來
+
+# s.cf05.16
+lzh-Hant/standard: {君子}{學}{且}{思}。
+= 君子~2:nsubj 學 且 思
+
+# s.cf05.17
+lzh-Hant/standard: {王}{見}{之}{而}{走}。
+= 王~2:nsubj 見 之~5:nsubj 而 走
+
+# s.cf05.18
+lzh-Hant/standard: {王}{聞}{之}，{乃}{來}。
+= 王~2:nsubj 聞 之~5:nsubj 乃 來
+
+# s.cf05.19
+lzh-Hant/standard: {此}{乃}{王}{之}{子}{也}。
+= 此 乃 王 之.de 子 也
+
+# s.cf05.20
+lzh-Hant/standard: {王}{遂}{行}。
+= 王~3:nsubj 遂 行
+
+# s.cf05.21
+lzh-Hant/standard: {吾}{因}{問}{之}。
+= 吾~3:nsubj 因 問 之
+
+# s.cf05.22
+lzh-Hant/standard: {王}{問}{其}{故}。
+= 王~2:nsubj 問 其 故
+
+# s.cf05.23
+lzh-Hant/standard: {吾}{不}{知}，{故}{問}{之}。
+= 吾~3:nsubj 不 知 故 問 之
+
+# s.cf05.24
+lzh-Hant/standard: {其}{子}{遂}{走}。
+= 其 子~4:nsubj 遂 走
+
+# s.cf05.25
+lzh-Hant/standard: {曰}：「{然}。」
+= 曰 然
+
+# s.cf05.26
+lzh-Hant/standard: {不}{然}。
+= 不 然
+
+# s.cf05.27
+lzh-Hant/standard: {吾}{不}{知}，{是以}{問}{之}。
+= 吾~3:nsubj 不 知 是以 問 之
+
+# s.cf05.28
+lzh-Hant/standard: {君子}{知}{之}，{是以}{不}{言}。
+= 君子~2:nsubj 知 之~6:nsubj 是以 不 言
+
+# s.cf05.29
+lzh-Hant/standard: {王}{無}{道}，{是故}{人}{皆}{走}。
+= 王~2:nsubj 無 道~2:obj 是故 人~7:nsubj 皆 走
+
+# s.cf05.30
+lzh-Hant/standard: {然則}{子}{何}{求}？
+= 然則 子.you~4:nsubj 何 求
+
+# s.cf05.31
+lzh-Hant/standard: {王}{知}{之}，{然而}{不}{言}。
+= 王~2:nsubj 知 之~6:nsubj 然而 不 言
+
+# s.cf05.32
+lzh-Hant/standard: {其}{子}{學}{道}，{然而}{不}{行}。
+= 其 子~3:nsubj 學 道~3:obj 然而 不 行
+
+# s.cf05.33
+lzh-Hant/standard: {王}{笑}{曰}：「{善}{哉}！」
+= 王~2:nsubj 笑 曰 善 哉
+
+# s.cf05.34
+lzh-Hant/standard: {人}{皆}{笑}{之}。
+= 人~3:nsubj 皆 笑 之
+
+# s.cf05.35
+lzh-Hant/standard: {思}{之}，{然後}{行}{之}。
+= 思 之~4:nsubj 然後 行 之
+
+# s.cf05.36
+lzh-Hant/standard: {見}{之}{然後}{知}{之}。
+= 見 之~4:nsubj 然後 知 之
+
+# s.cf05.37
+lzh-Hant/standard: {王}{雖}{不}{言}，{吾}{知}{之}。
+= 王~4:nsubj 雖 不 言 吾~6:nsubj 知 之
+
+# s.cf05.38
+lzh-Hant/standard: {雖}{無}{舟}，{吾}{將}{行}。
+= 雖 無 舟~2:obj 吾~6:nsubj 將 行
+
+# s.cf05.39
+lzh-Hant/standard: {雖然}，{吾}{將}{問}{之}。
+= 雖然 吾~4:nsubj 將 問 之
+
+# s.cf05.40
+lzh-Hant/standard: {苟}{學}{道}，{則}{知}{之}{矣}。
+= 苟 學 道~2:obj 則 知 之 矣
+
+# s.cf05.41
+lzh-Hant/standard: {人}{雖}{笑}{之}，{君子}{不}{言}。
+= 人~3:nsubj 雖 笑 之~7:nsubj 君子 不 言
+
+# s.cf05.42
+lzh-Hant/standard: {斯}{人}{也}。
+= 斯 人 也
+
+# s.cf05.43
+lzh-Hant/standard: {斯}{言}{善}。
+= 斯~2:nsubj 言 善
+
+# s.cf05.44
+lzh-Hant/standard: {兩}{人}{皆}{笑}。
+= 兩 人~4:nsubj 皆 笑
+
+# s.cf05.45
+lzh-Hant/standard: {君子}{猶}{水}{也}。
+= 君子 猶 水 也
+
+# s.cf05.46
+lzh-Hant/standard: {笑}{而}{不}{言}。
+= 笑 而 不 言
+
+# s.cf05.47
+lzh-Hant/standard: {王}{笑}{且}{言}。
+= 王~2:nsubj 笑 且 言
+
+# s.cf05.48
+lzh-Hant/standard: {不}{思}{則}{罔}。
+= 不 思 則 罔
+
+# s.cf05.49
+lzh-Hant/standard: {學}{斯}{知}{之}。
+= 學 斯~3:nsubj 知 之
+
+# s.cf05.50
+lzh-Hant/standard: {此}{即}{道}{也}。
+= 此 即 道 也
+
+# s.cf05.51
+lzh-Hant/standard: {王}{乃}{笑}。
+= 王~3:nsubj 乃 笑
+
+# s.cf05.52
+lzh-Hant/standard: {乃}{知}{之}。
+= 乃 知 之
+
+# s.cf05.53
+lzh-Hant/standard: {因}{問}{之}。
+= 因 問 之
+
+# s.cf05.54
+lzh-Hant/standard: {王}{不}{知}，{故}{問}{之}。
+= 王~3:nsubj 不 知 故 問 之
+
+# s.cf05.56
+lzh-Hant/standard: {是以}{王}{笑}。
+= 是以 王~3:nsubj 笑
+
+# s.cf05.57
+lzh-Hant/standard: {然則}{何}{為}？
+= 然則 何~3:nsubj 為
+
+# s.cf05.58
+lzh-Hant/standard: {學}{然後}{知}。
+= 學 然後 知
+
+# s.cf05.59
+lzh-Hant/standard: {苟}{學}，{則}{知}{之}。
+= 苟 學 則 知 之
+
+# s.cf06.1
+lzh-Hant/standard: {天}{無}{二}{日}。
+= 天~2:nsubj 無 二 日~2:obj
+
+# s.cf06.2
+lzh-Hant/standard: {吾}{學}{於}{子}。
+= 吾~2:nsubj 學 於 子.you
+
+# s.cf06.3
+lzh-Hant/standard: {吾}{聞}{之}{於}{王}。
+= 吾~2:nsubj 聞 之 於 王
+
+# s.cf06.4
+lzh-Hant/standard: {王}{自}{山}{來}。
+= 王~4:nsubj 自 山 來
+
+# s.cf06.5
+lzh-Hant/standard: {道}{遠}。
+= 道~2:nsubj 遠
+
+# s.cf06.6
+lzh-Hant/standard: {弟子}{自}{遠}{方}{來}。
+= 弟子~5:nsubj 自 遠 方 來
+
+# s.cf06.8
+lzh-Hant/standard: {吾}{以}{舟}{行}。
+= 吾~4:nsubj 以 舟 行
+
+# s.cf06.9
+lzh-Hant/standard: {吾}{以}{此}{知}{之}。
+= 吾~4:nsubj 以 此 知 之
+
+# s.cf06.10
+lzh-Hant/standard: {其}{國}{大}。
+= 其 國~3:nsubj 大
+
+# s.cf06.11
+lzh-Hant/standard: {吾}{國}{小}。
+= 吾~3:nsubj 國 小
+
+# s.cf06.12
+lzh-Hant/standard: {天}{大}{於}{地}。
+= 天~2:nsubj 大 於 地
+
+# s.cf06.13
+lzh-Hant/standard: {此}{大}{國}{也}。
+= 此 大 國 也
+
+# s.cf06.14
+lzh-Hant/standard: {其}{弟子}{從}{遠}{方}{來}。
+= 其 弟子~6:nsubj 從.from 遠 方 來
+
+# s.cf06.15
+lzh-Hant/standard: {吾}{由}{此}{知}{之}。
+= 吾~4:nsubj 由 此 知 之
+
+# s.cf06.16
+lzh-Hant/standard: {吾}{為}{子}{言}{之}。
+= 吾~2:nsubj 為 子.you~4:nsubj 言 之
+
+# s.cf06.17
+lzh-Hant/standard: {吾}{為}{王}{求}{之}。
+= 吾~2:nsubj 為 王>4:obl 求 之
+
+# s.cf06.18
+lzh-Hant/standard: {吾}{為}{子}{問}{之}。
+= 吾~2:nsubj 為 子.you~4:nsubj 問 之
+
+# s.cf06.19
+lzh-Hant/standard: {山}{多}{鳥}。
+= 山 多 鳥
+
+# s.cf06.20
+lzh-Hant/standard: {有}{鳥}{焉}。
+= 有 鳥~1:obj 焉.there
+
+# s.cf06.21
+lzh-Hant/standard: {有}{君子}{焉}。
+= 有 君子~1:obj 焉.there
+
+# s.cf06.22
+lzh-Hant/standard: {有}{諸}？
+= 有 諸.fusion
+
+# s.cf06.23
+lzh-Hant/standard: {小人}{求}{諸}{人}。
+= 小人~2:nsubj 求 諸.fusion 人~2:obj
+
+# s.cf06.24
+lzh-Hant/standard: {吾}{聞}{諸}{王}。
+= 吾~2:nsubj 聞 諸.fusion 王~2:obj
+
+# s.cf06.25
+lzh-Hant/standard: {此}{吾}{志}{也}。
+= 此 吾 志 也
+
+# s.cf06.27
+lzh-Hant/standard: {小人}{多}{言}。
+= 小人~2:nsubj 多 言
+
+# s.cf06.28
+lzh-Hant/standard: {王}{大}{樂}。
+= 王~2:nsubj 大 樂
+
+# s.cf06.29
+lzh-Hant/standard: {王}{用}{之}。
+= 王 用 之
+
+# s.cf06.30
+lzh-Hant/standard: {王}{不}{用}{其}{言}。
+= 王~5:nsubj 不 用 其 言
+
+# s.cf06.31
+lzh-Hant/standard: {王}{之}{國}{大}{乎}{吾}{國}。
+= 王 之.de 國~4:nsubj 大 乎 吾 國
+
+# s.cf06.32
+lzh-Hant/standard: {君子}{之}{心}{如}{水}。
+= 君子 之.de 心~4:nsubj 如 水~4:obj
+
+# s.cf06.33
+lzh-Hant/standard: {吾}{不}{如}{其}{子}。
+= 吾~3:nsubj 不 如 其 子~3:obj
+
+# s.cf06.34
+lzh-Hant/standard: {其}{心}{若}{水}。
+= 其 心~3:nsubj 若 水~3:obj
+
+# s.cf06.35
+lzh-Hant/standard: {吾}{不}{若}{王}。
+= 吾~3:nsubj 不 若 王~3:obj
+
+# s.cf06.37
+lzh-Hant/standard: {其}{國}{富}。
+= 其 國~3:nsubj 富
+
+# s.cf06.38
+lzh-Hant/standard: {其}{國}{富}{而}{強}。
+= 其 國~3:nsubj 富 而 強
+
+# s.cf06.39
+lzh-Hant/standard: {王}{之}{言}{如}{此}。
+= 王 之.de 言 如 此
+
+# s.cf06.40
+lzh-Hant/standard: {如}{此}，{則}{吾}{將}{行}{矣}。
+= 如 此>1:obj 則 吾>6:nsubj 將 行 矣
+
+# s.cf06.41
+lzh-Hant/standard: {若}{是}，{則}{吾}{不}{行}。
+= 若 是>1:obj 則 吾>6:nsubj 不 行
+
+# s.cf06.42
+lzh-Hant/standard: {學}{之}{道}{爾}{也}。
+= 學 之.de 道~1:obj 爾 也
+
+# s.cf06.43
+lzh-Hant/standard: {君子}{之}{心}{爾}{也}。
+= 君子 之.de 心 爾 也
+
+# s.cf06.44
+lzh-Hant/standard: {其}{國}{雖}{小}，{富}{且}{強}。
+= 其 國~4:nsubj 雖 小 富 且 強
+
+# s.cf06.45
+lzh-Hant/standard: {山}{上}{有}{鳥}。
+= 山 上 有 鳥~3:obj
+
+# s.cf06.46
+lzh-Hant/standard: {山}{上}{多}{鳥}。
+= 山 上 多 鳥
+
+# s.cf06.49
+lzh-Hant/standard: {山}{下}{有}{水}。
+= 山 下 有 水~3:obj
+
+# s.cf06.50
+lzh-Hant/standard: {舟}{下}{有}{魚}。
+= 舟 下 有 魚~3:obj
+
+# s.cf06.51
+lzh-Hant/standard: {王}{前}{有}{人}。
+= 王 前 有 人~3:obj
+
+# s.cf06.52
+lzh-Hant/standard: {王}{之}{前}{無}{人}。
+= 王 之.de 前 無 人~4:obj
+
+# s.cf06.53
+lzh-Hant/standard: {山}{中}{鳥}{多少}？
+= 山 中 鳥 多少
+
+# s.cf06.54
+lzh-Hant/standard: {由}，{弟子}{也}。
+= 由 弟子 也
+
+# s.cf06.55
+lzh-Hant/standard: {彼}{國}{大}。
+= 彼~3:nsubj 國 大
+
+# s.cf06.56
+lzh-Hant/standard: {七}{日}。
+= 七 日
+
+# s.cf06.57
+lzh-Hant/standard: {十}{日}。
+= 十 日
+
+# s.cf06.58
+lzh-Hant/standard: {半}{日}。
+= 半 日
+
+# s.cf06.59
+lzh-Hant/standard: {半}{日}{不}{言}。
+= 半 日 不 言
+
+# s.cf06.60
+lzh-Hant/standard: {大}{哉}{王}！
+= 大 哉 王
+
+# s.cf06.61
+lzh-Hant/standard: {樂}{哉}{魚}！
+= 樂 哉 魚
+
+# s.cf06.62
+lzh-Hant/standard: {如}{之}{何}？
+= 如 之 何
+
+# s.cf06.63
+lzh-Hant/standard: {王}{用}{其}{言}。
+= 王~4:nsubj 用 其 言
+
+# s.cf06.64
+lzh-Hant/standard: {富}{且}{強}。
+= 富 且 強
+
+# s.cf06.65
+lzh-Hant/standard: {是故}{王}{不}{樂}。
+= 是故 王~4:nsubj 不 樂
+
+# s.cf06.66
+lzh-Hant/standard: {王}{富}，{然而}{不}{樂}。
+= 王~2:nsubj 富 然而 不 樂
+
+# s.cf06.67
+lzh-Hant/standard: {雖}{富}{不}{樂}。
+= 雖 富 不 樂
+
+# s.cf06.68
+lzh-Hant/standard: {王}{問}{焉}。
+= 王~2:nsubj 問 焉.there
+
+# s.cf06.70
+lzh-Hant/standard: {王}{求}{諸}{國}。
+= 王~2:nsubj 求 諸.fusion 國~2:obj
+
+# s.cf06.71
+lzh-Hant/standard: {君子}{如}{天}。
+= 君子~2:nsubj 如 天~2:obj
+
+# s.cf06.72
+lzh-Hant/standard: {百}{日}。
+= 百 日
+
+# s.cf06.73
+lzh-Hant/standard: {十}{有}{五}{日}。
+= 十 有.you 五 日
+
+# s.cf07.1
+lzh-Hant/standard: {吾}{能}{行}。
+= 吾~2:nsubj 能 行
+
+# s.cf07.2
+lzh-Hant/standard: {汝}{能}{學}{乎}？
+= 汝~2:nsubj 能 學 乎
+
+# s.cf07.3
+lzh-Hant/standard: {吾}{不}{能}{知}{也}。
+= 吾~3:nsubj 不 能 知 也
+
+# s.cf07.4
+lzh-Hant/standard: {可}{也}。
+= 可 也
+
+# s.cf07.5
+lzh-Hant/standard: {山}{可}{見}{乎}？
+= 山 可 見 乎
+
+# s.cf07.6
+lzh-Hant/standard: {道}{不}{可}{知}{也}。
+= 道 不 可 知 也
+
+# s.cf07.7
+lzh-Hant/standard: {汝}{可以}{行}{矣}。
+= 汝~3:nsubj 可以 行 矣
+
+# s.cf07.8
+lzh-Hant/standard: {吾}{可以}{學}{乎}？
+= 吾~3:nsubj 可以 學 乎
+
+# s.cf07.9
+lzh-Hant/standard: {人}{可以}{知}{道}。
+= 人~3:nsubj 可以 知 道~3:obj
+
+# s.cf07.10
+lzh-Hant/standard: {足}{矣}。
+= 足 矣
+
+# s.cf07.11
+lzh-Hant/standard: {此}{足}{矣}。
+= 此~2:nsubj 足 矣
+
+# s.cf07.12
+lzh-Hant/standard: {此}{不}{足}{言}{也}。
+= 此~3:nsubj 不 足 言 也
+
+# s.cf07.13
+lzh-Hant/standard: {吾}{得}{魚}{矣}。
+= 吾~2:nsubj 得 魚~2:obj 矣
+
+# s.cf07.14
+lzh-Hant/standard: {魚}{不}{可}{得}{也}。
+= 魚~4:nsubj 不 可 得 也
+
+# s.cf07.15
+lzh-Hant/standard: {吾}{不}{得}{見}{王}。
+= 吾~3:nsubj 不 得 見 王~4:obj
+
+# s.cf07.16
+lzh-Hant/standard: {此}{足以}{見}{其}{心}{矣}。
+= 此~3:nsubj 足以 見 其 心~3:obj 矣
+
+# s.cf07.17
+lzh-Hant/standard: {吾}{子}{不}{足以}{為}{王}{也}。
+= 吾~5:nsubj 子 不 足以 為 王~5:obj 也
+
+# s.cf07.18
+lzh-Hant/standard: {汝}{得}{之}{矣}。
+= 汝~2:nsubj 得 之 矣
+
+# s.cf07.20
+lzh-Hant/standard: {子}{何}{欲}？
+= 子.you~3:nsubj 何 欲
+
+# s.cf07.21
+lzh-Hant/standard: {吾}{不}{敢}{言}。
+= 吾~4:nsubj 不 敢 言
+
+# s.cf07.22
+lzh-Hant/standard: {弟子}{不}{敢}{問}。
+= 弟子~4:nsubj 不 敢 問
+
+# s.cf07.23
+lzh-Hant/standard: {王}{宜}{行}{之}。
+= 王~3:nsubj 宜 行 之
+
+# s.cf07.24
+lzh-Hant/standard: {不}{宜}{言}{也}。
+= 不 宜 言 也
+
+# s.cf07.25
+lzh-Hant/standard: {王}{必}{來}。
+= 王~3:nsubj 必 來
+
+# s.cf07.26
+lzh-Hant/standard: {吾}{必}{求}{之}。
+= 吾~3:nsubj 必 求 之
+
+# s.cf07.27
+lzh-Hant/standard: {弟子}{欲}{見}{子}{而}{不}{敢}{言}。
+= 弟子~2:nsubj 欲 見 子>3:obj 而 不 敢 言
+
+# s.cf07.28
+lzh-Hant/standard: {此}{其}{時}{也}。
+= 此 其 時 也
+
+# s.cf07.29
+lzh-Hant/standard: {汝}{當}{學}。
+= 汝~3:nsubj 當 學
+
+# s.cf07.30
+lzh-Hant/standard: {當}{是}{時}，{王}{方}{死}。
+= 當 是>3:det 時 王>6:nsubj 方.just 死
+
+# s.cf07.31
+lzh-Hant/standard: {請}{問}。
+= 請 問
+
+# s.cf07.32
+lzh-Hant/standard: {吾}{請}{見}{王}。
+= 吾~3:nsubj 請 見 王~3:obj
+
+# s.cf07.33
+lzh-Hant/standard: {王}{使}{人}{問}{之}。
+= 王~2:nsubj 使 人>2:obj 問 之
+
+# s.cf07.34
+lzh-Hant/standard: {王}{使}{我}{來}。
+= 王~2:nsubj 使 我~4:nsubj 來
+
+# s.cf07.35
+lzh-Hant/standard: {子}{使}{弟子}{學}。
+= 子~2:nsubj 使 弟子>2:obj 學
+
+# s.cf07.36
+lzh-Hant/standard: {其}{然}{乎}？
+= 其.modal 然 乎
+
+# s.cf07.37
+lzh-Hant/standard: {王}{其}{來}{乎}？
+= 王~3:nsubj 其.modal 來 乎
+
+# s.cf07.38
+lzh-Hant/standard: {豈}{其}{然}{乎}？
+= 豈 其.modal 然 乎
+
+# s.cf07.39
+lzh-Hant/standard: {吾}{豈}{敢}{言}{哉}？
+= 吾~4:nsubj 豈 敢 言 哉
+
+# s.cf07.40
+lzh-Hant/standard: {蓋}{有}{之}{矣}。
+= 蓋 有 之 矣
+
+# s.cf07.41
+lzh-Hant/standard: {蓋}{有}{之}{矣}，{我}{未}{之}{見}{也}。
+= 蓋 有 之>2:obj 矣 我>8:nsubj 未 之>8:obj 見 也
+
+# s.cf07.42
+lzh-Hant/standard: {吾}{寧}{死}。
+= 吾~3:nsubj 寧 死
+
+# s.cf07.43
+lzh-Hant/standard: {吾}{寧}{死}，{不}{為}{小人}。
+= 吾~3:nsubj 寧 死 不 為 小人~5:obj
+
+# s.cf07.44
+lzh-Hant/standard: {吾}{求}{之}{而}{弗}{得}。
+= 吾~2:nsubj 求 之~6:nsubj 而 弗 得
+
+# s.cf07.45
+lzh-Hant/standard: {人}{可以}{為}{君子}。
+= 人~3:nsubj 可以 為 君子~3:obj
+
+# s.cf07.46
+lzh-Hant/standard: {此}{足以}{知}{之}。
+= 此~3:nsubj 足以 知 之
+
+# s.cf07.47
+lzh-Hant/standard: {吾}{敢}{問}？
+= 吾~3:nsubj 敢 問
+
+# s.cf07.48
+lzh-Hant/standard: {君子}{宜}{學}。
+= 君子~3:nsubj 宜 學
+
+# s.cf07.49
+lzh-Hant/standard: {君子}{必}{學}。
+= 君子~3:nsubj 必 學
+
+# s.cf07.50
+lzh-Hant/standard: {人}{當}{學}。
+= 人~3:nsubj 當 學
+
+# s.cf07.51
+lzh-Hant/standard: {寧}{死}{不}{言}。
+= 寧 死 不 言
+
+# s.cf07.53
+lzh-Hant/standard: {請}{言}{之}。
+= 請 言 之
+
+# s.cf07.54
+lzh-Hant/standard: {吾}{請}{學}。
+= 吾~3:nsubj 請 學
+
+# s.cf07.56
+lzh-Hant/standard: {汝}{其}{學}{之}！
+= 汝~3:nsubj 其.modal 學 之
+
+# s.cf07.58
+lzh-Hant/standard: {豈}{不}{樂}{哉}？
+= 豈 不 樂 哉
+
+# s.cf07.59
+lzh-Hant/standard: {王}{豈}{知}{之}？
+= 王~3:nsubj 豈 知 之
+
+# s.cf07.60
+lzh-Hant/standard: {蓋}{王}{不}{知}{也}。
+= 蓋 王~4:nsubj 不 知 也
+
+# s.cf08.1
+lzh-Hant/standard: {來}{者}，{誰}{也}？
+= 來 者 誰 也
+
+# s.cf08.2
+lzh-Hant/standard: {知}{者}{不}{言}。
+= 知 者 不 言
+
+# s.cf08.3
+lzh-Hant/standard: {知}{者}{不}{言}，{言}{者}{不}{知}。
+= 知 者 不 言 言 者 不 知
+
+# s.cf08.4
+lzh-Hant/standard: {知}{之}{者}{不}{如}{樂}{之}{者}。
+= 知 之~5:nsubj 者 不 如 樂 之 者
+
+# s.cf08.5
+lzh-Hant/standard: {弟子}{有}{問}{者}。
+= 弟子~2:nsubj 有 問 者
+
+# s.cf08.6
+lzh-Hant/standard: {此}{吾}{所}{欲}{也}。
+= 此~4:nsubj 吾 所 欲 也
+
+# s.cf08.7
+lzh-Hant/standard: {王}{之}{所}{求}，{非}{富}{也}。
+= 王 之.de 所 求 非 富 也
+
+# s.cf08.8
+lzh-Hant/standard: {汝}{所}{言}{非}{也}。
+= 汝~3:nsubj 所 言 非 也
+
+# s.cf08.9
+lzh-Hant/standard: {此}{之}{謂}{也}。
+= 此 之.de 謂 也
+
+# s.cf08.10
+lzh-Hant/standard: {子}{謂}{弟子}{曰}：「{吾}{將}{行}{矣}。」
+= 子~2:nsubj 謂 弟子>2:obj 曰 吾~7:nsubj 將 行 矣
+
+# s.cf08.11
+lzh-Hant/standard: {此}{所謂}{君子}{也}。
+= 此 所謂 君子 也
+
+# s.cf08.12
+lzh-Hant/standard: {吾}{所謂}{道}，{非}{汝}{所謂}{道}{也}。
+= 吾 所謂 道 非 汝 所謂 道 也
+
+# s.cf08.13
+lzh-Hant/standard: {此}{吾}{所以}{來}{也}。
+= 此~4:nsubj 吾 所以 來 也
+
+# s.cf08.14
+lzh-Hant/standard: {此}{其}{所以}{為}{君子}{也}。
+= 此>4:nsubj:outer 其 所以>4:obl 為 君子~4:obj 也
+
+# s.cf08.15
+lzh-Hant/standard: {汝}{知}{其}{所以}{然}{乎}？
+= 汝~2:nsubj 知 其 所以~2:obj 然 乎
+
+# s.cf08.19
+lzh-Hant/standard: {君子}{求}{諸}{己}。
+= 君子~2:nsubj 求 諸.fusion 己
+
+# s.cf08.20
+lzh-Hant/standard: {君子}{求}{諸}{己}，{小人}{求}{諸}{人}。
+= 君子~2:nsubj 求 諸.fusion~6:nsubj 己 小人~2:obj 求 諸.fusion 人~6:obj
+
+# s.cf08.21
+lzh-Hant/standard: {兩}{人}{相}{見}。
+= 兩 人~4:nsubj 相 見
+
+# s.cf08.22
+lzh-Hant/standard: {君子}{與}{小人}{不}{相}{知}{也}。
+= 君子 與 小人 不 相 知 也
+
+# s.cf08.23
+lzh-Hant/standard: {弟子}{相}{問}。
+= 弟子~3:nsubj 相 問
+
+# s.cf08.24
+lzh-Hant/standard: {予}{欲}{無}{言}。
+= 予~2:nsubj 欲 無 言
+
+# s.cf08.25
+lzh-Hant/standard: {若}{知}{之}{乎}？
+= 若.you~2:nsubj 知 之 乎
+
+# s.cf08.26
+lzh-Hant/standard: {吾}{與}{若}{相}{見}。
+= 吾 與 若.you 相 見
+
+# s.cf08.27
+lzh-Hant/standard: {斯}，{君子}{之}{道}{也}。
+= 斯 君子 之.de 道 也
+
+# s.cf08.28
+lzh-Hant/standard: {吾}{未}{見}{斯}{人}{也}。
+= 吾~3:nsubj 未 見 斯 人~3:obj 也
+
+# s.cf08.29
+lzh-Hant/standard: {夫}{道}，{不}{可}{言}{也}。
+= 夫.fu 道 不 可 言 也
+
+# s.cf08.30
+lzh-Hant/standard: {此}{命}{也}。
+= 此~2:nsubj 命 也
+
+# s.cf08.31
+lzh-Hant/standard: {命}{矣}{夫}！
+= 命 矣 夫.excl
+
+# s.cf08.32
+lzh-Hant/standard: {吾}{生}{於}{茲}。
+= 吾 生 於 茲
+
+# s.cf08.33
+lzh-Hant/standard: {茲}，{吾}{國}{也}。
+= 茲 吾 國 也
+
+# s.cf08.34
+lzh-Hant/standard: {吾}{將}{死}{於}{茲}{矣}。
+= 吾~3:nsubj 將 死 於 茲 矣
+
+# s.cf08.35
+lzh-Hant/standard: {吾}{不}{欲}{為}{人}{笑}{也}。
+= 吾~3:nsubj 不 欲 為 人>6:nsubj 笑 也
+
+# s.cf08.36
+lzh-Hant/standard: {小人}{為}{君子}{笑}。
+= 小人~2:nsubj 為 君子>4:nsubj 笑
+
+# s.cf08.37
+lzh-Hant/standard: {汝}{將}{為}{人}{笑}{矣}。
+= 汝~3:nsubj 將 為 人>5:nsubj 笑 矣
+
+# s.cf08.38
+lzh-Hant/standard: {吾}{不}{欲}{為}{天下}{笑}。
+= 吾~3:nsubj 不 欲 為 天下>6:nsubj 笑
+
+# s.cf08.39
+lzh-Hant/standard: {王}{問}{予}。
+= 王~2:nsubj 問 予
+
+# s.cf08.40
+lzh-Hant/standard: {予}{不}{知}{也}。
+= 予~3:nsubj 不 知 也
+
+# s.cf08.42
+lzh-Hant/standard: {茲}{國}{大}。
+= 茲~3:nsubj 國 大
+
+# s.cf08.43
+lzh-Hant/standard: {天下}{之}{人}。
+= 天下 之.de 人
+
+# s.cf08.44
+lzh-Hant/standard: {吾}{所}{求}。
+= 吾~3:nsubj 所 求
+
+# s.cf08.45
+lzh-Hant/standard: {所謂}{君子}。
+= 所謂 君子
+
+# s.cf08.46
+lzh-Hant/standard: {此}{所謂}{道}{也}。
+= 此 所謂 道 也
+
+# s.cf08.47
+lzh-Hant/standard: {此}{王}{所以}{笑}{也}。
+= 此>4:nsubj:outer 王 所以>4:obl 笑 也
+
+# s.cf08.49
+lzh-Hant/standard: {君子}{知}{己}。
+= 君子~2:nsubj 知 己
+
+# s.cf08.50
+lzh-Hant/standard: {己}{之}{心}。
+= 己 之.de 心
+
+# s.cf08.52
+lzh-Hant/standard: {夫}{學}{者}{必}{思}。
+= 夫.fu 學 者 必 思
+
+# s.cf08.53
+lzh-Hant/standard: {此}{善}{夫}！
+= 此~2:nsubj 善 夫.excl
+
+# s.cf08.54
+lzh-Hant/standard: {王}{之}{言}{善}{夫}！
+= 王 之.de 言 善 夫.excl
+
+# s.cf08.55
+lzh-Hant/standard: {求}{諸}{己}。
+= 求 諸.fusion 己
+
+# s.cf09.1
+lzh-Hant/standard: {吾}{食}{魚}。
+= 吾~2:nsubj 食 魚~2:obj
+
+# s.cf09.2
+lzh-Hant/standard: {毋}{食}{此}{魚}。
+= 毋 食 此 魚~2:obj
+
+# s.cf09.3
+lzh-Hant/standard: {子}{毋}{言}。
+= 子.you~3:nsubj 毋 言
+
+# s.cf09.4
+lzh-Hant/standard: {毋}{求}{富}。
+= 毋 求 富
+
+# s.cf09.5
+lzh-Hant/standard: {勿}{食}。
+= 勿 食
+
+# s.cf09.6
+lzh-Hant/standard: {汝}{勿}{問}。
+= 汝~3:nsubj 勿 問
+
+# s.cf09.7
+lzh-Hant/standard: {己}{所}{不}{欲}，{勿}{施}{於}{人}。
+= 己~4:nsubj 所 不 欲 勿 施 於 人
+
+# s.cf09.8
+lzh-Hant/standard: {王}{使}{人}{毋}{食}{此}{魚}。
+= 王~2:nsubj 使 人>2:obj 毋 食 此 魚~5:obj
+
+# s.cf09.9
+lzh-Hant/standard: {莫}{之}{知}。
+= 莫~3:nsubj 之 知
+
+# s.cf09.10
+lzh-Hant/standard: {莫}{之}{能}{知}。
+= 莫~3:nsubj 之 能 知
+
+# s.cf09.11
+lzh-Hant/standard: {莫}{我}{知}{也}{夫}！
+= 莫~3:nsubj 我 知 也 夫.excl
+
+# s.cf09.12
+lzh-Hant/standard: {莫}{敢}{言}。
+= 莫~3:nsubj 敢 言
+
+# s.cf09.13
+lzh-Hant/standard: {人}{莫}{不}{欲}{富}。
+= 人~4:nsubj 莫 不 欲 富
+
+# s.cf09.14
+lzh-Hant/standard: {微}{子}，{吾}{其}{死}{矣}。
+= 微 子.you~5:nsubj 吾 其.modal 死 矣
+
+# s.cf09.15
+lzh-Hant/standard: {微}{汝}，{吾}{不}{得}{見}{王}。
+= 微 汝~5:nsubj 吾 不 得 見 王~6:obj
+
+# s.cf09.16
+lzh-Hant/standard: {微}{王}，{國}{無}{道}{矣}。
+= 微 王 國~4:nsubj 無 道~4:obj 矣
+
+# s.cf09.17
+lzh-Hant/standard: {吾}{欲}{學}{而已}。
+= 吾~2:nsubj 欲 學 而已
+
+# s.cf09.18
+lzh-Hant/standard: {夫}{道}，{一}{而已}{矣}。
+= 夫.fu 道 一 而已 矣
+
+# s.cf09.19
+lzh-Hant/standard: {此}{小人}{之}{言}{耳}。
+= 此~4:nsubj 小人 之.de 言 耳.er
+
+# s.cf09.20
+lzh-Hant/standard: {吾}{欲}{見}{之}{耳}。
+= 吾~2:nsubj 欲 見 之 耳.er
+
+# s.cf09.21
+lzh-Hant/standard: {唯}{君子}{能}{知}{之}。
+= 唯 君子~3:nsubj 能 知 之
+
+# s.cf09.22
+lzh-Hant/standard: {唯}{天}{為}{大}。
+= 唯 天~3:nsubj 為 大
+
+# s.cf09.23
+lzh-Hant/standard: {唯}{汝}{知}{之}{耳}。
+= 唯 汝~3:nsubj 知 之 耳.er
+
+# s.cf09.24
+lzh-Hant/standard: {吾}{獨}{行}。
+= 吾~3:nsubj 獨 行
+
+# s.cf09.25
+lzh-Hant/standard: {王}{獨}{不}{知}{乎}？
+= 王~4:nsubj 獨 不 知 乎
+
+# s.cf09.26
+lzh-Hant/standard: {人}{皆}{有}{之}，{我}{獨}{無}。
+= 人~3:nsubj 皆 有 之~7:nsubj 我 獨 無
+
+# s.cf09.27
+lzh-Hant/standard: {吾}{直}{欲}{見}{之}{耳}。
+= 吾~3:nsubj 直 欲 見 之 耳.er
+
+# s.cf09.28
+lzh-Hant/standard: {王}{直}{不}{知}{耳}。
+= 王~4:nsubj 直 不 知 耳.er
+
+# s.cf09.29
+lzh-Hant/standard: {徒}{善}{不}{足以}{為}{王}。
+= 徒 善 不 足以 為 王~5:obj
+
+# s.cf09.30
+lzh-Hant/standard: {汝}{徒}{言}{而已}。
+= 汝~3:nsubj 徒 言 而已
+
+# s.cf09.31
+lzh-Hant/standard: {九}{日}{不}{食}。
+= 九 日 不 食
+
+# s.cf09.32
+lzh-Hant/standard: {胡}{為}{不}{食}？
+= 胡 為 不 食
+
+# s.cf09.33
+lzh-Hant/standard: {此}{可}{食}。
+= 此~3:nsubj 可 食
+
+# s.cf09.34
+lzh-Hant/standard: {吾}{食}{不}{足}。
+= 吾~2:nsubj 食 不 足
+
+# s.cf09.35
+lzh-Hant/standard: {王}{方}{食}。
+= 王~3:nsubj 方.just 食
+
+# s.cf09.37
+lzh-Hant/standard: {毋}{言}。
+= 毋 言
+
+# s.cf09.38
+lzh-Hant/standard: {汝}{毋}{笑}。
+= 汝~3:nsubj 毋 笑
+
+# s.cf09.39
+lzh-Hant/standard: {莫}{知}{其}{心}。
+= 莫~2:nsubj 知 其 心~2:obj
+
+# s.cf09.40
+lzh-Hant/standard: {微}{子}，{吾}{不}{知}{也}。
+= 微 子.you~5:nsubj 吾 不 知 也
+
+# s.cf09.41
+lzh-Hant/standard: {食}{而已}。
+= 食 而已
+
+# s.cf09.42
+lzh-Hant/standard: {學}{而已}{矣}。
+= 學 而已 矣
+
+# s.cf09.43
+lzh-Hant/standard: {此}{言}{耳}。
+= 此~2:nsubj 言 耳.er
+
+# s.cf09.44
+lzh-Hant/standard: {學}{之}{耳}。
+= 學 之 耳.er
+
+# s.cf09.45
+lzh-Hant/standard: {唯}{王}{知}{之}。
+= 唯 王~3:nsubj 知 之
+
+# s.cf09.46
+lzh-Hant/standard: {吾}{獨}{不}{知}。
+= 吾~4:nsubj 獨 不 知
+
+# s.cf09.47
+lzh-Hant/standard: {王}{獨}{笑}。
+= 王~3:nsubj 獨 笑
+
+# s.cf09.48
+lzh-Hant/standard: {直}{不}{學}{耳}。
+= 直 不 學 耳.er
+
+# s.cf09.49
+lzh-Hant/standard: {徒}{學}{而}{不}{思}。
+= 徒 學 而 不 思
+
+# s.cf09.50
+lzh-Hant/standard: {八}{日}{不}{食}。
+= 八 日 不 食
+
+# s.cf10.1
+lzh-Hant/standard: {弟子}{各}{言}。
+= 弟子~3:nsubj 各 言
+
+# s.cf10.2
+lzh-Hant/standard: {弟子}{各}{言}{其}{志}。
+= 弟子~3:nsubj 各 言 其 志
+
+# s.cf10.3
+lzh-Hant/standard: {盍}{各}{言}{爾}{志}？
+= 盍 各 言 爾 志
+
+# s.cf10.4
+lzh-Hant/standard: {吾}{每}{見}{之}，{必}{問}{之}。
+= 吾~3:nsubj 每 見 之~6:nsubj 必 問 之
+
+# s.cf10.5
+lzh-Hant/standard: {凡}{學}{者}，{皆}{吾}{弟子}{也}。
+= 凡 學 者 皆 吾 弟子 也
+
+# s.cf10.6
+lzh-Hant/standard: {凡}{人}{皆}{有}{心}。
+= 凡 人~4:nsubj 皆 有 心~4:obj
+
+# s.cf10.7
+lzh-Hant/standard: {諸}{弟子}{皆}{笑}。
+= 諸 弟子~4:nsubj 皆 笑
+
+# s.cf10.8
+lzh-Hant/standard: {諸}{君子}{各}{言}{其}{志}。
+= 諸 君子~4:nsubj 各 言 其 志
+
+# s.cf10.9
+lzh-Hant/standard: {吾}{盡}{知}{之}{矣}。
+= 吾~3:nsubj 盡 知 之 矣
+
+# s.cf10.10
+lzh-Hant/standard: {兩}{人}{俱}{來}。
+= 兩 人~4:nsubj 俱 來
+
+# s.cf10.11
+lzh-Hant/standard: {王}{與}{子}{俱}{行}。
+= 王 與 子 俱 行
+
+# s.cf10.12
+lzh-Hant/standard: {吾}{亦}{欲}{學}。
+= 吾~3:nsubj 亦 欲 學
+
+# s.cf10.13
+lzh-Hant/standard: {不}{亦}{善}{乎}？
+= 不 亦 善 乎
+
+# s.cf10.14
+lzh-Hant/standard: {不}{亦}{樂}{乎}？
+= 不 亦 樂 乎
+
+# s.cf10.15
+lzh-Hant/standard: {王}{又}{來}。
+= 王~3:nsubj 又 來
+
+# s.cf10.16
+lzh-Hant/standard: {弟子}{又}{問}，{子}{又}{不}{言}。
+= 弟子~3:nsubj 又 問 子>7:nsubj 又 不 言
+
+# s.cf10.17
+lzh-Hant/standard: {此}{馬}{也}。
+= 此 馬 也
+
+# s.cf10.18
+lzh-Hant/standard: {甚}{善}。
+= 甚 善
+
+# s.cf10.19
+lzh-Hant/standard: {其}{馬}{甚}{大}。
+= 其 馬~4:nsubj 甚 大
+
+# s.cf10.20
+lzh-Hant/standard: {馬}{不}{復}{來}。
+= 馬~4:nsubj 不 復 來
+
+# s.cf10.21
+lzh-Hant/standard: {馬}{不}{可}{復}{得}。
+= 馬~5:nsubj 不 可 復 得
+
+# s.cf10.22
+lzh-Hant/standard: {吾}{不}{復}{見}{王}{矣}。
+= 吾~4:nsubj 不 復 見 王~4:obj 矣
+
+# s.cf10.23
+lzh-Hant/standard: {王}{遽}{走}。
+= 王~3:nsubj 遽 走
+
+# s.cf10.24
+lzh-Hant/standard: {豈}{遽}{知}{之}{哉}？
+= 豈 遽 知 之 哉
+
+# s.cf10.25
+lzh-Hant/standard: {此}{吾}{父}{也}。
+= 此 吾 父 也
+
+# s.cf10.26
+lzh-Hant/standard: {今}{吾}{父}{死}{矣}。
+= 今 吾~4:nsubj 父 死 矣
+
+# s.cf10.27
+lzh-Hant/standard: {今}{王}{欲}{見}{子}。
+= 今 王~3:nsubj 欲 見 子.you
+
+# s.cf10.28
+lzh-Hant/standard: {若}{王}{來}，{則}{吾}{行}。
+= 若.if 王~3:nsubj 來 則 吾~6:nsubj 行
+
+# s.cf10.29
+lzh-Hant/standard: {若}{汝}{不}{學}，{將}{為}{小人}{矣}。
+= 若.if 汝~4:nsubj 不 學 將 為 小人~6:obj 矣
+
+# s.cf10.30
+lzh-Hant/standard: {使}{子}{為}{王}，{將}{何}{求}？
+= 使.if 子.you~3:nsubj 為 王~3:obj 將 何~7:nsubj 求
+
+# s.cf10.31
+lzh-Hant/standard: {使}{王}{知}{之}，{必}{笑}{矣}。
+= 使.if 王~3:nsubj 知 之~6:nsubj 必 笑 矣
+
+# s.cf10.32
+lzh-Hant/standard: {今}{吾}{父}{欲}{食}{魚}。
+= 今 吾~4:nsubj 父 欲 食 魚~5:obj
+
+# s.cf10.33
+lzh-Hant/standard: {吾}{父}{富}。
+= 吾~3:nsubj 父 富
+
+# s.cf10.34
+lzh-Hant/standard: {父}{不}{吾}{知}。
+= 父>4:nsubj 不 吾>4:obj 知
+
+# s.cf10.35
+lzh-Hant/standard: {爾}{父}{富}。
+= 爾~3:nsubj 父 富
+
+# s.cf10.36
+lzh-Hant/standard: {是}{馬}{也}。
+= 是 馬 也
+
+# s.cf10.37
+lzh-Hant/standard: {斯}{馬}{大}。
+= 斯~3:nsubj 馬 大
+
+# s.cf10.38
+lzh-Hant/standard: {其}{父}{死}。
+= 其 父~3:nsubj 死
+
+# s.cf10.39
+lzh-Hant/standard: {其}{馬}{走}。
+= 其 馬~3:nsubj 走
+
+# s.cf10.40
+lzh-Hant/standard: {王}{之}{馬}。
+= 王 之.de 馬
+
+# s.cf10.41
+lzh-Hant/standard: {或}{言}{馬}。
+= 或~2:nsubj 言 馬
+
+# s.cf10.42
+lzh-Hant/standard: {一}{馬}。
+= 一 馬
+
+# s.cf10.43
+lzh-Hant/standard: {六}{馬}。
+= 六 馬
+
+# s.cf10.44
+lzh-Hant/standard: {父}{再}{來}。
+= 父~3:nsubj 再 來
+
+# s.cf10.45
+lzh-Hant/standard: {父}{不}{食}。
+= 父~3:nsubj 不 食
+
+# s.cf10.46
+lzh-Hant/standard: {今}{始}{知}{之}。
+= 今 始 知 之
+
+# s.cf10.47
+lzh-Hant/standard: {焉}{得}{馬}？
+= 焉 得 馬~2:obj
+
+# s.cf10.48
+lzh-Hant/standard: {此}{馬}{邪}？
+= 此 馬 邪
+
+# s.cf10.49
+lzh-Hant/standard: {父}{曰}：「{否}。」
+= 父~2:nsubj 曰 否
+
+# s.cf10.50
+lzh-Hant/standard: {此}{馬}{何如}？
+= 此 馬 何如
+
+# s.cf10.51
+lzh-Hant/standard: {馬}{幾何}？
+= 馬 幾何
+
+# s.cf10.52
+lzh-Hant/standard: {父}{與}{子}。
+= 父 與 子
+
+# s.cf10.53
+lzh-Hant/standard: {父}{因}{笑}。
+= 父~3:nsubj 因 笑
+
+# s.cf10.54
+lzh-Hant/standard: {王}{如}{父}。
+= 王~2:nsubj 如 父~2:obj
+
+# s.cf10.55
+lzh-Hant/standard: {馬}{前}{有}{人}。
+= 馬 前 有 人~3:obj
+
+# s.cf10.56
+lzh-Hant/standard: {馬}{多少}？
+= 馬 多少
+
+# s.cf10.57
+lzh-Hant/standard: {父}{使}{子}{學}。
+= 父~2:nsubj 使 子>2:obj 學
+
+# s.cf10.58
+lzh-Hant/standard: {父}{所}{言}{善}。
+= 父~3:nsubj 所 言 善
+
+# s.cf10.59
+lzh-Hant/standard: {父}{子}{相}{笑}。
+= 父 子~4:nsubj 相 笑
+
+# s.cf10.60
+lzh-Hant/standard: {人}{各}{有}{心}。
+= 人~3:nsubj 各 有 心~3:obj
+
+# s.cf10.61
+lzh-Hant/standard: {每}{日}{學}。
+= 每 日 學
+
+# s.cf10.62
+lzh-Hant/standard: {每}{年}{來}。
+= 每 年~3:nsubj 來
+
+# s.cf10.63
+lzh-Hant/standard: {凡}{人}{皆}{死}。
+= 凡 人~4:nsubj 皆 死
+
+# s.cf10.64
+lzh-Hant/standard: {凡}{學}{者}{必}{思}。
+= 凡 學 者 必 思
+
+# s.cf10.66
+lzh-Hant/standard: {諸}{國}。
+= 諸 國
+
+# s.cf10.67
+lzh-Hant/standard: {盡}{食}{之}。
+= 盡 食 之
+
+# s.cf10.68
+lzh-Hant/standard: {王}{又}{問}。
+= 王~3:nsubj 又 問
+
+# s.cf10.69
+lzh-Hant/standard: {王}{甚}{樂}。
+= 王~3:nsubj 甚 樂
+
+# s.cf10.70
+lzh-Hant/standard: {王}{復}{問}{之}。
+= 王~3:nsubj 復 問 之
+
+# s.cf10.72
+lzh-Hant/standard: {使}{王}{知}{之}，{必}{笑}。
+= 使.if 王~3:nsubj 知 之~6:nsubj 必 笑
+
+# s.cf10.73
+lzh-Hant/standard: {父}{自}{笑}。
+= 父~3:nsubj 自.self 笑
+
+# s.cf10.74
+lzh-Hant/standard: {父}{問}{焉}。
+= 父~2:nsubj 問 焉.there
+
+# s.cf10.75
+lzh-Hant/standard: {父}{曰}：「{然}。」
+= 父~2:nsubj 曰 然
+
+# s.cf10.76
+lzh-Hant/standard: {父}{若}{天}。
+= 父~2:nsubj 若 天~2:obj
+
+# s.cf11.1
+lzh-Hant/standard: {此}{是}{吾}{父}。
+= 此 是.cop 吾 父
+
+# s.cf11.2
+lzh-Hant/standard: {汝}{是}{何}{人}？
+= 汝 是.cop 何 人
+
+# s.cf11.3
+lzh-Hant/standard: {吾}{是}{王}{之}{弟子}。
+= 吾 是.cop 王 之.de 弟子
+
+# s.cf11.4
+lzh-Hant/standard: {此}{是}{君子}{之}{道}。
+= 此 是.cop 君子 之.de 道
+
+# s.cf11.5
+lzh-Hant/standard: {彼}{是}{小人}，{此}{是}{君子}。
+= 彼 是.cop 小人 此 是.cop 君子
+
+# s.cf11.6
+lzh-Hant/standard: {今}{日}{是}{何}{日}？
+= 今 日 是.cop 何 日
+
+# s.cf11.7
+lzh-Hant/standard: {弟子}{咸}{來}。
+= 弟子~3:nsubj 咸 來
+
+# s.cf11.8
+lzh-Hant/standard: {諸}{弟子}{咸}{笑}。
+= 諸 弟子~4:nsubj 咸 笑
+
+# s.cf11.9
+lzh-Hant/standard: {國}{人}{咸}{知}{之}。
+= 國 人~4:nsubj 咸 知 之
+
+# s.cf11.10
+lzh-Hant/standard: {吾}{悉}{知}{之}{矣}。
+= 吾~3:nsubj 悉 知 之 矣
+
+# s.cf11.11
+lzh-Hant/standard: {王}{悉}{問}{之}。
+= 王~3:nsubj 悉 問 之
+
+# s.cf11.12
+lzh-Hant/standard: {其}{弟子}{悉}{來}。
+= 其 弟子~4:nsubj 悉 來
+
+# s.cf11.13
+lzh-Hant/standard: {其}{國}{益}{富}。
+= 其 國~4:nsubj 益 富
+
+# s.cf11.14
+lzh-Hant/standard: {王}{益}{強}。
+= 王~3:nsubj 益 強
+
+# s.cf11.15
+lzh-Hant/standard: {弟子}{益}{多}。
+= 弟子~3:nsubj 益 多
+
+# s.cf11.16
+lzh-Hant/standard: {此}{最}{善}。
+= 此~3:nsubj 最 善
+
+# s.cf11.17
+lzh-Hant/standard: {其}{馬}{最}{大}。
+= 其 馬~4:nsubj 最 大
+
+# s.cf11.18
+lzh-Hant/standard: {此}{山}{最}{遠}。
+= 此~4:nsubj 山 最 遠
+
+# s.cf11.19
+lzh-Hant/standard: {王}{殆}{不}{來}{矣}。
+= 王~4:nsubj 殆.prob 不 來 矣
+
+# s.cf11.20
+lzh-Hant/standard: {此}{殆}{君子}{也}。
+= 此 殆.prob 君子 也
+
+# s.cf11.21
+lzh-Hant/standard: {其}{父}{殆}{死}{矣}。
+= 其 父~4:nsubj 殆.prob 死 矣
+
+# s.cf11.22
+lzh-Hant/standard: {吾}{殆}{不}{能}{行}{矣}。
+= 吾~4:nsubj 殆.prob 不 能 行 矣
+
+# s.cf11.23
+lzh-Hant/standard: {汝}{殆}{未}{之}{知}{也}。
+= 汝>5:nsubj 殆.prob 未 之>5:obj 知 也
+
+# s.cf11.24
+lzh-Hant/standard: {此}{殆}{天}{也}。
+= 此 殆.prob 天 也
+
+# s.cf11.25
+lzh-Hant/standard: {弟子}{咸}{笑}。
+= 弟子~3:nsubj 咸 笑
+
+# s.cf11.26
+lzh-Hant/standard: {吾}{悉}{知}{之}。
+= 吾~3:nsubj 悉 知 之
+
+# s.cf11.27
+lzh-Hant/standard: {王}{益}{富}。
+= 王~3:nsubj 益 富
+
+# s.cf11.28
+lzh-Hant/standard: {此}{馬}{最}{大}。
+= 此~4:nsubj 馬 最 大
+
+# s.cf11.29
+lzh-Hant/standard: {王}{殆}{死}{矣}。
+= 王~3:nsubj 殆.prob 死 矣
+
+# s.cv01.1
+lzh-Hant/standard: {師}{也}。
+= 師 也
+
+# s.cv01.2
+lzh-Hant/standard: {子}，{吾}{師}{也}。
+= 子 吾 師 也
+
+# s.cv01.3
+lzh-Hant/standard: {彼}{非}{吾}{師}{也}。
+= 彼 非 吾 師 也
+
+# s.cv01.4
+lzh-Hant/standard: {新}{王}{也}。
+= 新 王 也
+
+# s.cv01.5
+lzh-Hant/standard: {學}{則}{知}{新}。
+= 學 則 知 新
+
+# s.cv01.6
+lzh-Hant/standard: {溫}{之}。
+= 溫 之
+
+# s.cv01.7
+lzh-Hant/standard: {溫}{故}。
+= 溫 故.old~1:obj
+
+# s.cv01.8
+lzh-Hant/standard: {溫}{故}{而}{知}{新}。
+= 溫 故.old>1:obj 而 知 新
+
+# s.cv01.9
+lzh-Hant/standard: {溫}{故}{而}{知}{新}，{可以}{為}{師}{矣}。
+= 溫 故.old>1:obj 而 知 新 可以 為 師~7:obj 矣
+
+# s.cv01.10
+lzh-Hant/standard: {王}{擇}{之}。
+= 王~2:nsubj 擇 之
+
+# s.cv01.11
+lzh-Hant/standard: {擇}{其}{善}{者}。
+= 擇 其>3:nmod:poss 善 者
+
+# s.cv01.12
+lzh-Hant/standard: {弟子}{從}{之}。
+= 弟子~2:nsubj 從 之
+
+# s.cv01.13
+lzh-Hant/standard: {君子}{從}{道}。
+= 君子~2:nsubj 從 道~2:obj
+
+# s.cv01.14
+lzh-Hant/standard: {小人}{不}{從}{道}。
+= 小人~3:nsubj 不 從 道~3:obj
+
+# s.cv01.15
+lzh-Hant/standard: {王}{改}{之}。
+= 王~2:nsubj 改 之
+
+# s.cv01.16
+lzh-Hant/standard: {不}{善}，{則}{改}{之}。
+= 不 善 則 改 之
+
+# s.cv01.17
+lzh-Hant/standard: {擇}{其}{善}{者}{而}{從}{之}。
+= 擇 其>3:nmod:poss 善 者 而 從 之
+
+# s.cv01.18
+lzh-Hant/standard: {三}{人}{行}，{必}{有}{我}{師}{焉}。
+= 三 人~3:nsubj 行 必 有 我 師~5:obj 焉.there
+
+# s.cv01.19
+lzh-Hant/standard: {賢}{人}{也}。
+= 賢 人 也
+
+# s.cv01.20
+lzh-Hant/standard: {子}，{賢}{者}{也}。
+= 子~2:nsubj 賢 者 也
+
+# s.cv01.21
+lzh-Hant/standard: {吾}{欲}{齊}{之}。
+= 吾~2:nsubj 欲 齊 之
+
+# s.cv01.22
+lzh-Hant/standard: {見}{賢}{思}{齊}{焉}。
+= 見 賢 思 齊 焉.there
+
+# s.cv01.23
+lzh-Hant/standard: {君子}{自}{省}。
+= 君子~3:nsubj 自.self 省
+
+# s.cv01.24
+lzh-Hant/standard: {吾}{日}{三}{省}{吾}{身}。
+= 吾~4:nsubj 日 三 省 吾 身~4:obj
+
+# s.cv01.25
+lzh-Hant/standard: {內}{自}{省}。
+= 內~3:nsubj 自.self 省
+
+# s.cv01.26
+lzh-Hant/standard: {見}{不}{賢}{而}{內}{自}{省}{也}。
+= 見 不 賢 而 內~1:obj 自.self~7:nsubj 省 也
+
+# s.cv01.27
+lzh-Hant/standard: {子貢}，{子}{之}{弟子}{也}。
+= 子貢 子 之.de 弟子 也
+
+# s.cv01.28
+lzh-Hant/standard: {子貢}{問}{於}{子}。
+= 子貢~2:nsubj 問 於 子
+
+# s.cv01.29
+lzh-Hant/standard: {終}{日}{學}。
+= 終 日 學
+
+# s.cv01.30
+lzh-Hant/standard: {終}{身}{行}{之}。
+= 終 身 行 之
+
+# s.cv01.31
+lzh-Hant/standard: {君子}{之}{道}，{恕}{也}。
+= 君子 之.de 道 恕 也
+
+# s.cv01.32
+lzh-Hant/standard: {勿}{施}{於}{人}。
+= 勿 施 於 人
+
+# s.cv01.34
+lzh-Hant/standard: {有}{一}{言}{而}{可以}{終}{身}{行}{之}{者}{乎}？
+= 有 一 言 而 可以 終 身~1:obj 行 之 者 乎
+
+# s.cv01.35
+lzh-Hant/standard: {子貢}，{賢}{人}{也}。
+= 子貢 賢 人 也
+
+# s.cv01.36
+lzh-Hant/standard: {由}{非}{師}{也}。
+= 由 非 師 也
+
+# s.cv01.37
+lzh-Hant/standard: {師}{問}{我}。
+= 師~2:nsubj 問 我
+
+# s.cv01.38
+lzh-Hant/standard: {吾}{師}{賢}。
+= 吾~3:nsubj 師 賢
+
+# s.cv01.39
+lzh-Hant/standard: {子}{之}{師}{賢}。
+= 子.you 之.de 師~4:nsubj 賢
+
+# s.cv01.40
+lzh-Hant/standard: {此}{吾}{師}{也}。
+= 此 吾 師 也
+
+# s.cv01.41
+lzh-Hant/standard: {吾}{見}{其}{師}。
+= 吾~2:nsubj 見 其 師~2:obj
+
+# s.cv01.42
+lzh-Hant/standard: {子貢}{為}{師}。
+= 子貢~2:nsubj 為 師~2:obj
+
+# s.cv01.43
+lzh-Hant/standard: {子}{與}{由}{孰}{賢}？
+= 子.you 與 由 孰 賢
+
+# s.cv01.44
+lzh-Hant/standard: {是故}{君子}{省}{身}。
+= 是故 君子~3:nsubj 省 身~3:obj
+
+# s.cv01.45
+lzh-Hant/standard: {問}{諸}{師}。
+= 問 諸.fusion 師~1:obj
+
+# s.cv01.46
+lzh-Hant/standard: {微}{師}，{吾}{不}{學}。
+= 微 師~5:nsubj 吾 不 學
+
+# s.cv01.47
+lzh-Hant/standard: {子貢}{最}{賢}。
+= 子貢~3:nsubj 最 賢
+
+# s.cv01.48
+lzh-Hant/standard: {子貢}{自}{省}。
+= 子貢~3:nsubj 自.self 省
+
+# s.cv01.49
+lzh-Hant/standard: {是}{子貢}{與}？
+= 是 子貢 與.yu
+
+# lzh.story.teachers-and-others#1
+lzh-Hant/standard: 「{溫}{故}{而}{知}{新}，{可以}{為}{師}{矣}。」
+= 溫 故.old>1:obj 而 知 新 可以 為 師~7:obj 矣
+
+# lzh.story.teachers-and-others#4
+lzh-Hant/standard: 「{三}{人}{行}，{必}{有}{我}{師}{焉}。
+= 三 人~3:nsubj 行 必 有 我 師~5:obj 焉.there
+
+# lzh.story.teachers-and-others#5
+lzh-Hant/standard: {擇}{其}{善}{者}{而}{從}{之}，{其}{不}{善}{者}{而}{改}{之}。」
+= 擇 其>3:nmod:poss 善 者 而 從 之~10:nsubj 其>10:nmod:poss 不 善 者 而 改 之
+
+# lzh.story.teachers-and-others#8
+lzh-Hant/standard: 「{見}{賢}{思}{齊}{焉}，{見}{不}{賢}{而}{內}{自}{省}{也}。」
+= 見 賢 思 齊 焉.there~6:nsubj 見 不 賢 而 內~6:obj 自.self~12:nsubj 省 也
+
+# lzh.story.teachers-and-others#9
+lzh-Hant/standard: {子貢}{問}{曰}：
+= 子貢~2:nsubj 問 曰
+
+# lzh.story.teachers-and-others#10
+lzh-Hant/standard: 「{有}{一}{言}{而}{可以}{終}{身}{行}{之}{者}{乎}？」
+= 有 一 言 而 可以 終 身~1:obj 行 之 者 乎
+
+# lzh.story.teachers-and-others#12
+lzh-Hant/standard: 「{其}{恕}{乎}！
+= 其.modal 恕 乎
+
+# lzh.story.teachers-and-others#13
+lzh-Hant/standard: {己}{所}{不}{欲}，{勿}{施}{於}{人}。」
+= 己~4:nsubj 所 不 欲 勿 施 於 人
+
+# s.cv02.1
+lzh-Hant/standard: {孟子}，{賢}{者}{也}。
+= 孟子~2:nsubj 賢 者 也
+
+# s.cv02.2
+lzh-Hant/standard: {孟子}{見}{王}。
+= 孟子~2:nsubj 見 王~2:obj
+
+# s.cv02.3
+lzh-Hant/standard: {孟子}{對}{曰}：「{善}。」
+= 孟子~2:nsubj 對 曰 善
+
+# s.cv02.4
+lzh-Hant/standard: {王}{好}{學}。
+= 王~2:nsubj 好 學
+
+# s.cv02.5
+lzh-Hant/standard: {吾}{不}{好}{戰}。
+= 吾~3:nsubj 不 好 戰
+
+# s.cv02.6
+lzh-Hant/standard: {王}{好}{戰}{乎}？
+= 王~2:nsubj 好 戰 乎
+
+# s.cv02.7
+lzh-Hant/standard: {請}{以}{戰}{喻}。
+= 請 以 戰 喻
+
+# s.cv02.8
+lzh-Hant/standard: {孟子}{對}{曰}：「{王}{好}{戰}，{請}{以}{戰}{喻}。」
+= 孟子~2:nsubj 對 曰 王>5:nsubj 好 戰 請 以 戰 喻
+
+# s.cv02.9
+lzh-Hant/standard: {王}{鼓}{之}。
+= 王~2:nsubj 鼓 之
+
+# s.cv02.10
+lzh-Hant/standard: {鼓}{之}。
+= 鼓 之
+
+# s.cv02.11
+lzh-Hant/standard: {填然}{鼓}{之}。
+= 填然 鼓 之
+
+# s.cv02.12
+lzh-Hant/standard: {兵}{也}。
+= 兵 也
+
+# s.cv02.13
+lzh-Hant/standard: {兵}{刃}{也}。
+= 兵 刃 也
+
+# s.cv02.14
+lzh-Hant/standard: {兵}{刃}{既}{接}。
+= 兵 刃 既 接
+
+# s.cv02.15
+lzh-Hant/standard: {填然}{鼓}{之}，{兵}{刃}{既}{接}。
+= 填然 鼓 之~7:nsubj 兵 刃 既 接
+
+# s.cv02.16
+lzh-Hant/standard: {王}{棄}{之}。
+= 王~2:nsubj 棄 之
+
+# s.cv02.17
+lzh-Hant/standard: {棄}{兵}{而}{走}。
+= 棄 兵~1:obj 而 走
+
+# s.cv02.18
+lzh-Hant/standard: {甲}{也}。
+= 甲 也
+
+# s.cv02.19
+lzh-Hant/standard: {棄}{甲}{而}{走}。
+= 棄 甲~1:obj 而 走
+
+# s.cv02.20
+lzh-Hant/standard: {曳}{兵}{而}{走}。
+= 曳 兵~1:obj 而 走
+
+# s.cv02.21
+lzh-Hant/standard: {棄}{甲}{曳}{兵}{而}{走}。
+= 棄 甲~1:obj 曳 兵~3:obj 而 走
+
+# s.cv02.22
+lzh-Hant/standard: {行}{百}{步}。
+= 行 百 步
+
+# s.cv02.23
+lzh-Hant/standard: {五}{十}{步}{而}{止}。
+= 五 十 步~5:nsubj 而 止
+
+# s.cv02.24
+lzh-Hant/standard: {或}{百}{步}{而}{後}{止}。
+= 或 百 步 而 後 止
+
+# s.cv02.25
+lzh-Hant/standard: {或}{五}{十}{步}{而}{後}{止}。
+= 或 五 十 步 而 後 止
+
+# s.cv02.26
+lzh-Hant/standard: {彼}{笑}{我}。
+= 彼~2:nsubj 笑 我
+
+# s.cv02.27
+lzh-Hant/standard: {以}{五}{十}{步}{笑}{百}{步}，{則}{何如}？
+= 以 五 十 步 笑 百 步 則 何如
+
+# s.cv02.28
+lzh-Hant/standard: {直}{不}{百}{步}{耳}。
+= 直 不 百 步 耳.er
+
+# s.cv02.29
+lzh-Hant/standard: {是}{亦}{走}{也}。
+= 是~3:nsubj 亦 走 也
+
+# s.cv02.30
+lzh-Hant/standard: {汝}{亦}{走}{也}。
+= 汝~3:nsubj 亦 走 也
+
+# s.cv02.32
+lzh-Hant/standard: {吾}{好}{學}。
+= 吾~2:nsubj 好 學
+
+# s.cv02.33
+lzh-Hant/standard: {予}{好}{學}。
+= 予~2:nsubj 好 學
+
+# s.cv02.34
+lzh-Hant/standard: {汝}{好}{學}{乎}？
+= 汝~2:nsubj 好 學 乎
+
+# s.cv02.35
+lzh-Hant/standard: {爾}{好}{戰}。
+= 爾~2:nsubj 好 戰
+
+# s.cv02.36
+lzh-Hant/standard: {子}{好}{學}{乎}？
+= 子.you~2:nsubj 好 學 乎
+
+# s.cv02.37
+lzh-Hant/standard: {彼}{人}{好}{戰}。
+= 彼~3:nsubj 人 好 戰
+
+# s.cv02.38
+lzh-Hant/standard: {王}{無}{兵}。
+= 王~2:nsubj 無 兵~2:obj
+
+# s.cv02.39
+lzh-Hant/standard: {王}{有}{兵}{千}。
+= 王~2:nsubj 有 兵~2:obj 千
+
+# s.cv02.40
+lzh-Hant/standard: {五}{十}{步}。
+= 五 十 步
+
+# s.cv02.41
+lzh-Hant/standard: {百}{步}。
+= 百 步
+
+# s.cv02.42
+lzh-Hant/standard: {子}{好}{戰}{乎}？
+= 子.you~2:nsubj 好 戰 乎
+
+# s.cv02.43
+lzh-Hant/standard: {王}{何}{好}？
+= 王~3:nsubj 何 好
+
+# s.cv02.44
+lzh-Hant/standard: {誰}{好}{學}？
+= 誰~2:nsubj 好 學
+
+# s.cv02.45
+lzh-Hant/standard: {孰}{好}{學}？
+= 孰~2:nsubj 好 學
+
+# s.cv02.46
+lzh-Hant/standard: {以}{兵}{戰}。
+= 以 兵 戰
+
+# s.cv02.47
+lzh-Hant/standard: {用}{兵}。
+= 用 兵
+
+# s.cv02.48
+lzh-Hant/standard: {王}{好}{用}{兵}。
+= 王~2:nsubj 好 用 兵
+
+# s.cv02.49
+lzh-Hant/standard: {故}{君子}{好}{學}。
+= 故 君子~3:nsubj 好 學
+
+# s.cv02.50
+lzh-Hant/standard: {是以}{君子}{好}{學}。
+= 是以 君子~3:nsubj 好 學
+
+# s.cv02.51
+lzh-Hant/standard: {苟}{好}{學}，{必}{賢}。
+= 苟 好 學 必 賢
+
+# s.cv02.52
+lzh-Hant/standard: {兵}{多少}？
+= 兵 多少
+
+# s.cv02.53
+lzh-Hant/standard: {兵}{不}{足}。
+= 兵~3:nsubj 不 足
+
+# s.cv02.54
+lzh-Hant/standard: {王}{之}{兵}{足以}{戰}。
+= 王 之.de 兵 足以 戰
+
+# s.cv02.55
+lzh-Hant/standard: {王}{欲}{戰}。
+= 王~2:nsubj 欲 戰
+
+# s.cv02.56
+lzh-Hant/standard: {好}{學}{者}。
+= 好 學 者
+
+# s.cv02.57
+lzh-Hant/standard: {王}{所}{好}。
+= 王~3:nsubj 所 好
+
+# s.cv02.58
+lzh-Hant/standard: {所以}{戰}。
+= 所以~2:nsubj 戰
+
+# s.cv02.59
+lzh-Hant/standard: {徒}{戰}。
+= 徒 戰
+
+# s.cv02.60
+lzh-Hant/standard: {吾}{亦}{好}{學}。
+= 吾~3:nsubj 亦 好 學
+
+# s.cv02.61
+lzh-Hant/standard: {夫}{君子}{好}{學}。
+= 夫.fu 君子~3:nsubj 好 學
+
+# s.cv02.62
+lzh-Hant/standard: {兵}{幾何}？
+= 兵 幾何
+
+# s.cv02.63
+lzh-Hant/standard: {王}{好}{戰}，{有}{諸}？
+= 王~2:nsubj 好 戰 有 諸.fusion
+
+# s.cv02.64
+lzh-Hant/standard: {子貢}{對}{曰}：「{然}。」
+= 子貢~2:nsubj 對 曰 然
+
+# s.cv02.65
+lzh-Hant/standard: {諸}{國}{皆}{戰}。
+= 諸 國 皆 戰
+
+# lzh.story.fifty-paces#0
+lzh-Hant/standard: {孟子}{對}{曰}：
+= 孟子~2:nsubj 對 曰
+
+# lzh.story.fifty-paces#1
+lzh-Hant/standard: 「{王}{好}{戰}，{請}{以}{戰}{喻}。
+= 王~2:nsubj 好 戰 請 以 戰 喻
+
+# lzh.story.fifty-paces#2
+lzh-Hant/standard: {填然}{鼓}{之}，{兵}{刃}{既}{接}，
+= 填然 鼓 之~7:nsubj 兵 刃 既 接
+
+# lzh.story.fifty-paces#5
+lzh-Hant/standard: {或}{百}{步}{而}{後}{止}，{或}{五}{十}{步}{而}{後}{止}。
+= 或 百 步 而 後 止 或 五 十 步 而 後 止
+
+# lzh.story.fifty-paces#6
+lzh-Hant/standard: {以}{五}{十}{步}{笑}{百}{步}，{則}{何如}？」
+= 以 五 十 步 笑 百 步 則 何如
+
+# lzh.story.fifty-paces#8
+lzh-Hant/standard: {曰}：
+= 曰
+
+# lzh.story.fifty-paces#9
+lzh-Hant/standard: 「{不}{可}。
+= 不 可
+
+# lzh.story.fifty-paces#10
+lzh-Hant/standard: {直}{不}{百}{步}{耳}，{是}{亦}{走}{也}。」
+= 直 不 百 步 耳.er 是>8:nsubj 亦 走 也
+
+# s.cv03.1
+lzh-Hant/standard: {宋}{人}{也}。
+= 宋 人 也
+
+# s.cv03.2
+lzh-Hant/standard: {苗}{也}。
+= 苗 也
+
+# s.cv03.3
+lzh-Hant/standard: {苗}{不}{長}。
+= 苗~3:nsubj 不 長
+
+# s.cv03.4
+lzh-Hant/standard: {苗}{長}{矣}。
+= 苗~2:nsubj 長 矣
+
+# s.cv03.5
+lzh-Hant/standard: {閔}{其}{苗}{之}{不}{長}。
+= 閔 其 苗 之.de 不 長
+
+# s.cv03.6
+lzh-Hant/standard: {揠}{之}。
+= 揠 之
+
+# s.cv03.7
+lzh-Hant/standard: {宋}{人}{有}{閔}{其}{苗}{之}{不}{長}{而}{揠}{之}{者}。
+= 宋 人~3:nsubj 有 閔 其 苗 之.de 不 長 而 揠 之 者
+
+# s.cv03.8
+lzh-Hant/standard: {吾}{歸}{矣}。
+= 吾~2:nsubj 歸 矣
+
+# s.cv03.9
+lzh-Hant/standard: {芒芒然}{歸}。
+= 芒芒然 歸
+
+# s.cv03.10
+lzh-Hant/standard: {吾}{病}{矣}。
+= 吾~2:nsubj 病 矣
+
+# s.cv03.11
+lzh-Hant/standard: {今}{日}{病}{矣}！
+= 今 日 病 矣
+
+# s.cv03.12
+lzh-Hant/standard: {予}{助}{之}。
+= 予~2:nsubj 助 之
+
+# s.cv03.13
+lzh-Hant/standard: {予}{助}{苗}{長}{矣}！
+= 予~2:nsubj 助 苗>2:obj 長 矣
+
+# s.cv03.14
+lzh-Hant/standard: {謂}{其}{人}{曰}：「{今}{日}{病}{矣}！」
+= 謂 其 人~4:nsubj 曰 今 日~1:obj 病 矣
+
+# s.cv03.15
+lzh-Hant/standard: {吾}{往}{矣}。
+= 吾~2:nsubj 往 矣
+
+# s.cv03.16
+lzh-Hant/standard: {趨}{而}{往}。
+= 趨 而 往
+
+# s.cv03.17
+lzh-Hant/standard: {往}{視}{之}。
+= 往 視 之
+
+# s.cv03.18
+lzh-Hant/standard: {其}{子}{趨}{而}{往}{視}{之}。
+= 其 子~3:nsubj 趨 而 往 視 之
+
+# s.cv03.19
+lzh-Hant/standard: {苗}{槁}{矣}。
+= 苗~2:nsubj 槁 矣
+
+# s.cv03.20
+lzh-Hant/standard: {苗}{則}{槁}{矣}。
+= 苗~3:nsubj 則 槁 矣
+
+# s.cv03.21
+lzh-Hant/standard: {天下}{之}{人}{皆}{知}{之}。
+= 天下 之.de 人~5:nsubj 皆 知 之
+
+# s.cv03.22
+lzh-Hant/standard: {善}{者}{寡}{矣}。
+= 善 者 寡 矣
+
+# s.cv03.23
+lzh-Hant/standard: {天下}{之}{不}{助}{苗}{長}{者}{寡}{矣}。
+= 天下 之.de 不 助 苗>4:obj 長 者 寡 矣
+
+# s.cv03.24
+lzh-Hant/standard: {父}{視}{我}。
+= 父~2:nsubj 視 我
+
+# s.cv03.25
+lzh-Hant/standard: {予}{欲}{歸}。
+= 予~2:nsubj 欲 歸
+
+# s.cv03.26
+lzh-Hant/standard: {吾}{助}{汝}。
+= 吾~2:nsubj 助 汝
+
+# s.cv03.27
+lzh-Hant/standard: {女}{歸}。
+= 女.ru~2:nsubj 歸
+
+# s.cv03.29
+lzh-Hant/standard: {王}{視}{之}。
+= 王~2:nsubj 視 之
+
+# s.cv03.30
+lzh-Hant/standard: {父}{助}{之}。
+= 父~2:nsubj 助 之
+
+# s.cv03.31
+lzh-Hant/standard: {宋}{人}{揠}{之}。
+= 宋 人~3:nsubj 揠 之
+
+# s.cv03.32
+lzh-Hant/standard: {宋}{人}{有}{苗}。
+= 宋 人~3:nsubj 有 苗~3:obj
+
+# s.cv03.33
+lzh-Hant/standard: {弟子}{皆}{歸}。
+= 弟子~3:nsubj 皆 歸
+
+# s.cv03.34
+lzh-Hant/standard: {苗}{皆}{槁}。
+= 苗~3:nsubj 皆 槁
+
+# s.cv03.35
+lzh-Hant/standard: {或}{歸}。
+= 或~2:nsubj 歸
+
+# s.cv03.36
+lzh-Hant/standard: {四}{人}{皆}{歸}。
+= 四 人~4:nsubj 皆 歸
+
+# s.cv03.37
+lzh-Hant/standard: {六}{年}{而}{歸}。
+= 六 年~4:nsubj 而 歸
+
+# s.cv03.39
+lzh-Hant/standard: {苗}{未}{長}。
+= 苗~3:nsubj 未 長
+
+# s.cv03.40
+lzh-Hant/standard: {父}{未}{歸}。
+= 父~3:nsubj 未 歸
+
+# s.cv03.42
+lzh-Hant/standard: {父}{歸}{矣}。
+= 父~2:nsubj 歸 矣
+
+# s.cv03.43
+lzh-Hant/standard: {苗}{已}{槁}。
+= 苗~3:nsubj 已 槁
+
+# s.cv03.44
+lzh-Hant/standard: {父}{已}{歸}。
+= 父~3:nsubj 已 歸
+
+# s.cv03.45
+lzh-Hant/standard: {既}{食}{而}{歸}。
+= 既 食 而 歸
+
+# s.cv03.46
+lzh-Hant/standard: {吾}{將}{歸}。
+= 吾~3:nsubj 將 歸
+
+# s.cv03.47
+lzh-Hant/standard: {苗}{將}{槁}。
+= 苗~3:nsubj 將 槁
+
+# s.cv03.48
+lzh-Hant/standard: {父}{尚}{未}{歸}。
+= 父~4:nsubj 尚 未 歸
+
+# s.cv03.49
+lzh-Hant/standard: {苗}{長}{乎}？
+= 苗~2:nsubj 長 乎
+
+# s.cv03.50
+lzh-Hant/standard: {父}{歸}{乎}？
+= 父~2:nsubj 歸 乎
+
+# s.cv03.51
+lzh-Hant/standard: {何}{為}{不}{歸}？
+= 何~2:nsubj 為 不 歸
+
+# s.cv03.52
+lzh-Hant/standard: {誰}{揠}{苗}？
+= 誰~2:nsubj 揠 苗~2:obj
+
+# s.cv03.53
+lzh-Hant/standard: {子}{安}{往}？
+= 子.you~3:nsubj 安 往
+
+# s.cv03.54
+lzh-Hant/standard: {奚}{為}{不}{歸}？
+= 奚~2:nsubj 為 不 歸
+
+# s.cv03.55
+lzh-Hant/standard: {胡}{不}{歸}？
+= 胡 不 歸
+
+# s.cv03.56
+lzh-Hant/standard: {曷}{不}{往}？
+= 曷 不 往
+
+# s.cv03.57
+lzh-Hant/standard: {曷}{歸}？
+= 曷 歸
+
+# s.cv03.58
+lzh-Hant/standard: {盍}{往}{乎}？
+= 盍 往 乎
+
+# s.cv03.59
+lzh-Hant/standard: {盍}{歸}{乎}？
+= 盍 歸 乎
+
+# s.cv03.60
+lzh-Hant/standard: {父}{曰}：「{歸}。」
+= 父~2:nsubj 曰 歸
+
+# s.cv03.61
+lzh-Hant/standard: {是}{宋}{人}{與}？
+= 是 宋 人 與.yu
+
+# s.cv03.62
+lzh-Hant/standard: {子}{宋}{人}{邪}？
+= 子.you 宋 人 邪
+
+# s.cv03.63
+lzh-Hant/standard: {父}{及}{子}{皆}{歸}。
+= 父 及 子 皆 歸
+
+# s.cv03.64
+lzh-Hant/standard: {王}{來}{則}{吾}{歸}。
+= 王~2:nsubj 來 則 吾~5:nsubj 歸
+
+# s.cv03.65
+lzh-Hant/standard: {遂}{歸}。
+= 遂 歸
+
+# s.cv03.66
+lzh-Hant/standard: {苗}{遂}{槁}。
+= 苗~3:nsubj 遂 槁
+
+# s.cv03.67
+lzh-Hant/standard: {然則}{吾}{歸}。
+= 然則 吾~3:nsubj 歸
+
+# s.cv03.68
+lzh-Hant/standard: {食}{然後}{歸}。
+= 食 然後 歸
+
+# s.cv03.69
+lzh-Hant/standard: {雖}{寡}{必}{戰}。
+= 雖 寡 必 戰
+
+# s.cv03.70
+lzh-Hant/standard: {雖然}，{吾}{不}{歸}。
+= 雖然 吾~4:nsubj 不 歸
+
+# s.cv03.71
+lzh-Hant/standard: {王}{從}{宋}{來}。
+= 王~4:nsubj 從.from 宋 來
+
+# s.cv03.72
+lzh-Hant/standard: {苗}{不}{可}{揠}。
+= 苗 不 可 揠
+
+# s.cv03.73
+lzh-Hant/standard: {吾}{可以}{歸}{乎}？
+= 吾~3:nsubj 可以 歸 乎
+
+# s.cv03.74
+lzh-Hant/standard: {吾}{寧}{歸}。
+= 吾~3:nsubj 寧 歸
+
+# s.cv03.75
+lzh-Hant/standard: {父}{方}{歸}。
+= 父~3:nsubj 方.just 歸
+
+# s.cv03.76
+lzh-Hant/standard: {蓋}{苗}{槁}{矣}。
+= 蓋 苗~3:nsubj 槁 矣
+
+# s.cv03.77
+lzh-Hant/standard: {歸}{者}。
+= 歸 者
+
+# s.cv03.78
+lzh-Hant/standard: {勿}{揠}{苗}。
+= 勿 揠 苗~2:obj
+
+# s.cv03.79
+lzh-Hant/standard: {汝}{勿}{歸}。
+= 汝~3:nsubj 勿 歸
+
+# s.cv03.80
+lzh-Hant/standard: {莫}{之}{助}。
+= 莫~3:nsubj 之 助
+
+# s.cv03.81
+lzh-Hant/standard: {直}{不}{歸}{耳}。
+= 直 不 歸 耳.er
+
+# s.cv03.82
+lzh-Hant/standard: {弟子}{各}{歸}。
+= 弟子~3:nsubj 各 歸
+
+# s.cv03.83
+lzh-Hant/standard: {苗}{盡}{槁}。
+= 苗~3:nsubj 盡 槁
+
+# s.cv03.84
+lzh-Hant/standard: {兩}{人}{俱}{歸}。
+= 兩 人~4:nsubj 俱 歸
+
+# s.cv03.85
+lzh-Hant/standard: {父}{與}{子}{俱}{往}。
+= 父 與 子 俱 往
+
+# s.cv03.86
+lzh-Hant/standard: {父}{亦}{歸}。
+= 父~3:nsubj 亦 歸
+
+# s.cv03.87
+lzh-Hant/standard: {父}{復}{歸}。
+= 父~3:nsubj 復 歸
+
+# s.cv03.88
+lzh-Hant/standard: {苗}{益}{槁}。
+= 苗~3:nsubj 益 槁
+
+# s.cv03.89
+lzh-Hant/standard: {苗}{殆}{槁}{矣}。
+= 苗~3:nsubj 殆.prob 槁 矣
+
+# s.cv03.90
+lzh-Hant/standard: {若}{苗}{槁}，{則}{無}{食}。
+= 若.if 苗~3:nsubj 槁 則 無 食
+
+# s.cv03.91
+lzh-Hant/standard: {苗}{槁}，{如何}？
+= 苗~2:nsubj 槁 如何
+
+# s.cv03.92
+lzh-Hant/standard: {兵}{寡}，{如何}？
+= 兵 寡 如何
+
+# s.cv03.93
+lzh-Hant/standard: {父}{子}{相}{視}。
+= 父 子~4:nsubj 相 視
+
+# s.cv03.94
+lzh-Hant/standard: {王}{遽}{歸}。
+= 王~3:nsubj 遽 歸
+
+# s.cv03.95
+lzh-Hant/standard: {使}{苗}{長}，{則}{有}{食}。
+= 使.if 苗~3:nsubj 長 則 有 食
+
+# s.cv03.96
+lzh-Hant/standard: {汝}{其}{歸}！
+= 汝~3:nsubj 其.modal 歸
+
+# s.cv03.97
+lzh-Hant/standard: {汝}{其}{往}！
+= 汝~3:nsubj 其.modal 往
+
+# s.cv03.98
+lzh-Hant/standard: {諸}{弟子}{皆}{歸}。
+= 諸 弟子~4:nsubj 皆 歸
+
+# lzh.story.helping-sprouts#0
+lzh-Hant/standard: {宋}{人}{有}{閔}{其}{苗}{之}{不}{長}{而}{揠}{之}{者}，
+= 宋 人~3:nsubj 有 閔 其 苗 之.de 不 長 而 揠 之 者
+
+# lzh.story.helping-sprouts#1
+lzh-Hant/standard: {芒芒然}{歸}，{謂}{其}{人}{曰}：
+= 芒芒然 歸 謂 其 人>3:obj 曰
+
+# lzh.story.helping-sprouts#2
+lzh-Hant/standard: 「{今}{日}{病}{矣}！{予}{助}{苗}{長}{矣}！」
+= 今 日~8:nsubj 病 矣 予~6:nsubj 助 苗~6:obj 長 矣
+
+# lzh.story.helping-sprouts#4
+lzh-Hant/standard: {其}{子}{趨}{而}{往}{視}{之}，
+= 其 子~3:nsubj 趨 而 往 視 之
+
+# s.cv04.1
+lzh-Hant/standard: {莊周}{學}{道}。
+= 莊周~2:nsubj 學 道~2:obj
+
+# s.cv04.2
+lzh-Hant/standard: {昔者}{莊周}{學}{道}。
+= 昔者 莊周~3:nsubj 學 道~3:obj
+
+# s.cv04.3
+lzh-Hant/standard: {夢}{也}。
+= 夢 也
+
+# s.cv04.4
+lzh-Hant/standard: {吾}{夢}{為}{鳥}。
+= 吾~2:nsubj 夢 為 鳥~3:obj
+
+# s.cv04.5
+lzh-Hant/standard: {胡蝶}{也}。
+= 胡蝶 也
+
+# s.cv04.6
+lzh-Hant/standard: {莊周}{夢}{為}{胡蝶}。
+= 莊周~2:nsubj 夢 為 胡蝶~3:obj
+
+# s.cv04.7
+lzh-Hant/standard: {昔者}{莊周}{夢}{為}{胡蝶}。
+= 昔者~4:nsubj 莊周~3:nsubj 夢 為 胡蝶~4:obj
+
+# s.cv04.8
+lzh-Hant/standard: {栩栩然}{胡蝶}{也}。
+= 栩栩然 胡蝶 也
+
+# s.cv04.9
+lzh-Hant/standard: {吾}{志}{於}{學}。
+= 吾~4:nsubj 志 於 學
+
+# s.cv04.10
+lzh-Hant/standard: {此}{適}{吾}{志}。
+= 此~2:nsubj 適 吾 志
+
+# s.cv04.11
+lzh-Hant/standard: {王}{自}{喻}。
+= 王 自.self 喻.pleased
+
+# s.cv04.12
+lzh-Hant/standard: {自}{喻}{適}{志}{與}！
+= 自.self~3:nsubj 喻.pleased 適 志 與.yu
+
+# s.cv04.13
+lzh-Hant/standard: {不}{知}{周}{也}。
+= 不 知 周~2:obj 也
+
+# s.cv04.14
+lzh-Hant/standard: {吾}{覺}{矣}。
+= 吾~2:nsubj 覺 矣
+
+# s.cv04.15
+lzh-Hant/standard: {俄然}{覺}。
+= 俄然 覺
+
+# s.cv04.16
+lzh-Hant/standard: {蘧蘧然}{周}{也}。
+= 蘧蘧然 周 也
+
+# s.cv04.17
+lzh-Hant/standard: {俄然}{覺}，{則}{蘧蘧然}{周}{也}。
+= 俄然 覺 則 蘧蘧然 周~2:obj 也
+
+# s.cv04.18
+lzh-Hant/standard: {周}{之}{夢}{也}。
+= 周 之.de 夢 也
+
+# s.cv04.19
+lzh-Hant/standard: {不}{知}{周}{之}{夢}{為}{胡蝶}{與}？
+= 不 知 周 之.de 夢 為 胡蝶~6:obj 與.yu
+
+# s.cv04.20
+lzh-Hant/standard: {胡蝶}{之}{夢}{為}{周}{與}？
+= 胡蝶 之.de 夢 為 周~4:obj 與.yu
+
+# s.cv04.21
+lzh-Hant/standard: {物}{也}。
+= 物 也
+
+# s.cv04.22
+lzh-Hant/standard: {天下}{之}{物}{多}{矣}。
+= 天下 之.de 物~4:nsubj 多 矣
+
+# s.cv04.23
+lzh-Hant/standard: {君子}{與}{小人}{有}{分}。
+= 君子 與 小人 有 分~4:obj
+
+# s.cv04.24
+lzh-Hant/standard: {周}{與}{胡蝶}，{則}{必}{有}{分}{矣}。
+= 周 與 胡蝶 則 必 有 分~6:obj 矣
+
+# s.cv04.25
+lzh-Hant/standard: {物}{皆}{化}。
+= 物~3:nsubj 皆 化
+
+# s.cv04.26
+lzh-Hant/standard: {此}{之}{謂}{物}{化}。
+= 此 之.de 謂 物>3:obj 化
+
+# s.cv04.27
+lzh-Hant/standard: {此}{之}{謂}{君子}。
+= 此 之.de 謂 君子~3:obj
+
+# s.cv04.28
+lzh-Hant/standard: {茲}{物}{新}。
+= 茲~3:nsubj 物 新
+
+# s.cv04.29
+lzh-Hant/standard: {萬}{物}。
+= 萬 物
+
+# lzh.story.butterfly-dream#0
+lzh-Hant/standard: {昔者}{莊周}{夢}{為}{胡蝶}，
+= 昔者~4:nsubj 莊周~3:nsubj 夢 為 胡蝶~4:obj
+
+# lzh.story.butterfly-dream#1
+lzh-Hant/standard: {栩栩然}{胡蝶}{也}，
+= 栩栩然 胡蝶 也
+
+# lzh.story.butterfly-dream#2
+lzh-Hant/standard: {自}{喻}{適}{志}{與}！{不}{知}{周}{也}。
+= 自.self~3:nsubj 喻.pleased 適 志 與.yu 不 知 周~7:obj 也
+
+# s.cv05.1
+lzh-Hant/standard: {鄭}{人}{也}。
+= 鄭 人 也
+
+# s.cv05.2
+lzh-Hant/standard: {履}{也}。
+= 履 也
+
+# s.cv05.3
+lzh-Hant/standard: {吾}{欲}{置}{履}。
+= 吾~2:nsubj 欲 置 履~3:obj
+
+# s.cv05.4
+lzh-Hant/standard: {鄭}{人}{有}{且}{置}{履}{者}。
+= 鄭 人~3:nsubj 有 且 置 履~5:obj 者
+
+# s.cv05.5
+lzh-Hant/standard: {此}{吾}{足}{也}。
+= 此 吾 足.foot 也
+
+# s.cv05.6
+lzh-Hant/standard: {度}{其}{足}。
+= 度.duo 其 足.foot~1:obj
+
+# s.cv05.7
+lzh-Hant/standard: {先}{度}{其}{足}。
+= 先 度.duo 其 足.foot~2:obj
+
+# s.cv05.8
+lzh-Hant/standard: {先}{自}{度}{其}{足}。
+= 先 自.self~3:nsubj 度.duo 其 足.foot~3:obj
+
+# s.cv05.9
+lzh-Hant/standard: {坐}{也}。
+= 坐 也
+
+# s.cv05.10
+lzh-Hant/standard: {置}{之}{其}{坐}。
+= 置 之 其 坐~1:obj
+
+# s.cv05.11
+lzh-Hant/standard: {市}{也}。
+= 市 也
+
+# s.cv05.12
+lzh-Hant/standard: {吾}{之}{市}。
+= 吾~2:nsubj 之.go 市~2:obj
+
+# s.cv05.13
+lzh-Hant/standard: {王}{至}{矣}。
+= 王~2:nsubj 至 矣
+
+# s.cv05.14
+lzh-Hant/standard: {至}{之}{市}。
+= 至 之.go 市~2:obj
+
+# s.cv05.15
+lzh-Hant/standard: {吾}{忘}{之}{矣}。
+= 吾~2:nsubj 忘 之 矣
+
+# s.cv05.16
+lzh-Hant/standard: {忘}{操}{之}。
+= 忘 操 之
+
+# s.cv05.17
+lzh-Hant/standard: {至}{之}{市}，{而}{忘}{操}{之}。
+= 至 之.go 市~2:obj 而 忘 操 之
+
+# s.cv05.18
+lzh-Hant/standard: {吾}{持}{之}。
+= 吾~2:nsubj 持 之
+
+# s.cv05.19
+lzh-Hant/standard: {吾}{忘}{持}{度}。
+= 吾~2:nsubj 忘 持 度~3:obj
+
+# s.cv05.20
+lzh-Hant/standard: {已}{得}{履}，{乃}{曰}：「{吾}{忘}{持}{度}。」
+= 已 得 履~2:obj 乃 曰 吾~7:nsubj 忘 持 度~8:obj
+
+# s.cv05.21
+lzh-Hant/standard: {反}{歸}。
+= 反 歸
+
+# s.cv05.22
+lzh-Hant/standard: {取}{之}。
+= 取 之
+
+# s.cv05.23
+lzh-Hant/standard: {反}{歸}{取}{之}。
+= 反 歸 取 之
+
+# s.cv05.24
+lzh-Hant/standard: {市}{罷}。
+= 市 罷
+
+# s.cv05.25
+lzh-Hant/standard: {及}{反}，{市}{罷}。
+= 及 反 市 罷
+
+# s.cv05.26
+lzh-Hant/standard: {遂}{不}{得}{履}。
+= 遂 不 得 履~3:obj
+
+# s.cv05.27
+lzh-Hant/standard: {試}{之}。
+= 試 之
+
+# s.cv05.28
+lzh-Hant/standard: {試}{之}{以}{足}。
+= 試 之 以 足.foot
+
+# s.cv05.29
+lzh-Hant/standard: {吾}{信}{之}。
+= 吾~2:nsubj 信 之
+
+# s.cv05.30
+lzh-Hant/standard: {王}{不}{我}{信}。
+= 王>4:nsubj 不 我>4:obj 信
+
+# s.cv05.31
+lzh-Hant/standard: {寧}{信}{度}。
+= 寧 信 度~2:obj
+
+# s.cv05.32
+lzh-Hant/standard: {無}{走}！
+= 無.neg 走
+
+# s.cv05.33
+lzh-Hant/standard: {無}{自}{信}{也}。
+= 無.neg 自.self~3:nsubj 信 也
+
+# s.cv05.34
+lzh-Hant/standard: {寧}{信}{度}，{無}{自}{信}{也}。
+= 寧 信 度~2:obj 無.neg 自.self~6:nsubj 信 也
+
+# s.cv05.35
+lzh-Hant/standard: {吾}{往}{市}。
+= 吾~2:nsubj 往 市
+
+# s.cv05.36
+lzh-Hant/standard: {汝}{往}{市}{乎}？
+= 汝~2:nsubj 往 市 乎
+
+# s.cv05.37
+lzh-Hant/standard: {若}{往}{市}。
+= 若.you~2:nsubj 往 市
+
+# s.cv05.38
+lzh-Hant/standard: {吾}{信}{若}。
+= 吾~2:nsubj 信 若.you
+
+# s.cv05.39
+lzh-Hant/standard: {父}{之}{履}。
+= 父 之.de 履
+
+# s.cv05.40
+lzh-Hant/standard: {鄭}{人}{之}{履}。
+= 鄭 人 之.de 履
+
+# s.cv05.41
+lzh-Hant/standard: {市}{有}{馬}。
+= 市~2:nsubj 有 馬~2:obj
+
+# s.cv05.42
+lzh-Hant/standard: {市}{中}{無}{馬}。
+= 市 中 無 馬~3:obj
+
+# s.cv05.43
+lzh-Hant/standard: {市}{有}{馬}{三}。
+= 市~2:nsubj 有 馬~2:obj 三
+
+# s.cv05.44
+lzh-Hant/standard: {王}{既}{至}。
+= 王~3:nsubj 既 至
+
+# s.cv05.45
+lzh-Hant/standard: {吾}{嘗}{往}{市}。
+= 吾~3:nsubj 嘗 往 市
+
+# s.cv05.46
+lzh-Hant/standard: {王}{將}{至}。
+= 王~3:nsubj 將 至
+
+# s.cv05.47
+lzh-Hant/standard: {誰}{至}？
+= 誰~2:nsubj 至
+
+# s.cv05.48
+lzh-Hant/standard: {以}{度}{置}{履}。
+= 以 度 置 履~3:obj
+
+# s.cv05.49
+lzh-Hant/standard: {吾}{與}{父}{往}{市}。
+= 吾 與 父 往 市
+
+# s.cv05.50
+lzh-Hant/standard: {王}{即}{至}。
+= 王~3:nsubj 即 至
+
+# s.cv05.51
+lzh-Hant/standard: {父}{至}{於}{市}。
+= 父~2:nsubj 至 於 市
+
+# s.cv05.52
+lzh-Hant/standard: {父}{自}{市}{歸}。
+= 父~4:nsubj 自 市 歸
+
+# s.cv05.53
+lzh-Hant/standard: {王}{至}{于}{宋}。
+= 王~2:nsubj 至 于 宋
+
+# s.cv05.54
+lzh-Hant/standard: {山}{下}{有}{市}。
+= 山 下 有 市~3:obj
+
+# s.cv05.55
+lzh-Hant/standard: {王}{必}{至}。
+= 王~3:nsubj 必 至
+
+# s.cv05.56
+lzh-Hant/standard: {若}{王}{至}，{吾}{歸}。
+= 若.if 王~3:nsubj 至 吾~5:nsubj 歸
+
+# s.cv05.57
+lzh-Hant/standard: {使}{父}{至}，{吾}{歸}。
+= 使.if 父~3:nsubj 至 吾~5:nsubj 歸
+
+# s.cv05.58
+lzh-Hant/standard: {王}{至}{于}{鄭}。
+= 王~2:nsubj 至 于 鄭
+
+# s.cv05.59
+lzh-Hant/standard: {父}{遽}{至}。
+= 父~3:nsubj 遽 至
+
+# s.cv05.60
+lzh-Hant/standard: {若}{父}{歸}，{吾}{往}{市}。
+= 若.if 父~3:nsubj 歸 吾~5:nsubj 往 市
+
+# s.cv05.61
+lzh-Hant/standard: {王}{方}{至}。
+= 王~3:nsubj 方.just 至
+
+# s.cv05.62
+lzh-Hant/standard: {父}{殆}{至}{矣}。
+= 父~3:nsubj 殆.prob 至 矣
+
+# s.cv05.63
+lzh-Hant/standard: {市}{中}{有}{馬}{焉}。
+= 市 中 有 馬~3:obj 焉.there
+
+# lzh.story.buying-shoes#0
+lzh-Hant/standard: {鄭}{人}{有}{且}{置}{履}{者}，
+= 鄭 人~3:nsubj 有 且 置 履~5:obj 者
+
+# lzh.story.buying-shoes#1
+lzh-Hant/standard: {先}{自}{度}{其}{足}，{而}{置}{之}{其}{坐}。
+= 先 自.self~3:nsubj 度.duo 其 足.foot~3:obj 而 置 之 其 坐~7:obj
+
+# lzh.story.buying-shoes#4
+lzh-Hant/standard: {已}{得}{履}，{乃}{曰}：
+= 已 得 履~2:obj 乃 曰
+
+# lzh.story.buying-shoes#5
+lzh-Hant/standard: 「{吾}{忘}{持}{度}。」
+= 吾~2:nsubj 忘 持 度~3:obj
+
+# lzh.story.buying-shoes#7
+lzh-Hant/standard: {及}{反}，{市}{罷}，{遂}{不}{得}{履}。
+= 及 反 市 罷 遂 不 得 履~7:obj
+
+# lzh.story.buying-shoes#9
+lzh-Hant/standard: {人}{曰}：
+= 人~2:nsubj 曰
+
+# lzh.story.buying-shoes#10
+lzh-Hant/standard: 「{何}{不}{試}{之}{以}{足}？」
+= 何~3:nsubj 不 試 之 以 足.foot
+
+# lzh.story.buying-shoes#12
+lzh-Hant/standard: 「{寧}{信}{度}，{無}{自}{信}{也}。」
+= 寧 信 度~2:obj 無.neg 自.self~6:nsubj 信 也
+
+# s.cv06.1
+lzh-Hant/standard: {江}{也}。
+= 江 也
+
+# s.cv06.2
+lzh-Hant/standard: {有}{舟}{於}{江}{上}。
+= 有 舟~1:obj 於 江 上
+
+# s.cv06.3
+lzh-Hant/standard: {王}{過}{宋}。
+= 王~2:nsubj 過 宋~2:obj
+
+# s.cv06.4
+lzh-Hant/standard: {有}{過}{於}{江}{上}{者}。
+= 有 過 於 江 上 者
+
+# s.cv06.5
+lzh-Hant/standard: {江}{中}{有}{魚}。
+= 江 中 有 魚~3:obj
+
+# s.cv06.6
+lzh-Hant/standard: {投}{之}{江}{中}。
+= 投 之 江 中
+
+# s.cv06.7
+lzh-Hant/standard: {王}{投}{之}{於}{江}。
+= 王~2:nsubj 投 之 於 江
+
+# s.cv06.8
+lzh-Hant/standard: {嬰兒}{也}。
+= 嬰兒 也
+
+# s.cv06.9
+lzh-Hant/standard: {嬰兒}{啼}。
+= 嬰兒~2:nsubj 啼
+
+# s.cv06.10
+lzh-Hant/standard: {父}{引}{其}{子}。
+= 父~2:nsubj 引 其 子~2:obj
+
+# s.cv06.11
+lzh-Hant/standard: {方}{引}{嬰兒}。
+= 方.just 引 嬰兒~2:obj
+
+# s.cv06.12
+lzh-Hant/standard: {欲}{投}{之}{江}{中}。
+= 欲 投 之 江 中
+
+# s.cv06.13
+lzh-Hant/standard: {見}{人}{方}{引}{嬰兒}{而}{欲}{投}{之}{江}{中}。
+= 見 人>1:obj 方.just 引 嬰兒>4:obj 而 欲 投 之 江 中
+
+# s.cv06.14
+lzh-Hant/standard: {人}{問}{其}{故}。
+= 人~2:nsubj 問 其 故
+
+# s.cv06.15
+lzh-Hant/standard: {魚}{游}{於}{江}。
+= 魚~2:nsubj 游 於 江
+
+# s.cv06.16
+lzh-Hant/standard: {吾}{不}{善}{游}。
+= 吾~3:nsubj 不 善 游
+
+# s.cv06.17
+lzh-Hant/standard: {此}{其}{父}{善}{游}。
+= 此>4:nsubj:outer 其 父>4:nsubj 善 游
+
+# s.cv06.18
+lzh-Hant/standard: {其}{父}{雖}{善}{游}，{其}{子}{豈}{遽}{善}{游}{哉}？
+= 其 父~4:nsubj 雖 善 游 其 子~10:nsubj 豈 遽 善 游 哉
+
+# s.cv06.19
+lzh-Hant/standard: {以}{此}{任}{物}。
+= 以 此 任 物~3:obj
+
+# s.cv06.20
+lzh-Hant/standard: {此}{悖}{矣}。
+= 此~2:nsubj 悖 矣
+
+# s.cv06.21
+lzh-Hant/standard: {以}{此}{任}{物}，{亦}{必}{悖}{矣}。
+= 以 此 任 物>3:obj 亦 必 悖 矣
+
+# s.cv06.22
+lzh-Hant/standard: {江}{中}{有}{舟}。
+= 江 中 有 舟~3:obj
+
+# s.cv06.23
+lzh-Hant/standard: {江}{中}{有}{魚}{焉}。
+= 江 中 有 魚~3:obj 焉.there
+
+# s.cv06.26
+lzh-Hant/standard: {吾}{能}{游}。
+= 吾~2:nsubj 能 游
+
+# s.cv06.27
+lzh-Hant/standard: {嬰兒}{不}{能}{游}。
+= 嬰兒~3:nsubj 不 能 游
+
+# lzh.story.father-swims-well#0
+lzh-Hant/standard: {有}{過}{於}{江}{上}{者}，
+= 有 過 於 江 上 者
+
+# lzh.story.father-swims-well#1
+lzh-Hant/standard: {見}{人}{方}{引}{嬰兒}{而}{欲}{投}{之}{江}{中}，
+= 見 人>1:obj 方.just 引 嬰兒>4:obj 而 欲 投 之 江 中
+
+# lzh.story.father-swims-well#3
+lzh-Hant/standard: {人}{問}{其}{故}，{曰}：
+= 人~2:nsubj 問 其>4:nmod:poss 故 曰
+
+# lzh.story.father-swims-well#4
+lzh-Hant/standard: 「{此}{其}{父}{善}{游}。」
+= 此>4:nsubj:outer 其 父>4:nsubj 善 游
+
+# s.cv07.1
+lzh-Hant/standard: {趙高}，{小人}{也}。
+= 趙高 小人 也
+
+# s.cv07.2
+lzh-Hant/standard: {丞相}{也}。
+= 丞相 也
+
+# s.cv07.3
+lzh-Hant/standard: {趙高}，{丞相}{也}。
+= 趙高 丞相 也
+
+# s.cv07.4
+lzh-Hant/standard: {二世}，{王}{也}。
+= 二世 王 也
+
+# s.cv07.5
+lzh-Hant/standard: {趙高}{欲}{為}{亂}。
+= 趙高~2:nsubj 欲 為 亂~3:obj
+
+# s.cv07.6
+lzh-Hant/standard: {群臣}{皆}{來}。
+= 群臣~3:nsubj 皆 來
+
+# s.cv07.7
+lzh-Hant/standard: {群臣}{不}{聽}。
+= 群臣~3:nsubj 不 聽
+
+# s.cv07.8
+lzh-Hant/standard: {恐}{王}{不}{聽}。
+= 恐 王>4:nsubj 不 聽
+
+# s.cv07.9
+lzh-Hant/standard: {恐}{群臣}{不}{聽}。
+= 恐 群臣>4:nsubj 不 聽
+
+# s.cv07.10
+lzh-Hant/standard: {驗}{也}。
+= 驗 也
+
+# s.cv07.11
+lzh-Hant/standard: {先}{設}{驗}。
+= 先 設 驗~2:obj
+
+# s.cv07.12
+lzh-Hant/standard: {乃}{先}{設}{驗}。
+= 乃 先 設 驗~3:obj
+
+# s.cv07.13
+lzh-Hant/standard: {趙高}{欲}{為}{亂}，{恐}{群臣}{不}{聽}。
+= 趙高~2:nsubj 欲 為 亂~3:obj 恐 群臣>8:nsubj 不 聽
+
+# s.cv07.14
+lzh-Hant/standard: {鹿}{也}。
+= 鹿 也
+
+# s.cv07.15
+lzh-Hant/standard: {馬}{也}。
+= 馬 也
+
+# s.cv07.16
+lzh-Hant/standard: {持}{鹿}{而}{來}。
+= 持 鹿>1:obj 而 來
+
+# s.cv07.17
+lzh-Hant/standard: {獻}{之}{於}{王}。
+= 獻 之 於 王
+
+# s.cv07.18
+lzh-Hant/standard: {持}{鹿}{獻}{於}{二世}。
+= 持 鹿~1:obj 獻 於 二世
+
+# s.cv07.19
+lzh-Hant/standard: {謂}{鹿}{為}{馬}。
+= 謂 鹿>1:obj 為 馬~3:obj
+
+# s.cv07.20
+lzh-Hant/standard: {子}{誤}{矣}。
+= 子.you 誤 矣
+
+# s.cv07.21
+lzh-Hant/standard: {丞相}{誤}{邪}？
+= 丞相 誤 邪
+
+# s.cv07.22
+lzh-Hant/standard: {左右}{皆}{笑}。
+= 左右~3:nsubj 皆 笑
+
+# s.cv07.23
+lzh-Hant/standard: {問}{左右}。
+= 問 左右~1:obj
+
+# s.cv07.24
+lzh-Hant/standard: {或}{默}。
+= 或~2:nsubj 默
+
+# s.cv07.25
+lzh-Hant/standard: {群臣}{皆}{默}。
+= 群臣~3:nsubj 皆 默
+
+# s.cv07.26
+lzh-Hant/standard: {小人}{阿順}{王}。
+= 小人~2:nsubj 阿順 王~2:obj
+
+# s.cv07.27
+lzh-Hant/standard: {或}{言}{馬}{以}{阿順}{趙高}。
+= 或~2:nsubj 言 馬 以 阿順 趙高~5:obj
+
+# s.cv07.28
+lzh-Hant/standard: {或}{言}{鹿}。
+= 或~2:nsubj 言 鹿
+
+# s.cv07.29
+lzh-Hant/standard: {高}，{丞相}{也}。
+= 高 丞相 也
+
+# s.cv07.30
+lzh-Hant/standard: {國}{有}{法}。
+= 國~2:nsubj 有 法~2:obj
+
+# s.cv07.31
+lzh-Hant/standard: {中}{之}{以}{法}。
+= 中.hit 之 以 法
+
+# s.cv07.32
+lzh-Hant/standard: {陰}{中}{之}。
+= 陰 中.hit 之
+
+# s.cv07.33
+lzh-Hant/standard: {高}{因}{陰}{中}{諸}{言}{鹿}{者}{以}{法}。
+= 高~4:nsubj 因 陰 中.hit 諸 言 鹿~4:obj 者 以 法
+
+# s.cv07.34
+lzh-Hant/standard: {群臣}{皆}{畏}{之}。
+= 群臣~3:nsubj 皆 畏 之
+
+# s.cv07.35
+lzh-Hant/standard: {後}{群臣}{皆}{畏}{高}。
+= 後 群臣~4:nsubj 皆 畏 高~4:obj
+
+# s.cv07.37
+lzh-Hant/standard: {鹿}{非}{馬}{也}。
+= 鹿 非 馬 也
+
+# s.cv07.38
+lzh-Hant/standard: {此}{鹿}{也}。
+= 此 鹿 也
+
+# s.cv07.39
+lzh-Hant/standard: {是}{非}{鹿}{也}。
+= 是 非 鹿 也
+
+# s.cv07.42
+lzh-Hant/standard: {王}{問}{之}，{群臣}{弗}{對}。
+= 王~2:nsubj 問 之~6:nsubj 群臣~2:obj 弗 對
+
+# s.cv07.43
+lzh-Hant/standard: {王}{曾}{不}{聽}。
+= 王~4:nsubj 曾 不 聽
+
+# s.cv07.44
+lzh-Hant/standard: {王}{尚}{不}{聽}。
+= 王~4:nsubj 尚 不 聽
+
+# s.cv07.45
+lzh-Hant/standard: {二世}{曰}：「{此}{鹿}{也}。」
+= 二世~2:nsubj 曰 此 鹿 也
+
+# s.cv07.46
+lzh-Hant/standard: {此}{鹿}{與}？
+= 此 鹿 與.yu
+
+# s.cv07.47
+lzh-Hant/standard: {群臣}{曰}：「{否}。」
+= 群臣~2:nsubj 曰 否
+
+# s.cv07.48
+lzh-Hant/standard: {否}，{此}{鹿}{也}。
+= 否 此 鹿 也
+
+# s.cv07.49
+lzh-Hant/standard: {王}{與}{群臣}{言}。
+= 王 與 群臣 言
+
+# s.cv07.50
+lzh-Hant/standard: {王}{及}{群臣}{皆}{默}。
+= 王 及 群臣 皆 默
+
+# s.cv07.51
+lzh-Hant/standard: {雖然}，{王}{不}{聽}。
+= 雖然 王~4:nsubj 不 聽
+
+# s.cv07.52
+lzh-Hant/standard: {鹿}{大}{於}{馬}。
+= 鹿~2:nsubj 大 於 馬
+
+# s.cv07.53
+lzh-Hant/standard: {王}{問}{於}{群臣}。
+= 王~2:nsubj 問 於 群臣
+
+# s.cv07.54
+lzh-Hant/standard: {山}{中}{有}{鹿}{焉}。
+= 山 中 有 鹿~3:obj 焉.there
+
+# s.cv07.55
+lzh-Hant/standard: {王}{前}{有}{鹿}。
+= 王 前 有 鹿~3:obj
+
+# s.cv07.56
+lzh-Hant/standard: {王}{得}{鹿}。
+= 王~2:nsubj 得 鹿~2:obj
+
+# s.cv07.57
+lzh-Hant/standard: {群臣}{不}{敢}{言}。
+= 群臣~4:nsubj 不 敢 言
+
+# s.cv07.58
+lzh-Hant/standard: {王}{宜}{聽}{之}。
+= 王~3:nsubj 宜 聽 之
+
+# s.cv07.59
+lzh-Hant/standard: {王}{當}{聽}{群臣}。
+= 王~3:nsubj 當 聽 群臣~3:obj
+
+# s.cv07.60
+lzh-Hant/standard: {趙高}{使}{群臣}{言}{鹿}。
+= 趙高~2:nsubj 使 群臣>2:obj 言 鹿
+
+# s.cv07.61
+lzh-Hant/standard: {群臣}{莫}{敢}{言}。
+= 群臣~4:nsubj 莫 敢 言
+
+# s.cv07.62
+lzh-Hant/standard: {群臣}{咸}{默}。
+= 群臣~3:nsubj 咸 默
+
+# s.cv07.63
+lzh-Hant/standard: {王}{悉}{聽}{之}。
+= 王~3:nsubj 悉 聽 之
+
+# s.cv07.64
+lzh-Hant/standard: {此}{是}{鹿}。
+= 此 是.cop 鹿
+
+# s.cv07.65
+lzh-Hant/standard: {夫}{鹿}{非}{馬}{也}。
+= 夫.fu 鹿 非 馬 也
+
+# s.cv07.66
+lzh-Hant/standard: {群臣}{相}{視}。
+= 群臣~3:nsubj 相 視
+
+# s.cv07.67
+lzh-Hant/standard: {是}{鹿}{與}？
+= 是 鹿 與.yu
+
+# lzh.story.deer-horse#0
+lzh-Hant/standard: {趙高}{欲}{為}{亂}，{恐}{群臣}{不}{聽}，
+= 趙高~2:nsubj 欲 為 亂~3:obj 恐 群臣>8:nsubj 不 聽
+
+# lzh.story.deer-horse#1
+lzh-Hant/standard: {乃}{先}{設}{驗}，
+= 乃 先 設 驗~3:obj
+
+# lzh.story.deer-horse#2
+lzh-Hant/standard: {持}{鹿}{獻}{於}{二世}，{曰}：
+= 持 鹿~1:obj 獻 於 二世 曰
+
+# lzh.story.deer-horse#3
+lzh-Hant/standard: 「{馬}{也}。」
+= 馬 也
+
+# lzh.story.deer-horse#5
+lzh-Hant/standard: {二世}{笑}{曰}：
+= 二世~2:nsubj 笑 曰
+
+# lzh.story.deer-horse#6
+lzh-Hant/standard: 「{丞相}{誤}{邪}？{謂}{鹿}{為}{馬}。」
+= 丞相~4:nsubj 誤 邪 謂 鹿>4:obj 為 馬~6:obj
+
+# lzh.story.deer-horse#7
+lzh-Hant/standard: {問}{左右}，
+= 問 左右~1:obj
+
+# lzh.story.deer-horse#8
+lzh-Hant/standard: {左右}{或}{默}，
+= 左右~3:nsubj 或 默
+
+# lzh.story.deer-horse#9
+lzh-Hant/standard: {或}{言}{馬}{以}{阿順}{趙高}，{或}{言}{鹿}。
+= 或~2:nsubj 言 馬 以 阿順 趙高>5:obj 或~8:nsubj 言 鹿
+
+# s.cv08.1
+lzh-Hant/standard: {鳥}{飛}。
+= 鳥~2:nsubj 飛
+
+# s.cv08.2
+lzh-Hant/standard: {鳥}{飛}{於}{山}{上}。
+= 鳥~2:nsubj 飛 於 山 上
+
+# s.cv08.3
+lzh-Hant/standard: {鳥}{飛}{絕}。
+= 鳥~2:nsubj 飛 絕
+
+# s.cv08.4
+lzh-Hant/standard: {千}{山}{鳥}{飛}{絕}。
+= 千 山 鳥~4:nsubj 飛 絕
+
+# s.cv08.5
+lzh-Hant/standard: {徑}{也}。
+= 徑 也
+
+# s.cv08.6
+lzh-Hant/standard: {此}{人}{之}{蹤}{也}。
+= 此 人 之.de 蹤 也
+
+# s.cv08.7
+lzh-Hant/standard: {人}{蹤}{滅}。
+= 人 蹤~3:nsubj 滅
+
+# s.cv08.8
+lzh-Hant/standard: {萬}{徑}{人}{蹤}{滅}。
+= 萬 徑 人 蹤~5:nsubj 滅
+
+# s.cv08.9
+lzh-Hant/standard: {翁}{也}。
+= 翁 也
+
+# s.cv08.10
+lzh-Hant/standard: {江}{上}{有}{孤}{舟}。
+= 江 上 有 孤 舟~3:obj
+
+# s.cv08.11
+lzh-Hant/standard: {翁}{有}{蓑笠}。
+= 翁~2:nsubj 有 蓑笠~2:obj
+
+# s.cv08.12
+lzh-Hant/standard: {孤}{舟}{蓑笠}{翁}。
+= 孤 舟 蓑笠 翁
+
+# s.cv08.13
+lzh-Hant/standard: {翁}{釣}{於}{江}。
+= 翁~2:nsubj 釣 於 江
+
+# s.cv08.14
+lzh-Hant/standard: {獨}{釣}。
+= 獨 釣
+
+# s.cv08.15
+lzh-Hant/standard: {雪}{也}。
+= 雪 也
+
+# s.cv08.16
+lzh-Hant/standard: {江}{寒}{矣}。
+= 江~2:nsubj 寒 矣
+
+# s.cv08.17
+lzh-Hant/standard: {獨}{釣}{寒}{江}{雪}。
+= 獨 釣 寒 江 雪~2:obj
+
+# s.cv08.18
+lzh-Hant/standard: {山}{寒}{矣}。
+= 山~2:nsubj 寒 矣
+
+# s.cv08.19
+lzh-Hant/standard: {雪}{滅}{人}{蹤}。
+= 雪~2:nsubj 滅 人 蹤
+
+# s.cv08.20
+lzh-Hant/standard: {翁}{獨}{行}。
+= 翁~3:nsubj 獨 行
+
+# s.cv08.21
+lzh-Hant/standard: {鳥}{皆}{飛}{矣}。
+= 鳥~3:nsubj 皆 飛 矣
+
+# s.cv08.22
+lzh-Hant/standard: {翁}{釣}{魚}。
+= 翁~2:nsubj 釣 魚~2:obj
+
+# s.cv08.23
+lzh-Hant/standard: {江}{中}{無}{舟}。
+= 江 中 無 舟~3:obj
+
+# s.cv08.24
+lzh-Hant/standard: {翁}{不}{歸}。
+= 翁~3:nsubj 不 歸
+
+# s.cv08.25
+lzh-Hant/standard: {翁}{非}{王}{也}。
+= 翁 非 王 也
+
+# s.cv08.26
+lzh-Hant/standard: {翁}{釣}{之}。
+= 翁~2:nsubj 釣 之
+
+# s.cv08.28
+lzh-Hant/standard: {徑}{上}{無}{人}。
+= 徑 上 無 人~3:obj
+
+# s.cv08.29
+lzh-Hant/standard: {翁}{釣}{魚}{二}。
+= 翁~2:nsubj 釣 魚~2:obj 二
+
+# s.cv08.31
+lzh-Hant/standard: {翁}{曰}：「{善}。」
+= 翁~2:nsubj 曰 善
+
+# s.cv08.32
+lzh-Hant/standard: {翁}{以}{蓑笠}{釣}。
+= 翁~4:nsubj 以 蓑笠 釣
+
+# s.cv08.33
+lzh-Hant/standard: {翁}{釣}{而}{歸}。
+= 翁~2:nsubj 釣 而 歸
+
+# s.cv08.34
+lzh-Hant/standard: {翁}{曰}：「{然}。」
+= 翁~2:nsubj 曰 然
+
+# s.cv08.35
+lzh-Hant/standard: {翁}{孤}，{然而}{樂}。
+= 翁~2:nsubj 孤 然而 樂
+
+# s.cv08.36
+lzh-Hant/standard: {翁}{自}{江}{上}{來}。
+= 翁~5:nsubj 自 江 上 來
+
+# s.cv08.37
+lzh-Hant/standard: {鳥}{從}{山}{中}{飛}。
+= 鳥~5:nsubj 從.from 山 中 飛
+
+# s.cv08.38
+lzh-Hant/standard: {翁}{若}{鳥}。
+= 翁~2:nsubj 若 鳥~2:obj
+
+# s.cv08.39
+lzh-Hant/standard: {山}{上}{有}{雪}。
+= 山 上 有 雪~3:obj
+
+# s.cv08.40
+lzh-Hant/standard: {翁}{坐}{於}{山}{下}。
+= 翁 坐 於 山 下
+
+# s.cv08.41
+lzh-Hant/standard: {舟}{中}{有}{翁}。
+= 舟 中 有 翁~3:obj
+
+# s.cv08.42
+lzh-Hant/standard: {翁}{得}{魚}。
+= 翁~2:nsubj 得 魚~2:obj
+
+# s.cv08.43
+lzh-Hant/standard: {翁}{欲}{歸}。
+= 翁~2:nsubj 欲 歸
+
+# s.cv08.44
+lzh-Hant/standard: {釣}{者}{翁}{也}。
+= 釣 者 翁 也
+
+# s.cv08.45
+lzh-Hant/standard: {翁}{自}{笑}。
+= 翁~3:nsubj 自.self 笑
+
+# s.cv08.46
+lzh-Hant/standard: {唯}{翁}{不}{歸}。
+= 唯 翁~4:nsubj 不 歸
+
+# s.cv08.47
+lzh-Hant/standard: {翁}{又}{釣}。
+= 翁~3:nsubj 又 釣
+
+# s.cv08.48
+lzh-Hant/standard: {雪}{甚}{寒}。
+= 雪~3:nsubj 甚 寒
+
+# s.cv08.49
+lzh-Hant/standard: {翁}{遽}{歸}。
+= 翁~3:nsubj 遽 歸
+
+# s.cv08.50
+lzh-Hant/standard: {彼}{是}{翁}。
+= 彼 是.cop 翁
+
+# s.cv08.51
+lzh-Hant/standard: {翁}{歸}{于}{江}{上}。
+= 翁~2:nsubj 歸 于 江 上
+
+# s.cv08.52
+lzh-Hant/standard: {使}{翁}{知}{之}，{必}{笑}。
+= 使.if 翁~3:nsubj 知 之~6:nsubj 必 笑
+
+# s.cv08.53
+lzh-Hant/standard: {若}{雪}{至}，{則}{歸}。
+= 若.if 雪~3:nsubj 至 則 歸
+
+# s.cv08.54
+lzh-Hant/standard: {翁}{方}{釣}。
+= 翁~3:nsubj 方.just 釣
+
+# s.cv08.55
+lzh-Hant/standard: {翁}{殆}{歸}{矣}。
+= 翁~3:nsubj 殆.prob 歸 矣
+
+# lzh.story.river-snow#0
+lzh-Hant/standard: {江}{雪}
+= 江 雪
+
+# lzh.story.river-snow#1
+lzh-Hant/standard: {千}{山}{鳥}{飛}{絕}，
+= 千 山 鳥~4:nsubj 飛 絕
+
+# lzh.story.river-snow#4
+lzh-Hant/standard: {孤}{舟}{蓑笠}{翁}，
+= 孤 舟 蓑笠 翁

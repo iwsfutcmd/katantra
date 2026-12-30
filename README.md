@@ -59,7 +59,7 @@ model from reference grammars, and REVIEW in the data marks what waits for a dec
 
 - `languages/`: the grammars, in YAML (`vocalizations/`, where a language has it, gives its words' vowel marks as Nabu's course writes them; the built grammar files do not carry it). `schemes/`: ways to write a reading, and how it is said. `keyboards/`: where keys are. `characters/`: tables of Chinese characters, and each script's full stop. `numbers/`: number words, 0 to 100. `words/`: lists of words, with counts, spellings and translations. `transforms/`: script to script, in CLDR's format. `schemas/`: what they may say. `vectors/`: what they must give. `languages/<lang>/notes/`: how the rules were settled (`rules.md`), and what they give, laid out for a reviewer.
 - `engine/`: the TypeScript engine. `python/`: the reader. `tables.yaml`: words the tables leave out.
-- `tools/`: what builds, checks and copies. `tests/schemas/`: what each schema must take and refuse.
+- `tools/`: what builds, checks and copies. `tests/schemas/`: what each schema must take and refuse. `texts/`: sentences the rules are held to, which do not ship.
 - `spec/`: what the data means, enough to write an engine in another language. `docs/plan.md`: what comes next.
 
 Comments speak of Nabu, where this began: spec/README.md says what its words mean here.
@@ -98,5 +98,6 @@ Say too if you changed it. Data made by others keeps its own licence, in folders
 | `numbers/` | CC BY-SA 4.0, much of it from Wiktionary; some from CLDR (Unicode-3.0) |
 | `words/` | as each list says: CC BY-SA 4.0, CC BY 4.0 |
 | `transforms/` | Unicode-3.0 |
+| `texts/` (not shipped) | CC BY-SA 4.0 |
 
 The engine holds `unicode-segmenter` (MIT) and says so where it does.

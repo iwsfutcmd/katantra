@@ -134,7 +134,7 @@ for (const path of tracked) {
 }
 
 const INVISIBLE = /[\u0000-\u0008\u000B-\u001F\u007F-\u009F\u00AD\u061C\u180E\u200B-\u200F\u202A-\u202E\u2060-\u2064\u2066-\u2069\uFEFF]/u;
-for (const path of ["languages", "schemes", "keyboards", "characters", "numbers", "words", "schemas", "vectors", "spec", "engine/src", "tools"].flatMap(walk)) {
+for (const path of ["languages", "schemes", "keyboards", "characters", "numbers", "words", "schemas", "vectors", "texts", "spec", "engine/src", "tools"].flatMap(walk)) {
   readFileSync(join(ROOT, path), "utf8").split("\n").forEach((line, i) => {
     // Joiners inside a word of running prose (a Persian example in a comment or a note) are its spelling, not data.
     const prose = /^\s*(?:- )?notes?:/u.test(line) ? 0 : line.lastIndexOf("# ");
