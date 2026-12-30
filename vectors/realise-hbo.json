@@ -6801,7 +6801,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "צֹעֲקִ֫+ים",
+     "form": "צֹעֲקִ֫+ימ",
      "status": "given",
      "steps": [
       {
@@ -7926,7 +7926,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "טוֹבִ֫+ים",
+     "form": "טוֹבִ֫+ימ",
      "status": "given",
      "steps": [
       {
@@ -8111,7 +8111,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "הַ+יּוֹ֫ם",
+     "form": "הַ+יּוֹ֫מ",
      "status": "given",
      "steps": [
       {
@@ -8263,7 +8263,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "הָ+אָ֫רֶץ",
+     "form": "הָ+אָ֫רֶצ",
      "status": "given",
      "steps": [
       {
@@ -8301,7 +8301,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "הֶ+הָרִ֫+ים",
+     "form": "הֶ+הָרִ֫+ימ",
      "status": "given",
      "steps": [
       {
@@ -8470,7 +8470,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "וִ+י+חֻנֶּ֫++ךָּ",
+     "form": "וִ+י+חֻנֶּ֫++כָּ",
      "status": "given",
      "steps": [
       {
@@ -8709,7 +8709,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "מִ+מִּצְרַ֫יִם",
+     "form": "מִ+מִּצְרַ֫יִמ",
      "status": "given",
      "steps": [
       {
@@ -8836,7 +8836,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "אַ+רְאֶ֫++ךָּ",
+     "form": "אַ+רְאֶ֫++כָּ",
      "status": "given",
      "steps": [
       {
@@ -9096,7 +9096,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "שְׁמַרְ+תֶּ֫ם",
+     "form": "שְׁמַרְ+תֶּ֫מ",
      "status": "given",
      "steps": [
       {
@@ -9131,7 +9131,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "שְׁמַרְ+תֶּ֫ן",
+     "form": "שְׁמַרְ+תֶּ֫נ",
      "status": "given",
      "steps": [
       {
@@ -9421,7 +9421,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "שְׁמוּרִ֫+ים",
+     "form": "שְׁמוּרִ֫+ימ",
      "status": "given",
      "steps": [
       {
@@ -9559,7 +9559,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "וּ+שְׁמַרְ+תֶּ֫ם",
+     "form": "וּ+שְׁמַרְ+תֶּ֫מ",
      "status": "given",
      "steps": [
       {
@@ -9599,7 +9599,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "וּ+שְׁמַרְ+תֶּ֫ן",
+     "form": "וּ+שְׁמַרְ+תֶּ֫נ",
      "status": "given",
      "steps": [
       {
@@ -10023,7 +10023,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "אֹתְ+ךָ֫",
+     "form": "אֹתְ+כָ֫",
      "status": "given",
      "steps": [
       {
@@ -10085,7 +10085,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "אֶתְ+כֶ֫ם",
+     "form": "אֶתְ+כֶ֫מ",
      "status": "given",
      "steps": [
       {
@@ -10116,7 +10116,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "אֹתָ֫+ם",
+     "form": "אֹתָ֫+מ",
      "status": "given",
      "steps": [
       {
@@ -10178,7 +10178,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "בָ֫+ם",
+     "form": "בָ֫+מ",
      "status": "given",
      "steps": [
       {
@@ -10209,7 +10209,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "מֶ֫לֶך",
+     "form": "מֶ֫לֶכ",
      "status": "given",
      "steps": []
     }
@@ -10303,7 +10303,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "נַפְשְׁ+ךָ֫",
+     "form": "נַפְשְׁ+כָ֫",
      "status": "given",
      "steps": [
       {
@@ -10338,7 +10338,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "דְבָרִ֫+ים",
+     "form": "דְבָרִ֫+ימ",
      "status": "given",
      "steps": [
       {
@@ -10411,7 +10411,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "רָעָ+תָ֫+ם",
+     "form": "רָעָ+תָ֫+מ",
      "status": "given",
      "steps": [
       {
@@ -10693,7 +10693,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "אֵלֶ֫י+ךָ",
+     "form": "אֵלֶ֫י+כָ",
      "status": "given",
      "steps": [
       {
@@ -10728,7 +10728,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "אֲלֵי+הֶ֫ם",
+     "form": "אֲלֵי+הֶ֫מ",
      "status": "given",
      "steps": [
       {
@@ -10841,7 +10841,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "עֲלֵי+הֶ֫ם",
+     "form": "עֲלֵי+הֶ֫מ",
      "status": "given",
      "steps": [
       {
@@ -10911,7 +10911,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "אַחֲרָ֫יִ+ך",
+     "form": "אַחֲרָ֫יִ+כ",
      "status": "given",
      "free": [
       "אַחֲרֵי"
@@ -10949,7 +10949,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "עִםְּ+ךָ֫",
+     "form": "עִמְּ+כָ֫",
      "status": "given",
      "steps": [
       {
@@ -10984,7 +10984,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "עִםָּ+הֶ֫ם",
+     "form": "עִמָּ+הֶ֫מ",
      "status": "given",
      "steps": [
       {
@@ -11147,7 +11147,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "מִ+תּוֹ֫ך",
+     "form": "מִ+תּוֹ֫כ",
      "status": "given",
      "steps": [
       {
@@ -11227,7 +11227,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "אִםּ+וֹ֫",
+     "form": "אִמּ+וֹ֫",
      "status": "given",
      "steps": [
       {
@@ -11307,7 +11307,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "בִתְּ+ךָ֫",
+     "form": "בִתְּ+כָ֫",
      "status": "listed",
      "steps": [
       {
@@ -11383,7 +11383,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "הֶ+הָרִ֫+ים",
+     "form": "הֶ+הָרִ֫+ימ",
      "status": "given",
      "steps": [
       {
@@ -11425,7 +11425,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "דְבָרֶ֫+י+ךָ",
+     "form": "דְבָרֶ֫+י+כָ",
      "status": "given",
      "steps": [
       {
@@ -11509,7 +11509,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "בָנֶ֫י+ךָ",
+     "form": "בָנֶ֫י+כָ",
      "status": "listed",
      "steps": [
       {
@@ -11552,7 +11552,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "רַגְלֶ֫+י+ךָ",
+     "form": "רַגְלֶ֫+י+כָ",
      "status": "given",
      "steps": [
       {
@@ -11646,7 +11646,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "אִםֶּ֫+ךָ",
+     "form": "אִמֶּ֫+כָ",
      "status": "given",
      "steps": [
       {
@@ -11726,7 +11726,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "מוֹלַדְתְּ+ךָ֫",
+     "form": "מוֹלַדְתְּ+כָ֫",
      "status": "given",
      "steps": [
       {
@@ -11765,7 +11765,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "עֲבָדִ֫+ים",
+     "form": "עֲבָדִ֫+ימ",
      "status": "given",
      "steps": [
       {
@@ -11803,7 +11803,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "נְעָלֶ֫+י+ךָ",
+     "form": "נְעָלֶ֫+י+כָ",
      "status": "given",
      "steps": [
       {
@@ -11842,7 +11842,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "רַגְלַ֫+יִם",
+     "form": "רַגְלַ֫+יִמ",
      "status": "given",
      "steps": [
       {
@@ -11876,7 +11876,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "יְבִמְתֵּ֫+ך",
+     "form": "יְבִמְתֵּ֫+כ",
      "status": "given",
      "steps": [
       {
@@ -11956,7 +11956,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "עֵיןָ֫+י+ו",
+     "form": "עֵינָ֫+י+ו",
      "status": "given",
      "steps": [
       {
@@ -11994,7 +11994,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "בְןִ֫+י",
+     "form": "בְנִ֫+י",
      "status": "given",
      "steps": [
       {
@@ -12036,7 +12036,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "בִןְ+ךָ֫",
+     "form": "בִנְ+כָ֫",
      "status": "given",
      "steps": [
       {
@@ -12085,7 +12085,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "שְׁםֶ֫+ךָ",
+     "form": "שְׁמֶ֫+כָ",
      "status": "given",
      "steps": [
       {
@@ -12127,7 +12127,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "רֵעֲ+ךָ֫",
+     "form": "רֵעֲ+כָ֫",
      "status": "given",
      "steps": [
       {
@@ -12162,7 +12162,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "שְׁכֶ֫םָ+ה",
+     "form": "שְׁכֶ֫מָ+ה",
      "status": "given",
      "steps": [
       {
@@ -12232,7 +12232,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "גְמַלִּ֫+ים",
+     "form": "גְמַלִּ֫+ימ",
      "status": "given",
      "steps": [
       {
@@ -12589,7 +12589,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "יְ+סַגֶּרְ+ךָ֫",
+     "form": "יְ+סַגֶּרְ+כָ֫",
      "status": "given",
      "steps": [
       {
@@ -12633,7 +12633,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "וְ+אֶ+שְׁלָחֲ+ךָ֫",
+     "form": "וְ+אֶ+שְׁלָחֲ+כָ֫",
      "status": "given",
      "steps": [
       {
@@ -12681,7 +12681,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "וּ+בְ+שָׁכְבְּ+ךָ֫",
+     "form": "וּ+בְ+שָׁכְבְּ+כָ֫",
      "status": "given",
      "steps": [
       {
@@ -13541,7 +13541,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "אֱלֹהַ֫יִ+ך",
+     "form": "אֱלֹהַ֫יִ+כ",
      "status": "given",
      "steps": [
       {
@@ -13846,7 +13846,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "וְ+אֶ+עֶשְׂ+ךָ֫",
+     "form": "וְ+אֶ+עֶשְׂ+כָ֫",
      "status": "given",
      "steps": [
       {
@@ -13887,7 +13887,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "בְ+שִׁבְתְּ+ךָ֫",
+     "form": "בְ+שִׁבְתְּ+כָ֫",
      "status": "given",
      "steps": [
       {
@@ -14004,7 +14004,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "וְ+שִׁנַּנְ+תָּ֫+ם",
+     "form": "וְ+שִׁנַּנְ+תָּ֫+מ",
      "status": "given",
      "steps": [
       {
@@ -14232,7 +14232,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "לְמַ֫עַן",
+     "form": "לְמַ֫עַנ",
      "status": "given"
     }
    },
@@ -14263,7 +14263,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "בַ++גָּ֫ן",
+     "form": "בַ++גָּ֫נ",
      "status": "given",
      "steps": [
       {
@@ -14309,7 +14309,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "אָבִ֫+י+ךָ",
+     "form": "אָבִ֫+י+כָ",
      "status": "given",
      "steps": [
       {
@@ -14468,7 +14468,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "לָ֫+ךְ",
+     "form": "לָ֫+כְ",
      "status": "given",
      "steps": [
       {
@@ -14795,7 +14795,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "שְׁנֵי+הֶ֫ם",
+     "form": "שְׁנֵי+הֶ֫מ",
      "status": "given",
      "steps": [
       {
@@ -14861,7 +14861,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "אֲחֵרִ֫+ים",
+     "form": "אֲחֵרִ֫+ימ",
      "status": "given",
      "steps": [
       {
@@ -14998,7 +14998,7 @@
      "form": "אֵינֶ֫++נּוּ",
      "status": "given",
      "free": [
-      "אֵין"
+      "אֵינ"
      ],
      "steps": [
       {
@@ -15151,7 +15151,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "יִ+שְׁמְרֶ֫+ךָ",
+     "form": "יִ+שְׁמְרֶ֫+כָ",
      "status": "given",
      "steps": [
       {
@@ -15188,7 +15188,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "בֵיתֶ֫+ךָ",
+     "form": "בֵיתֶ֫+כָ",
      "status": "given",
      "steps": [
       {
@@ -15343,7 +15343,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "יַ+אֲרִיכ+וּ֫+ן",
+     "form": "יַ+אֲרִיכ+וּ֫+נ",
      "status": "given",
      "steps": [
       {
@@ -15383,7 +15383,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "יִ+שְׁמְע+וּ֫+ן",
+     "form": "יִ+שְׁמְע+וּ֫+נ",
      "status": "given",
      "steps": [
       {
@@ -15423,7 +15423,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "תְ+מִיתִ֫+י+ן",
+     "form": "תְ+מִיתִ֫+י+נ",
      "status": "given",
      "steps": [
       {
@@ -15498,7 +15498,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "הַ+פְּלִשְׁתִּ֫י+ם",
+     "form": "הַ+פְּלִשְׁתִּ֫י+מ",
      "status": "given",
      "steps": [
       {
@@ -15536,7 +15536,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "הָ+עִבְרִ֫י+ם",
+     "form": "הָ+עִבְרִ֫י+מ",
      "status": "given",
      "steps": [
       {
@@ -15571,7 +15571,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "עֲץֵ֫+י",
+     "form": "עֲצֵ֫+י",
      "status": "given",
      "steps": [
       {
@@ -15703,7 +15703,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "מַלְךֵ֫+י",
+     "form": "מַלְכֵ֫+י",
      "status": "given",
      "steps": [
       {
@@ -15753,7 +15753,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "מַלְךֵ+י+הֶ֫ם",
+     "form": "מַלְכֵ+י+הֶ֫מ",
      "status": "given",
      "steps": [
       {
@@ -15803,7 +15803,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "דִבְרֵ+י+הֶ֫ם",
+     "form": "דִבְרֵ+י+הֶ֫מ",
      "status": "given",
      "steps": [
       {
@@ -15853,7 +15853,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "בְנֵי+הֶ֫ם",
+     "form": "בְנֵי+הֶ֫מ",
      "status": "listed",
      "steps": [
       {
@@ -16077,7 +16077,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "מַלְךּ+וֹ֫",
+     "form": "מַלְכּ+וֹ֫",
      "status": "given",
      "steps": [
       {
@@ -16122,7 +16122,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "אֶ+שְׁלָחֲ+ךָ֫",
+     "form": "אֶ+שְׁלָחֲ+כָ֫",
      "status": "given",
      "steps": [
       {
@@ -16164,7 +16164,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "בָא+תֶ֫ם",
+     "form": "בָא+תֶ֫מ",
      "status": "given",
      "steps": [
       {
@@ -16320,7 +16320,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "יִ+שְׁמָרְ+ךָ֫",
+     "form": "יִ+שְׁמָרְ+כָ֫",
      "status": "given",
      "steps": [
       {
@@ -16361,7 +16361,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "הָ+אָ֫רְץָ+ה",
+     "form": "הָ+אָ֫רְצָ+ה",
      "status": "given",
      "steps": [
       {
@@ -16443,7 +16443,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "יָדַ֫+יִם",
+     "form": "יָדַ֫+יִמ",
      "status": "given",
      "steps": []
     }
@@ -16472,7 +16472,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "יְדֵ+י+הֶ֫ם",
+     "form": "יְדֵ+י+הֶ֫מ",
      "status": "given",
      "steps": [
       {
@@ -16619,7 +16619,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "עִםָּ֫+ךְ",
+     "form": "עִמָּ֫+כְ",
      "status": "given",
      "steps": [
       {
@@ -16741,7 +16741,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "נְתָנָ֫+ם",
+     "form": "נְתָנָ֫+מ",
      "status": "given",
      "steps": [
       {
@@ -16860,7 +16860,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "נְתָנְ+ךָ֫",
+     "form": "נְתָנְ+כָ֫",
      "status": "given",
      "steps": [
       {
@@ -17118,7 +17118,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "וַ+יִּ+תְּנֵ֫+ם",
+     "form": "וַ+יִּ+תְּנֵ֫+מ",
      "status": "given",
      "steps": [
       {
@@ -17480,7 +17480,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "לְ+הָרְגֶ֫+ךָ",
+     "form": "לְ+הָרְגֶ֫+כָ",
      "status": "given",
      "steps": [
       {
@@ -17552,7 +17552,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "שָׂדְ+ךָ֫",
+     "form": "שָׂדְ+כָ֫",
      "status": "given",
      "steps": [
       {
@@ -17593,7 +17593,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "שָׂדֶ֫+ךָ",
+     "form": "שָׂדֶ֫+כָ",
      "status": "given",
      "steps": [
       {
@@ -17631,7 +17631,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "שָׂדֵ֫+ך",
+     "form": "שָׂדֵ֫+כ",
      "status": "given",
      "steps": [
       {
@@ -17847,7 +17847,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "מִקְנֵ+כֶ֫ם",
+     "form": "מִקְנֵ+כֶ֫מ",
      "status": "given",
      "steps": [
       {
@@ -17923,7 +17923,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "מִקְנֵי+הֶ֫ם",
+     "form": "מִקְנֵי+הֶ֫מ",
      "status": "given",
      "steps": [
       {
@@ -18000,7 +18000,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "רוּחֲ+ךָ֫",
+     "form": "רוּחֲ+כָ֫",
      "status": "given",
      "steps": [
       {
@@ -18042,7 +18042,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "כֹחֲ+כֶ֫ם",
+     "form": "כֹחֲ+כֶ֫מ",
      "status": "given",
      "steps": [
       {
@@ -18081,7 +18081,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "אֲדַמְדֶּ֫םֶ+ת",
+     "form": "אֲדַמְדֶּ֫מֶ+ת",
      "status": "given",
      "steps": [
       {
@@ -18141,7 +18141,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "הֶ+עָרִ֫ים",
+     "form": "הֶ+עָרִ֫ימ",
      "status": "listed",
      "steps": [
       {
@@ -18182,7 +18182,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "בֶ++עָרִ֫ים",
+     "form": "בֶ++עָרִ֫ימ",
      "status": "listed",
      "steps": [
       {
@@ -18224,7 +18224,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "הָ+עָ֫ם",
+     "form": "הָ+עָ֫מ",
      "status": "given",
      "steps": [
       {
@@ -18269,7 +18269,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "הָ+עָ֫יִן",
+     "form": "הָ+עָ֫יִנ",
      "status": "given",
      "steps": [
       {
@@ -18466,7 +18466,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "אִשְׁתְּ+ךָ֫",
+     "form": "אִשְׁתְּ+כָ֫",
      "status": "listed",
      "steps": [
       {
@@ -18810,7 +18810,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "לַ+אדוֹןִ֫+י",
+     "form": "לַ+אדוֹנִ֫+י",
      "status": "given",
      "steps": [
       {
@@ -18859,7 +18859,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "וַ+אדוֹןִ֫+י",
+     "form": "וַ+אדוֹנִ֫+י",
      "status": "given",
      "steps": [
       {
@@ -18951,7 +18951,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "אֶ+עֶזְבֶ֫+ךָ",
+     "form": "אֶ+עֶזְבֶ֫+כָ",
      "status": "given",
      "steps": [
       {
@@ -19033,7 +19033,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "כֻלָּ֫+ם",
+     "form": "כֻלָּ֫+מ",
      "status": "given",
      "steps": [
       {
@@ -19156,7 +19156,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "הֲמִ+תֶּ֫ם",
+     "form": "הֲמִ+תֶּ֫מ",
      "status": "given",
      "steps": [
       {
@@ -19198,7 +19198,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "הֲשִׁיבֹ+תֶ֫ם",
+     "form": "הֲשִׁיבֹ+תֶ֫מ",
      "status": "given",
      "steps": [
       {
@@ -19465,7 +19465,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "צְבָאֲ+ךָ֫",
+     "form": "צְבָאֲ+כָ֫",
      "status": "given",
      "steps": [
       {
@@ -19510,7 +19510,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "וּ+נְתָנָ֫+ם",
+     "form": "וּ+נְתָנָ֫+מ",
      "status": "given",
      "steps": [
       {
@@ -19555,7 +19555,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "וּ+נְתַ+תִּ֫י+ם",
+     "form": "וּ+נְתַ+תִּ֫י+מ",
      "status": "given",
      "steps": [
       {
@@ -19649,7 +19649,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "נְתַ+תִּ֫י+ך",
+     "form": "נְתַ+תִּ֫י+כ",
      "status": "given",
      "steps": [
       {
@@ -19772,7 +19772,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "צִוְּ+ךָ֫",
+     "form": "צִוְּ+כָ֫",
      "status": "given",
      "steps": [
       {
@@ -19915,7 +19915,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "הֶרְאָ֫+ם",
+     "form": "הֶרְאָ֫+מ",
      "status": "given",
      "steps": [
       {
@@ -20029,7 +20029,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "בֵרַכְ+ךָ֫",
+     "form": "בֵרַכְ+כָ֫",
      "status": "given",
      "steps": [
       {
@@ -20070,7 +20070,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "יְלָדַ֫+תְ+ךָ",
+     "form": "יְלָדַ֫+תְ+כָ",
      "status": "given",
      "steps": [
       {
@@ -20156,7 +20156,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "בְ+צֵאתָ֫+ם",
+     "form": "בְ+צֵאתָ֫+מ",
      "status": "given",
      "steps": [
       {
@@ -20465,7 +20465,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "שָׁמְעֲ+כֶ֫ם",
+     "form": "שָׁמְעֲ+כֶ֫מ",
      "status": "given",
      "steps": [
       {
@@ -20509,7 +20509,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "יְ+בִיאֲ+ךָ֫",
+     "form": "יְ+בִיאֲ+כָ֫",
      "status": "given",
      "steps": [
       {
@@ -20645,7 +20645,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "אֶ+עֶזְבֶ֫++ךָּ",
+     "form": "אֶ+עֶזְבֶ֫++כָּ",
      "status": "given",
      "steps": [
       {
@@ -20733,7 +20733,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "יִ+שְׁאָלְ+ךָ֫",
+     "form": "יִ+שְׁאָלְ+כָ֫",
      "status": "given",
      "steps": [
       {
@@ -21603,7 +21603,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "הֱיִי+תֶ֫ם",
+     "form": "הֱיִי+תֶ֫מ",
      "status": "given",
      "steps": [
       {
@@ -21660,7 +21660,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "וִ+הְיִי+תֶ֫ם",
+     "form": "וִ+הְיִי+תֶ֫מ",
      "status": "given",
      "steps": [
       {
@@ -23456,7 +23456,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "וְ+הַעֲלִי+תֶ֫ם",
+     "form": "וְ+הַעֲלִי+תֶ֫מ",
      "status": "given",
      "steps": [
       {
@@ -24229,7 +24229,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "יִ+ירָא+וּ֫+ךָ",
+     "form": "יִ+ירָא+וּ֫+כָ",
      "status": "given",
      "steps": [
       {
@@ -24239,7 +24239,7 @@
      ],
      "allomorphs": [
       "lexeme:mp.verb|form=ـוּ",
-      "lexeme:sfx-2ms|form=ךָ֤"
+      "lexeme:sfx-2ms|form=כָ֤"
      ],
      "morphs": [
       {
@@ -24502,7 +24502,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "וְ+הַעֲלִי+תִ֫י+ךָ",
+     "form": "וְ+הַעֲלִי+תִ֫י+כָ",
      "status": "given",
      "steps": [
       {
@@ -24516,7 +24516,7 @@
      ],
      "allomorphs": [
       "lexeme:perf-1cs|else",
-      "lexeme:sfx-2ms|form=ךָ֤"
+      "lexeme:sfx-2ms|form=כָ֤"
      ],
      "morphs": [
       {
@@ -24784,7 +24784,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "וַ+יְ+בִיא+וּ֫+ם",
+     "form": "וַ+יְ+בִיא+וּ֫+מ",
      "status": "given",
      "steps": [
       {
@@ -24986,7 +24986,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "בְהֵמ+וֹתֶ֫י+ךָ",
+     "form": "בְהֵמ+וֹתֶ֫י+כָ",
      "status": "given",
      "steps": [
       {
@@ -25163,7 +25163,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "דְבָרְ+ךָ֫",
+     "form": "דְבָרְ+כָ֫",
      "status": "given",
      "steps": [
       {

@@ -48,6 +48,10 @@
   the reading already pins. Where a rule must tell them apart (the dagesh lene) it reads the vowel before: a shewa
   after a short vowel is silent. A word's last consonant is bare. `long` makes a bare yod, he or alef after a vowel
   a vowel letter (no shewa before a suffix: קָרָאתָ).
+- **No form writes a final letter** (the owner, 2026-12-30, Nabu's #780): the lexicon, the allomorphs, the rules and the
+  notation's sets write כ מ נ פ צ wherever they stand (אָדָמ), and `spell` makes the last letter of a word its final form. So
+  leaving that one rule out gives what a learner who does not know it writes, for every word alike. `NLAB`, the letters
+  that are not labials, held ם and ף, which no word begins with: they are gone, not turned into מ and פ.
 - **Left to the spelling** (each profile's `spell`): final letter forms; the shewa under a final kaf and under the
   last letter of a final cluster (not a quiescent alef: גַּיְא); the furtive patah (JM § 21c); the dagesh lene of a
   begadkefat that begins a word (a form writes ב first, never בּ). The carrier (U+0640) is never written.
@@ -440,7 +444,7 @@ it takes the stress marks off what it matched, so the stress rule places the str
   and the dual are one closed syllable with patah, the second vowel a shewa (a hataf after a guttural: נַפְשִׁי,
   נַעֲלְךָ, רַגְלַיִם, מוֹלַדְתְּךָ; JM § 96A, Lambdin § 92); the plural is CəCāC- (עֲבָדִים, נְעָלֶיךָ). A begadkefat
   after the closed syllable takes dagesh lene (`rule:hbo-dagesh-lene`), a final ך or ף made medial too (מַלְכּוֹ,
-  כַּסְפּוֹ: the class `BGD` holds the final forms, #382). **segolate-i** (שֵׁבֶט, יְבֶמֶת) closes with
+  כַּסְפּוֹ: the class `BGD` holds kaf and pe, #382). **segolate-i** (שֵׁבֶט, יְבֶמֶת) closes with
   hireq (יְבִמְתֵּךְ). אִשָּׁה has the class for its suffixed stem, that of אֵ֫שֶׁת (אִשְׁתִּי, אִשְׁתְּךָ, אִשְׁתּוֹ; § 99, #584). The dual's -áyim is an allomorph after these classes and after **diphthong**.
 - **diphthong** before an ending (`rule:hbo-diphthong`): -ay- is ê, -āwe- is ô (בֵּיתוֹ, עֵינָיו; § 96Af).
 - **short-tsere** (בֵּן, שֵׁם; § 96Ab): the tsere reduces before an ending (בְּנִי, שְׁמֶךָ), and is hireq in a closed

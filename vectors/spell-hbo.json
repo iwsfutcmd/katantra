@@ -6,7 +6,7 @@
    "op": "spell",
    "args": {
     "orthography": "hbo-Hebr/tiberian",
-    "form": "אָדָם"
+    "form": "אָדָמ"
    },
    "expected": {
     "spelling": "אדם"
@@ -18,7 +18,7 @@
    "op": "spell",
    "args": {
     "orthography": "hbo-Hebr/tiberian",
-    "form": "שֵׁםִ+י"
+    "form": "שֵׁמִ+י"
    },
    "expected": {
     "spelling": "שמי"
@@ -78,7 +78,7 @@
    "op": "spell",
    "args": {
     "orthography": "hbo-Hebr/tiberian",
-    "form": "שֵׁםִ+י",
+    "form": "שֵׁמִ+י",
     "layer": "vocalized"
    },
    "expected": {
@@ -104,7 +104,7 @@
    "op": "spell",
    "args": {
     "orthography": "hbo-Hebr/tiberian",
-    "form": "חֹשֶׁך",
+    "form": "חֹשֶׁכ",
     "layer": "vocalized"
    },
    "expected": {

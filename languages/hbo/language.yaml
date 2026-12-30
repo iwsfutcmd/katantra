@@ -377,13 +377,13 @@ notation:
     AER: "[אער]"
     HH: "[הח]"
     # Letters that take a dagesh forte (not the gutturals or resh), and the begadkefat.
-    NG: "[בגדזטיכלמנספצקשתךםןףץ]"
+    NG: "[בגדזטיכלמנספצקשת]"
     # Every letter but the gutturals (resh with them).
-    NGU: "[בגדוזטיכלמנסעפצקרשתךםןףץ]"
-    BGD: "[בגדכךפףת]"
+    NGU: "[בגדוזטיכלמנסעפצקרשת]"
+    BGD: "[בגדכפת]"
     LAB: "[במפ]"
     # Every letter but the labials.
-    NLAB: "[אגדהוזחטיכךלםןנסעףצץקרשת]"
+    NLAB: "[אגדהוזחטיכלנסעצקרשת]"
     BKL: "[בכל]"
     TN: "[תנ]"
     Y: "[י]"
@@ -394,11 +394,11 @@ notation:
     GF: "[חע]"
     HE: "[ה]"
     # A consonant that closes a syllable at a word's end (not a vowel letter).
-    CLOSE: "[בגדזחטכלמנסעפצקרשתךםןףץ]"
+    CLOSE: "[בגדזחטכלמנסעפצקרשת]"
     # A shin or sin dot alone: a final שׁ or שׂ closes a syllable too ({CLOSE}{SDOT}: אִישׁ, אִישִׁי).
     SDOT: "[{\u05C1} {\u05C2}]"
     # Every letter but yod.
-    NY: "[א-טך-ת]"
+    NY: "[א-טכ-ת]"
     # A letter's marks: each point with or without a dagesh and a shin or sin dot (a pattern matches marks
     # exactly). FULL a full vowel, SHORT a short one (hiriq, segol, patah, qibbuts: a shewa after it is silent),
     # ANYV any point, SHVND a shewa on a letter that is not doubled, FULLND a full vowel on a letter that is not doubled
@@ -1134,8 +1134,8 @@ phonology:
 # The directional -â: its qamets on the word's last consonant, unstressed (הָעִירָה, שְׁכֶ֫מָה, תַּרְשִׁ֫ישָׁה: JM § 93c;
 # REVIEW). A final שׁ or שׂ keeps its dot.
 # After -ayim the helping hiriq goes: מִצְרַ֫יְמָה, הַשָּׁמַ֫יְמָה (JM § 93c). REVIEW
-- {id: 'rule:hbo-directional', branch: ending, when: {with: ['lexeme:dir']}, find: "י\u05B4ם+ה", at: end, to: "י\u05B0מ\u05B8\u05A4+ה"}
-- {id: 'rule:hbo-directional', branch: ending, when: {with: ['lexeme:dir']}, find: "י\u05B4ם\u05B0+ה", at: end, to: "י\u05B0מ\u05B8\u05A4+ה"}
+- {id: 'rule:hbo-directional', branch: ending, when: {with: ['lexeme:dir']}, find: "י\u05B4מ+ה", at: end, to: "י\u05B0מ\u05B8\u05A4+ה"}
+- {id: 'rule:hbo-directional', branch: ending, when: {with: ['lexeme:dir']}, find: "י\u05B4מ\u05B0+ה", at: end, to: "י\u05B0מ\u05B8\u05A4+ה"}
 - {id: 'rule:hbo-directional', branch: ending, when: {with: ['lexeme:dir']}, find: "{CLOSE}\u05B0+ה", at: end, to: "{CLOSE}\u05B8\u05A4+ה"}
 - {id: 'rule:hbo-directional', branch: ending, when: {with: ['lexeme:dir']}, find: "ש\u05C1+ה", at: end, to: "ש\u05B8\u05C1\u05A4+ה"}
 - {id: 'rule:hbo-directional', branch: ending, when: {with: ['lexeme:dir']}, find: "ש\u05C2+ה", at: end, to: "ש\u05B8\u05C2\u05A4+ה"}
@@ -1185,7 +1185,7 @@ phonology:
 # Before a suffix that begins with a consonant (-ḵā, -ḵem), a verb's last guttural takes hataf patah and the patah before
 # it, now open and pretonic, lengthens (וְאֶשְׁלָחֲךָ: JM § 22b, 69): before dagesh lene, which the hataf's open syllable
 # keeps from the suffix's kaf.
-- {id: 'rule:hbo-heavy-suffix', branch: guttural, when: {pos: VERB}, find: "{L}{PAT}{G}*+", before: "[ךכ]*", to: "{L}\u05B8{G}\u05B2+"}
+- {id: 'rule:hbo-heavy-suffix', branch: guttural, when: {pos: VERB}, find: "{L}{PAT}{G}*+", before: "כ*", to: "{L}\u05B8{G}\u05B2+"}
 # So the perfect's 3ms before -ḵā, its first vowel reduced: נְתָנְךָ, עֲזָרְךָ (2 Chr 2:10, Is 44:2: JM § 61d, 62). REVIEW
 - {id: 'rule:hbo-pretonic', branch: lengthening, when: {pos: VERB, with: ['lexeme:perf-3ms', 'lexeme:sfx-2ms']}, find: "{L}{PAT}", after: [".{SHV}", ".{HPA}"], before: ".{SHVND}+", to: "{L}\u05B8"}
 # A begadkefat after a silent shewa (after a short vowel) has its dagesh lene: יִשְׁכַּב, שָׁמַרְתָּ, לִשְׁתּוֹת (JM § 19);
@@ -1205,7 +1205,7 @@ phonology:
 - {id: 'rule:hbo-guttural', branch: qamets, when: {pos: VERB}, find: "{G}\u05BB", before: ["{NGU}\u05B5\u05BC", "{NGU}\u05BC+ו\u05BC"], to: "{G}\u05B8"}
 # The energic nun (lexeme:energic) goes into the suffix's first letter (JM § 61f, 102k): -en-ḵā is -ekkā (אַרְאֶךָּ,
 # יְחֻנֶּךָּ), -en-nî -ennî (הִנֶּנִּי), and the he of -en-hû goes into the nun: -ennû (אֵינֶנּוּ, מִמֶּנּוּ).
-- {id: 'rule:hbo-energic', branch: kaf, when: {with: ['lexeme:energic']}, find: "{N}{SHV}+ך\u05B8", to: "+ך\u05B8\u05BC"}
+- {id: 'rule:hbo-energic', branch: kaf, when: {with: ['lexeme:energic']}, find: "{N}{SHV}+כ\u05B8", to: "+כ\u05B8\u05BC"}
 - {id: 'rule:hbo-energic', branch: nun, when: {with: ['lexeme:energic']}, find: "{N}{SHV}+נ\u05B4", to: "+נ\u05B4\u05BC"}
 - {id: 'rule:hbo-energic', branch: he, when: {with: ['lexeme:energic']}, find: "{N}{SHV}+ה\u05BC", to: "+נ\u05B8\u05BCה"}  # -ennāh: אֶתְּנֶנָּה (1 Sm 18:21). REVIEW (#1)
 - {id: 'rule:hbo-energic', branch: he, when: {with: ['lexeme:energic']}, find: "{N}{SHV}+ה", to: "+נ\u05BC"}
@@ -1222,14 +1222,14 @@ phonology:
 # A perfect's ending before an object suffix is the old one: her -â is -at, which keeps the stress (יְלָדַתְךָ, אֲכָלַתְהוּ), so that the
 # suffix's own closed syllable is short (-atam, -ateḵ) and the he of -āh goes into its t (-attâ); -tem is -tû (הֶעֱלִיתֻנוּ, Nu 20:5):
 # JM §§ 62-62a. REVIEW (#1)
-- {id: 'rule:hbo-perfect-suffix', branch: at, when: {pos: VERB, notClass: iii-he, with: ['lexeme:perf-3fs']}, find: "{L}{QAM}+ה+ם", to: "{L}\u05B8\u05AB+ת\u05B7+ם"}
-- {id: 'rule:hbo-perfect-suffix', branch: at, when: {pos: VERB, notClass: iii-he, with: ['lexeme:perf-3fs']}, find: "{L}{QAM}+ה+ך\u05B8", to: "{L}\u05B7\u05AB+ת\u05B0+ך\u05B8"}
-- {id: 'rule:hbo-perfect-suffix', branch: at, when: {pos: VERB, notClass: iii-he, with: ['lexeme:perf-3fs']}, find: "{L}{QAM}+ה+ך", to: "{L}\u05B7\u05AB+ת\u05B6+ך"}
+- {id: 'rule:hbo-perfect-suffix', branch: at, when: {pos: VERB, notClass: iii-he, with: ['lexeme:perf-3fs']}, find: "{L}{QAM}+ה+מ", to: "{L}\u05B8\u05AB+ת\u05B7+מ"}
+- {id: 'rule:hbo-perfect-suffix', branch: at, when: {pos: VERB, notClass: iii-he, with: ['lexeme:perf-3fs']}, find: "{L}{QAM}+ה+כ\u05B8", to: "{L}\u05B7\u05AB+ת\u05B0+כ\u05B8"}
+- {id: 'rule:hbo-perfect-suffix', branch: at, when: {pos: VERB, notClass: iii-he, with: ['lexeme:perf-3fs']}, find: "{L}{QAM}+ה+כ", to: "{L}\u05B7\u05AB+ת\u05B6+כ"}
 - {id: 'rule:hbo-perfect-suffix', branch: at, when: {pos: VERB, notClass: iii-he, with: ['lexeme:perf-3fs']}, find: "{L}{QAM}+ה+ה\u05BC", to: "{L}\u05B7\u05AB+ת\u05B8\u05BC+ה"}
 - {id: 'rule:hbo-perfect-suffix', branch: at, when: {pos: VERB, notClass: iii-he, with: ['lexeme:perf-3fs']}, find: "{L}{QAM}+ה+נ", to: "{L}\u05B7\u05AB+ת\u05B0+נ"}
 - {id: 'rule:hbo-perfect-suffix', branch: at, when: {pos: VERB, notClass: iii-he, with: ['lexeme:perf-3fs']}, find: "{L}{QAM}+ה+נ\u05B4", to: "{L}\u05B7\u05AB+ת\u05B0+נ\u05B4"}
 - {id: 'rule:hbo-perfect-suffix', branch: at, when: {pos: VERB, notClass: iii-he, with: ['lexeme:perf-3fs']}, find: "{L}{QAM}+ה+הו\u05BC", to: "{L}\u05B7\u05AB+ת\u05B0+הו\u05BC"}
-- {id: 'rule:hbo-perfect-suffix', branch: tu, when: {pos: VERB, with: ['lexeme:perf-2mp']}, find: "ת\u05B6ם{ANYV}+", to: "תו\u05BC+"}
+- {id: 'rule:hbo-perfect-suffix', branch: tu, when: {pos: VERB, with: ['lexeme:perf-2mp']}, find: "ת\u05B6מ{ANYV}+", to: "תו\u05BC+"}
 - {id: 'rule:hbo-feminine-suffix', branch: suffix, when: {pos: NOUN, feats: {Number: Sing}}, find: "{L}{QAM}ה{ANYV}+", to: "{L}ת{ANYV}+"}
 - {id: 'rule:hbo-feminine-suffix', branch: suffix, when: {pos: NOUN, feats: {Number: Sing}}, find: "{L}{QAM}ה+ו\u05B9", to: "{L}ת+ו\u05B9"}
 - {id: 'rule:hbo-feminine-suffix', branch: suffix, when: {pos: NOUN, feats: {Number: Sing}}, find: "{L}{QAM}+ה{ANYV}+", to: "{L}+ת{ANYV}+"}
@@ -1237,22 +1237,22 @@ phonology:
 # A noun in -eh (מִקְנֶה, שָׂדֶה) loses it before a suffix that begins with a vowel (שָׂדִי, מִקְנֵהוּ); before -hem its -ê is written
 # with yod, as the plural's (the "apparent plural": מִקְנֵיהֶם, מַרְאֵיהֶם, מִשְׁתֵּיהֶם: JM § 96Bf, 96Ce, paradigm 20). REVIEW
 - {id: 'rule:hbo-iii-he-noun', branch: suffix, when: {pos: NOUN, feats: {Number: Sing}}, find: "{L}{SEG}ה{ANYV}+", to: "{L}{ANYV}+"}
-- {id: 'rule:hbo-iii-he-noun', branch: apparent-plural, when: {pos: NOUN, feats: {Number: Sing}}, find: "{L}{SEG}ה+ה{SEG}ם", to: "{L}\u05B5י+ה{SEG}ם"}
+- {id: 'rule:hbo-iii-he-noun', branch: apparent-plural, when: {pos: NOUN, feats: {Number: Sing}}, find: "{L}{SEG}ה+ה{SEG}מ", to: "{L}\u05B5י+ה{SEG}מ"}
 # The feminine's -â gives way to the plural's -ôṯ (JM § 90; P5).
 - {id: 'rule:hbo-feminine-plural', branch: plural, when: {pos: NOUN}, find: ".{QAM}ה+ו\u05B9ת", at: end, to: ".∅+ו\u05B9ת"}
 - {id: 'rule:hbo-feminine-plural', branch: plural, when: {pos: NOUN}, find: ".{QAM}ה+ו\u05B9ת\u05B7י", to: ".∅+ו\u05B9ת\u05B7י"}
 - {id: 'rule:hbo-feminine-plural', branch: plural, when: {pos: ADJ}, find: ".{QAM}ה+ו\u05B9ת", at: end, to: ".∅+ו\u05B9ת"}
 # In pause, -ḵā after a shewa is -éḵā, its stress on the helping segol (עַבְדֶּ֫ךָ beside עַבְדְּךָ: JM § 32; REVIEW).
 # In pause a light preposition's -ḵā is -āḵ (לְךָ, לָ֑ךְ; אֹתְךָ, אֹתָ֑ךְ: JM § 103d, P20).
-- {id: 'rule:hbo-pause', branch: akh, when: {context: pause, pos: ADP, class: light-prep}, find: "{L}{SHV}+ך{QAM}", at: end, to: "{L}\u05B8\u05AB+ך\u05B0"}
+- {id: 'rule:hbo-pause', branch: akh, when: {context: pause, pos: ADP, class: light-prep}, find: "{L}{SHV}+כ{QAM}", at: end, to: "{L}\u05B8\u05AB+כ\u05B0"}
 # A verb's -éḵā begins with a vowel, so its stem is the one before a vowel: the imperfect's o reduced (וְיִשְׁמְרֶ֫ךָ,
 # Nu 6:24; as יִשְׁמְרֵנִי: JM § 61-62).
 # So a geminate preposition's doubled letter (עִמָּ֑ךְ beside עִמְּךָ: JM § 103d, i). REVIEW
-- {id: 'rule:hbo-pause', branch: akh, when: {context: pause, pos: ADP, class: geminate-prep}, find: "{L}\u05B0\u05BC+ך{QAM}", at: end, to: "{L}\u05B8\u05BC\u05AB+ך\u05B0"}
-- {id: 'rule:hbo-pause', branch: ekha-verb, when: {context: pause, pos: VERB}, find: "{L}{HOL}{L}{SHV}+ך{QAM}", at: end, to: "{L}\u05B0{L}\u05B6\u05AB+ך\u05B8"}
-- {id: 'rule:hbo-pause', branch: ekha, when: {context: pause}, find: "{L}{SHV}+ך{QAM}", at: end, to: "{L}\u05B6\u05AB+ך\u05B8"}
+- {id: 'rule:hbo-pause', branch: akh, when: {context: pause, pos: ADP, class: geminate-prep}, find: "{L}\u05B0\u05BC+כ{QAM}", at: end, to: "{L}\u05B8\u05BC\u05AB+כ\u05B0"}
+- {id: 'rule:hbo-pause', branch: ekha-verb, when: {context: pause, pos: VERB}, find: "{L}{HOL}{L}{SHV}+כ{QAM}", at: end, to: "{L}\u05B0{L}\u05B6\u05AB+כ\u05B8"}
+- {id: 'rule:hbo-pause', branch: ekha, when: {context: pause}, find: "{L}{SHV}+כ{QAM}", at: end, to: "{L}\u05B6\u05AB+כ\u05B8"}
 # The same at a lesser disjunctive, where the Codex writes it (`pause-minor`: בְּבֵיתֶ֫ךָ, Dt 6:7; וּמִשְׁעַנְתֶּ֫ךָ, Ps 23:4: JM § 32).
-- {id: 'rule:hbo-pause', branch: ekha, when: {context: pause-minor}, find: "{L}{SHV}+ך{QAM}", at: end, to: "{L}\u05B6\u05AB+ך\u05B8"}
+- {id: 'rule:hbo-pause', branch: ekha, when: {context: pause-minor}, find: "{L}{SHV}+כ{QAM}", at: end, to: "{L}\u05B6\u05AB+כ\u05B8"}
 # After the pause's -éḵā, whose vowel opens the syllable, so none there: שָׁכְבְּךָ (Dt 6:7) but לְהָרְגֶ֫ךָ (Gn 27:42), עָבְדֶ֫ךָ (Job 39:9).
 - {id: 'rule:hbo-dagesh-lene', branch: closed, when: {pos: VERB, feats: {VerbForm: Inf}}, find: "{BGD}\u05B0+", after: ".{QAM}{L}{SHVND}", to: "{BGD}\u05B0\u05BC+"}  # after the infinitive's qamets qatan, before a suffix that begins with a consonant: שָׁכְבְּךָ (Dt 6:7; JM § 49d); before a vowel the Codex writes none (לְעָזְבֵךְ, Ru 1:16; REVIEW)
 # The construct (JM §§ 92-97; Lambdin § 74): a word said with the next, unstressed of its own. Its plural's -îm and its
@@ -1261,10 +1261,10 @@ phonology:
 # shewa, a hataf before a shewa its full vowel (דִּבְרֵי, אַדְמַת). REVIEW.
 # The bound plural's -ay (and the dual's, a plural noun's of itself, the prepositions' אֲלֵי, עֲלֵי, אַחֲרֵי) before a pronoun:
 # one ending, its shapes sound's (JM § 94, P1; § 103m; ADR 0167). An -îm it stands on gives way to it. REVIEW.
-- {id: 'rule:hbo-ay', branch: im, when: {pos: NOUN, feats: {Definite: Cons}}, find: "{L}{HIR}ים{PAT}+י", to: "{L}\u05B7י"}
-- {id: 'rule:hbo-ay', branch: im, when: {pos: NOUN, feats: {Definite: Cons}}, find: "{L}{PATS}י{HIR}ם{PAT}+י", to: "{L}\u05B7י"}
-- {id: 'rule:hbo-ay', branch: segol, find: "{L}{PAT}+י+ך\u05B8", to: "{L}\u05B6+י+ך\u05B8"}
-- {id: 'rule:hbo-ay', branch: segol, find: "{L}{PAT}י+ך\u05B8", to: "{L}\u05B6י+ך\u05B8"}
+- {id: 'rule:hbo-ay', branch: im, when: {pos: NOUN, feats: {Definite: Cons}}, find: "{L}{HIR}ימ{PAT}+י", to: "{L}\u05B7י"}
+- {id: 'rule:hbo-ay', branch: im, when: {pos: NOUN, feats: {Definite: Cons}}, find: "{L}{PATS}י{HIR}מ{PAT}+י", to: "{L}\u05B7י"}
+- {id: 'rule:hbo-ay', branch: segol, find: "{L}{PAT}+י+כ\u05B8", to: "{L}\u05B6+י+כ\u05B8"}
+- {id: 'rule:hbo-ay', branch: segol, find: "{L}{PAT}י+כ\u05B8", to: "{L}\u05B6י+כ\u05B8"}
 - {id: 'rule:hbo-ay', branch: segol, find: "{L}{PAT}+י+ה\u05B8", to: "{L}\u05B6+י+ה\u05B8"}
 - {id: 'rule:hbo-ay', branch: segol, find: "{L}{PAT}י+ה\u05B8", to: "{L}\u05B6י+ה\u05B8"}
 - {id: 'rule:hbo-ay', branch: tsere, find: "{L}{PAT}+י+נ", to: "{L}\u05B5+י+נ"}
@@ -1275,10 +1275,10 @@ phonology:
 - {id: 'rule:hbo-ay', branch: tsere, find: "{L}{PAT}י+ה\u05B6", to: "{L}\u05B5י+ה\u05B6"}
 - {id: 'rule:hbo-ay', branch: qamets, find: "{L}{PAT}+י+ו", to: "{L}\u05B8\u05AB+י+ו"}
 - {id: 'rule:hbo-ay', branch: qamets, find: "{L}{PAT}י+ו", to: "{L}\u05B8\u05ABי+ו"}
-- {id: 'rule:hbo-ay', branch: hireq, find: "{L}{PAT}+י+ך", at: end, to: "{L}\u05B7\u05AB+י\u05B4+ך"}
+- {id: 'rule:hbo-ay', branch: hireq, find: "{L}{PAT}+י+כ", at: end, to: "{L}\u05B7\u05AB+י\u05B4+כ"}
 - {id: 'rule:hbo-ay', branch: once, find: "{L}{PAT}+י+י\u05B7", to: "{L}\u05B8+י\u05B7+"}
 - {id: 'rule:hbo-ay', branch: once, find: "{L}{PAT}+י+י", at: end, to: "{L}\u05B7+י+"}
-- {id: 'rule:hbo-ay', branch: hireq, find: "{L}{PAT}י+ך", at: end, to: "{L}\u05B7\u05ABי\u05B4+ך"}
+- {id: 'rule:hbo-ay', branch: hireq, find: "{L}{PAT}י+כ", at: end, to: "{L}\u05B7\u05ABי\u05B4+כ"}
 - {id: 'rule:hbo-ay', branch: once, find: "{L}{PAT}י+י\u05B7", to: "{L}\u05B8י\u05B7+"}
 - {id: 'rule:hbo-ay', branch: once, find: "{L}{PAT}י+י", at: end, to: "{L}\u05B7י+"}
 - {id: 'rule:hbo-ay', branch: once, when: {pos: NOUN}, find: "{L}{HIR}+י+י", at: end, to: "{L}\u05B4+י+"}
@@ -1312,7 +1312,7 @@ phonology:
 # A noun's last guttural has hataf patah, never a bare shewa, before -ḵā, -ḵem (רֵעֲךָ, רוּחֲךָ, זַרְעֲךָ), whatever vowel is
 # before it: its syllable is unstressed (JM §§ 21f, 22a-b). The Codex has no bare shewa there. REVIEW.
 - {id: 'rule:hbo-hataf', branch: guttural, when: {pos: NOUN}, find: "{G}{SHVND}+", to: "{G}\u05B2+"}
-- {id: 'rule:hbo-hataf', branch: guttural, when: {pos: VERB, feats: {VerbForm: Inf}}, find: "{G}{SHVND}+", before: "[כך]*", to: "{G}\u05B2+"}  # an infinitive's: שָׁמְעֲךָ, שָׁמְעֲכֶם (JM § 22b). REVIEW (#1)
+- {id: 'rule:hbo-hataf', branch: guttural, when: {pos: VERB, feats: {VerbForm: Inf}}, find: "{G}{SHVND}+", before: "כ*", to: "{G}\u05B2+"}  # an infinitive's: שָׁמְעֲךָ, שָׁמְעֲכֶם (JM § 22b). REVIEW (#1)
 # ברך's resh, its shewa after a long vowel and before the stress, is a hataf patah in most of the Codex's forms (בָּרֲכוּ, יְבָרֲכוּ, בֵּרֲכוֹ;
 # 70 : 26 with the shewa), and in no other verb's with a resh there (חֵרְפוּ, עָרְכוּ, דָּרְכוּ): JM § 9c3, p. 51. REVIEW (#29)
 - {id: 'rule:hbo-hataf', branch: resh, when: {pos: VERB, class: resh-hataf}, find: "ר\u05B0", after: [".{QAM}", ".{TSE}"], before: ["כ{FULLND}", "כו\u05B9", "כו\u05BC", "כ+ו\u05B9", "כ+ו\u05BC"], to: "ר\u05B2"}
@@ -1383,10 +1383,10 @@ phonology:
 # Before a suffix that begins with a consonant (-ḵā, -ḵem) the imperfect's last syllable is closed and unstressed: its
 # tsere is segol (יְבָרֶכְךָ, יְסַגֶּרְךָ: JM § 61d, 62; P2 p. 620); a guttural that closes it: rule:hbo-heavy-suffix|guttural,
 # before dagesh lene.
-- {id: 'rule:hbo-heavy-suffix', branch: patah, when: {pos: VERB, notClass: alef-e, with: ['lexeme:perf-3ms']}, find: "{L}{TSE}{L}*+", before: "[ךכ]*", to: "{L}\u05B7{L}+"}  # the perfect's: בֵּרַכְךָ (Dt 2:7); אֲהֵבְךָ keeps its own. REVIEW (#1)
-- {id: 'rule:hbo-heavy-suffix', branch: segol, when: {pos: VERB, notClass: alef-e}, find: "{L}{TSE}{L}*+", before: "[ךכ]*", to: "{L}\u05B6{L}+"}
+- {id: 'rule:hbo-heavy-suffix', branch: patah, when: {pos: VERB, notClass: alef-e, with: ['lexeme:perf-3ms']}, find: "{L}{TSE}{L}*+", before: "כ*", to: "{L}\u05B7{L}+"}  # the perfect's: בֵּרַכְךָ (Dt 2:7); אֲהֵבְךָ keeps its own. REVIEW (#1)
+- {id: 'rule:hbo-heavy-suffix', branch: segol, when: {pos: VERB, notClass: alef-e}, find: "{L}{TSE}{L}*+", before: "כ*", to: "{L}\u05B6{L}+"}
 # Its holem is a short o, qamets qatan (יִשְׁמָרְךָ, Nu 6:24: JM § 61d; P2 p. 620). REVIEW
-- {id: 'rule:hbo-heavy-suffix', branch: qamets, when: {pos: VERB, feats: {Aspect: Imp}}, find: "{L}{HOL}{L}*+", before: "[ךכ]*", to: "{L}\u05B8{L}+"}
+- {id: 'rule:hbo-heavy-suffix', branch: qamets, when: {pos: VERB, feats: {Aspect: Imp}}, find: "{L}{HOL}{L}*+", before: "כ*", to: "{L}\u05B8{L}+"}
 # Three syllables before the stress (the plural noun's heavy suffixes -êḵem, -êhem: the stem the construct's, JM § 94, 96;
 # Lambdin § 74), an open qamets or tsere reduces too, before the propretonic does: דִּבְרֵיהֶם, בְּנֵיהֶם. REVIEW.
 - {id: 'rule:hbo-reduction', branch: heavy, when: {pos: NOUN, notClass: qamets-kept}, beforeStress: 3, find: "{G}{QAM}", before: [".{FULL}", ".ו\u05B9", ".ו\u05BC"], to: "{G}\u05B2"}

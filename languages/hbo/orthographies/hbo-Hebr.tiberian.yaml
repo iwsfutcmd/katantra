@@ -94,8 +94,7 @@ spell:
     - {find: "\u05B4", after: "[א-ת][\u05BC\u05C1\u05C2]*", before: "[א-טך-ת]", to: "\u05B4", alternatives: [{id: plene, to: "\u05B4י"}]}
     - {find: "ת\u05BC\u05B8", before: "$", to: "ת\u05BC\u05B8", alternatives: [{id: plene-ta, to: "ת\u05BC\u05B8ה"}]}
     - {find: "[\u05B0-\u05BC\u05C1\u05C2\u0640]", to: ""}
-    # A final letter where a letter follows (a suffix joined), a medial one at a word's end.
-    - {find: "[ךםןףץ]", before: "[\u05B0-\u05C2]*[א-ת]", map: {ך: כ, ם: מ, ן: נ, ף: פ, ץ: צ}}
+    # A letter with a final form takes it at a word's end; the lexicon and the rules write the ordinary letter everywhere.
     - {find: "[כמנפצ]", after: "[א-ת][\u05B0-\u05C2]*", before: "[\u05B0-\u05C2]*$", map: {כ: ך, מ: ם, נ: ן, פ: ף, צ: ץ}}
 # Its other layers over the same text: a marked text, or a reading in a scheme (schemes/).
 layers:
@@ -117,8 +116,7 @@ layers:
       rules:
         # The stress marks (the notation's `stress`) are never written.
         - {find: "[\u05AB \u05A4]", to: ""}
-        # A final letter where a letter follows (a suffix joined), a medial one at a word's end.
-        - {find: "[ךםןףץ]", before: "[\u05B0-\u05C2]*[א-ת]", map: {ך: כ, ם: מ, ן: נ, ף: פ, ץ: צ}}
+        # A letter with a final form takes it at a word's end; the lexicon and the rules write the ordinary letter everywhere.
         - {find: "[כמנפצ]", after: "[א-ת][\u05B0-\u05C2]*", before: "[\u05B0-\u05C2]*$", map: {כ: ך, מ: ם, נ: ן, פ: ף, צ: ץ}}
         # The carrier is never written.
         - {find: "\u0640", to: ""}
