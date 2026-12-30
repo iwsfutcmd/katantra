@@ -99,6 +99,24 @@
     "rivals": null
    },
    "note": "No rule that says where it applies took anything."
+  },
+  {
+   "id": "spell/rivals/hbo-alternative",
+   "op": "spell",
+   "args": {
+    "orthography": "hbo-Hebr/tiberian",
+    "form": "יַאֲרִיכ+וּ+נ",
+    "rivals": "יארכון"
+   },
+   "expected": {
+    "rivals": [
+     {
+      "rule": "spell:hbo-Hebr/tiberian|find=[כמנפצ];after=[א-ת][ְ-ׂ]*;before=[ְ-ׂ]*$:נ",
+      "spelling": "יארכונ"
+     }
+    ]
+   },
+   "note": "Asked of one of the form's alternatives (the vowel letter not written), the rivals are that spelling's."
   }
  ]
 }
