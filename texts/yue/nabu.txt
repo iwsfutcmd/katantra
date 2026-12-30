@@ -1,0 +1,7857 @@
+% The sentences and stories of Nabu's course yue: CC BY-SA 4.0.
+% Written by Nabu's `nabu texts`, then `npm run texts -- --write` here.
+
+# s.1
+yue-Hant-HK/standard: {早晨}！
+yue-Latn/jyutping: {zou2 san4}!
+= 早晨
+
+# s.2
+yue-Hant-HK/standard: {你好}！
+yue-Latn/jyutping: {nei5 hou2}!
+= 你好
+
+# s.3
+yue-Hant-HK/standard: {唔該}！
+yue-Latn/jyutping: {m4 goi1}!
+= 唔該
+
+# s.4
+yue-Hant-HK/standard: {多謝}！
+yue-Latn/jyutping: {do1 ze6}!
+= 多謝
+
+# s.5
+yue-Hant-HK/standard: {拜拜}！
+yue-Latn/jyutping: {baai1 baai3}!
+= 拜拜
+
+# s.6
+yue-Hant-HK/standard: {早晨}{呀}！
+yue-Latn/jyutping: {zou2 san4} {aa3}!
+= 早晨 呀
+
+# s.7
+yue-Hant-HK/standard: {唔該}{晒}！
+yue-Latn/jyutping: {m4 goi1} {saai3}!
+= 唔該 晒
+
+# s.8
+yue-Hant-HK/standard: {係}！
+yue-Latn/jyutping: {hai6}!
+= 係
+
+# s.9
+yue-Hant-HK/standard: {唔}{係}。
+yue-Latn/jyutping: {m4} {hai6}.
+= 唔 係
+
+# s.10
+yue-Hant-HK/standard: {係}{我}。
+yue-Latn/jyutping: {hai6} {ngo5}.
+= 係 我
+
+# s.28
+yue-Hant-HK/standard: {係}{你}。
+yue-Latn/jyutping: {hai6} {nei5}.
+= 係 你
+
+# s.11
+yue-Hant-HK/standard: {係}{你}{呀}？
+yue-Latn/jyutping: {hai6} {nei5} {aa4}?
+= 係 你 呀.q
+
+# s.12
+yue-Hant-HK/standard: {我}{係}{學生}。
+yue-Latn/jyutping: {ngo5} {hai6} {hok6 saang1}.
+= 我 係 學生
+
+# s.13
+yue-Hant-HK/standard: {我}{唔}{係}{學生}。
+yue-Latn/jyutping: {ngo5} {m4} {hai6} {hok6 saang1}.
+= 我 唔 係 學生
+
+# s.14
+yue-Hant-HK/standard: {我}{係}{老師}。
+yue-Latn/jyutping: {ngo5} {hai6} {lou5 si1}.
+= 我 係 老師
+
+# s.15
+yue-Hant-HK/standard: {你}{係}{唔}{係}{學生}{呀}？
+yue-Latn/jyutping: {nei5} {hai6} {m4} {hai6} {hok6 saang1} {aa3}?
+= 你 係 唔 係 學生 呀
+
+# s.16
+yue-Hant-HK/standard: {佢}{係}{老師}。
+yue-Latn/jyutping: {keoi5} {hai6} {lou5 si1}.
+= 佢 係 老師
+
+# s.17
+yue-Hant-HK/standard: {我哋}{係}{學生}。
+yue-Latn/jyutping: {ngo5 dei6} {hai6} {hok6 saang1}.
+= *我,pl 係 學生
+
+# s.18
+yue-Hant-HK/standard: {佢哋}{係}{老師}。
+yue-Latn/jyutping: {keoi5 dei6} {hai6} {lou5 si1}.
+= *佢,pl 係 老師
+
+# s.19
+yue-Hant-HK/standard: {你哋}{係}{唔}{係}{老師}{呀}？
+yue-Latn/jyutping: {nei5 dei6} {hai6} {m4} {hai6} {lou5 si1} {aa3}?
+= *你,pl 係 唔 係 老師 呀
+
+# s.20
+yue-Hant-HK/standard: {我}{去}。
+yue-Latn/jyutping: {ngo5} {heoi3}.
+= 我 去
+
+# s.21
+yue-Hant-HK/standard: {我哋}{去}{飲茶}。
+yue-Latn/jyutping: {ngo5 dei6} {heoi3} {jam2 caa4}.
+= *我,pl 去 飲茶
+
+# s.22
+yue-Hant-HK/standard: {我哋}{去}{飲茶}{啦}！
+yue-Latn/jyutping: {ngo5 dei6} {heoi3} {jam2 caa4} {laa1}!
+= *我,pl 去 飲茶 啦
+
+# s.23
+yue-Hant-HK/standard: {我哋}{去}{啦}！
+yue-Latn/jyutping: {ngo5 dei6} {heoi3} {laa1}!
+= *我,pl 去 啦
+
+# s.24
+yue-Hant-HK/standard: {你好}{嗎}？
+yue-Latn/jyutping: {nei5 hou2} {maa3}?
+= 你好 嗎
+
+# s.25
+yue-Hant-HK/standard: {我}{好}{好}。
+yue-Latn/jyutping: {ngo5} {hou2} {hou2}.
+= 我 好 好
+
+# s.26
+yue-Hant-HK/standard: {佢}{係}{邊個}{呀}？
+yue-Latn/jyutping: {keoi5} {hai6} {bin1 go3} {aa3}?
+= 佢 係 邊個 呀
+
+# s.27
+yue-Hant-HK/standard: {佢}{係}{我}{嘅}{老師}。
+yue-Latn/jyutping: {keoi5} {hai6} {ngo5} {ge3} {lou5 si1}.
+= 佢 係 我 嘅 老師
+
+# yue.story.yum-cha#3
+yue-Hant-HK/standard: {係}，{我}{係}{學生}。
+yue-Latn/jyutping: {hai6}, {ngo5} {hai6} {hok6 saang1}.
+= 係 我 係 學生
+
+# yue.story.yum-cha#6
+yue-Hant-HK/standard: {好}{呀}！{多謝}{晒}！
+yue-Latn/jyutping: {hou2} {aa3}! {do1 ze6} {saai3}!
+= 好 呀 多謝 晒
+
+# s.u02.1
+yue-Hant-HK/standard: {我}{叫}家明。
+yue-Latn/jyutping: {ngo5} {giu3} gaa1 ming4.
+= 我 叫
+
+# s.u02.2
+yue-Hant-HK/standard: {佢}{叫}美玲。
+yue-Latn/jyutping: {keoi5} {giu3} mei5 ling4.
+= 佢 叫
+
+# s.u02.3
+yue-Hant-HK/standard: {咩}{呀}？
+yue-Latn/jyutping: {me1} {aa3}?
+= 咩 呀
+
+# s.u02.4
+yue-Hant-HK/standard: {你}{叫}{咩}{名}{呀}？
+yue-Latn/jyutping: {nei5} {giu3} {me1} {meng2} {aa3}?
+= 你 叫 咩 名 呀
+
+# s.u02.5
+yue-Hant-HK/standard: {佢}{叫}{咩}{名}{呀}？
+yue-Latn/jyutping: {keoi5} {giu3} {me1} {meng2} {aa3}?
+= 佢 叫 咩 名 呀
+
+# s.u02.6
+yue-Hant-HK/standard: {我}{姓}陳。
+yue-Latn/jyutping: {ngo5} {sing3} can4.
+= 我 姓
+
+# s.u02.7
+yue-Hant-HK/standard: {你}{姓}{乜嘢}{呀}？
+yue-Latn/jyutping: {nei5} {sing3} {mat1 je5} {aa3}?
+= 你 姓 乜嘢 呀
+
+# s.u02.8
+yue-Hant-HK/standard: 陳{先生}，{早晨}！
+yue-Latn/jyutping: can4 {sin1 saang1}, {zou2 san4}!
+= 先生 早晨
+
+# s.u02.9
+yue-Hant-HK/standard: 李{小姐}，{你好}！
+yue-Latn/jyutping: lei5 {siu2 ze2}, {nei5 hou2}!
+= 小姐 你好
+
+# s.u02.10
+yue-Hant-HK/standard: {我}{係}{學生}，{你}{呢}？
+yue-Latn/jyutping: {ngo5} {hai6} {hok6 saang1}, {nei5} {ne1}?
+= 我 係 學生 你 呢-sfp
+
+# s.u02.11
+yue-Hant-HK/standard: {我}{叫}美玲，{你}{呢}？
+yue-Latn/jyutping: {ngo5} {giu3} mei5 ling4, {nei5} {ne1}?
+= 我 叫 你 呢-sfp
+
+# s.u02.12
+yue-Hant-HK/standard: {佢}{係}{我}{爸爸}。
+yue-Latn/jyutping: {keoi5} {hai6} {ngo5} {baa4 baa1}.
+= 佢 係 我 爸爸
+
+# s.u02.13
+yue-Hant-HK/standard: {佢}{係}{我}{媽媽}。
+yue-Latn/jyutping: {keoi5} {hai6} {ngo5} {maa4 maa1}.
+= 佢 係 我 媽媽
+
+# s.u02.14
+yue-Hant-HK/standard: {個}{老師}{好}{好}。
+yue-Latn/jyutping: {go3} {lou5 si1} {hou2} {hou2}.
+= 個~2:clf 老師 好 好
+
+# s.u02.15
+yue-Hant-HK/standard: {呢個}{係}{我}{爸爸}。
+yue-Latn/jyutping: {ni1 go3} {hai6} {ngo5} {baa4 baa1}.
+= 呢,*個 係 我 爸爸
+
+# s.u02.16
+yue-Hant-HK/standard: {呢個}{係}{我}{媽媽}。
+yue-Latn/jyutping: {ni1 go3} {hai6} {ngo5} {maa4 maa1}.
+= 呢,*個 係 我 媽媽
+
+# s.u02.17
+yue-Hant-HK/standard: {我}{爸爸}{係}{老師}。
+yue-Latn/jyutping: {ngo5} {baa4 baa1} {hai6} {lou5 si1}.
+= 我 爸爸 係 老師
+
+# s.u02.18
+yue-Hant-HK/standard: {佢哋}{係}{我}{屋企人}。
+yue-Latn/jyutping: {keoi5 dei6} {hai6} {ngo5} {uk1 kei2 jan4}.
+= *佢,pl 係 我 屋企人
+
+# s.u02.19
+yue-Hant-HK/standard: {你}{媽媽}{係}{唔}{係}{老師}{呀}？
+yue-Latn/jyutping: {nei5} {maa4 maa1} {hai6} {m4} {hai6} {lou5 si1} {aa3}?
+= 你 媽媽 係 唔 係 老師 呀
+
+# s.u02.20
+yue-Hant-HK/standard: {呢個}{係}{我}{哥哥}。
+yue-Latn/jyutping: {ni1 go3} {hai6} {ngo5} {go4 go1}.
+= 呢,*個~4:clf 係 我 哥哥
+
+# s.u02.21
+yue-Hant-HK/standard: {佢}{係}{我}{家姐}。
+yue-Latn/jyutping: {keoi5} {hai6} {ngo5} {gaa1 ze1}.
+= 佢 係 我 家姐
+
+# s.u02.22
+yue-Hant-HK/standard: {我}{有}{個}{哥哥}。
+yue-Latn/jyutping: {ngo5} {jau5} {go3} {go4 go1}.
+= 我 有 個~4:clf 哥哥
+
+# s.u02.23
+yue-Hant-HK/standard: {我}{冇}{家姐}。
+yue-Latn/jyutping: {ngo5} {mou5} {gaa1 ze1}.
+= 我 冇 家姐
+
+# s.u02.24
+yue-Hant-HK/standard: {你}{有}{冇}{哥哥}{呀}？
+yue-Latn/jyutping: {nei5} {jau5} {mou5} {go4 go1} {aa3}?
+= 你 有 冇 哥哥 呀
+
+# s.u02.25
+yue-Hant-HK/standard: {佢}{有}{個}{弟弟}。
+yue-Latn/jyutping: {keoi5} {jau5} {go3} {dai4 dai2}.
+= 佢 有 個~4:clf 弟弟
+
+# s.u02.26
+yue-Hant-HK/standard: {我}{有}{個}{細妹}。
+yue-Latn/jyutping: {ngo5} {jau5} {go3} {sai3 mui2}.
+= 我 有 個~4:clf 細妹
+
+# s.u02.27
+yue-Hant-HK/standard: {佢}{係}{我}{朋友}。
+yue-Latn/jyutping: {keoi5} {hai6} {ngo5} {pang4 jau5}.
+= 佢 係 我 朋友
+
+# s.u02.28
+yue-Hant-HK/standard: {佢哋}{都}{係}{我}{朋友}。
+yue-Latn/jyutping: {keoi5 dei6} {dou1} {hai6} {ngo5} {pang4 jau5}.
+= *佢,pl 都 係 我 朋友
+
+# s.u02.29
+yue-Hant-HK/standard: {呢個}{係}{我}{同事}。
+yue-Latn/jyutping: {ni1 go3} {hai6} {ngo5} {tung4 si6}.
+= 呢,*個~4:clf 係 我 同事
+
+# s.u02.30
+yue-Hant-HK/standard: {我}{同事}{係}{醫生}。
+yue-Latn/jyutping: {ngo5} {tung4 si6} {hai6} {ji1 sang1}.
+= 我 同事 係 醫生
+
+# s.u02.31
+yue-Hant-HK/standard: {我}{都}{係}{醫生}。
+yue-Latn/jyutping: {ngo5} {dou1} {hai6} {ji1 sang1}.
+= 我 都 係 醫生
+
+# s.u02.32
+yue-Hant-HK/standard: {佢}{係}{好}{人}。
+yue-Latn/jyutping: {keoi5} {hai6} {hou2} {jan4}.
+= 佢 係 好 人
+
+# s.u02.33
+yue-Hant-HK/standard: {佢}{好}{高}。
+yue-Latn/jyutping: {keoi5} {hou2} {gou1}.
+= 佢 好 高
+
+# s.u02.34
+yue-Hant-HK/standard: {你}{媽媽}{好}{靚}。
+yue-Latn/jyutping: {nei5} {maa4 maa1} {hou2} {leng3}.
+= 你 媽媽 好 靚
+
+# s.u02.35
+yue-Hant-HK/standard: {我}{好}{開心}。
+yue-Latn/jyutping: {ngo5} {hou2} {hoi1 sam1}.
+= 我 好 開心
+
+# s.u02.36
+yue-Hant-HK/standard: {佢}{好}{攰}{呀}。
+yue-Latn/jyutping: {keoi5} {hou2} {gui6} {aa3}.
+= 佢 好 攰 呀
+
+# s.u02.37
+yue-Hant-HK/standard: {你}{攰}{唔}{攰}{呀}？
+yue-Latn/jyutping: {nei5} {gui6} {m4} {gui6} {aa3}?
+= 你 攰 唔 攰 呀
+
+# s.u02.38
+yue-Hant-HK/standard: {我}{哥哥}{都}{好}{高}。
+yue-Latn/jyutping: {ngo5} {go4 go1} {dou1} {hou2} {gou1}.
+= 我 哥哥 都 好 高
+
+# s.u02.39
+yue-Hant-HK/standard: {你哋}{媽媽}{係}{唔}{係}{老師}{呀}？
+yue-Latn/jyutping: {nei5 dei6} {maa4 maa1} {hai6} {m4} {hai6} {lou5 si1} {aa3}?
+= *你,pl 媽媽 係 唔 係 老師 呀
+
+# s.u02.40
+yue-Hant-HK/standard: {你哋}{攰}{唔}{攰}{呀}？
+yue-Latn/jyutping: {nei5 dei6} {gui6} {m4} {gui6} {aa3}?
+= *你,pl 攰 唔 攰 呀
+
+# s.u02.41
+yue-Hant-HK/standard: {佢}{係}{醫生}{嗎}？
+yue-Latn/jyutping: {keoi5} {hai6} {ji1 sang1} {maa3}?
+= 佢 係 醫生 嗎
+
+# s.u02.42
+yue-Hant-HK/standard: {佢}{叫}{乜嘢}{名}{呀}？
+yue-Latn/jyutping: {keoi5} {giu3} {mat1 je5} {meng2} {aa3}?
+= 佢 叫 乜嘢 名 呀
+
+# s.u02.43
+yue-Hant-HK/standard: {佢}{攰}{呀}？
+yue-Latn/jyutping: {keoi5} {gui6} {aa4}?
+= 佢 攰 呀.q
+
+# s.u02.44
+yue-Hant-HK/standard: {你}{哥哥}{呢}？
+yue-Latn/jyutping: {nei5} {go4 go1} {ne1}?
+= 你 哥哥 呢-sfp
+
+# s.u02.45
+yue-Hant-HK/standard: {呢個}{係}{咩}{呀}？
+yue-Latn/jyutping: {ni1 go3} {hai6} {me1} {aa3}?
+= 呢,*個 係 咩 呀
+
+# s.u02.46
+yue-Hant-HK/standard: {佢}{係}{我}{嘅}{朋友}。
+yue-Latn/jyutping: {keoi5} {hai6} {ngo5} {ge3} {pang4 jau5}.
+= 佢 係 我 嘅 朋友
+
+# s.u02.47
+yue-Hant-HK/standard: {我}{好}{攰}。
+yue-Latn/jyutping: {ngo5} {hou2} {gui6}.
+= 我 好 攰
+
+# s.u02.48
+yue-Hant-HK/standard: {佢哋}{都}{係}{學生}。
+yue-Latn/jyutping: {keoi5 dei6} {dou1} {hai6} {hok6 saang1}.
+= *佢,pl 都 係 學生
+
+# s.u02.49
+yue-Hant-HK/standard: {佢哋}{係}{我}{嘅}{同事}。
+yue-Latn/jyutping: {keoi5 dei6} {hai6} {ngo5} {ge3} {tung4 si6}.
+= *佢,pl 係 我 嘅 同事
+
+# s.u02.52
+yue-Hant-HK/standard: {你}{唔}{去}{呀}？
+yue-Latn/jyutping: {nei5} {m4} {heoi3} {aa4}?
+= 你 唔 去 呀.q
+
+# s.u02.53
+yue-Hant-HK/standard: {佢}{唔}{係}{老師}。
+yue-Latn/jyutping: {keoi5} {m4} {hai6} {lou5 si1}.
+= 佢 唔 係 老師
+
+# s.u02.55
+yue-Hant-HK/standard: {你哋}{好}{嗎}？
+yue-Latn/jyutping: {nei5 dei6} {hou2} {maa3}?
+= *你,pl 好 嗎
+
+# s.u02.56
+yue-Hant-HK/standard: {我哋}{都}{好}{攰}。
+yue-Latn/jyutping: {ngo5 dei6} {dou1} {hou2} {gui6}.
+= *我,pl 都 好 攰
+
+# s.u02.57
+yue-Hant-HK/standard: {爸爸}{係}{老師}。
+yue-Latn/jyutping: {baa4 baa1} {hai6} {lou5 si1}.
+= 爸爸 係 老師
+
+# s.u02.58
+yue-Hant-HK/standard: {媽媽}{係}{醫生}。
+yue-Latn/jyutping: {maa4 maa1} {hai6} {ji1 sang1}.
+= 媽媽 係 醫生
+
+# yue.story.family-photo#0
+yue-Hant-HK/standard: 家明，{呢個}{係}{邊個}{呀}？
+yue-Latn/jyutping: gaa1 ming4, {ni1 go3} {hai6} {bin1 go3} {aa3}?
+= 呢,*個 係 邊個 呀
+
+# yue.story.family-photo#1
+yue-Hant-HK/standard: {佢}{係}{我}{哥哥}。
+yue-Latn/jyutping: {keoi5} {hai6} {ngo5} {go4 go1}.
+= 佢 係 我 哥哥
+
+# yue.story.family-photo#2
+yue-Hant-HK/standard: {佢}{好}{高}{呀}！
+yue-Latn/jyutping: {keoi5} {hou2} {gou1} {aa3}!
+= 佢 好 高 呀
+
+# yue.story.family-photo#3
+yue-Hant-HK/standard: {係}{呀}。{佢}{係}{醫生}。
+yue-Latn/jyutping: {hai6} {aa3}. {keoi5} {hai6} {ji1 sang1}.
+= 係 呀 佢 係 醫生
+
+# yue.story.family-photo#5
+yue-Hant-HK/standard: {呢個}{係}{唔}{係}{你}{家姐}{呀}？
+yue-Latn/jyutping: {ni1 go3} {hai6} {m4} {hai6} {nei5} {gaa1 ze1} {aa3}?
+= 呢,*個~6:clf 係 唔 係 你 家姐 呀
+
+# yue.story.family-photo#6
+yue-Hant-HK/standard: {唔}{係}，{佢}{係}{我}{媽媽}！
+yue-Latn/jyutping: {m4} {hai6}, {keoi5} {hai6} {ngo5} {maa4 maa1}!
+= 唔 係 佢 係 我 媽媽
+
+# yue.story.family-photo#7
+yue-Hant-HK/standard: {你}{媽媽}{好}{靚}{呀}！
+yue-Latn/jyutping: {nei5} {maa4 maa1} {hou2} {leng3} {aa3}!
+= 你 媽媽 好 靚 呀
+
+# yue.story.family-photo#8
+yue-Hant-HK/standard: {多謝}！{你}{有}{冇}{哥哥}{呀}？
+yue-Latn/jyutping: {do1 ze6}! {nei5} {jau5} {mou5} {go4 go1} {aa3}?
+= 多謝 你 有 冇 哥哥 呀
+
+# yue.story.family-photo#9
+yue-Hant-HK/standard: {冇}{呀}。{我}{有}{個}{細妹}。
+yue-Latn/jyutping: {mou5} {aa3}. {ngo5} {jau5} {go3} {sai3 mui2}.
+= 冇 呀 我 有 個~6:clf 細妹
+
+# yue.story.family-photo#10
+yue-Hant-HK/standard: {我}{細妹}{都}{好}{高}。
+yue-Latn/jyutping: {ngo5} {sai3 mui2} {dou1} {hou2} {gou1}.
+= 我 細妹 都 好 高
+
+# s.u03.1
+yue-Hant-HK/standard: {我}{有}{一}{個}{哥哥}。
+yue-Latn/jyutping: {ngo5} {jau5} {jat1} {go3} {go4 go1}.
+= 我 有 一 個~5:clf 哥哥
+
+# s.u03.2
+yue-Hant-HK/standard: {我}{有}{兩}{個}{家姐}。
+yue-Latn/jyutping: {ngo5} {jau5} {loeng5} {go3} {gaa1 ze1}.
+= 我 有 兩 個~5:clf 家姐
+
+# s.u03.3
+yue-Hant-HK/standard: {佢}{有}{個}{仔}。
+yue-Latn/jyutping: {keoi5} {jau5} {go3} {zai2}.
+= 佢 有 個~4:clf 仔
+
+# s.u03.4
+yue-Hant-HK/standard: {佢}{有}{三}{個}{仔}。
+yue-Latn/jyutping: {keoi5} {jau5} {saam1} {go3} {zai2}.
+= 佢 有 三 個~5:clf 仔
+
+# s.u03.5
+yue-Hant-HK/standard: {我}{有}{一}{個}{女兒}。
+yue-Latn/jyutping: {ngo5} {jau5} {jat1} {go3} {neoi5 ji2}.
+= 我 有 一 個~5:clf 女兒
+
+# s.u03.6
+yue-Hant-HK/standard: {你}{有}{幾}{個}{仔}{呀}？
+yue-Latn/jyutping: {nei5} {jau5} {gei2} {go3} {zai2} {aa3}?
+= 你 有 幾 個~5:clf 仔 呀
+
+# s.u03.7
+yue-Hant-HK/standard: {你}{有}{幾}{個}{細妹}{呀}？
+yue-Latn/jyutping: {nei5} {jau5} {gei2} {go3} {sai3 mui2} {aa3}?
+= 你 有 幾 個~5:clf 細妹 呀
+
+# s.u03.8
+yue-Hant-HK/standard: {你}{有}{冇}{貓}{呀}？
+yue-Latn/jyutping: {nei5} {jau5} {mou5} {maau1} {aa3}?
+= 你 有 冇 貓 呀
+
+# s.u03.9
+yue-Hant-HK/standard: {我}{有}{一}{隻}{貓}。
+yue-Latn/jyutping: {ngo5} {jau5} {jat1} {zek3} {maau1}.
+= 我 有 一 隻~5:clf 貓
+
+# s.u03.10
+yue-Hant-HK/standard: {佢}{有}{兩}{隻}{狗}。
+yue-Latn/jyutping: {keoi5} {jau5} {loeng5} {zek3} {gau2}.
+= 佢 有 兩 隻~5:clf 狗
+
+# s.u03.11
+yue-Hant-HK/standard: {我}{有}{四}{隻}{貓}。
+yue-Latn/jyutping: {ngo5} {jau5} {sei3} {zek3} {maau1}.
+= 我 有 四 隻~5:clf 貓
+
+# s.u03.12
+yue-Hant-HK/standard: {我}{嘅}{書}{呢}？
+yue-Latn/jyutping: {ngo5} {ge3} {syu1} {ne1}?
+= 我 嘅 書 呢-sfp
+
+# s.u03.13
+yue-Hant-HK/standard: {我}{有}{一}{本}{書}。
+yue-Latn/jyutping: {ngo5} {jau5} {jat1} {bun2} {syu1}.
+= 我 有 一 本~5:clf 書
+
+# s.u03.14
+yue-Hant-HK/standard: {佢}{有}{五}{本}{書}。
+yue-Latn/jyutping: {keoi5} {jau5} {ng5} {bun2} {syu1}.
+= 佢 有 五 本~5:clf 書
+
+# s.u03.15
+yue-Hant-HK/standard: {呢本}{書}{係}{唔}{係}{你}{嘅}？
+yue-Latn/jyutping: {ni1 bun2} {syu1} {hai6} {m4} {hai6} {nei5} {ge3}?
+= 呢,*本~2:clf 書 係 唔 係 你 嘅
+
+# s.u03.16
+yue-Hant-HK/standard: {嗰隻}{貓}{好}{靚}。
+yue-Latn/jyutping: {go2 zek3} {maau1} {hou2} {leng3}.
+= 嗰,*隻~2:clf 貓 好 靚
+
+# s.u03.17
+yue-Hant-HK/standard: {嗰本}{書}{係}{我}{嘅}。
+yue-Latn/jyutping: {go2 bun2} {syu1} {hai6} {ngo5} {ge3}.
+= 嗰,*本~2:clf 書 係 我 嘅
+
+# s.u03.18
+yue-Hant-HK/standard: {我}{本}{書}{呢}？
+yue-Latn/jyutping: {ngo5} {bun2} {syu1} {ne1}?
+= 我 本~3:clf 書 呢-sfp
+
+# s.u03.19
+yue-Hant-HK/standard: {我}{隻}{貓}{好}{靚}。
+yue-Latn/jyutping: {ngo5} {zek3} {maau1} {hou2} {leng3}.
+= 我 隻~3:clf 貓 好 靚
+
+# s.u03.20
+yue-Hant-HK/standard: {我}{個}{仔}{好}{高}。
+yue-Latn/jyutping: {ngo5} {go3} {zai2} {hou2} {gou1}.
+= 我 個~3:clf 仔 好 高
+
+# s.u03.21
+yue-Hant-HK/standard: {呢隻}{狗}{係}{唔}{係}{你}{嘅}？
+yue-Latn/jyutping: {ni1 zek3} {gau2} {hai6} {m4} {hai6} {nei5} {ge3}?
+= 呢,*隻~2:clf 狗 係 唔 係 你 嘅
+
+# s.u03.22
+yue-Hant-HK/standard: {你}{有}{幾多}{本}{書}{呀}？
+yue-Latn/jyutping: {nei5} {jau5} {gei2 do1} {bun2} {syu1} {aa3}?
+= 你 有 幾多 本~5:clf 書 呀
+
+# s.u03.23
+yue-Hant-HK/standard: {幾多}{錢}{呀}？
+yue-Latn/jyutping: {gei2 do1} {cin2} {aa3}?
+= 幾多 錢 呀
+
+# s.u03.24
+yue-Hant-HK/standard: {呢本}{書}{幾多}{錢}{呀}？
+yue-Latn/jyutping: {ni1 bun2} {syu1} {gei2 do1} {cin2} {aa3}?
+= 呢,*本~2:clf 書 幾多 錢 呀
+
+# s.u03.25
+yue-Hant-HK/standard: {兩}{蚊}。
+yue-Latn/jyutping: {loeng5} {man1}.
+= 兩 蚊
+
+# s.u03.26
+yue-Hant-HK/standard: {六}{蚊}。
+yue-Latn/jyutping: {luk6} {man1}.
+= 六 蚊
+
+# s.u03.27
+yue-Hant-HK/standard: {呢本}{書}{七}{蚊}。
+yue-Latn/jyutping: {ni1 bun2} {syu1} {cat1} {man1}.
+= 呢,*本~2:clf 書 七 蚊
+
+# s.u03.28
+yue-Hant-HK/standard: {嗰本}{書}{八}{蚊}。
+yue-Latn/jyutping: {go2 bun2} {syu1} {baat3} {man1}.
+= 嗰,*本~2:clf 書 八 蚊
+
+# s.u03.29
+yue-Hant-HK/standard: {我}{有}{九}{本}{書}。
+yue-Latn/jyutping: {ngo5} {jau5} {gau2} {bun2} {syu1}.
+= 我 有 九 本~5:clf 書
+
+# s.u03.30
+yue-Hant-HK/standard: {呢本}{書}{十}{蚊}。
+yue-Latn/jyutping: {ni1 bun2} {syu1} {sap6} {man1}.
+= 呢,*本~2:clf 書 十 蚊
+
+# s.u03.31
+yue-Hant-HK/standard: {我}{買}{呢本}{書}。
+yue-Latn/jyutping: {ngo5} {maai5} {ni1 bun2} {syu1}.
+= 我~2:nsubj 買 呢,*本~4:clf 書~2:obj
+
+# s.u03.32
+yue-Hant-HK/standard: {你}{幾多}{歲}{呀}？
+yue-Latn/jyutping: {nei5} {gei2 do1} {seoi3} {aa3}?
+= 你 幾多 歲 呀
+
+# s.u03.33
+yue-Hant-HK/standard: {我}{十八}{歲}。
+yue-Latn/jyutping: {ngo5} {sap6 baat3} {seoi3}.
+= 我 十,八 歲
+
+# s.u03.34
+yue-Hant-HK/standard: {我}{二十}{歲}。
+yue-Latn/jyutping: {ngo5} {ji6 sap6} {seoi3}.
+= 我 二,十 歲
+
+# s.u03.35
+yue-Hant-HK/standard: {佢}{個}{仔}{六}{歲}。
+yue-Latn/jyutping: {keoi5} {go3} {zai2} {luk6} {seoi3}.
+= 佢 個~3:clf 仔 六 歲
+
+# s.u03.36
+yue-Hant-HK/standard: {呢本}{書}{一百}{蚊}。
+yue-Latn/jyutping: {ni1 bun2} {syu1} {jat1 baak3} {man1}.
+= 呢,*本~2:clf 書 一,百 蚊
+
+# s.u03.37
+yue-Hant-HK/standard: {嗰本}{書}{四十}{蚊}。
+yue-Latn/jyutping: {go2 bun2} {syu1} {sei3 sap6} {man1}.
+= 嗰,*本~2:clf 書 四,十 蚊
+
+# s.u03.38
+yue-Hant-HK/standard: {我}{細妹}{十二}{歲}。
+yue-Latn/jyutping: {ngo5} {sai3 mui2} {sap6 ji6} {seoi3}.
+= 我 細妹 十,二 歲
+
+# s.u03.39
+yue-Hant-HK/standard: {你哋}{有}{冇}{貓}{呀}？
+yue-Latn/jyutping: {nei5 dei6} {jau5} {mou5} {maau1} {aa3}?
+= *你,pl 有 冇 貓 呀
+
+# s.u03.40
+yue-Hant-HK/standard: {佢}{有}{一}{個}{哥哥}。
+yue-Latn/jyutping: {keoi5} {jau5} {jat1} {go3} {go4 go1}.
+= 佢 有 一 個~5:clf 哥哥
+
+# s.u03.41
+yue-Hant-HK/standard: {佢}{有}{七}{本}{書}。
+yue-Latn/jyutping: {keoi5} {jau5} {cat1} {bun2} {syu1}.
+= 佢 有 七 本~5:clf 書
+
+# s.u03.42
+yue-Hant-HK/standard: {佢}{三}{歲}。
+yue-Latn/jyutping: {keoi5} {saam1} {seoi3}.
+= 佢 三 歲
+
+# s.u03.43
+yue-Hant-HK/standard: {佢}{二}{十}{歲}。
+yue-Latn/jyutping: {keoi5} {ji6} {sap6} {seoi3}.
+= 佢 二 十 歲
+
+# s.u03.44
+yue-Hant-HK/standard: {我}{有}{五}{蚊}。
+yue-Latn/jyutping: {ngo5} {jau5} {ng5} {man1}.
+= 我 有 五 蚊
+
+# s.u03.45
+yue-Hant-HK/standard: {嗰個}{係}{我}{爸爸}。
+yue-Latn/jyutping: {go2 go3} {hai6} {ngo5} {baa4 baa1}.
+= 嗰,*個 係 我 爸爸
+
+# s.u03.46
+yue-Hant-HK/standard: {嗰個}{人}{係}{邊個}{呀}？
+yue-Latn/jyutping: {go2 go3} {jan4} {hai6} {bin1 go3} {aa3}?
+= 嗰,*個~2:clf 人 係 邊個 呀
+
+# s.u03.47
+yue-Hant-HK/standard: {我}{有}{兩}{個}{女兒}。
+yue-Latn/jyutping: {ngo5} {jau5} {loeng5} {go3} {neoi5 ji2}.
+= 我 有 兩 個~5:clf 女兒
+
+# s.u03.49
+yue-Hant-HK/standard: {我}{冇}{錢}。
+yue-Latn/jyutping: {ngo5} {mou5} {cin2}.
+= 我 冇 錢
+
+# s.u03.52
+yue-Hant-HK/standard: {我}{有}{四}{個}{同事}。
+yue-Latn/jyutping: {ngo5} {jau5} {sei3} {go3} {tung4 si6}.
+= 我 有 四 個~5:clf 同事
+
+# s.u03.55
+yue-Hant-HK/standard: {我}{有}{一}{個}{細妹}。
+yue-Latn/jyutping: {ngo5} {jau5} {jat1} {go3} {sai3 mui2}.
+= 我 有 一 個~5:clf 細妹
+
+# s.u03.56
+yue-Hant-HK/standard: {我}{女兒}{五}{歲}。
+yue-Latn/jyutping: {ngo5} {neoi5 ji2} {ng5} {seoi3}.
+= 我 女兒 五 歲
+
+# s.u03.57
+yue-Hant-HK/standard: {你}{幾}{歲}{呀}？
+yue-Latn/jyutping: {nei5} {gei2} {seoi3} {aa3}?
+= 你 幾 歲 呀
+
+# s.u03.58
+yue-Hant-HK/standard: {我}{有}{一}{百}{蚊}。
+yue-Latn/jyutping: {ngo5} {jau5} {jat1} {baak3} {man1}.
+= 我 有 一 百 蚊
+
+# s.u03.59
+yue-Hant-HK/standard: {呢本}{書}{五}{十}{蚊}。
+yue-Latn/jyutping: {ni1 bun2} {syu1} {ng5} {sap6} {man1}.
+= 呢,*本~2:clf 書 五 十 蚊
+
+# s.u03.60
+yue-Hant-HK/standard: {我}{有}{一}{隻}{狗}。
+yue-Latn/jyutping: {ngo5} {jau5} {jat1} {zek3} {gau2}.
+= 我 有 一 隻~5:clf 狗
+
+# s.u03.61
+yue-Hant-HK/standard: {佢}{有}{六}{本}{書}。
+yue-Latn/jyutping: {keoi5} {jau5} {luk6} {bun2} {syu1}.
+= 佢 有 六 本~5:clf 書
+
+# s.u03.62
+yue-Hant-HK/standard: {你}{有}{幾多}{錢}{呀}？
+yue-Latn/jyutping: {nei5} {jau5} {gei2 do1} {cin2} {aa3}?
+= 你 有 幾多 錢 呀
+
+# s.u03.63
+yue-Hant-HK/standard: {佢}{有}{三}{隻}{貓}。
+yue-Latn/jyutping: {keoi5} {jau5} {saam1} {zek3} {maau1}.
+= 佢 有 三 隻~5:clf 貓
+
+# yue.story.book-stall#0
+yue-Hant-HK/standard: {你好}！{呢本}{書}{幾多}{錢}{呀}？
+yue-Latn/jyutping: {nei5 hou2}! {ni1 bun2} {syu1} {gei2 do1} {cin2} {aa3}?
+= 你好 呢,*本~3:clf 書 幾多 錢 呀
+
+# yue.story.book-stall#1
+yue-Hant-HK/standard: {呢本}{八十}{蚊}。
+yue-Latn/jyutping: {ni1 bun2} {baat3 sap6} {man1}.
+= 呢,*本 八,十 蚊
+
+# yue.story.book-stall#2
+yue-Hant-HK/standard: {嗰本}{呢}？
+yue-Latn/jyutping: {go2 bun2} {ne1}?
+= 嗰,*本 呢-sfp
+
+# yue.story.book-stall#3
+yue-Hant-HK/standard: {嗰本}{二十}{蚊}。
+yue-Latn/jyutping: {go2 bun2} {ji6 sap6} {man1}.
+= 嗰,*本 二,十 蚊
+
+# yue.story.book-stall#5
+yue-Hant-HK/standard: {我}{買}{兩}{本}。
+yue-Latn/jyutping: {ngo5} {maai5} {loeng5} {bun2}.
+= 我~2:nsubj 買 兩 本~2:obj
+
+# yue.story.book-stall#6
+yue-Hant-HK/standard: {兩}{本}{四十}{蚊}。
+yue-Latn/jyutping: {loeng5} {bun2} {sei3 sap6} {man1}.
+= 兩 本 四,十 蚊
+
+# yue.story.book-stall#7
+yue-Hant-HK/standard: {好}，{唔該}{晒}！
+yue-Latn/jyutping: {hou2}, {m4 goi1} {saai3}!
+= 好 唔該 晒
+
+# yue.story.book-stall#8
+yue-Hant-HK/standard: {多謝}！{拜拜}！
+yue-Latn/jyutping: {do1 ze6}! {baai1 baai3}!
+= 多謝 拜拜
+
+# s.u04.1
+yue-Hant-HK/standard: {你}{食}{咩}{呀}？
+yue-Latn/jyutping: {nei5} {sik6} {me1} {aa3}?
+= 你~2:nsubj 食 咩 呀
+
+# s.u04.2
+yue-Hant-HK/standard: {我}{食}{麵}。
+yue-Latn/jyutping: {ngo5} {sik6} {min6}.
+= 我~2:nsubj 食 麵~2:obj
+
+# s.u04.3
+yue-Hant-HK/standard: {食}{飯}{啦}！
+yue-Latn/jyutping: {sik6} {faan6} {laa1}!
+= 食 飯~1:obj 啦
+
+# s.u04.4
+yue-Hant-HK/standard: {我}{食}{雞}{飯}。
+yue-Latn/jyutping: {ngo5} {sik6} {gai1} {faan6}.
+= 我~2:nsubj 食 雞 飯>2:obj
+
+# s.u04.5
+yue-Hant-HK/standard: {佢}{食}{牛肉}{麵}。
+yue-Latn/jyutping: {keoi5} {sik6} {ngau4 juk6} {min6}.
+= 佢~2:nsubj 食 牛肉 麵>2:obj
+
+# s.u04.6
+yue-Hant-HK/standard: {你}{食}{唔}{食}{魚}{呀}？
+yue-Latn/jyutping: {nei5} {sik6} {m4} {sik6} {jyu2} {aa3}?
+= 你>2:nsubj 食 唔 食 魚>4:obj 呀
+
+# s.u04.7
+yue-Hant-HK/standard: {我}{唔}{食}{牛肉}。
+yue-Latn/jyutping: {ngo5} {m4} {sik6} {ngau4 juk6}.
+= 我~3:nsubj 唔 食 牛肉~3:obj
+
+# s.u04.8
+yue-Hant-HK/standard: {你}{飲}{咩}{呀}？
+yue-Latn/jyutping: {nei5} {jam2} {me1} {aa3}?
+= 你~2:nsubj 飲 咩 呀
+
+# s.u04.9
+yue-Hant-HK/standard: {我}{飲}{咖啡}。
+yue-Latn/jyutping: {ngo5} {jam2} {gaa3 fe1}.
+= 我~2:nsubj 飲 咖啡~2:obj
+
+# s.u04.10
+yue-Hant-HK/standard: {佢}{飲}{奶茶}。
+yue-Latn/jyutping: {keoi5} {jam2} {naai5 caa4}.
+= 佢~2:nsubj 飲 奶茶~2:obj
+
+# s.u04.11
+yue-Hant-HK/standard: {唔該}，{一}{杯}{咖啡}。
+yue-Latn/jyutping: {m4 goi1}, {jat1} {bui1} {gaa3 fe1}.
+= 唔該 一 杯~4:clf 咖啡
+
+# s.u04.12
+yue-Hant-HK/standard: {飲}{杯}{茶}{啦}。
+yue-Latn/jyutping: {jam2} {bui1} {caa4} {laa1}.
+= 飲 杯~3:clf 茶~1:obj 啦
+
+# s.u04.13
+yue-Hant-HK/standard: {唔該}，{一}{杯}{水}。
+yue-Latn/jyutping: {m4 goi1}, {jat1} {bui1} {seoi2}.
+= 唔該 一 杯~4:clf 水
+
+# s.u04.14
+yue-Hant-HK/standard: {我}{唔}{飲}{咖啡}。
+yue-Latn/jyutping: {ngo5} {m4} {jam2} {gaa3 fe1}.
+= 我~3:nsubj 唔 飲 咖啡~3:obj
+
+# s.u04.15
+yue-Hant-HK/standard: {我}{要}{奶茶}。
+yue-Latn/jyutping: {ngo5} {jiu3} {naai5 caa4}.
+= 我 要 奶茶
+
+# s.u04.16
+yue-Hant-HK/standard: {唔該}，{我}{要}{兩}{杯}{咖啡}。
+yue-Latn/jyutping: {m4 goi1}, {ngo5} {jiu3} {loeng5} {bui1} {gaa3 fe1}.
+= 唔該 我 要 兩 杯~6:clf 咖啡
+
+# s.u04.17
+yue-Hant-HK/standard: {我}{要}{凍}{奶茶}。
+yue-Latn/jyutping: {ngo5} {jiu3} {dung3} {naai5 caa4}.
+= 我 要 凍 奶茶
+
+# s.u04.18
+yue-Hant-HK/standard: {熱}{奶茶}，{唔該}。
+yue-Latn/jyutping: {jit6} {naai5 caa4}, {m4 goi1}.
+= 熱 奶茶 唔該
+
+# s.u04.19
+yue-Hant-HK/standard: {熱}{定}{凍}{呀}？
+yue-Latn/jyutping: {jit6} {ding6} {dung3} {aa3}?
+= 熱 定 凍 呀
+
+# s.u04.20
+yue-Hant-HK/standard: {凍}{嘅}，{唔該}。
+yue-Latn/jyutping: {dung3} {ge3}, {m4 goi1}.
+= 凍 嘅 唔該
+
+# s.u04.21
+yue-Hant-HK/standard: {你}{要}{咖啡}{定}{茶}{呀}？
+yue-Latn/jyutping: {nei5} {jiu3} {gaa3 fe1} {ding6} {caa4} {aa3}?
+= 你 要 咖啡 定 茶 呀
+
+# s.u04.22
+yue-Hant-HK/standard: {好}{好食}{呀}！
+yue-Latn/jyutping: {hou2} {hou2 sik6} {aa3}!
+= 好 好食 呀
+
+# s.u04.23
+yue-Hant-HK/standard: {呢碗}{麵}{好}{好食}。
+yue-Latn/jyutping: {ni1 wun2} {min6} {hou2} {hou2 sik6}.
+= 呢,*碗~2:clf 麵 好 好食
+
+# s.u04.24
+yue-Hant-HK/standard: {呢杯}{奶茶}{好}{好飲}。
+yue-Latn/jyutping: {ni1 bui1} {naai5 caa4} {hou2} {hou2 jam2}.
+= 呢,*杯~2:clf 奶茶 好 好飲
+
+# s.u04.25
+yue-Hant-HK/standard: {好}{甜}{呀}！
+yue-Latn/jyutping: {hou2} {tim4} {aa3}!
+= 好 甜 呀
+
+# s.u04.26
+yue-Hant-HK/standard: {呢碗}{麵}{好}{辣}。
+yue-Latn/jyutping: {ni1 wun2} {min6} {hou2} {laat6}.
+= 呢,*碗~2:clf 麵 好 辣
+
+# s.u04.27
+yue-Hant-HK/standard: {我}{好}{飽}。
+yue-Latn/jyutping: {ngo5} {hou2} {baau2}.
+= 我 好 飽
+
+# s.u04.28
+yue-Hant-HK/standard: {我}{飽}{喇}。
+yue-Latn/jyutping: {ngo5} {baau2} {laa3}.
+= 我 飽 喇
+
+# s.u04.29
+yue-Hant-HK/standard: {太}{辣}{喇}！
+yue-Latn/jyutping: {taai3} {laat6} {laa3}!
+= 太 辣 喇
+
+# s.u04.30
+yue-Hant-HK/standard: {我哋}{食}{點心}{啦}。
+yue-Latn/jyutping: {ngo5 dei6} {sik6} {dim2 sam1} {laa1}.
+= *我,pl~2:nsubj 食 點心~2:obj 啦
+
+# s.u04.31
+yue-Hant-HK/standard: {我}{要}{蝦餃}。
+yue-Latn/jyutping: {ngo5} {jiu3} {haa1 gaau2}.
+= 我 要 蝦餃
+
+# s.u04.32
+yue-Hant-HK/standard: {你}{食}{唔}{食}{燒賣}{呀}？
+yue-Latn/jyutping: {nei5} {sik6} {m4} {sik6} {siu1 maai2} {aa3}?
+= 你>2:nsubj 食 唔 食 燒賣>4:obj 呀
+
+# s.u04.33
+yue-Hant-HK/standard: {我}{想}{食}{點心}。
+yue-Latn/jyutping: {ngo5} {soeng2} {sik6} {dim2 sam1}.
+= 我~3:nsubj 想 食 點心~3:obj
+
+# s.u04.34
+yue-Hant-HK/standard: {你}{想}{飲}{咩}{呀}？
+yue-Latn/jyutping: {nei5} {soeng2} {jam2} {me1} {aa3}?
+= 你~3:nsubj 想 飲 咩 呀
+
+# s.u04.35
+yue-Hant-HK/standard: {我}{好}{鍾意}{食}{蝦餃}。
+yue-Latn/jyutping: {ngo5} {hou2} {zung1 ji3} {sik6} {haa1 gaau2}.
+= 我~4:nsubj 好 鍾意 食 蝦餃~4:obj
+
+# s.u04.36
+yue-Hant-HK/standard: {我哋}{一齊}{食}{啦}！
+yue-Latn/jyutping: {ngo5 dei6} {jat1 cai4} {sik6} {laa1}!
+= *我,pl~3:nsubj 一齊 食 啦
+
+# s.u04.37
+yue-Hant-HK/standard: {我哋}{去}{茶餐廳}{啦}。
+yue-Latn/jyutping: {ngo5 dei6} {heoi3} {caa4 caan1 teng1} {laa1}.
+= *我,pl 去 茶餐廳 啦
+
+# s.u04.38
+yue-Hant-HK/standard: {佢}{好}{鍾意}{食}{魚}。
+yue-Latn/jyutping: {keoi5} {hou2} {zung1 ji3} {sik6} {jyu2}.
+= 佢~4:nsubj 好 鍾意 食 魚~4:obj
+
+# s.u04.39
+yue-Hant-HK/standard: {我哋}{一齊}{去}{茶餐廳}{啦}！
+yue-Latn/jyutping: {ngo5 dei6} {jat1 cai4} {heoi3} {caa4 caan1 teng1} {laa1}!
+= *我,pl 一齊 去 茶餐廳 啦
+
+# s.u04.40
+yue-Hant-HK/standard: {唔該}，{我}{要}{一}{碗}{飯}。
+yue-Latn/jyutping: {m4 goi1}, {ngo5} {jiu3} {jat1} {wun2} {faan6}.
+= 唔該 我 要 一 碗~6:clf 飯
+
+# s.u04.41
+yue-Hant-HK/standard: {唔使客氣}！
+yue-Latn/jyutping: {m4 sai2 haak3 hei3}!
+= 唔使客氣
+
+# s.u04.42
+yue-Hant-HK/standard: {你}{鍾意}{食}{咩}{呀}？
+yue-Latn/jyutping: {nei5} {zung1 ji3} {sik6} {me1} {aa3}?
+= 你~3:nsubj 鍾意 食 咩 呀
+
+# s.u04.43
+yue-Hant-HK/standard: {你哋}{食}{咩}{呀}？
+yue-Latn/jyutping: {nei5 dei6} {sik6} {me1} {aa3}?
+= *你,pl~2:nsubj 食 咩 呀
+
+# s.u04.44
+yue-Hant-HK/standard: {你哋}{飲}{咩}{呀}？
+yue-Latn/jyutping: {nei5 dei6} {jam2} {me1} {aa3}?
+= *你,pl~2:nsubj 飲 咩 呀
+
+# s.u04.45
+yue-Hant-HK/standard: {你哋}{要}{咖啡}{定}{茶}{呀}？
+yue-Latn/jyutping: {nei5 dei6} {jiu3} {gaa3 fe1} {ding6} {caa4} {aa3}?
+= *你,pl 要 咖啡 定 茶 呀
+
+# s.u04.46
+yue-Hant-HK/standard: {我}{想}{要}{一}{碗}{麵}。
+yue-Latn/jyutping: {ngo5} {soeng2} {jiu3} {jat1} {wun2} {min6}.
+= 我 想 要 一 碗~6:clf 麵
+
+# s.u04.48
+yue-Hant-HK/standard: {我}{要}{三}{杯}{奶茶}。
+yue-Latn/jyutping: {ngo5} {jiu3} {saam1} {bui1} {naai5 caa4}.
+= 我 要 三 杯~5:clf 奶茶
+
+# s.u04.50
+yue-Hant-HK/standard: {你}{鍾意}{食}{魚}{嗎}？
+yue-Latn/jyutping: {nei5} {zung1 ji3} {sik6} {jyu2} {maa3}?
+= 你~3:nsubj 鍾意 食 魚~3:obj 嗎
+
+# s.u04.51
+yue-Hant-HK/standard: {我}{要}{兩}{杯}{咖啡}。
+yue-Latn/jyutping: {ngo5} {jiu3} {loeng5} {bui1} {gaa3 fe1}.
+= 我 要 兩 杯~5:clf 咖啡
+
+# s.u04.54
+yue-Hant-HK/standard: {一齊}{去}{啦}。
+yue-Latn/jyutping: {jat1 cai4} {heoi3} {laa1}.
+= 一齊 去 啦
+
+# s.u04.55
+yue-Hant-HK/standard: {呢碗}{麵}{太}{辣}。
+yue-Latn/jyutping: {ni1 wun2} {min6} {taai3} {laat6}.
+= 呢,*碗~2:clf 麵 太 辣
+
+# s.u04.58
+yue-Hant-HK/standard: {你}{想}{飲}{乜嘢}{呀}？
+yue-Latn/jyutping: {nei5} {soeng2} {jam2} {mat1 je5} {aa3}?
+= 你~3:nsubj 想 飲 乜嘢 呀
+
+# s.u04.60
+yue-Hant-HK/standard: {我}{想}{飲}{杯}{茶}。
+yue-Latn/jyutping: {ngo5} {soeng2} {jam2} {bui1} {caa4}.
+= 我~3:nsubj 想 飲 杯~5:clf 茶~3:obj
+
+# s.u04.61
+yue-Hant-HK/standard: {呢杯}{咖啡}{好}{甜}。
+yue-Latn/jyutping: {ni1 bui1} {gaa3 fe1} {hou2} {tim4}.
+= 呢,*杯~2:clf 咖啡 好 甜
+
+# s.u04.62
+yue-Hant-HK/standard: {我}{要}{一}{碗}{麵}。
+yue-Latn/jyutping: {ngo5} {jiu3} {jat1} {wun2} {min6}.
+= 我 要 一 碗~5:clf 麵
+
+# s.u04.63
+yue-Hant-HK/standard: {呢杯}{咖啡}{二}{十}{蚊}。
+yue-Latn/jyutping: {ni1 bui1} {gaa3 fe1} {ji6} {sap6} {man1}.
+= 呢,*杯~2:clf 咖啡 二 十 蚊
+
+# s.u04.64
+yue-Hant-HK/standard: {我}{要}{一}{杯}{凍}{奶茶}。
+yue-Latn/jyutping: {ngo5} {jiu3} {jat1} {bui1} {dung3} {naai5 caa4}.
+= 我 要 一 杯~6:clf 凍 奶茶
+
+# s.u04.65
+yue-Hant-HK/standard: {你}{要}{唔}{要}{呀}？
+yue-Latn/jyutping: {nei5} {jiu3} {m4} {jiu3} {aa3}?
+= 你 要 唔 要 呀
+
+# s.u04.67
+yue-Hant-HK/standard: {我}{都}{鍾意}。
+yue-Latn/jyutping: {ngo5} {dou1} {zung1 ji3}.
+= 我 都 鍾意
+
+# s.u04.68
+yue-Hant-HK/standard: {你哋}{想}{食}{乜嘢}{呀}？
+yue-Latn/jyutping: {nei5 dei6} {soeng2} {sik6} {mat1 je5} {aa3}?
+= *你,pl~3:nsubj 想 食 乜嘢 呀
+
+# s.u04.69
+yue-Hant-HK/standard: {你}{鍾意}{貓}{定}{狗}{呀}？
+yue-Latn/jyutping: {nei5} {zung1 ji3} {maau1} {ding6} {gau2} {aa3}?
+= 你 鍾意 貓 定 狗 呀
+
+# s.u04.70
+yue-Hant-HK/standard: {佢}{係}{老師}{定}{學生}{呀}？
+yue-Latn/jyutping: {keoi5} {hai6} {lou5 si1} {ding6} {hok6 saang1} {aa3}?
+= 佢 係 老師 定 學生 呀
+
+# s.u04.71
+yue-Hant-HK/standard: {呢碗}{麵}{幾多}{錢}{呀}？
+yue-Latn/jyutping: {ni1 wun2} {min6} {gei2 do1} {cin2} {aa3}?
+= 呢,*碗~2:clf 麵 幾多 錢 呀
+
+# s.u04.72
+yue-Hant-HK/standard: {呢碗}{飯}{三}{十}{蚊}。
+yue-Latn/jyutping: {ni1 wun2} {faan6} {saam1} {sap6} {man1}.
+= 呢,*碗~2:clf 飯 三 十 蚊
+
+# s.u04.73
+yue-Hant-HK/standard: {佢}{都}{唔}{鍾意}。
+yue-Latn/jyutping: {keoi5} {dou1} {m4} {zung1 ji3}.
+= 佢 都 唔 鍾意
+
+# s.u04.74
+yue-Hant-HK/standard: {呢隻}{雞}{好}{好食}。
+yue-Latn/jyutping: {ni1 zek3} {gai1} {hou2} {hou2 sik6}.
+= 呢,*隻~2:clf 雞 好 好食
+
+# s.u04.75
+yue-Hant-HK/standard: {我}{想}{要}{嗰隻}{狗}。
+yue-Latn/jyutping: {ngo5} {soeng2} {jiu3} {go2 zek3} {gau2}.
+= 我 想 要 嗰,*隻~5:clf 狗
+
+# s.u04.76
+yue-Hant-HK/standard: {邊個}{想}{飲}{咖啡}{呀}？
+yue-Latn/jyutping: {bin1 go3} {soeng2} {jam2} {gaa3 fe1} {aa3}?
+= 邊個~3:nsubj 想 飲 咖啡~3:obj 呀
+
+# s.u04.77
+yue-Hant-HK/standard: {我}{飲}{奶茶}。
+yue-Latn/jyutping: {ngo5} {jam2} {naai5 caa4}.
+= 我~2:nsubj 飲 奶茶~2:obj
+
+# s.u04.78
+yue-Hant-HK/standard: {我}{食}{飯}。
+yue-Latn/jyutping: {ngo5} {sik6} {faan6}.
+= 我~2:nsubj 食 飯~2:obj
+
+# s.u04.79
+yue-Hant-HK/standard: {我}{鍾意}{貓}。
+yue-Latn/jyutping: {ngo5} {zung1 ji3} {maau1}.
+= 我 鍾意 貓
+
+# s.u04.80
+yue-Hant-HK/standard: {佢}{鍾意}{狗}。
+yue-Latn/jyutping: {keoi5} {zung1 ji3} {gau2}.
+= 佢 鍾意 狗
+
+# s.u04.81
+yue-Hant-HK/standard: {佢}{飲}{咖啡}。
+yue-Latn/jyutping: {keoi5} {jam2} {gaa3 fe1}.
+= 佢~2:nsubj 飲 咖啡~2:obj
+
+# s.u04.82
+yue-Hant-HK/standard: {你}{鍾意}{魚}。
+yue-Latn/jyutping: {nei5} {zung1 ji3} {jyu2}.
+= 你 鍾意 魚
+
+# s.u04.83
+yue-Hant-HK/standard: {你}{食}{麵}。
+yue-Latn/jyutping: {nei5} {sik6} {min6}.
+= 你~2:nsubj 食 麵~2:obj
+
+# s.u04.84
+yue-Hant-HK/standard: {媽媽}{唔}{食}{雞}。
+yue-Latn/jyutping: {maa4 maa1} {m4} {sik6} {gai1}.
+= 媽媽~3:nsubj 唔 食 雞~3:obj
+
+# s.u04.85
+yue-Hant-HK/standard: {媽媽}{想}{飲}{奶茶}。
+yue-Latn/jyutping: {maa4 maa1} {soeng2} {jam2} {naai5 caa4}.
+= 媽媽~3:nsubj 想 飲 奶茶~3:obj
+
+# s.u04.86
+yue-Hant-HK/standard: {爸爸}{要}{咖啡}。
+yue-Latn/jyutping: {baa4 baa1} {jiu3} {gaa3 fe1}.
+= 爸爸 要 咖啡
+
+# s.u04.87
+yue-Hant-HK/standard: {媽媽}{要}{奶茶}。
+yue-Latn/jyutping: {maa4 maa1} {jiu3} {naai5 caa4}.
+= 媽媽 要 奶茶
+
+# yue.story.cha-chaan-teng#0
+yue-Hant-HK/standard: {早晨}！{食}{咩}{呀}？
+yue-Latn/jyutping: {zou2 san4}! {sik6} {me1} {aa3}?
+= 早晨 食 咩 呀
+
+# yue.story.cha-chaan-teng#1
+yue-Hant-HK/standard: {唔該}，{我}{要}{牛肉}{麵}。
+yue-Latn/jyutping: {m4 goi1}, {ngo5} {jiu3} {ngau4 juk6} {min6}.
+= 唔該 我 要 牛肉 麵
+
+# yue.story.cha-chaan-teng#2
+yue-Hant-HK/standard: {飲}{咩}{呀}？
+yue-Latn/jyutping: {jam2} {me1} {aa3}?
+= 飲 咩 呀
+
+# yue.story.cha-chaan-teng#3
+yue-Hant-HK/standard: {一}{杯}{奶茶}，{唔該}。
+yue-Latn/jyutping: {jat1} {bui1} {naai5 caa4}, {m4 goi1}.
+= 一 杯~3:clf 奶茶 唔該
+
+# yue.story.cha-chaan-teng#7
+yue-Hant-HK/standard: {呢碗}{麵}{好}{好食}！
+yue-Latn/jyutping: {ni1 wun2} {min6} {hou2} {hou2 sik6}!
+= 呢,*碗~2:clf 麵 好 好食
+
+# yue.story.cha-chaan-teng#8
+yue-Hant-HK/standard: {我}{好}{飽}{呀}。
+yue-Latn/jyutping: {ngo5} {hou2} {baau2} {aa3}.
+= 我 好 飽 呀
+
+# s.u05.1
+yue-Hant-HK/standard: {你}{去}{邊度}{呀}？
+yue-Latn/jyutping: {nei5} {heoi3} {bin1 dou6} {aa3}?
+= 你 去 邊度 呀
+
+# s.u05.2
+yue-Hant-HK/standard: {佢}{喺}{邊度}{呀}？
+yue-Latn/jyutping: {keoi5} {hai2} {bin1 dou6} {aa3}?
+= 佢 喺 邊度 呀
+
+# s.u05.3
+yue-Hant-HK/standard: {我}{喺}{屋企}。
+yue-Latn/jyutping: {ngo5} {hai2} {uk1 kei2}.
+= 我 喺 屋企
+
+# s.u05.4
+yue-Hant-HK/standard: {我}{喺}{呢度}！
+yue-Latn/jyutping: {ngo5} {hai2} {ni1 dou6}!
+= 我 喺 呢度
+
+# s.u05.5
+yue-Hant-HK/standard: {我}{媽媽}{喺}{嗰度}。
+yue-Latn/jyutping: {ngo5} {maa4 maa1} {hai2} {go2 dou6}.
+= 我 媽媽 喺 嗰度
+
+# s.u05.6
+yue-Hant-HK/standard: {你}{喺}{唔}{喺}{屋企}{呀}？
+yue-Latn/jyutping: {nei5} {hai2} {m4} {hai2} {uk1 kei2} {aa3}?
+= 你 喺 唔 喺 屋企 呀
+
+# s.u05.7
+yue-Hant-HK/standard: {我}{本}{書}{喺}{邊度}{呀}？
+yue-Latn/jyutping: {ngo5} {bun2} {syu1} {hai2} {bin1 dou6} {aa3}?
+= 我 本~3:clf 書 喺 邊度 呀
+
+# s.u05.8
+yue-Hant-HK/standard: {你}{嚟}{唔}{嚟}{呀}？
+yue-Latn/jyutping: {nei5} {lai4} {m4} {lai4} {aa3}?
+= 你 嚟 唔 嚟 呀
+
+# s.u05.9
+yue-Hant-HK/standard: {我}{嚟}{喇}！
+yue-Latn/jyutping: {ngo5} {lai4} {laa3}!
+= 我 嚟 喇
+
+# s.u05.10
+yue-Hant-HK/standard: {我}{返工}{喇}。
+yue-Latn/jyutping: {ngo5} {faan1 gung1} {laa3}.
+= 我 返工 喇
+
+# s.u05.11
+yue-Hant-HK/standard: {佢}{喺}{公司}。
+yue-Latn/jyutping: {keoi5} {hai2} {gung1 si1}.
+= 佢 喺 公司
+
+# s.u05.12
+yue-Hant-HK/standard: {我}{細妹}{喺}{學校}。
+yue-Latn/jyutping: {ngo5} {sai3 mui2} {hai2} {hok6 haau6}.
+= 我 細妹 喺 學校
+
+# s.u05.13
+yue-Hant-HK/standard: {我哋}{返學}{喇}！
+yue-Latn/jyutping: {ngo5 dei6} {faan1 hok6} {laa3}!
+= *我,pl 返學 喇
+
+# s.u05.14
+yue-Hant-HK/standard: {我}{喺}{公司}{做嘢}。
+yue-Latn/jyutping: {ngo5} {hai2} {gung1 si1} {zou6 je5}.
+= 我 喺 公司 做嘢
+
+# s.u05.15
+yue-Hant-HK/standard: {我}{爸爸}{喺}{醫院}{做嘢}。
+yue-Latn/jyutping: {ngo5} {baa4 baa1} {hai2} {ji1 jyun2} {zou6 je5}.
+= 我 爸爸 喺 醫院 做嘢
+
+# s.u05.16
+yue-Hant-HK/standard: {洗手間}{喺}{邊度}{呀}？
+yue-Latn/jyutping: {sai2 sau2 gaan1} {hai2} {bin1 dou6} {aa3}?
+= 洗手間 喺 邊度 呀
+
+# s.u05.17
+yue-Hant-HK/standard: {唔該}，{洗手間}{喺}{邊度}{呀}？
+yue-Latn/jyutping: {m4 goi1}, {sai2 sau2 gaan1} {hai2} {bin1 dou6} {aa3}?
+= 唔該 洗手間 喺 邊度 呀
+
+# s.u05.18
+yue-Hant-HK/standard: {佢}{喺}{銀行}{做嘢}。
+yue-Latn/jyutping: {keoi5} {hai2} {ngan4 hong4} {zou6 je5}.
+= 佢 喺 銀行 做嘢
+
+# s.u05.19
+yue-Hant-HK/standard: {超市}{喺}{嗰度}。
+yue-Latn/jyutping: {ciu1 si5} {hai2} {go2 dou6}.
+= 超市 喺 嗰度
+
+# s.u05.20
+yue-Hant-HK/standard: {呢度}{有}{冇}{餐廳}{呀}？
+yue-Latn/jyutping: {ni1 dou6} {jau5} {mou5} {caan1 teng1} {aa3}?
+= 呢度 有 冇 餐廳 呀
+
+# s.u05.21
+yue-Hant-HK/standard: {附近}{有}{冇}{銀行}{呀}？
+yue-Latn/jyutping: {fu6 gan6} {jau5} {mou5} {ngan4 hong4} {aa3}?
+= 附近 有 冇 銀行 呀
+
+# s.u05.22
+yue-Hant-HK/standard: {銀行}{喺}{超市}{對面}。
+yue-Latn/jyutping: {ngan4 hong4} {hai2} {ciu1 si5} {deoi3 min6}.
+= 銀行 喺 超市 對面
+
+# s.u05.23
+yue-Hant-HK/standard: {學校}{喺}{醫院}{後面}。
+yue-Latn/jyutping: {hok6 haau6} {hai2} {ji1 jyun2} {hau6 min6}.
+= 學校 喺 醫院 後面
+
+# s.u05.24
+yue-Hant-HK/standard: {餐廳}{喺}{銀行}{前面}。
+yue-Latn/jyutping: {caan1 teng1} {hai2} {ngan4 hong4} {cin4 min6}.
+= 餐廳 喺 銀行 前面
+
+# s.u05.25
+yue-Hant-HK/standard: {洗手間}{喺}{樓上}。
+yue-Latn/jyutping: {sai2 sau2 gaan1} {hai2} {lau4 soeng6}.
+= 洗手間 喺 樓上
+
+# s.u05.26
+yue-Hant-HK/standard: {超市}{喺}{樓下}。
+yue-Latn/jyutping: {ciu1 si5} {hai2} {lau4 haa6}.
+= 超市 喺 樓下
+
+# s.u05.27
+yue-Hant-HK/standard: {佢}{喺}{入面}。
+yue-Latn/jyutping: {keoi5} {hai2} {jap6 min6}.
+= 佢 喺 入面
+
+# s.u05.28
+yue-Hant-HK/standard: {你}{住}{喺}{邊度}{呀}？
+yue-Latn/jyutping: {nei5} {zyu6} {hai2} {bin1 dou6} {aa3}?
+= 你 住 喺 邊度 呀
+
+# s.u05.29
+yue-Hant-HK/standard: {我}{住}{喺}{香港}。
+yue-Latn/jyutping: {ngo5} {zyu6} {hai2} {hoeng1 gong2}.
+= 我 住 喺 香港
+
+# s.u05.30
+yue-Hant-HK/standard: {你}{係}{唔}{係}{香港}{人}{呀}？
+yue-Latn/jyutping: {nei5} {hai6} {m4} {hai6} {hoeng1 gong2} {jan4} {aa3}?
+= 你 係 唔 係 香港 人 呀
+
+# s.u05.31
+yue-Hant-HK/standard: {我}{喺}{中環}{做嘢}。
+yue-Latn/jyutping: {ngo5} {hai2} {zung1 waan4} {zou6 je5}.
+= 我 喺 中環 做嘢
+
+# s.u05.32
+yue-Hant-HK/standard: {你}{屋企}{遠}{唔}{遠}{呀}？
+yue-Latn/jyutping: {nei5} {uk1 kei2} {jyun5} {m4} {jyun5} {aa3}?
+= 你 屋企 遠 唔 遠 呀
+
+# s.u05.33
+yue-Hant-HK/standard: {唔}{係}{好}{遠}。
+yue-Latn/jyutping: {m4} {hai6} {hou2} {jyun5}.
+= 唔 係 好 遠
+
+# s.u05.34
+yue-Hant-HK/standard: {我}{住}{喺}{學校}{附近}。
+yue-Latn/jyutping: {ngo5} {zyu6} {hai2} {hok6 haau6} {fu6 gan6}.
+= 我 住 喺 學校 附近
+
+# s.u05.35
+yue-Hant-HK/standard: {你哋}{去}{邊度}{呀}？
+yue-Latn/jyutping: {nei5 dei6} {heoi3} {bin1 dou6} {aa3}?
+= *你,pl 去 邊度 呀
+
+# s.u05.36
+yue-Hant-HK/standard: {你哋}{嚟}{唔}{嚟}{呀}？
+yue-Latn/jyutping: {nei5 dei6} {lai4} {m4} {lai4} {aa3}?
+= *你,pl 嚟 唔 嚟 呀
+
+# s.u05.37
+yue-Hant-HK/standard: {你哋}{住}{喺}{邊度}{呀}？
+yue-Latn/jyutping: {nei5 dei6} {zyu6} {hai2} {bin1 dou6} {aa3}?
+= *你,pl 住 喺 邊度 呀
+
+# s.u05.38
+yue-Hant-HK/standard: {佢哋}{一齊}{返工}。
+yue-Latn/jyutping: {keoi5 dei6} {jat1 cai4} {faan1 gung1}.
+= *佢,pl 一齊 返工
+
+# s.u05.39
+yue-Hant-HK/standard: {貓}{喺}{屋企}{入面}。
+yue-Latn/jyutping: {maau1} {hai2} {uk1 kei2} {jap6 min6}.
+= 貓 喺 屋企 入面
+
+# s.u05.40
+yue-Hant-HK/standard: {錢}{喺}{入面}。
+yue-Latn/jyutping: {cin2} {hai2} {jap6 min6}.
+= 錢 喺 入面
+
+# s.u05.41
+yue-Hant-HK/standard: {銀行}{喺}{前面}。
+yue-Latn/jyutping: {ngan4 hong4} {hai2} {cin4 min6}.
+= 銀行 喺 前面
+
+# s.u05.42
+yue-Hant-HK/standard: {佢}{喺}{我}{前面}。
+yue-Latn/jyutping: {keoi5} {hai2} {ngo5} {cin4 min6}.
+= 佢 喺 我 前面
+
+# s.u05.44
+yue-Hant-HK/standard: {呢度}{好}{熱}。
+yue-Latn/jyutping: {ni1 dou6} {hou2} {jit6}.
+= 呢度 好 熱
+
+# s.u05.45
+yue-Hant-HK/standard: {我}{住}{喺}{呢度}。
+yue-Latn/jyutping: {ngo5} {zyu6} {hai2} {ni1 dou6}.
+= 我 住 喺 呢度
+
+# s.u05.46
+yue-Hant-HK/standard: {我}{要}{返工}{喇}。
+yue-Latn/jyutping: {ngo5} {jiu3} {faan1 gung1} {laa3}.
+= 我 要 返工 喇
+
+# s.u05.47
+yue-Hant-HK/standard: {我}{喺}{公司}。
+yue-Latn/jyutping: {ngo5} {hai2} {gung1 si1}.
+= 我 喺 公司
+
+# s.u05.48
+yue-Hant-HK/standard: {佢}{喺}{屋企}{做嘢}。
+yue-Latn/jyutping: {keoi5} {hai2} {uk1 kei2} {zou6 je5}.
+= 佢 喺 屋企 做嘢
+
+# s.u05.49
+yue-Hant-HK/standard: {佢}{住}{喺}{嗰度}。
+yue-Latn/jyutping: {keoi5} {zyu6} {hai2} {go2 dou6}.
+= 佢 住 喺 嗰度
+
+# s.u05.50
+yue-Hant-HK/standard: {銀行}{喺}{對面}。
+yue-Latn/jyutping: {ngan4 hong4} {hai2} {deoi3 min6}.
+= 銀行 喺 對面
+
+# s.u05.51
+yue-Hant-HK/standard: {超市}{喺}{學校}{對面}。
+yue-Latn/jyutping: {ciu1 si5} {hai2} {hok6 haau6} {deoi3 min6}.
+= 超市 喺 學校 對面
+
+# s.u05.52
+yue-Hant-HK/standard: {佢}{喺}{我}{後面}。
+yue-Latn/jyutping: {keoi5} {hai2} {ngo5} {hau6 min6}.
+= 佢 喺 我 後面
+
+# s.u05.53
+yue-Hant-HK/standard: {附近}{有}{銀行}{嗎}？
+yue-Latn/jyutping: {fu6 gan6} {jau5} {ngan4 hong4} {maa3}?
+= 附近 有 銀行 嗎
+
+# s.u05.56
+yue-Hant-HK/standard: {附近}{有}{超市}{嗎}？
+yue-Latn/jyutping: {fu6 gan6} {jau5} {ciu1 si5} {maa3}?
+= 附近 有 超市 嗎
+
+# s.u05.57
+yue-Hant-HK/standard: {我}{住}{喺}{附近}。
+yue-Latn/jyutping: {ngo5} {zyu6} {hai2} {fu6 gan6}.
+= 我 住 喺 附近
+
+# s.u05.58
+yue-Hant-HK/standard: {我}{有}{幾}{個}{朋友}{喺}{香港}。
+yue-Latn/jyutping: {ngo5} {jau5} {gei2} {go3} {pang4 jau5} {hai2} {hoeng1 gong2}.
+= 我 有 幾 個~5:clf 朋友 喺 香港
+
+# s.u05.60
+yue-Hant-HK/standard: {附近}{有}{冇}{洗手間}{呀}？
+yue-Latn/jyutping: {fu6 gan6} {jau5} {mou5} {sai2 sau2 gaan1} {aa3}?
+= 附近 有 冇 洗手間 呀
+
+# s.u05.61
+yue-Hant-HK/standard: {醫院}{喺}{附近}。
+yue-Latn/jyutping: {ji1 jyun2} {hai2} {fu6 gan6}.
+= 醫院 喺 附近
+
+# s.u05.62
+yue-Hant-HK/standard: {佢}{返工}。
+yue-Latn/jyutping: {keoi5} {faan1 gung1}.
+= 佢 返工
+
+# s.u05.63
+yue-Hant-HK/standard: {媽媽}{喺}{屋企}。
+yue-Latn/jyutping: {maa4 maa1} {hai2} {uk1 kei2}.
+= 媽媽 喺 屋企
+
+# s.u05.64
+yue-Hant-HK/standard: {爸爸}{喺}{公司}。
+yue-Latn/jyutping: {baa4 baa1} {hai2} {gung1 si1}.
+= 爸爸 喺 公司
+
+# s.u05.65
+yue-Hant-HK/standard: {爸爸}{去}{銀行}。
+yue-Latn/jyutping: {baa4 baa1} {heoi3} {ngan4 hong4}.
+= 爸爸 去 銀行
+
+# s.u05.66
+yue-Hant-HK/standard: {媽媽}{去}{超市}。
+yue-Latn/jyutping: {maa4 maa1} {heoi3} {ciu1 si5}.
+= 媽媽 去 超市
+
+# yue.story.neighbours#0
+yue-Hant-HK/standard: {早晨}！{你}{係}{唔}{係}{住}{喺}{呢度}{呀}？
+yue-Latn/jyutping: {zou2 san4}! {nei5} {hai6} {m4} {hai6} {zyu6} {hai2} {ni1 dou6} {aa3}?
+= 早晨 你 係 唔 係 住 喺 呢度 呀
+
+# yue.story.neighbours#1
+yue-Hant-HK/standard: {係}{呀}，{我}{住}{喺}{樓上}。
+yue-Latn/jyutping: {hai6} {aa3}, {ngo5} {zyu6} {hai2} {lau4 soeng6}.
+= 係 呀 我 住 喺 樓上
+
+# yue.story.neighbours#2
+yue-Hant-HK/standard: {我}{住}{喺}{樓下}！
+yue-Latn/jyutping: {ngo5} {zyu6} {hai2} {lau4 haa6}!
+= 我 住 喺 樓下
+
+# yue.story.neighbours#5
+yue-Hant-HK/standard: {我}{返工}。{我}{喺}{中環}{做嘢}。
+yue-Latn/jyutping: {ngo5} {faan1 gung1}. {ngo5} {hai2} {zung1 waan4} {zou6 je5}.
+= 我 返工 我 喺 中環 做嘢
+
+# yue.story.neighbours#6
+yue-Hant-HK/standard: {我}{喺}{醫院}{做嘢}，{我}{係}{醫生}。
+yue-Latn/jyutping: {ngo5} {hai2} {ji1 jyun2} {zou6 je5}, {ngo5} {hai6} {ji1 sang1}.
+= 我 喺 醫院 做嘢 我 係 醫生
+
+# yue.story.neighbours#7
+yue-Hant-HK/standard: {醫院}{遠}{唔}{遠}{呀}？
+yue-Latn/jyutping: {ji1 jyun2} {jyun5} {m4} {jyun5} {aa3}?
+= 醫院 遠 唔 遠 呀
+
+# yue.story.neighbours#9
+yue-Hant-HK/standard: {附近}{有}{冇}{超市}{呀}？
+yue-Latn/jyutping: {fu6 gan6} {jau5} {mou5} {ciu1 si5} {aa3}?
+= 附近 有 冇 超市 呀
+
+# yue.story.neighbours#10
+yue-Hant-HK/standard: {有}，{喺}{銀行}{對面}。
+yue-Latn/jyutping: {jau5}, {hai2} {ngan4 hong4} {deoi3 min6}.
+= 有 喺 銀行 對面
+
+# s.u06.1
+yue-Hant-HK/standard: {幾點}{呀}？
+yue-Latn/jyutping: {gei2 dim2} {aa3}?
+= 幾點 呀
+
+# s.u06.2
+yue-Hant-HK/standard: {而家}{幾點}{呀}？
+yue-Latn/jyutping: {ji4 gaa1} {gei2 dim2} {aa3}?
+= 而家 幾點 呀
+
+# s.u06.3
+yue-Hant-HK/standard: {而家}{三}{點}。
+yue-Latn/jyutping: {ji4 gaa1} {saam1} {dim2}.
+= 而家 三 點
+
+# s.u06.4
+yue-Hant-HK/standard: {而家}{三}{點}{半}。
+yue-Latn/jyutping: {ji4 gaa1} {saam1} {dim2} {bun3}.
+= 而家 三 點 半
+
+# s.u06.5
+yue-Hant-HK/standard: {而家}{十}{點}{兩}{個}{字}。
+yue-Latn/jyutping: {ji4 gaa1} {sap6} {dim2} {loeng5} {go3} {zi6}.
+= 而家 十 點 兩 個~6:clf 字
+
+# s.u06.6
+yue-Hant-HK/standard: {而家}{十二}{點}{半}。
+yue-Latn/jyutping: {ji4 gaa1} {sap6 ji6} {dim2} {bun3}.
+= 而家 十,二 點 半
+
+# s.u06.7
+yue-Hant-HK/standard: {今日}{好}{熱}。
+yue-Latn/jyutping: {gam1 jat6} {hou2} {jit6}.
+= 今日 好 熱
+
+# s.u06.8
+yue-Hant-HK/standard: {今日}{禮拜幾}{呀}？
+yue-Latn/jyutping: {gam1 jat6} {lai5 baai3 gei2} {aa3}?
+= 今日 *禮拜,幾 呀
+
+# s.u06.9
+yue-Hant-HK/standard: {今日}{禮拜一}。
+yue-Latn/jyutping: {gam1 jat6} {lai5 baai3 jat1}.
+= 今日 *禮拜,一
+
+# s.u06.10
+yue-Hant-HK/standard: {聽日}{禮拜六}。
+yue-Latn/jyutping: {ting1 jat6} {lai5 baai3 luk6}.
+= 聽日 *禮拜,六
+
+# s.u06.11
+yue-Hant-HK/standard: {尋日}{禮拜五}。
+yue-Latn/jyutping: {cam4 jat6} {lai5 baai3 ng5}.
+= 尋日 *禮拜,五
+
+# s.u06.12
+yue-Hant-HK/standard: {聽日}{禮拜日}。
+yue-Latn/jyutping: {ting1 jat6} {lai5 baai3 jat6}.
+= 聽日 *禮拜,日
+
+# s.u06.13
+yue-Hant-HK/standard: {你}{幾時}{去}{呀}？
+yue-Latn/jyutping: {nei5} {gei2 si4} {heoi3} {aa3}?
+= 你 幾時 去 呀
+
+# s.u06.14
+yue-Hant-HK/standard: {我}{禮拜三}{去}。
+yue-Latn/jyutping: {ngo5} {lai5 baai3 saam1} {heoi3}.
+= 我 *禮拜,三 去
+
+# s.u06.15
+yue-Hant-HK/standard: {我}{朝早}{飲}{咖啡}。
+yue-Latn/jyutping: {ngo5} {ziu1 zou2} {jam2} {gaa3 fe1}.
+= 我~3:nsubj 朝早 飲 咖啡~3:obj
+
+# s.u06.16
+yue-Hant-HK/standard: {我}{七}{點}{起身}。
+yue-Latn/jyutping: {ngo5} {cat1} {dim2} {hei2 san1}.
+= 我 七 點 起身
+
+# s.u06.17
+yue-Hant-HK/standard: {我}{每日}{七}{點}{起身}。
+yue-Latn/jyutping: {ngo5} {mui5 jat6} {cat1} {dim2} {hei2 san1}.
+= 我 每日 七 點 起身
+
+# s.u06.18
+yue-Hant-HK/standard: {我}{每日}{食}{早餐}。
+yue-Latn/jyutping: {ngo5} {mui5 jat6} {sik6} {zou2 caan1}.
+= 我~3:nsubj 每日 食 早餐~3:obj
+
+# s.u06.19
+yue-Hant-HK/standard: {我}{十一}{點}{瞓覺}。
+yue-Latn/jyutping: {ngo5} {sap6 jat1} {dim2} {fan3 gaau3}.
+= 我 十,一 點 瞓覺
+
+# s.u06.20
+yue-Hant-HK/standard: {夜晚}{我}{唔}{飲}{咖啡}。
+yue-Latn/jyutping: {je6 maan5} {ngo5} {m4} {jam2} {gaa3 fe1}.
+= 夜晚 我~4:nsubj 唔 飲 咖啡~4:obj
+
+# s.u06.21
+yue-Hant-HK/standard: {佢}{好}{早}{起身}。
+yue-Latn/jyutping: {keoi5} {hou2} {zou2} {hei2 san1}.
+= 佢 好 早 起身
+
+# s.u06.22
+yue-Hant-HK/standard: {你}{幾點}{瞓覺}{呀}？
+yue-Latn/jyutping: {nei5} {gei2 dim2} {fan3 gaau3} {aa3}?
+= 你 幾點 瞓覺 呀
+
+# s.u06.23
+yue-Hant-HK/standard: {你}{幾點}{返工}{呀}？
+yue-Latn/jyutping: {nei5} {gei2 dim2} {faan1 gung1} {aa3}?
+= 你 幾點 返工 呀
+
+# s.u06.24
+yue-Hant-HK/standard: {我}{六}{點}{放工}。
+yue-Latn/jyutping: {ngo5} {luk6} {dim2} {fong3 gung1}.
+= 我 六 點 放工
+
+# s.u06.25
+yue-Hant-HK/standard: {我}{今日}{唔}{得閒}。
+yue-Latn/jyutping: {ngo5} {gam1 jat6} {m4} {dak1 haan4}.
+= 我 今日 唔 得閒
+
+# s.u06.26
+yue-Hant-HK/standard: {你}{聽日}{得唔得閒}{呀}？
+yue-Latn/jyutping: {nei5} {ting1 jat6} {dak1 m4 dak1 haan4} {aa3}?
+= 你 聽日 得閒,唔,*得閒 呀
+
+# s.u06.27
+yue-Hant-HK/standard: {我}{好}{忙}。
+yue-Latn/jyutping: {ngo5} {hou2} {mong4}.
+= 我 好 忙
+
+# s.u06.28
+yue-Hant-HK/standard: {對唔住}，{我}{好}{忙}。
+yue-Latn/jyutping: {deoi3 m4 zyu6}, {ngo5} {hou2} {mong4}.
+= 對唔住 我 好 忙
+
+# s.u06.29
+yue-Hant-HK/standard: {我}{等}{你}。
+yue-Latn/jyutping: {ngo5} {dang2} {nei5}.
+= 我 等 你
+
+# s.u06.30
+yue-Hant-HK/standard: {我}{喺}{公司}{等}{你}。
+yue-Latn/jyutping: {ngo5} {hai2} {gung1 si1} {dang2} {nei5}.
+= 我 喺 公司 等 你
+
+# s.u06.31
+yue-Hant-HK/standard: {聽日}{見}！
+yue-Latn/jyutping: {ting1 jat6} {gin3}!
+= 聽日 見
+
+# s.u06.32
+yue-Hant-HK/standard: {一陣}{見}！
+yue-Latn/jyutping: {jat1 zan6} {gin3}!
+= 一陣 見
+
+# s.u06.33
+yue-Hant-HK/standard: {禮拜六}{見}！
+yue-Latn/jyutping: {lai5 baai3 luk6} {gin3}!
+= *禮拜,六 見
+
+# s.u06.34
+yue-Hant-HK/standard: {七}{點}{喺}{中環}{等}{啦}。
+yue-Latn/jyutping: {cat1} {dim2} {hai2} {zung1 waan4} {dang2} {laa1}.
+= 七 點 喺 中環 等 啦
+
+# s.u06.35
+yue-Hant-HK/standard: {你哋}{聽日}{得唔得閒}{呀}？
+yue-Latn/jyutping: {nei5 dei6} {ting1 jat6} {dak1 m4 dak1 haan4} {aa3}?
+= *你,pl 聽日 得閒,唔,*得閒 呀
+
+# s.u06.36
+yue-Hant-HK/standard: {我}{等}{你哋}。
+yue-Latn/jyutping: {ngo5} {dang2} {nei5 dei6}.
+= 我 等 *你,pl
+
+# s.u06.38
+yue-Hant-HK/standard: {我}{九}{點}{返工}。
+yue-Latn/jyutping: {ngo5} {gau2} {dim2} {faan1 gung1}.
+= 我 九 點 返工
+
+# s.u06.39
+yue-Hant-HK/standard: {而家}{十}{二}{點}。
+yue-Latn/jyutping: {ji4 gaa1} {sap6} {ji6} {dim2}.
+= 而家 十 二 點
+
+# s.u06.40
+yue-Hant-HK/standard: {我}{五}{點}{放工}。
+yue-Latn/jyutping: {ngo5} {ng5} {dim2} {fong3 gung1}.
+= 我 五 點 放工
+
+# s.u06.41
+yue-Hant-HK/standard: {你}{今日}{忙}{唔}{忙}{呀}？
+yue-Latn/jyutping: {nei5} {gam1 jat6} {mong4} {m4} {mong4} {aa3}?
+= 你 今日 忙 唔 忙 呀
+
+# s.u06.42
+yue-Hant-HK/standard: {我}{十}{點}{瞓覺}。
+yue-Latn/jyutping: {ngo5} {sap6} {dim2} {fan3 gaau3}.
+= 我 十 點 瞓覺
+
+# s.u06.44
+yue-Hant-HK/standard: {我哋}{喺}{嗰度}{等}{你}。
+yue-Latn/jyutping: {ngo5 dei6} {hai2} {go2 dou6} {dang2} {nei5}.
+= *我,pl 喺 嗰度 等 你
+
+# s.u06.45
+yue-Hant-HK/standard: {你}{幾時}{嚟}{呀}？
+yue-Latn/jyutping: {nei5} {gei2 si4} {lai4} {aa3}?
+= 你 幾時 嚟 呀
+
+# s.u06.46
+yue-Hant-HK/standard: {佢}{聽日}{嚟}{香港}。
+yue-Latn/jyutping: {keoi5} {ting1 jat6} {lai4} {hoeng1 gong2}.
+= 佢 聽日 嚟 香港
+
+# s.u06.47
+yue-Hant-HK/standard: {我}{四}{點}{半}{放工}。
+yue-Latn/jyutping: {ngo5} {sei3} {dim2} {bun3} {fong3 gung1}.
+= 我 四 點 半 放工
+
+# s.u06.49
+yue-Hant-HK/standard: {佢}{好}{忙}。
+yue-Latn/jyutping: {keoi5} {hou2} {mong4}.
+= 佢 好 忙
+
+# s.u06.50
+yue-Hant-HK/standard: {而家}{三}{點}{一}{個}{字}。
+yue-Latn/jyutping: {ji4 gaa1} {saam1} {dim2} {jat1} {go3} {zi6}.
+= 而家 三 點 一 個~6:clf 字
+
+# s.u06.51
+yue-Hant-HK/standard: {你}{幾時}{放工}{呀}？
+yue-Latn/jyutping: {nei5} {gei2 si4} {fong3 gung1} {aa3}?
+= 你 幾時 放工 呀
+
+# s.u06.53
+yue-Hant-HK/standard: {你}{幾點}{起身}{呀}？
+yue-Latn/jyutping: {nei5} {gei2 dim2} {hei2 san1} {aa3}?
+= 你 幾點 起身 呀
+
+# s.u06.54
+yue-Hant-HK/standard: {我}{八}{點}{返工}。
+yue-Latn/jyutping: {ngo5} {baat3} {dim2} {faan1 gung1}.
+= 我 八 點 返工
+
+# s.u06.55
+yue-Hant-HK/standard: {而家}{六}{點}。
+yue-Latn/jyutping: {ji4 gaa1} {luk6} {dim2}.
+= 而家 六 點
+
+# s.u06.56
+yue-Hant-HK/standard: {我}{八}{點}{半}{食}{早餐}。
+yue-Latn/jyutping: {ngo5} {baat3} {dim2} {bun3} {sik6} {zou2 caan1}.
+= 我>5:nsubj 八 點 半 食 早餐~5:obj
+
+# s.u06.57
+yue-Hant-HK/standard: {佢哋}{喺}{茶餐廳}{等}{我}。
+yue-Latn/jyutping: {keoi5 dei6} {hai2} {caa4 caan1 teng1} {dang2} {ngo5}.
+= *佢,pl 喺 茶餐廳 等 我
+
+# s.u06.58
+yue-Hant-HK/standard: {今日}{太}{熱}{喇}。
+yue-Latn/jyutping: {gam1 jat6} {taai3} {jit6} {laa3}.
+= 今日 太 熱 喇
+
+# s.u06.59
+yue-Hant-HK/standard: {而家}{九}{點}{四}{個}{字}。
+yue-Latn/jyutping: {ji4 gaa1} {gau2} {dim2} {sei3} {go3} {zi6}.
+= 而家 九 點 四 個~6:clf 字
+
+# s.u06.60
+yue-Hant-HK/standard: {佢}{六}{點}{兩}{個}{字}{放工}。
+yue-Latn/jyutping: {keoi5} {luk6} {dim2} {loeng5} {go3} {zi6} {fong3 gung1}.
+= 佢 六 點 兩 個~6:clf 字 放工
+
+# s.u06.61
+yue-Hant-HK/standard: {佢}{十}{一}{點}{瞓覺}。
+yue-Latn/jyutping: {keoi5} {sap6} {jat1} {dim2} {fan3 gaau3}.
+= 佢 十 一 點 瞓覺
+
+# s.u06.62
+yue-Hant-HK/standard: {我哋}{七}{點}{半}{等}。
+yue-Latn/jyutping: {ngo5 dei6} {cat1} {dim2} {bun3} {dang2}.
+= *我,pl 七 點 半 等
+
+# s.u06.63
+yue-Hant-HK/standard: {而家}{兩}{點}。
+yue-Latn/jyutping: {ji4 gaa1} {loeng5} {dim2}.
+= 而家 兩 點
+
+# s.u06.65
+yue-Hant-HK/standard: {媽媽}{好}{忙}。
+yue-Latn/jyutping: {maa4 maa1} {hou2} {mong4}.
+= 媽媽 好 忙
+
+# s.u06.66
+yue-Hant-HK/standard: {今日}{唔}{熱}。
+yue-Latn/jyutping: {gam1 jat6} {m4} {jit6}.
+= 今日 唔 熱
+
+# s.u06.67
+yue-Hant-HK/standard: {爸爸}{唔}{忙}。
+yue-Latn/jyutping: {baa4 baa1} {m4} {mong4}.
+= 爸爸 唔 忙
+
+# s.u06.68
+yue-Hant-HK/standard: {媽媽}{忙}{嗎}？
+yue-Latn/jyutping: {maa4 maa1} {mong4} {maa3}?
+= 媽媽 忙 嗎
+
+# yue.story.free-tomorrow#0
+yue-Hant-HK/standard: 美玲，{你}{今日}{得唔得閒}{呀}？
+yue-Latn/jyutping: mei5 ling4, {nei5} {gam1 jat6} {dak1 m4 dak1 haan4} {aa3}?
+= 你 今日 得閒,唔,*得閒 呀
+
+# yue.story.free-tomorrow#1
+yue-Hant-HK/standard: {對唔住}，{我}{今日}{好}{忙}。
+yue-Latn/jyutping: {deoi3 m4 zyu6}, {ngo5} {gam1 jat6} {hou2} {mong4}.
+= 對唔住 我 今日 好 忙
+
+# yue.story.free-tomorrow#2
+yue-Hant-HK/standard: {聽日}{呢}？
+yue-Latn/jyutping: {ting1 jat6} {ne1}?
+= 聽日 呢-sfp
+
+# yue.story.free-tomorrow#3
+yue-Hant-HK/standard: {聽日}{禮拜六}，{我}{得閒}！
+yue-Latn/jyutping: {ting1 jat6} {lai5 baai3 luk6}, {ngo5} {dak1 haan4}!
+= 聽日 *禮拜,六 我 得閒
+
+# yue.story.free-tomorrow#5
+yue-Hant-HK/standard: {我哋}{一齊}{去}{飲茶}{啦}！
+yue-Latn/jyutping: {ngo5 dei6} {jat1 cai4} {heoi3} {jam2 caa4} {laa1}!
+= *我,pl 一齊 去 飲茶 啦
+
+# yue.story.free-tomorrow#6
+yue-Hant-HK/standard: {好}{呀}！{幾點}{呀}？
+yue-Latn/jyutping: {hou2} {aa3}! {gei2 dim2} {aa3}?
+= 好 呀 幾點 呀
+
+# yue.story.free-tomorrow#7
+yue-Hant-HK/standard: {朝早}{十}{點}，{好}{唔}{好}{呀}？
+yue-Latn/jyutping: {ziu1 zou2} {sap6} {dim2}, {hou2} {m4} {hou2} {aa3}?
+= 朝早 十 點 好 唔 好 呀
+
+# yue.story.free-tomorrow#8
+yue-Hant-HK/standard: {好}！{十}{點}{見}！
+yue-Latn/jyutping: {hou2}! {sap6} {dim2} {gin3}!
+= 好 十 點 見
+
+# s.u07.1
+yue-Hant-HK/standard: {地鐵}{喺}{邊度}{呀}？
+yue-Latn/jyutping: {dei6 tit3} {hai2} {bin1 dou6} {aa3}?
+= 地鐵 喺 邊度 呀
+
+# s.u07.2
+yue-Hant-HK/standard: {我}{搭}{地鐵}{返工}。
+yue-Latn/jyutping: {ngo5} {daap3} {dei6 tit3} {faan1 gung1}.
+= 我~2:nsubj 搭 地鐵~2:obj 返工
+
+# s.u07.3
+yue-Hant-HK/standard: {我哋}{搭}{巴士}{啦}。
+yue-Latn/jyutping: {ngo5 dei6} {daap3} {baa1 si2} {laa1}.
+= *我,pl~2:nsubj 搭 巴士~2:obj 啦
+
+# s.u07.4
+yue-Hant-HK/standard: {我}{唔}{搭}{的士}。
+yue-Latn/jyutping: {ngo5} {m4} {daap3} {dik1 si2}.
+= 我~3:nsubj 唔 搭 的士~3:obj
+
+# s.u07.5
+yue-Hant-HK/standard: {你}{搭}{唔}{搭}{小巴}{呀}？
+yue-Latn/jyutping: {nei5} {daap3} {m4} {daap3} {siu2 baa1} {aa3}?
+= 你>2:nsubj 搭 唔 搭 小巴>4:obj 呀
+
+# s.u07.6
+yue-Hant-HK/standard: {我哋}{搭}{電車}{去}{中環}{啦}！
+yue-Latn/jyutping: {ngo5 dei6} {daap3} {din6 ce1} {heoi3} {zung1 waan4} {laa1}!
+= *我,pl~2:nsubj 搭 電車>2:obj 去 中環>4:obj 啦
+
+# s.u07.7
+yue-Hant-HK/standard: {點樣}{去}{中環}{呀}？
+yue-Latn/jyutping: {dim2 joeng2} {heoi3} {zung1 waan4} {aa3}?
+= 點樣 去 中環 呀
+
+# s.u07.8
+yue-Hant-HK/standard: {點樣}{去}{機場}{呀}？
+yue-Latn/jyutping: {dim2 joeng2} {heoi3} {gei1 coeng4} {aa3}?
+= 點樣 去 機場 呀
+
+# s.u07.9
+yue-Hant-HK/standard: {地鐵}{站}{喺}{前面}。
+yue-Latn/jyutping: {dei6 tit3} {zaam6} {hai2} {cin4 min6}.
+= 地鐵 站 喺 前面
+
+# s.u07.10
+yue-Hant-HK/standard: {我}{住}{喺}{沙田}。
+yue-Latn/jyutping: {ngo5} {zyu6} {hai2} {saa1 tin4}.
+= 我 住 喺 沙田
+
+# s.u07.11
+yue-Hant-HK/standard: {我哋}{行路}{去}{啦}。
+yue-Latn/jyutping: {ngo5 dei6} {haang4 lou6} {heoi3} {laa1}.
+= *我,pl 行路 去 啦
+
+# s.u07.12
+yue-Hant-HK/standard: {灣仔}{遠}{唔}{遠}{呀}？
+yue-Latn/jyutping: {waan1 zai2} {jyun5} {m4} {jyun5} {aa3}?
+= 灣仔 遠 唔 遠 呀
+
+# s.u07.13
+yue-Hant-HK/standard: {要}{幾耐}{呀}？
+yue-Latn/jyutping: {jiu3} {gei2 noi6} {aa3}?
+= 要 幾耐 呀
+
+# s.u07.14
+yue-Hant-HK/standard: {要}{十}{分鐘}。
+yue-Latn/jyutping: {jiu3} {sap6} {fan1 zung1}.
+= 要 十 分鐘
+
+# s.u07.15
+yue-Hant-HK/standard: {搭}{地鐵}{要}{二十}{分鐘}。
+yue-Latn/jyutping: {daap3} {dei6 tit3} {jiu3} {ji6 sap6} {fan1 zung1}.
+= 搭 地鐵>1:obj 要 二,十 分鐘>3:obj
+
+# s.u07.16
+yue-Hant-HK/standard: {地鐵}{好}{快}。
+yue-Latn/jyutping: {dei6 tit3} {hou2} {faai3}.
+= 地鐵 好 快
+
+# s.u07.17
+yue-Hant-HK/standard: {巴士}{好}{慢}。
+yue-Latn/jyutping: {baa1 si2} {hou2} {maan6}.
+= 巴士 好 慢
+
+# s.u07.18
+yue-Hant-HK/standard: {行路}{要}{五}{分鐘}。
+yue-Latn/jyutping: {haang4 lou6} {jiu3} {ng5} {fan1 zung1}.
+= 行路 要 五 分鐘
+
+# s.u07.19
+yue-Hant-HK/standard: {司機}，{唔該}{去}{機場}。
+yue-Latn/jyutping: {si1 gei1}, {m4 goi1} {heoi3} {gei1 coeng4}.
+= 司機 唔該 去 機場
+
+# s.u07.20
+yue-Hant-HK/standard: {我}{喺}{中環}{落車}。
+yue-Latn/jyutping: {ngo5} {hai2} {zung1 waan4} {lok6 ce1}.
+= 我 喺 中環 落車
+
+# s.u07.21
+yue-Hant-HK/standard: {唔該}，{前面}{有落}！
+yue-Latn/jyutping: {m4 goi1}, {cin4 min6} {jau5 lok6}!
+= 唔該 前面 有落
+
+# s.u07.22
+yue-Hant-HK/standard: {唔該}，{喺}{呢度}{停}。
+yue-Latn/jyutping: {m4 goi1}, {hai2} {ni1 dou6} {ting4}.
+= 唔該 喺 呢度 停
+
+# s.u07.23
+yue-Hant-HK/standard: {銀行}{喺}{左邊}。
+yue-Latn/jyutping: {ngan4 hong4} {hai2} {zo2 bin6}.
+= 銀行 喺 左邊
+
+# s.u07.24
+yue-Hant-HK/standard: {洗手間}{喺}{右邊}。
+yue-Latn/jyutping: {sai2 sau2 gaan1} {hai2} {jau6 bin6}.
+= 洗手間 喺 右邊
+
+# s.u07.25
+yue-Hant-HK/standard: {你}{有}{冇}{八達通}{呀}？
+yue-Latn/jyutping: {nei5} {jau5} {mou5} {baat3 daat6 tung1} {aa3}?
+= 你 有 冇 八達通 呀
+
+# s.u07.26
+yue-Hant-HK/standard: {我}{用}{八達通}。
+yue-Latn/jyutping: {ngo5} {jung6} {baat3 daat6 tung1}.
+= 我 用 八達通
+
+# s.u07.27
+yue-Hant-HK/standard: {我}{俾}{錢}。
+yue-Latn/jyutping: {ngo5} {bei2} {cin2}.
+= 我 俾 錢
+
+# s.u07.28
+yue-Hant-HK/standard: {我}{要}{買}{飛}。
+yue-Latn/jyutping: {ngo5} {jiu3} {maai5} {fei1}.
+= 我~3:nsubj 要 買 飛~3:obj
+
+# s.u07.29
+yue-Hant-HK/standard: {唔該}，{兩}{張}{飛}。
+yue-Latn/jyutping: {m4 goi1}, {loeng5} {zoeng1} {fei1}.
+= 唔該 兩 張~4:clf 飛
+
+# s.u07.30
+yue-Hant-HK/standard: {呢張}{飛}{幾多}{錢}{呀}？
+yue-Latn/jyutping: {ni1 zoeng1} {fei1} {gei2 do1} {cin2} {aa3}?
+= 呢,*張~2:clf 飛 幾多 錢 呀
+
+# s.u07.31
+yue-Hant-HK/standard: {上車}{啦}！
+yue-Latn/jyutping: {soeng5 ce1} {laa1}!
+= 上車 啦
+
+# s.u07.32
+yue-Hant-HK/standard: {我哋}{喺}{呢度}{上車}。
+yue-Latn/jyutping: {ngo5 dei6} {hai2} {ni1 dou6} {soeng5 ce1}.
+= *我,pl 喺 呢度 上車
+
+# s.u07.33
+yue-Hant-HK/standard: {佢}{住}{喺}{沙田}。
+yue-Latn/jyutping: {keoi5} {zyu6} {hai2} {saa1 tin4}.
+= 佢 住 喺 沙田
+
+# s.u07.34
+yue-Hant-HK/standard: {俾}{杯}{水}{我}{啦}。
+yue-Latn/jyutping: {bei2} {bui1} {seoi2} {ngo5} {laa1}.
+= 俾 杯~3:clf 水 我 啦
+
+# s.u07.35
+yue-Hant-HK/standard: {我}{俾}{錢}{你}。
+yue-Latn/jyutping: {ngo5} {bei2} {cin2} {nei5}.
+= 我 俾 錢 你
+
+# s.u07.36
+yue-Hant-HK/standard: {等}{我}{五}{分鐘}{啦}。
+yue-Latn/jyutping: {dang2} {ngo5} {ng5} {fan1 zung1} {laa1}.
+= 等 我 五 分鐘 啦
+
+# s.u07.37
+yue-Hant-HK/standard: {行路}{要}{十}{分鐘}。
+yue-Latn/jyutping: {haang4 lou6} {jiu3} {sap6} {fan1 zung1}.
+= 行路 要 十 分鐘
+
+# s.u07.38
+yue-Hant-HK/standard: {你}{有}{八達通}{嗎}？
+yue-Latn/jyutping: {nei5} {jau5} {baat3 daat6 tung1} {maa3}?
+= 你 有 八達通 嗎
+
+# s.u07.39
+yue-Hant-HK/standard: {洗手間}{喺}{左邊}。
+yue-Latn/jyutping: {sai2 sau2 gaan1} {hai2} {zo2 bin6}.
+= 洗手間 喺 左邊
+
+# s.u07.40
+yue-Hant-HK/standard: {佢}{喺}{我}{左邊}。
+yue-Latn/jyutping: {keoi5} {hai2} {ngo5} {zo2 bin6}.
+= 佢 喺 我 左邊
+
+# s.u07.41
+yue-Hant-HK/standard: {你}{要}{幾多}{張}{飛}{呀}？
+yue-Latn/jyutping: {nei5} {jiu3} {gei2 do1} {zoeng1} {fei1} {aa3}?
+= 你 要 幾多 張~5:clf 飛 呀
+
+# s.u07.42
+yue-Hant-HK/standard: {要}{等}{幾耐}{呀}？
+yue-Latn/jyutping: {jiu3} {dang2} {gei2 noi6} {aa3}?
+= 要 等 幾耐 呀
+
+# s.u07.43
+yue-Hant-HK/standard: {我}{要}{兩}{張}{飛}。
+yue-Latn/jyutping: {ngo5} {jiu3} {loeng5} {zoeng1} {fei1}.
+= 我 要 兩 張~5:clf 飛
+
+# s.u07.45
+yue-Hant-HK/standard: {你}{點樣}{返工}{呀}？
+yue-Latn/jyutping: {nei5} {dim2 joeng2} {faan1 gung1} {aa3}?
+= 你 點樣 返工 呀
+
+# s.u07.46
+yue-Hant-HK/standard: {我哋}{聽日}{去}{機場}。
+yue-Latn/jyutping: {ngo5 dei6} {ting1 jat6} {heoi3} {gei1 coeng4}.
+= *我,pl 聽日 去 機場
+
+# s.u07.47
+yue-Hant-HK/standard: {我哋}{每日}{搭}{地鐵}。
+yue-Latn/jyutping: {ngo5 dei6} {mui5 jat6} {daap3} {dei6 tit3}.
+= *我,pl~3:nsubj 每日 搭 地鐵~3:obj
+
+# s.u07.48
+yue-Hant-HK/standard: {銀行}{喺}{右邊}。
+yue-Latn/jyutping: {ngan4 hong4} {hai2} {jau6 bin6}.
+= 銀行 喺 右邊
+
+# s.u07.49
+yue-Hant-HK/standard: {超市}{喺}{醫院}{右邊}。
+yue-Latn/jyutping: {ciu1 si5} {hai2} {ji1 jyun2} {jau6 bin6}.
+= 超市 喺 醫院 右邊
+
+# s.u07.50
+yue-Hant-HK/standard: {我}{女兒}{喺}{我}{右邊}。
+yue-Latn/jyutping: {ngo5} {neoi5 ji2} {hai2} {ngo5} {jau6 bin6}.
+= 我 女兒 喺 我 右邊
+
+# s.u07.51
+yue-Hant-HK/standard: {我}{冇}{八達通}，{要}{買}{張}{飛}。
+yue-Latn/jyutping: {ngo5} {mou5} {baat3 daat6 tung1}, {jiu3} {maai5} {zoeng1} {fei1}.
+= 我>2:nsubj 冇 八達通>2:obj 要 買 張~7:clf 飛~5:obj
+
+# s.u07.52
+yue-Hant-HK/standard: {佢}{喺}{機場}{附近}{住}。
+yue-Latn/jyutping: {keoi5} {hai2} {gei1 coeng4} {fu6 gan6} {zyu6}.
+= 佢 喺 機場 附近 住
+
+# s.u07.53
+yue-Hant-HK/standard: {去}{銀行}{點樣}{去}{呀}？
+yue-Latn/jyutping: {heoi3} {ngan4 hong4} {dim2 joeng2} {heoi3} {aa3}?
+= 去 銀行 點樣 去 呀
+
+# s.u07.54
+yue-Hant-HK/standard: {你}{點樣}{去}{機場}{呀}？
+yue-Latn/jyutping: {nei5} {dim2 joeng2} {heoi3} {gei1 coeng4} {aa3}?
+= 你 點樣 去 機場 呀
+
+# s.u07.55
+yue-Hant-HK/standard: {佢}{點樣}{返工}{呀}？
+yue-Latn/jyutping: {keoi5} {dim2 joeng2} {faan1 gung1} {aa3}?
+= 佢 點樣 返工 呀
+
+# yue.story.taxi#1
+yue-Hant-HK/standard: {好}。
+yue-Latn/jyutping: {hou2}.
+= 好
+
+# yue.story.taxi#3
+yue-Hant-HK/standard: {要}{四十}{分鐘}。
+yue-Latn/jyutping: {jiu3} {sei3 sap6} {fan1 zung1}.
+= 要 四,十 分鐘
+
+# yue.story.taxi#5
+yue-Hant-HK/standard: {好}，{唔該}。
+yue-Latn/jyutping: {hou2}, {m4 goi1}.
+= 好 唔該
+
+# yue.story.taxi#6
+yue-Hant-HK/standard: {機場}{喺}{前面}{喇}。
+yue-Latn/jyutping: {gei1 coeng4} {hai2} {cin4 min6} {laa3}.
+= 機場 喺 前面 喇
+
+# yue.story.taxi#8
+yue-Hant-HK/standard: {三百}{蚊}。
+yue-Latn/jyutping: {saam1 baak3} {man1}.
+= 三,百 蚊
+
+# yue.story.taxi#10
+yue-Hant-HK/standard: {好}。{拜拜}！
+yue-Latn/jyutping: {hou2}. {baai1 baai3}!
+= 好 拜拜
+
+# s.u08.1
+yue-Hant-HK/standard: {我}{想}{買}{衫}。
+yue-Latn/jyutping: {ngo5} {soeng2} {maai5} {saam1}.
+= 我~3:nsubj 想 買 衫~3:obj
+
+# s.u08.2
+yue-Hant-HK/standard: {呢件}{衫}{幾多}{錢}{呀}？
+yue-Latn/jyutping: {ni1 gin6} {saam1} {gei2 do1} {cin2} {aa3}?
+= 呢,*件~2:clf 衫 幾多 錢 呀
+
+# s.u08.3
+yue-Hant-HK/standard: {嗰件}{衫}{好}{靚}。
+yue-Latn/jyutping: {go2 gin6} {saam1} {hou2} {leng3}.
+= 嗰,*件~2:clf 衫 好 靚
+
+# s.u08.4
+yue-Hant-HK/standard: {我}{想}{買}{鞋}。
+yue-Latn/jyutping: {ngo5} {soeng2} {maai5} {haai4}.
+= 我~3:nsubj 想 買 鞋~3:obj
+
+# s.u08.5
+yue-Hant-HK/standard: {呢對}{鞋}{幾多}{錢}{呀}？
+yue-Latn/jyutping: {ni1 deoi3} {haai4} {gei2 do1} {cin2} {aa3}?
+= 呢,*對~2:clf 鞋 幾多 錢 呀
+
+# s.u08.6
+yue-Hant-HK/standard: {我}{想}{睇}{嗰對}{鞋}。
+yue-Latn/jyutping: {ngo5} {soeng2} {tai2} {go2 deoi3} {haai4}.
+= 我 想 睇 嗰,*對~5:clf 鞋
+
+# s.u08.7
+yue-Hant-HK/standard: {我}{想}{買}{帽}。
+yue-Latn/jyutping: {ngo5} {soeng2} {maai5} {mou2}.
+= 我~3:nsubj 想 買 帽~3:obj
+
+# s.u08.8
+yue-Hant-HK/standard: {呢個}{帽}{好}{靚}。
+yue-Latn/jyutping: {ni1 go3} {mou2} {hou2} {leng3}.
+= 呢,*個~2:clf 帽 好 靚
+
+# s.u08.9
+yue-Hant-HK/standard: {我}{想}{買}{褲}。
+yue-Latn/jyutping: {ngo5} {soeng2} {maai5} {fu3}.
+= 我~3:nsubj 想 買 褲~3:obj
+
+# s.u08.10
+yue-Hant-HK/standard: {呢條}{褲}{幾多}{錢}{呀}？
+yue-Latn/jyutping: {ni1 tiu4} {fu3} {gei2 do1} {cin2} {aa3}?
+= 呢,*條~2:clf 褲 幾多 錢 呀
+
+# s.u08.11
+yue-Hant-HK/standard: {佢}{好}{鍾意}{睇}{衫}。
+yue-Latn/jyutping: {keoi5} {hou2} {zung1 ji3} {tai2} {saam1}.
+= 佢 好 鍾意 睇 衫
+
+# s.u08.12
+yue-Hant-HK/standard: {好}{貴}{呀}！
+yue-Latn/jyutping: {hou2} {gwai3} {aa3}!
+= 好 貴 呀
+
+# s.u08.13
+yue-Hant-HK/standard: {呢件}{衫}{好}{平}。
+yue-Latn/jyutping: {ni1 gin6} {saam1} {hou2} {peng4}.
+= 呢,*件~2:clf 衫 好 平
+
+# s.u08.14
+yue-Hant-HK/standard: {太}{貴}{喇}！
+yue-Latn/jyutping: {taai3} {gwai3} {laa3}!
+= 太 貴 喇
+
+# s.u08.15
+yue-Hant-HK/standard: {得}{唔}{得}{呀}？
+yue-Latn/jyutping: {dak1} {m4} {dak1} {aa3}?
+= 得 唔 得 呀
+
+# s.u08.16
+yue-Hant-HK/standard: {平}{啲}{得}{唔}{得}{呀}？
+yue-Latn/jyutping: {peng4} {di1} {dak1} {m4} {dak1} {aa3}?
+= 平 啲 得 唔 得 呀
+
+# s.u08.17
+yue-Hant-HK/standard: {收}{唔}{收}{八達通}{呀}？
+yue-Latn/jyutping: {sau1} {m4} {sau1} {baat3 daat6 tung1} {aa3}?
+= 收 唔 收 八達通 呀
+
+# s.u08.18
+yue-Hant-HK/standard: {我哋}{唔}{收}{八達通}。
+yue-Latn/jyutping: {ngo5 dei6} {m4} {sau1} {baat3 daat6 tung1}.
+= *我,pl 唔 收 八達通
+
+# s.u08.19
+yue-Hant-HK/standard: {我}{想}{試}。
+yue-Latn/jyutping: {ngo5} {soeng2} {si3}.
+= 我 想 試
+
+# s.u08.20
+yue-Hant-HK/standard: {可唔可以}{試}{呀}？
+yue-Latn/jyutping: {ho2 m4 ho2 ji5} {si3} {aa3}?
+= 可以,唔,*可以 試 呀
+
+# s.u08.21
+yue-Hant-HK/standard: {呢件}{衫}{太}{大}。
+yue-Latn/jyutping: {ni1 gin6} {saam1} {taai3} {daai6}.
+= 呢,*件~2:clf 衫 太 大
+
+# s.u08.22
+yue-Hant-HK/standard: {有}{冇}{細}{啲}{呀}？
+yue-Latn/jyutping: {jau5} {mou5} {sai3} {di1} {aa3}?
+= 有 冇 細 啲 呀
+
+# s.u08.23
+yue-Hant-HK/standard: {有}{冇}{大}{啲}{嘅}？
+yue-Latn/jyutping: {jau5} {mou5} {daai6} {di1} {ge3}?
+= 有 冇 大 啲 嘅
+
+# s.u08.24
+yue-Hant-HK/standard: {呢度}{唔}{可以}{試}。
+yue-Latn/jyutping: {ni1 dou6} {m4} {ho2 ji5} {si3}.
+= 呢度 唔 可以 試
+
+# s.u08.25
+yue-Hant-HK/standard: {你}{鍾意}{咩}{顏色}{呀}？
+yue-Latn/jyutping: {nei5} {zung1 ji3} {me1} {ngaan4 sik1} {aa3}?
+= 你 鍾意 咩 顏色 呀
+
+# s.u08.26
+yue-Hant-HK/standard: {我}{鍾意}{紅色}。
+yue-Latn/jyutping: {ngo5} {zung1 ji3} {hung4 sik1}.
+= 我 鍾意 紅色
+
+# s.u08.27
+yue-Hant-HK/standard: {有}{冇}{黑色}{呀}？
+yue-Latn/jyutping: {jau5} {mou5} {hak1 sik1} {aa3}?
+= 有 冇 黑色 呀
+
+# s.u08.28
+yue-Hant-HK/standard: {我}{要}{白色}{嘅}。
+yue-Latn/jyutping: {ngo5} {jiu3} {baak6 sik1} {ge3}.
+= 我 要 白色 嘅
+
+# s.u08.29
+yue-Hant-HK/standard: {呢對}{鞋}{好}{好睇}。
+yue-Latn/jyutping: {ni1 deoi3} {haai4} {hou2} {hou2 tai2}.
+= 呢,*對~2:clf 鞋 好 好睇
+
+# s.u08.30
+yue-Hant-HK/standard: {藍色}{都}{好}{好睇}。
+yue-Latn/jyutping: {laam4 sik1} {dou1} {hou2} {hou2 tai2}.
+= 藍色 都 好 好睇
+
+# s.u08.31
+yue-Hant-HK/standard: {你}{用}{現金}{定}{八達通}{呀}？
+yue-Latn/jyutping: {nei5} {jung6} {jin6 gam1} {ding6} {baat3 daat6 tung1} {aa3}?
+= 你 用 現金 定 八達通 呀
+
+# s.u08.32
+yue-Hant-HK/standard: {我}{用}{現金}。
+yue-Latn/jyutping: {ngo5} {jung6} {jin6 gam1}.
+= 我 用 現金
+
+# s.u08.33
+yue-Hant-HK/standard: {我}{要}{兩}{件}。
+yue-Latn/jyutping: {ngo5} {jiu3} {loeng5} {gin6}.
+= 我 要 兩 件
+
+# s.u08.34
+yue-Hant-HK/standard: {我}{買}{兩}{對}{鞋}。
+yue-Latn/jyutping: {ngo5} {maai5} {loeng5} {deoi3} {haai4}.
+= 我~2:nsubj 買 兩 對~5:clf 鞋~2:obj
+
+# s.u08.35
+yue-Hant-HK/standard: {佢}{想}{買}{一}{條}{褲}。
+yue-Latn/jyutping: {keoi5} {soeng2} {maai5} {jat1} {tiu4} {fu3}.
+= 佢~3:nsubj 想 買 一 條~6:clf 褲~3:obj
+
+# s.u08.36
+yue-Hant-HK/standard: {俾}{一百}{蚊}{你}。
+yue-Latn/jyutping: {bei2} {jat1 baak3} {man1} {nei5}.
+= 俾 一,百 蚊 你
+
+# s.u08.37
+yue-Hant-HK/standard: {呢件}{衫}{九}{十}{蚊}。
+yue-Latn/jyutping: {ni1 gin6} {saam1} {gau2} {sap6} {man1}.
+= 呢,*件~2:clf 衫 九 十 蚊
+
+# s.u08.38
+yue-Hant-HK/standard: {呢件}{衫}{好}{靚}。
+yue-Latn/jyutping: {ni1 gin6} {saam1} {hou2} {leng3}.
+= 呢,*件~2:clf 衫 好 靚
+
+# s.u08.39
+yue-Hant-HK/standard: {我}{想}{試}{嗰件}{衫}。
+yue-Latn/jyutping: {ngo5} {soeng2} {si3} {go2 gin6} {saam1}.
+= 我 想 試 嗰,*件~5:clf 衫
+
+# s.u08.40
+yue-Hant-HK/standard: {我}{可以}{試}{嗎}？
+yue-Latn/jyutping: {ngo5} {ho2 ji5} {si3} {maa3}?
+= 我 可以 試 嗎
+
+# s.u08.41
+yue-Hant-HK/standard: {呢度}{可以}{用}{現金}{嗎}？
+yue-Latn/jyutping: {ni1 dou6} {ho2 ji5} {jung6} {jin6 gam1} {maa3}?
+= 呢度 可以 用 現金 嗎
+
+# s.u08.42
+yue-Hant-HK/standard: {呢隻}{狗}{好}{大}。
+yue-Latn/jyutping: {ni1 zek3} {gau2} {hou2} {daai6}.
+= 呢,*隻~2:clf 狗 好 大
+
+# s.u08.43
+yue-Hant-HK/standard: {快}{啲}{啦}！
+yue-Latn/jyutping: {faai3} {di1} {laa1}!
+= 快 啲 啦
+
+# s.u08.44
+yue-Hant-HK/standard: {慢}{啲}{啦}。
+yue-Latn/jyutping: {maan6} {di1} {laa1}.
+= 慢 啲 啦
+
+# s.u08.45
+yue-Hant-HK/standard: {我}{想}{買}{啲}{水}。
+yue-Latn/jyutping: {ngo5} {soeng2} {maai5} {di1} {seoi2}.
+= 我~3:nsubj 想 買 啲 水~3:obj
+
+# s.u08.46
+yue-Hant-HK/standard: {嗰本}{書}{好}{貴}。
+yue-Latn/jyutping: {go2 bun2} {syu1} {hou2} {gwai3}.
+= 嗰,*本~2:clf 書 好 貴
+
+# s.u08.47
+yue-Hant-HK/standard: {嗰隻}{貓}{好}{細}。
+yue-Latn/jyutping: {go2 zek3} {maau1} {hou2} {sai3}.
+= 嗰,*隻~2:clf 貓 好 細
+
+# s.u08.49
+yue-Hant-HK/standard: {我}{想}{買}{一}{對}{鞋}。
+yue-Latn/jyutping: {ngo5} {soeng2} {maai5} {jat1} {deoi3} {haai4}.
+= 我~3:nsubj 想 買 一 對~6:clf 鞋~3:obj
+
+# s.u08.50
+yue-Hant-HK/standard: {呢對}{鞋}{好}{平}。
+yue-Latn/jyutping: {ni1 deoi3} {haai4} {hou2} {peng4}.
+= 呢,*對~2:clf 鞋 好 平
+
+# s.u08.53
+yue-Hant-HK/standard: {唔}{得}。
+yue-Latn/jyutping: {m4} {dak1}.
+= 唔 得
+
+# s.u08.54
+yue-Hant-HK/standard: {佢}{飲}{晒}{啲}{奶茶}。
+yue-Latn/jyutping: {keoi5} {jam2} {saai3} {di1} {naai5 caa4}.
+= 佢~2:nsubj 飲 晒 啲 奶茶~2:obj
+
+# s.u08.55
+yue-Hant-HK/standard: {呢本}{書}{好}{好睇}。
+yue-Latn/jyutping: {ni1 bun2} {syu1} {hou2} {hou2 tai2}.
+= 呢,*本~2:clf 書 好 好睇
+
+# s.u08.56
+yue-Hant-HK/standard: {呢條}{褲}{好}{貴}。
+yue-Latn/jyutping: {ni1 tiu4} {fu3} {hou2} {gwai3}.
+= 呢,*條~2:clf 褲 好 貴
+
+# s.u08.57
+yue-Hant-HK/standard: {佢}{用}{現金}。
+yue-Latn/jyutping: {keoi5} {jung6} {jin6 gam1}.
+= 佢 用 現金
+
+# s.u08.58
+yue-Hant-HK/standard: {呢對}{鞋}{三}{百}{蚊}。
+yue-Latn/jyutping: {ni1 deoi3} {haai4} {saam1} {baak3} {man1}.
+= 呢,*對~2:clf 鞋 三 百 蚊
+
+# s.u08.59
+yue-Hant-HK/standard: {嗰隻}{雞}{好}{大}。
+yue-Latn/jyutping: {go2 zek3} {gai1} {hou2} {daai6}.
+= 嗰,*隻~2:clf 雞 好 大
+
+# s.u08.60
+yue-Hant-HK/standard: {呢件}{衫}{八}{十}{蚊}。
+yue-Latn/jyutping: {ni1 gin6} {saam1} {baat3} {sap6} {man1}.
+= 呢,*件~2:clf 衫 八 十 蚊
+
+# s.u08.61
+yue-Hant-HK/standard: {呢條}{褲}{太}{細}。
+yue-Latn/jyutping: {ni1 tiu4} {fu3} {taai3} {sai3}.
+= 呢,*條~2:clf 褲 太 細
+
+# s.u08.62
+yue-Hant-HK/standard: {我}{聽日}{唔}{得}。
+yue-Latn/jyutping: {ngo5} {ting1 jat6} {m4} {dak1}.
+= 我 聽日 唔 得
+
+# s.u08.63
+yue-Hant-HK/standard: {用}{現金}{得}{唔}{得}{呀}？
+yue-Latn/jyutping: {jung6} {jin6 gam1} {dak1} {m4} {dak1} {aa3}?
+= 用 現金 得 唔 得 呀
+
+# s.u08.64
+yue-Hant-HK/standard: {我}{用}{晒}{啲}{錢}。
+yue-Latn/jyutping: {ngo5} {jung6} {saai3} {di1} {cin2}.
+= 我 用 晒 啲 錢
+
+# s.u08.65
+yue-Hant-HK/standard: {佢哋}{食}{晒}{啲}{點心}。
+yue-Latn/jyutping: {keoi5 dei6} {sik6} {saai3} {di1} {dim2 sam1}.
+= *佢,pl~2:nsubj 食 晒 啲 點心~2:obj
+
+# s.u08.66
+yue-Hant-HK/standard: {呢對}{鞋}{二}{百}{蚊}。
+yue-Latn/jyutping: {ni1 deoi3} {haai4} {ji6} {baak3} {man1}.
+= 呢,*對~2:clf 鞋 二 百 蚊
+
+# yue.story.market#0
+yue-Hant-HK/standard: {唔該}，{呢件}{衫}{幾多}{錢}{呀}？
+yue-Latn/jyutping: {m4 goi1}, {ni1 gin6} {saam1} {gei2 do1} {cin2} {aa3}?
+= 唔該 呢,*件~3:clf 衫 幾多 錢 呀
+
+# yue.story.market#1
+yue-Hant-HK/standard: {一百}{蚊}。
+yue-Latn/jyutping: {jat1 baak3} {man1}.
+= 一,百 蚊
+
+# yue.story.market#2
+yue-Hant-HK/standard: {太}{貴}{喇}！{平}{啲}{得}{唔}{得}{呀}？
+yue-Latn/jyutping: {taai3} {gwai3} {laa3}! {peng4} {di1} {dak1} {m4} {dak1} {aa3}?
+= 太 貴 喇 平 啲 得 唔 得 呀
+
+# yue.story.market#3
+yue-Hant-HK/standard: {八十}{蚊}{啦}。
+yue-Latn/jyutping: {baat3 sap6} {man1} {laa1}.
+= 八,十 蚊 啦
+
+# yue.story.market#6
+yue-Hant-HK/standard: {有}。{你}{鍾意}{咩}{顏色}{呀}？
+yue-Latn/jyutping: {jau5}. {nei5} {zung1 ji3} {me1} {ngaan4 sik1} {aa3}?
+= 有 你 鍾意 咩 顏色 呀
+
+# yue.story.market#7
+yue-Hant-HK/standard: {我}{要}{紅色}{嘅}。
+yue-Latn/jyutping: {ngo5} {jiu3} {hung4 sik1} {ge3}.
+= 我 要 紅色 嘅
+
+# yue.story.market#9
+yue-Hant-HK/standard: {唔}{收}，{要}{現金}。
+yue-Latn/jyutping: {m4} {sau1}, {jiu3} {jin6 gam1}.
+= 唔 收 要 現金
+
+# yue.story.market#10
+yue-Hant-HK/standard: {好}，{俾}{八十}{蚊}{你}。
+yue-Latn/jyutping: {hou2}, {bei2} {baat3 sap6} {man1} {nei5}.
+= 好 俾 八,十 蚊 你
+
+# s.u09.1
+yue-Hant-HK/standard: {我}{食}{咗}{飯}{喇}。
+yue-Latn/jyutping: {ngo5} {sik6} {zo2} {faan6} {laa3}.
+= 我~2:nsubj 食 咗 飯~2:obj 喇
+
+# s.u09.2
+yue-Hant-HK/standard: {你}{食}{咗}{飯}{未}{呀}？
+yue-Latn/jyutping: {nei5} {sik6} {zo2} {faan6} {mei6} {aa3}?
+= 你~2:nsubj 食 咗 飯~2:obj 未 呀
+
+# s.u09.3
+yue-Hant-HK/standard: {未}{呀}。
+yue-Latn/jyutping: {mei6} {aa3}.
+= 未 呀
+
+# s.u09.4
+yue-Hant-HK/standard: {我}{已經}{食}{咗}{喇}。
+yue-Latn/jyutping: {ngo5} {ji5 ging1} {sik6} {zo2} {laa3}.
+= 我~3:nsubj 已經 食 咗 喇
+
+# s.u09.5
+yue-Hant-HK/standard: {佢}{去}{咗}{公司}。
+yue-Latn/jyutping: {keoi5} {heoi3} {zo2} {gung1 si1}.
+= 佢 去 咗 公司
+
+# s.u09.6
+yue-Hant-HK/standard: {你}{買}{咗}{咩}{呀}？
+yue-Latn/jyutping: {nei5} {maai5} {zo2} {me1} {aa3}?
+= 你~2:nsubj 買 咗 咩 呀
+
+# s.u09.7
+yue-Hant-HK/standard: {你}{做}{咗}{咩}{呀}？
+yue-Latn/jyutping: {nei5} {zou6} {zo2} {me1} {aa3}?
+= 你 做 咗 咩 呀
+
+# s.u09.8
+yue-Hant-HK/standard: {你}{週末}{做}{咗}{咩}{呀}？
+yue-Latn/jyutping: {nei5} {zau1 mut6} {zou6} {zo2} {me1} {aa3}?
+= 你 週末 做 咗 咩 呀
+
+# s.u09.9
+yue-Hant-HK/standard: {我}{去}{咗}{睇戲}。
+yue-Latn/jyutping: {ngo5} {heoi3} {zo2} {tai2 hei3}.
+= 我 去 咗 睇戲
+
+# s.u09.10
+yue-Hant-HK/standard: {我哋}{去}{咗}{行街}。
+yue-Latn/jyutping: {ngo5 dei6} {heoi3} {zo2} {haang4 gaai1}.
+= *我,pl 去 咗 行街
+
+# s.u09.11
+yue-Hant-HK/standard: {佢哋}{去}{咗}{行山}。
+yue-Latn/jyutping: {keoi5 dei6} {heoi3} {zo2} {haang4 saan1}.
+= *佢,pl 去 咗 行山
+
+# s.u09.12
+yue-Hant-HK/standard: {你}{去}{咗}{邊度}{玩}{呀}？
+yue-Latn/jyutping: {nei5} {heoi3} {zo2} {bin1 dou6} {waan2} {aa3}?
+= 你 去 咗 邊度 玩 呀
+
+# s.u09.13
+yue-Hant-HK/standard: {好}{開心}{呀}！
+yue-Latn/jyutping: {hou2} {hoi1 sam1} {aa3}!
+= 好 開心 呀
+
+# s.u09.14
+yue-Hant-HK/standard: {我}{食}{過}{蝦餃}。
+yue-Latn/jyutping: {ngo5} {sik6} {gwo3} {haa1 gaau2}.
+= 我~2:nsubj 食 過 蝦餃~2:obj
+
+# s.u09.15
+yue-Hant-HK/standard: {你}{去}{過}{日本}{未}{呀}？
+yue-Latn/jyutping: {nei5} {heoi3} {gwo3} {jat6 bun2} {mei6} {aa3}?
+= 你 去 過 日本 未 呀
+
+# s.u09.16
+yue-Hant-HK/standard: {我}{未}{去}{過}{日本}。
+yue-Latn/jyutping: {ngo5} {mei6} {heoi3} {gwo3} {jat6 bun2}.
+= 我 未 去 過 日本
+
+# s.u09.17
+yue-Hant-HK/standard: {我}{去}{過}{英國}。
+yue-Latn/jyutping: {ngo5} {heoi3} {gwo3} {jing1 gwok3}.
+= 我 去 過 英國
+
+# s.u09.18
+yue-Hant-HK/standard: {佢}{去}{過}{台灣}。
+yue-Latn/jyutping: {keoi5} {heoi3} {gwo3} {toi4 waan1}.
+= 佢 去 過 台灣
+
+# s.u09.19
+yue-Hant-HK/standard: {我}{去}{過}{三}{次}。
+yue-Latn/jyutping: {ngo5} {heoi3} {gwo3} {saam1} {ci3}.
+= 我 去 過 三 次
+
+# s.u09.20
+yue-Hant-HK/standard: {你}{試}{過}{未}{呀}？
+yue-Latn/jyutping: {nei5} {si3} {gwo3} {mei6} {aa3}?
+= 你 試 過 未 呀
+
+# s.u09.21
+yue-Hant-HK/standard: {我}{啱啱}{食}{咗}{飯}。
+yue-Latn/jyutping: {ngo5} {ngaam1 ngaam1} {sik6} {zo2} {faan6}.
+= 我~3:nsubj 啱啱 食 咗 飯~3:obj
+
+# s.u09.22
+yue-Hant-HK/standard: {佢}{啱啱}{返嚟}。
+yue-Latn/jyutping: {keoi5} {ngaam1 ngaam1} {faan1 lai4}.
+= 佢 啱啱 返嚟
+
+# s.u09.23
+yue-Hant-HK/standard: {我}{聽日}{打電話}{俾}{你}。
+yue-Latn/jyutping: {ngo5} {ting1 jat6} {daa2 din6 waa2} {bei2} {nei5}.
+= 我 聽日 打電話 俾 你
+
+# s.u09.24
+yue-Hant-HK/standard: {我}{尋日}{見}{咗}美玲。
+yue-Latn/jyutping: {ngo5} {cam4 jat6} {gin3} {zo2} mei5 ling4.
+= 我 尋日 見 咗
+
+# s.u09.25
+yue-Hant-HK/standard: {我}{冇}{去}。
+yue-Latn/jyutping: {ngo5} {mou5} {heoi3}.
+= 我 冇 去
+
+# s.u09.26
+yue-Hant-HK/standard: {佢}{冇}{食}{晚飯}。
+yue-Latn/jyutping: {keoi5} {mou5} {sik6} {maan5 faan6}.
+= 佢~3:nsubj 冇 食 晚飯~3:obj
+
+# s.u09.27
+yue-Hant-HK/standard: {你}{講}{咩}{呀}？
+yue-Latn/jyutping: {nei5} {gong2} {me1} {aa3}?
+= 你~2:nsubj 講 咩 呀
+
+# s.u09.28
+yue-Hant-HK/standard: {我}{講}{廣東話}。
+yue-Latn/jyutping: {ngo5} {gong2} {gwong2 dung1 waa2}.
+= 我~2:nsubj 講 廣東話~2:obj
+
+# s.u09.29
+yue-Hant-HK/standard: {我}{識}{講}{廣東話}。
+yue-Latn/jyutping: {ngo5} {sik1} {gong2} {gwong2 dung1 waa2}.
+= 我~3:nsubj 識 講 廣東話~3:obj
+
+# s.u09.30
+yue-Hant-HK/standard: {佢}{唔}{識}{講}{英文}。
+yue-Latn/jyutping: {keoi5} {m4} {sik1} {gong2} {jing1 man2}.
+= 佢~4:nsubj 唔 識 講 英文~4:obj
+
+# s.u09.31
+yue-Hant-HK/standard: {我}{喺}{學校}{學}{廣東話}。
+yue-Latn/jyutping: {ngo5} {hai2} {hok6 haau6} {hok6} {gwong2 dung1 waa2}.
+= 我 喺 學校 學 廣東話
+
+# s.u09.32
+yue-Hant-HK/standard: {我}{識}{講}{少少}{廣東話}。
+yue-Latn/jyutping: {ngo5} {sik1} {gong2} {siu2 siu2} {gwong2 dung1 waa2}.
+= 我~3:nsubj 識 講 少少 廣東話~3:obj
+
+# s.u09.33
+yue-Hant-HK/standard: {你}{識}{唔}{識}{講}{中文}{呀}？
+yue-Latn/jyutping: {nei5} {sik1} {m4} {sik1} {gong2} {zung1 man2} {aa3}?
+= 你~5:nsubj 識 唔 識 講 中文~5:obj 呀
+
+# s.u09.34
+yue-Hant-HK/standard: {你哋}{食}{咗}{飯}{未}{呀}？
+yue-Latn/jyutping: {nei5 dei6} {sik6} {zo2} {faan6} {mei6} {aa3}?
+= *你,pl~2:nsubj 食 咗 飯~2:obj 未 呀
+
+# s.u09.35
+yue-Hant-HK/standard: {你哋}{週末}{做}{咗}{咩}{呀}？
+yue-Latn/jyutping: {nei5 dei6} {zau1 mut6} {zou6} {zo2} {me1} {aa3}?
+= *你,pl 週末 做 咗 咩 呀
+
+# s.u09.36
+yue-Hant-HK/standard: {佢}{食}{咗}{一}{碗}{飯}。
+yue-Latn/jyutping: {keoi5} {sik6} {zo2} {jat1} {wun2} {faan6}.
+= 佢~2:nsubj 食 咗 一 碗~6:clf 飯~2:obj
+
+# s.u09.37
+yue-Hant-HK/standard: {你哋}{一齊}{行山}{呀}？
+yue-Latn/jyutping: {nei5 dei6} {jat1 cai4} {haang4 saan1} {aa4}?
+= *你,pl 一齊 行山 呀.q
+
+# s.u09.38
+yue-Hant-HK/standard: {佢}{買}{咗}{乜嘢}{呀}？
+yue-Latn/jyutping: {keoi5} {maai5} {zo2} {mat1 je5} {aa3}?
+= 佢~2:nsubj 買 咗 乜嘢 呀
+
+# s.u09.39
+yue-Hant-HK/standard: {我}{食}{咗}{半}{碗}{飯}。
+yue-Latn/jyutping: {ngo5} {sik6} {zo2} {bun3} {wun2} {faan6}.
+= 我~2:nsubj 食 咗 半 碗~6:clf 飯~2:obj
+
+# s.u09.40
+yue-Hant-HK/standard: {我}{聽日}{去}{日本}。
+yue-Latn/jyutping: {ngo5} {ting1 jat6} {heoi3} {jat6 bun2}.
+= 我 聽日 去 日本
+
+# s.u09.41
+yue-Hant-HK/standard: {佢}{買}{咗}{一}{對}{鞋}。
+yue-Latn/jyutping: {keoi5} {maai5} {zo2} {jat1} {deoi3} {haai4}.
+= 佢~2:nsubj 買 咗 一 對~6:clf 鞋~2:obj
+
+# s.u09.42
+yue-Hant-HK/standard: {你}{做}{咩}{呀}？
+yue-Latn/jyutping: {nei5} {zou6} {me1} {aa3}?
+= 你 做 咩 呀
+
+# s.u09.43
+yue-Hant-HK/standard: {佢}{識}{講}{中文}{嗎}？
+yue-Latn/jyutping: {keoi5} {sik1} {gong2} {zung1 man2} {maa3}?
+= 佢~3:nsubj 識 講 中文~3:obj 嗎
+
+# s.u09.44
+yue-Hant-HK/standard: {我哋}{七}{點}{三}{個}{字}{食}{晚飯}。
+yue-Latn/jyutping: {ngo5 dei6} {cat1} {dim2} {saam1} {go3} {zi6} {sik6} {maan5 faan6}.
+= *我,pl>7:nsubj 七 點 三 個~6:clf 字 食 晚飯~7:obj
+
+# s.u09.46
+yue-Hant-HK/standard: {我}{飲}{少少}{水}。
+yue-Latn/jyutping: {ngo5} {jam2} {siu2 siu2} {seoi2}.
+= 我~2:nsubj 飲 少少 水~2:obj
+
+# s.u09.47
+yue-Hant-HK/standard: {我}{已經}{食}{咗}{飯}。
+yue-Latn/jyutping: {ngo5} {ji5 ging1} {sik6} {zo2} {faan6}.
+= 我~3:nsubj 已經 食 咗 飯~3:obj
+
+# s.u09.48
+yue-Hant-HK/standard: {佢}{已經}{瞓覺}{喇}。
+yue-Latn/jyutping: {keoi5} {ji5 ging1} {fan3 gaau3} {laa3}.
+= 佢 已經 瞓覺 喇
+
+# s.u09.50
+yue-Hant-HK/standard: {你}{學}{咗}{廣東話}{幾耐}{呀}？
+yue-Latn/jyutping: {nei5} {hok6} {zo2} {gwong2 dung1 waa2} {gei2 noi6} {aa3}?
+= 你 學 咗 廣東話 幾耐 呀
+
+# s.u09.51
+yue-Hant-HK/standard: {我}{鍾意}{行山}。
+yue-Latn/jyutping: {ngo5} {zung1 ji3} {haang4 saan1}.
+= 我 鍾意 行山
+
+# s.u09.53
+yue-Hant-HK/standard: {我}{未}{食}。
+yue-Latn/jyutping: {ngo5} {mei6} {sik6}.
+= 我~3:nsubj 未 食
+
+# s.u09.54
+yue-Hant-HK/standard: {我}{買}{咗}{一}{本}{書}。
+yue-Latn/jyutping: {ngo5} {maai5} {zo2} {jat1} {bun2} {syu1}.
+= 我~2:nsubj 買 咗 一 本~6:clf 書~2:obj
+
+# s.u09.55
+yue-Hant-HK/standard: {我}{買}{咗}{一}{條}{魚}。
+yue-Latn/jyutping: {ngo5} {maai5} {zo2} {jat1} {tiu4} {jyu2}.
+= 我~2:nsubj 買 咗 一 條~6:clf 魚~2:obj
+
+# s.u09.56
+yue-Hant-HK/standard: {我}{去}{過}{日本}{兩}{次}。
+yue-Latn/jyutping: {ngo5} {heoi3} {gwo3} {jat6 bun2} {loeng5} {ci3}.
+= 我 去 過 日本 兩 次
+
+# s.u09.57
+yue-Hant-HK/standard: {佢}{嚟}{過}{三}{次}。
+yue-Latn/jyutping: {keoi5} {lai4} {gwo3} {saam1} {ci3}.
+= 佢 嚟 過 三 次
+
+# s.u09.58
+yue-Hant-HK/standard: {佢}{食}{咗}{兩}{碗}{飯}。
+yue-Latn/jyutping: {keoi5} {sik6} {zo2} {loeng5} {wun2} {faan6}.
+= 佢~2:nsubj 食 咗 兩 碗~6:clf 飯~2:obj
+
+# s.u09.59
+yue-Hant-HK/standard: {你}{識}{講}{英文}{嗎}？
+yue-Latn/jyutping: {nei5} {sik1} {gong2} {jing1 man2} {maa3}?
+= 你~3:nsubj 識 講 英文~3:obj 嗎
+
+# s.u09.60
+yue-Hant-HK/standard: {佢}{幾點}{返嚟}{呀}？
+yue-Latn/jyutping: {keoi5} {gei2 dim2} {faan1 lai4} {aa3}?
+= 佢 幾點 返嚟 呀
+
+# s.u09.61
+yue-Hant-HK/standard: {我}{聽日}{返嚟}。
+yue-Latn/jyutping: {ngo5} {ting1 jat6} {faan1 lai4}.
+= 我 聽日 返嚟
+
+# s.u09.62
+yue-Hant-HK/standard: {你}{去}{過}{台灣}{未}{呀}？
+yue-Latn/jyutping: {nei5} {heoi3} {gwo3} {toi4 waan1} {mei6} {aa3}?
+= 你 去 過 台灣 未 呀
+
+# s.u09.63
+yue-Hant-HK/standard: {我}{食}{過}{燒賣}。
+yue-Latn/jyutping: {ngo5} {sik6} {gwo3} {siu1 maai2}.
+= 我~2:nsubj 食 過 燒賣~2:obj
+
+# s.u09.64
+yue-Hant-HK/standard: {廣東話}{點樣}{講}{呀}？
+yue-Latn/jyutping: {gwong2 dung1 waa2} {dim2 joeng2} {gong2} {aa3}?
+= 廣東話 點樣 講 呀
+
+# s.u09.65
+yue-Hant-HK/standard: {我哋}{去}{行街}。
+yue-Latn/jyutping: {ngo5 dei6} {heoi3} {haang4 gaai1}.
+= *我,pl 去 行街
+
+# s.u09.66
+yue-Hant-HK/standard: {呢個}{少少}{貴}。
+yue-Latn/jyutping: {ni1 go3} {siu2 siu2} {gwai3}.
+= 呢,*個 少少 貴
+
+# s.u09.67
+yue-Hant-HK/standard: {我}{今日}{少少}{攰}。
+yue-Latn/jyutping: {ngo5} {gam1 jat6} {siu2 siu2} {gui6}.
+= 我 今日 少少 攰
+
+# s.u09.68
+yue-Hant-HK/standard: {我}{已經}{買}{咗}{飛}。
+yue-Latn/jyutping: {ngo5} {ji5 ging1} {maai5} {zo2} {fei1}.
+= 我~3:nsubj 已經 買 咗 飛~3:obj
+
+# s.u09.69
+yue-Hant-HK/standard: {而家}{已經}{十}{點}{喇}。
+yue-Latn/jyutping: {ji4 gaa1} {ji5 ging1} {sap6} {dim2} {laa3}.
+= 而家 已經 十 點 喇
+
+# s.u09.70
+yue-Hant-HK/standard: {佢}{買}{咗}{幾}{本}{書}。
+yue-Latn/jyutping: {keoi5} {maai5} {zo2} {gei2} {bun2} {syu1}.
+= 佢~2:nsubj 買 咗 幾 本~6:clf 書~2:obj
+
+# s.u09.71
+yue-Hant-HK/standard: {佢}{買}{咗}{三}{張}{飛}。
+yue-Latn/jyutping: {keoi5} {maai5} {zo2} {saam1} {zoeng1} {fei1}.
+= 佢~2:nsubj 買 咗 三 張~6:clf 飛~2:obj
+
+# s.u09.72
+yue-Hant-HK/standard: {我}{食}{過}{一}{次}。
+yue-Latn/jyutping: {ngo5} {sik6} {gwo3} {jat1} {ci3}.
+= 我~2:nsubj 食 過 一 次~2:obj
+
+# s.u09.73
+yue-Hant-HK/standard: {我}{俾}{咗}{一}{百}{蚊}。
+yue-Latn/jyutping: {ngo5} {bei2} {zo2} {jat1} {baak3} {man1}.
+= 我 俾 咗 一 百 蚊
+
+# s.u09.74
+yue-Hant-HK/standard: {佢哋}{已經}{返嚟}{喇}。
+yue-Latn/jyutping: {keoi5 dei6} {ji5 ging1} {faan1 lai4} {laa3}.
+= *佢,pl 已經 返嚟 喇
+
+# s.u09.77
+yue-Hant-HK/standard: {佢}{未}{嚟}{過}{香港}。
+yue-Latn/jyutping: {keoi5} {mei6} {lai4} {gwo3} {hoeng1 gong2}.
+= 佢 未 嚟 過 香港
+
+# s.u09.78
+yue-Hant-HK/standard: {你}{喺}{邊度}{學}{廣東話}{呀}？
+yue-Latn/jyutping: {nei5} {hai2} {bin1 dou6} {hok6} {gwong2 dung1 waa2} {aa3}?
+= 你 喺 邊度 學 廣東話 呀
+
+# yue.story.monday#0
+yue-Hant-HK/standard: {早晨}！{你}{食}{咗}{早餐}{未}{呀}？
+yue-Latn/jyutping: {zou2 san4}! {nei5} {sik6} {zo2} {zou2 caan1} {mei6} {aa3}?
+= 早晨 你~3:nsubj 食 咗 早餐~3:obj 未 呀
+
+# yue.story.monday#1
+yue-Hant-HK/standard: {食}{咗}{喇}。{你}{呢}？
+yue-Latn/jyutping: {sik6} {zo2} {laa3}. {nei5} {ne1}?
+= 食 咗 喇 你 呢-sfp
+
+# yue.story.monday#2
+yue-Hant-HK/standard: {未}{呀}。{你}{週末}{做}{咗}{咩}{呀}？
+yue-Latn/jyutping: {mei6} {aa3}. {nei5} {zau1 mut6} {zou6} {zo2} {me1} {aa3}?
+= 未 呀 你 週末 做 咗 咩 呀
+
+# yue.story.monday#3
+yue-Hant-HK/standard: {我}{去}{咗}{行山}。{好}{開心}{呀}！
+yue-Latn/jyutping: {ngo5} {heoi3} {zo2} {haang4 saan1}. {hou2} {hoi1 sam1} {aa3}!
+= 我 去 咗 行山 好 開心 呀
+
+# yue.story.monday#6
+yue-Hant-HK/standard: {你}{去}{咗}{邊度}{睇戲}{呀}？
+yue-Latn/jyutping: {nei5} {heoi3} {zo2} {bin1 dou6} {tai2 hei3} {aa3}?
+= 你 去 咗 邊度 睇戲 呀
+
+# yue.story.monday#7
+yue-Hant-HK/standard: {中環}。{你}{去}{過}{嗰度}{未}{呀}？
+yue-Latn/jyutping: {zung1 waan4}. {nei5} {heoi3} {gwo3} {go2 dou6} {mei6} {aa3}?
+= 中環 你 去 過 嗰度 未 呀
+
+# yue.story.monday#8
+yue-Hant-HK/standard: {我}{未}{去}{過}。
+yue-Latn/jyutping: {ngo5} {mei6} {heoi3} {gwo3}.
+= 我 未 去 過
+
+# yue.story.monday#9
+yue-Hant-HK/standard: {我哋}{一齊}{去}{啦}！
+yue-Latn/jyutping: {ngo5 dei6} {jat1 cai4} {heoi3} {laa1}!
+= *我,pl 一齊 去 啦
+
+# s.u10.1
+yue-Hant-HK/standard: {你}{做}{緊}{咩}{呀}？
+yue-Latn/jyutping: {nei5} {zou6} {gan2} {me1} {aa3}?
+= 你 做 緊 咩 呀
+
+# s.u10.2
+yue-Hant-HK/standard: {我}{食}{緊}{飯}。
+yue-Latn/jyutping: {ngo5} {sik6} {gan2} {faan6}.
+= 我~2:nsubj 食 緊 飯~2:obj
+
+# s.u10.3
+yue-Hant-HK/standard: {我}{等}{緊}{你}。
+yue-Latn/jyutping: {ngo5} {dang2} {gan2} {nei5}.
+= 我 等 緊 你
+
+# s.u10.4
+yue-Hant-HK/standard: {佢}{睇}{緊}{電視}。
+yue-Latn/jyutping: {keoi5} {tai2} {gan2} {din6 si6}.
+= 佢 睇 緊 電視
+
+# s.u10.5
+yue-Hant-HK/standard: {我}{做}{緊}{嘢}。
+yue-Latn/jyutping: {ngo5} {zou6} {gan2} {je5}.
+= 我 做 緊 嘢
+
+# s.u10.6
+yue-Hant-HK/standard: {佢}{講}{緊}{電話}。
+yue-Latn/jyutping: {keoi5} {gong2} {gan2} {din6 waa2}.
+= 佢~2:nsubj 講 緊 電話~2:obj
+
+# s.u10.7
+yue-Hant-HK/standard: {今日}{天氣}{好}{好}。
+yue-Latn/jyutping: {gam1 jat6} {tin1 hei3} {hou2} {hou2}.
+= 今日 天氣 好 好
+
+# s.u10.8
+yue-Hant-HK/standard: {今日}{好天}。
+yue-Latn/jyutping: {gam1 jat6} {hou2 tin1}.
+= 今日 好天
+
+# s.u10.9
+yue-Hant-HK/standard: {好}{大}{雨}{呀}！
+yue-Latn/jyutping: {hou2} {daai6} {jyu5} {aa3}!
+= 好 大 雨 呀
+
+# s.u10.10
+yue-Hant-HK/standard: {而家}{落}{緊}{雨}。
+yue-Latn/jyutping: {ji4 gaa1} {lok6} {gan2} {jyu5}.
+= 而家 落 緊 雨~2:obj
+
+# s.u10.11
+yue-Hant-HK/standard: {今日}{出太陽}。
+yue-Latn/jyutping: {gam1 jat6} {ceot1 taai3 joeng4}.
+= 今日 出太陽
+
+# s.u10.12
+yue-Hant-HK/standard: {聽日}{打風}。
+yue-Latn/jyutping: {ting1 jat6} {daa2 fung1}.
+= 聽日 打風
+
+# s.u10.13
+yue-Hant-HK/standard: {今日}{好}{凍}{呀}！
+yue-Latn/jyutping: {gam1 jat6} {hou2} {dung3} {aa3}!
+= 今日 好 凍 呀
+
+# s.u10.14
+yue-Hant-HK/standard: {佢}{話}{聽日}{落}{雨}。
+yue-Latn/jyutping: {keoi5} {waa6} {ting1 jat6} {lok6} {jyu5}.
+= 佢 話 聽日 落 雨~4:obj
+
+# s.u10.15
+yue-Hant-HK/standard: {天文台}{話}{聽日}{好}{凍}。
+yue-Latn/jyutping: {tin1 man4 toi4} {waa6} {ting1 jat6} {hou2} {dung3}.
+= 天文台 話 聽日 好 凍
+
+# s.u10.16
+yue-Hant-HK/standard: {我}{冇}{遮}。
+yue-Latn/jyutping: {ngo5} {mou5} {ze1}.
+= 我 冇 遮
+
+# s.u10.17
+yue-Hant-HK/standard: {你}{帶}{咗}{遮}{未}{呀}？
+yue-Latn/jyutping: {nei5} {daai3} {zo2} {ze1} {mei6} {aa3}?
+= 你 帶 咗 遮 未 呀
+
+# s.u10.18
+yue-Hant-HK/standard: {帶}{遮}{啦}！
+yue-Latn/jyutping: {daai3} {ze1} {laa1}!
+= 帶 遮 啦
+
+# s.u10.19
+yue-Hant-HK/standard: {不如}{去}{飲茶}{啦}。
+yue-Latn/jyutping: {bat1 jyu4} {heoi3} {jam2 caa4} {laa1}.
+= 不如 去 飲茶 啦
+
+# s.u10.20
+yue-Hant-HK/standard: {不如}{一齊}{去}{睇戲}{啦}！
+yue-Latn/jyutping: {bat1 jyu4} {jat1 cai4} {heoi3} {tai2 hei3} {laa1}!
+= 不如 一齊 去 睇戲 啦
+
+# s.u10.21
+yue-Hant-HK/standard: {你}{想}{唔}{想}{去}{行山}{呀}？
+yue-Latn/jyutping: {nei5} {soeng2} {m4} {soeng2} {heoi3} {haang4 saan1} {aa3}?
+= 你 想 唔 想 去 行山 呀
+
+# s.u10.22
+yue-Hant-HK/standard: {我}{唔}{想}{去}。
+yue-Latn/jyutping: {ngo5} {m4} {soeng2} {heoi3}.
+= 我 唔 想 去
+
+# s.u10.23
+yue-Hant-HK/standard: {我}{約}{咗}{朋友}。
+yue-Latn/jyutping: {ngo5} {joek3} {zo2} {pang4 jau5}.
+= 我 約 咗 朋友
+
+# s.u10.24
+yue-Hant-HK/standard: {你}{搵}{邊個}{呀}？
+yue-Latn/jyutping: {nei5} {wan2} {bin1 go3} {aa3}?
+= 你 搵 邊個 呀
+
+# s.u10.25
+yue-Hant-HK/standard: {我}{搵}美玲。
+yue-Latn/jyutping: {ngo5} {wan2} mei5 ling4.
+= 我 搵
+
+# s.u10.26
+yue-Hant-HK/standard: {我}{可能}{唔}{得閒}。
+yue-Latn/jyutping: {ngo5} {ho2 nang4} {m4} {dak1 haan4}.
+= 我 可能 唔 得閒
+
+# s.u10.27
+yue-Hant-HK/standard: {冇問題}！
+yue-Latn/jyutping: {mou5 man6 tai4}!
+= 冇問題
+
+# s.u10.28
+yue-Hant-HK/standard: {唔好意思}，{我}{唔}{得閒}。
+yue-Latn/jyutping: {m4 hou2 ji3 si1}, {ngo5} {m4} {dak1 haan4}.
+= 唔好意思 我 唔 得閒
+
+# s.u10.29
+yue-Hant-HK/standard: {下次}{啦}。
+yue-Latn/jyutping: {haa6 ci3} {laa1}.
+= 下次 啦
+
+# s.u10.30
+yue-Hant-HK/standard: {我}{一定}{去}！
+yue-Latn/jyutping: {ngo5} {jat1 ding6} {heoi3}!
+= 我 一定 去
+
+# s.u10.31
+yue-Hant-HK/standard: {你}{想}{唔}{想}{去}{游水}{呀}？
+yue-Latn/jyutping: {nei5} {soeng2} {m4} {soeng2} {heoi3} {jau4 seoi2} {aa3}?
+= 你 想 唔 想 去 游水 呀
+
+# s.u10.32
+yue-Hant-HK/standard: {我哋}{去}{海灘}{啦}！
+yue-Latn/jyutping: {ngo5 dei6} {heoi3} {hoi2 taan1} {laa1}!
+= *我,pl 去 海灘 啦
+
+# s.u10.33
+yue-Hant-HK/standard: {你}{週末}{想}{做}{咩}{呀}？
+yue-Latn/jyutping: {nei5} {zau1 mut6} {soeng2} {zou6} {me1} {aa3}?
+= 你 週末 想 做 咩 呀
+
+# s.u10.34
+yue-Hant-HK/standard: {七}{點}{喺}{地鐵}{站}{等}{啦}。
+yue-Latn/jyutping: {cat1} {dim2} {hai2} {dei6 tit3} {zaam6} {dang2} {laa1}.
+= 七 點 喺 地鐵 站 等 啦
+
+# s.u10.35
+yue-Hant-HK/standard: {你哋}{做}{緊}{咩}{呀}？
+yue-Latn/jyutping: {nei5 dei6} {zou6} {gan2} {me1} {aa3}?
+= *你,pl 做 緊 咩 呀
+
+# s.u10.36
+yue-Hant-HK/standard: {你哋}{想}{唔}{想}{去}{行山}{呀}？
+yue-Latn/jyutping: {nei5 dei6} {soeng2} {m4} {soeng2} {heoi3} {haang4 saan1} {aa3}?
+= *你,pl 想 唔 想 去 行山 呀
+
+# s.u10.37
+yue-Hant-HK/standard: {不如}{我哋}{去}{睇戲}{啦}。
+yue-Latn/jyutping: {bat1 jyu4} {ngo5 dei6} {heoi3} {tai2 hei3} {laa1}.
+= 不如 *我,pl 去 睇戲 啦
+
+# s.u10.38
+yue-Hant-HK/standard: {不如}{搭}{的士}{啦}。
+yue-Latn/jyutping: {bat1 jyu4} {daap3} {dik1 si2} {laa1}.
+= 不如 搭 的士~2:obj 啦
+
+# s.u10.39
+yue-Hant-HK/standard: {今日}{冇}{雨}。
+yue-Latn/jyutping: {gam1 jat6} {mou5} {jyu5}.
+= 今日 冇 雨
+
+# s.u10.41
+yue-Hant-HK/standard: {我}{嘅}{遮}{呢}？
+yue-Latn/jyutping: {ngo5} {ge3} {ze1} {ne1}?
+= 我 嘅 遮 呢-sfp
+
+# s.u10.43
+yue-Hant-HK/standard: {貓}{喺}{電視}{後面}。
+yue-Latn/jyutping: {maau1} {hai2} {din6 si6} {hau6 min6}.
+= 貓 喺 電視 後面
+
+# s.u10.44
+yue-Hant-HK/standard: {我}{想}{去}{海灘}。
+yue-Latn/jyutping: {ngo5} {soeng2} {heoi3} {hoi2 taan1}.
+= 我 想 去 海灘
+
+# s.u10.45
+yue-Hant-HK/standard: {我}{可以}{用}{你}{嘅}{電話}{嗎}？
+yue-Latn/jyutping: {ngo5} {ho2 ji5} {jung6} {nei5} {ge3} {din6 waa2} {maa3}?
+= 我 可以 用 你 嘅 電話 嗎
+
+# s.u10.48
+yue-Hant-HK/standard: {我}{唔}{識}{游水}。
+yue-Latn/jyutping: {ngo5} {m4} {sik1} {jau4 seoi2}.
+= 我 唔 識 游水
+
+# s.u10.49
+yue-Hant-HK/standard: {下次}{我}{俾}{錢}。
+yue-Latn/jyutping: {haa6 ci3} {ngo5} {bei2} {cin2}.
+= 下次 我 俾 錢
+
+# s.u10.50
+yue-Hant-HK/standard: {我}{等}{緊}{巴士}。
+yue-Latn/jyutping: {ngo5} {dang2} {gan2} {baa1 si2}.
+= 我 等 緊 巴士
+
+# s.u10.52
+yue-Hant-HK/standard: {佢哋}{玩}{緊}。
+yue-Latn/jyutping: {keoi5 dei6} {waan2} {gan2}.
+= *佢,pl 玩 緊
+
+# s.u10.53
+yue-Hant-HK/standard: {我}{嘅}{電話}{喺}{邊度}{呀}？
+yue-Latn/jyutping: {ngo5} {ge3} {din6 waa2} {hai2} {bin1 dou6} {aa3}?
+= 我 嘅 電話 喺 邊度 呀
+
+# s.u10.54
+yue-Hant-HK/standard: {天氣}{好}{凍}。
+yue-Latn/jyutping: {tin1 hei3} {hou2} {dung3}.
+= 天氣 好 凍
+
+# s.u10.55
+yue-Hant-HK/standard: {今日}{有}{雨}。
+yue-Latn/jyutping: {gam1 jat6} {jau5} {jyu5}.
+= 今日 有 雨
+
+# s.u10.56
+yue-Hant-HK/standard: {爸爸}{有}{遮}。
+yue-Latn/jyutping: {baa4 baa1} {jau5} {ze1}.
+= 爸爸 有 遮
+
+# s.u10.57
+yue-Hant-HK/standard: {爸爸}{想}{睇}{電視}。
+yue-Latn/jyutping: {baa4 baa1} {soeng2} {tai2} {din6 si6}.
+= 爸爸 想 睇 電視
+
+# s.u10.58
+yue-Hant-HK/standard: {天氣}{熱}{嗎}？
+yue-Latn/jyutping: {tin1 hei3} {jit6} {maa3}?
+= 天氣 熱 嗎
+
+# yue.story.rainy-saturday#0
+yue-Hant-HK/standard: 家明，{你}{做}{緊}{咩}{呀}？
+yue-Latn/jyutping: gaa1 ming4, {nei5} {zou6} {gan2} {me1} {aa3}?
+= 你 做 緊 咩 呀
+
+# yue.story.rainy-saturday#1
+yue-Hant-HK/standard: {我}{睇}{緊}{電視}。
+yue-Latn/jyutping: {ngo5} {tai2} {gan2} {din6 si6}.
+= 我 睇 緊 電視
+
+# yue.story.rainy-saturday#2
+yue-Hant-HK/standard: {不如}{一齊}{去}{行山}{啦}！
+yue-Latn/jyutping: {bat1 jyu4} {jat1 cai4} {heoi3} {haang4 saan1} {laa1}!
+= 不如 一齊 去 行山 啦
+
+# yue.story.rainy-saturday#3
+yue-Hant-HK/standard: {落}{緊}{雨}{呀}！
+yue-Latn/jyutping: {lok6} {gan2} {jyu5} {aa3}!
+= 落 緊 雨~1:obj 呀
+
+# yue.story.rainy-saturday#5
+yue-Hant-HK/standard: {天文台}{話}{一陣}{出太陽}。
+yue-Latn/jyutping: {tin1 man4 toi4} {waa6} {jat1 zan6} {ceot1 taai3 joeng4}.
+= 天文台 話 一陣 出太陽
+
+# yue.story.rainy-saturday#6
+yue-Hant-HK/standard: {好}{啦}，{我}{帶}{遮}。
+yue-Latn/jyutping: {hou2} {laa1}, {ngo5} {daai3} {ze1}.
+= 好 啦 我 帶 遮
+
+# yue.story.rainy-saturday#7
+yue-Hant-HK/standard: {好}{呀}！{我哋}{幾點}{等}{呀}？
+yue-Latn/jyutping: {hou2} {aa3}! {ngo5 dei6} {gei2 dim2} {dang2} {aa3}?
+= 好 呀 *我,pl 幾點 等 呀
+
+# yue.story.rainy-saturday#8
+yue-Hant-HK/standard: {兩}{點}，{喺}{地鐵}{站}{等}{啦}。
+yue-Latn/jyutping: {loeng5} {dim2}, {hai2} {dei6 tit3} {zaam6} {dang2} {laa1}.
+= 兩 點 喺 地鐵 站 等 啦
+
+# s.cf01.1
+yue-Hant-HK/standard: {我}
+yue-Latn/jyutping: {ngo5}
+= 我
+
+# s.cf01.2
+yue-Hant-HK/standard: {你}
+yue-Latn/jyutping: {nei5}
+= 你
+
+# s.cf01.3
+yue-Hant-HK/standard: {佢}
+yue-Latn/jyutping: {keoi5}
+= 佢
+
+# s.cf01.4
+yue-Hant-HK/standard: {學生}
+yue-Latn/jyutping: {hok6 saang1}
+= 學生
+
+# s.cf01.6
+yue-Hant-HK/standard: {你}{係}{學生}。
+yue-Latn/jyutping: {nei5} {hai6} {hok6 saang1}.
+= 你 係 學生
+
+# s.cf01.8
+yue-Hant-HK/standard: {佢}{係}{醫生}。
+yue-Latn/jyutping: {keoi5} {hai6} {ji1 sang1}.
+= 佢 係 醫生
+
+# s.cf01.9
+yue-Hant-HK/standard: {你}{係}{學生}{呀}？
+yue-Latn/jyutping: {nei5} {hai6} {hok6 saang1} {aa4}?
+= 你 係 學生 呀.q
+
+# s.cf01.10
+yue-Hant-HK/standard: {係}。
+yue-Latn/jyutping: {hai6}.
+= 係
+
+# s.cf01.13
+yue-Hant-HK/standard: {佢}{唔}{係}{醫生}。
+yue-Latn/jyutping: {keoi5} {m4} {hai6} {ji1 sang1}.
+= 佢 唔 係 醫生
+
+# s.cf01.14
+yue-Hant-HK/standard: {佢}{係}{老師}{呀}？
+yue-Latn/jyutping: {keoi5} {hai6} {lou5 si1} {aa4}?
+= 佢 係 老師 呀.q
+
+# s.cf01.15
+yue-Hant-HK/standard: {唔}{係}，{佢}{係}{學生}。
+yue-Latn/jyutping: {m4} {hai6}, {keoi5} {hai6} {hok6 saang1}.
+= 唔 係 佢 係 學生
+
+# s.cf01.16
+yue-Hant-HK/standard: {我哋}
+yue-Latn/jyutping: {ngo5 dei6}
+= *我,pl
+
+# s.cf01.17
+yue-Hant-HK/standard: {你哋}
+yue-Latn/jyutping: {nei5 dei6}
+= *你,pl
+
+# s.cf01.18
+yue-Hant-HK/standard: {佢哋}
+yue-Latn/jyutping: {keoi5 dei6}
+= *佢,pl
+
+# s.cf01.20
+yue-Hant-HK/standard: {你哋}{係}{老師}{呀}？
+yue-Latn/jyutping: {nei5 dei6} {hai6} {lou5 si1} {aa4}?
+= *你,pl 係 老師 呀.q
+
+# s.cf01.21
+yue-Hant-HK/standard: {佢哋}{唔}{係}{醫生}。
+yue-Latn/jyutping: {keoi5 dei6} {m4} {hai6} {ji1 sang1}.
+= *佢,pl 唔 係 醫生
+
+# s.cf01.22
+yue-Hant-HK/standard: {我}{都}{係}{學生}。
+yue-Latn/jyutping: {ngo5} {dou1} {hai6} {hok6 saang1}.
+= 我 都 係 學生
+
+# s.cf01.23
+yue-Hant-HK/standard: {佢哋}{都}{係}{老師}。
+yue-Latn/jyutping: {keoi5 dei6} {dou1} {hai6} {lou5 si1}.
+= *佢,pl 都 係 老師
+
+# s.cf01.24
+yue-Hant-HK/standard: {係}{呀}。
+yue-Latn/jyutping: {hai6} {aa3}.
+= 係 呀
+
+# s.cf01.25
+yue-Hant-HK/standard: {你}{係}美玲{呀}？
+yue-Latn/jyutping: {nei5} {hai6} mei5 ling4 {aa4}?
+= 你 係 呀.q
+
+# s.cf01.26
+yue-Hant-HK/standard: {唔}{係}{呀}，{我}{係}家明。
+yue-Latn/jyutping: {m4} {hai6} {aa3}, {ngo5} {hai6} gaa1 ming4.
+= 唔 係 呀 我 係
+
+# s.cf01.27
+yue-Hant-HK/standard: {你}{係}家明{呀}？
+yue-Latn/jyutping: {nei5} {hai6} gaa1 ming4 {aa4}?
+= 你 係 呀.q
+
+# s.cf01.28
+yue-Hant-HK/standard: {香港}
+yue-Latn/jyutping: {hoeng1 gong2}
+= 香港
+
+# s.cf01.29
+yue-Hant-HK/standard: {我哋}{都}{係}{香港}{人}。
+yue-Latn/jyutping: {ngo5 dei6} {dou1} {hai6} {hoeng1 gong2} {jan4}.
+= *我,pl 都 係 香港 人
+
+# s.cf01.30
+yue-Hant-HK/standard: {佢}{都}{唔}{係}{醫生}。
+yue-Latn/jyutping: {keoi5} {dou1} {m4} {hai6} {ji1 sang1}.
+= 佢 都 唔 係 醫生
+
+# s.cf01.31
+yue-Hant-HK/standard: {佢}{係}{醫生}{呀}？
+yue-Latn/jyutping: {keoi5} {hai6} {ji1 sang1} {aa4}?
+= 佢 係 醫生 呀.q
+
+# s.cf02.1
+yue-Hant-HK/standard: {一}
+yue-Latn/jyutping: {jat1}
+= 一
+
+# s.cf02.2
+yue-Hant-HK/standard: {一}{個}{人}
+yue-Latn/jyutping: {jat1} {go3} {jan4}
+= 一 個~3:clf 人
+
+# s.cf02.3
+yue-Hant-HK/standard: {呢個}
+yue-Latn/jyutping: {ni1 go3}
+= 呢,*個
+
+# s.cf02.4
+yue-Hant-HK/standard: {嗰個}
+yue-Latn/jyutping: {go2 go3}
+= 嗰,*個
+
+# s.cf02.5
+yue-Hant-HK/standard: {呢個}{係}家明。
+yue-Latn/jyutping: {ni1 go3} {hai6} gaa1 ming4.
+= 呢,*個 係
+
+# s.cf02.6
+yue-Hant-HK/standard: {嗰個}{係}美玲。
+yue-Latn/jyutping: {go2 go3} {hai6} mei5 ling4.
+= 嗰,*個 係
+
+# s.cf02.7
+yue-Hant-HK/standard: {呢個}{人}{係}{老師}。
+yue-Latn/jyutping: {ni1 go3} {jan4} {hai6} {lou5 si1}.
+= 呢,*個>2:clf 人 係 老師
+
+# s.cf02.8
+yue-Hant-HK/standard: {嗰個}{人}{唔}{係}{學生}。
+yue-Latn/jyutping: {go2 go3} {jan4} {m4} {hai6} {hok6 saang1}.
+= 嗰,*個>2:clf 人 唔 係 學生
+
+# s.cf02.9
+yue-Hant-HK/standard: {邊個}
+yue-Latn/jyutping: {bin1 go3}
+= 邊個
+
+# s.cf02.11
+yue-Hant-HK/standard: {嗰個}{係}{邊個}{呀}？
+yue-Latn/jyutping: {go2 go3} {hai6} {bin1 go3} {aa3}?
+= 嗰,*個 係 邊個 呀
+
+# s.cf02.12
+yue-Hant-HK/standard: {邊個}{係}{老師}{呀}？
+yue-Latn/jyutping: {bin1 go3} {hai6} {lou5 si1} {aa3}?
+= 邊個 係 老師 呀
+
+# s.cf02.13
+yue-Hant-HK/standard: {邊個}{呀}？
+yue-Latn/jyutping: {bin1 go3} {aa3}?
+= 邊,*個 呀
+
+# s.cf02.14
+yue-Hant-HK/standard: {邊個}{係}{你}{朋友}{呀}？
+yue-Latn/jyutping: {bin1 go3} {hai6} {nei5} {pang4 jau5} {aa3}?
+= 邊,*個~4:clf 係 你 朋友 呀
+
+# s.cf02.15
+yue-Hant-HK/standard: {乜嘢}
+yue-Latn/jyutping: {mat1 je5}
+= 乜嘢
+
+# s.cf02.16
+yue-Hant-HK/standard: {呢個}{係}{乜嘢}{呀}？
+yue-Latn/jyutping: {ni1 go3} {hai6} {mat1 je5} {aa3}?
+= 呢,*個 係 乜嘢 呀
+
+# s.cf02.17
+yue-Hant-HK/standard: {咩}
+yue-Latn/jyutping: {me1}
+= 咩
+
+# s.cf02.18
+yue-Hant-HK/standard: {嗰個}{係}{咩}{呀}？
+yue-Latn/jyutping: {go2 go3} {hai6} {me1} {aa3}?
+= 嗰,*個 係 咩 呀
+
+# s.cf02.19
+yue-Hant-HK/standard: {書}
+yue-Latn/jyutping: {syu1}
+= 書
+
+# s.cf02.20
+yue-Hant-HK/standard: {呢本}{書}
+yue-Latn/jyutping: {ni1 bun2} {syu1}
+= 呢,*本~2:clf 書
+
+# s.cf02.21
+yue-Hant-HK/standard: {嗰本}{書}{係}{咩}{書}{呀}？
+yue-Latn/jyutping: {go2 bun2} {syu1} {hai6} {me1} {syu1} {aa3}?
+= 嗰,*本>2:clf 書 係 咩 書 呀
+
+# s.cf02.22
+yue-Hant-HK/standard: {邊本}{呀}？
+yue-Latn/jyutping: {bin1 bun2} {aa3}?
+= 邊,*本 呀
+
+# s.cf02.23
+yue-Hant-HK/standard: {呢啲}
+yue-Latn/jyutping: {ni1 di1}
+= *呢,啲
+
+# s.cf02.24
+yue-Hant-HK/standard: {嗰啲}
+yue-Latn/jyutping: {go2 di1}
+= *嗰,啲
+
+# s.cf02.25
+yue-Hant-HK/standard: {呢啲}{書}
+yue-Latn/jyutping: {ni1 di1} {syu1}
+= *呢,啲 書
+
+# s.cf02.26
+yue-Hant-HK/standard: {嗰啲}{人}{係}{學生}。
+yue-Latn/jyutping: {go2 di1} {jan4} {hai6} {hok6 saang1}.
+= *嗰,啲 人 係 學生
+
+# s.cf02.27
+yue-Hant-HK/standard: {呢啲}{係}{乜嘢}{呀}？
+yue-Latn/jyutping: {ni1 di1} {hai6} {mat1 je5} {aa3}?
+= *呢,啲 係 乜嘢 呀
+
+# s.cf02.28
+yue-Hant-HK/standard: {嘢}
+yue-Latn/jyutping: {je5}
+= 嘢
+
+# s.cf02.29
+yue-Hant-HK/standard: {呢啲}{嘢}
+yue-Latn/jyutping: {ni1 di1} {je5}
+= *呢,啲 嘢
+
+# s.cf02.30
+yue-Hant-HK/standard: {呢度}
+yue-Latn/jyutping: {ni1 dou6}
+= 呢度
+
+# s.cf02.31
+yue-Hant-HK/standard: {嗰度}
+yue-Latn/jyutping: {go2 dou6}
+= 嗰度
+
+# s.cf02.32
+yue-Hant-HK/standard: {邊度}
+yue-Latn/jyutping: {bin1 dou6}
+= 邊度
+
+# s.cf02.33
+yue-Hant-HK/standard: {呢度}{係}{學校}。
+yue-Latn/jyutping: {ni1 dou6} {hai6} {hok6 haau6}.
+= 呢度 係 學校
+
+# s.cf02.34
+yue-Hant-HK/standard: {嗰度}{係}{銀行}。
+yue-Latn/jyutping: {go2 dou6} {hai6} {ngan4 hong4}.
+= 嗰度 係 銀行
+
+# s.cf02.35
+yue-Hant-HK/standard: {邊度}{係}{銀行}{呀}？
+yue-Latn/jyutping: {bin1 dou6} {hai6} {ngan4 hong4} {aa3}?
+= 邊度 係 銀行 呀
+
+# s.cf03.1
+yue-Hant-HK/standard: {有}
+yue-Latn/jyutping: {jau5}
+= 有
+
+# s.cf03.2
+yue-Hant-HK/standard: {我}{有}{書}。
+yue-Latn/jyutping: {ngo5} {jau5} {syu1}.
+= 我 有 書
+
+# s.cf03.3
+yue-Hant-HK/standard: {冇}
+yue-Latn/jyutping: {mou5}
+= 冇
+
+# s.cf03.4
+yue-Hant-HK/standard: {我}{冇}{書}。
+yue-Latn/jyutping: {ngo5} {mou5} {syu1}.
+= 我 冇 書
+
+# s.cf03.5
+yue-Hant-HK/standard: {你}{有}{冇}{書}{呀}？
+yue-Latn/jyutping: {nei5} {jau5} {mou5} {syu1} {aa3}?
+= 你 有 冇 書 呀
+
+# s.cf03.6
+yue-Hant-HK/standard: {有}。
+yue-Latn/jyutping: {jau5}.
+= 有
+
+# s.cf03.7
+yue-Hant-HK/standard: {冇}。
+yue-Latn/jyutping: {mou5}.
+= 冇
+
+# s.cf03.8
+yue-Hant-HK/standard: {佢}{有}{朋友}。
+yue-Latn/jyutping: {keoi5} {jau5} {pang4 jau5}.
+= 佢 有 朋友
+
+# s.cf03.9
+yue-Hant-HK/standard: {呢度}{有}{書}。
+yue-Latn/jyutping: {ni1 dou6} {jau5} {syu1}.
+= 呢度 有 書
+
+# s.cf03.10
+yue-Hant-HK/standard: {嗰度}{冇}{人}。
+yue-Latn/jyutping: {go2 dou6} {mou5} {jan4}.
+= 嗰度 冇 人
+
+# s.cf03.11
+yue-Hant-HK/standard: {有}{冇}{人}{呀}？
+yue-Latn/jyutping: {jau5} {mou5} {jan4} {aa3}?
+= 有 冇 人 呀
+
+# s.cf03.12
+yue-Hant-HK/standard: {茶}
+yue-Latn/jyutping: {caa4}
+= 茶
+
+# s.cf03.13
+yue-Hant-HK/standard: {有}{冇}{茶}{呀}？
+yue-Latn/jyutping: {jau5} {mou5} {caa4} {aa3}?
+= 有 冇 茶 呀
+
+# s.cf03.14
+yue-Hant-HK/standard: {冇}{茶}，{有}{咖啡}。
+yue-Latn/jyutping: {mou5} {caa4}, {jau5} {gaa3 fe1}.
+= 冇 茶 有 咖啡
+
+# s.cf03.15
+yue-Hant-HK/standard: {我}{嘅}
+yue-Latn/jyutping: {ngo5} {ge3}
+= 我 嘅
+
+# s.cf03.16
+yue-Hant-HK/standard: {我}{嘅}{書}
+yue-Latn/jyutping: {ngo5} {ge3} {syu1}
+= 我 嘅 書
+
+# s.cf03.17
+yue-Hant-HK/standard: {呢本}{書}{係}{我}{嘅}。
+yue-Latn/jyutping: {ni1 bun2} {syu1} {hai6} {ngo5} {ge3}.
+= 呢,*本~2:clf 書 係 我 嘅
+
+# s.cf03.18
+yue-Hant-HK/standard: {嗰本}{係}{你}{嘅}{呀}？
+yue-Latn/jyutping: {go2 bun2} {hai6} {nei5} {ge3} {aa4}?
+= 嗰,*本 係 你 嘅 呀.q
+
+# s.cf03.19
+yue-Hant-HK/standard: {呢本}{係}{邊個}{嘅}{呀}？
+yue-Latn/jyutping: {ni1 bun2} {hai6} {bin1 go3} {ge3} {aa3}?
+= 呢,*本 係 邊個 嘅 呀
+
+# s.cf03.20
+yue-Hant-HK/standard: {佢}{嘅}{朋友}
+yue-Latn/jyutping: {keoi5} {ge3} {pang4 jau5}
+= 佢 嘅 朋友
+
+# s.cf03.21
+yue-Hant-HK/standard: {我哋}{嘅}{老師}
+yue-Latn/jyutping: {ngo5 dei6} {ge3} {lou5 si1}
+= *我,pl 嘅 老師
+
+# s.cf03.22
+yue-Hant-HK/standard: {我}{本}{書}
+yue-Latn/jyutping: {ngo5} {bun2} {syu1}
+= 我 本~3:clf 書
+
+# s.cf03.23
+yue-Hant-HK/standard: {你}{個}{朋友}
+yue-Latn/jyutping: {nei5} {go3} {pang4 jau5}
+= 你 個~3:clf 朋友
+
+# s.cf03.24
+yue-Hant-HK/standard: {你}{本}{書}{係}{咩}{書}{呀}？
+yue-Latn/jyutping: {nei5} {bun2} {syu1} {hai6} {me1} {syu1} {aa3}?
+= 你 本>3:clf 書 係 咩 書 呀
+
+# s.cf03.25
+yue-Hant-HK/standard: {佢}{個}{朋友}{係}{醫生}。
+yue-Latn/jyutping: {keoi5} {go3} {pang4 jau5} {hai6} {ji1 sang1}.
+= 佢 個>3:clf 朋友 係 醫生
+
+# s.cf03.26
+yue-Hant-HK/standard: {自己}
+yue-Latn/jyutping: {zi6 gei2}
+= 自己
+
+# s.cf03.27
+yue-Hant-HK/standard: {我}{自己}
+yue-Latn/jyutping: {ngo5} {zi6 gei2}
+= 我 自己
+
+# s.cf03.28
+yue-Hant-HK/standard: {呢本}{係}{佢}{自己}{嘅}{書}。
+yue-Latn/jyutping: {ni1 bun2} {hai6} {keoi5} {zi6 gei2} {ge3} {syu1}.
+= 呢,*本~6:clf 係 佢 自己 嘅 書
+
+# s.cf03.29
+yue-Hant-HK/standard: {屋企}
+yue-Latn/jyutping: {uk1 kei2}
+= 屋企
+
+# s.cf03.30
+yue-Hant-HK/standard: {佢哋}{有}{自己}{嘅}{屋企}。
+yue-Latn/jyutping: {keoi5 dei6} {jau5} {zi6 gei2} {ge3} {uk1 kei2}.
+= *佢,pl 有 自己 嘅 屋企
+
+# s.cf03.31
+yue-Hant-HK/standard: {你}{有}{冇}{自己}{嘅}{書}{呀}？
+yue-Latn/jyutping: {nei5} {jau5} {mou5} {zi6 gei2} {ge3} {syu1} {aa3}?
+= 你 有 冇 自己 嘅 書 呀
+
+# s.cf03.32
+yue-Hant-HK/standard: {嗰本}{書}{係}{佢}{嘅}。
+yue-Latn/jyutping: {go2 bun2} {syu1} {hai6} {keoi5} {ge3}.
+= 嗰,*本~2:clf 書 係 佢 嘅
+
+# s.cf03.33
+yue-Hant-HK/standard: {邊個}{係}{你}{嘅}{老師}{呀}？
+yue-Latn/jyutping: {bin1 go3} {hai6} {nei5} {ge3} {lou5 si1} {aa3}?
+= 邊個 係 你 嘅 老師 呀
+
+# s.cf04.1
+yue-Hant-HK/standard: {二}
+yue-Latn/jyutping: {ji6}
+= 二
+
+# s.cf04.2
+yue-Hant-HK/standard: {三}
+yue-Latn/jyutping: {saam1}
+= 三
+
+# s.cf04.3
+yue-Hant-HK/standard: {三}{個}{人}
+yue-Latn/jyutping: {saam1} {go3} {jan4}
+= 三 個~3:clf 人
+
+# s.cf04.4
+yue-Hant-HK/standard: {兩}{個}{人}
+yue-Latn/jyutping: {loeng5} {go3} {jan4}
+= 兩 個~3:clf 人
+
+# s.cf04.5
+yue-Hant-HK/standard: {貓}
+yue-Latn/jyutping: {maau1}
+= 貓
+
+# s.cf04.6
+yue-Hant-HK/standard: {一}{隻}{貓}
+yue-Latn/jyutping: {jat1} {zek3} {maau1}
+= 一 隻~3:clf 貓
+
+# s.cf04.7
+yue-Hant-HK/standard: {四}{隻}{貓}
+yue-Latn/jyutping: {sei3} {zek3} {maau1}
+= 四 隻~3:clf 貓
+
+# s.cf04.8
+yue-Hant-HK/standard: {我}{有}{兩}{隻}{貓}。
+yue-Latn/jyutping: {ngo5} {jau5} {loeng5} {zek3} {maau1}.
+= 我 有 兩 隻~5:clf 貓
+
+# s.cf04.9
+yue-Hant-HK/standard: {五}{本}{書}
+yue-Latn/jyutping: {ng5} {bun2} {syu1}
+= 五 本~3:clf 書
+
+# s.cf04.10
+yue-Hant-HK/standard: {一}{杯}{茶}
+yue-Latn/jyutping: {jat1} {bui1} {caa4}
+= 一 杯~3:clf 茶
+
+# s.cf04.11
+yue-Hant-HK/standard: {兩}{杯}{茶}
+yue-Latn/jyutping: {loeng5} {bui1} {caa4}
+= 兩 杯~3:clf 茶
+
+# s.cf04.12
+yue-Hant-HK/standard: {六}{杯}{咖啡}
+yue-Latn/jyutping: {luk6} {bui1} {gaa3 fe1}
+= 六 杯~3:clf 咖啡
+
+# s.cf04.13
+yue-Hant-HK/standard: {飯}
+yue-Latn/jyutping: {faan6}
+= 飯
+
+# s.cf04.14
+yue-Hant-HK/standard: {一}{碗}{飯}
+yue-Latn/jyutping: {jat1} {wun2} {faan6}
+= 一 碗~3:clf 飯
+
+# s.cf04.15
+yue-Hant-HK/standard: {七}{碗}{飯}
+yue-Latn/jyutping: {cat1} {wun2} {faan6}
+= 七 碗~3:clf 飯
+
+# s.cf04.16
+yue-Hant-HK/standard: {有}{冇}{兩}{碗}{飯}{呀}？
+yue-Latn/jyutping: {jau5} {mou5} {loeng5} {wun2} {faan6} {aa3}?
+= 有 冇 兩 碗~5:clf 飯 呀
+
+# s.cf04.17
+yue-Hant-HK/standard: {衫}
+yue-Latn/jyutping: {saam1}
+= 衫
+
+# s.cf04.18
+yue-Hant-HK/standard: {一}{件}{衫}
+yue-Latn/jyutping: {jat1} {gin6} {saam1}
+= 一 件~3:clf 衫
+
+# s.cf04.19
+yue-Hant-HK/standard: {八}{件}{衫}
+yue-Latn/jyutping: {baat3} {gin6} {saam1}
+= 八 件~3:clf 衫
+
+# s.cf04.20
+yue-Hant-HK/standard: {褲}
+yue-Latn/jyutping: {fu3}
+= 褲
+
+# s.cf04.21
+yue-Hant-HK/standard: {一}{條}{褲}
+yue-Latn/jyutping: {jat1} {tiu4} {fu3}
+= 一 條~3:clf 褲
+
+# s.cf04.22
+yue-Hant-HK/standard: {鞋}
+yue-Latn/jyutping: {haai4}
+= 鞋
+
+# s.cf04.23
+yue-Hant-HK/standard: {一}{對}{鞋}
+yue-Latn/jyutping: {jat1} {deoi3} {haai4}
+= 一 對~3:clf 鞋
+
+# s.cf04.24
+yue-Hant-HK/standard: {我}{有}{九}{對}{鞋}。
+yue-Latn/jyutping: {ngo5} {jau5} {gau2} {deoi3} {haai4}.
+= 我 有 九 對~5:clf 鞋
+
+# s.cf04.25
+yue-Hant-HK/standard: {飛}
+yue-Latn/jyutping: {fei1}
+= 飛
+
+# s.cf04.26
+yue-Hant-HK/standard: {十}
+yue-Latn/jyutping: {sap6}
+= 十
+
+# s.cf04.27
+yue-Hant-HK/standard: {十}{張}{飛}
+yue-Latn/jyutping: {sap6} {zoeng1} {fei1}
+= 十 張~3:clf 飛
+
+# s.cf04.28
+yue-Hant-HK/standard: {幾}
+yue-Latn/jyutping: {gei2}
+= 幾
+
+# s.cf04.29
+yue-Hant-HK/standard: {你}{有}{幾}{個}{朋友}{呀}？
+yue-Latn/jyutping: {nei5} {jau5} {gei2} {go3} {pang4 jau5} {aa3}?
+= 你 有 幾 個~5:clf 朋友 呀
+
+# s.cf04.30
+yue-Hant-HK/standard: {我}{有}{幾}{本}{書}。
+yue-Latn/jyutping: {ngo5} {jau5} {gei2} {bun2} {syu1}.
+= 我 有 幾 本~5:clf 書
+
+# s.cf04.31
+yue-Hant-HK/standard: {幾多}
+yue-Latn/jyutping: {gei2 do1}
+= 幾多
+
+# s.cf04.32
+yue-Hant-HK/standard: {有}{幾多}{人}{呀}？
+yue-Latn/jyutping: {jau5} {gei2 do1} {jan4} {aa3}?
+= 有 幾多 人 呀
+
+# s.cf04.33
+yue-Hant-HK/standard: {你}{有}{幾多}{張}{飛}{呀}？
+yue-Latn/jyutping: {nei5} {jau5} {gei2 do1} {zoeng1} {fei1} {aa3}?
+= 你 有 幾多 張~5:clf 飛 呀
+
+# s.cf04.34
+yue-Hant-HK/standard: {十}{二}
+yue-Latn/jyutping: {sap6} {ji6}
+= 十 二
+
+# s.cf04.35
+yue-Hant-HK/standard: {二}{十}
+yue-Latn/jyutping: {ji6} {sap6}
+= 二 十
+
+# s.cf04.36
+yue-Hant-HK/standard: {二}{十}{三}{個}{學生}
+yue-Latn/jyutping: {ji6} {sap6} {saam1} {go3} {hok6 saang1}
+= 二 十 三 個~5:clf 學生
+
+# s.cf04.37
+yue-Hant-HK/standard: {我}{有}{二}{十}{本}{書}。
+yue-Latn/jyutping: {ngo5} {jau5} {ji6} {sap6} {bun2} {syu1}.
+= 我 有 二 十 本~6:clf 書
+
+# s.cf04.38
+yue-Hant-HK/standard: {嗰杯}{係}{我}{嘅}。
+yue-Latn/jyutping: {go2 bui1} {hai6} {ngo5} {ge3}.
+= 嗰,*杯 係 我 嘅
+
+# s.cf04.39
+yue-Hant-HK/standard: {嗰對}{鞋}{係}{我}{嘅}。
+yue-Latn/jyutping: {go2 deoi3} {haai4} {hai6} {ngo5} {ge3}.
+= 嗰,*對~2:clf 鞋 係 我 嘅
+
+# s.cf04.40
+yue-Hant-HK/standard: {嗰張}{飛}{係}{你}{嘅}。
+yue-Latn/jyutping: {go2 zoeng1} {fei1} {hai6} {nei5} {ge3}.
+= 嗰,*張~2:clf 飛 係 你 嘅
+
+# s.cf04.42
+yue-Hant-HK/standard: {呢碗}{飯}{係}{你}{嘅}。
+yue-Latn/jyutping: {ni1 wun2} {faan6} {hai6} {nei5} {ge3}.
+= 呢,*碗~2:clf 飯 係 你 嘅
+
+# s.cf04.43
+yue-Hant-HK/standard: {佢}{有}{兩}{隻}{貓}。
+yue-Latn/jyutping: {keoi5} {jau5} {loeng5} {zek3} {maau1}.
+= 佢 有 兩 隻~5:clf 貓
+
+# s.cf05.1
+yue-Hant-HK/standard: {蚊}
+yue-Latn/jyutping: {man1}
+= 蚊
+
+# s.cf05.2
+yue-Hant-HK/standard: {十}{蚊}
+yue-Latn/jyutping: {sap6} {man1}
+= 十 蚊
+
+# s.cf05.3
+yue-Hant-HK/standard: {一}{百}
+yue-Latn/jyutping: {jat1} {baak3}
+= 一 百
+
+# s.cf05.4
+yue-Hant-HK/standard: {一}{百}{蚊}
+yue-Latn/jyutping: {jat1} {baak3} {man1}
+= 一 百 蚊
+
+# s.cf05.5
+yue-Hant-HK/standard: {一}{千}
+yue-Latn/jyutping: {jat1} {cin1}
+= 一 千
+
+# s.cf05.6
+yue-Hant-HK/standard: {兩}{千}{蚊}
+yue-Latn/jyutping: {loeng5} {cin1} {man1}
+= 兩 千 蚊
+
+# s.cf05.7
+yue-Hant-HK/standard: {一}{萬}
+yue-Latn/jyutping: {jat1} {maan6}
+= 一 萬
+
+# s.cf05.8
+yue-Hant-HK/standard: {一}{百}{零}{五}
+yue-Latn/jyutping: {jat1} {baak3} {ling4} {ng5}
+= 一 百 零 五
+
+# s.cf05.10
+yue-Hant-HK/standard: {三}{百}{蚊}。
+yue-Latn/jyutping: {saam1} {baak3} {man1}.
+= 三 百 蚊
+
+# s.cf05.11
+yue-Hant-HK/standard: {歲}
+yue-Latn/jyutping: {seoi3}
+= 歲
+
+# s.cf05.12
+yue-Hant-HK/standard: {我}{二}{十}{歲}。
+yue-Latn/jyutping: {ngo5} {ji6} {sap6} {seoi3}.
+= 我 二 十 歲
+
+# s.cf05.14
+yue-Hant-HK/standard: {佢}{三}{歲}{半}。
+yue-Latn/jyutping: {keoi5} {saam1} {seoi3} {bun3}.
+= 佢 三 歲 半
+
+# s.cf05.15
+yue-Hant-HK/standard: {次}
+yue-Latn/jyutping: {ci3}
+= 次
+
+# s.cf05.16
+yue-Hant-HK/standard: {一}{次}
+yue-Latn/jyutping: {jat1} {ci3}
+= 一 次
+
+# s.cf05.17
+yue-Hant-HK/standard: {三}{次}
+yue-Latn/jyutping: {saam1} {ci3}
+= 三 次
+
+# s.cf05.18
+yue-Hant-HK/standard: {第}{一}{次}
+yue-Latn/jyutping: {dai6} {jat1} {ci3}
+= 第 一 次
+
+# s.cf05.19
+yue-Hant-HK/standard: {呢個}{係}{第}{二}{次}。
+yue-Latn/jyutping: {ni1 go3} {hai6} {dai6} {ji6} {ci3}.
+= 呢,*個 係 第 二 次
+
+# s.cf05.20
+yue-Hant-HK/standard: {點}
+yue-Latn/jyutping: {dim2}
+= 點
+
+# s.cf05.21
+yue-Hant-HK/standard: {三}{點}
+yue-Latn/jyutping: {saam1} {dim2}
+= 三 點
+
+# s.cf05.22
+yue-Hant-HK/standard: {三}{點}{半}
+yue-Latn/jyutping: {saam1} {dim2} {bun3}
+= 三 點 半
+
+# s.cf05.23
+yue-Hant-HK/standard: {字}
+yue-Latn/jyutping: {zi6}
+= 字
+
+# s.cf05.24
+yue-Hant-HK/standard: {九}{點}{一}{個}{字}
+yue-Latn/jyutping: {gau2} {dim2} {jat1} {go3} {zi6}
+= 九 點 一 個~5:clf 字
+
+# s.cf05.25
+yue-Hant-HK/standard: {分鐘}
+yue-Latn/jyutping: {fan1 zung1}
+= 分鐘
+
+# s.cf05.26
+yue-Hant-HK/standard: {十}{分鐘}
+yue-Latn/jyutping: {sap6} {fan1 zung1}
+= 十 分鐘
+
+# s.cf05.27
+yue-Hant-HK/standard: {五}{分鐘}
+yue-Latn/jyutping: {ng5} {fan1 zung1}
+= 五 分鐘
+
+# s.cf05.28
+yue-Hant-HK/standard: {巴士}
+yue-Latn/jyutping: {baa1 si2}
+= 巴士
+
+# s.cf05.29
+yue-Hant-HK/standard: {呢架}{巴士}
+yue-Latn/jyutping: {ni1 gaa3} {baa1 si2}
+= 呢,*架~2:clf 巴士
+
+# s.cf05.30
+yue-Hant-HK/standard: {嗰架}{係}{邊架}{巴士}{呀}？
+yue-Latn/jyutping: {go2 gaa3} {hai6} {bin1 gaa3} {baa1 si2} {aa3}?
+= 嗰,*架>2:nsubj 係 邊,*架>4:clf 巴士 呀
+
+# s.cf05.31
+yue-Hant-HK/standard: {餐廳}
+yue-Latn/jyutping: {caan1 teng1}
+= 餐廳
+
+# s.cf05.32
+yue-Hant-HK/standard: {呢間}{餐廳}
+yue-Latn/jyutping: {ni1 gaan1} {caan1 teng1}
+= 呢,*間~2:clf 餐廳
+
+# s.cf05.33
+yue-Hant-HK/standard: {嗰度}{有}{兩}{間}{銀行}。
+yue-Latn/jyutping: {go2 dou6} {jau5} {loeng5} {gaan1} {ngan4 hong4}.
+= 嗰度 有 兩 間~5:clf 銀行
+
+# s.cf05.34
+yue-Hant-HK/standard: {先生}
+yue-Latn/jyutping: {sin1 saang1}
+= 先生
+
+# s.cf05.35
+yue-Hant-HK/standard: {呢位}{先生}
+yue-Latn/jyutping: {ni1 wai2} {sin1 saang1}
+= 呢,*位~2:clf 先生
+
+# s.cf05.36
+yue-Hant-HK/standard: {呢位}{係}陳{先生}。
+yue-Latn/jyutping: {ni1 wai2} {hai6} can4 {sin1 saang1}.
+= 呢,*位~3:clf 係 先生
+
+# s.cf05.37
+yue-Hant-HK/standard: {幾位}{呀}？
+yue-Latn/jyutping: {gei2 wai2} {aa3}?
+= 幾,*位 呀
+
+# s.cf05.38
+yue-Hant-HK/standard: {呢本}{書}{七}{十}{蚊}。
+yue-Latn/jyutping: {ni1 bun2} {syu1} {cat1} {sap6} {man1}.
+= 呢,*本~2:clf 書 七 十 蚊
+
+# s.cf05.39
+yue-Hant-HK/standard: {佢}{九}{歲}。
+yue-Latn/jyutping: {keoi5} {gau2} {seoi3}.
+= 佢 九 歲
+
+# s.cf05.40
+yue-Hant-HK/standard: {呢杯}{茶}{二}{十}{蚊}。
+yue-Latn/jyutping: {ni1 bui1} {caa4} {ji6} {sap6} {man1}.
+= 呢,*杯~2:clf 茶 二 十 蚊
+
+# s.cf05.41
+yue-Hant-HK/standard: {佢}{五}{歲}。
+yue-Latn/jyutping: {keoi5} {ng5} {seoi3}.
+= 佢 五 歲
+
+# s.cf05.42
+yue-Hant-HK/standard: {嗰件}{衫}{幾多}{錢}{呀}？
+yue-Latn/jyutping: {go2 gin6} {saam1} {gei2 do1} {cin2} {aa3}?
+= 嗰,*件~2:clf 衫 幾多 錢 呀
+
+# s.cf05.43
+yue-Hant-HK/standard: {嗰位}{先生}{係}{醫生}。
+yue-Latn/jyutping: {go2 wai2} {sin1 saang1} {hai6} {ji1 sang1}.
+= 嗰,*位>2:clf 先生 係 醫生
+
+# s.cf05.44
+yue-Hant-HK/standard: {呢對}{鞋}{八}{百}{蚊}。
+yue-Latn/jyutping: {ni1 deoi3} {haai4} {baat3} {baak3} {man1}.
+= 呢,*對~2:clf 鞋 八 百 蚊
+
+# s.cf05.45
+yue-Hant-HK/standard: {佢}{六}{歲}。
+yue-Latn/jyutping: {keoi5} {luk6} {seoi3}.
+= 佢 六 歲
+
+# s.cf05.46
+yue-Hant-HK/standard: {佢}{十}{歲}。
+yue-Latn/jyutping: {keoi5} {sap6} {seoi3}.
+= 佢 十 歲
+
+# s.cf05.47
+yue-Hant-HK/standard: {我}{有}{一}{千}{蚊}。
+yue-Latn/jyutping: {ngo5} {jau5} {jat1} {cin1} {man1}.
+= 我 有 一 千 蚊
+
+# s.cf05.48
+yue-Hant-HK/standard: {佢}{四}{歲}。
+yue-Latn/jyutping: {keoi5} {sei3} {seoi3}.
+= 佢 四 歲
+
+# s.cf05.50
+yue-Hant-HK/standard: {呢個}{一}{萬}{蚊}。
+yue-Latn/jyutping: {ni1 go3} {jat1} {maan6} {man1}.
+= 呢,*個 一 萬 蚊
+
+# s.cf05.51
+yue-Hant-HK/standard: {我}{有}{兩}{萬}{蚊}。
+yue-Latn/jyutping: {ngo5} {jau5} {loeng5} {maan6} {man1}.
+= 我 有 兩 萬 蚊
+
+# s.cf05.52
+yue-Hant-HK/standard: {呢張}{飛}{五}{十}{蚊}。
+yue-Latn/jyutping: {ni1 zoeng1} {fei1} {ng5} {sap6} {man1}.
+= 呢,*張~2:clf 飛 五 十 蚊
+
+# s.cf05.53
+yue-Hant-HK/standard: {呢杯}{咖啡}{三}{十}{蚊}。
+yue-Latn/jyutping: {ni1 bui1} {gaa3 fe1} {saam1} {sap6} {man1}.
+= 呢,*杯~2:clf 咖啡 三 十 蚊
+
+# s.cf05.54
+yue-Hant-HK/standard: {呢本}{書}{一}{百}{零}{五}{蚊}。
+yue-Latn/jyutping: {ni1 bun2} {syu1} {jat1} {baak3} {ling4} {ng5} {man1}.
+= 呢,*本~2:clf 書 一 百 零 五 蚊
+
+# s.cf05.55
+yue-Hant-HK/standard: {我}{有}{一}{千}{零}{五}{十}{蚊}。
+yue-Latn/jyutping: {ngo5} {jau5} {jat1} {cin1} {ling4} {ng5} {sap6} {man1}.
+= 我 有 一 千 零 五 十 蚊
+
+# s.cf05.56
+yue-Hant-HK/standard: {呢對}{鞋}{三}{百}{零}{五}{蚊}。
+yue-Latn/jyutping: {ni1 deoi3} {haai4} {saam1} {baak3} {ling4} {ng5} {man1}.
+= 呢,*對~2:clf 鞋 三 百 零 五 蚊
+
+# s.cf06.1
+yue-Hant-HK/standard: {喺}
+yue-Latn/jyutping: {hai2}
+= 喺
+
+# s.cf06.3
+yue-Hant-HK/standard: {你}{喺}{邊度}{呀}？
+yue-Latn/jyutping: {nei5} {hai2} {bin1 dou6} {aa3}?
+= 你 喺 邊度 呀
+
+# s.cf06.4
+yue-Hant-HK/standard: {佢}{喺}{學校}。
+yue-Latn/jyutping: {keoi5} {hai2} {hok6 haau6}.
+= 佢 喺 學校
+
+# s.cf06.5
+yue-Hant-HK/standard: {書}{喺}{呢度}。
+yue-Latn/jyutping: {syu1} {hai2} {ni1 dou6}.
+= 書 喺 呢度
+
+# s.cf06.6
+yue-Hant-HK/standard: {銀行}{喺}{邊度}{呀}？
+yue-Latn/jyutping: {ngan4 hong4} {hai2} {bin1 dou6} {aa3}?
+= 銀行 喺 邊度 呀
+
+# s.cf06.7
+yue-Hant-HK/standard: {喺}{嗰度}。
+yue-Latn/jyutping: {hai2} {go2 dou6}.
+= 喺 嗰度
+
+# s.cf06.8
+yue-Hant-HK/standard: {入面}
+yue-Latn/jyutping: {jap6 min6}
+= 入面
+
+# s.cf06.10
+yue-Hant-HK/standard: {出面}
+yue-Latn/jyutping: {ceot1 min6}
+= 出面
+
+# s.cf06.11
+yue-Hant-HK/standard: {貓}{喺}{出面}。
+yue-Latn/jyutping: {maau1} {hai2} {ceot1 min6}.
+= 貓 喺 出面
+
+# s.cf06.12
+yue-Hant-HK/standard: {屋企}{入面}{有}{隻}{貓}。
+yue-Latn/jyutping: {uk1 kei2} {jap6 min6} {jau5} {zek3} {maau1}.
+= 屋企 入面 有 隻~5:clf 貓
+
+# s.cf06.13
+yue-Hant-HK/standard: {上面}
+yue-Latn/jyutping: {soeng6 min6}
+= 上面
+
+# s.cf06.14
+yue-Hant-HK/standard: {書}{喺}{上面}。
+yue-Latn/jyutping: {syu1} {hai2} {soeng6 min6}.
+= 書 喺 上面
+
+# s.cf06.15
+yue-Hant-HK/standard: {下面}
+yue-Latn/jyutping: {haa6 min6}
+= 下面
+
+# s.cf06.16
+yue-Hant-HK/standard: {隻}{貓}{喺}{下面}。
+yue-Latn/jyutping: {zek3} {maau1} {hai2} {haa6 min6}.
+= 隻~2:clf 貓 喺 下面
+
+# s.cf06.17
+yue-Hant-HK/standard: {前面}
+yue-Latn/jyutping: {cin4 min6}
+= 前面
+
+# s.cf06.18
+yue-Hant-HK/standard: {學校}{前面}
+yue-Latn/jyutping: {hok6 haau6} {cin4 min6}
+= 學校 前面
+
+# s.cf06.19
+yue-Hant-HK/standard: {後面}
+yue-Latn/jyutping: {hau6 min6}
+= 後面
+
+# s.cf06.20
+yue-Hant-HK/standard: {銀行}{喺}{學校}{後面}。
+yue-Latn/jyutping: {ngan4 hong4} {hai2} {hok6 haau6} {hau6 min6}.
+= 銀行 喺 學校 後面
+
+# s.cf06.21
+yue-Hant-HK/standard: {隔籬}
+yue-Latn/jyutping: {gaak3 lei4}
+= 隔籬
+
+# s.cf06.22
+yue-Hant-HK/standard: {佢}{喺}{我}{隔籬}。
+yue-Latn/jyutping: {keoi5} {hai2} {ngo5} {gaak3 lei4}.
+= 佢 喺 我 隔籬
+
+# s.cf06.23
+yue-Hant-HK/standard: {對面}
+yue-Latn/jyutping: {deoi3 min6}
+= 對面
+
+# s.cf06.24
+yue-Hant-HK/standard: {餐廳}{喺}{銀行}{對面}。
+yue-Latn/jyutping: {caan1 teng1} {hai2} {ngan4 hong4} {deoi3 min6}.
+= 餐廳 喺 銀行 對面
+
+# s.cf06.25
+yue-Hant-HK/standard: {中間}
+yue-Latn/jyutping: {zung1 gaan1}
+= 中間
+
+# s.cf06.26
+yue-Hant-HK/standard: {學校}{喺}{兩}{間}{銀行}{中間}。
+yue-Latn/jyutping: {hok6 haau6} {hai2} {loeng5} {gaan1} {ngan4 hong4} {zung1 gaan1}.
+= 學校 喺 兩 間~5:clf 銀行 中間
+
+# s.cf06.27
+yue-Hant-HK/standard: {左邊}
+yue-Latn/jyutping: {zo2 bin6}
+= 左邊
+
+# s.cf06.28
+yue-Hant-HK/standard: {右邊}
+yue-Latn/jyutping: {jau6 bin6}
+= 右邊
+
+# s.cf06.30
+yue-Hant-HK/standard: {餐廳}{喺}{學校}{右邊}。
+yue-Latn/jyutping: {caan1 teng1} {hai2} {hok6 haau6} {jau6 bin6}.
+= 餐廳 喺 學校 右邊
+
+# s.cf06.31
+yue-Hant-HK/standard: {附近}
+yue-Latn/jyutping: {fu6 gan6}
+= 附近
+
+# s.cf06.33
+yue-Hant-HK/standard: {學校}{附近}{有}{兩}{間}{餐廳}。
+yue-Latn/jyutping: {hok6 haau6} {fu6 gan6} {jau5} {loeng5} {gaan1} {caan1 teng1}.
+= 學校 附近 有 兩 間~6:clf 餐廳
+
+# s.cf06.34
+yue-Hant-HK/standard: {貓}{喺}{上面}。
+yue-Latn/jyutping: {maau1} {hai2} {soeng6 min6}.
+= 貓 喺 上面
+
+# s.cf06.35
+yue-Hant-HK/standard: {錢}{喺}{書}{下面}。
+yue-Latn/jyutping: {cin2} {hai2} {syu1} {haa6 min6}.
+= 錢 喺 書 下面
+
+# s.cf06.36
+yue-Hant-HK/standard: {佢}{喺}{中間}。
+yue-Latn/jyutping: {keoi5} {hai2} {zung1 gaan1}.
+= 佢 喺 中間
+
+# s.cf06.37
+yue-Hant-HK/standard: {佢}{喺}{銀行}{入面}。
+yue-Latn/jyutping: {keoi5} {hai2} {ngan4 hong4} {jap6 min6}.
+= 佢 喺 銀行 入面
+
+# s.cf06.38
+yue-Hant-HK/standard: {學校}{喺}{前面}。
+yue-Latn/jyutping: {hok6 haau6} {hai2} {cin4 min6}.
+= 學校 喺 前面
+
+# s.cf06.39
+yue-Hant-HK/standard: {學校}{喺}{右邊}。
+yue-Latn/jyutping: {hok6 haau6} {hai2} {jau6 bin6}.
+= 學校 喺 右邊
+
+# s.cf06.41
+yue-Hant-HK/standard: {學校}{喺}{左邊}。
+yue-Latn/jyutping: {hok6 haau6} {hai2} {zo2 bin6}.
+= 學校 喺 左邊
+
+# s.cf06.42
+yue-Hant-HK/standard: {學校}{喺}{銀行}{後面}。
+yue-Latn/jyutping: {hok6 haau6} {hai2} {ngan4 hong4} {hau6 min6}.
+= 學校 喺 銀行 後面
+
+# s.cf06.43
+yue-Hant-HK/standard: {我}{喺}{你}{後面}。
+yue-Latn/jyutping: {ngo5} {hai2} {nei5} {hau6 min6}.
+= 我 喺 你 後面
+
+# s.cf06.45
+yue-Hant-HK/standard: {佢}{屋企}{喺}{我}{屋企}{隔籬}。
+yue-Latn/jyutping: {keoi5} {uk1 kei2} {hai2} {ngo5} {uk1 kei2} {gaak3 lei4}.
+= 佢 屋企 喺 我 屋企 隔籬
+
+# s.cf06.46
+yue-Hant-HK/standard: {佢哋}{喺}{屋企}。
+yue-Latn/jyutping: {keoi5 dei6} {hai2} {uk1 kei2}.
+= *佢,pl 喺 屋企
+
+# s.cf07.1
+yue-Hant-HK/standard: {去}
+yue-Latn/jyutping: {heoi3}
+= 去
+
+# s.cf07.2
+yue-Hant-HK/standard: {我}{去}{學校}。
+yue-Latn/jyutping: {ngo5} {heoi3} {hok6 haau6}.
+= 我 去 學校
+
+# s.cf07.4
+yue-Hant-HK/standard: {嚟}
+yue-Latn/jyutping: {lai4}
+= 嚟
+
+# s.cf07.5
+yue-Hant-HK/standard: {佢}{嚟}{我}{屋企}。
+yue-Latn/jyutping: {keoi5} {lai4} {ngo5} {uk1 kei2}.
+= 佢 嚟 我 屋企
+
+# s.cf07.7
+yue-Hant-HK/standard: {返嚟}
+yue-Latn/jyutping: {faan1 lai4}
+= 返嚟
+
+# s.cf07.8
+yue-Hant-HK/standard: {佢哋}{返嚟}。
+yue-Latn/jyutping: {keoi5 dei6} {faan1 lai4}.
+= *佢,pl 返嚟
+
+# s.cf07.9
+yue-Hant-HK/standard: {同}
+yue-Latn/jyutping: {tung4}
+= 同
+
+# s.cf07.10
+yue-Hant-HK/standard: {我}{同}{你}
+yue-Latn/jyutping: {ngo5} {tung4} {nei5}
+= 我 同 你
+
+# s.cf07.11
+yue-Hant-HK/standard: {茶}{同}{咖啡}
+yue-Latn/jyutping: {caa4} {tung4} {gaa3 fe1}
+= 茶 同 咖啡
+
+# s.cf07.12
+yue-Hant-HK/standard: {我}{同}{佢}{去}。
+yue-Latn/jyutping: {ngo5} {tung4} {keoi5} {heoi3}.
+= 我 同 佢 去
+
+# s.cf07.13
+yue-Hant-HK/standard: {你}{同}{邊個}{去}{呀}？
+yue-Latn/jyutping: {nei5} {tung4} {bin1 go3} {heoi3} {aa3}?
+= 你 同 邊個 去 呀
+
+# s.cf07.14
+yue-Hant-HK/standard: {講}
+yue-Latn/jyutping: {gong2}
+= 講
+
+# s.cf07.15
+yue-Hant-HK/standard: {同}{佢}{講}。
+yue-Latn/jyutping: {tung4} {keoi5} {gong2}.
+= 同 佢~3:nsubj 講
+
+# s.cf07.16
+yue-Hant-HK/standard: {由}
+yue-Latn/jyutping: {jau4}
+= 由
+
+# s.cf07.17
+yue-Hant-HK/standard: {英國}
+yue-Latn/jyutping: {jing1 gwok3}
+= 英國
+
+# s.cf07.18
+yue-Hant-HK/standard: {佢}{由}{英國}{嚟}。
+yue-Latn/jyutping: {keoi5} {jau4} {jing1 gwok3} {lai4}.
+= 佢 由 英國 嚟
+
+# s.cf07.19
+yue-Hant-HK/standard: {到}
+yue-Latn/jyutping: {dou3}
+= 到
+
+# s.cf07.20
+yue-Hant-HK/standard: {由}{九}{點}{到}{五}{點}
+yue-Latn/jyutping: {jau4} {gau2} {dim2} {dou3} {ng5} {dim2}
+= 由 九 點 到 五 點
+
+# s.cf07.21
+yue-Hant-HK/standard: {由}{呢度}{到}{學校}
+yue-Latn/jyutping: {jau4} {ni1 dou6} {dou3} {hok6 haau6}
+= 由 呢度 到 學校
+
+# s.cf07.22
+yue-Hant-HK/standard: {佢哋}{到}{學校}。
+yue-Latn/jyutping: {keoi5 dei6} {dou3} {hok6 haau6}.
+= *佢,pl 到 學校
+
+# s.cf07.23
+yue-Hant-HK/standard: {買}
+yue-Latn/jyutping: {maai5}
+= 買
+
+# s.cf07.24
+yue-Hant-HK/standard: {幫}
+yue-Latn/jyutping: {bong1}
+= 幫
+
+# s.cf07.25
+yue-Hant-HK/standard: {我}{幫}{你}{買}。
+yue-Latn/jyutping: {ngo5} {bong1} {nei5} {maai5}.
+= 我>4:nsubj 幫 你 買
+
+# s.cf07.26
+yue-Hant-HK/standard: {俾}
+yue-Latn/jyutping: {bei2}
+= 俾
+
+# s.cf07.27
+yue-Hant-HK/standard: {俾}{我}
+yue-Latn/jyutping: {bei2} {ngo5}
+= 俾 我
+
+# s.cf07.28
+yue-Hant-HK/standard: {錢}
+yue-Latn/jyutping: {cin2}
+= 錢
+
+# s.cf07.29
+yue-Hant-HK/standard: {佢}{俾}{錢}{我}。
+yue-Latn/jyutping: {keoi5} {bei2} {cin2} {ngo5}.
+= 佢 俾 錢 我
+
+# s.cf07.30
+yue-Hant-HK/standard: {俾}{本}{書}{我}。
+yue-Latn/jyutping: {bei2} {bun2} {syu1} {ngo5}.
+= 俾 本~3:clf 書 我
+
+# s.cf07.31
+yue-Hant-HK/standard: {用}
+yue-Latn/jyutping: {jung6}
+= 用
+
+# s.cf07.32
+yue-Hant-HK/standard: {廣東話}
+yue-Latn/jyutping: {gwong2 dung1 waa2}
+= 廣東話
+
+# s.cf07.33
+yue-Hant-HK/standard: {用}{廣東話}{講}。
+yue-Latn/jyutping: {jung6} {gwong2 dung1 waa2} {gong2}.
+= 用 廣東話 講
+
+# s.cf07.34
+yue-Hant-HK/standard: {八達通}
+yue-Latn/jyutping: {baat3 daat6 tung1}
+= 八達通
+
+# s.cf07.36
+yue-Hant-HK/standard: {我}{俾}{一}{本}{書}{你}。
+yue-Latn/jyutping: {ngo5} {bei2} {jat1} {bun2} {syu1} {nei5}.
+= 我 俾 一 本~5:clf 書 你
+
+# s.cf07.37
+yue-Hant-HK/standard: {佢}{冇}{八達通}。
+yue-Latn/jyutping: {keoi5} {mou5} {baat3 daat6 tung1}.
+= 佢 冇 八達通
+
+# s.cf07.38
+yue-Hant-HK/standard: {佢}{講}{咩}{呀}？
+yue-Latn/jyutping: {keoi5} {gong2} {me1} {aa3}?
+= 佢~2:nsubj 講 咩 呀
+
+# s.cf07.39
+yue-Hant-HK/standard: {我}{十}{點}{三}{個}{字}{到}。
+yue-Latn/jyutping: {ngo5} {sap6} {dim2} {saam1} {go3} {zi6} {dou3}.
+= 我 十 點 三 個~6:clf 字 到
+
+# s.cf07.41
+yue-Hant-HK/standard: {第}{一}{次}{嚟}{香港}{呀}？
+yue-Latn/jyutping: {dai6} {jat1} {ci3} {lai4} {hoeng1 gong2} {aa4}?
+= 第 一 次 嚟 香港 呀.q
+
+# s.cf07.43
+yue-Hant-HK/standard: {我}{自己}{去}。
+yue-Latn/jyutping: {ngo5} {zi6 gei2} {heoi3}.
+= 我 自己 去
+
+# s.cf07.45
+yue-Hant-HK/standard: {佢}{都}{去}。
+yue-Latn/jyutping: {keoi5} {dou1} {heoi3}.
+= 佢 都 去
+
+# s.cf08.1
+yue-Hant-HK/standard: {食}
+yue-Latn/jyutping: {sik6}
+= 食
+
+# s.cf08.2
+yue-Hant-HK/standard: {我}{食}{咗}。
+yue-Latn/jyutping: {ngo5} {sik6} {zo2}.
+= 我~2:nsubj 食 咗
+
+# s.cf08.3
+yue-Hant-HK/standard: {佢}{去}{咗}{學校}。
+yue-Latn/jyutping: {keoi5} {heoi3} {zo2} {hok6 haau6}.
+= 佢 去 咗 學校
+
+# s.cf08.5
+yue-Hant-HK/standard: {未}。
+yue-Latn/jyutping: {mei6}.
+= 未
+
+# s.cf08.6
+yue-Hant-HK/standard: {已經}
+yue-Latn/jyutping: {ji5 ging1}
+= 已經
+
+# s.cf08.7
+yue-Hant-HK/standard: {我}{已經}{食}{咗}。
+yue-Latn/jyutping: {ngo5} {ji5 ging1} {sik6} {zo2}.
+= 我~3:nsubj 已經 食 咗
+
+# s.cf08.9
+yue-Hant-HK/standard: {我}{到}{喇}。
+yue-Latn/jyutping: {ngo5} {dou3} {laa3}.
+= 我 到 喇
+
+# s.cf08.10
+yue-Hant-HK/standard: {雨}
+yue-Latn/jyutping: {jyu5}
+= 雨
+
+# s.cf08.11
+yue-Hant-HK/standard: {落}
+yue-Latn/jyutping: {lok6}
+= 落
+
+# s.cf08.12
+yue-Hant-HK/standard: {落}{雨}{喇}。
+yue-Latn/jyutping: {lok6} {jyu5} {laa3}.
+= 落 雨~1:obj 喇
+
+# s.cf08.13
+yue-Hant-HK/standard: {佢}{返嚟}{喇}。
+yue-Latn/jyutping: {keoi5} {faan1 lai4} {laa3}.
+= 佢 返嚟 喇
+
+# s.cf08.15
+yue-Hant-HK/standard: {電話}
+yue-Latn/jyutping: {din6 waa2}
+= 電話
+
+# s.cf08.17
+yue-Hant-HK/standard: {做}
+yue-Latn/jyutping: {zou6}
+= 做
+
+# s.cf08.18
+yue-Hant-HK/standard: {你}{做}{緊}{乜嘢}{呀}？
+yue-Latn/jyutping: {nei5} {zou6} {gan2} {mat1 je5} {aa3}?
+= 你 做 緊 乜嘢 呀
+
+# s.cf08.19
+yue-Hant-HK/standard: {落}{緊}{雨}。
+yue-Latn/jyutping: {lok6} {gan2} {jyu5}.
+= 落 緊 雨~1:obj
+
+# s.cf08.20
+yue-Hant-HK/standard: {日本}
+yue-Latn/jyutping: {jat6 bun2}
+= 日本
+
+# s.cf08.21
+yue-Hant-HK/standard: {我}{去}{過}{日本}。
+yue-Latn/jyutping: {ngo5} {heoi3} {gwo3} {jat6 bun2}.
+= 我 去 過 日本
+
+# s.cf08.22
+yue-Hant-HK/standard: {你}{去}{過}{香港}{未}{呀}？
+yue-Latn/jyutping: {nei5} {heoi3} {gwo3} {hoeng1 gong2} {mei6} {aa3}?
+= 你 去 過 香港 未 呀
+
+# s.cf08.24
+yue-Hant-HK/standard: {佢}{食}{過}{呢個}。
+yue-Latn/jyutping: {keoi5} {sik6} {gwo3} {ni1 go3}.
+= 佢~2:nsubj 食 過 呢,*個~2:obj
+
+# s.cf08.25
+yue-Hant-HK/standard: {遮}
+yue-Latn/jyutping: {ze1}
+= 遮
+
+# s.cf08.26
+yue-Hant-HK/standard: {帶}
+yue-Latn/jyutping: {daai3}
+= 帶
+
+# s.cf08.27
+yue-Hant-HK/standard: {佢}{帶}{住}{遮}。
+yue-Latn/jyutping: {keoi5} {daai3} {zyu6} {ze1}.
+= 佢 帶 住.asp 遮
+
+# s.cf08.28
+yue-Hant-HK/standard: {等}
+yue-Latn/jyutping: {dang2}
+= 等
+
+# s.cf08.29
+yue-Hant-HK/standard: {等}{吓}
+yue-Latn/jyutping: {dang2} {haa5}
+= 等 吓
+
+# s.cf08.30
+yue-Hant-HK/standard: {睇}
+yue-Latn/jyutping: {tai2}
+= 睇
+
+# s.cf08.31
+yue-Hant-HK/standard: {睇}{吓}
+yue-Latn/jyutping: {tai2} {haa5}
+= 睇 吓
+
+# s.cf08.32
+yue-Hant-HK/standard: {試}
+yue-Latn/jyutping: {si3}
+= 試
+
+# s.cf08.33
+yue-Hant-HK/standard: {試}{吓}{啦}
+yue-Latn/jyutping: {si3} {haa5} {laa1}
+= 試 吓 啦
+
+# s.cf08.34
+yue-Hant-HK/standard: {我}{食}{晒}{喇}。
+yue-Latn/jyutping: {ngo5} {sik6} {saai3} {laa3}.
+= 我~2:nsubj 食 晒 喇
+
+# s.cf08.35
+yue-Hant-HK/standard: {飲}
+yue-Latn/jyutping: {jam2}
+= 飲
+
+# s.cf08.36
+yue-Hant-HK/standard: {佢}{飲}{晒}{杯}{茶}。
+yue-Latn/jyutping: {keoi5} {jam2} {saai3} {bui1} {caa4}.
+= 佢~2:nsubj 飲 晒 杯~5:clf 茶~2:obj
+
+# s.cf08.37
+yue-Hant-HK/standard: {佢哋}{去}{晒}。
+yue-Latn/jyutping: {keoi5 dei6} {heoi3} {saai3}.
+= *佢,pl 去 晒
+
+# s.cf08.38
+yue-Hant-HK/standard: {佢}{買}{咗}{一}{件}{衫}。
+yue-Latn/jyutping: {keoi5} {maai5} {zo2} {jat1} {gin6} {saam1}.
+= 佢~2:nsubj 買 咗 一 件~6:clf 衫~2:obj
+
+# s.cf08.39
+yue-Hant-HK/standard: {我哋}{三}{點}{喺}{銀行}{等}。
+yue-Latn/jyutping: {ngo5 dei6} {saam1} {dim2} {hai2} {ngan4 hong4} {dang2}.
+= *我,pl 三 點 喺 銀行 等
+
+# s.cf08.40
+yue-Hant-HK/standard: {佢}{做}{緊}{乜嘢}{呀}？
+yue-Latn/jyutping: {keoi5} {zou6} {gan2} {mat1 je5} {aa3}?
+= 佢 做 緊 乜嘢 呀
+
+# s.cf08.41
+yue-Hant-HK/standard: {我}{買}{咗}{兩}{件}{衫}。
+yue-Latn/jyutping: {ngo5} {maai5} {zo2} {loeng5} {gin6} {saam1}.
+= 我~2:nsubj 買 咗 兩 件~6:clf 衫~2:obj
+
+# s.cf08.42
+yue-Hant-HK/standard: {你}{帶}{住}{遮}{呀}？
+yue-Latn/jyutping: {nei5} {daai3} {zyu6} {ze1} {aa4}?
+= 你 帶 住.asp 遮 呀.q
+
+# s.cf08.43
+yue-Hant-HK/standard: {我}{等}{住}{你}。
+yue-Latn/jyutping: {ngo5} {dang2} {zyu6} {nei5}.
+= 我 等 住.asp 你
+
+# s.cf08.44
+yue-Hant-HK/standard: {佢}{俾}{咗}{錢}{我}。
+yue-Latn/jyutping: {keoi5} {bei2} {zo2} {cin2} {ngo5}.
+= 佢 俾 咗 錢 我
+
+# s.cf08.45
+yue-Hant-HK/standard: {佢}{買}{咗}{兩}{本}{書}。
+yue-Latn/jyutping: {keoi5} {maai5} {zo2} {loeng5} {bun2} {syu1}.
+= 佢~2:nsubj 買 咗 兩 本~6:clf 書~2:obj
+
+# s.cf08.46
+yue-Hant-HK/standard: {出面}{落}{緊}{雨}。
+yue-Latn/jyutping: {ceot1 min6} {lok6} {gan2} {jyu5}.
+= 出面 落 緊 雨~2:obj
+
+# s.cf08.47
+yue-Hant-HK/standard: {佢}{喺}{出面}{等}{你}。
+yue-Latn/jyutping: {keoi5} {hai2} {ceot1 min6} {dang2} {nei5}.
+= 佢 喺 出面 等 你
+
+# s.cf08.48
+yue-Hant-HK/standard: {我}{等}{咗}{十}{分鐘}。
+yue-Latn/jyutping: {ngo5} {dang2} {zo2} {sap6} {fan1 zung1}.
+= 我 等 咗 十 分鐘
+
+# s.cf08.49
+yue-Hant-HK/standard: {呢個}{電話}{三}{千}{蚊}。
+yue-Latn/jyutping: {ni1 go3} {din6 waa2} {saam1} {cin1} {man1}.
+= 呢,*個~2:clf 電話 三 千 蚊
+
+# s.cf08.50
+yue-Hant-HK/standard: {我}{飲}{咗}{半}{杯}{咖啡}。
+yue-Latn/jyutping: {ngo5} {jam2} {zo2} {bun3} {bui1} {gaa3 fe1}.
+= 我~2:nsubj 飲 咗 半 杯~6:clf 咖啡~2:obj
+
+# s.cf08.51
+yue-Hant-HK/standard: {佢}{去}{咗}{銀行}。
+yue-Latn/jyutping: {keoi5} {heoi3} {zo2} {ngan4 hong4}.
+= 佢 去 咗 銀行
+
+# s.cf08.52
+yue-Hant-HK/standard: {你}{試}{吓}{啦}。
+yue-Latn/jyutping: {nei5} {si3} {haa5} {laa1}.
+= 你 試 吓 啦
+
+# s.cf08.53
+yue-Hant-HK/standard: {佢}{去}{咗}{邊度}{呀}？
+yue-Latn/jyutping: {keoi5} {heoi3} {zo2} {bin1 dou6} {aa3}?
+= 佢 去 咗 邊度 呀
+
+# s.cf08.54
+yue-Hant-HK/standard: {你}{唔}{食}{呀}？
+yue-Latn/jyutping: {nei5} {m4} {sik6} {aa4}?
+= 你~3:nsubj 唔 食 呀.q
+
+# s.cf08.55
+yue-Hant-HK/standard: {我}{買}{咗}{兩}{張}{飛}。
+yue-Latn/jyutping: {ngo5} {maai5} {zo2} {loeng5} {zoeng1} {fei1}.
+= 我~2:nsubj 買 咗 兩 張~6:clf 飛~2:obj
+
+# s.cf08.56
+yue-Hant-HK/standard: {佢}{飲}{咗}{一}{杯}{咖啡}。
+yue-Latn/jyutping: {keoi5} {jam2} {zo2} {jat1} {bui1} {gaa3 fe1}.
+= 佢~2:nsubj 飲 咗 一 杯~6:clf 咖啡~2:obj
+
+# s.cf08.58
+yue-Hant-HK/standard: {你}{喺}{嗰度}{做}{乜嘢}{呀}？
+yue-Latn/jyutping: {nei5} {hai2} {go2 dou6} {zou6} {mat1 je5} {aa3}?
+= 你 喺 嗰度 做 乜嘢 呀
+
+# s.cf08.59
+yue-Hant-HK/standard: {呢個}{係}{佢}{嘅}{電話}。
+yue-Latn/jyutping: {ni1 go3} {hai6} {keoi5} {ge3} {din6 waa2}.
+= 呢,*個~5:clf 係 佢 嘅 電話
+
+# s.cf08.60
+yue-Hant-HK/standard: {佢}{買}{咗}{兩}{對}{鞋}。
+yue-Latn/jyutping: {keoi5} {maai5} {zo2} {loeng5} {deoi3} {haai4}.
+= 佢~2:nsubj 買 咗 兩 對~6:clf 鞋~2:obj
+
+# s.cf08.61
+yue-Hant-HK/standard: {我}{買}{咗}{一}{張}{飛}。
+yue-Latn/jyutping: {ngo5} {maai5} {zo2} {jat1} {zoeng1} {fei1}.
+= 我~2:nsubj 買 咗 一 張~6:clf 飛~2:obj
+
+# s.cf08.62
+yue-Hant-HK/standard: {我哋}{飲}{晒}{啲}{茶}。
+yue-Latn/jyutping: {ngo5 dei6} {jam2} {saai3} {di1} {caa4}.
+= *我,pl~2:nsubj 飲 晒 啲 茶~2:obj
+
+# s.cf08.63
+yue-Hant-HK/standard: {我}{睇}{晒}{嗰本}{書}。
+yue-Latn/jyutping: {ngo5} {tai2} {saai3} {go2 bun2} {syu1}.
+= 我 睇 晒 嗰,*本~5:clf 書
+
+# s.cf08.64
+yue-Hant-HK/standard: {佢}{返嚟}{咗}{未}{呀}？
+yue-Latn/jyutping: {keoi5} {faan1 lai4} {zo2} {mei6} {aa3}?
+= 佢 返嚟 咗 未 呀
+
+# s.cf08.66
+yue-Hant-HK/standard: {佢}{飲}{咗}{兩}{杯}{茶}。
+yue-Latn/jyutping: {keoi5} {jam2} {zo2} {loeng5} {bui1} {caa4}.
+= 佢~2:nsubj 飲 咗 兩 杯~6:clf 茶~2:obj
+
+# s.cf08.67
+yue-Hant-HK/standard: {我}{去}{過}{香港}{三}{次}。
+yue-Latn/jyutping: {ngo5} {heoi3} {gwo3} {hoeng1 gong2} {saam1} {ci3}.
+= 我 去 過 香港 三 次
+
+# s.cf08.68
+yue-Hant-HK/standard: {我}{由}{九}{點}{做}{到}{五}{點}。
+yue-Latn/jyutping: {ngo5} {jau4} {gau2} {dim2} {zou6} {dou3} {ng5} {dim2}.
+= 我 由 九 點 做 到 五 點
+
+# s.cf08.69
+yue-Hant-HK/standard: {我}{俾}{咗}{兩}{百}{蚊}。
+yue-Latn/jyutping: {ngo5} {bei2} {zo2} {loeng5} {baak3} {man1}.
+= 我 俾 咗 兩 百 蚊
+
+# s.cf08.70
+yue-Hant-HK/standard: {你}{自己}{買}{啦}。
+yue-Latn/jyutping: {nei5} {zi6 gei2} {maai5} {laa1}.
+= 你>3:nsubj 自己 買 啦
+
+# s.cf08.71
+yue-Hant-HK/standard: {你}{等}{緊}{邊個}{呀}？
+yue-Latn/jyutping: {nei5} {dang2} {gan2} {bin1 go3} {aa3}?
+= 你 等 緊 邊個 呀
+
+# s.cf08.72
+yue-Hant-HK/standard: {我哋}{十}{二}{點}{食}{飯}。
+yue-Latn/jyutping: {ngo5 dei6} {sap6} {ji6} {dim2} {sik6} {faan6}.
+= *我,pl>5:nsubj 十 二 點 食 飯~5:obj
+
+# s.cf08.73
+yue-Hant-HK/standard: {你}{幫}{我}{買}{杯}{咖啡}{啦}。
+yue-Latn/jyutping: {nei5} {bong1} {ngo5} {maai5} {bui1} {gaa3 fe1} {laa1}.
+= 你>4:nsubj 幫 我 買 杯~6:clf 咖啡~4:obj 啦
+
+# s.cf08.74
+yue-Hant-HK/standard: {我}{幫}{佢}{等}{巴士}。
+yue-Latn/jyutping: {ngo5} {bong1} {keoi5} {dang2} {baa1 si2}.
+= 我 幫 佢 等 巴士
+
+# s.cf08.75
+yue-Hant-HK/standard: {佢}{由}{日本}{嚟}。
+yue-Latn/jyutping: {keoi5} {jau4} {jat6 bun2} {lai4}.
+= 佢 由 日本 嚟
+
+# s.cf08.76
+yue-Hant-HK/standard: {佢}{自己}{去}{咗}{銀行}。
+yue-Latn/jyutping: {keoi5} {zi6 gei2} {heoi3} {zo2} {ngan4 hong4}.
+= 佢 自己 去 咗 銀行
+
+# s.cf08.77
+yue-Hant-HK/standard: {佢哋}{嚟}{過}{我}{屋企}。
+yue-Latn/jyutping: {keoi5 dei6} {lai4} {gwo3} {ngo5} {uk1 kei2}.
+= *佢,pl 嚟 過 我 屋企
+
+# s.cf08.78
+yue-Hant-HK/standard: {邊個}{買}{咗}{呢本}{書}{呀}？
+yue-Latn/jyutping: {bin1 go3} {maai5} {zo2} {ni1 bun2} {syu1} {aa3}?
+= 邊個~2:nsubj 買 咗 呢,*本~5:clf 書~2:obj 呀
+
+# s.cf08.79
+yue-Hant-HK/standard: {佢}{喺}{邊度}{等}{我}{呀}？
+yue-Latn/jyutping: {keoi5} {hai2} {bin1 dou6} {dang2} {ngo5} {aa3}?
+= 佢 喺 邊度 等 我 呀
+
+# s.cf08.80
+yue-Hant-HK/standard: {佢}{俾}{咗}{一}{千}{零}{二}{十}{蚊}。
+yue-Latn/jyutping: {keoi5} {bei2} {zo2} {jat1} {cin1} {ling4} {ji6} {sap6} {man1}.
+= 佢 俾 咗 一 千 零 二 十 蚊
+
+# s.cf09.1
+yue-Hant-HK/standard: {想}
+yue-Latn/jyutping: {soeng2}
+= 想
+
+# s.cf09.2
+yue-Hant-HK/standard: {我}{想}{飲}{咖啡}。
+yue-Latn/jyutping: {ngo5} {soeng2} {jam2} {gaa3 fe1}.
+= 我~3:nsubj 想 飲 咖啡~3:obj
+
+# s.cf09.3
+yue-Hant-HK/standard: {你}{想}{去}{邊度}{呀}？
+yue-Latn/jyutping: {nei5} {soeng2} {heoi3} {bin1 dou6} {aa3}?
+= 你 想 去 邊度 呀
+
+# s.cf09.4
+yue-Hant-HK/standard: {要}
+yue-Latn/jyutping: {jiu3}
+= 要
+
+# s.cf09.5
+yue-Hant-HK/standard: {我}{要}{一}{杯}{咖啡}。
+yue-Latn/jyutping: {ngo5} {jiu3} {jat1} {bui1} {gaa3 fe1}.
+= 我 要 一 杯~5:clf 咖啡
+
+# s.cf09.6
+yue-Hant-HK/standard: {返工}
+yue-Latn/jyutping: {faan1 gung1}
+= 返工
+
+# s.cf09.7
+yue-Hant-HK/standard: {我}{要}{返工}。
+yue-Latn/jyutping: {ngo5} {jiu3} {faan1 gung1}.
+= 我 要 返工
+
+# s.cf09.8
+yue-Hant-HK/standard: {可以}
+yue-Latn/jyutping: {ho2 ji5}
+= 可以
+
+# s.cf09.9
+yue-Hant-HK/standard: {可以}。
+yue-Latn/jyutping: {ho2 ji5}.
+= 可以
+
+# s.cf09.10
+yue-Hant-HK/standard: {你}{可以}{幫}{我}{呀}？
+yue-Latn/jyutping: {nei5} {ho2 ji5} {bong1} {ngo5} {aa4}?
+= 你 可以 幫 我 呀.q
+
+# s.cf09.11
+yue-Hant-HK/standard: {識}
+yue-Latn/jyutping: {sik1}
+= 識
+
+# s.cf09.13
+yue-Hant-HK/standard: {英文}
+yue-Latn/jyutping: {jing1 man2}
+= 英文
+
+# s.cf09.14
+yue-Hant-HK/standard: {你}{識}{唔}{識}{講}{英文}{呀}？
+yue-Latn/jyutping: {nei5} {sik1} {m4} {sik1} {gong2} {jing1 man2} {aa3}?
+= 你~5:nsubj 識 唔 識 講 英文~5:obj 呀
+
+# s.cf09.15
+yue-Hant-HK/standard: {我}{唔}{識}。
+yue-Latn/jyutping: {ngo5} {m4} {sik1}.
+= 我 唔 識
+
+# s.cf09.16
+yue-Hant-HK/standard: {會}
+yue-Latn/jyutping: {wui5}
+= 會
+
+# s.cf09.17
+yue-Hant-HK/standard: {佢}{會}{嚟}。
+yue-Latn/jyutping: {keoi5} {wui5} {lai4}.
+= 佢 會 嚟
+
+# s.cf09.18
+yue-Hant-HK/standard: {聽日}
+yue-Latn/jyutping: {ting1 jat6}
+= 聽日
+
+# s.cf09.19
+yue-Hant-HK/standard: {聽日}{會}{落}{雨}。
+yue-Latn/jyutping: {ting1 jat6} {wui5} {lok6} {jyu5}.
+= 聽日 會 落 雨~3:obj
+
+# s.cf09.20
+yue-Hant-HK/standard: {我}{唔}{會}{去}。
+yue-Latn/jyutping: {ngo5} {m4} {wui5} {heoi3}.
+= 我 唔 會 去
+
+# s.cf09.21
+yue-Hant-HK/standard: {應該}
+yue-Latn/jyutping: {jing1 goi1}
+= 應該
+
+# s.cf09.22
+yue-Hant-HK/standard: {瞓覺}
+yue-Latn/jyutping: {fan3 gaau3}
+= 瞓覺
+
+# s.cf09.23
+yue-Hant-HK/standard: {你}{應該}{瞓覺}。
+yue-Latn/jyutping: {nei5} {jing1 goi1} {fan3 gaau3}.
+= 你 應該 瞓覺
+
+# s.cf09.24
+yue-Hant-HK/standard: {佢}{應該}{喺}{屋企}。
+yue-Latn/jyutping: {keoi5} {jing1 goi1} {hai2} {uk1 kei2}.
+= 佢 應該 喺 屋企
+
+# s.cf09.25
+yue-Hant-HK/standard: {唔}{使}。
+yue-Latn/jyutping: {m4} {sai2}.
+= 唔 使
+
+# s.cf09.26
+yue-Hant-HK/standard: {你}{唔}{使}{嚟}。
+yue-Latn/jyutping: {nei5} {m4} {sai2} {lai4}.
+= 你 唔 使 嚟
+
+# s.cf09.27
+yue-Hant-HK/standard: {唔}{使}{錢}。
+yue-Latn/jyutping: {m4} {sai2} {cin2}.
+= 唔 使 錢
+
+# s.cf09.28
+yue-Hant-HK/standard: {唔}{好}
+yue-Latn/jyutping: {m4} {hou2}
+= 唔 好
+
+# s.cf09.29
+yue-Hant-HK/standard: {唔}{好}{去}。
+yue-Latn/jyutping: {m4} {hou2} {heoi3}.
+= 唔 好 去
+
+# s.cf09.30
+yue-Hant-HK/standard: {唔}{好}{講}。
+yue-Latn/jyutping: {m4} {hou2} {gong2}.
+= 唔 好 講
+
+# s.cf09.31
+yue-Hant-HK/standard: {得}
+yue-Latn/jyutping: {dak1}
+= 得
+
+# s.cf09.32
+yue-Hant-HK/standard: {得}。
+yue-Latn/jyutping: {dak1}.
+= 得
+
+# s.cf09.33
+yue-Hant-HK/standard: {聽日}{得}{唔}{得}{呀}？
+yue-Latn/jyutping: {ting1 jat6} {dak1} {m4} {dak1} {aa3}?
+= 聽日 得 唔 得 呀
+
+# s.cf09.34
+yue-Hant-HK/standard: {我}{九}{點}{半}{瞓覺}。
+yue-Latn/jyutping: {ngo5} {gau2} {dim2} {bun3} {fan3 gaau3}.
+= 我 九 點 半 瞓覺
+
+# s.cf09.35
+yue-Hant-HK/standard: {唔}{使}{俾}{錢}。
+yue-Latn/jyutping: {m4} {sai2} {bei2} {cin2}.
+= 唔 使 俾 錢
+
+# s.cf09.36
+yue-Hant-HK/standard: {你}{唔}{使}{等}{我}。
+yue-Latn/jyutping: {nei5} {m4} {sai2} {dang2} {ngo5}.
+= 你 唔 使 等 我
+
+# s.cf09.37
+yue-Hant-HK/standard: {我}{要}{六}{張}{飛}。
+yue-Latn/jyutping: {ngo5} {jiu3} {luk6} {zoeng1} {fei1}.
+= 我 要 六 張~5:clf 飛
+
+# s.cf09.38
+yue-Hant-HK/standard: {我}{十}{點}{返工}。
+yue-Latn/jyutping: {ngo5} {sap6} {dim2} {faan1 gung1}.
+= 我 十 點 返工
+
+# s.cf09.40
+yue-Hant-HK/standard: {我}{想}{要}{啲}{茶}。
+yue-Latn/jyutping: {ngo5} {soeng2} {jiu3} {di1} {caa4}.
+= 我 想 要 啲 茶
+
+# s.cf09.41
+yue-Hant-HK/standard: {我}{聽日}{嚟}{你}{屋企}。
+yue-Latn/jyutping: {ngo5} {ting1 jat6} {lai4} {nei5} {uk1 kei2}.
+= 我 聽日 嚟 你 屋企
+
+# s.cf09.42
+yue-Hant-HK/standard: {我}{要}{四}{碗}{飯}。
+yue-Latn/jyutping: {ngo5} {jiu3} {sei3} {wun2} {faan6}.
+= 我 要 四 碗~5:clf 飯
+
+# s.cf09.43
+yue-Hant-HK/standard: {佢}{已經}{返工}{喇}。
+yue-Latn/jyutping: {keoi5} {ji5 ging1} {faan1 gung1} {laa3}.
+= 佢 已經 返工 喇
+
+# s.cf09.44
+yue-Hant-HK/standard: {你}{要}{幾}{杯}{呀}？
+yue-Latn/jyutping: {nei5} {jiu3} {gei2} {bui1} {aa3}?
+= 你 要 幾 杯 呀
+
+# s.cf09.45
+yue-Hant-HK/standard: {你}{要}{幾多}{碗}{飯}{呀}？
+yue-Latn/jyutping: {nei5} {jiu3} {gei2 do1} {wun2} {faan6} {aa3}?
+= 你 要 幾多 碗~5:clf 飯 呀
+
+# s.cf09.46
+yue-Hant-HK/standard: {你}{嚟}{得}{唔}{得}{呀}？
+yue-Latn/jyutping: {nei5} {lai4} {dak1} {m4} {dak1} {aa3}?
+= 你 嚟 得 唔 得 呀
+
+# s.cf09.47
+yue-Hant-HK/standard: {聽日}{唔}{得}。
+yue-Latn/jyutping: {ting1 jat6} {m4} {dak1}.
+= 聽日 唔 得
+
+# s.cf09.48
+yue-Hant-HK/standard: {我}{唔}{想}{返工}。
+yue-Latn/jyutping: {ngo5} {m4} {soeng2} {faan1 gung1}.
+= 我 唔 想 返工
+
+# s.cf09.51
+yue-Hant-HK/standard: {我}{想}{買}{嗰本}{書}。
+yue-Latn/jyutping: {ngo5} {soeng2} {maai5} {go2 bun2} {syu1}.
+= 我~3:nsubj 想 買 嗰,*本~5:clf 書~3:obj
+
+# s.cf09.52
+yue-Hant-HK/standard: {我}{想}{試}{呢條}{褲}。
+yue-Latn/jyutping: {ngo5} {soeng2} {si3} {ni1 tiu4} {fu3}.
+= 我 想 試 呢,*條~5:clf 褲
+
+# s.cf09.53
+yue-Hant-HK/standard: {佢}{要}{返工}。
+yue-Latn/jyutping: {keoi5} {jiu3} {faan1 gung1}.
+= 佢 要 返工
+
+# s.cf09.54
+yue-Hant-HK/standard: {你}{想}{要}{邊本}{書}{呀}？
+yue-Latn/jyutping: {nei5} {soeng2} {jiu3} {bin1 bun2} {syu1} {aa3}?
+= 你 想 要 邊,*本~5:clf 書 呀
+
+# s.cf09.55
+yue-Hant-HK/standard: {聽日}{應該}{會}{落}{雨}。
+yue-Latn/jyutping: {ting1 jat6} {jing1 goi1} {wui5} {lok6} {jyu5}.
+= 聽日 應該 會 落 雨~4:obj
+
+# s.cf09.56
+yue-Hant-HK/standard: {我}{聽日}{會}{去}{銀行}。
+yue-Latn/jyutping: {ngo5} {ting1 jat6} {wui5} {heoi3} {ngan4 hong4}.
+= 我 聽日 會 去 銀行
+
+# s.cf09.57
+yue-Hant-HK/standard: {你}{會}{唔}{會}{嚟}{呀}？
+yue-Latn/jyutping: {nei5} {wui5} {m4} {wui5} {lai4} {aa3}?
+= 你 會 唔 會 嚟 呀
+
+# s.cf09.58
+yue-Hant-HK/standard: {我}{想}{自己}{試}{吓}。
+yue-Latn/jyutping: {ngo5} {soeng2} {zi6 gei2} {si3} {haa5}.
+= 我 想 自己 試 吓
+
+# s.cf09.59
+yue-Hant-HK/standard: {你}{喺}{邊度}{返工}{呀}？
+yue-Latn/jyutping: {nei5} {hai2} {bin1 dou6} {faan1 gung1} {aa3}?
+= 你 喺 邊度 返工 呀
+
+# s.cf09.60
+yue-Hant-HK/standard: {聽日}{有}{雨}。
+yue-Latn/jyutping: {ting1 jat6} {jau5} {jyu5}.
+= 聽日 有 雨
+
+# s.cf10.1
+yue-Hant-HK/standard: {幾時}
+yue-Latn/jyutping: {gei2 si4}
+= 幾時
+
+# s.cf10.2
+yue-Hant-HK/standard: {你}{幾時}{返嚟}{呀}？
+yue-Latn/jyutping: {nei5} {gei2 si4} {faan1 lai4} {aa3}?
+= 你 幾時 返嚟 呀
+
+# s.cf10.3
+yue-Hant-HK/standard: {幾點}
+yue-Latn/jyutping: {gei2 dim2}
+= 幾點
+
+# s.cf10.5
+yue-Hant-HK/standard: {而家}
+yue-Latn/jyutping: {ji4 gaa1}
+= 而家
+
+# s.cf10.7
+yue-Hant-HK/standard: {幾耐}
+yue-Latn/jyutping: {gei2 noi6}
+= 幾耐
+
+# s.cf10.8
+yue-Hant-HK/standard: {你}{等}{咗}{幾耐}{呀}？
+yue-Latn/jyutping: {nei5} {dang2} {zo2} {gei2 noi6} {aa3}?
+= 你 等 咗 幾耐 呀
+
+# s.cf10.9
+yue-Hant-HK/standard: {點解}
+yue-Latn/jyutping: {dim2 gaai2}
+= 點解
+
+# s.cf10.10
+yue-Hant-HK/standard: {點解}{呀}？
+yue-Latn/jyutping: {dim2 gaai2} {aa3}?
+= 點解 呀
+
+# s.cf10.11
+yue-Hant-HK/standard: {你}{點解}{唔}{去}{呀}？
+yue-Latn/jyutping: {nei5} {dim2 gaai2} {m4} {heoi3} {aa3}?
+= 你 點解 唔 去 呀
+
+# s.cf10.12
+yue-Hant-HK/standard: {點樣}
+yue-Latn/jyutping: {dim2 joeng2}
+= 點樣
+
+# s.cf10.13
+yue-Hant-HK/standard: {點樣}{去}{呀}？
+yue-Latn/jyutping: {dim2 joeng2} {heoi3} {aa3}?
+= 點樣 去 呀
+
+# s.cf10.14
+yue-Hant-HK/standard: {呢個}{點樣}{講}{呀}？
+yue-Latn/jyutping: {ni1 go3} {dim2 joeng2} {gong2} {aa3}?
+= 呢,*個~3:nsubj 點樣 講 呀
+
+# s.cf10.15
+yue-Hant-HK/standard: {你}{去}{唔}{去}{呀}？
+yue-Latn/jyutping: {nei5} {heoi3} {m4} {heoi3} {aa3}?
+= 你 去 唔 去 呀
+
+# s.cf10.16
+yue-Hant-HK/standard: {係}{唔}{係}{呀}？
+yue-Latn/jyutping: {hai6} {m4} {hai6} {aa3}?
+= 係 唔 係 呀
+
+# s.cf10.17
+yue-Hant-HK/standard: {定}
+yue-Latn/jyutping: {ding6}
+= 定
+
+# s.cf10.18
+yue-Hant-HK/standard: {茶}{定}{咖啡}{呀}？
+yue-Latn/jyutping: {caa4} {ding6} {gaa3 fe1} {aa3}?
+= 茶 定 咖啡 呀
+
+# s.cf10.19
+yue-Hant-HK/standard: {你}{去}{定}{唔}{去}{呀}？
+yue-Latn/jyutping: {nei5} {heoi3} {ding6} {m4} {heoi3} {aa3}?
+= 你 去 定 唔 去 呀
+
+# s.cf10.20
+yue-Hant-HK/standard: {你}{係}{學生}{定}{老師}{呀}？
+yue-Latn/jyutping: {nei5} {hai6} {hok6 saang1} {ding6} {lou5 si1} {aa3}?
+= 你 係 學生 定 老師 呀
+
+# s.cf10.21
+yue-Hant-HK/standard: {你}{係}{老師}{嗎}？
+yue-Latn/jyutping: {nei5} {hai6} {lou5 si1} {maa3}?
+= 你 係 老師 嗎
+
+# s.cf10.22
+yue-Hant-HK/standard: {你}{呢}？
+yue-Latn/jyutping: {nei5} {ne1}?
+= 你 呢-sfp
+
+# s.cf10.23
+yue-Hant-HK/standard: {攰}
+yue-Latn/jyutping: {gui6}
+= 攰
+
+# s.cf10.24
+yue-Hant-HK/standard: {我}{好}{攰}，{你}{呢}？
+yue-Latn/jyutping: {ngo5} {hou2} {gui6}, {nei5} {ne1}?
+= 我 好 攰 你 呢-sfp
+
+# s.cf10.25
+yue-Hant-HK/standard: 美玲{呢}？
+yue-Latn/jyutping: mei5 ling4 {ne1}?
+= 呢-sfp
+
+# s.cf10.26
+yue-Hant-HK/standard: {而家}{七}{點}{半}。
+yue-Latn/jyutping: {ji4 gaa1} {cat1} {dim2} {bun3}.
+= 而家 七 點 半
+
+# s.cf10.28
+yue-Hant-HK/standard: {呢個}{係}{你}{嘅}{電話}{嗎}？
+yue-Latn/jyutping: {ni1 go3} {hai6} {nei5} {ge3} {din6 waa2} {maa3}?
+= 呢,*個~5:clf 係 你 嘅 電話 嗎
+
+# s.cf10.29
+yue-Hant-HK/standard: {巴士}{幾點}{到}{呀}？
+yue-Latn/jyutping: {baa1 si2} {gei2 dim2} {dou3} {aa3}?
+= 巴士 幾點 到 呀
+
+# s.cf10.30
+yue-Hant-HK/standard: {而家}{十}{點}{半}。
+yue-Latn/jyutping: {ji4 gaa1} {sap6} {dim2} {bun3}.
+= 而家 十 點 半
+
+# s.cf10.31
+yue-Hant-HK/standard: {你}{可以}{等}{我}{嗎}？
+yue-Latn/jyutping: {nei5} {ho2 ji5} {dang2} {ngo5} {maa3}?
+= 你 可以 等 我 嗎
+
+# s.cf10.32
+yue-Hant-HK/standard: {佢哋}{呢}？
+yue-Latn/jyutping: {keoi5 dei6} {ne1}?
+= *佢,pl 呢-sfp
+
+# s.cf10.33
+yue-Hant-HK/standard: {佢}{幾點}{嚟}{呀}？
+yue-Latn/jyutping: {keoi5} {gei2 dim2} {lai4} {aa3}?
+= 佢 幾點 嚟 呀
+
+# s.cf10.34
+yue-Hant-HK/standard: {而家}{八}{點}{一}{個}{字}。
+yue-Latn/jyutping: {ji4 gaa1} {baat3} {dim2} {jat1} {go3} {zi6}.
+= 而家 八 點 一 個~6:clf 字
+
+# s.cf10.35
+yue-Hant-HK/standard: {你哋}{幾時}{去}{日本}{呀}？
+yue-Latn/jyutping: {nei5 dei6} {gei2 si4} {heoi3} {jat6 bun2} {aa3}?
+= *你,pl 幾時 去 日本 呀
+
+# s.cf10.36
+yue-Hant-HK/standard: {佢}{幾時}{嚟}{呀}？
+yue-Latn/jyutping: {keoi5} {gei2 si4} {lai4} {aa3}?
+= 佢 幾時 嚟 呀
+
+# s.cf10.38
+yue-Hant-HK/standard: {巴士}{幾點}{嚟}{呀}？
+yue-Latn/jyutping: {baa1 si2} {gei2 dim2} {lai4} {aa3}?
+= 巴士 幾點 嚟 呀
+
+# s.cf10.39
+yue-Hant-HK/standard: {佢}{會}{嚟}{嗎}？
+yue-Latn/jyutping: {keoi5} {wui5} {lai4} {maa3}?
+= 佢 會 嚟 嗎
+
+# s.cf10.40
+yue-Hant-HK/standard: {你}{幾點}{返嚟}{呀}？
+yue-Latn/jyutping: {nei5} {gei2 dim2} {faan1 lai4} {aa3}?
+= 你 幾點 返嚟 呀
+
+# s.cf10.41
+yue-Hant-HK/standard: {你}{屋企}{喺}{附近}{嗎}？
+yue-Latn/jyutping: {nei5} {uk1 kei2} {hai2} {fu6 gan6} {maa3}?
+= 你 屋企 喺 附近 嗎
+
+# s.cf10.42
+yue-Hant-HK/standard: {去}{學校}{點樣}{去}{呀}？
+yue-Latn/jyutping: {heoi3} {hok6 haau6} {dim2 joeng2} {heoi3} {aa3}?
+= 去 學校 點樣 去 呀
+
+# s.cf10.43
+yue-Hant-HK/standard: {呢個}{用}{廣東話}{點樣}{講}{呀}？
+yue-Latn/jyutping: {ni1 go3} {jung6} {gwong2 dung1 waa2} {dim2 joeng2} {gong2} {aa3}?
+= 呢,*個~5:nsubj 用 廣東話>2:obj 點樣 講 呀
+
+# s.cf10.45
+yue-Hant-HK/standard: {點解}{佢}{冇}{嚟}{呀}？
+yue-Latn/jyutping: {dim2 gaai2} {keoi5} {mou5} {lai4} {aa3}?
+= 點解 佢 冇 嚟 呀
+
+# s.cf10.46
+yue-Hant-HK/standard: {你哋}{識}{講}{英文}{嗎}？
+yue-Latn/jyutping: {nei5 dei6} {sik1} {gong2} {jing1 man2} {maa3}?
+= *你,pl~3:nsubj 識 講 英文~3:obj 嗎
+
+# s.cf10.47
+yue-Hant-HK/standard: {佢哋}{點樣}{返工}{呀}？
+yue-Latn/jyutping: {keoi5 dei6} {dim2 joeng2} {faan1 gung1} {aa3}?
+= *佢,pl 點樣 返工 呀
+
+# s.cf10.48
+yue-Hant-HK/standard: {點解}{你}{唔}{食}{呀}？
+yue-Latn/jyutping: {dim2 gaai2} {nei5} {m4} {sik6} {aa3}?
+= 點解 你~4:nsubj 唔 食 呀
+
+# s.cf11.1
+yue-Hant-HK/standard: {平}
+yue-Latn/jyutping: {peng4}
+= 平
+
+# s.cf11.2
+yue-Hant-HK/standard: {好}{平}
+yue-Latn/jyutping: {hou2} {peng4}
+= 好 平
+
+# s.cf11.3
+yue-Hant-HK/standard: {貴}
+yue-Latn/jyutping: {gwai3}
+= 貴
+
+# s.cf11.4
+yue-Hant-HK/standard: {太}{貴}{喇}。
+yue-Latn/jyutping: {taai3} {gwai3} {laa3}.
+= 太 貴 喇
+
+# s.cf11.5
+yue-Hant-HK/standard: {咁}{貴}！
+yue-Latn/jyutping: {gam3} {gwai3}!
+= 咁 貴
+
+# s.cf11.6
+yue-Hant-HK/standard: {呢間}{最}{平}。
+yue-Latn/jyutping: {ni1 gaan1} {zeoi3} {peng4}.
+= 呢,*間 最 平
+
+# s.cf11.7
+yue-Hant-HK/standard: {真係}{好}{平}！
+yue-Latn/jyutping: {zan1 hai6} {hou2} {peng4}!
+= 真係 好 平
+
+# s.cf11.8
+yue-Hant-HK/standard: {又}{落}{雨}{喇}。
+yue-Latn/jyutping: {jau6} {lok6} {jyu5} {laa3}.
+= 又 落 雨~2:obj 喇
+
+# s.cf11.9
+yue-Hant-HK/standard: {佢}{仲}{喺}{學校}。
+yue-Latn/jyutping: {keoi5} {zung6} {hai2} {hok6 haau6}.
+= 佢 仲 喺 學校
+
+# s.cf11.10
+yue-Hant-HK/standard: {我}{而家}{就}{去}。
+yue-Latn/jyutping: {ngo5} {ji4 gaa1} {zau6} {heoi3}.
+= 我 而家 就 去
+
+# s.cf11.11
+yue-Hant-HK/standard: {你}{食}{先}。
+yue-Latn/jyutping: {nei5} {sik6} {sin1}.
+= 你~2:nsubj 食 先
+
+# s.cf11.12
+yue-Hant-HK/standard: {再}{講}{一}{次}。
+yue-Latn/jyutping: {zoi3} {gong2} {jat1} {ci3}.
+= 再 講 一 次~2:obj
+
+# s.cf11.13
+yue-Hant-HK/standard: {水}
+yue-Latn/jyutping: {seoi2}
+= 水
+
+# s.cf11.14
+yue-Hant-HK/standard: {我}{只係}{想}{飲}{水}。
+yue-Latn/jyutping: {ngo5} {zi2 hai6} {soeng2} {jam2} {seoi2}.
+= 我~4:nsubj 只係 想 飲 水~4:obj
+
+# s.cf11.15
+yue-Hant-HK/standard: {佢}{成日}{講}{電話}。
+yue-Latn/jyutping: {keoi5} {seng4 jat6} {gong2} {din6 waa2}.
+= 佢~3:nsubj 成日 講 電話~3:obj
+
+# s.cf11.16
+yue-Hant-HK/standard: {行路}
+yue-Latn/jyutping: {haang4 lou6}
+= 行路
+
+# s.cf11.17
+yue-Hant-HK/standard: {我}{有時}{行路}{返工}。
+yue-Latn/jyutping: {ngo5} {jau5 si4} {haang4 lou6} {faan1 gung1}.
+= 我 有時 行路 返工
+
+# s.cf11.18
+yue-Hant-HK/standard: {我哋}{一齊}{去}。
+yue-Latn/jyutping: {ngo5 dei6} {jat1 cai4} {heoi3}.
+= *我,pl 一齊 去
+
+# s.cf11.19
+yue-Hant-HK/standard: {少少}
+yue-Latn/jyutping: {siu2 siu2}
+= 少少
+
+# s.cf11.20
+yue-Hant-HK/standard: {多}
+yue-Latn/jyutping: {do1}
+= 多
+
+# s.cf11.21
+yue-Hant-HK/standard: {好}{多}{人}
+yue-Latn/jyutping: {hou2} {do1} {jan4}
+= 好 多 人
+
+# s.cf11.22
+yue-Hant-HK/standard: {少}
+yue-Latn/jyutping: {siu2}
+= 少
+
+# s.cf11.23
+yue-Hant-HK/standard: {好}{少}{人}
+yue-Latn/jyutping: {hou2} {siu2} {jan4}
+= 好 少 人
+
+# s.cf11.24
+yue-Hant-HK/standard: {多}{啲}
+yue-Latn/jyutping: {do1} {di1}
+= 多 啲
+
+# s.cf11.25
+yue-Hant-HK/standard: {少}{啲}
+yue-Latn/jyutping: {siu2} {di1}
+= 少 啲
+
+# s.cf11.26
+yue-Hant-HK/standard: {每}
+yue-Latn/jyutping: {mui5}
+= 每
+
+# s.cf11.27
+yue-Hant-HK/standard: {每}{個}{人}
+yue-Latn/jyutping: {mui5} {go3} {jan4}
+= 每 個~3:clf 人
+
+# s.cf11.28
+yue-Hant-HK/standard: {禮拜}
+yue-Latn/jyutping: {lai5 baai3}
+= 禮拜
+
+# s.cf11.29
+yue-Hant-HK/standard: {每}{個}{禮拜}
+yue-Latn/jyutping: {mui5} {go3} {lai5 baai3}
+= 每 個~3:clf 禮拜
+
+# s.cf11.30
+yue-Hant-HK/standard: {所有}
+yue-Latn/jyutping: {so2 jau5}
+= 所有
+
+# s.cf11.31
+yue-Hant-HK/standard: {所有}{人}{都}{嚟}{咗}。
+yue-Latn/jyutping: {so2 jau5} {jan4} {dou1} {lai4} {zo2}.
+= 所有 人 都 嚟 咗
+
+# s.cf11.32
+yue-Hant-HK/standard: {每}{個}{人}{都}{有}。
+yue-Latn/jyutping: {mui5} {go3} {jan4} {dou1} {jau5}.
+= 每 個~3:clf 人 都 有
+
+# s.cf11.33
+yue-Hant-HK/standard: {我}{想}{飲}{一}{杯}{水}。
+yue-Latn/jyutping: {ngo5} {soeng2} {jam2} {jat1} {bui1} {seoi2}.
+= 我~3:nsubj 想 飲 一 杯~6:clf 水~3:obj
+
+# s.cf11.34
+yue-Hant-HK/standard: {我}{同}{佢}{一齊}{返工}。
+yue-Latn/jyutping: {ngo5} {tung4} {keoi5} {jat1 cai4} {faan1 gung1}.
+= 我 同 佢 一齊 返工
+
+# s.cf11.35
+yue-Hant-HK/standard: {佢}{仲}{未}{食}{飯}。
+yue-Latn/jyutping: {keoi5} {zung6} {mei6} {sik6} {faan6}.
+= 佢~4:nsubj 仲 未 食 飯~4:obj
+
+# s.cf11.37
+yue-Hant-HK/standard: {我}{先}{食}{飯}。
+yue-Latn/jyutping: {ngo5} {sin1} {sik6} {faan6}.
+= 我~3:nsubj 先 食 飯~3:obj
+
+# s.cf11.38
+yue-Hant-HK/standard: {你}{先}{去}{啦}。
+yue-Latn/jyutping: {nei5} {sin1} {heoi3} {laa1}.
+= 你 先 去 啦
+
+# s.cf11.39
+yue-Hant-HK/standard: {我}{聽日}{再}{嚟}。
+yue-Latn/jyutping: {ngo5} {ting1 jat6} {zoi3} {lai4}.
+= 我 聽日 再 嚟
+
+# s.cf11.40
+yue-Hant-HK/standard: {再}{講}{一}{次}{啦}。
+yue-Latn/jyutping: {zoi3} {gong2} {jat1} {ci3} {laa1}.
+= 再 講 一 次~2:obj 啦
+
+# s.cf11.41
+yue-Hant-HK/standard: {行路}{五}{分鐘}{就}{到}。
+yue-Latn/jyutping: {haang4 lou6} {ng5} {fan1 zung1} {zau6} {dou3}.
+= 行路 五 分鐘 就 到
+
+# s.cf11.43
+yue-Hant-HK/standard: {佢}{又}{唔}{嚟}。
+yue-Latn/jyutping: {keoi5} {jau6} {m4} {lai4}.
+= 佢 又 唔 嚟
+
+# s.cf11.44
+yue-Hant-HK/standard: {我}{只係}{飲}{水}。
+yue-Latn/jyutping: {ngo5} {zi2 hai6} {jam2} {seoi2}.
+= 我~3:nsubj 只係 飲 水~3:obj
+
+# s.cf11.45
+yue-Hant-HK/standard: {佢}{只係}{識}{講}{英文}。
+yue-Latn/jyutping: {keoi5} {zi2 hai6} {sik1} {gong2} {jing1 man2}.
+= 佢~4:nsubj 只係 識 講 英文~4:obj
+
+# s.cf11.46
+yue-Hant-HK/standard: {我哋}{可以}{一齊}{去}。
+yue-Latn/jyutping: {ngo5 dei6} {ho2 ji5} {jat1 cai4} {heoi3}.
+= *我,pl 可以 一齊 去
+
+# s.cf11.47
+yue-Hant-HK/standard: {我}{睇}{吓}{先}。
+yue-Latn/jyutping: {ngo5} {tai2} {haa5} {sin1}.
+= 我 睇 吓 先
+
+# s.cf11.48
+yue-Hant-HK/standard: {點解}{咁}{貴}{呀}？
+yue-Latn/jyutping: {dim2 gaai2} {gam3} {gwai3} {aa3}?
+= 點解 咁 貴 呀
+
+# s.cf11.49
+yue-Hant-HK/standard: {嗰對}{鞋}{好}{貴}。
+yue-Latn/jyutping: {go2 deoi3} {haai4} {hou2} {gwai3}.
+= 嗰,*對~2:clf 鞋 好 貴
+
+# s.cf11.50
+yue-Hant-HK/standard: {佢}{有}{好}{多}{朋友}。
+yue-Latn/jyutping: {keoi5} {jau5} {hou2} {do1} {pang4 jau5}.
+= 佢 有 好 多 朋友
+
+# s.cf11.51
+yue-Hant-HK/standard: {香港}{有}{好}{多}{人}。
+yue-Latn/jyutping: {hoeng1 gong2} {jau5} {hou2} {do1} {jan4}.
+= 香港 有 好 多 人
+
+# s.cf11.52
+yue-Hant-HK/standard: {呢個}{太}{貴}{喇}。
+yue-Latn/jyutping: {ni1 go3} {taai3} {gwai3} {laa3}.
+= 呢,*個 太 貴 喇
+
+# s.cf11.53
+yue-Hant-HK/standard: {呢度}{人}{少}。
+yue-Latn/jyutping: {ni1 dou6} {jan4} {siu2}.
+= 呢度 人 少
+
+# s.cf11.54
+yue-Hant-HK/standard: {佢}{識}{少少}{英文}。
+yue-Latn/jyutping: {keoi5} {sik1} {siu2 siu2} {jing1 man2}.
+= 佢 識 少少 英文
+
+# s.cf11.55
+yue-Hant-HK/standard: {我}{想}{飲}{少少}{茶}。
+yue-Latn/jyutping: {ngo5} {soeng2} {jam2} {siu2 siu2} {caa4}.
+= 我~3:nsubj 想 飲 少少 茶~3:obj
+
+# s.cf11.57
+yue-Hant-HK/standard: {佢}{聽日}{就}{返嚟}。
+yue-Latn/jyutping: {keoi5} {ting1 jat6} {zau6} {faan1 lai4}.
+= 佢 聽日 就 返嚟
+
+# s.cf11.59
+yue-Hant-HK/standard: {所有}{嘢}{都}{好}{貴}。
+yue-Latn/jyutping: {so2 jau5} {je5} {dou1} {hou2} {gwai3}.
+= 所有 嘢 都 好 貴
+
+# s.cf11.60
+yue-Hant-HK/standard: {呢個}{最}{貴}。
+yue-Latn/jyutping: {ni1 go3} {zeoi3} {gwai3}.
+= 呢,*個 最 貴
+
+# s.cf11.61
+yue-Hant-HK/standard: {每}{碗}{三}{十}{蚊}。
+yue-Latn/jyutping: {mui5} {wun2} {saam1} {sap6} {man1}.
+= 每 碗 三 十 蚊
+
+# s.cf11.62
+yue-Hant-HK/standard: {你}{真係}{識}{講}{廣東話}{呀}？
+yue-Latn/jyutping: {nei5} {zan1 hai6} {sik1} {gong2} {gwong2 dung1 waa2} {aa4}?
+= 你~4:nsubj 真係 識 講 廣東話~4:obj 呀.q
+
+# s.cf11.63
+yue-Hant-HK/standard: {我}{識}{講}{少少}{英文}。
+yue-Latn/jyutping: {ngo5} {sik1} {gong2} {siu2 siu2} {jing1 man2}.
+= 我~3:nsubj 識 講 少少 英文~3:obj
+
+# s.cf11.64
+yue-Hant-HK/standard: {呢間}{餐廳}{好}{貴}。
+yue-Latn/jyutping: {ni1 gaan1} {caan1 teng1} {hou2} {gwai3}.
+= 呢,*間~2:clf 餐廳 好 貴
+
+# s.cf11.65
+yue-Hant-HK/standard: {我哋}{聽日}{就}{去}{日本}。
+yue-Latn/jyutping: {ngo5 dei6} {ting1 jat6} {zau6} {heoi3} {jat6 bun2}.
+= *我,pl 聽日 就 去 日本
+
+# s.cf11.66
+yue-Hant-HK/standard: {你}{等}{吓}，{我}{就}{嚟}。
+yue-Latn/jyutping: {nei5} {dang2} {haa5}, {ngo5} {zau6} {lai4}.
+= 你 等 吓 我 就 嚟
+
+# s.cf11.67
+yue-Hant-HK/standard: {所有}{嘢}{都}{好}{平}。
+yue-Latn/jyutping: {so2 jau5} {je5} {dou1} {hou2} {peng4}.
+= 所有 嘢 都 好 平
+
+# s.cf11.68
+yue-Hant-HK/standard: {由}{呢度}{行路}{去}{要}{十}{分鐘}。
+yue-Latn/jyutping: {jau4} {ni1 dou6} {haang4 lou6} {heoi3} {jiu3} {sap6} {fan1 zung1}.
+= 由 呢度 行路 去 要 十 分鐘
+
+# s.cf11.69
+yue-Hant-HK/standard: {佢}{點解}{咁}{攰}{呀}？
+yue-Latn/jyutping: {keoi5} {dim2 gaai2} {gam3} {gui6} {aa3}?
+= 佢 點解 咁 攰 呀
+
+# s.cf11.70
+yue-Hant-HK/standard: {我}{飲}{水}。
+yue-Latn/jyutping: {ngo5} {jam2} {seoi2}.
+= 我~2:nsubj 飲 水~2:obj
+
+# s.cf12.1
+yue-Hant-HK/standard: {但係}
+yue-Latn/jyutping: {daan6 hai6}
+= 但係
+
+# s.cf12.2
+yue-Hant-HK/standard: {靚}
+yue-Latn/jyutping: {leng3}
+= 靚
+
+# s.cf12.3
+yue-Hant-HK/standard: {好}{平}，{但係}{唔}{靚}。
+yue-Latn/jyutping: {hou2} {peng4}, {daan6 hai6} {m4} {leng3}.
+= 好 平 但係 唔 靚
+
+# s.cf12.4
+yue-Hant-HK/standard: {所以}
+yue-Latn/jyutping: {so2 ji5}
+= 所以
+
+# s.cf12.5
+yue-Hant-HK/standard: {我}{好}{攰}，{所以}{唔}{去}。
+yue-Latn/jyutping: {ngo5} {hou2} {gui6}, {so2 ji5} {m4} {heoi3}.
+= 我 好 攰 所以 唔 去
+
+# s.cf12.6
+yue-Hant-HK/standard: {因為}
+yue-Latn/jyutping: {jan1 wai6}
+= 因為
+
+# s.cf12.7
+yue-Hant-HK/standard: {因為}{落}{雨}。
+yue-Latn/jyutping: {jan1 wai6} {lok6} {jyu5}.
+= 因為 落 雨~2:obj
+
+# s.cf12.8
+yue-Hant-HK/standard: {我}{唔}{去}，{因為}{落}{緊}{雨}。
+yue-Latn/jyutping: {ngo5} {m4} {heoi3}, {jan1 wai6} {lok6} {gan2} {jyu5}.
+= 我 唔 去 因為 落 緊 雨~5:obj
+
+# s.cf12.9
+yue-Hant-HK/standard: {如果}
+yue-Latn/jyutping: {jyu4 gwo2}
+= 如果
+
+# s.cf12.10
+yue-Hant-HK/standard: {得閒}
+yue-Latn/jyutping: {dak1 haan4}
+= 得閒
+
+# s.cf12.11
+yue-Hant-HK/standard: {如果}{你}{得閒}，{嚟}{我}{屋企}{啦}。
+yue-Latn/jyutping: {jyu4 gwo2} {nei5} {dak1 haan4}, {lai4} {ngo5} {uk1 kei2} {laa1}.
+= 如果 你 得閒 嚟 我 屋企 啦
+
+# s.cf12.12
+yue-Hant-HK/standard: {或者}
+yue-Latn/jyutping: {waak6 ze2}
+= 或者
+
+# s.cf12.13
+yue-Hant-HK/standard: {茶}{或者}{咖啡}{都}{得}。
+yue-Latn/jyutping: {caa4} {waak6 ze2} {gaa3 fe1} {dou1} {dak1}.
+= 茶 或者 咖啡 都 得
+
+# s.cf12.14
+yue-Hant-HK/standard: {然後}
+yue-Latn/jyutping: {jin4 hau6}
+= 然後
+
+# s.cf12.15
+yue-Hant-HK/standard: {睇戲}
+yue-Latn/jyutping: {tai2 hei3}
+= 睇戲
+
+# s.cf12.16
+yue-Hant-HK/standard: {先}{食}{飯}，{然後}{睇戲}。
+yue-Latn/jyutping: {sin1} {sik6} {faan6}, {jin4 hau6} {tai2 hei3}.
+= 先 食 飯~2:obj 然後 睇戲
+
+# s.cf12.17
+yue-Hant-HK/standard: {時候}
+yue-Latn/jyutping: {si4 hau6}
+= 時候
+
+# s.cf12.18
+yue-Hant-HK/standard: {我}{返工}{嘅}{時候}
+yue-Latn/jyutping: {ngo5} {faan1 gung1} {ge3} {si4 hau6}
+= 我 返工 嘅 時候
+
+# s.cf12.19
+yue-Hant-HK/standard: {你}{食}{飯}{嘅}{時候}{唔}{好}{講}{電話}。
+yue-Latn/jyutping: {nei5} {sik6} {faan6} {ge3} {si4 hau6} {m4} {hou2} {gong2} {din6 waa2}.
+= 你>2:nsubj 食 飯>2:obj 嘅 時候 唔 好 講 電話>8:obj
+
+# s.cf12.20
+yue-Hant-HK/standard: {噉}
+yue-Latn/jyutping: {gam2}
+= 噉
+
+# s.cf12.21
+yue-Hant-HK/standard: {噉}{我}{去}{喇}。
+yue-Latn/jyutping: {gam2} {ngo5} {heoi3} {laa3}.
+= 噉 我 去 喇
+
+# s.cf12.22
+yue-Hant-HK/standard: {嚟}{啦}！
+yue-Latn/jyutping: {lai4} {laa1}!
+= 嚟 啦
+
+# s.cf12.23
+yue-Hant-HK/standard: {食}{啦}。
+yue-Latn/jyutping: {sik6} {laa1}.
+= 食 啦
+
+# s.cf12.24
+yue-Hant-HK/standard: {不如}
+yue-Latn/jyutping: {bat1 jyu4}
+= 不如
+
+# s.cf12.25
+yue-Hant-HK/standard: {飲茶}
+yue-Latn/jyutping: {jam2 caa4}
+= 飲茶
+
+# s.cf12.27
+yue-Hant-HK/standard: {我哋}{一齊}{去}{啦}。
+yue-Latn/jyutping: {ngo5 dei6} {jat1 cai4} {heoi3} {laa1}.
+= *我,pl 一齊 去 啦
+
+# s.cf12.28
+yue-Hant-HK/standard: {佢}{識}{講}{英文}，{但係}{唔}{識}{講}{廣東話}。
+yue-Latn/jyutping: {keoi5} {sik1} {gong2} {jing1 man2}, {daan6 hai6} {m4} {sik1} {gong2} {gwong2 dung1 waa2}.
+= 佢>2:nsubj 識 講 英文>3:obj 但係 唔 識 講 廣東話>8:obj
+
+# s.cf12.29
+yue-Hant-HK/standard: {呢件}{衫}{好}{靚}，{但係}{太}{貴}。
+yue-Latn/jyutping: {ni1 gin6} {saam1} {hou2} {leng3}, {daan6 hai6} {taai3} {gwai3}.
+= 呢,*件~2:clf 衫 好 靚 但係 太 貴
+
+# s.cf12.30
+yue-Hant-HK/standard: {呢度}{好}{靚}。
+yue-Latn/jyutping: {ni1 dou6} {hou2} {leng3}.
+= 呢度 好 靚
+
+# s.cf12.31
+yue-Hant-HK/standard: {噉}{就}{好}{喇}。
+yue-Latn/jyutping: {gam2} {zau6} {hou2} {laa3}.
+= 噉 就 好 喇
+
+# s.cf12.32
+yue-Hant-HK/standard: {我}{唔}{去}，{因為}{我}{好}{攰}。
+yue-Latn/jyutping: {ngo5} {m4} {heoi3}, {jan1 wai6} {ngo5} {hou2} {gui6}.
+= 我 唔 去 因為 我 好 攰
+
+# s.cf12.33
+yue-Hant-HK/standard: {如果}{落}{雨}，{我}{唔}{去}。
+yue-Latn/jyutping: {jyu4 gwo2} {lok6} {jyu5}, {ngo5} {m4} {heoi3}.
+= 如果 落 雨~2:obj 我 唔 去
+
+# s.cf12.34
+yue-Hant-HK/standard: {如果}{你}{得閒}，{一齊}{去}{啦}。
+yue-Latn/jyutping: {jyu4 gwo2} {nei5} {dak1 haan4}, {jat1 cai4} {heoi3} {laa1}.
+= 如果 你 得閒 一齊 去 啦
+
+# s.cf12.35
+yue-Hant-HK/standard: {我}{成日}{去}{飲茶}。
+yue-Latn/jyutping: {ngo5} {seng4 jat6} {heoi3} {jam2 caa4}.
+= 我 成日 去 飲茶
+
+# s.cf12.36
+yue-Hant-HK/standard: {聽日}{或者}{會}{落}{雨}。
+yue-Latn/jyutping: {ting1 jat6} {waak6 ze2} {wui5} {lok6} {jyu5}.
+= 聽日 或者 會 落 雨~4:obj
+
+# s.cf12.37
+yue-Hant-HK/standard: {佢}{又}{去}{咗}{飲茶}。
+yue-Latn/jyutping: {keoi5} {jau6} {heoi3} {zo2} {jam2 caa4}.
+= 佢 又 去 咗 飲茶
+
+# s.cv01.1
+yue-Hant-HK/standard: {你好}
+yue-Latn/jyutping: {nei5 hou2}
+= 你好
+
+# s.cv01.2
+yue-Hant-HK/standard: {早晨}
+yue-Latn/jyutping: {zou2 san4}
+= 早晨
+
+# s.cv01.3
+yue-Hant-HK/standard: {早晨}，陳{先生}！
+yue-Latn/jyutping: {zou2 san4}, can4 {sin1 saang1}!
+= 早晨 先生
+
+# s.cv01.4
+yue-Hant-HK/standard: {拜拜}
+yue-Latn/jyutping: {baai1 baai3}
+= 拜拜
+
+# s.cv01.5
+yue-Hant-HK/standard: {唔該}
+yue-Latn/jyutping: {m4 goi1}
+= 唔該
+
+# s.cv01.6
+yue-Hant-HK/standard: {多謝}
+yue-Latn/jyutping: {do1 ze6}
+= 多謝
+
+# s.cv01.7
+yue-Hant-HK/standard: {唔使客氣}
+yue-Latn/jyutping: {m4 sai2 haak3 hei3}
+= 唔使客氣
+
+# s.cv01.8
+yue-Hant-HK/standard: {對唔住}
+yue-Latn/jyutping: {deoi3 m4 zyu6}
+= 對唔住
+
+# s.cv01.9
+yue-Hant-HK/standard: {唔好意思}
+yue-Latn/jyutping: {m4 hou2 ji3 si1}
+= 唔好意思
+
+# s.cv01.10
+yue-Hant-HK/standard: {冇問題}
+yue-Latn/jyutping: {mou5 man6 tai4}
+= 冇問題
+
+# s.cv01.11
+yue-Hant-HK/standard: {叫}
+yue-Latn/jyutping: {giu3}
+= 叫
+
+# s.cv01.13
+yue-Hant-HK/standard: {名}
+yue-Latn/jyutping: {meng2}
+= 名
+
+# s.cv01.15
+yue-Hant-HK/standard: {姓}
+yue-Latn/jyutping: {sing3}
+= 姓
+
+# s.cv01.17
+yue-Hant-HK/standard: {小姐}
+yue-Latn/jyutping: {siu2 ze2}
+= 小姐
+
+# s.cv01.18
+yue-Hant-HK/standard: {你好}，陳{小姐}。
+yue-Latn/jyutping: {nei5 hou2}, can4 {siu2 ze2}.
+= 你好 小姐
+
+# s.cv01.19
+yue-Hant-HK/standard: {爸爸}
+yue-Latn/jyutping: {baa4 baa1}
+= 爸爸
+
+# s.cv01.20
+yue-Hant-HK/standard: {媽媽}
+yue-Latn/jyutping: {maa4 maa1}
+= 媽媽
+
+# s.cv01.22
+yue-Hant-HK/standard: {嗰個}{係}{我}{媽媽}。
+yue-Latn/jyutping: {go2 go3} {hai6} {ngo5} {maa4 maa1}.
+= 嗰,*個 係 我 媽媽
+
+# s.cv01.23
+yue-Hant-HK/standard: {哥哥}
+yue-Latn/jyutping: {go4 go1}
+= 哥哥
+
+# s.cv01.24
+yue-Hant-HK/standard: {家姐}
+yue-Latn/jyutping: {gaa1 ze1}
+= 家姐
+
+# s.cv01.26
+yue-Hant-HK/standard: {我}{有}{一}{個}{家姐}。
+yue-Latn/jyutping: {ngo5} {jau5} {jat1} {go3} {gaa1 ze1}.
+= 我 有 一 個~5:clf 家姐
+
+# s.cv01.27
+yue-Hant-HK/standard: {弟弟}
+yue-Latn/jyutping: {dai4 dai2}
+= 弟弟
+
+# s.cv01.28
+yue-Hant-HK/standard: {細妹}
+yue-Latn/jyutping: {sai3 mui2}
+= 細妹
+
+# s.cv01.29
+yue-Hant-HK/standard: {屋企人}
+yue-Latn/jyutping: {uk1 kei2 jan4}
+= 屋企人
+
+# s.cv01.30
+yue-Hant-HK/standard: {你}{屋企}{有}{幾多}{個}{人}{呀}？
+yue-Latn/jyutping: {nei5} {uk1 kei2} {jau5} {gei2 do1} {go3} {jan4} {aa3}?
+= 你 屋企 有 幾多 個~6:clf 人 呀
+
+# s.cv01.31
+yue-Hant-HK/standard: {佢}{有}{三}{個}{細妹}。
+yue-Latn/jyutping: {keoi5} {jau5} {saam1} {go3} {sai3 mui2}.
+= 佢 有 三 個~5:clf 細妹
+
+# s.cv01.32
+yue-Hant-HK/standard: {呢位}{小姐}{係}{我}{嘅}{老師}。
+yue-Latn/jyutping: {ni1 wai2} {siu2 ze2} {hai6} {ngo5} {ge3} {lou5 si1}.
+= 呢,*位>2:clf 小姐 係 我 嘅 老師
+
+# s.cv01.33
+yue-Hant-HK/standard: {我}{有}{一}{個}{弟弟}。
+yue-Latn/jyutping: {ngo5} {jau5} {jat1} {go3} {dai4 dai2}.
+= 我 有 一 個~5:clf 弟弟
+
+# s.cv01.34
+yue-Hant-HK/standard: {我}{有}{兩}{個}{哥哥}。
+yue-Latn/jyutping: {ngo5} {jau5} {loeng5} {go3} {go4 go1}.
+= 我 有 兩 個~5:clf 哥哥
+
+# s.cv01.35
+yue-Hant-HK/standard: {佢}{喺}{媽媽}{右邊}。
+yue-Latn/jyutping: {keoi5} {hai2} {maa4 maa1} {jau6 bin6}.
+= 佢 喺 媽媽 右邊
+
+# s.cv01.36
+yue-Hant-HK/standard: {我}{同}{媽媽}{去}{飲茶}。
+yue-Latn/jyutping: {ngo5} {tung4} {maa4 maa1} {heoi3} {jam2 caa4}.
+= 我 同 媽媽 去 飲茶
+
+# s.cv01.37
+yue-Hant-HK/standard: {你}{叫}{乜嘢}{名}{呀}？
+yue-Latn/jyutping: {nei5} {giu3} {mat1 je5} {meng2} {aa3}?
+= 你 叫 乜嘢 名 呀
+
+# s.cv01.38
+yue-Hant-HK/standard: {你}{細妹}{呢}？
+yue-Latn/jyutping: {nei5} {sai3 mui2} {ne1}?
+= 你 細妹 呢-sfp
+
+# s.cv01.39
+yue-Hant-HK/standard: {佢}{有}{幾}{個}{細妹}。
+yue-Latn/jyutping: {keoi5} {jau5} {gei2} {go3} {sai3 mui2}.
+= 佢 有 幾 個~5:clf 細妹
+
+# s.cv01.40
+yue-Hant-HK/standard: {我}{細妹}{八}{歲}。
+yue-Latn/jyutping: {ngo5} {sai3 mui2} {baat3} {seoi3}.
+= 我 細妹 八 歲
+
+# s.cv01.41
+yue-Hant-HK/standard: {你}{爸爸}{幾}{歲}{呀}？
+yue-Latn/jyutping: {nei5} {baa4 baa1} {gei2} {seoi3} {aa3}?
+= 你 爸爸 幾 歲 呀
+
+# s.cv01.42
+yue-Hant-HK/standard: {第}{二}{個}{係}{我}{細妹}。
+yue-Latn/jyutping: {dai6} {ji6} {go3} {hai6} {ngo5} {sai3 mui2}.
+= 第 二 個~6:clf 係 我 細妹
+
+# s.cv01.43
+yue-Hant-HK/standard: {媽媽}{返嚟}{喇}。
+yue-Latn/jyutping: {maa4 maa1} {faan1 lai4} {laa3}.
+= 媽媽 返嚟 喇
+
+# s.cv01.44
+yue-Hant-HK/standard: {邊個}{係}{你}{哥哥}{呀}？
+yue-Latn/jyutping: {bin1 go3} {hai6} {nei5} {go4 go1} {aa3}?
+= 邊,*個~4:clf 係 你 哥哥 呀
+
+# s.cv01.45
+yue-Hant-HK/standard: {媽媽}{六}{點}{返嚟}。
+yue-Latn/jyutping: {maa4 maa1} {luk6} {dim2} {faan1 lai4}.
+= 媽媽 六 點 返嚟
+
+# s.cv01.46
+yue-Hant-HK/standard: {媽媽}{係}{老師}。
+yue-Latn/jyutping: {maa4 maa1} {hai6} {lou5 si1}.
+= 媽媽 係 老師
+
+# s.cv01.47
+yue-Hant-HK/standard: {爸爸}{係}{醫生}。
+yue-Latn/jyutping: {baa4 baa1} {hai6} {ji1 sang1}.
+= 爸爸 係 醫生
+
+# s.cv01.48
+yue-Hant-HK/standard: {爸爸}{喺}{屋企}。
+yue-Latn/jyutping: {baa4 baa1} {hai2} {uk1 kei2}.
+= 爸爸 喺 屋企
+
+# s.cv01.49
+yue-Hant-HK/standard: {媽媽}{有}{遮}。
+yue-Latn/jyutping: {maa4 maa1} {jau5} {ze1}.
+= 媽媽 有 遮
+
+# s.cv01.50
+yue-Hant-HK/standard: {媽媽}{去}{銀行}。
+yue-Latn/jyutping: {maa4 maa1} {heoi3} {ngan4 hong4}.
+= 媽媽 去 銀行
+
+# s.cv01.51
+yue-Hant-HK/standard: {媽媽}{要}{咖啡}。
+yue-Latn/jyutping: {maa4 maa1} {jiu3} {gaa3 fe1}.
+= 媽媽 要 咖啡
+
+# yue.story.cv01#0
+yue-Hant-HK/standard: {早晨}！{我}{叫}美玲。{你}{叫}{咩}{名}{呀}？
+yue-Latn/jyutping: {zou2 san4}! {ngo5} {giu3} mei5 ling4. {nei5} {giu3} {me1} {meng2} {aa3}?
+= 早晨 我 叫 你 叫 咩 名 呀
+
+# yue.story.cv01#1
+yue-Hant-HK/standard: {早晨}！{我}{叫}家明。{我}{姓}陳。
+yue-Latn/jyutping: {zou2 san4}! {ngo5} {giu3} gaa1 ming4. {ngo5} {sing3} can4.
+= 早晨 我 叫 我 姓
+
+# yue.story.cv01#4
+yue-Hant-HK/standard: {係}{呀}。{你}{呢}？
+yue-Latn/jyutping: {hai6} {aa3}. {nei5} {ne1}?
+= 係 呀 你 呢-sfp
+
+# yue.story.cv01#5
+yue-Hant-HK/standard: {我}{都}{係}{學生}。{你}{有}{冇}{哥哥}{呀}？
+yue-Latn/jyutping: {ngo5} {dou1} {hai6} {hok6 saang1}. {nei5} {jau5} {mou5} {go4 go1} {aa3}?
+= 我 都 係 學生 你 有 冇 哥哥 呀
+
+# yue.story.cv01#6
+yue-Hant-HK/standard: {冇}。{我}{有}{一}{個}{家姐}{同}{一}{個}{細妹}。
+yue-Latn/jyutping: {mou5}. {ngo5} {jau5} {jat1} {go3} {gaa1 ze1} {tung4} {jat1} {go3} {sai3 mui2}.
+= 冇 我 有 一 個>6:clf 家姐 同 一 個>10:clf 細妹
+
+# yue.story.cv01#8
+yue-Hant-HK/standard: {我}{有}{兩}{個}{弟弟}。
+yue-Latn/jyutping: {ngo5} {jau5} {loeng5} {go3} {dai4 dai2}.
+= 我 有 兩 個~5:clf 弟弟
+
+# yue.story.cv01#9
+yue-Hant-HK/standard: {拜拜}，美玲！
+yue-Latn/jyutping: {baai1 baai3}, mei5 ling4!
+= 拜拜
+
+# s.cv02.1
+yue-Hant-HK/standard: {茶餐廳}
+yue-Latn/jyutping: {caa4 caan1 teng1}
+= 茶餐廳
+
+# s.cv02.2
+yue-Hant-HK/standard: {奶茶}
+yue-Latn/jyutping: {naai5 caa4}
+= 奶茶
+
+# s.cv02.4
+yue-Hant-HK/standard: {凍}
+yue-Latn/jyutping: {dung3}
+= 凍
+
+# s.cv02.6
+yue-Hant-HK/standard: {熱}
+yue-Latn/jyutping: {jit6}
+= 熱
+
+# s.cv02.7
+yue-Hant-HK/standard: {熱}{咖啡}
+yue-Latn/jyutping: {jit6} {gaa3 fe1}
+= 熱 咖啡
+
+# s.cv02.8
+yue-Hant-HK/standard: {好飲}
+yue-Latn/jyutping: {hou2 jam2}
+= 好飲
+
+# s.cv02.10
+yue-Hant-HK/standard: {早餐}
+yue-Latn/jyutping: {zou2 caan1}
+= 早餐
+
+# s.cv02.11
+yue-Hant-HK/standard: {麵}
+yue-Latn/jyutping: {min6}
+= 麵
+
+# s.cv02.12
+yue-Hant-HK/standard: {雞}
+yue-Latn/jyutping: {gai1}
+= 雞
+
+# s.cv02.13
+yue-Hant-HK/standard: {我}{想}{食}{雞}{麵}。
+yue-Latn/jyutping: {ngo5} {soeng2} {sik6} {gai1} {min6}.
+= 我~3:nsubj 想 食 雞 麵>3:obj
+
+# s.cv02.14
+yue-Hant-HK/standard: {牛肉}
+yue-Latn/jyutping: {ngau4 juk6}
+= 牛肉
+
+# s.cv02.15
+yue-Hant-HK/standard: {你}{食}{唔}{食}{牛肉}{呀}？
+yue-Latn/jyutping: {nei5} {sik6} {m4} {sik6} {ngau4 juk6} {aa3}?
+= 你>2:nsubj 食 唔 食 牛肉>4:obj 呀
+
+# s.cv02.16
+yue-Hant-HK/standard: {魚}
+yue-Latn/jyutping: {jyu2}
+= 魚
+
+# s.cv02.17
+yue-Hant-HK/standard: {我}{唔}{食}{魚}。
+yue-Latn/jyutping: {ngo5} {m4} {sik6} {jyu2}.
+= 我~3:nsubj 唔 食 魚~3:obj
+
+# s.cv02.18
+yue-Hant-HK/standard: {好食}
+yue-Latn/jyutping: {hou2 sik6}
+= 好食
+
+# s.cv02.19
+yue-Hant-HK/standard: {呢個}{好}{好食}。
+yue-Latn/jyutping: {ni1 go3} {hou2} {hou2 sik6}.
+= 呢,*個 好 好食
+
+# s.cv02.20
+yue-Hant-HK/standard: {辣}
+yue-Latn/jyutping: {laat6}
+= 辣
+
+# s.cv02.22
+yue-Hant-HK/standard: {甜}
+yue-Latn/jyutping: {tim4}
+= 甜
+
+# s.cv02.23
+yue-Hant-HK/standard: {奶茶}{太}{甜}{喇}。
+yue-Latn/jyutping: {naai5 caa4} {taai3} {tim4} {laa3}.
+= 奶茶 太 甜 喇
+
+# s.cv02.24
+yue-Hant-HK/standard: {點心}
+yue-Latn/jyutping: {dim2 sam1}
+= 點心
+
+# s.cv02.25
+yue-Hant-HK/standard: {蝦餃}
+yue-Latn/jyutping: {haa1 gaau2}
+= 蝦餃
+
+# s.cv02.26
+yue-Hant-HK/standard: {燒賣}
+yue-Latn/jyutping: {siu1 maai2}
+= 燒賣
+
+# s.cv02.27
+yue-Hant-HK/standard: {我哋}{要}{蝦餃}{同}{燒賣}。
+yue-Latn/jyutping: {ngo5 dei6} {jiu3} {haa1 gaau2} {tung4} {siu1 maai2}.
+= *我,pl 要 蝦餃 同 燒賣
+
+# s.cv02.28
+yue-Hant-HK/standard: {你}{鍾意}{食}{乜嘢}{點心}{呀}？
+yue-Latn/jyutping: {nei5} {zung1 ji3} {sik6} {mat1 je5} {dim2 sam1} {aa3}?
+= 你~3:nsubj 鍾意 食 乜嘢 點心~3:obj 呀
+
+# s.cv02.29
+yue-Hant-HK/standard: {我}{最}{鍾意}{燒賣}。
+yue-Latn/jyutping: {ngo5} {zeoi3} {zung1 ji3} {siu1 maai2}.
+= 我 最 鍾意 燒賣
+
+# s.cv02.30
+yue-Hant-HK/standard: {飽}
+yue-Latn/jyutping: {baau2}
+= 飽
+
+# s.cv02.31
+yue-Hant-HK/standard: {我}{好}{飽}{喇}。
+yue-Latn/jyutping: {ngo5} {hou2} {baau2} {laa3}.
+= 我 好 飽 喇
+
+# s.cv02.32
+yue-Hant-HK/standard: {不如}{食}{點心}{啦}。
+yue-Latn/jyutping: {bat1 jyu4} {sik6} {dim2 sam1} {laa1}.
+= 不如 食 點心~2:obj 啦
+
+# s.cv02.33
+yue-Hant-HK/standard: {我}{要}{五}{杯}{奶茶}。
+yue-Latn/jyutping: {ngo5} {jiu3} {ng5} {bui1} {naai5 caa4}.
+= 我 要 五 杯~5:clf 奶茶
+
+# s.cv02.34
+yue-Hant-HK/standard: {佢}{鍾意}{飲}{奶茶}。
+yue-Latn/jyutping: {keoi5} {zung1 ji3} {jam2} {naai5 caa4}.
+= 佢~3:nsubj 鍾意 飲 奶茶~3:obj
+
+# s.cv02.35
+yue-Hant-HK/standard: {入面}{好}{熱}。
+yue-Latn/jyutping: {jap6 min6} {hou2} {jit6}.
+= 入面 好 熱
+
+# s.cv02.36
+yue-Hant-HK/standard: {呢杯}{茶}{好}{凍}。
+yue-Latn/jyutping: {ni1 bui1} {caa4} {hou2} {dung3}.
+= 呢,*杯~2:clf 茶 好 凍
+
+# s.cv02.37
+yue-Hant-HK/standard: {你}{鍾意}{咩}{呀}？
+yue-Latn/jyutping: {nei5} {zung1 ji3} {me1} {aa3}?
+= 你 鍾意 咩 呀
+
+# s.cv02.38
+yue-Hant-HK/standard: {我}{唔}{鍾意}{落}{雨}。
+yue-Latn/jyutping: {ngo5} {m4} {zung1 ji3} {lok6} {jyu5}.
+= 我 唔 鍾意 落 雨~4:obj
+
+# s.cv02.40
+yue-Hant-HK/standard: {你}{鍾意}{飲}{咖啡}{嗎}？
+yue-Latn/jyutping: {nei5} {zung1 ji3} {jam2} {gaa3 fe1} {maa3}?
+= 你~3:nsubj 鍾意 飲 咖啡~3:obj 嗎
+
+# s.cv02.41
+yue-Hant-HK/standard: {呢間}{餐廳}{好}{好食}。
+yue-Latn/jyutping: {ni1 gaan1} {caan1 teng1} {hou2} {hou2 sik6}.
+= 呢,*間~2:clf 餐廳 好 好食
+
+# s.cv02.42
+yue-Hant-HK/standard: {你}{要}{咖啡}{定}{奶茶}{呀}？
+yue-Latn/jyutping: {nei5} {jiu3} {gaa3 fe1} {ding6} {naai5 caa4} {aa3}?
+= 你 要 咖啡 定 奶茶 呀
+
+# s.cv02.43
+yue-Hant-HK/standard: {我}{已經}{飽}{喇}。
+yue-Latn/jyutping: {ngo5} {ji5 ging1} {baau2} {laa3}.
+= 我 已經 飽 喇
+
+# s.cv02.44
+yue-Hant-HK/standard: {我}{最}{鍾意}{飲}{奶茶}。
+yue-Latn/jyutping: {ngo5} {zeoi3} {zung1 ji3} {jam2} {naai5 caa4}.
+= 我~4:nsubj 最 鍾意 飲 奶茶~4:obj
+
+# s.cv02.45
+yue-Hant-HK/standard: {嗰杯}{奶茶}{係}{你}{嘅}。
+yue-Latn/jyutping: {go2 bui1} {naai5 caa4} {hai6} {nei5} {ge3}.
+= 嗰,*杯~2:clf 奶茶 係 你 嘅
+
+# s.cv02.46
+yue-Hant-HK/standard: {佢}{買}{咗}{兩}{條}{魚}。
+yue-Latn/jyutping: {keoi5} {maai5} {zo2} {loeng5} {tiu4} {jyu2}.
+= 佢~2:nsubj 買 咗 兩 條~6:clf 魚~2:obj
+
+# s.cv02.47
+yue-Hant-HK/standard: {呢碗}{麵}{一}{百}{蚊}。
+yue-Latn/jyutping: {ni1 wun2} {min6} {jat1} {baak3} {man1}.
+= 呢,*碗~2:clf 麵 一 百 蚊
+
+# s.cv02.48
+yue-Hant-HK/standard: {呢碗}{麵}{真係}{好食}。
+yue-Latn/jyutping: {ni1 wun2} {min6} {zan1 hai6} {hou2 sik6}.
+= 呢,*碗~2:clf 麵 真係 好食
+
+# s.cv02.49
+yue-Hant-HK/standard: {我}{食}{咗}{兩}{碗}{麵}。
+yue-Latn/jyutping: {ngo5} {sik6} {zo2} {loeng5} {wun2} {min6}.
+= 我~2:nsubj 食 咗 兩 碗~6:clf 麵~2:obj
+
+# s.cv02.50
+yue-Hant-HK/standard: {我}{第}{一}{次}{食}{燒賣}。
+yue-Latn/jyutping: {ngo5} {dai6} {jat1} {ci3} {sik6} {siu1 maai2}.
+= 我>5:nsubj 第 一 次 食 燒賣~5:obj
+
+# s.cv02.51
+yue-Hant-HK/standard: {我}{要}{兩}{碗}{麵}。
+yue-Latn/jyutping: {ngo5} {jiu3} {loeng5} {wun2} {min6}.
+= 我 要 兩 碗~5:clf 麵
+
+# s.cv02.52
+yue-Hant-HK/standard: {你}{食}{過}{蝦餃}{未}{呀}？
+yue-Latn/jyutping: {nei5} {sik6} {gwo3} {haa1 gaau2} {mei6} {aa3}?
+= 你~2:nsubj 食 過 蝦餃~2:obj 未 呀
+
+# s.cv02.53
+yue-Hant-HK/standard: {邊間}{餐廳}{好食}{呀}？
+yue-Latn/jyutping: {bin1 gaan1} {caan1 teng1} {hou2 sik6} {aa3}?
+= 邊,*間~2:clf 餐廳 好食 呀
+
+# s.cv02.54
+yue-Hant-HK/standard: {我哋}{都}{鍾意}{飲茶}。
+yue-Latn/jyutping: {ngo5 dei6} {dou1} {zung1 ji3} {jam2 caa4}.
+= *我,pl 都 鍾意 飲茶
+
+# s.cv02.55
+yue-Hant-HK/standard: {我哋}{好}{鍾意}{香港}。
+yue-Latn/jyutping: {ngo5 dei6} {hou2} {zung1 ji3} {hoeng1 gong2}.
+= *我,pl 好 鍾意 香港
+
+# s.cv02.56
+yue-Hant-HK/standard: {所有}{人}{都}{鍾意}{佢}。
+yue-Latn/jyutping: {so2 jau5} {jan4} {dou1} {zung1 ji3} {keoi5}.
+= 所有 人 都 鍾意 佢
+
+# s.cv02.57
+yue-Hant-HK/standard: {我}{未}{飲}{過}{奶茶}。
+yue-Latn/jyutping: {ngo5} {mei6} {jam2} {gwo3} {naai5 caa4}.
+= 我~3:nsubj 未 飲 過 奶茶~3:obj
+
+# s.cv02.58
+yue-Hant-HK/standard: {我}{食}{點心}。
+yue-Latn/jyutping: {ngo5} {sik6} {dim2 sam1}.
+= 我~2:nsubj 食 點心~2:obj
+
+# s.cv02.59
+yue-Hant-HK/standard: {佢}{鍾意}{貓}。
+yue-Latn/jyutping: {keoi5} {zung1 ji3} {maau1}.
+= 佢 鍾意 貓
+
+# s.cv02.61
+yue-Hant-HK/standard: {你}{鍾意}{雞}。
+yue-Latn/jyutping: {nei5} {zung1 ji3} {gai1}.
+= 你 鍾意 雞
+
+# s.cv02.62
+yue-Hant-HK/standard: {你}{食}{魚}。
+yue-Latn/jyutping: {nei5} {sik6} {jyu2}.
+= 你~2:nsubj 食 魚~2:obj
+
+# s.cv02.63
+yue-Hant-HK/standard: {爸爸}{唔}{食}{魚}。
+yue-Latn/jyutping: {baa4 baa1} {m4} {sik6} {jyu2}.
+= 爸爸~3:nsubj 唔 食 魚~3:obj
+
+# s.cv02.64
+yue-Hant-HK/standard: {爸爸}{想}{飲}{奶茶}。
+yue-Latn/jyutping: {baa4 baa1} {soeng2} {jam2} {naai5 caa4}.
+= 爸爸~3:nsubj 想 飲 奶茶~3:obj
+
+# s.cv02.65
+yue-Hant-HK/standard: {爸爸}{要}{奶茶}。
+yue-Latn/jyutping: {baa4 baa1} {jiu3} {naai5 caa4}.
+= 爸爸 要 奶茶
+
+# yue.story.cv02#0
+yue-Hant-HK/standard: {你}{想}{食}{乜嘢}{呀}？
+yue-Latn/jyutping: {nei5} {soeng2} {sik6} {mat1 je5} {aa3}?
+= 你~3:nsubj 想 食 乜嘢 呀
+
+# yue.story.cv02#1
+yue-Hant-HK/standard: {我}{想}{食}{雞}{麵}。{你}{呢}？
+yue-Latn/jyutping: {ngo5} {soeng2} {sik6} {gai1} {min6}. {nei5} {ne1}?
+= 我~3:nsubj 想 食 雞 麵>3:obj 你 呢-sfp
+
+# yue.story.cv02#2
+yue-Hant-HK/standard: {我}{唔}{食}{雞}。{我}{要}{牛肉}{麵}。
+yue-Latn/jyutping: {ngo5} {m4} {sik6} {gai1}. {ngo5} {jiu3} {ngau4 juk6} {min6}.
+= 我~3:nsubj 唔 食 雞>3:obj 我 要 牛肉 麵>6:obj
+
+# yue.story.cv02#4
+yue-Hant-HK/standard: {你}{飲}{唔}{飲}{奶茶}{呀}？
+yue-Latn/jyutping: {nei5} {jam2} {m4} {jam2} {naai5 caa4} {aa3}?
+= 你>2:nsubj 飲 唔 飲 奶茶>4:obj 呀
+
+# yue.story.cv02#5
+yue-Hant-HK/standard: {飲}！{凍}{奶茶}。
+yue-Latn/jyutping: {jam2}! {dung3} {naai5 caa4}.
+= 飲 凍 奶茶~1:obj
+
+# yue.story.cv02#6
+yue-Hant-HK/standard: {唔該}，{兩}{杯}{凍}{奶茶}。
+yue-Latn/jyutping: {m4 goi1}, {loeng5} {bui1} {dung3} {naai5 caa4}.
+= 唔該 兩 杯~5:clf 凍 奶茶
+
+# yue.story.cv02#7
+yue-Hant-HK/standard: {呢碗}{麵}{真係}{好}{好食}！
+yue-Latn/jyutping: {ni1 wun2} {min6} {zan1 hai6} {hou2} {hou2 sik6}!
+= 呢,*碗~2:clf 麵 真係 好 好食
+
+# s.cv03.1
+yue-Hant-HK/standard: {地鐵}
+yue-Latn/jyutping: {dei6 tit3}
+= 地鐵
+
+# s.cv03.2
+yue-Hant-HK/standard: {搭}
+yue-Latn/jyutping: {daap3}
+= 搭
+
+# s.cv03.4
+yue-Hant-HK/standard: {的士}
+yue-Latn/jyutping: {dik1 si2}
+= 的士
+
+# s.cv03.5
+yue-Hant-HK/standard: {我哋}{搭}{的士}{去}{啦}。
+yue-Latn/jyutping: {ngo5 dei6} {daap3} {dik1 si2} {heoi3} {laa1}.
+= *我,pl~2:nsubj 搭 的士~2:obj 去 啦
+
+# s.cv03.6
+yue-Hant-HK/standard: {小巴}
+yue-Latn/jyutping: {siu2 baa1}
+= 小巴
+
+# s.cv03.7
+yue-Hant-HK/standard: {電車}
+yue-Latn/jyutping: {din6 ce1}
+= 電車
+
+# s.cv03.8
+yue-Hant-HK/standard: {你}{搭}{過}{電車}{未}{呀}？
+yue-Latn/jyutping: {nei5} {daap3} {gwo3} {din6 ce1} {mei6} {aa3}?
+= 你~2:nsubj 搭 過 電車~2:obj 未 呀
+
+# s.cv03.9
+yue-Hant-HK/standard: {站}
+yue-Latn/jyutping: {zaam6}
+= 站
+
+# s.cv03.10
+yue-Hant-HK/standard: {地鐵}{站}{喺}{邊度}{呀}？
+yue-Latn/jyutping: {dei6 tit3} {zaam6} {hai2} {bin1 dou6} {aa3}?
+= 地鐵 站 喺 邊度 呀
+
+# s.cv03.11
+yue-Hant-HK/standard: {中環}
+yue-Latn/jyutping: {zung1 waan4}
+= 中環
+
+# s.cv03.12
+yue-Hant-HK/standard: {我}{想}{去}{中環}。
+yue-Latn/jyutping: {ngo5} {soeng2} {heoi3} {zung1 waan4}.
+= 我 想 去 中環
+
+# s.cv03.13
+yue-Hant-HK/standard: {灣仔}
+yue-Latn/jyutping: {waan1 zai2}
+= 灣仔
+
+# s.cv03.14
+yue-Hant-HK/standard: {由}{中環}{到}{灣仔}{要}{幾耐}{呀}？
+yue-Latn/jyutping: {jau4} {zung1 waan4} {dou3} {waan1 zai2} {jiu3} {gei2 noi6} {aa3}?
+= 由 中環 到 灣仔 要 幾耐 呀
+
+# s.cv03.15
+yue-Hant-HK/standard: {機場}
+yue-Latn/jyutping: {gei1 coeng4}
+= 機場
+
+# s.cv03.16
+yue-Hant-HK/standard: {遠}
+yue-Latn/jyutping: {jyun5}
+= 遠
+
+# s.cv03.17
+yue-Hant-HK/standard: {機場}{好}{遠}。
+yue-Latn/jyutping: {gei1 coeng4} {hou2} {jyun5}.
+= 機場 好 遠
+
+# s.cv03.18
+yue-Hant-HK/standard: {醫院}
+yue-Latn/jyutping: {ji1 jyun2}
+= 醫院
+
+# s.cv03.19
+yue-Hant-HK/standard: {醫院}{喺}{銀行}{隔籬}。
+yue-Latn/jyutping: {ji1 jyun2} {hai2} {ngan4 hong4} {gaak3 lei4}.
+= 醫院 喺 銀行 隔籬
+
+# s.cv03.20
+yue-Hant-HK/standard: {洗手間}
+yue-Latn/jyutping: {sai2 sau2 gaan1}
+= 洗手間
+
+# s.cv03.22
+yue-Hant-HK/standard: {上車}
+yue-Latn/jyutping: {soeng5 ce1}
+= 上車
+
+# s.cv03.23
+yue-Hant-HK/standard: {落車}
+yue-Latn/jyutping: {lok6 ce1}
+= 落車
+
+# s.cv03.24
+yue-Hant-HK/standard: {我哋}{喺}{呢度}{落車}。
+yue-Latn/jyutping: {ngo5 dei6} {hai2} {ni1 dou6} {lok6 ce1}.
+= *我,pl 喺 呢度 落車
+
+# s.cv03.25
+yue-Hant-HK/standard: {有落}
+yue-Latn/jyutping: {jau5 lok6}
+= 有落
+
+# s.cv03.26
+yue-Hant-HK/standard: {司機}
+yue-Latn/jyutping: {si1 gei1}
+= 司機
+
+# s.cv03.27
+yue-Hant-HK/standard: {司機}，{前面}{有落}，{唔該}！
+yue-Latn/jyutping: {si1 gei1}, {cin4 min6} {jau5 lok6}, {m4 goi1}!
+= 司機 前面 有落 唔該
+
+# s.cv03.28
+yue-Hant-HK/standard: {停}
+yue-Latn/jyutping: {ting4}
+= 停
+
+# s.cv03.29
+yue-Hant-HK/standard: {喺}{嗰度}{停}{啦}。
+yue-Latn/jyutping: {hai2} {go2 dou6} {ting4} {laa1}.
+= 喺 嗰度 停 啦
+
+# s.cv03.30
+yue-Hant-HK/standard: {我}{爸爸}{係}{司機}。
+yue-Latn/jyutping: {ngo5} {baa4 baa1} {hai6} {si1 gei1}.
+= 我 爸爸 係 司機
+
+# s.cv03.31
+yue-Hant-HK/standard: {我}{到}{咗}{機場}{喇}。
+yue-Latn/jyutping: {ngo5} {dou3} {zo2} {gei1 coeng4} {laa3}.
+= 我 到 咗 機場 喇
+
+# s.cv03.32
+yue-Hant-HK/standard: {的士}{喺}{我哋}{前面}。
+yue-Latn/jyutping: {dik1 si2} {hai2} {ngo5 dei6} {cin4 min6}.
+= 的士 喺 *我,pl 前面
+
+# s.cv03.33
+yue-Hant-HK/standard: {呢度}{有}{冇}{洗手間}{呀}？
+yue-Latn/jyutping: {ni1 dou6} {jau5} {mou5} {sai2 sau2 gaan1} {aa3}?
+= 呢度 有 冇 洗手間 呀
+
+# s.cv03.34
+yue-Hant-HK/standard: {嗰度}{好}{遠}。
+yue-Latn/jyutping: {go2 dou6} {hou2} {jyun5}.
+= 嗰度 好 遠
+
+# s.cv03.35
+yue-Hant-HK/standard: {醫院}{喺}{銀行}{對面}。
+yue-Latn/jyutping: {ji1 jyun2} {hai2} {ngan4 hong4} {deoi3 min6}.
+= 醫院 喺 銀行 對面
+
+# s.cv03.36
+yue-Hant-HK/standard: {銀行}{喺}{醫院}{左邊}。
+yue-Latn/jyutping: {ngan4 hong4} {hai2} {ji1 jyun2} {zo2 bin6}.
+= 銀行 喺 醫院 左邊
+
+# s.cv03.37
+yue-Hant-HK/standard: {去}{機場}{要}{幾耐}{呀}？
+yue-Latn/jyutping: {heoi3} {gei1 coeng4} {jiu3} {gei2 noi6} {aa3}?
+= 去 機場 要 幾耐 呀
+
+# s.cv03.38
+yue-Hant-HK/standard: {落}{雨}，{所以}{我哋}{搭}{的士}。
+yue-Latn/jyutping: {lok6} {jyu5}, {so2 ji5} {ngo5 dei6} {daap3} {dik1 si2}.
+= 落 雨>1:obj 所以 *我,pl>5:nsubj 搭 的士>5:obj
+
+# s.cv03.39
+yue-Hant-HK/standard: {附近}{有}{醫院}{嗎}？
+yue-Latn/jyutping: {fu6 gan6} {jau5} {ji1 jyun2} {maa3}?
+= 附近 有 醫院 嗎
+
+# s.cv03.40
+yue-Hant-HK/standard: {我}{有時}{搭}{的士}。
+yue-Latn/jyutping: {ngo5} {jau5 si4} {daap3} {dik1 si2}.
+= 我~3:nsubj 有時 搭 的士~3:obj
+
+# s.cv03.41
+yue-Hant-HK/standard: {我}{搭}{嗰架}{巴士}。
+yue-Latn/jyutping: {ngo5} {daap3} {go2 gaa3} {baa1 si2}.
+= 我~2:nsubj 搭 嗰,*架~4:clf 巴士~2:obj
+
+# s.cv03.42
+yue-Hant-HK/standard: {呢架}{巴士}{去}{機場}。
+yue-Latn/jyutping: {ni1 gaa3} {baa1 si2} {heoi3} {gei1 coeng4}.
+= 呢,*架~2:clf 巴士 去 機場
+
+# s.cv03.43
+yue-Hant-HK/standard: {由}{呢度}{去}{機場}{要}{幾耐}{呀}？
+yue-Latn/jyutping: {jau4} {ni1 dou6} {heoi3} {gei1 coeng4} {jiu3} {gei2 noi6} {aa3}?
+= 由 呢度 去 機場 要 幾耐 呀
+
+# s.cv03.44
+yue-Hant-HK/standard: {我哋}{應該}{搭}{的士}。
+yue-Latn/jyutping: {ngo5 dei6} {jing1 goi1} {daap3} {dik1 si2}.
+= *我,pl~3:nsubj 應該 搭 的士~3:obj
+
+# s.cv03.45
+yue-Hant-HK/standard: {去}{醫院}{點樣}{去}{呀}？
+yue-Latn/jyutping: {heoi3} {ji1 jyun2} {dim2 joeng2} {heoi3} {aa3}?
+= 去 醫院 點樣 去 呀
+
+# yue.story.cv03#1
+yue-Hant-HK/standard: {我}{去}{中環}。{我}{搭}{地鐵}。
+yue-Latn/jyutping: {ngo5} {heoi3} {zung1 waan4}. {ngo5} {daap3} {dei6 tit3}.
+= 我>2:nsubj 去 中環>2:obj 我>5:nsubj 搭 地鐵~5:obj
+
+# yue.story.cv03#2
+yue-Hant-HK/standard: {地鐵}{站}{好}{遠}。{不如}{搭}{的士}{啦}。
+yue-Latn/jyutping: {dei6 tit3} {zaam6} {hou2} {jyun5}. {bat1 jyu4} {daap3} {dik1 si2} {laa1}.
+= 地鐵 站>4:nsubj 好 遠 不如 搭 的士>6:obj 啦
+
+# yue.story.cv03#4
+yue-Hant-HK/standard: {的士}{太}{貴}{喇}。{我}{搭}{小巴}。
+yue-Latn/jyutping: {dik1 si2} {taai3} {gwai3} {laa3}. {ngo5} {daap3} {siu2 baa1}.
+= 的士>3:nsubj 太 貴 喇 我>6:nsubj 搭 小巴~6:obj
+
+# yue.story.cv03#5
+yue-Hant-HK/standard: {小巴}{站}{喺}{銀行}{對面}。
+yue-Latn/jyutping: {siu2 baa1} {zaam6} {hai2} {ngan4 hong4} {deoi3 min6}.
+= 小巴 站 喺 銀行 對面
+
+# s.cv04.1
+yue-Hant-HK/standard: {今日}
+yue-Latn/jyutping: {gam1 jat6}
+= 今日
+
+# s.cv04.2
+yue-Hant-HK/standard: {今日}{我}{好}{忙}。
+yue-Latn/jyutping: {gam1 jat6} {ngo5} {hou2} {mong4}.
+= 今日 我 好 忙
+
+# s.cv04.3
+yue-Hant-HK/standard: {尋日}
+yue-Latn/jyutping: {cam4 jat6}
+= 尋日
+
+# s.cv04.4
+yue-Hant-HK/standard: {尋日}{我}{冇}{返工}。
+yue-Latn/jyutping: {cam4 jat6} {ngo5} {mou5} {faan1 gung1}.
+= 尋日 我 冇 返工
+
+# s.cv04.5
+yue-Hant-HK/standard: {朝早}
+yue-Latn/jyutping: {ziu1 zou2}
+= 朝早
+
+# s.cv04.6
+yue-Hant-HK/standard: {夜晚}
+yue-Latn/jyutping: {je6 maan5}
+= 夜晚
+
+# s.cv04.7
+yue-Hant-HK/standard: {每日}
+yue-Latn/jyutping: {mui5 jat6}
+= 每日
+
+# s.cv04.8
+yue-Hant-HK/standard: {我}{每日}{朝早}{飲}{咖啡}。
+yue-Latn/jyutping: {ngo5} {mui5 jat6} {ziu1 zou2} {jam2} {gaa3 fe1}.
+= 我~4:nsubj 每日 朝早 飲 咖啡~4:obj
+
+# s.cv04.9
+yue-Hant-HK/standard: {禮拜一}
+yue-Latn/jyutping: {lai5 baai3 jat1}
+= *禮拜,一
+
+# s.cv04.10
+yue-Hant-HK/standard: {日}
+yue-Latn/jyutping: {jat6}
+= 日
+
+# s.cv04.11
+yue-Hant-HK/standard: {禮拜日}
+yue-Latn/jyutping: {lai5 baai3 jat6}
+= *禮拜,日
+
+# s.cv04.12
+yue-Hant-HK/standard: {週末}
+yue-Latn/jyutping: {zau1 mut6}
+= 週末
+
+# s.cv04.13
+yue-Hant-HK/standard: {週末}{你}{做}{乜嘢}{呀}？
+yue-Latn/jyutping: {zau1 mut6} {nei5} {zou6} {mat1 je5} {aa3}?
+= 週末 你 做 乜嘢 呀
+
+# s.cv04.14
+yue-Hant-HK/standard: {下次}
+yue-Latn/jyutping: {haa6 ci3}
+= 下次
+
+# s.cv04.15
+yue-Hant-HK/standard: {下次}{見}。
+yue-Latn/jyutping: {haa6 ci3} {gin3}.
+= 下次 見
+
+# s.cv04.16
+yue-Hant-HK/standard: {一陣}
+yue-Latn/jyutping: {jat1 zan6}
+= 一陣
+
+# s.cv04.18
+yue-Hant-HK/standard: {起身}
+yue-Latn/jyutping: {hei2 san1}
+= 起身
+
+# s.cv04.19
+yue-Hant-HK/standard: {你}{每日}{幾點}{起身}{呀}？
+yue-Latn/jyutping: {nei5} {mui5 jat6} {gei2 dim2} {hei2 san1} {aa3}?
+= 你 每日 幾點 起身 呀
+
+# s.cv04.21
+yue-Hant-HK/standard: {放工}
+yue-Latn/jyutping: {fong3 gung1}
+= 放工
+
+# s.cv04.22
+yue-Hant-HK/standard: {你}{幾點}{放工}{呀}？
+yue-Latn/jyutping: {nei5} {gei2 dim2} {fong3 gung1} {aa3}?
+= 你 幾點 放工 呀
+
+# s.cv04.23
+yue-Hant-HK/standard: {晚飯}
+yue-Latn/jyutping: {maan5 faan6}
+= 晚飯
+
+# s.cv04.24
+yue-Hant-HK/standard: {我哋}{一齊}{食}{晚飯}{啦}。
+yue-Latn/jyutping: {ngo5 dei6} {jat1 cai4} {sik6} {maan5 faan6} {laa1}.
+= *我,pl~3:nsubj 一齊 食 晚飯~3:obj 啦
+
+# s.cv04.25
+yue-Hant-HK/standard: {早}
+yue-Latn/jyutping: {zou2}
+= 早
+
+# s.cv04.26
+yue-Hant-HK/standard: {今日}{我}{好}{早}{起身}。
+yue-Latn/jyutping: {gam1 jat6} {ngo5} {hou2} {zou2} {hei2 san1}.
+= 今日 我 好 早 起身
+
+# s.cv04.28
+yue-Hant-HK/standard: {我}{想}{去}，{但係}{我}{好}{忙}。
+yue-Latn/jyutping: {ngo5} {soeng2} {heoi3}, {daan6 hai6} {ngo5} {hou2} {mong4}.
+= 我 想 去 但係 我 好 忙
+
+# s.cv04.29
+yue-Hant-HK/standard: {我}{八}{點}{起身}。
+yue-Latn/jyutping: {ngo5} {baat3} {dim2} {hei2 san1}.
+= 我 八 點 起身
+
+# s.cv04.30
+yue-Hant-HK/standard: {今日}{咁}{熱}！
+yue-Latn/jyutping: {gam1 jat6} {gam3} {jit6}!
+= 今日 咁 熱
+
+# s.cv04.31
+yue-Hant-HK/standard: {早}{啲}{瞓覺}{啦}。
+yue-Latn/jyutping: {zou2} {di1} {fan3 gaau3} {laa1}.
+= 早 啲 瞓覺 啦
+
+# s.cv04.32
+yue-Hant-HK/standard: {佢}{今日}{返工}{嗎}？
+yue-Latn/jyutping: {keoi5} {gam1 jat6} {faan1 gung1} {maa3}?
+= 佢 今日 返工 嗎
+
+# s.cv04.33
+yue-Hant-HK/standard: {噉}{我哋}{聽日}{見}{啦}。
+yue-Latn/jyutping: {gam2} {ngo5 dei6} {ting1 jat6} {gin3} {laa1}.
+= 噉 *我,pl 聽日 見 啦
+
+# s.cv04.34
+yue-Hant-HK/standard: {佢}{冇}{嚟}，{因為}{佢}{好}{忙}。
+yue-Latn/jyutping: {keoi5} {mou5} {lai4}, {jan1 wai6} {keoi5} {hou2} {mong4}.
+= 佢 冇 嚟 因為 佢 好 忙
+
+# s.cv04.35
+yue-Hant-HK/standard: {今日}{太}{凍}。
+yue-Latn/jyutping: {gam1 jat6} {taai3} {dung3}.
+= 今日 太 凍
+
+# s.cv04.36
+yue-Hant-HK/standard: {今日}{定}{聽日}{呀}？
+yue-Latn/jyutping: {gam1 jat6} {ding6} {ting1 jat6} {aa3}?
+= 今日 定 聽日 呀
+
+# s.cv04.37
+yue-Hant-HK/standard: {今日}{人}{好}{少}。
+yue-Latn/jyutping: {gam1 jat6} {jan4} {hou2} {siu2}.
+= 今日 人 好 少
+
+# s.cv04.39
+yue-Hant-HK/standard: {你}{應該}{早}{啲}{瞓覺}。
+yue-Latn/jyutping: {nei5} {jing1 goi1} {zou2} {di1} {fan3 gaau3}.
+= 你 應該 早 啲 瞓覺
+
+# s.cv04.40
+yue-Hant-HK/standard: {我}{今日}{好}{忙}。
+yue-Latn/jyutping: {ngo5} {gam1 jat6} {hou2} {mong4}.
+= 我 今日 好 忙
+
+# s.cv04.41
+yue-Hant-HK/standard: {佢}{起身}，{然後}{返工}。
+yue-Latn/jyutping: {keoi5} {hei2 san1}, {jin4 hau6} {faan1 gung1}.
+= 佢 起身 然後 返工
+
+# s.cv04.42
+yue-Hant-HK/standard: {佢哋}{食}{緊}{晚飯}。
+yue-Latn/jyutping: {keoi5 dei6} {sik6} {gan2} {maan5 faan6}.
+= *佢,pl~2:nsubj 食 緊 晚飯~2:obj
+
+# s.cv04.43
+yue-Hant-HK/standard: {佢}{七}{點}{起身}。
+yue-Latn/jyutping: {keoi5} {cat1} {dim2} {hei2 san1}.
+= 佢 七 點 起身
+
+# s.cv04.44
+yue-Hant-HK/standard: {今日}{又}{好}{熱}。
+yue-Latn/jyutping: {gam1 jat6} {jau6} {hou2} {jit6}.
+= 今日 又 好 熱
+
+# s.cv04.45
+yue-Hant-HK/standard: {佢}{好}{忙}，{所以}{冇}{嚟}。
+yue-Latn/jyutping: {keoi5} {hou2} {mong4}, {so2 ji5} {mou5} {lai4}.
+= 佢 好 忙 所以 冇 嚟
+
+# s.cv04.46
+yue-Hant-HK/standard: {我哋}{五}{點}{喺}{學校}{見}。
+yue-Latn/jyutping: {ngo5 dei6} {ng5} {dim2} {hai2} {hok6 haau6} {gin3}.
+= *我,pl 五 點 喺 學校 見
+
+# s.cv04.47
+yue-Hant-HK/standard: {佢}{十}{點}{放工}。
+yue-Latn/jyutping: {keoi5} {sap6} {dim2} {fong3 gung1}.
+= 佢 十 點 放工
+
+# s.cv04.48
+yue-Hant-HK/standard: {點解}{今日}{咁}{凍}{呀}？
+yue-Latn/jyutping: {dim2 gaai2} {gam1 jat6} {gam3} {dung3} {aa3}?
+= 點解 今日 咁 凍 呀
+
+# s.cv04.49
+yue-Hant-HK/standard: {佢}{放工}。
+yue-Latn/jyutping: {keoi5} {fong3 gung1}.
+= 佢 放工
+
+# s.cv04.50
+yue-Hant-HK/standard: {今日}{好}{凍}。
+yue-Latn/jyutping: {gam1 jat6} {hou2} {dung3}.
+= 今日 好 凍
+
+# s.cv04.51
+yue-Hant-HK/standard: {爸爸}{好}{忙}。
+yue-Latn/jyutping: {baa4 baa1} {hou2} {mong4}.
+= 爸爸 好 忙
+
+# s.cv04.52
+yue-Hant-HK/standard: {今日}{唔}{凍}。
+yue-Latn/jyutping: {gam1 jat6} {m4} {dung3}.
+= 今日 唔 凍
+
+# s.cv04.53
+yue-Hant-HK/standard: {媽媽}{唔}{忙}。
+yue-Latn/jyutping: {maa4 maa1} {m4} {mong4}.
+= 媽媽 唔 忙
+
+# s.cv04.54
+yue-Hant-HK/standard: {爸爸}{忙}{嗎}？
+yue-Latn/jyutping: {baa4 baa1} {mong4} {maa3}?
+= 爸爸 忙 嗎
+
+# yue.story.cv04#0
+yue-Hant-HK/standard: {早晨}！{你}{今日}{好}{攰}{呀}？
+yue-Latn/jyutping: {zou2 san4}! {nei5} {gam1 jat6} {hou2} {gui6} {aa4}?
+= 早晨 你 今日 好 攰 呀.q
+
+# yue.story.cv04#1
+yue-Hant-HK/standard: {係}{呀}。{今日}{我}{好}{早}{起身}，{六}{點}{半}。
+yue-Latn/jyutping: {hai6} {aa3}. {gam1 jat6} {ngo5} {hou2} {zou2} {hei2 san1}, {luk6} {dim2} {bun3}.
+= 係 呀 今日 我 好 早 起身 六 點 半
+
+# yue.story.cv04#3
+yue-Hant-HK/standard: {你}{每日}{都}{咁}{早}{起身}{呀}？
+yue-Latn/jyutping: {nei5} {mui5 jat6} {dou1} {gam3} {zou2} {hei2 san1} {aa4}?
+= 你 每日 都 咁 早 起身 呀.q
+
+# yue.story.cv04#4
+yue-Hant-HK/standard: {唔}{係}。{禮拜一}{好}{忙}。
+yue-Latn/jyutping: {m4} {hai6}. {lai5 baai3 jat1} {hou2} {mong4}.
+= 唔 係 *禮拜,一 好 忙
+
+# yue.story.cv04#6
+yue-Hant-HK/standard: {七}{點}。{我哋}{一齊}{食}{晚飯}{啦}。
+yue-Latn/jyutping: {cat1} {dim2}. {ngo5 dei6} {jat1 cai4} {sik6} {maan5 faan6} {laa1}.
+= 七 點 *我,pl>5:nsubj 一齊 食 晚飯~5:obj 啦
+
+# yue.story.cv04#7
+yue-Hant-HK/standard: {好}{呀}！{一陣}{見}！
+yue-Latn/jyutping: {hou2} {aa3}! {jat1 zan6} {gin3}!
+= 好 呀 一陣 見
+
+# s.cv05.1
+yue-Hant-HK/standard: {顏色}
+yue-Latn/jyutping: {ngaan4 sik1}
+= 顏色
+
+# s.cv05.2
+yue-Hant-HK/standard: {你}{鍾意}{乜嘢}{顏色}{呀}？
+yue-Latn/jyutping: {nei5} {zung1 ji3} {mat1 je5} {ngaan4 sik1} {aa3}?
+= 你 鍾意 乜嘢 顏色 呀
+
+# s.cv05.3
+yue-Hant-HK/standard: {紅色}
+yue-Latn/jyutping: {hung4 sik1}
+= 紅色
+
+# s.cv05.5
+yue-Hant-HK/standard: {白色}
+yue-Latn/jyutping: {baak6 sik1}
+= 白色
+
+# s.cv05.6
+yue-Hant-HK/standard: {黑色}
+yue-Latn/jyutping: {hak1 sik1}
+= 黑色
+
+# s.cv05.7
+yue-Hant-HK/standard: {藍色}
+yue-Latn/jyutping: {laam4 sik1}
+= 藍色
+
+# s.cv05.8
+yue-Hant-HK/standard: {有}{冇}{藍色}{嘅}{呀}？
+yue-Latn/jyutping: {jau5} {mou5} {laam4 sik1} {ge3} {aa3}?
+= 有 冇 藍色 嘅 呀
+
+# s.cv05.9
+yue-Hant-HK/standard: {帽}
+yue-Latn/jyutping: {mou2}
+= 帽
+
+# s.cv05.10
+yue-Hant-HK/standard: {帽}{幾多}{錢}{呀}？
+yue-Latn/jyutping: {mou2} {gei2 do1} {cin2} {aa3}?
+= 帽 幾多 錢 呀
+
+# s.cv05.11
+yue-Hant-HK/standard: {大}
+yue-Latn/jyutping: {daai6}
+= 大
+
+# s.cv05.12
+yue-Hant-HK/standard: {細}
+yue-Latn/jyutping: {sai3}
+= 細
+
+# s.cv05.13
+yue-Hant-HK/standard: {呢件}{太}{大}{喇}。
+yue-Latn/jyutping: {ni1 gin6} {taai3} {daai6} {laa3}.
+= 呢,*件 太 大 喇
+
+# s.cv05.14
+yue-Hant-HK/standard: {有}{冇}{細}{啲}{嘅}{呀}？
+yue-Latn/jyutping: {jau5} {mou5} {sai3} {di1} {ge3} {aa3}?
+= 有 冇 細 啲 嘅 呀
+
+# s.cv05.15
+yue-Hant-HK/standard: {好睇}
+yue-Latn/jyutping: {hou2 tai2}
+= 好睇
+
+# s.cv05.16
+yue-Hant-HK/standard: {呢件}{衫}{好}{好睇}。
+yue-Latn/jyutping: {ni1 gin6} {saam1} {hou2} {hou2 tai2}.
+= 呢,*件~2:clf 衫 好 好睇
+
+# s.cv05.17
+yue-Hant-HK/standard: {我}{可以}{試}{吓}{呀}？
+yue-Latn/jyutping: {ngo5} {ho2 ji5} {si3} {haa5} {aa4}?
+= 我 可以 試 吓 呀.q
+
+# s.cv05.18
+yue-Hant-HK/standard: {現金}
+yue-Latn/jyutping: {jin6 gam1}
+= 現金
+
+# s.cv05.19
+yue-Hant-HK/standard: {收}
+yue-Latn/jyutping: {sau1}
+= 收
+
+# s.cv05.20
+yue-Hant-HK/standard: {你哋}{收}{唔}{收}{八達通}{呀}？
+yue-Latn/jyutping: {nei5 dei6} {sau1} {m4} {sau1} {baat3 daat6 tung1} {aa3}?
+= *你,pl 收 唔 收 八達通 呀
+
+# s.cv05.21
+yue-Hant-HK/standard: {我哋}{只係}{收}{現金}。
+yue-Latn/jyutping: {ngo5 dei6} {zi2 hai6} {sau1} {jin6 gam1}.
+= *我,pl 只係 收 現金
+
+# s.cv05.23
+yue-Hant-HK/standard: {一}{百}{蚊}{兩}{件}。
+yue-Latn/jyutping: {jat1} {baak3} {man1} {loeng5} {gin6}.
+= 一 百 蚊 兩 件
+
+# s.cv05.24
+yue-Hant-HK/standard: {好}，{我}{要}{兩}{件}。
+yue-Latn/jyutping: {hou2}, {ngo5} {jiu3} {loeng5} {gin6}.
+= 好 我 要 兩 件
+
+# s.cv05.26
+yue-Hant-HK/standard: {我哋}{冇}{現金}。
+yue-Latn/jyutping: {ngo5 dei6} {mou5} {jin6 gam1}.
+= *我,pl 冇 現金
+
+# s.cv05.27
+yue-Hant-HK/standard: {呢條}{魚}{好}{大}。
+yue-Latn/jyutping: {ni1 tiu4} {jyu2} {hou2} {daai6}.
+= 呢,*條~2:clf 魚 好 大
+
+# s.cv05.28
+yue-Hant-HK/standard: {我}{嘅}{貓}{好}{細}。
+yue-Latn/jyutping: {ngo5} {ge3} {maau1} {hou2} {sai3}.
+= 我 嘅 貓 好 細
+
+# s.cv05.29
+yue-Hant-HK/standard: {你}{細}{嘅}{時候}{鍾意}{乜嘢}{呀}？
+yue-Latn/jyutping: {nei5} {sai3} {ge3} {si4 hau6} {zung1 ji3} {mat1 je5} {aa3}?
+= 你 細 嘅 時候 鍾意 乜嘢 呀
+
+# s.cv05.30
+yue-Hant-HK/standard: {佢}{唔}{用}{現金}。
+yue-Latn/jyutping: {keoi5} {m4} {jung6} {jin6 gam1}.
+= 佢 唔 用 現金
+
+# yue.story.cv05#1
+yue-Hant-HK/standard: {八}{十}{蚊}。
+yue-Latn/jyutping: {baat3} {sap6} {man1}.
+= 八 十 蚊
+
+# yue.story.cv05#2
+yue-Hant-HK/standard: {太}{貴}{喇}。{平}{啲}{得}{唔}{得}{呀}？
+yue-Latn/jyutping: {taai3} {gwai3} {laa3}. {peng4} {di1} {dak1} {m4} {dak1} {aa3}?
+= 太 貴 喇 平 啲 得 唔 得 呀
+
+# yue.story.cv05#6
+yue-Hant-HK/standard: {有}，{喺}{呢度}。
+yue-Latn/jyutping: {jau5}, {hai2} {ni1 dou6}.
+= 有 喺 呢度
+
+# yue.story.cv05#7
+yue-Hant-HK/standard: {好}，{我}{要}{一}{件}{紅色}，{一}{件}{藍色}。{你}{收}{唔}{收}{八達通}{呀}？
+yue-Latn/jyutping: {hou2}, {ngo5} {jiu3} {jat1} {gin6} {hung4 sik1}, {jat1} {gin6} {laam4 sik1}. {nei5} {sau1} {m4} {sau1} {baat3 daat6 tung1} {aa3}?
+= 好 我 要 一 件 紅色 一 件 藍色 你 收 唔 收 八達通 呀
+
+# yue.story.cv05#8
+yue-Hant-HK/standard: {唔}{收}，{只係}{收}{現金}。
+yue-Latn/jyutping: {m4} {sau1}, {zi2 hai6} {sau1} {jin6 gam1}.
+= 唔 收 只係 收 現金
+
+# s.cv06.1
+yue-Hant-HK/standard: {天氣}
+yue-Latn/jyutping: {tin1 hei3}
+= 天氣
+
+# s.cv06.2
+yue-Hant-HK/standard: {今日}{天氣}{好}{熱}。
+yue-Latn/jyutping: {gam1 jat6} {tin1 hei3} {hou2} {jit6}.
+= 今日 天氣 好 熱
+
+# s.cv06.3
+yue-Hant-HK/standard: {好天}
+yue-Latn/jyutping: {hou2 tin1}
+= 好天
+
+# s.cv06.4
+yue-Hant-HK/standard: {聽日}{會}{好天}。
+yue-Latn/jyutping: {ting1 jat6} {wui5} {hou2 tin1}.
+= 聽日 會 好天
+
+# s.cv06.5
+yue-Hant-HK/standard: {出太陽}
+yue-Latn/jyutping: {ceot1 taai3 joeng4}
+= 出太陽
+
+# s.cv06.6
+yue-Hant-HK/standard: {出太陽}{喇}。
+yue-Latn/jyutping: {ceot1 taai3 joeng4} {laa3}.
+= 出太陽 喇
+
+# s.cv06.7
+yue-Hant-HK/standard: {打風}
+yue-Latn/jyutping: {daa2 fung1}
+= 打風
+
+# s.cv06.8
+yue-Hant-HK/standard: {天文台}
+yue-Latn/jyutping: {tin1 man4 toi4}
+= 天文台
+
+# s.cv06.9
+yue-Hant-HK/standard: {天文台}{話}{聽日}{打風}。
+yue-Latn/jyutping: {tin1 man4 toi4} {waa6} {ting1 jat6} {daa2 fung1}.
+= 天文台 話 聽日 打風
+
+# s.cv06.10
+yue-Hant-HK/standard: {行山}
+yue-Latn/jyutping: {haang4 saan1}
+= 行山
+
+# s.cv06.11
+yue-Hant-HK/standard: {週末}{我哋}{去}{行山}。
+yue-Latn/jyutping: {zau1 mut6} {ngo5 dei6} {heoi3} {haang4 saan1}.
+= 週末 *我,pl 去 行山
+
+# s.cv06.12
+yue-Hant-HK/standard: {游水}
+yue-Latn/jyutping: {jau4 seoi2}
+= 游水
+
+# s.cv06.13
+yue-Hant-HK/standard: {海灘}
+yue-Latn/jyutping: {hoi2 taan1}
+= 海灘
+
+# s.cv06.14
+yue-Hant-HK/standard: {我哋}{去}{海灘}{游水}{啦}。
+yue-Latn/jyutping: {ngo5 dei6} {heoi3} {hoi2 taan1} {jau4 seoi2} {laa1}.
+= *我,pl 去 海灘 游水 啦
+
+# s.cv06.15
+yue-Hant-HK/standard: {玩}
+yue-Latn/jyutping: {waan2}
+= 玩
+
+# s.cv06.16
+yue-Hant-HK/standard: {佢哋}{喺}{海灘}{玩}{緊}。
+yue-Latn/jyutping: {keoi5 dei6} {hai2} {hoi2 taan1} {waan2} {gan2}.
+= *佢,pl 喺 海灘 玩 緊
+
+# s.cv06.17
+yue-Hant-HK/standard: {約}
+yue-Latn/jyutping: {joek3}
+= 約
+
+# s.cv06.19
+yue-Hant-HK/standard: {忙}
+yue-Latn/jyutping: {mong4}
+= 忙
+
+# s.cv06.20
+yue-Hant-HK/standard: {你}{聽日}{忙}{唔}{忙}{呀}？
+yue-Latn/jyutping: {nei5} {ting1 jat6} {mong4} {m4} {mong4} {aa3}?
+= 你 聽日 忙 唔 忙 呀
+
+# s.cv06.21
+yue-Hant-HK/standard: {聽日}{我}{得閒}。
+yue-Latn/jyutping: {ting1 jat6} {ngo5} {dak1 haan4}.
+= 聽日 我 得閒
+
+# s.cv06.22
+yue-Hant-HK/standard: {如果}{落}{雨}，{我哋}{就}{唔}{去}。
+yue-Latn/jyutping: {jyu4 gwo2} {lok6} {jyu5}, {ngo5 dei6} {zau6} {m4} {heoi3}.
+= 如果 落 雨~2:obj *我,pl 就 唔 去
+
+# s.cv06.23
+yue-Hant-HK/standard: {不如}{我哋}{去}{海灘}{啦}。
+yue-Latn/jyutping: {bat1 jyu4} {ngo5 dei6} {heoi3} {hoi2 taan1} {laa1}.
+= 不如 *我,pl 去 海灘 啦
+
+# s.cv06.24
+yue-Hant-HK/standard: {你}{識}{游水}{嗎}？
+yue-Latn/jyutping: {nei5} {sik1} {jau4 seoi2} {maa3}?
+= 你 識 游水 嗎
+
+# s.cv06.25
+yue-Hant-HK/standard: {我哋}{聽日}{去}{行山}。
+yue-Latn/jyutping: {ngo5 dei6} {ting1 jat6} {heoi3} {haang4 saan1}.
+= *我,pl 聽日 去 行山
+
+# s.cv06.26
+yue-Hant-HK/standard: {天氣}{熱}{喇}。
+yue-Latn/jyutping: {tin1 hei3} {jit6} {laa3}.
+= 天氣 熱 喇
+
+# s.cv06.27
+yue-Hant-HK/standard: {天氣}{好}{好}。
+yue-Latn/jyutping: {tin1 hei3} {hou2} {hou2}.
+= 天氣 好 好
+
+# s.cv06.28
+yue-Hant-HK/standard: {我}{鍾意}{游水}。
+yue-Latn/jyutping: {ngo5} {zung1 ji3} {jau4 seoi2}.
+= 我 鍾意 游水
+
+# s.cv06.29
+yue-Hant-HK/standard: {我哋}{去}{海灘}{或者}{行山}。
+yue-Latn/jyutping: {ngo5 dei6} {heoi3} {hoi2 taan1} {waak6 ze2} {haang4 saan1}.
+= *我,pl 去 海灘 或者 行山
+
+# s.cv06.30
+yue-Hant-HK/standard: {佢}{有時}{去}{行山}。
+yue-Latn/jyutping: {keoi5} {jau5 si4} {heoi3} {haang4 saan1}.
+= 佢 有時 去 行山
+
+# s.cv06.31
+yue-Hant-HK/standard: {我}{每}{個}{禮拜}{去}{行山}。
+yue-Latn/jyutping: {ngo5} {mui5} {go3} {lai5 baai3} {heoi3} {haang4 saan1}.
+= 我 每 個~4:clf 禮拜 去 行山
+
+# s.cv06.32
+yue-Hant-HK/standard: {佢}{識}{游水}。
+yue-Latn/jyutping: {keoi5} {sik1} {jau4 seoi2}.
+= 佢 識 游水
+
+# s.cv06.33
+yue-Hant-HK/standard: {天氣}{好}{好}，{所以}{我哋}{去}{行山}。
+yue-Latn/jyutping: {tin1 hei3} {hou2} {hou2}, {so2 ji5} {ngo5 dei6} {heoi3} {haang4 saan1}.
+= 天氣 好 好 所以 *我,pl 去 行山
+
+# s.cv06.34
+yue-Hant-HK/standard: {你}{點樣}{去}{海灘}{呀}？
+yue-Latn/jyutping: {nei5} {dim2 joeng2} {heoi3} {hoi2 taan1} {aa3}?
+= 你 點樣 去 海灘 呀
+
+# s.cv06.35
+yue-Hant-HK/standard: {天氣}{好}{熱}。
+yue-Latn/jyutping: {tin1 hei3} {hou2} {jit6}.
+= 天氣 好 熱
+
+# s.cv06.36
+yue-Hant-HK/standard: {天氣}{凍}{嗎}？
+yue-Latn/jyutping: {tin1 hei3} {dung3} {maa3}?
+= 天氣 凍 嗎
+
+# yue.story.cv06#1
+yue-Hant-HK/standard: {得閒}。{做}{乜嘢}{呀}？
+yue-Latn/jyutping: {dak1 haan4}. {zou6} {mat1 je5} {aa3}?
+= 得閒 做 乜嘢 呀
+
+# yue.story.cv06#2
+yue-Hant-HK/standard: {我哋}{去}{行山}{啦}。
+yue-Latn/jyutping: {ngo5 dei6} {heoi3} {haang4 saan1} {laa1}.
+= *我,pl 去 行山 啦
+
+# yue.story.cv06#3
+yue-Hant-HK/standard: {天文台}{話}{聽日}{好}{熱}。{不如}{去}{海灘}{游水}{啦}。
+yue-Latn/jyutping: {tin1 man4 toi4} {waa6} {ting1 jat6} {hou2} {jit6}. {bat1 jyu4} {heoi3} {hoi2 taan1} {jau4 seoi2} {laa1}.
+= 天文台 話 聽日 好 熱 不如 去 海灘 游水 啦
+
+# yue.story.cv06#5
+yue-Hant-HK/standard: {好}{呀}。{但係}{如果}{打風}，{我哋}{就}{唔}{去}。
+yue-Latn/jyutping: {hou2} {aa3}. {daan6 hai6} {jyu4 gwo2} {daa2 fung1}, {ngo5 dei6} {zau6} {m4} {heoi3}.
+= 好 呀 但係 如果 打風 *我,pl 就 唔 去
+
+# yue.story.cv06#6
+yue-Hant-HK/standard: {冇問題}。{聽日}{見}！
+yue-Latn/jyutping: {mou5 man6 tai4}. {ting1 jat6} {gin3}!
+= 冇問題 聽日 見
+
+# s.cv07.1
+yue-Hant-HK/standard: {鍾意}
+yue-Latn/jyutping: {zung1 ji3}
+= 鍾意
+
+# s.cv07.2
+yue-Hant-HK/standard: {我}{好}{鍾意}{貓}。
+yue-Latn/jyutping: {ngo5} {hou2} {zung1 ji3} {maau1}.
+= 我 好 鍾意 貓
+
+# s.cv07.3
+yue-Hant-HK/standard: {狗}
+yue-Latn/jyutping: {gau2}
+= 狗
+
+# s.cv07.4
+yue-Hant-HK/standard: {你}{鍾唔鍾意}{狗}{呀}？
+yue-Latn/jyutping: {nei5} {zung1 m4 zung1 ji3} {gau2} {aa3}?
+= 你 鍾意,唔,*鍾意 狗 呀
+
+# s.cv07.5
+yue-Hant-HK/standard: {電視}
+yue-Latn/jyutping: {din6 si6}
+= 電視
+
+# s.cv07.6
+yue-Hant-HK/standard: {我}{夜晚}{鍾意}{睇}{電視}。
+yue-Latn/jyutping: {ngo5} {je6 maan5} {zung1 ji3} {tai2} {din6 si6}.
+= 我 夜晚 鍾意 睇 電視
+
+# s.cv07.7
+yue-Hant-HK/standard: {開心}
+yue-Latn/jyutping: {hoi1 sam1}
+= 開心
+
+# s.cv07.8
+yue-Hant-HK/standard: {佢}{今日}{好}{開心}。
+yue-Latn/jyutping: {keoi5} {gam1 jat6} {hou2} {hoi1 sam1}.
+= 佢 今日 好 開心
+
+# s.cv07.9
+yue-Hant-HK/standard: {學}
+yue-Latn/jyutping: {hok6}
+= 學
+
+# s.cv07.10
+yue-Hant-HK/standard: {我}{學}{緊}{廣東話}。
+yue-Latn/jyutping: {ngo5} {hok6} {gan2} {gwong2 dung1 waa2}.
+= 我 學 緊 廣東話
+
+# s.cv07.11
+yue-Hant-HK/standard: {中文}
+yue-Latn/jyutping: {zung1 man2}
+= 中文
+
+# s.cv07.12
+yue-Hant-HK/standard: {你}{識}{唔}{識}{睇}{中文}{呀}？
+yue-Latn/jyutping: {nei5} {sik1} {m4} {sik1} {tai2} {zung1 man2} {aa3}?
+= 你 識 唔 識 睇 中文 呀
+
+# s.cv07.13
+yue-Hant-HK/standard: {慢}
+yue-Latn/jyutping: {maan6}
+= 慢
+
+# s.cv07.14
+yue-Hant-HK/standard: {唔該}，{講}{慢}{啲}。
+yue-Latn/jyutping: {m4 goi1}, {gong2} {maan6} {di1}.
+= 唔該 講 慢 啲
+
+# s.cv07.15
+yue-Hant-HK/standard: {快}
+yue-Latn/jyutping: {faai3}
+= 快
+
+# s.cv07.16
+yue-Hant-HK/standard: {佢}{行路}{好}{快}。
+yue-Latn/jyutping: {keoi5} {haang4 lou6} {hou2} {faai3}.
+= 佢 行路 好 快
+
+# s.cv07.17
+yue-Hant-HK/standard: {打電話}
+yue-Latn/jyutping: {daa2 din6 waa2}
+= 打電話
+
+# s.cv07.18
+yue-Hant-HK/standard: {我}{一陣}{打電話}{俾}{你}。
+yue-Latn/jyutping: {ngo5} {jat1 zan6} {daa2 din6 waa2} {bei2} {nei5}.
+= 我 一陣 打電話 俾 你
+
+# s.cv07.19
+yue-Hant-HK/standard: {搵}
+yue-Latn/jyutping: {wan2}
+= 搵
+
+# s.cv07.21
+yue-Hant-HK/standard: {我}{搵}家明。
+yue-Latn/jyutping: {ngo5} {wan2} gaa1 ming4.
+= 我 搵
+
+# s.cv07.22
+yue-Hant-HK/standard: {佢}{唔}{喺}{呢度}。
+yue-Latn/jyutping: {keoi5} {m4} {hai2} {ni1 dou6}.
+= 佢 唔 喺 呢度
+
+# s.cv07.23
+yue-Hant-HK/standard: {媽媽}{有}{一}{隻}{狗}。
+yue-Latn/jyutping: {maa4 maa1} {jau5} {jat1} {zek3} {gau2}.
+= 媽媽 有 一 隻~5:clf 狗
+
+# s.cv07.24
+yue-Hant-HK/standard: {佢哋}{一齊}{學}{廣東話}。
+yue-Latn/jyutping: {keoi5 dei6} {jat1 cai4} {hok6} {gwong2 dung1 waa2}.
+= *佢,pl 一齊 學 廣東話
+
+# s.cv07.25
+yue-Hant-HK/standard: {書}{喺}{電視}{上面}。
+yue-Latn/jyutping: {syu1} {hai2} {din6 si6} {soeng6 min6}.
+= 書 喺 電視 上面
+
+# s.cv07.26
+yue-Hant-HK/standard: {狗}{喺}{下面}。
+yue-Latn/jyutping: {gau2} {hai2} {haa6 min6}.
+= 狗 喺 下面
+
+# s.cv07.27
+yue-Hant-HK/standard: {我}{鍾意}{貓}{同}{狗}。
+yue-Latn/jyutping: {ngo5} {zung1 ji3} {maau1} {tung4} {gau2}.
+= 我 鍾意 貓 同 狗
+
+# s.cv07.28
+yue-Hant-HK/standard: {你}{講}{慢}{啲}{得}{唔}{得}{呀}？
+yue-Latn/jyutping: {nei5} {gong2} {maan6} {di1} {dak1} {m4} {dak1} {aa3}?
+= 你~2:nsubj 講 慢 啲 得 唔 得 呀
+
+# s.cv07.29
+yue-Hant-HK/standard: {我}{喺}{香港}{學}{廣東話}。
+yue-Latn/jyutping: {ngo5} {hai2} {hoeng1 gong2} {hok6} {gwong2 dung1 waa2}.
+= 我 喺 香港 學 廣東話
+
+# s.cv07.30
+yue-Hant-HK/standard: {你}{可以}{幫}{我}{打電話}{嗎}？
+yue-Latn/jyutping: {nei5} {ho2 ji5} {bong1} {ngo5} {daa2 din6 waa2} {maa3}?
+= 你 可以 幫 我 打電話 嗎
+
+# s.cv07.31
+yue-Hant-HK/standard: {佢}{想}{學}{廣東話}。
+yue-Latn/jyutping: {keoi5} {soeng2} {hok6} {gwong2 dung1 waa2}.
+= 佢 想 學 廣東話
+
+# s.cv07.32
+yue-Hant-HK/standard: {佢}{成日}{打電話}{俾}{我}。
+yue-Latn/jyutping: {keoi5} {seng4 jat6} {daa2 din6 waa2} {bei2} {ngo5}.
+= 佢 成日 打電話 俾 我
+
+# s.cv07.33
+yue-Hant-HK/standard: {我}{食}{飯}{嘅}{時候}{睇}{電視}。
+yue-Latn/jyutping: {ngo5} {sik6} {faan6} {ge3} {si4 hau6} {tai2} {din6 si6}.
+= 我~2:nsubj 食 飯>2:obj 嘅 時候 睇 電視>6:obj
+
+# s.cv07.34
+yue-Hant-HK/standard: {嗰架}{的士}{好}{慢}。
+yue-Latn/jyutping: {go2 gaa3} {dik1 si2} {hou2} {maan6}.
+= 嗰,*架~2:clf 的士 好 慢
+
+# s.cv07.35
+yue-Hant-HK/standard: {我}{先}{食}{飯}，{然後}{睇}{電視}。
+yue-Latn/jyutping: {ngo5} {sin1} {sik6} {faan6}, {jin4 hau6} {tai2} {din6 si6}.
+= 我~3:nsubj 先 食 飯>3:obj 然後 睇 電視>6:obj
+
+# s.cv07.37
+yue-Hant-HK/standard: {嗰隻}{狗}{好}{大}。
+yue-Latn/jyutping: {go2 zek3} {gau2} {hou2} {daai6}.
+= 嗰,*隻~2:clf 狗 好 大
+
+# s.cv07.38
+yue-Hant-HK/standard: {邊個}{打電話}{俾}{你}{呀}？
+yue-Latn/jyutping: {bin1 go3} {daa2 din6 waa2} {bei2} {nei5} {aa3}?
+= 邊個 打電話 俾 你 呀
+
+# s.cv07.39
+yue-Hant-HK/standard: {我}{鍾意}{狗}。
+yue-Latn/jyutping: {ngo5} {zung1 ji3} {gau2}.
+= 我 鍾意 狗
+
+# s.cv07.40
+yue-Hant-HK/standard: {媽媽}{想}{睇}{電視}。
+yue-Latn/jyutping: {maa4 maa1} {soeng2} {tai2} {din6 si6}.
+= 媽媽 想 睇 電視
+
+# yue.story.cv07#1
+yue-Hant-HK/standard: {你好}。{我}{叫}美玲。{我}{搵}家明。
+yue-Latn/jyutping: {nei5 hou2}. {ngo5} {giu3} mei5 ling4. {ngo5} {wan2} gaa1 ming4.
+= 你好 我 叫 我 搵
+
+# yue.story.cv07#2
+yue-Hant-HK/standard: {佢}{唔}{喺}{呢度}。{佢}{去}{咗}{學}{廣東話}。
+yue-Latn/jyutping: {keoi5} {m4} {hai2} {ni1 dou6}. {keoi5} {heoi3} {zo2} {hok6} {gwong2 dung1 waa2}.
+= 佢 唔 喺 呢度 佢 去 咗 學 廣東話
+
+# yue.story.cv07#4
+yue-Hant-HK/standard: {佢}{幾時}{返嚟}{呀}？
+yue-Latn/jyutping: {keoi5} {gei2 si4} {faan1 lai4} {aa3}?
+= 佢 幾時 返嚟 呀
+
+# yue.story.cv07#5
+yue-Hant-HK/standard: {九}{點}。{佢}{返嚟}{我}{叫}{佢}{打電話}{俾}{你}。
+yue-Latn/jyutping: {gau2} {dim2}. {keoi5} {faan1 lai4} {ngo5} {giu3} {keoi5} {daa2 din6 waa2} {bei2} {nei5}.
+= 九 點 佢 返嚟 我 叫 佢 打電話 俾 你
+
+# yue.story.cv07#6
+yue-Hant-HK/standard: {唔該}{晒}！{拜拜}！
+yue-Latn/jyutping: {m4 goi1} {saai3}! {baai1 baai3}!
+= 唔該 晒 拜拜
+
+# s.cv08.1
+yue-Hant-HK/standard: {台灣}
+yue-Latn/jyutping: {toi4 waan1}
+= 台灣
+
+# s.cv08.2
+yue-Hant-HK/standard: {我}{啱啱}{由}{台灣}{返嚟}。
+yue-Latn/jyutping: {ngo5} {ngaam1 ngaam1} {jau4} {toi4 waan1} {faan1 lai4}.
+= 我 啱啱 由 台灣 返嚟
+
+# s.cv08.4
+yue-Hant-HK/standard: {我}{去}{過}{兩}{次}。
+yue-Latn/jyutping: {ngo5} {heoi3} {gwo3} {loeng5} {ci3}.
+= 我 去 過 兩 次
+
+# s.cv08.5
+yue-Hant-HK/standard: {見}
+yue-Latn/jyutping: {gin3}
+= 見
+
+# s.cv08.6
+yue-Hant-HK/standard: {我}{喺}{台灣}{見}{咗}{好}{多}{朋友}。
+yue-Latn/jyutping: {ngo5} {hai2} {toi4 waan1} {gin3} {zo2} {hou2} {do1} {pang4 jau5}.
+= 我 喺 台灣 見 咗 好 多 朋友
+
+# s.cv08.7
+yue-Hant-HK/standard: {一定}
+yue-Latn/jyutping: {jat1 ding6}
+= 一定
+
+# s.cv08.8
+yue-Hant-HK/standard: {佢}{一定}{會}{嚟}。
+yue-Latn/jyutping: {keoi5} {jat1 ding6} {wui5} {lai4}.
+= 佢 一定 會 嚟
+
+# s.cv08.9
+yue-Hant-HK/standard: {可能}
+yue-Latn/jyutping: {ho2 nang4}
+= 可能
+
+# s.cv08.10
+yue-Hant-HK/standard: {聽日}{可能}{會}{落}{雨}。
+yue-Latn/jyutping: {ting1 jat6} {ho2 nang4} {wui5} {lok6} {jyu5}.
+= 聽日 可能 會 落 雨~4:obj
+
+# s.cv08.11
+yue-Hant-HK/standard: {話}
+yue-Latn/jyutping: {waa6}
+= 話
+
+# s.cv08.12
+yue-Hant-HK/standard: {佢}{話}{佢}{好}{攰}。
+yue-Latn/jyutping: {keoi5} {waa6} {keoi5} {hou2} {gui6}.
+= 佢 話 佢 好 攰
+
+# s.cv08.13
+yue-Hant-HK/standard: {公司}
+yue-Latn/jyutping: {gung1 si1}
+= 公司
+
+# s.cv08.14
+yue-Hant-HK/standard: {做嘢}
+yue-Latn/jyutping: {zou6 je5}
+= 做嘢
+
+# s.cv08.15
+yue-Hant-HK/standard: {我}{喺}{一}{間}{公司}{做嘢}。
+yue-Latn/jyutping: {ngo5} {hai2} {jat1} {gaan1} {gung1 si1} {zou6 je5}.
+= 我 喺 一 間~5:clf 公司 做嘢
+
+# s.cv08.16
+yue-Hant-HK/standard: {同事}
+yue-Latn/jyutping: {tung4 si6}
+= 同事
+
+# s.cv08.17
+yue-Hant-HK/standard: {我}{同事}{都}{去}{咗}{台灣}。
+yue-Latn/jyutping: {ngo5} {tung4 si6} {dou1} {heoi3} {zo2} {toi4 waan1}.
+= 我 同事 都 去 咗 台灣
+
+# s.cv08.18
+yue-Hant-HK/standard: {超市}
+yue-Latn/jyutping: {ciu1 si5}
+= 超市
+
+# s.cv08.19
+yue-Hant-HK/standard: {我}{要}{去}{超市}{買}{嘢}。
+yue-Latn/jyutping: {ngo5} {jiu3} {heoi3} {ciu1 si5} {maai5} {je5}.
+= 我>3:nsubj 要 去 超市>3:obj 買 嘢>5:obj
+
+# s.cv08.20
+yue-Hant-HK/standard: {銀行}{喺}{超市}{同}{醫院}{中間}。
+yue-Latn/jyutping: {ngan4 hong4} {hai2} {ciu1 si5} {tung4} {ji1 jyun2} {zung1 gaan1}.
+= 銀行 喺 超市 同 醫院 中間
+
+# s.cv08.21
+yue-Hant-HK/standard: {你}{仲}{喺}{公司}{呀}？
+yue-Latn/jyutping: {nei5} {zung6} {hai2} {gung1 si1} {aa4}?
+= 你 仲 喺 公司 呀.q
+
+# s.cv08.23
+yue-Hant-HK/standard: {呢個}{人}{係}{我}{嘅}{同事}。
+yue-Latn/jyutping: {ni1 go3} {jan4} {hai6} {ngo5} {ge3} {tung4 si6}.
+= 呢,*個>2:clf 人 係 我 嘅 同事
+
+# s.cv08.24
+yue-Hant-HK/standard: {超市}{喺}{對面}。
+yue-Latn/jyutping: {ciu1 si5} {hai2} {deoi3 min6}.
+= 超市 喺 對面
+
+# s.cv08.26
+yue-Hant-HK/standard: {我}{喺}{一}{間}{銀行}{做嘢}。
+yue-Latn/jyutping: {ngo5} {hai2} {jat1} {gaan1} {ngan4 hong4} {zou6 je5}.
+= 我 喺 一 間~5:clf 銀行 做嘢
+
+# s.cv08.27
+yue-Hant-HK/standard: {學校}{附近}{有}{超市}。
+yue-Latn/jyutping: {hok6 haau6} {fu6 gan6} {jau5} {ciu1 si5}.
+= 學校 附近 有 超市
+
+# s.cv08.28
+yue-Hant-HK/standard: {銀行}{喺}{超市}{隔籬}。
+yue-Latn/jyutping: {ngan4 hong4} {hai2} {ciu1 si5} {gaak3 lei4}.
+= 銀行 喺 超市 隔籬
+
+# s.cv08.29
+yue-Hant-HK/standard: {媽媽}{喺}{公司}。
+yue-Latn/jyutping: {maa4 maa1} {hai2} {gung1 si1}.
+= 媽媽 喺 公司
+
+# s.cv08.30
+yue-Hant-HK/standard: {爸爸}{去}{超市}。
+yue-Latn/jyutping: {baa4 baa1} {heoi3} {ciu1 si5}.
+= 爸爸 去 超市
+
+# yue.story.cv08#0
+yue-Hant-HK/standard: 美玲！{你}{返嚟}{喇}！
+yue-Latn/jyutping: mei5 ling4! {nei5} {faan1 lai4} {laa3}!
+= 你 返嚟 喇
+
+# yue.story.cv08#2
+yue-Hant-HK/standard: {你}{去}{咗}{幾耐}{呀}？
+yue-Latn/jyutping: {nei5} {heoi3} {zo2} {gei2 noi6} {aa3}?
+= 你 去 咗 幾耐 呀
+
+# yue.story.cv08#3
+yue-Hant-HK/standard: {一}{個}{禮拜}。{我}{同}{我}{同事}{一齊}{去}。
+yue-Latn/jyutping: {jat1} {go3} {lai5 baai3}. {ngo5} {tung4} {ngo5} {tung4 si6} {jat1 cai4} {heoi3}.
+= 一 個>3:clf 禮拜 我 同 我 同事 一齊 去
+
+# yue.story.cv08#5
+yue-Hant-HK/standard: {你}{鍾唔鍾意}{台灣}{呀}？
+yue-Latn/jyutping: {nei5} {zung1 m4 zung1 ji3} {toi4 waan1} {aa3}?
+= 你 鍾意,唔,*鍾意 台灣 呀
+
+# yue.story.cv08#6
+yue-Hant-HK/standard: {好}{鍾意}！{你}{去}{過}{台灣}{未}{呀}？
+yue-Latn/jyutping: {hou2} {zung1 ji3}! {nei5} {heoi3} {gwo3} {toi4 waan1} {mei6} {aa3}?
+= 好 鍾意 你 去 過 台灣 未 呀
+
+# yue.story.cv08#7
+yue-Hant-HK/standard: {未}{去}{過}。{下次}{我}{一定}{去}！
+yue-Latn/jyutping: {mei6} {heoi3} {gwo3}. {haa6 ci3} {ngo5} {jat1 ding6} {heoi3}!
+= 未 去 過 下次 我 一定 去

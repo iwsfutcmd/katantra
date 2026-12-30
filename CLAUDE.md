@@ -7,8 +7,8 @@ Grammars as data, one engine, and built files that other projects copy in. READM
 - **Everything we know about a language belongs here**, and apps use it (the owner, 2026-12-26). docs/plan.md has the test for
   what is about the language and what is an app's own, and what has yet to move.
 - **The engine is written here**, and Nabu runs `engine/src` as it is: this repository is its submodule (`packages/katantra` there, its
-  ADR 0195). A change of behaviour is checked by the vectors here, then by Nabu's own tests, in the pull request there that names
-  the commit.
+  ADR 0195). A change of behaviour is checked here, by the vectors and by `texts/`; Nabu's own tests run in the pull request there
+  that names the commit.
 - **What is said of a language is written here**: all of `languages/`, `schemes/`, `keyboards/`, `characters/`, `numbers/`, `words/`, `vectors/`
   and their schemas. Nabu, number-compare, glossword and transliterasi-jawa edit them in place, in their submodules. A project that holds a copy edits that and brings the edits back
   (`vendor.py save --to` this checkout; then `npm test`, push, `vendor.py update --from` it there).
@@ -24,6 +24,9 @@ Grammars as data, one engine, and built files that other projects copy in. READM
 - Data never needs the engine, and the engine never names a language: no list of letters, endings or ids in code.
 - What ships depends on nothing. No runtime dependencies, no `Intl`, no I/O, no clock, no global state in `engine/src`;
   standard library only in `python/katantra.py` (quickjs-ng optional) and `tools/vendor.py`.
+- `texts/` holds 32,000 sentences the rules must make as they are written (its README). `npm run texts` checks them; where a change is
+  meant, `npm run texts -- --write`, and read what moved. A lexeme renamed is renamed there too. What an engine or a rule change does
+  to words and sentences no file pins: `npm run changes`, before every pull request that has one; say in its body what it showed.
 - The vectors are the contract. New behaviour gets a vector; never change one to make an engine pass.
 - A change old engines would misread raises `FORMAT` (engine/src/grammar.ts) and `spec/README.md` says how.
 - A word the tables should not have: mend the grammar. Only where that must wait, name it in `tables.yaml` with why.
@@ -68,13 +71,16 @@ As in Nabu (the owner, 2026-12-29).
     branch by branch, and push each by itself, lowest first. Never rebase or force-push a pushed branch.
   - Straight onto `main` only for a good reason, said in the body.
   - `Closes #N` fires only for the lowest: close the others' issues by hand once merged, with a comment naming the pull request.
-- **A draft is not ready to merge.** Take one out of draft only when you would be comfortable with it merged, and that includes
-  what Nabu's tests make of it: run them on it (Nabu's `packages/katantra` at its head), and where Nabu must change too, have that
-  pull request ready there, linked. Nabu's names a commit of this `main`, so it stays a draft until this one is merged.
+- **A draft is not ready to merge.** Take one out of draft as soon as `npm test` passes and you have read what `npm run changes` shows:
+  that is what decides here, and it never waits for Nabu. Nabu's pull request waits for this one, since it names a commit of this
+  `main`; a wait both ways is a circle (the owner, 2026-12-30). Where Nabu must change too (a lexeme renamed, a `FORMAT`), open that pull
+  request there as a draft, link the two, and say here what it needs.
 - Watch one you opened until it is merged or closed, and mend what its CI finds with a new commit.
 
 ## Commands
-- `npm test`: everything (about 80 s). Alone: `npm run typecheck | check | vectors | notes -- --check | build`.
+- `npm test`: everything (about two minutes). Alone: `npm run typecheck | check | vectors | texts | notes -- --check | build`.
+- `npm run changes [-- --since <commit>] [lang]`: what the rules made there and make here, and what differs. Minutes for every
+  language, seconds for one.
 - `npm run neighbours [lang]`: where a lexeme's form is chosen by another lexeme of its word (Nabu's ADR 0167: none should be; #9).
   `tools/neighbours.json` has each language's count, which may only fall; after a conversion, `npm run neighbours -- --write`.
 - `npm run codegen`: engine/src/generated from schemas/, after a change there. CI checks it; `npm test` does not.

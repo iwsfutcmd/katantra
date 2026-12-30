@@ -1,0 +1,6190 @@
+% The sentences and stories of Nabu's course bar: CC BY-SA 4.0.
+% Written by Nabu's `nabu texts`, then `npm run texts -- --write` here.
+
+# s.u01.1
+bar-Latn/moser: {Griaß} {di}!
+= griaß-di *griaß-di,acc
+
+# s.u01.2
+bar-Latn/moser: {Griaß} {enk}!
+= griaß-enk *griaß-enk,acc
+
+# s.u01.3
+bar-Latn/moser: {Servus}!
+= servus
+
+# s.u01.4
+bar-Latn/moser: {Pfiat} {di}!
+= pfiat-di *pfiat-di,acc
+
+# s.u01.5
+bar-Latn/moser: {Pfiat} {enk}!
+= pfiat-enk *pfiat-enk,acc
+
+# s.u01.6
+bar-Latn/moser: {Ciao}, {Lena}!
+= ciao *lena,sg,nom
+
+# s.u01.7
+bar-Latn/moser: {Servus}, {Lena}! {Griaß} {di}!
+= servus *lena,sg,nom griaß-di *griaß-di,acc
+
+# s.u01.8
+bar-Latn/moser: {Danke}!
+= danke
+
+# s.u01.9
+bar-Latn/moser: {Bitte}!
+= bitte
+
+# s.u01.10
+bar-Latn/moser: {Jo}, {bitte}.
+= jo bitte
+
+# s.u01.11
+bar-Latn/moser: {Na}, {danke}.
+= na danke
+
+# s.u01.12
+bar-Latn/moser: {Jo}, {danke}!
+= jo danke
+
+# s.u01.13
+bar-Latn/moser: {Guatn} {Morgn}!
+= *guatn-morgn,ms.obl guatn-morgn
+
+# s.u01.14
+bar-Latn/moser: {Guate} {Nocht}!
+= *guate-nocht,fs.dir guate-nocht
+
+# s.u01.15
+bar-Latn/moser: {Danke}, {Lena}!
+= danke *lena,sg,nom
+
+# s.u01.16
+bar-Latn/moser: {I} {hoaß} {Lena}.
+= *i,nom~2:nsubj *hoaßn,pres,1sg *lena,sg,nom
+
+# s.u01.17
+bar-Latn/moser: {Und} {du}?
+= und *du,nom
+
+# s.u01.18
+bar-Latn/moser: {Wia} {hoasch} {du}?
+= wia *hoaßn,pres,2sg *du,nom~2:nsubj
+
+# s.u01.19
+bar-Latn/moser: {I} {hoaß} {Giulia}.
+= *i,nom~2:nsubj *hoaßn,pres,1sg *giulia,sg,nom
+
+# s.u01.20
+bar-Latn/moser: {Du} {hoasch} {Hannes}?
+= *du,nom~2:nsubj *hoaßn,pres,2sg *hannes,sg,nom
+
+# s.u01.21
+bar-Latn/moser: {Jo}, {i} {hoaß} {Hannes}.
+= jo *i,nom~3:nsubj *hoaßn,pres,1sg *hannes,sg,nom
+
+# s.u01.22
+bar-Latn/moser: {Griaß} {di}, {i} {hoaß} {Lena}.
+= griaß-di *griaß-di,acc *i,nom~4:nsubj *hoaßn,pres,1sg *lena,sg,nom
+
+# s.u01.23
+bar-Latn/moser: {Wia} {geat's}?
+= wia *gian,pres,3sg,es.it,nom
+
+# s.u01.24
+bar-Latn/moser: {Guat}, {danke}.
+= guat danke
+
+# s.u01.25
+bar-Latn/moser: {Sehr} {guat}!
+= sehr guat
+
+# s.u01.26
+bar-Latn/moser: {Und} {dir}?
+= und *du,dat
+
+# s.u01.27
+bar-Latn/moser: {Mir} {a}.
+= *i,dat a.auch
+
+# s.u01.28
+bar-Latn/moser: {Wia} {geat's} {dir}?
+= wia *gian,pres,3sg,es.it,nom *du,dat
+
+# s.u01.29
+bar-Latn/moser: {Mir} {geat's} {guat}.
+= *i,dat *gian,pres,3sg,es.it,nom guat
+
+# s.u01.30
+bar-Latn/moser: {I} {bin} {Lena}.
+= *i,nom~2:nsubj *sein,pres,1sg *lena,sg,nom
+
+# s.u01.31
+bar-Latn/moser: {Wer} {bisch} {du}?
+= *wer,nom *sein,pres,2sg *du,nom~2:nsubj
+
+# s.u01.32
+bar-Latn/moser: {Wer} {isch} {des}?
+= *wer,nom *sein,pres,3sg *des,nom
+
+# s.u01.33
+bar-Latn/moser: {Des} {isch} {Giulia}.
+= *des,nom *sein,pres,3sg *giulia,sg,nom~2:nsubj
+
+# s.u01.34
+bar-Latn/moser: {Sie} {isch} {Giulia}.
+= *sie,nom~2:nsubj *sein,pres,3sg *giulia,sg,nom
+
+# s.u01.35
+bar-Latn/moser: {Er} {isch} {Luis}.
+= *er,nom~2:nsubj *sein,pres,3sg *luis,sg,nom
+
+# s.u01.36
+bar-Latn/moser: {Bisch} {du} {Hannes}?
+= *sein,pres,2sg *du,nom~1:nsubj *hannes,sg,nom
+
+# s.u01.37
+bar-Latn/moser: {Jo}, {des} {bin} {i}.
+= jo *des,nom *sein,pres,1sg *i,nom~3:nsubj
+
+# s.u01.38
+bar-Latn/moser: {Griaß} {Gott}!
+= griaß-gott griaß-gott
+
+# s.u01.39
+bar-Latn/moser: {Griaß} {Gott}, {Frau} {Pichler}!
+= griaß-gott griaß-gott *frau,sg,nom *pichler,sg,nom
+
+# s.u01.40
+bar-Latn/moser: {Wia} {hoaßn} {Sie}?
+= wia *hoaßn,pres,3pl *sie.formal,nom~2:nsubj
+
+# s.u01.41
+bar-Latn/moser: {Wia} {geat's} {Eana}, {Frau} {Pichler}?
+= wia *gian,pres,3sg,es.it,nom *sie.formal,dat *frau,sg,nom *pichler,sg,nom
+
+# s.u01.42
+bar-Latn/moser: {Danke}, {guat}. {Und} {Eana}?
+= danke guat und *sie.formal,dat
+
+# s.u01.43
+bar-Latn/moser: {Sein} {Sie} {di} {Frau} {Pichler}?
+= *sein,pres,3pl *sie.formal,nom~1:nsubj *der,fs.dir *frau,sg,nom *pichler,sg,nom
+
+# s.u01.44
+bar-Latn/moser: {Jo}, {i} {bin} {di} {Frau} {Pichler}.
+= jo *i,nom~3:nsubj *sein,pres,1sg *der,fs.dir *frau,sg,nom *pichler,sg,nom
+
+# s.u01.45
+bar-Latn/moser: {Pfiat} {enk}, {Frau} {Pichler}!
+= pfiat-enk *pfiat-enk,acc *frau,sg,nom *pichler,sg,nom
+
+# s.u01.46
+bar-Latn/moser: {Griaß} {Gott}, {Herr} {Gruber}!
+= griaß-gott griaß-gott *herr,sg,nom *gruber,sg,nom
+
+# s.u01.47
+bar-Latn/moser: {Wia} {geat's} {Eana}, {Herr} {Gruber}?
+= wia *gian,pres,3sg,es.it,nom *sie.formal,dat *herr,sg,nom *gruber,sg,nom
+
+# s.u01.48
+bar-Latn/moser: {Jo}, {i} {bin} {der} {Herr} {Gruber}.
+= jo *i,nom~3:nsubj *sein,pres,1sg *der,ms.nom *herr,sg,nom *gruber,sg,nom
+
+# s.u01.51
+bar-Latn/moser: {Wer} {isch} {Lena}?
+= *wer,nom *sein,pres,3sg *lena,sg,nom~2:nsubj
+
+# s.u01.52
+bar-Latn/moser: {Wer} {isch} {Luis}?
+= *wer,nom *sein,pres,3sg *luis,sg,nom~2:nsubj
+
+# bar.story.u01#0
+bar-Latn/moser: {Griaß} {di}! {I} {hoaß} {Lena}.
+= griaß-di *griaß-di,acc *i,nom~4:nsubj *hoaßn,pres,1sg *lena,sg,nom
+
+# bar.story.u01#1
+bar-Latn/moser: {Ciao}, {Lena}! {I} {bin} {Giulia}.
+= ciao *lena,sg,nom *i,nom~4:nsubj *sein,pres,1sg *giulia,sg,nom
+
+# bar.story.u01#2
+bar-Latn/moser: {Wia} {geat's} {dir}, {Giulia}?
+= wia *gian,pres,3sg,es.it,nom *du,dat *giulia,sg,nom
+
+# bar.story.u01#3
+bar-Latn/moser: {Guat}, {danke}. {Und} {dir}?
+= guat danke und *du,dat
+
+# bar.story.u01#6
+bar-Latn/moser: {Griaß} {Gott}! {Wer} {sein} {Sie}?
+= griaß-gott griaß-gott *wer,nom *sein,pres,3pl *sie.formal,nom~4:nsubj
+
+# bar.story.u01#7
+bar-Latn/moser: {Griaß} {Gott}! {I} {bin} {Giulia}.
+= griaß-gott griaß-gott *i,nom~4:nsubj *sein,pres,1sg *giulia,sg,nom
+
+# bar.story.u01#8
+bar-Latn/moser: {Griaß} {di}, {Giulia}! {I} {bin} {di} {Frau} {Pichler}.
+= griaß-di *griaß-di,acc *giulia,sg,nom *i,nom~5:nsubj *sein,pres,1sg *der,fs.dir *frau,sg,nom *pichler,sg,nom
+
+# bar.story.u01#10
+bar-Latn/moser: {Pfiat} {di}, {Lena}! {Pfiat} {di}, {Giulia}!
+= pfiat-di *pfiat-di,acc *lena,sg,nom pfiat-di *pfiat-di,acc *giulia,sg,nom
+
+# s.u02.1
+bar-Latn/moser: {Wo} {bisch} {du} {her}?
+= wo *sein,pres,2sg *du,nom~2:nsubj her
+
+# s.u02.2
+bar-Latn/moser: {I} {bin} {va} {Bozn}.
+= *i,nom~2:nsubj *sein,pres,1sg va *bozn,sg,dat
+
+# s.u02.3
+bar-Latn/moser: {Hannes} {isch} {va} {Meran}.
+= *hannes,sg,nom~2:nsubj *sein,pres,3sg va *meran,sg,dat
+
+# s.u02.4
+bar-Latn/moser: {Bisch} {du} {va} {Brixn}?
+= *sein,pres,2sg *du,nom~1:nsubj va *brixn,sg,dat
+
+# s.u02.5
+bar-Latn/moser: {Na}, {i} {bin} {va} {Bozn}.
+= na *i,nom~3:nsubj *sein,pres,1sg va *bozn,sg,dat
+
+# s.u02.6
+bar-Latn/moser: {Wo} {isch} {Giulia} {her}?
+= wo *sein,pres,3sg *giulia,sg,nom~2:nsubj her
+
+# s.u02.7
+bar-Latn/moser: {Sie} {isch} {a} {va} {Bozn}.
+= *sie,nom~2:nsubj *sein,pres,3sg a.auch va *bozn,sg,dat
+
+# s.u02.8
+bar-Latn/moser: {I} {bin} {va} {Sidtirol}.
+= *i,nom~2:nsubj *sein,pres,1sg va *sidtirol,sg,dat
+
+# s.u02.9
+bar-Latn/moser: {Mir} {sein} {va} {Bozn}.
+= *mir,nom~2:nsubj *sein,pres,1pl va *bozn,sg,dat
+
+# s.u02.10
+bar-Latn/moser: {Wo} {seids} {es} {her}?
+= wo *sein,pres,2pl *es,nom~2:nsubj her
+
+# s.u02.11
+bar-Latn/moser: {Seids} {es} {va} {Meran}?
+= *sein,pres,2pl *es,nom~1:nsubj va *meran,sg,dat
+
+# s.u02.12
+bar-Latn/moser: {Jo}, {mir} {sein} {va} {Meran}.
+= jo *mir,nom~3:nsubj *sein,pres,1pl va *meran,sg,dat
+
+# s.u02.13
+bar-Latn/moser: {Sie} {sein} {va} {Innsbruck}.
+= *sie.pl,nom~2:nsubj *sein,pres,3pl va *innsbruck,sg,dat
+
+# s.u02.14
+bar-Latn/moser: {Mir} {sein} {olle} {va} {Sidtirol}.
+= *mir,nom~2:nsubj *sein,pres,1pl *olle,pl,nom va *sidtirol,sg,dat
+
+# s.u02.15
+bar-Latn/moser: {Er} {isch} {va} {Wien}.
+= *er,nom~2:nsubj *sein,pres,3sg va *wien,sg,dat
+
+# s.u02.16
+bar-Latn/moser: {I} {red} {deitsch}.
+= *i,nom~2:nsubj *redn,pres,1sg deitsch
+
+# s.u02.17
+bar-Latn/moser: {Redsch} {du} {walsch}?
+= *redn,pres,2sg *du,nom~1:nsubj walsch
+
+# s.u02.18
+bar-Latn/moser: {Jo}, {a} {bissl}.
+= jo a-bissl a-bissl
+
+# s.u02.19
+bar-Latn/moser: {Giulia} {redt} {walsch} {und} {deitsch}.
+= *giulia,sg,nom~2:nsubj *redn,pres,3sg walsch und deitsch
+
+# s.u02.20
+bar-Latn/moser: {I} {red} {lei} {a} {bissl} {englisch}.
+= *i,nom~2:nsubj *redn,pres,1sg lei a-bissl a-bissl englisch
+
+# s.u02.21
+bar-Latn/moser: {Redsch} {du} {italienisch}?
+= *redn,pres,2sg *du,nom~1:nsubj italienisch
+
+# s.u02.22
+bar-Latn/moser: {I} {red} {deitsch}, {ober} {nit} {englisch}.
+= *i,nom~2:nsubj *redn,pres,1sg deitsch ober nit englisch
+
+# s.u02.23
+bar-Latn/moser: {Redts} {es} {englisch}?
+= *redn,pres,2pl *es,nom~1:nsubj englisch
+
+# s.u02.24
+bar-Latn/moser: {Mir} {redn} {Dialekt}.
+= *mir,nom~2:nsubj *redn,pres,1pl *dialekt,sg,acc
+
+# s.u02.25
+bar-Latn/moser: {I} {versteah} {nit}.
+= *i,nom~2:nsubj *versteahn,pres,1sg nit
+
+# s.u02.26
+bar-Latn/moser: {Versteahsch} {du} {mi}?
+= *versteahn,pres,2sg *du,nom~1:nsubj *i,acc
+
+# s.u02.27
+bar-Latn/moser: {Na}, {i} {versteah} {di} {nit}.
+= na *i,nom~3:nsubj *versteahn,pres,1sg *du,acc nit
+
+# s.u02.28
+bar-Latn/moser: {Des} {isch} {nit} {deitsch}, {des} {isch} {Dialekt}.
+= *des,nom>2:nsubj *sein,pres,3sg nit deitsch *des,nom>6:nsubj *sein,pres,3sg *dialekt,sg,nom>6:xcomp
+
+# s.u02.29
+bar-Latn/moser: {Giulia} {lernt} {Dialekt}.
+= *giulia,sg,nom~2:nsubj *lernen,pres,3sg *dialekt,sg,acc~2:obj
+
+# s.u02.30
+bar-Latn/moser: {I} {versteah} {nit} {viel}.
+= *i,nom~2:nsubj *versteahn,pres,1sg nit viel
+
+# s.u02.31
+bar-Latn/moser: {Dialekt} {isch} {a} {a} {Sproch}.
+= *dialekt,sg,nom~2:nsubj *sein,pres,3sg a.auch *a,fs.dir *sproch,sg,nom~2:xcomp
+
+# s.u02.32
+bar-Latn/moser: {I} {wohn} {in} {Bozn}.
+= *i,nom~2:nsubj *wohnen,pres,1sg in *bozn,sg,dat
+
+# s.u02.33
+bar-Latn/moser: {Wo} {wohnsch} {du}?
+= wo *wohnen,pres,2sg *du,nom~2:nsubj
+
+# s.u02.34
+bar-Latn/moser: {Hannes} {wohnt} {in} {Innsbruck}.
+= *hannes,sg,nom~2:nsubj *wohnen,pres,3sg in *innsbruck,sg,dat
+
+# s.u02.35
+bar-Latn/moser: {Mir} {wohnen} {do}.
+= *mir,nom~2:nsubj *wohnen,pres,1pl do
+
+# s.u02.36
+bar-Latn/moser: {Wohnsch} {du} {a} {do}?
+= *wohnen,pres,2sg *du,nom~1:nsubj a.auch do
+
+# s.u02.37
+bar-Latn/moser: {Na}, {i} {wohn} {dert}.
+= na *i,nom~3:nsubj *wohnen,pres,1sg dert
+
+# s.u02.38
+bar-Latn/moser: {Sidtirol} {isch} {in} {Italien}.
+= *sidtirol,sg,nom~2:nsubj *sein,pres,3sg in *italien,sg,dat
+
+# s.u02.39
+bar-Latn/moser: {Giulia} {wohnt} {a} {in} {Bozn}.
+= *giulia,sg,nom~2:nsubj *wohnen,pres,3sg a.auch in *bozn,sg,dat
+
+# s.u02.41
+bar-Latn/moser: {Er} {isch} {dert}.
+= *er,nom~2:nsubj *sein,pres,3sg dert
+
+# s.u02.42
+bar-Latn/moser: {Mir} {sein} {dert}.
+= *mir,nom~2:nsubj *sein,pres,1pl dert
+
+# s.u02.46
+bar-Latn/moser: {I} {bin} {in} {Bozn}.
+= *i,nom~2:nsubj *sein,pres,1sg in *bozn,sg,dat
+
+# s.u02.47
+bar-Latn/moser: {I} {bin} {in} {Brixn}.
+= *i,nom~2:nsubj *sein,pres,1sg in *brixn,sg,dat
+
+# s.u02.48
+bar-Latn/moser: {I} {bin} {in} {Innsbruck}.
+= *i,nom~2:nsubj *sein,pres,1sg in *innsbruck,sg,dat
+
+# s.u02.49
+bar-Latn/moser: {Lena} {isch} {do}, {ober} {Hannes} {isch} {nit} {do}.
+= *lena,sg,nom>2:nsubj *sein,pres,3sg do ober *hannes,sg,nom>6:nsubj *sein,pres,3sg nit do
+
+# s.u02.50
+bar-Latn/moser: {Lena} {isch} {do}, {ober} {Giulia} {isch} {nit} {do}.
+= *lena,sg,nom>2:nsubj *sein,pres,3sg do ober *giulia,sg,nom>6:nsubj *sein,pres,3sg nit do
+
+# s.u02.51
+bar-Latn/moser: {Hannes} {isch} {do}, {ober} {Lena} {isch} {nit} {do}.
+= *hannes,sg,nom>2:nsubj *sein,pres,3sg do ober *lena,sg,nom>6:nsubj *sein,pres,3sg nit do
+
+# s.u02.52
+bar-Latn/moser: {Lena} {und} {Hannes} {sein} {do}.
+= *lena,sg,nom und *hannes,sg,nom *sein,pres,3pl do
+
+# s.u02.53
+bar-Latn/moser: {Lena} {und} {Giulia} {sein} {do}.
+= *lena,sg,nom und *giulia,sg,nom *sein,pres,3pl do
+
+# s.u02.54
+bar-Latn/moser: {Hannes} {und} {Lena} {sein} {do}.
+= *hannes,sg,nom und *lena,sg,nom *sein,pres,3pl do
+
+# s.u02.56
+bar-Latn/moser: {I} {bin} {va} {Brixn}.
+= *i,nom~2:nsubj *sein,pres,1sg va *brixn,sg,dat
+
+# s.u02.57
+bar-Latn/moser: {I} {bin} {va} {Innsbruck}.
+= *i,nom~2:nsubj *sein,pres,1sg va *innsbruck,sg,dat
+
+# s.u02.59
+bar-Latn/moser: {Wo} {isch} {Luis}?
+= wo *sein,pres,3sg *luis,sg,nom~2:nsubj
+
+# s.u02.60
+bar-Latn/moser: {I} {versteah} {des}.
+= *i,nom~2:nsubj *versteahn,pres,1sg *des,acc
+
+# s.u02.61
+bar-Latn/moser: {Du} {versteahsch} {des}.
+= *du,nom~2:nsubj *versteahn,pres,2sg *des,acc
+
+# s.u02.62
+bar-Latn/moser: {Er} {versteaht} {des}.
+= *er,nom~2:nsubj *versteahn,pres,3sg *des,acc
+
+# s.u02.63
+bar-Latn/moser: {Sie} {versteaht} {des}.
+= *sie,nom~2:nsubj *versteahn,pres,3sg *des,acc
+
+# s.u02.64
+bar-Latn/moser: {Mir} {versteahn} {des}.
+= *mir,nom~2:nsubj *versteahn,pres,1pl *des,acc
+
+# s.u02.65
+bar-Latn/moser: {Es} {versteahts} {des}.
+= *es,nom~2:nsubj *versteahn,pres,2pl *des,acc
+
+# s.u02.66
+bar-Latn/moser: {Sie} {versteahn} {des}.
+= *sie.pl,nom~2:nsubj *versteahn,pres,3pl *des,acc
+
+# bar.story.u02#0
+bar-Latn/moser: {Servus}, {Lena}! {Wer} {isch} {des}?
+= servus *lena,sg,nom~4:nsubj *wer,nom *sein,pres,3sg *des,nom
+
+# bar.story.u02#2
+bar-Latn/moser: {Griaß} {di}, {Giulia}! {I} {bin} {Luis}.
+= griaß-di *griaß-di,acc *giulia,sg,nom *i,nom~5:nsubj *sein,pres,1sg *luis,sg,nom
+
+# bar.story.u02#6
+bar-Latn/moser: {Redsch} {du} {deitsch}?
+= *redn,pres,2sg *du,nom~1:nsubj deitsch
+
+# bar.story.u02#7
+bar-Latn/moser: {Jo}, {ober} {i} {red} {lei} {a} {bissl} {Dialekt}.
+= jo ober *i,nom~4:nsubj *redn,pres,1sg lei a-bissl a-bissl *dialekt,sg,acc
+
+# bar.story.u02#8
+bar-Latn/moser: {Mir} {redn} {olle} {Dialekt} {do}.
+= *mir,nom~2:nsubj *redn,pres,1pl *olle,pl,nom *dialekt,sg,nom do
+
+# bar.story.u02#10
+bar-Latn/moser: {Sie} {lernt} {Dialekt}.
+= *sie,nom~2:nsubj *lernen,pres,3sg *dialekt,sg,acc~2:obj
+
+# bar.story.u02#11
+bar-Latn/moser: {Guat}! {Pfiat} {enk}!
+= guat pfiat-enk *pfiat-enk,acc
+
+# s.u03.1
+bar-Latn/moser: {Des} {isch} {mei} {Familie}.
+= *des,nom *sein,pres,3sg *mei,fs.dir *familie,sg,nom~2:nsubj
+
+# s.u03.2
+bar-Latn/moser: {Des} {isch} {mei} {Mamme}.
+= *des,nom *sein,pres,3sg *mei,fs.dir *mamme,sg,nom~2:nsubj
+
+# s.u03.3
+bar-Latn/moser: {Und} {des} {isch} {mei} {Tatte}.
+= und *des,nom *sein,pres,3sg *mei,ms.nom *tatte,sg,nom~3:nsubj
+
+# s.u03.4
+bar-Latn/moser: {Hannes} {isch} {mei} {Bruader}.
+= *hannes,sg,nom~2:nsubj *sein,pres,3sg *mei,ms.nom *bruader,sg,nom~2:xcomp
+
+# s.u03.5
+bar-Latn/moser: {Wo} {isch} {dei} {Schwester}?
+= wo *sein,pres,3sg *dei,fs.dir *schwester,sg,nom~2:nsubj
+
+# s.u03.6
+bar-Latn/moser: {Mei} {Schwester} {wohnt} {in} {Innsbruck}.
+= *mei,fs.dir *schwester,sg,nom~3:nsubj *wohnen,pres,3sg in *innsbruck,sg,dat
+
+# s.u03.7
+bar-Latn/moser: {Dei} {Bruader} {isch} {va} {Meran}?
+= *dei,ms.nom *bruader,sg,nom~3:nsubj *sein,pres,3sg va *meran,sg,dat
+
+# s.u03.8
+bar-Latn/moser: {Wo} {wohnt} {dei} {Familie}?
+= wo *wohnen,pres,3sg *dei,fs.dir *familie,sg,acc
+
+# s.u03.9
+bar-Latn/moser: {I} {hon} {an} {Bruader}.
+= *i,nom~2:nsubj *hobm,pres,1sg *a,ms.obl *bruader,sg,acc~2:obj
+
+# s.u03.10
+bar-Latn/moser: {Hosch} {du} {Kinder}?
+= *hobm,pres,2sg *du,nom~1:nsubj *kind,pl,acc~1:obj
+
+# s.u03.11
+bar-Latn/moser: {Jo}, {i} {hon} {zwoa} {Kinder}.
+= jo *i,nom~3:nsubj *hobm,pres,1sg zwoa *kind,pl,acc~3:obj
+
+# s.u03.12
+bar-Latn/moser: {Na}, {i} {hon} {koane} {Kinder}.
+= na *i,nom~3:nsubj *hobm,pres,1sg *koan,pl,acc *kind,pl,acc~3:obj
+
+# s.u03.13
+bar-Latn/moser: {Lena} {hot} {an} {Bruader} {und} {a} {Schwester}.
+= *lena,sg,nom~2:nsubj *hobm,pres,3sg *a,ms.obl *bruader,sg,acc und *a,fs.dir *schwester,sg,acc
+
+# s.u03.14
+bar-Latn/moser: {Mir} {hobm} {drei} {Kinder}.
+= *mir,nom~2:nsubj *hobm,pres,1pl drei *kind,pl,acc~2:obj
+
+# s.u03.15
+bar-Latn/moser: {Hobts} {es} {Kinder}?
+= *hobm,pres,2pl *es,nom~1:nsubj *kind,pl,acc~1:obj
+
+# s.u03.16
+bar-Latn/moser: {Sie} {hobm} {a} {Kind}.
+= *sie.pl,nom~2:nsubj *hobm,pres,3pl *a,ns.dir *kind,sg,acc~2:obj
+
+# s.u03.17
+bar-Latn/moser: {Giulia} {hot} {koan} {Bruader}.
+= *giulia,sg,nom~2:nsubj *hobm,pres,3sg *koan,ms.obl *bruader,sg,acc~2:obj
+
+# s.u03.18
+bar-Latn/moser: {Mei} {Oma} {isch} {olt}.
+= *mei,fs.dir *oma,sg,nom~3:nsubj *sein,pres,3sg olt
+
+# s.u03.19
+bar-Latn/moser: {Wia} {olt} {bisch} {du}?
+= wia olt *sein,pres,2sg *du,nom~3:nsubj
+
+# s.u03.20
+bar-Latn/moser: {I} {bin} {nein} {Johr} {olt}.
+= *i,nom~2:nsubj *sein,pres,1sg nein *johr,pl,acc olt
+
+# s.u03.21
+bar-Latn/moser: {Der} {Opa} {isch} {sehr} {olt}.
+= *der,ms.nom *opa,sg,nom~3:nsubj *sein,pres,3sg sehr olt
+
+# s.u03.22
+bar-Latn/moser: {Giulia} {isch} {nou} {jung}.
+= *giulia,sg,nom~2:nsubj *sein,pres,3sg nou jung
+
+# s.u03.23
+bar-Latn/moser: {Wia} {olt} {isch} {dei} {Oma}?
+= wia olt *sein,pres,3sg *dei,fs.dir *oma,sg,nom~3:nsubj
+
+# s.u03.24
+bar-Latn/moser: {Mei} {Opa} {isch} {nou} {nit} {olt}.
+= *mei,ms.nom *opa,sg,nom~3:nsubj *sein,pres,3sg nou nit olt
+
+# s.u03.25
+bar-Latn/moser: {'s} {Kind} {isch} {zehn} {Johr} {olt}.
+= *der,ns.dir *kind,sg,nom~3:nsubj *sein,pres,3sg zehn *johr,pl,acc olt
+
+# s.u03.26
+bar-Latn/moser: {Der} {Bua} {hoaßt} {Flori}.
+= *der,ms.nom *bua,sg,nom~3:nsubj *hoaßn,pres,3sg *flori,sg,nom~3:xcomp
+
+# s.u03.27
+bar-Latn/moser: {Flori} {isch} {a} {Bua}.
+= *flori,sg,nom~2:nsubj *sein,pres,3sg *a,ms.nom *bua,sg,nom~2:xcomp
+
+# s.u03.28
+bar-Latn/moser: {'s} {Madl} {hoaßt} {Lena}.
+= *der,ns.dir *madl,sg,nom~3:nsubj *hoaßn,pres,3sg *lena,sg,nom~3:xcomp
+
+# s.u03.29
+bar-Latn/moser: {Sei} {Schwester} {isch} {a} {liabs} {Madl}.
+= *sei,fs.dir *schwester,sg,nom~3:nsubj *sein,pres,3sg *a,ns.dir *liab,ns.dir *madl,sg,nom~3:xcomp
+
+# s.u03.30
+bar-Latn/moser: {Ihr} {Bruader} {isch} {a} {groaßer} {Bua}.
+= *ihr.poss,ms.nom *bruader,sg,nom~3:nsubj *sein,pres,3sg *a,ms.nom *groaß,ms.nom *bua,sg,nom~3:xcomp
+
+# s.u03.31
+bar-Latn/moser: {Mir} {hobm} {zwoa} {Buabm} {und} {a} {Madl}.
+= *mir,nom~2:nsubj *hobm,pres,1pl zwoa *bua,pl,acc und *a,ns.dir *madl,sg,acc
+
+# s.u03.32
+bar-Latn/moser: {Wia} {hoaßt} {dei} {Bua}?
+= wia *hoaßn,pres,3sg *dei,ms.nom *bua,sg,nom~2:nsubj
+
+# s.u03.33
+bar-Latn/moser: {Wo} {isch} {sei} {Mamme}?
+= wo *sein,pres,3sg *sei,fs.dir *mamme,sg,nom~2:nsubj
+
+# s.u03.34
+bar-Latn/moser: {Di} {Leit} {do} {sein} {liab}.
+= *der,pl,nom *leit,pl,nom~4:nsubj do *sein,pres,3pl liab
+
+# s.u03.35
+bar-Latn/moser: {Mei} {Familie} {isch} {groaß}.
+= *mei,fs.dir *familie,sg,nom~3:nsubj *sein,pres,3sg groaß
+
+# s.u03.36
+bar-Latn/moser: {Mei} {Schwester} {isch} {verheiratet}.
+= *mei,fs.dir *schwester,sg,nom~3:nsubj *sein,pres,3sg verheiratet
+
+# s.u03.37
+bar-Latn/moser: {Bisch} {du} {verheiratet}?
+= *sein,pres,2sg *du,nom~1:nsubj verheiratet
+
+# s.u03.38
+bar-Latn/moser: {Flori} {isch} {nou} {kloan}.
+= *flori,sg,nom~2:nsubj *sein,pres,3sg nou kloan
+
+# s.u03.39
+bar-Latn/moser: {Mei} {Oma} {isch} {a} {liabe} {Frau}.
+= *mei,fs.dir *oma,sg,nom~3:nsubj *sein,pres,3sg *a,fs.dir *liab,fs.dir *frau,sg,nom~3:xcomp
+
+# s.u03.40
+bar-Latn/moser: {Di} {Kinder} {sein} {groaß}.
+= *der,pl,nom *kind,pl,nom~3:nsubj *sein,pres,3pl groaß
+
+# s.u03.42
+bar-Latn/moser: {Dei} {Oma} {isch} {do}.
+= *dei,fs.dir *oma,sg,nom~3:nsubj *sein,pres,3sg do
+
+# s.u03.43
+bar-Latn/moser: {Dei} {Kind} {isch} {do}.
+= *dei,ns.dir *kind,sg,nom~3:nsubj *sein,pres,3sg do
+
+# s.u03.44
+bar-Latn/moser: {Ihr} {Tatte} {isch} {do}.
+= *ihr.poss,ms.nom *tatte,sg,nom~3:nsubj *sein,pres,3sg do
+
+# s.u03.45
+bar-Latn/moser: {Ihr} {Oma} {isch} {do}.
+= *ihr.poss,fs.dir *oma,sg,nom~3:nsubj *sein,pres,3sg do
+
+# s.u03.46
+bar-Latn/moser: {Ihr} {Kind} {isch} {do}.
+= *ihr.poss,ns.dir *kind,sg,nom~3:nsubj *sein,pres,3sg do
+
+# s.u03.47
+bar-Latn/moser: {Mei} {Tatte} {isch} {do}.
+= *mei,ms.nom *tatte,sg,nom~3:nsubj *sein,pres,3sg do
+
+# s.u03.48
+bar-Latn/moser: {Mei} {Oma} {isch} {do}.
+= *mei,fs.dir *oma,sg,nom~3:nsubj *sein,pres,3sg do
+
+# s.u03.49
+bar-Latn/moser: {Mei} {Kind} {isch} {do}.
+= *mei,ns.dir *kind,sg,nom~3:nsubj *sein,pres,3sg do
+
+# s.u03.51
+bar-Latn/moser: {Di} {Kinder} {sein} {dert}.
+= *der,pl,nom *kind,pl,nom~3:nsubj *sein,pres,3pl dert
+
+# s.u03.52
+bar-Latn/moser: {Sei} {Tatte} {isch} {do}.
+= *sei,ms.nom *tatte,sg,nom~3:nsubj *sein,pres,3sg do
+
+# s.u03.53
+bar-Latn/moser: {Sei} {Oma} {isch} {do}.
+= *sei,fs.dir *oma,sg,nom~3:nsubj *sein,pres,3sg do
+
+# s.u03.54
+bar-Latn/moser: {Sei} {Kind} {isch} {do}.
+= *sei,ns.dir *kind,sg,nom~3:nsubj *sein,pres,3sg do
+
+# s.u03.55
+bar-Latn/moser: {Wer} {isch} {Flori}?
+= *wer,nom *sein,pres,3sg *flori,sg,nom~2:nsubj
+
+# s.u03.56
+bar-Latn/moser: {Wo} {isch} {Flori}?
+= wo *sein,pres,3sg *flori,sg,nom~2:nsubj
+
+# s.u03.60
+bar-Latn/moser: {Des} {isch} {a} {liabe} {Oma}.
+= *des,nom *sein,pres,3sg *a,fs.dir *liab,fs.dir *oma,sg,nom~2:nsubj
+
+# s.u03.61
+bar-Latn/moser: {I} {hon} {a} {liabe} {Oma}.
+= *i,nom~2:nsubj *hobm,pres,1sg *a,fs.dir *liab,fs.dir *oma,sg,acc~2:obj
+
+# s.u03.63
+bar-Latn/moser: {Mir} {hobm} {koane} {liabe} {Oma}.
+= *mir,nom~2:nsubj *hobm,pres,1pl *koan,fs.dir *liab,fs.dir *oma,sg,acc~2:obj
+
+# s.u03.64
+bar-Latn/moser: {Des} {isch} {a} {liabs} {Kind}.
+= *des,nom *sein,pres,3sg *a,ns.dir *liab,ns.dir *kind,sg,nom~2:nsubj
+
+# s.u03.65
+bar-Latn/moser: {I} {hon} {a} {liabs} {Kind}.
+= *i,nom~2:nsubj *hobm,pres,1sg *a,ns.dir *liab,ns.dir *kind,sg,acc~2:obj
+
+# s.u03.67
+bar-Latn/moser: {Mir} {hobm} {koan} {liabs} {Kind}.
+= *mir,nom~2:nsubj *hobm,pres,1pl *koan,ns.dir *liab,ns.dir *kind,sg,acc~2:obj
+
+# s.u03.68
+bar-Latn/moser: {Meine} {Kinder} {sein} {do}.
+= *mei,pl,nom *kind,pl,nom~3:nsubj *sein,pres,3pl do
+
+# s.u03.69
+bar-Latn/moser: {Deine} {Kinder} {sein} {do}.
+= *dei,pl,nom *kind,pl,nom~3:nsubj *sein,pres,3pl do
+
+# s.u03.70
+bar-Latn/moser: {Seine} {Kinder} {sein} {do}.
+= *sei,pl,nom *kind,pl,nom~3:nsubj *sein,pres,3pl do
+
+# s.u03.71
+bar-Latn/moser: {Di} {Briader} {wohnen} {in} {Bozn}.
+= *der,pl,nom *bruader,pl,nom~3:nsubj *wohnen,pres,3pl in *bozn,sg,dat
+
+# bar.story.u03#2
+bar-Latn/moser: {Des} {isch} {mei} {Mamme}, {und} {des} {isch} {mei} {Tatte}.
+= *des,nom>2:nsubj *sein,pres,3sg *mei,fs.dir *mamme,sg,nom>2:xcomp und *des,nom>7:nsubj *sein,pres,3sg *mei,ms.nom *tatte,sg,nom>7:xcomp
+
+# bar.story.u03#3
+bar-Latn/moser: {Und} {der} {Bua}?
+= und *der,ms.nom *bua,sg,nom
+
+# bar.story.u03#4
+bar-Latn/moser: {Des} {isch} {mei} {Bruader}, {der} {Hannes}.
+= *des,nom>2:nsubj *sein,pres,3sg *mei,ms.nom *bruader,sg,nom>2:xcomp *der,ms.nom *hannes,sg,nom
+
+# bar.story.u03#6
+bar-Latn/moser: {Wia} {olt} {isch} {er}?
+= wia olt *sein,pres,3sg *er,nom~3:nsubj
+
+# bar.story.u03#7
+bar-Latn/moser: {Er} {isch} {nou} {jung}.
+= *er,nom~2:nsubj *sein,pres,3sg nou jung
+
+# bar.story.u03#8
+bar-Latn/moser: {Und} {wer} {isch} {di} {olte} {Frau}?
+= und *wer,nom *sein,pres,3sg *der,fs.dir *olt,fn.dir.def *frau,sg,nom~3:nsubj
+
+# bar.story.u03#9
+bar-Latn/moser: {Des} {isch} {mei} {Oma}. {Sie} {isch} {sehr} {liab}.
+= *des,nom>2:nsubj *sein,pres,3sg *mei,fs.dir *oma,sg,nom>2:xcomp *sie,acc>6:nsubj *sein,pres,3sg sehr liab
+
+# bar.story.u03#10
+bar-Latn/moser: {Hosch} {du} {a} {Schwester}?
+= *hobm,pres,2sg *du,nom~1:nsubj *a,fs.dir *schwester,sg,acc~1:obj
+
+# bar.story.u03#11
+bar-Latn/moser: {Na}, {i} {hon} {koane} {Schwester}.
+= na *i,nom~3:nsubj *hobm,pres,1sg *koan,fs.dir *schwester,sg,acc~3:obj
+
+# s.u04.1
+bar-Latn/moser: {I} {iss} {Brot}.
+= *i,nom~2:nsubj *essn,pres,1sg *brot,sg,acc~2:obj
+
+# s.u04.2
+bar-Latn/moser: {Du} {trinksch} {Wosser}.
+= *du,nom~2:nsubj *trinkn,pres,2sg *wosser,sg,acc~2:obj
+
+# s.u04.3
+bar-Latn/moser: {Er} {trinkt} {an} {Kaffee}.
+= *er,nom~2:nsubj *trinkn,pres,3sg *a,ms.obl *kaffee,sg,acc~2:obj
+
+# s.u04.4
+bar-Latn/moser: {Mir} {essn} {Brot} {und} {trinkn} {Milch}.
+= *mir,nom>2:nsubj *essn,pres,1pl *brot,sg,acc~2:obj und *trinkn,pres,1pl *milch,sg,acc~5:obj
+
+# s.u04.5
+bar-Latn/moser: {Wos} {trinksch} {du}?
+= *wos,acc *trinkn,pres,2sg *du,nom~2:nsubj
+
+# s.u04.6
+bar-Latn/moser: {I} {trink} {a} {Wosser}.
+= *i,nom~2:nsubj *trinkn,pres,1sg *a,ns.dir *wosser,sg,acc~2:obj
+
+# s.u04.7
+bar-Latn/moser: {Wos} {essts} {es}?
+= *wos,acc *essn,pres,2pl *es,nom~2:nsubj
+
+# s.u04.8
+bar-Latn/moser: {Giulia} {trinkt} {Kaffee} {mit} {Milch}.
+= *giulia,sg,nom~2:nsubj *trinkn,pres,3sg *kaffee,sg,acc~2:obj mit *milch,sg,dat
+
+# s.u04.9
+bar-Latn/moser: {Mir} {essn} {Marende}.
+= *mir,nom~2:nsubj *essn,pres,1pl *marende,sg,acc~2:obj
+
+# s.u04.10
+bar-Latn/moser: {Do} {isch} {Speck}, {Kas} {und} {Brot}.
+= do *sein,pres,3sg *speck,sg,nom *kas,sg,nom und *brot,sg,nom
+
+# s.u04.11
+bar-Latn/moser: {Der} {Speck} {isch} {va} {Sidtirol}.
+= *der,ms.nom *speck,sg,nom~3:nsubj *sein,pres,3sg va *sidtirol,sg,dat
+
+# s.u04.12
+bar-Latn/moser: {Der} {Kas} {isch} {guat}.
+= *der,ms.nom *kas,sg,nom~3:nsubj *sein,pres,3sg guat
+
+# s.u04.13
+bar-Latn/moser: {Mei} {Tatte} {trinkt} {a} {Bier}.
+= *mei,ms.nom *tatte,sg,nom~3:nsubj *trinkn,pres,3sg *a,ns.dir *bier,sg,acc~3:obj
+
+# s.u04.14
+bar-Latn/moser: {Der} {Wein} {isch} {a} {va} {Sidtirol}.
+= *der,ms.nom *wein,sg,nom~3:nsubj *sein,pres,3sg a.auch va *sidtirol,sg,dat
+
+# s.u04.15
+bar-Latn/moser: {Trinksch} {du} {Wein} {oder} {Bier}?
+= *trinkn,pres,2sg *du,nom~1:nsubj *wein,sg,acc oder *bier,sg,acc
+
+# s.u04.16
+bar-Latn/moser: {Des} {isch} {Schittlbrot}.
+= *des,nom *sein,pres,3sg *schittlbrot,sg,nom~2:nsubj
+
+# s.u04.17
+bar-Latn/moser: {Mir} {essn} {Speck}, {Kas} {und} {Schittlbrot}.
+= *mir,nom~2:nsubj *essn,pres,1pl *speck,sg,acc *kas,sg,nom und *schittlbrot,sg,acc
+
+# s.u04.18
+bar-Latn/moser: {I} {mog} {Knedl}.
+= *i,nom~2:nsubj *megn,pres,1sg *knedl,pl,acc~2:obj
+
+# s.u04.19
+bar-Latn/moser: {Mogsch} {du} {Kas}?
+= *megn,pres,2sg *du,nom~1:nsubj *kas,sg,acc~1:obj
+
+# s.u04.20
+bar-Latn/moser: {Jo}, {i} {mog} {Kas}.
+= jo *i,nom~3:nsubj *megn,pres,1sg *kas,sg,acc~3:obj
+
+# s.u04.21
+bar-Latn/moser: {I} {iss} {gearn} {Epfl}.
+= *i,nom~2:nsubj *essn,pres,1sg gearn *apfl,pl,acc~2:obj
+
+# s.u04.22
+bar-Latn/moser: {Di} {Kinder} {megn} {koane} {Suppe}.
+= *der,pl,nom *kind,pl,nom~3:nsubj *megn,pres,3pl *koan,fs.dir *suppe,sg,acc~3:obj
+
+# s.u04.23
+bar-Latn/moser: {Trinksch} {du} {liaber} {Wein} {oder} {Wosser}?
+= *trinkn,pres,2sg *du,nom~1:nsubj liaber *wein,sg,acc oder *wosser,sg,acc
+
+# s.u04.24
+bar-Latn/moser: {I} {trink} {liaber} {Wosser}.
+= *i,nom~2:nsubj *trinkn,pres,1sg liaber *wosser,sg,acc~2:obj
+
+# s.u04.25
+bar-Latn/moser: {Er} {isst} {gearn} {Knedl}.
+= *er,nom~2:nsubj *essn,pres,3sg gearn *knedl,pl,acc~2:obj
+
+# s.u04.26
+bar-Latn/moser: {Mogsch} {du} {Suppe}?
+= *megn,pres,2sg *du,nom~1:nsubj *suppe,sg,acc~1:obj
+
+# s.u04.27
+bar-Latn/moser: {I} {will} {an} {Kaffee}.
+= *i,nom~2:nsubj *welln,pres,1sg *a,ms.obl *kaffee,sg,acc~2:obj
+
+# s.u04.28
+bar-Latn/moser: {Willsch} {du} {nou} {a} {Wosser}?
+= *welln,pres,2sg *du,nom~1:nsubj nou *a,ns.dir *wosser,sg,acc~1:obj
+
+# s.u04.29
+bar-Latn/moser: {I} {hon} {Hunger}.
+= *i,nom~2:nsubj *hobm,pres,1sg *hunger,sg,acc~2:obj
+
+# s.u04.30
+bar-Latn/moser: {Hosch} {du} {Durscht}?
+= *hobm,pres,2sg *du,nom~1:nsubj *durscht,sg,acc~1:obj
+
+# s.u04.31
+bar-Latn/moser: {Mir} {hobm} {Hunger} {und} {Durscht}.
+= *mir,nom~2:nsubj *hobm,pres,1pl *hunger,sg,acc und *durscht,sg,acc
+
+# s.u04.32
+bar-Latn/moser: {Wos} {willsch} {du}?
+= *wos,acc *welln,pres,2sg *du,nom~2:nsubj
+
+# s.u04.33
+bar-Latn/moser: {Di} {Kinder} {welln} {Epfl}.
+= *der,pl,nom *kind,pl,nom~3:nsubj *welln,pres,3pl *apfl,pl,acc~3:obj
+
+# s.u04.34
+bar-Latn/moser: {Wellts} {es} {nou} {a} {Brot}?
+= *welln,pres,2pl *es,nom~1:nsubj nou *a,ns.dir *brot,sg,acc~1:obj
+
+# s.u04.35
+bar-Latn/moser: {Isch} {nou} {eppes} {do}?
+= *sein,pres,3sg nou *eppes,nom do
+
+# s.u04.36
+bar-Latn/moser: {Des} {isch} {fein}!
+= *des,nom *sein,pres,3sg fein
+
+# s.u04.37
+bar-Latn/moser: {Di} {Suppe} {isch} {hoaß}.
+= *der,fs.dir *suppe,sg,nom~3:nsubj *sein,pres,3sg hoaß
+
+# s.u04.38
+bar-Latn/moser: {Der} {Kaffee} {isch} {nou} {worm}.
+= *der,ms.nom *kaffee,sg,nom~3:nsubj *sein,pres,3sg nou worm
+
+# s.u04.39
+bar-Latn/moser: {'s} {Wosser} {isch} {kolt}.
+= *der,ns.dir *wosser,sg,nom~3:nsubj *sein,pres,3sg kolt
+
+# s.u04.40
+bar-Latn/moser: {A} {frisches} {Brot} {isch} {fein}.
+= *a,ns.dir *frisch,ns.dir *brot,sg,nom~4:nsubj *sein,pres,3sg fein
+
+# s.u04.41
+bar-Latn/moser: {'s} {Essn} {isch} {guat}.
+= *der,ns.dir *essn.noun,sg,nom~3:nsubj *sein,pres,3sg guat
+
+# s.u04.42
+bar-Latn/moser: {Mir} {trinkn} {a} {kolts} {Bier}.
+= *mir,nom~2:nsubj *trinkn,pres,1pl *a,ns.dir *kolt,ns.dir *bier,sg,acc~2:obj
+
+# s.u04.43
+bar-Latn/moser: {I} {will} {a} {worme} {Suppe}.
+= *i,nom~2:nsubj *welln,pres,1sg *a,fs.dir *worm,fs.dir *suppe,sg,acc~2:obj
+
+# s.u04.47
+bar-Latn/moser: {I} {iss} {di} {Suppe}.
+= *i,nom~2:nsubj *essn,pres,1sg *der,fs.dir *suppe,sg,acc~2:obj
+
+# s.u04.48
+bar-Latn/moser: {Di} {Milch} {isch} {guat}.
+= *der,fs.dir *milch,sg,nom~3:nsubj *sein,pres,3sg guat
+
+# s.u04.50
+bar-Latn/moser: {Di} {Milch} {isch} {hoaß}.
+= *der,fs.dir *milch,sg,nom~3:nsubj *sein,pres,3sg hoaß
+
+# s.u04.51
+bar-Latn/moser: {I} {iss} {in} {Kas}.
+= *i,nom~2:nsubj *essn,pres,1sg *der,ms.obl *kas,sg,acc~2:obj
+
+# s.u04.52
+bar-Latn/moser: {I} {iss} {in} {Speck}.
+= *i,nom~2:nsubj *essn,pres,1sg *der,ms.obl *speck,sg,acc~2:obj
+
+# s.u04.54
+bar-Latn/moser: {Der} {Kaffee} {isch} {guat}.
+= *der,ms.nom *kaffee,sg,nom~3:nsubj *sein,pres,3sg guat
+
+# s.u04.55
+bar-Latn/moser: {Der} {Kaffee} {isch} {frisch}.
+= *der,ms.nom *kaffee,sg,nom~3:nsubj *sein,pres,3sg frisch
+
+# s.u04.56
+bar-Latn/moser: {Der} {Kaffee} {isch} {hoaß}.
+= *der,ms.nom *kaffee,sg,nom~3:nsubj *sein,pres,3sg hoaß
+
+# s.u04.59
+bar-Latn/moser: {'s} {Brot} {isch} {guat}.
+= *der,ns.dir *brot,sg,nom~3:nsubj *sein,pres,3sg guat
+
+# s.u04.64
+bar-Latn/moser: {I} {hon} {drei} {Epfl}.
+= *i,nom~2:nsubj *hobm,pres,1sg drei *apfl,pl,acc~2:obj
+
+# s.u04.65
+bar-Latn/moser: {I} {iss} {gearn} {Brot}.
+= *i,nom~2:nsubj *essn,pres,1sg gearn *brot,sg,acc~2:obj
+
+# s.u04.66
+bar-Latn/moser: {I} {hon} {'s} {Brot}.
+= *i,nom~2:nsubj *hobm,pres,1sg *der,ns.dir *brot,sg,acc~2:obj
+
+# s.u04.67
+bar-Latn/moser: {Sie} {hobm} {'s} {Brot}.
+= *sie.pl,nom~2:nsubj *hobm,pres,3pl *der,ns.dir *brot,sg,acc~2:obj
+
+# s.u04.68
+bar-Latn/moser: {Mir} {hobm} {'s} {Wosser}.
+= *mir,nom~2:nsubj *hobm,pres,1pl *der,ns.dir *wosser,sg,acc~2:obj
+
+# s.u04.72
+bar-Latn/moser: {I} {iss} {liaber} {Speck}.
+= *i,nom~2:nsubj *essn,pres,1sg liaber *speck,sg,acc~2:obj
+
+# s.u04.73
+bar-Latn/moser: {I} {bin} {mit} {Lena} {do}.
+= *i,nom~2:nsubj *sein,pres,1sg mit *lena,sg,dat do
+
+# s.u04.74
+bar-Latn/moser: {I} {bin} {mit} {Luis} {do}.
+= *i,nom~2:nsubj *sein,pres,1sg mit *luis,sg,dat do
+
+# s.u04.75
+bar-Latn/moser: {I} {bin} {mit} {Flori} {do}.
+= *i,nom~2:nsubj *sein,pres,1sg mit *flori,sg,dat do
+
+# s.u04.76
+bar-Latn/moser: {I} {hon} {nein} {Epfl}.
+= *i,nom~2:nsubj *hobm,pres,1sg nein *apfl,pl,acc~2:obj
+
+# s.u04.80
+bar-Latn/moser: {Isch} {Lena} {oder} {Hannes} {do}?
+= *sein,pres,3sg *lena,sg,nom oder *hannes,sg,nom do
+
+# s.u04.81
+bar-Latn/moser: {Isch} {Lena} {oder} {Giulia} {do}?
+= *sein,pres,3sg *lena,sg,nom oder *giulia,sg,nom do
+
+# s.u04.82
+bar-Latn/moser: {Isch} {Hannes} {oder} {Lena} {do}?
+= *sein,pres,3sg *hannes,sg,nom oder *lena,sg,nom do
+
+# s.u04.83
+bar-Latn/moser: {Mir} {essn} {'s} {Brot}.
+= *mir,nom~2:nsubj *essn,pres,1pl *der,ns.dir *brot,sg,acc~2:obj
+
+# s.u04.84
+bar-Latn/moser: {Mir} {essn} {di} {Suppe}.
+= *mir,nom~2:nsubj *essn,pres,1pl *der,fs.dir *suppe,sg,acc~2:obj
+
+# s.u04.85
+bar-Latn/moser: {Mir} {essn} {in} {Speck}.
+= *mir,nom~2:nsubj *essn,pres,1pl *der,ms.obl *speck,sg,acc~2:obj
+
+# s.u04.86
+bar-Latn/moser: {Es} {essts} {'s} {Brot}.
+= *es,nom~2:nsubj *essn,pres,2pl *der,ns.dir *brot,sg,acc~2:obj
+
+# s.u04.87
+bar-Latn/moser: {Es} {essts} {di} {Suppe}.
+= *es,nom~2:nsubj *essn,pres,2pl *der,fs.dir *suppe,sg,acc~2:obj
+
+# s.u04.88
+bar-Latn/moser: {Es} {essts} {in} {Speck}.
+= *es,nom~2:nsubj *essn,pres,2pl *der,ms.obl *speck,sg,acc~2:obj
+
+# s.u04.89
+bar-Latn/moser: {Du} {trinksch} {'s} {Wosser}.
+= *du,nom~2:nsubj *trinkn,pres,2sg *der,ns.dir *wosser,sg,acc~2:obj
+
+# s.u04.90
+bar-Latn/moser: {Sie} {essn} {'s} {Brot}.
+= *sie.pl,nom~2:nsubj *essn,pres,3pl *der,ns.dir *brot,sg,acc~2:obj
+
+# s.u04.91
+bar-Latn/moser: {Sie} {essn} {di} {Suppe}.
+= *sie.pl,nom~2:nsubj *essn,pres,3pl *der,fs.dir *suppe,sg,acc~2:obj
+
+# s.u04.92
+bar-Latn/moser: {Sie} {essn} {in} {Speck}.
+= *sie.pl,nom~2:nsubj *essn,pres,3pl *der,ms.obl *speck,sg,acc~2:obj
+
+# s.u04.93
+bar-Latn/moser: {Er} {isst} {'s} {Brot}.
+= *er,nom~2:nsubj *essn,pres,3sg *der,ns.dir *brot,sg,acc~2:obj
+
+# s.u04.94
+bar-Latn/moser: {Er} {isst} {di} {Suppe}.
+= *er,nom~2:nsubj *essn,pres,3sg *der,fs.dir *suppe,sg,acc~2:obj
+
+# s.u04.95
+bar-Latn/moser: {Er} {isst} {in} {Speck}.
+= *er,nom~2:nsubj *essn,pres,3sg *der,ms.obl *speck,sg,acc~2:obj
+
+# s.u04.96
+bar-Latn/moser: {Du} {trinksch} {in} {Wein}.
+= *du,nom~2:nsubj *trinkn,pres,2sg *der,ms.obl *wein,sg,acc~2:obj
+
+# s.u04.99
+bar-Latn/moser: {Es} {trinkts} {in} {Kaffee}.
+= *es,nom~2:nsubj *trinkn,pres,2pl *der,ms.obl *kaffee,sg,acc~2:obj
+
+# s.u04.100
+bar-Latn/moser: {Es} {trinkts} {in} {Wein}.
+= *es,nom~2:nsubj *trinkn,pres,2pl *der,ms.obl *wein,sg,acc~2:obj
+
+# s.u04.103
+bar-Latn/moser: {Sie} {isst} {'s} {Brot}.
+= *sie,nom~2:nsubj *essn,pres,3sg *der,ns.dir *brot,sg,acc~2:obj
+
+# s.u04.104
+bar-Latn/moser: {Sie} {isst} {di} {Suppe}.
+= *sie,nom~2:nsubj *essn,pres,3sg *der,fs.dir *suppe,sg,acc~2:obj
+
+# s.u04.105
+bar-Latn/moser: {Sie} {isst} {in} {Speck}.
+= *sie,nom~2:nsubj *essn,pres,3sg *der,ms.obl *speck,sg,acc~2:obj
+
+# s.u04.106
+bar-Latn/moser: {Sie} {essn} {'s} {Brot}.
+= *sie.formal,nom~2:nsubj *essn,pres,3pl *der,ns.dir *brot,sg,acc~2:obj
+
+# s.u04.107
+bar-Latn/moser: {Sie} {essn} {di} {Suppe}.
+= *sie.formal,nom~2:nsubj *essn,pres,3pl *der,fs.dir *suppe,sg,acc~2:obj
+
+# s.u04.108
+bar-Latn/moser: {Sie} {essn} {in} {Speck}.
+= *sie.formal,nom~2:nsubj *essn,pres,3pl *der,ms.obl *speck,sg,acc~2:obj
+
+# s.u04.109
+bar-Latn/moser: {Sie} {trinkn} {in} {Kaffee}.
+= *sie.pl,nom~2:nsubj *trinkn,pres,3pl *der,ms.obl *kaffee,sg,acc~2:obj
+
+# s.u04.111
+bar-Latn/moser: {'s} {Brot} {isch} {sehr} {guat}.
+= *der,ns.dir *brot,sg,nom~3:nsubj *sein,pres,3sg sehr guat
+
+# s.u04.112
+bar-Latn/moser: {'s} {Brot} {isch} {sehr} {frisch}.
+= *der,ns.dir *brot,sg,nom~3:nsubj *sein,pres,3sg sehr frisch
+
+# s.u04.113
+bar-Latn/moser: {'s} {Brot} {isch} {sehr} {hoaß}.
+= *der,ns.dir *brot,sg,nom~3:nsubj *sein,pres,3sg sehr hoaß
+
+# s.u04.117
+bar-Latn/moser: {Wos} {isch} {guat}?
+= *wos,nom *sein,pres,3sg guat
+
+# s.u04.118
+bar-Latn/moser: {Wos} {isch} {frisch}?
+= *wos,nom *sein,pres,3sg frisch
+
+# s.u04.119
+bar-Latn/moser: {Wos} {isch} {hoaß}?
+= *wos,nom *sein,pres,3sg hoaß
+
+# s.u04.120
+bar-Latn/moser: {I} {hon} {zehn} {Epfl}.
+= *i,nom~2:nsubj *hobm,pres,1sg zehn *apfl,pl,acc~2:obj
+
+# s.u04.121
+bar-Latn/moser: {I} {hon} {zwoa} {Epfl}.
+= *i,nom~2:nsubj *hobm,pres,1sg zwoa *apfl,pl,acc~2:obj
+
+# s.u04.122
+bar-Latn/moser: {Des} {isch} {a} {feiner} {Wein}.
+= *des,nom *sein,pres,3sg *a,ms.nom *fein,ms.nom *wein,sg,nom~2:nsubj
+
+# s.u04.130
+bar-Latn/moser: {Mir} {hobm} {koane} {feine} {Suppe}.
+= *mir,nom~2:nsubj *hobm,pres,1pl *koan,fs.dir *fein,fs.dir *suppe,sg,acc~2:obj
+
+# s.u04.135
+bar-Latn/moser: {Des} {isch} {a} {feiner} {Kas}.
+= *des,nom *sein,pres,3sg *a,ms.nom *fein,ms.nom *kas,sg,nom~2:nsubj
+
+# s.u04.141
+bar-Latn/moser: {I} {hon} {an} {hoaßn} {Kaffee}.
+= *i,nom~2:nsubj *hobm,pres,1sg *a,ms.obl *hoaß,ms.obl *kaffee,sg,acc~2:obj
+
+# s.u04.143
+bar-Latn/moser: {Mir} {hobm} {koan} {hoaßn} {Kaffee}.
+= *mir,nom~2:nsubj *hobm,pres,1pl *koan,ms.obl *hoaß,ms.obl *kaffee,sg,acc~2:obj
+
+# s.u04.160
+bar-Latn/moser: {I} {lern} {gearn}.
+= *i,nom~2:nsubj *lernen,pres,1sg gearn
+
+# s.u04.161
+bar-Latn/moser: {Du} {lernsch} {gearn}.
+= *du,nom~2:nsubj *lernen,pres,2sg gearn
+
+# s.u04.162
+bar-Latn/moser: {Er} {lernt} {gearn}.
+= *er,nom~2:nsubj *lernen,pres,3sg gearn
+
+# s.u04.164
+bar-Latn/moser: {Mir} {lernen} {gearn}.
+= *mir,nom~2:nsubj *lernen,pres,1pl gearn
+
+# s.u04.166
+bar-Latn/moser: {Sie} {lernen} {gearn}.
+= *sie.pl,nom~2:nsubj *lernen,pres,3pl gearn
+
+# s.u04.167
+bar-Latn/moser: {I} {hon} {a} {hoaßes} {Wosser}.
+= *i,nom~2:nsubj *hobm,pres,1sg *a,ns.dir *hoaß,ns.dir *wosser,sg,acc~2:obj
+
+# s.u04.168
+bar-Latn/moser: {I} {hon} {a} {feins} {Brot}.
+= *i,nom~2:nsubj *hobm,pres,1sg *a,ns.dir *fein,ns.dir *brot,sg,acc~2:obj
+
+# s.u04.169
+bar-Latn/moser: {Mir} {hobm} {a} {feine} {Suppe}.
+= *mir,nom~2:nsubj *hobm,pres,1pl *a,fs.dir *fein,fs.dir *suppe,sg,acc~2:obj
+
+# s.u04.170
+bar-Latn/moser: {I} {hon} {a} {hoaße} {Suppe}.
+= *i,nom~2:nsubj *hobm,pres,1sg *a,fs.dir *hoaß,fs.dir *suppe,sg,acc~2:obj
+
+# bar.story.u04#0
+bar-Latn/moser: {Griaß} {enk}! {Hobts} {es} {Hunger}?
+= griaß-enk *griaß-enk,acc *hobm,pres,2pl *es,nom~3:nsubj *hunger,sg,acc~3:obj
+
+# bar.story.u04#1
+bar-Latn/moser: {Jo}, {Oma}! {Mir} {hobm} {Hunger} {und} {Durscht}.
+= jo *oma,sg,nom *mir,nom~4:nsubj *hobm,pres,1pl *hunger,sg,acc und *durscht,sg,acc
+
+# bar.story.u04#2
+bar-Latn/moser: {Do} {isch} {Speck}, {Kas} {und} {Schittlbrot}.
+= do *sein,pres,3sg *speck,sg,nom *kas,sg,nom und *schittlbrot,sg,nom
+
+# bar.story.u04#3
+bar-Latn/moser: {Danke}! {Des} {isch} {fein}!
+= danke *des,nom *sein,pres,3sg fein
+
+# bar.story.u04#4
+bar-Latn/moser: {Wos} {trinksch} {du}, {Giulia}?
+= *wos,acc *trinkn,pres,2sg *du,nom~2:nsubj *giulia,sg,nom
+
+# bar.story.u04#5
+bar-Latn/moser: {I} {trink} {a} {Wosser}, {bitte}.
+= *i,nom~2:nsubj *trinkn,pres,1sg *a,ns.dir *wosser,sg,acc~2:obj bitte
+
+# bar.story.u04#7
+bar-Latn/moser: {Und} {du}, {Lena}? {A} {Wein}?
+= und *du,nom *lena,sg,nom *a,ms.nom *wein,sg,nom
+
+# bar.story.u04#8
+bar-Latn/moser: {Na}, {i} {trink} {liaber} {an} {Kaffee}.
+= na *i,nom~3:nsubj *trinkn,pres,1sg liaber *a,ms.obl *kaffee,sg,acc~3:obj
+
+# bar.story.u04#9
+bar-Latn/moser: {Servus}! {Isch} {nou} {eppes} {do}?
+= servus *sein,pres,3sg nou *eppes,nom do
+
+# bar.story.u04#10
+bar-Latn/moser: {Jo}, {Hannes}! {Do} {isch} {nou} {Speck} {und} {Kas}.
+= jo *hannes,sg,nom>4:vocative do *sein,pres,3sg nou *speck,sg,nom und *kas,sg,nom
+
+# s.u05.1
+bar-Latn/moser: {Des} {isch} {mei} {Haus}.
+= *des,nom *sein,pres,3sg *mei,ns.dir *haus,sg,nom~2:nsubj
+
+# s.u05.2
+bar-Latn/moser: {I} {bin} {dahoam}.
+= *i,nom~2:nsubj *sein,pres,1sg dahoam
+
+# s.u05.3
+bar-Latn/moser: {Bisch} {du} {dahoam}?
+= *sein,pres,2sg *du,nom~1:nsubj dahoam
+
+# s.u05.4
+bar-Latn/moser: {Di} {Mamme} {isch} {in} {der} {Kuchl}.
+= *der,fs.dir *mamme,sg,nom~3:nsubj *sein,pres,3sg in *der,fs.dat *kuchl,sg,dat
+
+# s.u05.5
+bar-Latn/moser: {Der} {Tatte} {isch} {in} {der} {Stube}.
+= *der,ms.nom *tatte,sg,nom~3:nsubj *sein,pres,3sg in *der,fs.dat *stube,sg,dat
+
+# s.u05.6
+bar-Latn/moser: {Wo} {isch} {der} {Gortn}?
+= wo *sein,pres,3sg *der,ms.nom *gortn,sg,nom~2:nsubj
+
+# s.u05.7
+bar-Latn/moser: {Mir} {hobm} {a} {groaßes} {Haus}.
+= *mir,nom~2:nsubj *hobm,pres,1pl *a,ns.dir *groaß,ns.dir *haus,sg,acc~2:obj
+
+# s.u05.8
+bar-Latn/moser: {Wiaviel} {Zimmer} {hot} {dei} {Haus}?
+= wiaviel *zimmer,pl,acc~3:obj *hobm,pres,3sg *dei,ns.dir *haus,sg,nom~3:nsubj
+
+# s.u05.9
+bar-Latn/moser: {Es} {hot} {drei} {Zimmer}.
+= *es.it,nom~2:nsubj *hobm,pres,3sg drei *zimmer,pl,acc~2:obj
+
+# s.u05.10
+bar-Latn/moser: {Hannes} {isch} {obm}.
+= *hannes,sg,nom~2:nsubj *sein,pres,3sg obm
+
+# s.u05.11
+bar-Latn/moser: {Di} {Kinder} {sein} {untn}.
+= *der,pl,nom *kind,pl,nom~3:nsubj *sein,pres,3pl untn
+
+# s.u05.12
+bar-Latn/moser: {'s} {Brot} {isch} {afn} {Tisch}.
+= *der,ns.dir *brot,sg,nom~3:nsubj *sein,pres,3sg *af,der,ms.obl *tisch,sg,dat
+
+# s.u05.13
+bar-Latn/moser: {Di} {Milch} {isch} {a} {afn} {Tisch}.
+= *der,fs.dir *milch,sg,nom~3:nsubj *sein,pres,3sg a.auch *af,der,ms.obl *tisch,sg,dat
+
+# s.u05.14
+bar-Latn/moser: {Mei} {Bett} {isch} {kloan}.
+= *mei,ns.dir *bett,sg,nom~3:nsubj *sein,pres,3sg kloan
+
+# s.u05.15
+bar-Latn/moser: {'s} {Fenschter} {isch} {groaß}.
+= *der,ns.dir *fenschter,sg,nom~3:nsubj *sein,pres,3sg groaß
+
+# s.u05.16
+bar-Latn/moser: {Wo} {isch} {dei} {Zimmer}?
+= wo *sein,pres,3sg *dei,ns.dir *zimmer,sg,nom~2:nsubj
+
+# s.u05.17
+bar-Latn/moser: {Mei} {Zimmer} {isch} {obm}.
+= *mei,ns.dir *zimmer,sg,nom~3:nsubj *sein,pres,3sg obm
+
+# s.u05.18
+bar-Latn/moser: {Do} {gip's} {an} {Gortn}.
+= do *gebm,pres,3sg,es.it,nom *a,ms.obl *gortn,sg,acc
+
+# s.u05.19
+bar-Latn/moser: {Gip's} {do} {a} {Kuchl}?
+= *gebm,pres,3sg,es.it,nom do *a,fs.dir *kuchl,sg,acc
+
+# s.u05.20
+bar-Latn/moser: {Mei} {Oma} {hot} {an} {Hof}.
+= *mei,fs.dir *oma,sg,nom~3:nsubj *hobm,pres,3sg *a,ms.obl *hof,sg,acc~3:obj
+
+# s.u05.21
+bar-Latn/moser: {Der} {Hof} {isch} {afn} {Ritten}.
+= *der,ms.nom *hof,sg,nom~3:nsubj *sein,pres,3sg *af,der,ms.obl *ritten,sg,dat
+
+# s.u05.22
+bar-Latn/moser: {Afn} {Hof} {gip's} {an} {Hund} {und} {a} {Kotz}.
+= *af,der,ms.obl *hof,sg,dat *gebm,pres,3sg,es.it,nom *a,ms.obl *hund,sg,acc und *a,fs.dir *kotz,sg,acc
+
+# s.u05.23
+bar-Latn/moser: {Mir} {hobm} {koan} {Hund}.
+= *mir,nom~2:nsubj *hobm,pres,1pl *koan,ms.obl *hund,sg,acc~2:obj
+
+# s.u05.24
+bar-Latn/moser: {Di} {Kotz} {isch} {kloan}.
+= *der,fs.dir *kotz,sg,nom~3:nsubj *sein,pres,3sg kloan
+
+# s.u05.25
+bar-Latn/moser: {Mir} {wohnen} {in} {an} {Kondominium}.
+= *mir,nom~2:nsubj *wohnen,pres,1pl in *a,ns.dat *kondominium,sg,dat
+
+# s.u05.26
+bar-Latn/moser: {Gib} {mir} {'s} {Brot}, {bitte}.
+= *gebm,imp.sg *i,dat *der,ns.dir *brot,sg,acc~1:obj bitte
+
+# s.u05.27
+bar-Latn/moser: {'s} {Haus} {isch} {schian}.
+= *der,ns.dir *haus,sg,nom~3:nsubj *sein,pres,3sg schian
+
+# s.u05.28
+bar-Latn/moser: {Mir} {hobm} {a} {nuis} {Haus}.
+= *mir,nom~2:nsubj *hobm,pres,1pl *a,ns.dir *nui,ns.dir *haus,sg,acc~2:obj
+
+# s.u05.29
+bar-Latn/moser: {Des} {isch} {a} {schiane} {Kuchl}.
+= *des,nom *sein,pres,3sg *a,fs.dir *schian,fs.dir *kuchl,sg,nom~2:nsubj
+
+# s.u05.30
+bar-Latn/moser: {Di} {Stube} {isch} {olt}, {ober} {schian}.
+= *der,fs.dir *stube,sg,nom~3:nsubj *sein,pres,3sg olt ober schian
+
+# s.u05.31
+bar-Latn/moser: {Der} {Gortn} {isch} {schiach}.
+= *der,ms.nom *gortn,sg,nom~3:nsubj *sein,pres,3sg schiach
+
+# s.u05.32
+bar-Latn/moser: {Mei} {Zimmer} {isch} {nui}.
+= *mei,ns.dir *zimmer,sg,nom~3:nsubj *sein,pres,3sg nui
+
+# s.u05.33
+bar-Latn/moser: {Des} {isch} {a} {schians} {Fenschter}.
+= *des,nom *sein,pres,3sg *a,ns.dir *schian,ns.dir *fenschter,sg,nom~2:nsubj
+
+# s.u05.138
+bar-Latn/moser: {Di} {schiane} {Stube} {isch} {untn}.
+= *der,fs.dir *schian,fn.dir.def *stube,sg,nom~4:nsubj *sein,pres,3sg untn
+
+# s.u05.139
+bar-Latn/moser: {'s} {nuie} {Haus} {isch} {groaß}.
+= *der,ns.dir *nui,fn.dir.def *haus,sg,nom~4:nsubj *sein,pres,3sg groaß
+
+# s.u05.34
+bar-Latn/moser: {Huck} {di} {her}!
+= *huckn,imp.sg *di,acc>1:expl:pv her
+
+# s.u05.35
+bar-Latn/moser: {Mir} {huckn} {in} {der} {Stube}.
+= *mir,nom~2:nsubj *huckn,pres,1pl in *der,fs.dat *stube,sg,dat~2:obl
+
+# s.u05.36
+bar-Latn/moser: {Flori} {schloft}.
+= *flori,sg,nom~2:nsubj *schlofn,pres,3sg
+
+# s.u05.37
+bar-Latn/moser: {Wo} {schlofsch} {du}?
+= wo *schlofn,pres,2sg *du,nom~2:nsubj
+
+# s.u05.38
+bar-Latn/moser: {I} {schlof} {bei} {der} {Oma}.
+= *i,nom~2:nsubj *schlofn,pres,1sg bei *der,fs.dat *oma,sg,dat
+
+# s.u05.39
+bar-Latn/moser: {Mir} {gian} {hoam}.
+= *mir,nom~2:nsubj *gian,pres,1pl hoam
+
+# s.u05.40
+bar-Latn/moser: {Kimm} {za} {ins}!
+= *kemmen,imp.sg za *mir,dat
+
+# s.u05.41
+bar-Latn/moser: {Di} {Kotz} {huckt} {afn} {Tisch}.
+= *der,fs.dir *kotz,sg,nom~3:nsubj *huckn,pres,3sg *af,der,ms.obl *tisch,sg,dat~3:obl
+
+# s.u05.125
+bar-Latn/moser: {Huck} {di} {in} {di} {Kuchl}!
+= *huckn,imp.sg *di,acc>1:expl:pv in *der,fs.dir *kuchl,sg,acc~1:obl
+
+# s.u05.42
+bar-Latn/moser: {Di} {Oma} {woscht} {in} {der} {Kuchl}.
+= *der,fs.dir *oma,sg,nom~3:nsubj *woschn,pres,3sg in *der,fs.dat *kuchl,sg,dat
+
+# s.u05.43
+bar-Latn/moser: {Do} {isch} {a} {Maus}.
+= do *sein,pres,3sg *a,fs.dir *maus,sg,nom~2:nsubj
+
+# s.u05.44
+bar-Latn/moser: {Di} {Heiser} {sein} {groaß}.
+= *der,pl,nom *haus,pl,nom~3:nsubj *sein,pres,3pl groaß
+
+# s.u05.140
+bar-Latn/moser: {Der} {groaße} {Hund} {isch} {afn} {Hof}.
+= *der,ms.nom *groaß,ms.nom.def *hund,sg,nom~4:nsubj *sein,pres,3sg *af,der,ms.obl *hof,sg,dat
+
+# s.u05.141
+bar-Latn/moser: {Der} {nuie} {Tisch} {isch} {schian}.
+= *der,ms.nom *nui,ms.nom.def *tisch,sg,nom~4:nsubj *sein,pres,3sg schian
+
+# s.u05.142
+bar-Latn/moser: {Di} {oltn} {Heiser} {sein} {schian}.
+= *der,pl,nom *olt,pl.def,nom *haus,pl,nom~4:nsubj *sein,pres,3pl schian
+
+# s.u05.143
+bar-Latn/moser: {Di} {groaßn} {Kinder} {sein} {untn}.
+= *der,pl,nom *groaß,pl.def,nom *kind,pl,nom~4:nsubj *sein,pres,3pl untn
+
+# s.u05.126
+bar-Latn/moser: {I} {wosch} {mi}.
+= *i,nom~2:nsubj *woschn,pres,1sg *mi,acc>2:expl:pv
+
+# s.u05.127 absurd
+bar-Latn/moser: {Di} {Kotz} {woscht} {si}.
+= *der,fs.dir *kotz,sg,nom~3:nsubj *woschn,pres,3sg *si,acc>3:expl:pv
+
+# s.u05.128
+bar-Latn/moser: {Er} {huckt} {si} {her}.
+= *er,nom~2:nsubj *huckn,pres,3sg *si,acc>2:expl:pv her
+
+# s.u05.129
+bar-Latn/moser: {Mir} {huckn} {ins} {her}.
+= *mir,nom~2:nsubj *huckn,pres,1pl *ins,acc>2:expl:pv her
+
+# s.u05.130
+bar-Latn/moser: {Es} {huckts} {enk} {in} {di} {Kuchl}.
+= *es,nom~2:nsubj *huckn,pres,2pl *enk,acc>2:expl:pv in *der,fs.dir *kuchl,sg,acc~2:obl
+
+# s.u05.131
+bar-Latn/moser: {Di} {Kinder} {woschn} {si}.
+= *der,pl,nom *kind,pl,nom~3:nsubj *woschn,pres,3pl *si,acc>3:expl:pv
+
+# s.u05.45
+bar-Latn/moser: {I} {bin} {bei} {Lena}.
+= *i,nom~2:nsubj *sein,pres,1sg bei *lena,sg,dat
+
+# s.u05.46
+bar-Latn/moser: {I} {bin} {bei} {Luis}.
+= *i,nom~2:nsubj *sein,pres,1sg bei *luis,sg,dat
+
+# s.u05.47
+bar-Latn/moser: {I} {bin} {bei} {Flori}.
+= *i,nom~2:nsubj *sein,pres,1sg bei *flori,sg,dat
+
+# s.u05.48
+bar-Latn/moser: {I} {hon} {drei} {Hund}.
+= *i,nom~2:nsubj *hobm,pres,1sg drei *hund,pl,acc~2:obj
+
+# s.u05.49
+bar-Latn/moser: {Iss} {'s} {Brot}!
+= *essn,imp.sg *der,ns.dir *brot,sg,acc~1:obj
+
+# s.u05.50
+bar-Latn/moser: {Iss} {di} {Suppe}!
+= *essn,imp.sg *der,fs.dir *suppe,sg,acc~1:obj
+
+# s.u05.51
+bar-Latn/moser: {Trink} {in} {Kaffee}!
+= *trinkn,imp.sg *der,ms.obl *kaffee,sg,acc~1:obj
+
+# s.u05.52
+bar-Latn/moser: {I} {hon} {nein} {Hund}.
+= *i,nom~2:nsubj *hobm,pres,1sg nein *hund,pl,acc~2:obj
+
+# s.u05.53
+bar-Latn/moser: {I} {wosch} {in} {Apfl}.
+= *i,nom~2:nsubj *woschn,pres,1sg *der,ms.obl *apfl,sg,acc~2:obj
+
+# s.u05.56
+bar-Latn/moser: {Wia} {guat} {isch} {'s} {Haus}?
+= wia guat *sein,pres,3sg *der,ns.dir *haus,sg,nom~3:nsubj
+
+# s.u05.57
+bar-Latn/moser: {Wia} {frisch} {isch} {'s} {Haus}?
+= wia frisch *sein,pres,3sg *der,ns.dir *haus,sg,nom~3:nsubj
+
+# s.u05.58
+bar-Latn/moser: {Wia} {hoaß} {isch} {'s} {Haus}?
+= wia hoaß *sein,pres,3sg *der,ns.dir *haus,sg,nom~3:nsubj
+
+# s.u05.59
+bar-Latn/moser: {Wiaviel} {Hund} {hosch} {du}?
+= wiaviel *hund,pl,acc~3:obj *hobm,pres,2sg *du,nom~3:nsubj
+
+# s.u05.60
+bar-Latn/moser: {Wiaviel} {Epfl} {hosch} {du}?
+= wiaviel *apfl,pl,acc~3:obj *hobm,pres,2sg *du,nom~3:nsubj
+
+# s.u05.61
+bar-Latn/moser: {I} {gea} {za} {Lena}.
+= *i,nom~2:nsubj *gian,pres,1sg za *lena,sg,dat~2:obl
+
+# s.u05.62
+bar-Latn/moser: {I} {gea} {za} {Luis}.
+= *i,nom~2:nsubj *gian,pres,1sg za *luis,sg,dat~2:obl
+
+# s.u05.63
+bar-Latn/moser: {I} {gea} {za} {Flori}.
+= *i,nom~2:nsubj *gian,pres,1sg za *flori,sg,dat~2:obl
+
+# s.u05.64
+bar-Latn/moser: {I} {hon} {zehn} {Hund}.
+= *i,nom~2:nsubj *hobm,pres,1sg zehn *hund,pl,acc~2:obj
+
+# s.u05.73
+bar-Latn/moser: {Gib} {in} {Tatte} {eppes}!
+= *gebm,imp.sg *der,ms.obl *tatte,sg,dat~1:iobj *eppes,acc
+
+# s.u05.74
+bar-Latn/moser: {Hob} {in} {Kas}!
+= *hobm,imp.sg *der,ms.obl *kas,sg,acc~1:obj
+
+# s.u05.75
+bar-Latn/moser: {I} {huck} {do}.
+= *i,nom~2:nsubj *huckn,pres,1sg do
+
+# s.u05.76
+bar-Latn/moser: {Du} {hucksch} {do}.
+= *du,nom~2:nsubj *huckn,pres,2sg do
+
+# s.u05.82
+bar-Latn/moser: {Huck} {do}!
+= *huckn,imp.sg do
+
+# s.u05.90
+bar-Latn/moser: {'s} {kloane} {Haus} {isch} {do}.
+= *der,ns.dir *kloan,fn.dir.def *haus,sg,nom~4:nsubj *sein,pres,3sg do
+
+# s.u05.94
+bar-Latn/moser: {I} {hon} {an} {liabm} {Hund}.
+= *i,nom~2:nsubj *hobm,pres,1sg *a,ms.obl *liab,ms.obl *hund,sg,acc~2:obj
+
+# s.u05.96
+bar-Latn/moser: {Mir} {hobm} {koan} {liabm} {Hund}.
+= *mir,nom~2:nsubj *hobm,pres,1pl *koan,ms.obl *liab,ms.obl *hund,sg,acc~2:obj
+
+# s.u05.100
+bar-Latn/moser: {Wo} {isch} {di} {Maus}?
+= wo *sein,pres,3sg *der,fs.dir *maus,sg,nom~2:nsubj
+
+# s.u05.101
+bar-Latn/moser: {Di} {Meis} {sein} {do}.
+= *der,pl,nom *maus,pl,nom~3:nsubj *sein,pres,3pl do
+
+# s.u05.102
+bar-Latn/moser: {I} {hon} {drei} {Meis}.
+= *i,nom~2:nsubj *hobm,pres,1sg drei *maus,pl,acc~2:obj
+
+# s.u05.103
+bar-Latn/moser: {Wo} {sein} {di} {Meis}?
+= wo *sein,pres,3pl *der,pl,nom *maus,pl,nom~2:nsubj
+
+# s.u05.108
+bar-Latn/moser: {Versteah} {des}!
+= *versteahn,imp.sg *des,acc
+
+# s.u05.115
+bar-Latn/moser: {Wosch} {in} {Apfl}!
+= *woschn,imp.sg *der,ms.obl *apfl,sg,acc~1:obj
+
+# s.u05.116
+bar-Latn/moser: {I} {bin} {mit} {mein} {Kind} {do}.
+= *i,nom~2:nsubj *sein,pres,1sg mit *mei,ns.dat *kind,sg,dat do
+
+# s.u05.117
+bar-Latn/moser: {I} {bin} {mit} {dein} {Kind} {do}.
+= *i,nom~2:nsubj *sein,pres,1sg mit *dei,ns.dat *kind,sg,dat do
+
+# s.u05.118
+bar-Latn/moser: {I} {bin} {mit} {sein} {Kind} {do}.
+= *i,nom~2:nsubj *sein,pres,1sg mit *sei,ns.dat *kind,sg,dat do
+
+# s.u05.120
+bar-Latn/moser: {I} {bin} {afn} {Tisch}.
+= *i,nom~2:nsubj *sein,pres,1sg *af,der,ms.obl *tisch,sg,dat
+
+# s.u05.121
+bar-Latn/moser: {Di} {Gertn} {sein} {schian}.
+= *der,pl,nom *gortn,pl,nom~3:nsubj *sein,pres,3pl schian
+
+# s.u05.122
+bar-Latn/moser: {Wo} {sein} {di} {Gertn}?
+= wo *sein,pres,3pl *der,pl,nom *gortn,pl,nom~2:nsubj
+
+# s.u05.123
+bar-Latn/moser: {Mir} {hobm} {zwoa} {Gertn}.
+= *mir,nom~2:nsubj *hobm,pres,1pl zwoa *gortn,pl,acc~2:obj
+
+# s.u05.144
+bar-Latn/moser: {Der} {feine} {Wein} {isch} {do}.
+= *der,ms.nom *fein,ms.nom.def *wein,sg,nom~4:nsubj *sein,pres,3sg do
+
+# s.u05.145
+bar-Latn/moser: {Di} {feine} {Suppe} {isch} {do}.
+= *der,fs.dir *fein,fn.dir.def *suppe,sg,nom~4:nsubj *sein,pres,3sg do
+
+# s.u05.146
+bar-Latn/moser: {'s} {feine} {Brot} {isch} {do}.
+= *der,ns.dir *fein,fn.dir.def *brot,sg,nom~4:nsubj *sein,pres,3sg do
+
+# s.u05.147
+bar-Latn/moser: {Di} {hoaße} {Suppe} {isch} {do}.
+= *der,fs.dir *hoaß,fn.dir.def *suppe,sg,nom~4:nsubj *sein,pres,3sg do
+
+# s.u05.148
+bar-Latn/moser: {'s} {hoaße} {Wosser} {isch} {do}.
+= *der,ns.dir *hoaß,fn.dir.def *wosser,sg,nom~4:nsubj *sein,pres,3sg do
+
+# s.u05.124
+bar-Latn/moser: {Di} {Stubn} {sein} {groaß}.
+= *der,pl,nom *stube,pl,nom~3:nsubj *sein,pres,3pl groaß
+
+# s.u05.132
+bar-Latn/moser: {Huck} {di} {in} {di} {Stube}!
+= *huckn,imp.sg *di,acc in *der,fs.dir *stube,sg,acc~1:obl
+
+# s.u05.133
+bar-Latn/moser: {Mir} {woschn} {ins}.
+= *mir,nom~2:nsubj *woschn,pres,1pl *ins,acc
+
+# s.u05.134
+bar-Latn/moser: {Mir} {huckn} {ins} {in} {di} {Stube}.
+= *mir,nom~2:nsubj *huckn,pres,1pl *ins,acc in *der,fs.dir *stube,sg,acc~2:obl
+
+# s.u05.135
+bar-Latn/moser: {Es} {woschts} {enk}.
+= *es,nom~2:nsubj *woschn,pres,2pl *enk,acc
+
+# s.u05.136
+bar-Latn/moser: {Der} {Opa} {woscht} {si}.
+= *der,ms.nom *opa,sg,nom~3:nsubj *woschn,pres,3sg *si,acc
+
+# s.u05.137
+bar-Latn/moser: {Di} {Oma} {huckt} {si} {in} {di} {Kuchl}.
+= *der,fs.dir *oma,sg,nom~3:nsubj *huckn,pres,3sg *si,acc in *der,fs.dir *kuchl,sg,acc~3:obl
+
+# s.u05.149
+bar-Latn/moser: {Der} {guate} {Kas} {isch} {do}.
+= *der,ms.nom *guat,ms.nom.def *kas,sg,nom~4:nsubj *sein,pres,3sg do
+
+# s.u05.150
+bar-Latn/moser: {Di} {guatn} {Epfl} {sein} {do}.
+= *der,pl,nom *guat,pl.def,nom *apfl,pl,nom~4:nsubj *sein,pres,3pl do
+
+# s.u05.151
+bar-Latn/moser: {Di} {liabm} {Kinder} {sein} {do}.
+= *der,pl,nom *liab,pl.def,nom *kind,pl,nom~4:nsubj *sein,pres,3pl do
+
+# s.u05.152
+bar-Latn/moser: {Di} {jungn} {Leit} {sein} {do}.
+= *der,pl,nom *jung,pl.def,nom *leit,pl,nom~4:nsubj *sein,pres,3pl do
+
+# bar.story.u05#0
+bar-Latn/moser: {Griaß} {di}, {Giulia}! {Huck} {di} {her}!
+= griaß-di *griaß-di,acc *giulia,sg,nom *huckn,imp.sg *du,acc her
+
+# bar.story.u05#1
+bar-Latn/moser: {Danke}! {Des} {isch} {a} {schiane} {Stube}.
+= danke *des,nom *sein,pres,3sg *a,fs.dir *schian,fs.dir *stube,sg,nom~3:nsubj
+
+# bar.story.u05#2
+bar-Latn/moser: {Jo}, {ober} {mei} {Zimmer} {isch} {kloan}.
+= jo ober *mei,ns.dir *zimmer,sg,nom~5:nsubj *sein,pres,3sg kloan
+
+# bar.story.u05#4
+bar-Latn/moser: {Obm}. {Und} {untn} {isch} {di} {Kuchl}.
+= obm und untn *sein,pres,3sg *der,fs.dir *kuchl,sg,nom~4:nsubj
+
+# bar.story.u05#5
+bar-Latn/moser: {Gip's} {do} {a} {an} {Gortn}?
+= *gebm,pres,3sg,es.it,nom do a.auch *a,ms.obl *gortn,sg,acc
+
+# bar.story.u05#6
+bar-Latn/moser: {Na}, {mir} {wohnen} {in} {an} {Kondominium}.
+= na *mir,nom~3:nsubj *wohnen,pres,1pl in *a,ns.dat *kondominium,sg,dat
+
+# bar.story.u05#8
+bar-Latn/moser: {Ober} {mei} {Oma} {hot} {an} {Hof} {afn} {Ritten}.
+= ober *mei,fs.dir *oma,sg,nom~4:nsubj *hobm,pres,3sg *a,ms.obl *hof,sg,acc~4:obj *af,der,ms.obl *ritten,sg,dat
+
+# bar.story.u05#9
+bar-Latn/moser: {Afn} {Hof} {gip's} {an} {Hund}.
+= *af,der,ms.obl *hof,sg,dat *gebm,pres,3sg,es.it,nom *a,ms.obl *hund,sg,acc
+
+# bar.story.u05#10
+bar-Latn/moser: {Schian}! {I} {mog} {Hund}.
+= schian *i,nom~3:nsubj *megn,pres,1sg *hund,pl,acc~3:obj
+
+# s.u06.1
+bar-Latn/moser: {Heint} {isch} {a} {schianer} {Tog}.
+= heint *sein,pres,3sg *a,ms.nom *schian,ms.nom *tog,sg,nom~2:nsubj
+
+# s.u06.2
+bar-Latn/moser: {Wo} {bisch} {du} {heint}?
+= wo *sein,pres,2sg *du,nom~2:nsubj heint
+
+# s.u06.3
+bar-Latn/moser: {Morgn} {bin} {i} {dahoam}.
+= morgn *sein,pres,1sg *i,nom~2:nsubj dahoam
+
+# s.u06.4
+bar-Latn/moser: {In} {der} {Friah} {trink} {i} {an} {Kaffee}.
+= in *der,fs.dat *friah,sg,dat *trinkn,pres,1sg *i,nom~4:nsubj *a,ms.obl *kaffee,sg,acc~4:obj
+
+# s.u06.5
+bar-Latn/moser: {Iatz} {hon} {i} {Hunger}.
+= iatz *hobm,pres,1sg *i,nom~2:nsubj *hunger,sg,acc~2:obj
+
+# s.u06.6
+bar-Latn/moser: {Heint} {isch} {Lena} {dahoam}.
+= heint *sein,pres,3sg *lena,sg,nom~2:nsubj dahoam
+
+# s.u06.7
+bar-Latn/moser: {I} {orbat} {in} {an} {Spitol}.
+= *i,nom~2:nsubj *orbatn,pres,1sg in *a,ns.dat *spitol,sg,dat
+
+# s.u06.8
+bar-Latn/moser: {Lena} {orbatet} {in} {Bozn}.
+= *lena,sg,nom~2:nsubj *orbatn,pres,3sg in *bozn,sg,dat
+
+# s.u06.9
+bar-Latn/moser: {Wo} {orbatsch} {du}?
+= wo *orbatn,pres,2sg *du,nom~2:nsubj
+
+# s.u06.10
+bar-Latn/moser: {Flori} {geat} {in} {di} {Schual}.
+= *flori,sg,nom~2:nsubj *gian,pres,3sg in *der,fs.dir *schual,sg,acc~2:obl
+
+# s.u06.11
+bar-Latn/moser: {I} {gea} {iatz} {in} {di} {Orbet}.
+= *i,nom~2:nsubj *gian,pres,1sg iatz in *der,fs.dir *orbet,sg,acc~2:obl
+
+# s.u06.12
+bar-Latn/moser: {Hannes} {orbatet} {heint} {nit}.
+= *hannes,sg,nom~2:nsubj *orbatn,pres,3sg heint nit
+
+# s.u06.13
+bar-Latn/moser: {Geats} {es} {in} {di} {Schual}?
+= *gian,pres,2pl *es,nom~1:nsubj in *der,fs.dir *schual,sg,acc~1:obl
+
+# s.u06.14
+bar-Latn/moser: {Di} {Kinder} {gian} {in} {di} {Schual}.
+= *der,pl,nom *kind,pl,nom~3:nsubj *gian,pres,3pl in *der,fs.dir *schual,sg,acc~3:obl
+
+# s.u06.15
+bar-Latn/moser: {Wiaviel} {Uhr} {isch's}?
+= wiaviel *uhr,sg,nom *sein,pres,3sg,es.it,nom
+
+# s.u06.16
+bar-Latn/moser: {Es} {isch} {zwelf}.
+= *es.it,nom~2:nsubj *sein,pres,3sg zwelf
+
+# s.u06.17
+bar-Latn/moser: {Es} {isch} {fimf} {Uhr}.
+= *es.it,nom~2:nsubj *sein,pres,3sg fimf *uhr,sg,nom
+
+# s.u06.18
+bar-Latn/moser: {Um} {ocht} {gea} {i} {in} {di} {Orbet}.
+= um ocht *gian,pres,1sg *i,nom~3:nsubj in *der,fs.dir *orbet,sg,acc~3:obl
+
+# s.u06.19
+bar-Latn/moser: {Um} {sechs} {kimp} {der} {Tatte}.
+= um sechs *kemmen,pres,3sg *der,ms.nom *tatte,sg,nom~3:nsubj
+
+# s.u06.20
+bar-Latn/moser: {I} {kimm} {um} {siebm}.
+= *i,nom~2:nsubj *kemmen,pres,1sg um siebm
+
+# s.u06.21
+bar-Latn/moser: {Kimmsch} {du} {um} {vier}?
+= *kemmen,pres,2sg *du,nom~1:nsubj um vier
+
+# s.u06.22
+bar-Latn/moser: {Um} {oans} {essn} {mir}.
+= um oans *essn,pres,1pl *mir,nom~3:nsubj
+
+# s.u06.23
+bar-Latn/moser: {Heint} {isch} {Montog}.
+= heint *sein,pres,3sg *montog,sg,nom~2:nsubj
+
+# s.u06.24
+bar-Latn/moser: {Morgn} {isch} {Dienstog}.
+= morgn *sein,pres,3sg *dienstog,sg,nom~2:nsubj
+
+# s.u06.25
+bar-Latn/moser: {Heint} {isch} {Mittwoch}, {morgn} {isch} {Pfinztig}.
+= heint *sein,pres,3sg *mittwoch,sg,nom>2:nsubj morgn *sein,pres,3sg *pfinztig,sg,nom>5:nsubj
+
+# s.u06.26
+bar-Latn/moser: {Isch} {heint} {Freitog}?
+= *sein,pres,3sg heint *freitog,sg,nom~1:nsubj
+
+# s.u06.27
+bar-Latn/moser: {Na}, {heint} {isch} {Samstog}.
+= na heint *sein,pres,3sg *samstog,sg,nom~3:nsubj
+
+# s.u06.28
+bar-Latn/moser: {Di} {Wochn} {hot} {siebm} {Teg}.
+= *der,fs.dir *wochn,sg,nom~3:nsubj *hobm,pres,3sg siebm *tog,pl,acc~3:obj
+
+# s.u06.29
+bar-Latn/moser: {Sunntig} {isch} {a} {schianer} {Tog}.
+= *sunntig,sg,nom~2:nsubj *sein,pres,3sg *a,ms.nom *schian,ms.nom *tog,sg,nom~2:xcomp
+
+# s.u06.30
+bar-Latn/moser: {Wos} {mochsch} {du}?
+= *wos,acc *mochn,pres,2sg *du,nom~2:nsubj
+
+# s.u06.31
+bar-Latn/moser: {I} {moch} {Marende}.
+= *i,nom~2:nsubj *mochn,pres,1sg *marende,sg,acc~2:obj
+
+# s.u06.32
+bar-Latn/moser: {Af} {Mittog} {essn} {mir} {Knedl}.
+= af *mittog,sg,dat *essn,pres,1pl *mir,nom~3:nsubj *knedl,pl,acc~3:obj
+
+# s.u06.33
+bar-Latn/moser: {Af} {der} {Nocht} {bin} {i} {dahoam}.
+= af *der,fs.dat *nocht,sg,dat *sein,pres,1sg *i,nom~4:nsubj dahoam
+
+# s.u06.34
+bar-Latn/moser: {Wos} {mochn} {mir} {heint}?
+= *wos,acc *mochn,pres,1pl *mir,nom~2:nsubj heint
+
+# s.u06.35
+bar-Latn/moser: {Mir} {mochn} {nix}.
+= *mir,nom~2:nsubj *mochn,pres,1pl *nix,acc
+
+# s.u06.36
+bar-Latn/moser: {Bisch} {du} {schun} {dahoam}?
+= *sein,pres,2sg *du,nom~1:nsubj schun dahoam
+
+# s.u06.37
+bar-Latn/moser: {Nor} {gian} {mir} {hoam}.
+= nor *gian,pres,1pl *mir,nom~2:nsubj hoam
+
+# s.u06.38
+bar-Latn/moser: {I} {bin} {oft} {in} {Meran}.
+= *i,nom~2:nsubj *sein,pres,1sg oft in *meran,sg,dat
+
+# s.u06.39
+bar-Latn/moser: {I} {hon} {fimf} {Hund}.
+= *i,nom~2:nsubj *hobm,pres,1sg fimf *hund,pl,acc~2:obj
+
+# s.u06.40
+bar-Latn/moser: {I} {hon} {fimf} {Epfl}.
+= *i,nom~2:nsubj *hobm,pres,1sg fimf *apfl,pl,acc~2:obj
+
+# s.u06.41
+bar-Latn/moser: {Nor} {isch} {es} {guat}.
+= nor *sein,pres,3sg *es.it,nom~2:nsubj guat
+
+# s.u06.42
+bar-Latn/moser: {Nor} {isch} {es} {frisch}.
+= nor *sein,pres,3sg *es.it,nom~2:nsubj frisch
+
+# s.u06.43
+bar-Latn/moser: {Nor} {isch} {es} {hoaß}.
+= nor *sein,pres,3sg *es.it,nom~2:nsubj hoaß
+
+# s.u06.44
+bar-Latn/moser: {I} {hon} {oans}.
+= *i,nom~2:nsubj *hobm,pres,1sg oans
+
+# s.u06.45
+bar-Latn/moser: {Es} {isch} {oans}.
+= *es.it,nom~2:nsubj *sein,pres,3sg oans
+
+# s.u06.46
+bar-Latn/moser: {I} {hon} {ocht} {Hund}.
+= *i,nom~2:nsubj *hobm,pres,1sg ocht *hund,pl,acc~2:obj
+
+# s.u06.47
+bar-Latn/moser: {I} {hon} {ocht} {Epfl}.
+= *i,nom~2:nsubj *hobm,pres,1sg ocht *apfl,pl,acc~2:obj
+
+# s.u06.48
+bar-Latn/moser: {I} {hon} {sechs} {Hund}.
+= *i,nom~2:nsubj *hobm,pres,1sg sechs *hund,pl,acc~2:obj
+
+# s.u06.49
+bar-Latn/moser: {I} {hon} {sechs} {Epfl}.
+= *i,nom~2:nsubj *hobm,pres,1sg sechs *apfl,pl,acc~2:obj
+
+# s.u06.50
+bar-Latn/moser: {I} {hon} {siebm} {Hund}.
+= *i,nom~2:nsubj *hobm,pres,1sg siebm *hund,pl,acc~2:obj
+
+# s.u06.51
+bar-Latn/moser: {I} {hon} {siebm} {Epfl}.
+= *i,nom~2:nsubj *hobm,pres,1sg siebm *apfl,pl,acc~2:obj
+
+# s.u06.52
+bar-Latn/moser: {Um} {zwoa} {gian} {mir}.
+= um zwoa *gian,pres,1pl *mir,nom~3:nsubj
+
+# s.u06.53
+bar-Latn/moser: {Um} {drei} {gian} {mir}.
+= um drei *gian,pres,1pl *mir,nom~3:nsubj
+
+# s.u06.54
+bar-Latn/moser: {Um} {vier} {gian} {mir}.
+= um vier *gian,pres,1pl *mir,nom~3:nsubj
+
+# s.u06.56
+bar-Latn/moser: {Du} {mochsch} {in} {Kaffee}.
+= *du,nom~2:nsubj *mochn,pres,2sg *der,ms.obl *kaffee,sg,acc~2:obj
+
+# s.u06.57
+bar-Latn/moser: {Er} {mocht} {in} {Kaffee}.
+= *er,nom~2:nsubj *mochn,pres,3sg *der,ms.obl *kaffee,sg,acc~2:obj
+
+# s.u06.58
+bar-Latn/moser: {I} {hon} {vier} {Hund}.
+= *i,nom~2:nsubj *hobm,pres,1sg vier *hund,pl,acc~2:obj
+
+# s.u06.59
+bar-Latn/moser: {I} {hon} {vier} {Epfl}.
+= *i,nom~2:nsubj *hobm,pres,1sg vier *apfl,pl,acc~2:obj
+
+# s.u06.60
+bar-Latn/moser: {I} {hon} {zwelf} {Hund}.
+= *i,nom~2:nsubj *hobm,pres,1sg zwelf *hund,pl,acc~2:obj
+
+# s.u06.61
+bar-Latn/moser: {I} {hon} {zwelf} {Epfl}.
+= *i,nom~2:nsubj *hobm,pres,1sg zwelf *apfl,pl,acc~2:obj
+
+# s.u06.62
+bar-Latn/moser: {Mir} {hobm} {vier} {Meis}.
+= *mir,nom~2:nsubj *hobm,pres,1pl vier *maus,pl,acc~2:obj
+
+# s.u06.63
+bar-Latn/moser: {Iatz} {wosch} {i} {mi}.
+= iatz *woschn,pres,1sg *i,nom~2:nsubj *mi,acc
+
+# bar.story.u06#0
+bar-Latn/moser: {Guatn} {Morgn}, {Lena}! {Wia} {geat's}?
+= *guatn-morgn,ms.obl guatn-morgn *lena,sg,nom wia *gian,pres,3sg,es.it,nom
+
+# bar.story.u06#1
+bar-Latn/moser: {Guat}! {Ober} {i} {hon} {schun} {Hunger}.
+= guat ober *i,nom~4:nsubj *hobm,pres,1sg schun *hunger,sg,acc~4:obj
+
+# bar.story.u06#2
+bar-Latn/moser: {Um} {zwelf} {isch} {Mittog}.
+= um zwelf *sein,pres,3sg *mittog,sg,nom~3:nsubj
+
+# bar.story.u06#3
+bar-Latn/moser: {Wiaviel} {Uhr} {isch's} {iatz}?
+= wiaviel *uhr,sg,nom *sein,pres,3sg,es.it,nom iatz
+
+# bar.story.u06#4
+bar-Latn/moser: {Es} {isch} {ocht}.
+= *es.it,nom~2:nsubj *sein,pres,3sg ocht
+
+# bar.story.u06#6
+bar-Latn/moser: {Iatz} {orbatn} {mir}.
+= iatz *orbatn,pres,1pl *mir,nom~2:nsubj
+
+# bar.story.u06#7
+bar-Latn/moser: {Wos} {mochsch} {du} {heint} {af} {der} {Nocht}?
+= *wos,acc *mochn,pres,2sg *du,nom~2:nsubj heint af *der,fs.dat *nocht,sg,dat
+
+# bar.story.u06#8
+bar-Latn/moser: {Nix}. {I} {bin} {dahoam}.
+= *nix,acc *i,nom~3:nsubj *sein,pres,1sg dahoam
+
+# bar.story.u06#9
+bar-Latn/moser: {Kimmsch} {du} {za} {ins}? {Mir} {mochn} {Marende}.
+= *kemmen,pres,2sg *du,nom~1:nsubj za *mir,dat *mir,nom~6:nsubj *mochn,pres,1pl *marende,sg,acc~6:obj
+
+# bar.story.u06#10
+bar-Latn/moser: {Jo}, {gearn}! {Um} {sechs}?
+= jo gearn um sechs
+
+# bar.story.u06#11
+bar-Latn/moser: {Jo}, {um} {sechs}.
+= jo um sechs
+
+# s.u07.1
+bar-Latn/moser: {Bozn} {isch} {a} {schiane} {Stodt}.
+= *bozn,sg,nom~2:nsubj *sein,pres,3sg *a,fs.dir *schian,fs.dir *stodt,sg,nom~2:xcomp
+
+# s.u07.2
+bar-Latn/moser: {Der} {Plotz} {isch} {groaß}.
+= *der,ms.nom *plotz,sg,nom~3:nsubj *sein,pres,3sg groaß
+
+# s.u07.3
+bar-Latn/moser: {Mir} {sein} {in} {der} {Bar}.
+= *mir,nom~2:nsubj *sein,pres,1pl in *der,fs.dat *bar,sg,dat
+
+# s.u07.4
+bar-Latn/moser: {Wo} {isch} {di} {Kirch}?
+= wo *sein,pres,3sg *der,fs.dir *kirch,sg,nom~2:nsubj
+
+# s.u07.5
+bar-Latn/moser: {Der} {Morkt} {isch} {afn} {Plotz}.
+= *der,ms.nom *morkt,sg,nom~3:nsubj *sein,pres,3sg *af,der,ms.obl *plotz,sg,dat
+
+# s.u07.6
+bar-Latn/moser: {In} {Bozn} {gip's} {an} {groaßn} {Morkt}.
+= in *bozn,sg,dat *gebm,pres,3sg,es.it,nom *a,ms.obl *groaß,ms.obl *morkt,sg,acc
+
+# s.u07.7
+bar-Latn/moser: {Di} {Stodt} {isch} {schian}.
+= *der,fs.dir *stodt,sg,nom~3:nsubj *sein,pres,3sg schian
+
+# s.u07.8
+bar-Latn/moser: {Wo} {isch} {der} {Bohnhof}?
+= wo *sein,pres,3sg *der,ms.nom *bohnhof,sg,nom~2:nsubj
+
+# s.u07.9
+bar-Latn/moser: {Gradaus} {und} {nor} {links}.
+= gradaus und nor links
+
+# s.u07.10
+bar-Latn/moser: {Di} {Bar} {isch} {rechts}.
+= *der,fs.dir *bar,sg,nom~3:nsubj *sein,pres,3sg rechts
+
+# s.u07.11
+bar-Latn/moser: {Isch} {des} {weit}?
+= *sein,pres,3sg *des,nom weit
+
+# s.u07.12
+bar-Latn/moser: {Na}, {des} {isch} {nohent}.
+= na *des,nom *sein,pres,3sg nohent
+
+# s.u07.13
+bar-Latn/moser: {Der} {Bohnhof} {isch} {nit} {weit}.
+= *der,ms.nom *bohnhof,sg,nom~3:nsubj *sein,pres,3sg nit weit
+
+# s.u07.14
+bar-Latn/moser: {I} {muaß} {in} {di} {Stodt}.
+= *i,nom~2:nsubj *miassn,pres,1sg in *der,fs.dir *stodt,sg,acc
+
+# s.u07.15
+bar-Latn/moser: {Mir} {fohrn} {noch} {Meran}.
+= *mir,nom~2:nsubj *fohrn,pres,1pl noch *meran,sg,dat~2:obl
+
+# s.u07.16
+bar-Latn/moser: {Der} {Bus} {fohrt} {noch} {Meran}.
+= *der,ms.nom *bus,sg,nom~3:nsubj *fohrn,pres,3sg noch *meran,sg,dat~3:obl
+
+# s.u07.17
+bar-Latn/moser: {Mir} {miassn} {mitn} {Bus} {fohrn}.
+= *mir,nom~2:nsubj *miassn,pres,1pl *mit,der,ms.obl *bus,sg,dat *fohrn,inf
+
+# s.u07.18
+bar-Latn/moser: {Konnsch} {du} {mitn} {Zug} {fohrn}?
+= *kinnen,pres,2sg *du,nom~1:nsubj *mit,der,ms.obl *zug,sg,dat *fohrn,inf
+
+# s.u07.19
+bar-Latn/moser: {Jo}, {i} {konn} {mitn} {Zug} {kemmen}.
+= jo *i,nom~3:nsubj *kinnen,pres,1sg *mit,der,ms.obl *zug,sg,dat *kemmen,inf
+
+# s.u07.20
+bar-Latn/moser: {Do} {derfsch} {du} {nit} {huckn}.
+= do *derfn,pres,2sg *du,nom~2:nsubj nit *huckn,inf
+
+# s.u07.21
+bar-Latn/moser: {Derf} {i} {do} {huckn}?
+= *derfn,pres,1sg *i,nom~1:nsubj do *huckn,inf
+
+# s.u07.22
+bar-Latn/moser: {Mir} {kinnen} {zomm} {fohrn}.
+= *mir,nom~2:nsubj *kinnen,pres,1pl zomm *fohrn,inf
+
+# s.u07.23
+bar-Latn/moser: {I} {kaf} {a} {Brot}.
+= *i,nom~2:nsubj *kafn,pres,1sg *a,ns.dir *brot,sg,acc~2:obj
+
+# s.u07.24
+bar-Latn/moser: {Wiaviel} {koschtet} {des}?
+= wiaviel *kostn,pres,3sg *des,nom
+
+# s.u07.25
+bar-Latn/moser: {Des} {koschtet} {drei} {Euro}.
+= *des,nom *kostn,pres,3sg drei *euro,pl,acc~2:obj
+
+# s.u07.26
+bar-Latn/moser: {Wo} {kaf} {i} {Speck}?
+= wo *kafn,pres,1sg *i,nom~2:nsubj *speck,sg,acc~2:obj
+
+# s.u07.27
+bar-Latn/moser: {'s} {Gscheft} {isch} {nohent}.
+= *der,ns.dir *gscheft,sg,nom~3:nsubj *sein,pres,3sg nohent
+
+# s.u07.28
+bar-Latn/moser: {I} {zohl}.
+= *i,nom~2:nsubj *zohln,pres,1sg
+
+# s.u07.29
+bar-Latn/moser: {Wo} {muaß} {i} {zohln}?
+= wo *miassn,pres,1sg *i,nom~2:nsubj *zohln,inf
+
+# s.u07.30
+bar-Latn/moser: {Mir} {kafn} {Epfl} {afn} {Morkt}.
+= *mir,nom~2:nsubj *kafn,pres,1pl *apfl,pl,acc~2:obj *af,der,ms.obl *morkt,sg,dat
+
+# s.u07.31
+bar-Latn/moser: {I} {suach} {in} {Bohnhof}.
+= *i,nom~2:nsubj *suachn,pres,1sg *der,ms.obl *bohnhof,sg,acc~2:obj
+
+# s.u07.32
+bar-Latn/moser: {Wos} {suachsch} {du}?
+= *wos,acc *suachn,pres,2sg *du,nom~2:nsubj
+
+# s.u07.33
+bar-Latn/moser: {I} {find} {di} {Bar} {nit}.
+= *i,nom~2:nsubj *findn,pres,1sg *der,fs.dir *bar,sg,acc~2:obj nit
+
+# s.u07.34
+bar-Latn/moser: {Do} {isch} {sie}!
+= do *sein,pres,3sg *sie,nom~2:nsubj
+
+# s.u07.35
+bar-Latn/moser: {Der} {Wein} {isch} {teier}.
+= *der,ms.nom *wein,sg,nom~3:nsubj *sein,pres,3sg teier
+
+# s.u07.36
+bar-Latn/moser: {Di} {Epfl} {sein} {billig}.
+= *der,pl,nom *apfl,pl,nom~3:nsubj *sein,pres,3pl billig
+
+# s.u07.37
+bar-Latn/moser: {I} {kimm} {glei}.
+= *i,nom~2:nsubj *kemmen,pres,1sg glei
+
+# s.u07.38
+bar-Latn/moser: {Des} {isch} {fir} {di} {Mamme}.
+= *des,nom *sein,pres,3sg fir *der,fs.dir *mamme,sg,acc
+
+# s.u07.40
+bar-Latn/moser: {I} {derf} {'s} {Brot} {essn}.
+= *i,nom~2:nsubj *derfn,pres,1sg *der,ns.dir *brot,sg,acc~5:obj *essn,inf
+
+# s.u07.41
+bar-Latn/moser: {I} {derf} {in} {Kas} {essn}.
+= *i,nom~2:nsubj *derfn,pres,1sg *der,ms.obl *kas,sg,acc~5:obj *essn,inf
+
+# s.u07.42
+bar-Latn/moser: {I} {kaf} {eppes}.
+= *i,nom~2:nsubj *kafn,pres,1sg *eppes,acc
+
+# s.u07.43
+bar-Latn/moser: {Mir} {kafn} {eppes}.
+= *mir,nom~2:nsubj *kafn,pres,1pl *eppes,acc
+
+# s.u07.44
+bar-Latn/moser: {Des} {isch} {fir} {Lena}.
+= *des,nom *sein,pres,3sg fir *lena,sg,acc
+
+# s.u07.45
+bar-Latn/moser: {Des} {isch} {fir} {Luis}.
+= *des,nom *sein,pres,3sg fir *luis,sg,acc
+
+# s.u07.46
+bar-Latn/moser: {Des} {isch} {fir} {Flori}.
+= *des,nom *sein,pres,3sg fir *flori,sg,acc
+
+# s.u07.48
+bar-Latn/moser: {I} {konn} {'s} {Brot} {essn}.
+= *i,nom~2:nsubj *kinnen,pres,1sg *der,ns.dir *brot,sg,acc~5:obj *essn,inf
+
+# s.u07.49
+bar-Latn/moser: {I} {konn} {in} {Kas} {essn}.
+= *i,nom~2:nsubj *kinnen,pres,1sg *der,ms.obl *kas,sg,acc~5:obj *essn,inf
+
+# s.u07.50
+bar-Latn/moser: {I} {konn} {'s} {Wosser} {trinkn}.
+= *i,nom~2:nsubj *kinnen,pres,1sg *der,ns.dir *wosser,sg,acc~5:obj *trinkn,inf
+
+# s.u07.51
+bar-Latn/moser: {I} {kaf} {liaber} {Milch}.
+= *i,nom~2:nsubj *kafn,pres,1sg liaber *milch,sg,acc~2:obj
+
+# s.u07.52
+bar-Latn/moser: {I} {suach} {liaber} {Apfl}.
+= *i,nom~2:nsubj *suachn,pres,1sg liaber *apfl,sg,acc~2:obj
+
+# s.u07.53
+bar-Latn/moser: {I} {mog} {'s} {Brot} {essn}.
+= *i,nom~2:nsubj *megn,pres,1sg *der,ns.dir *brot,sg,acc>5:obj *essn,inf
+
+# s.u07.54
+bar-Latn/moser: {I} {mog} {in} {Kas} {essn}.
+= *i,nom~2:nsubj *megn,pres,1sg *der,ms.obl *kas,sg,acc>5:obj *essn,inf
+
+# s.u07.55
+bar-Latn/moser: {I} {muaß} {'s} {Brot} {essn}.
+= *i,nom~2:nsubj *miassn,pres,1sg *der,ns.dir *brot,sg,acc~5:obj *essn,inf
+
+# s.u07.56
+bar-Latn/moser: {I} {muaß} {in} {Kas} {essn}.
+= *i,nom~2:nsubj *miassn,pres,1sg *der,ms.obl *kas,sg,acc~5:obj *essn,inf
+
+# s.u07.57
+bar-Latn/moser: {I} {kaf} {nix}.
+= *i,nom~2:nsubj *kafn,pres,1sg *nix,acc
+
+# s.u07.58
+bar-Latn/moser: {Mir} {kafn} {nix}.
+= *mir,nom~2:nsubj *kafn,pres,1pl *nix,acc
+
+# s.u07.59
+bar-Latn/moser: {I} {gea} {noch} {Bozn}.
+= *i,nom~2:nsubj *gian,pres,1sg noch *bozn,sg,dat
+
+# s.u07.60
+bar-Latn/moser: {I} {gea} {noch} {Brixn}.
+= *i,nom~2:nsubj *gian,pres,1sg noch *brixn,sg,dat
+
+# s.u07.61
+bar-Latn/moser: {I} {gea} {noch} {Innsbruck}.
+= *i,nom~2:nsubj *gian,pres,1sg noch *innsbruck,sg,dat
+
+# s.u07.63
+bar-Latn/moser: {Du} {kafsch} {'s} {Brot}.
+= *du,nom~2:nsubj *kafn,pres,2sg *der,ns.dir *brot,sg,acc~2:obj
+
+# s.u07.74
+bar-Latn/moser: {I} {will} {'s} {Brot} {essn}.
+= *i,nom~2:nsubj *welln,pres,1sg *der,ns.dir *brot,sg,acc>5:obj *essn,inf
+
+# s.u07.75
+bar-Latn/moser: {I} {will} {in} {Kas} {essn}.
+= *i,nom~2:nsubj *welln,pres,1sg *der,ms.obl *kas,sg,acc>5:obj *essn,inf
+
+# s.u07.77
+bar-Latn/moser: {I} {hon} {an} {billign} {Wein}.
+= *i,nom~2:nsubj *hobm,pres,1sg *a,ms.obl *billig,ms.obl *wein,sg,acc~2:obj
+
+# s.u07.86
+bar-Latn/moser: {Du} {derfsch} {'s} {Brot} {essn}.
+= *du,nom~2:nsubj *derfn,pres,2sg *der,ns.dir *brot,sg,acc~5:obj *essn,inf
+
+# s.u07.94
+bar-Latn/moser: {I} {konn} {do} {huckn}.
+= *i,nom~2:nsubj *kinnen,pres,1sg do *huckn,inf
+
+# s.u07.95
+bar-Latn/moser: {Mir} {welln} {do} {huckn}.
+= *mir,nom~2:nsubj *welln,pres,1pl do *huckn,inf
+
+# s.u07.100
+bar-Latn/moser: {I} {konn} {lernen}.
+= *i,nom~2:nsubj *kinnen,pres,1sg *lernen,inf
+
+# s.u07.103
+bar-Latn/moser: {Du} {muasch} {'s} {Brot} {essn}.
+= *du,nom~2:nsubj *miassn,pres,2sg *der,ns.dir *brot,sg,acc~5:obj *essn,inf
+
+# s.u07.104
+bar-Latn/moser: {Mir} {miassn} {'s} {Brot} {essn}.
+= *mir,nom~2:nsubj *miassn,pres,1pl *der,ns.dir *brot,sg,acc~5:obj *essn,inf
+
+# s.u07.110
+bar-Latn/moser: {Mir} {hobm} {koane} {schiane} {Stodt}.
+= *mir,nom~2:nsubj *hobm,pres,1pl *koan,fs.dir *schian,fs.dir *stodt,sg,acc~2:obj
+
+# s.u07.111
+bar-Latn/moser: {I} {konn} {des} {versteahn}.
+= *i,nom~2:nsubj *kinnen,pres,1sg *des,acc *versteahn,inf
+
+# s.u07.116
+bar-Latn/moser: {Du} {muasch} {'s} {Brot} {kafn}.
+= *du,nom~2:nsubj *miassn,pres,2sg *der,ns.dir *brot,sg,acc~5:obj *kafn,inf
+
+# s.u07.118
+bar-Latn/moser: {Wiaviel} {koschtet} {der} {Kas}?
+= wiaviel *kostn,pres,3sg *der,ms.nom *kas,sg,nom~2:nsubj
+
+# s.u07.119
+bar-Latn/moser: {Du} {muasch} {in} {Kas} {kafn}.
+= *du,nom~2:nsubj *miassn,pres,2sg *der,ms.obl *kas,sg,acc~5:obj *kafn,inf
+
+# s.u07.124
+bar-Latn/moser: {Olle} {Kinder} {welln} {essn}.
+= *olle,pl,nom *kind,pl,nom~3:nsubj *welln,pres,3pl *essn,inf
+
+# s.u07.125
+bar-Latn/moser: {Mir} {betn} {in} {der} {Kirch}.
+= *mir,nom~2:nsubj *betn,pres,1pl in *der,fs.dat *kirch,sg,dat
+
+# s.u07.126
+bar-Latn/moser: {Di} {Leit} {betn}.
+= *der,pl,nom *leit,pl,nom~3:nsubj *betn,pres,3pl
+
+# s.u07.127
+bar-Latn/moser: {Mir} {segnen} {'s} {Brot}.
+= *mir,nom~2:nsubj *segnen,pres,1pl *der,ns.dir *brot,sg,acc
+
+# s.u07.128
+bar-Latn/moser: {I} {segn} {'s} {Essn}.
+= *i,nom~2:nsubj *segnen,pres,1sg *der,ns.dir *essn.noun,sg,acc
+
+# s.u07.129
+bar-Latn/moser: {Di} {Oma} {betet}.
+= *der,fs.dir *oma,sg,nom~3:nsubj *betn,pres,3sg
+
+# s.u07.130
+bar-Latn/moser: {Er} {betet} {in} {der} {Kirch}.
+= *er,nom~2:nsubj *betn,pres,3sg in *der,fs.dat *kirch,sg,dat
+
+# s.u07.131
+bar-Latn/moser: {Es} {betets}.
+= *es,nom~2:nsubj *betn,pres,2pl
+
+# bar.story.u07#0
+bar-Latn/moser: {I} {muaß} {in} {di} {Stodt}. {Kimmsch} {du} {mit}?
+= *i,nom~2:nsubj *miassn,pres,1sg in *der,fs.dir *stodt,sg,acc~6:obl *kemmen,pres,2sg *du,nom~6:nsubj mit
+
+# bar.story.u07#1
+bar-Latn/moser: {Jo}! {Mir} {kinnen} {mitn} {Bus} {fohrn}.
+= jo *mir,nom~3:nsubj *kinnen,pres,1pl *mit,der,ms.obl *bus,sg,dat *fohrn,inf
+
+# bar.story.u07#3
+bar-Latn/moser: {I} {will} {Speck} {fir} {mei} {Mamme} {kafn}.
+= *i,nom~2:nsubj *welln,pres,1sg *speck,sg,acc>7:obj fir *mei,fs.dir *mamme,sg,acc *kafn,inf
+
+# bar.story.u07#7
+bar-Latn/moser: {Na}, {gradaus} {und} {nor} {rechts}.
+= na gradaus und nor rechts
+
+# bar.story.u07#8
+bar-Latn/moser: {Wiaviel} {koschtet} {der} {Speck}?
+= wiaviel *kostn,pres,3sg *der,ms.nom *speck,sg,nom~2:nsubj
+
+# bar.story.u07#9
+bar-Latn/moser: {Er} {isch} {nit} {billig}, {ober} {guat}.
+= *er,nom~2:nsubj *sein,pres,3sg nit billig ober guat
+
+# s.u08.1
+bar-Latn/moser: {Geschter} {hon} {i} {gorbatet}.
+= geschter *hobm,pres,1sg *i,nom~2:nsubj *orbatn,ptcp
+
+# s.u08.2
+bar-Latn/moser: {Wos} {hosch} {du} {geschter} {gmocht}?
+= *wos,acc *hobm,pres,2sg *du,nom~2:nsubj geschter *mochn,ptcp
+
+# s.u08.3
+bar-Latn/moser: {I} {hon} {Marende} {gmocht}.
+= *i,nom~2:nsubj *hobm,pres,1sg *marende,sg,acc~4:obj *mochn,ptcp
+
+# s.u08.4
+bar-Latn/moser: {Mir} {hobm} {Knedl} {gessn}.
+= *mir,nom~2:nsubj *hobm,pres,1pl *knedl,pl,acc~4:obj *essn,ptcp
+
+# s.u08.5
+bar-Latn/moser: {Er} {hot} {an} {Wein} {trunkn}.
+= *er,nom~2:nsubj *hobm,pres,3sg *a,ms.obl *wein,sg,acc~5:obj *trinkn,ptcp
+
+# s.u08.6
+bar-Latn/moser: {Hosch} {du} {schun} {gessn}?
+= *hobm,pres,2sg *du,nom~1:nsubj schun *essn,ptcp
+
+# s.u08.7
+bar-Latn/moser: {Na}, {i} {hon} {nou} {nix} {gessn}.
+= na *i,nom~3:nsubj *hobm,pres,1sg nou *nix,acc *essn,ptcp
+
+# s.u08.8
+bar-Latn/moser: {Mir} {hobm} {viel} {gredt}.
+= *mir,nom~2:nsubj *hobm,pres,1pl viel *redn,ptcp
+
+# s.u08.292
+bar-Latn/moser: {Er} {hot} {in} {oltn} {Wein} {trunkn}.
+= *er,nom~2:nsubj *hobm,pres,3sg *der,ms.obl *olt,ms.obl.def *wein,sg,acc~6:obj *trinkn,ptcp
+
+# s.u08.293
+bar-Latn/moser: {Mir} {hobm} {in} {groaßn} {Kas} {gessn}.
+= *mir,nom~2:nsubj *hobm,pres,1pl *der,ms.obl *groaß,ms.obl.def *kas,sg,acc~6:obj *essn,ptcp
+
+# s.u08.9
+bar-Latn/moser: {I} {bin} {in} {di} {Stodt} {gongen}.
+= *i,nom~2:nsubj *sein,pres,1sg in *der,fs.dir *stodt,sg,acc~6:obl *gian,ptcp
+
+# s.u08.10
+bar-Latn/moser: {Bisch} {du} {geschter} {in} {Meran} {gwesn}?
+= *sein,pres,2sg *du,nom~1:nsubj geschter in *meran,sg,dat *sein,ptcp
+
+# s.u08.11
+bar-Latn/moser: {Jo}, {i} {bin} {mitn} {Zug} {gfohrn}.
+= jo *i,nom~3:nsubj *sein,pres,1sg *mit,der,ms.obl *zug,sg,dat *fohrn,ptcp
+
+# s.u08.12
+bar-Latn/moser: {Hannes} {isch} {geschter} {kemmen}.
+= *hannes,sg,nom~2:nsubj *sein,pres,3sg geschter *kemmen,ptcp
+
+# s.u08.13
+bar-Latn/moser: {Mir} {sein} {dahoam} {gwesn}.
+= *mir,nom~2:nsubj *sein,pres,1pl dahoam *sein,ptcp
+
+# s.u08.14
+bar-Latn/moser: {Wo} {bisch} {du} {gwesn}?
+= wo *sein,pres,2sg *du,nom~2:nsubj *sein,ptcp
+
+# s.u08.15
+bar-Latn/moser: {Mei} {Freindin} {isch} {kronk} {gwesn}.
+= *mei,fs.dir *freindin,sg,nom~3:nsubj *sein,pres,3sg kronk *sein,ptcp
+
+# s.u08.16
+bar-Latn/moser: {Ihr} {Freind} {isch} {noch} {Wien} {gfohrn}.
+= *ihr.poss,ms.nom *freind,sg,nom~3:nsubj *sein,pres,3sg noch *wien,sg,dat~6:obl *fohrn,ptcp
+
+# s.u08.17
+bar-Latn/moser: {I} {wor} {miad}.
+= *i,nom~2:nsubj *sein,past,1sg miad
+
+# s.u08.18
+bar-Latn/moser: {Wo} {worsch} {du}?
+= wo *sein,past,2sg *du,nom~2:nsubj
+
+# s.u08.19
+bar-Latn/moser: {'s} {Fescht} {wor} {schian}.
+= *der,ns.dir *fescht,sg,nom~3:nsubj *sein,past,3sg.past schian
+
+# s.u08.20
+bar-Latn/moser: {Mir} {worn} {zfriedn}.
+= *mir,nom~2:nsubj *sein,past,1pl zfriedn
+
+# s.u08.21
+bar-Latn/moser: {Wia} {wor} {dei} {Wochnend}?
+= wia *sein,past,3sg.past *dei,ns.dir *wochnend,sg,nom~2:nsubj
+
+# s.u08.22
+bar-Latn/moser: {Es} {wor} {sehr} {schian}.
+= *es.it,nom~2:nsubj *sein,past,3sg.past sehr schian
+
+# s.u08.23
+bar-Latn/moser: {Di} {Kinder} {worn} {miad}.
+= *der,pl,nom *kind,pl,nom~3:nsubj *sein,past,3pl miad
+
+# s.u08.24
+bar-Latn/moser: {I} {hon} {an} {Film} {gsechn}.
+= *i,nom~2:nsubj *hobm,pres,1sg *a,ms.obl *film,sg,acc~5:obj *sechn,ptcp
+
+# s.u08.25
+bar-Latn/moser: {Hosch} {du} {di} {Oma} {gsechn}?
+= *hobm,pres,2sg *du,nom~1:nsubj *der,fs.dir *oma,sg,acc~5:obj *sechn,ptcp
+
+# s.u08.26
+bar-Latn/moser: {Schaug}, {do} {isch} {Flori}!
+= *schaugn,imp.sg do *sein,pres,3sg *flori,sg,nom~3:nsubj
+
+# s.u08.27
+bar-Latn/moser: {I} {siach} {di} {nit}.
+= *i,nom~2:nsubj *sechn,pres,1sg *du,acc nit
+
+# s.u08.28
+bar-Latn/moser: {Wos} {hot} {er} {gsogt}?
+= *wos,acc *hobm,pres,3sg *er,nom~2:nsubj *sogn,ptcp
+
+# s.u08.29
+bar-Latn/moser: {Sie} {hot} {nix} {gsogt}.
+= *sie,nom~2:nsubj *hobm,pres,3sg *nix,acc *sogn,ptcp
+
+# s.u08.30
+bar-Latn/moser: {I} {hon} {di} {Mamme} {gfrogt}.
+= *i,nom~2:nsubj *hobm,pres,1sg *der,fs.dir *mamme,sg,acc~5:obj *frogn,ptcp
+
+# s.u08.31
+bar-Latn/moser: {Mir} {hobm} {a} {Buach} {kaft}.
+= *mir,nom~2:nsubj *hobm,pres,1pl *a,ns.dir *buach,sg,acc~5:obj *kafn,ptcp
+
+# s.u08.32
+bar-Latn/moser: {I} {hon} {der} {Oma} {gholfn}.
+= *i,nom~2:nsubj *hobm,pres,1sg *der,fs.dat *oma,sg,dat~5:iobj *helfn,ptcp
+
+# s.u08.33
+bar-Latn/moser: {Flori} {hot} {mit} {di} {Kinder} {gspielt}.
+= *flori,sg,nom~2:nsubj *hobm,pres,3sg mit *der,pl,dat *kind,pl,dat *spieln,ptcp
+
+# s.u08.34
+bar-Latn/moser: {Mir} {hobm} {viel} {gratscht}.
+= *mir,nom~2:nsubj *hobm,pres,1pl viel *ratschn,ptcp
+
+# s.u08.35
+bar-Latn/moser: {Er} {hot} {mir} {an} {Kaffee} {brocht}.
+= *er,nom~2:nsubj *hobm,pres,3sg *i,dat *a,ms.obl *kaffee,sg,acc~6:obj *bringen,ptcp
+
+# s.u08.36
+bar-Latn/moser: {Mei} {Freind} {hot} {mir} {gholfn}.
+= *mei,ms.nom *freind,sg,nom~3:nsubj *hobm,pres,3sg *i,dat *helfn,ptcp
+
+# s.u08.37
+bar-Latn/moser: {Hosch} {du} {dei} {Freindin} {gsechn}?
+= *hobm,pres,2sg *du,nom~1:nsubj *dei,fs.dir *freindin,sg,acc~5:obj *sechn,ptcp
+
+# s.u08.38
+bar-Latn/moser: {I} {hon} {des} {vergessn}.
+= *i,nom~2:nsubj *hobm,pres,1sg *des,acc *vergessn,ptcp
+
+# s.u08.39
+bar-Latn/moser: {Du} {vergisch} {eppes}.
+= *du,nom~2:nsubj *vergessn,pres,2sg *eppes,acc
+
+# s.u08.40
+bar-Latn/moser: {Du} {ratsch} {gearn}.
+= *du,nom~2:nsubj *ratschn,pres,2sg gearn
+
+# s.u08.41
+bar-Latn/moser: {Er} {hot} {nit} {welln}.
+= *er,nom~2:nsubj *hobm,pres,3sg nit *welln,ptcp
+
+# s.u08.42
+bar-Latn/moser: {Mir} {hobm} {nit} {kinnen}.
+= *mir,nom~2:nsubj *hobm,pres,1pl nit *kinnen,ptcp
+
+# s.u08.294
+bar-Latn/moser: {I} {hon} {'s} {Buach} {in} {der} {oltn} {Kirch} {vergessn}.
+= *i,nom~2:nsubj *hobm,pres,1sg *der,ns.dir *buach,sg,acc~9:obj in *der,fs.dat *olt,fn.dat.def *kirch,sg,dat *vergessn,ptcp
+
+# s.u08.295
+bar-Latn/moser: {Er} {hot} {'s} {Brot} {in} {der} {groaßn} {Kuchl} {vergessn}.
+= *er,nom~2:nsubj *hobm,pres,3sg *der,ns.dir *brot,sg,acc~9:obj in *der,fs.dat *groaß,fn.dat.def *kuchl,sg,dat *vergessn,ptcp
+
+# s.u08.43
+bar-Latn/moser: {I} {bin} {a} {miad}.
+= *i,nom~2:nsubj *sein,pres,1sg a.auch miad
+
+# s.u08.44
+bar-Latn/moser: {I} {bin} {a} {zfriedn}.
+= *i,nom~2:nsubj *sein,pres,1sg a.auch zfriedn
+
+# s.u08.45
+bar-Latn/moser: {Du} {bisch} {a} {kronk}.
+= *du,nom~2:nsubj *sein,pres,2sg a.auch kronk
+
+# s.u08.53
+bar-Latn/moser: {Du} {isch} {di} {Suppe}.
+= *du,nom~2:nsubj *essn,pres,2sg *der,fs.dir *suppe,sg,acc~2:obj
+
+# s.u08.59
+bar-Latn/moser: {Er} {derf} {'s} {Brot} {essn}.
+= *er,nom~2:nsubj *derfn,pres,3sg *der,ns.dir *brot,sg,acc~5:obj *essn,inf
+
+# s.u08.61
+bar-Latn/moser: {Iatz} {bin} {i} {miad}.
+= iatz *sein,pres,1sg *i,nom~2:nsubj miad
+
+# s.u08.62
+bar-Latn/moser: {Iatz} {bin} {i} {zfriedn}.
+= iatz *sein,pres,1sg *i,nom~2:nsubj zfriedn
+
+# s.u08.63
+bar-Latn/moser: {Iatz} {bisch} {du} {kronk}.
+= iatz *sein,pres,2sg *du,nom~2:nsubj kronk
+
+# s.u08.64
+bar-Latn/moser: {Er} {konn} {'s} {Brot} {essn}.
+= *er,nom~2:nsubj *kinnen,pres,3sg *der,ns.dir *brot,sg,acc~5:obj *essn,inf
+
+# s.u08.65
+bar-Latn/moser: {Er} {konn} {in} {Kas} {essn}.
+= *er,nom~2:nsubj *kinnen,pres,3sg *der,ms.obl *kas,sg,acc~5:obj *essn,inf
+
+# s.u08.67
+bar-Latn/moser: {I} {hon} {lei} {'s} {Brot} {gessn}.
+= *i,nom~2:nsubj *hobm,pres,1sg lei *der,ns.dir *brot,sg,acc~6:obj *essn,ptcp
+
+# s.u08.68
+bar-Latn/moser: {Er} {hot} {lei} {'s} {Brot} {gessn}.
+= *er,nom~2:nsubj *hobm,pres,3sg lei *der,ns.dir *brot,sg,acc~6:obj *essn,ptcp
+
+# s.u08.69
+bar-Latn/moser: {Sie} {hobm} {lei} {'s} {Brot} {gessn}.
+= *sie.pl,nom~2:nsubj *hobm,pres,3pl lei *der,ns.dir *brot,sg,acc~6:obj *essn,ptcp
+
+# s.u08.70
+bar-Latn/moser: {Er} {mog} {'s} {Brot} {essn}.
+= *er,nom~2:nsubj *megn,pres,3sg *der,ns.dir *brot,sg,acc>5:obj *essn,inf
+
+# s.u08.73
+bar-Latn/moser: {I} {bin} {nou} {zfriedn}.
+= *i,nom~2:nsubj *sein,pres,1sg nou zfriedn
+
+# s.u08.74
+bar-Latn/moser: {Du} {bisch} {nou} {kronk}.
+= *du,nom~2:nsubj *sein,pres,2sg nou kronk
+
+# s.u08.77
+bar-Latn/moser: {Du} {isch} {'s} {Brot}.
+= *du,nom~2:nsubj *essn,pres,2sg *der,ns.dir *brot,sg,acc~2:obj
+
+# s.u08.78
+bar-Latn/moser: {Du} {isch} {in} {Apfl}.
+= *du,nom~2:nsubj *essn,pres,2sg *der,ms.obl *apfl,sg,acc~2:obj
+
+# s.u08.110
+bar-Latn/moser: {I} {bin} {schun} {miad}.
+= *i,nom~2:nsubj *sein,pres,1sg schun miad
+
+# s.u08.111
+bar-Latn/moser: {I} {bin} {schun} {zfriedn}.
+= *i,nom~2:nsubj *sein,pres,1sg schun zfriedn
+
+# s.u08.112
+bar-Latn/moser: {Du} {bisch} {schun} {kronk}.
+= *du,nom~2:nsubj *sein,pres,2sg schun kronk
+
+# s.u08.134
+bar-Latn/moser: {I} {siach} {dein} {billign} {Wein}.
+= *i,nom~2:nsubj *sechn,pres,1sg *dei,ms.obl *billig,ms.obl *wein,sg,acc~2:obj
+
+# s.u08.137
+bar-Latn/moser: {'s} {billige} {Buach} {isch} {do}.
+= *der,ns.dir *billig,fn.dir.def *buach,sg,nom~4:nsubj *sein,pres,3sg do
+
+# s.u08.157
+bar-Latn/moser: {'s} {deitsche} {Buach} {isch} {do}.
+= *der,ns.dir *deitsch,fn.dir.def *buach,sg,nom~4:nsubj *sein,pres,3sg do
+
+# s.u08.159
+bar-Latn/moser: {I} {siach} {dei} {deitsches} {Buach}.
+= *i,nom~2:nsubj *sechn,pres,1sg *dei,ns.dir *deitsch,ns.dir *buach,sg,acc~2:obj
+
+# s.u08.161
+bar-Latn/moser: {Er} {hot} {nit} {derfn}.
+= *er,nom~2:nsubj *hobm,pres,3sg nit *derfn,ptcp
+
+# s.u08.167
+bar-Latn/moser: {I} {siach} {dein} {fein} {Wein}.
+= *i,nom~2:nsubj *sechn,pres,1sg *dei,ms.obl *fein,ms.obl *wein,sg,acc~2:obj
+
+# s.u08.170
+bar-Latn/moser: {I} {siach} {dein} {fein} {Kas}.
+= *i,nom~2:nsubj *sechn,pres,1sg *dei,ms.obl *fein,ms.obl *kas,sg,acc~2:obj
+
+# s.u08.175
+bar-Latn/moser: {Mir} {findn} {'s} {Buach}.
+= *mir,nom~2:nsubj *findn,pres,1pl *der,ns.dir *buach,sg,acc~2:obj
+
+# s.u08.189
+bar-Latn/moser: {Mir} {frogn} {di} {Mamme}.
+= *mir,nom~2:nsubj *frogn,pres,1pl *der,fs.dir *mamme,sg,acc~2:obj
+
+# s.u08.203
+bar-Latn/moser: {I} {hilf} {in} {Tatte}.
+= *i,nom~2:nsubj *helfn,pres,1sg *der,ms.obl *tatte,sg,dat~2:iobj
+
+# s.u08.204
+bar-Latn/moser: {Du} {hilfsch} {in} {Tatte}.
+= *du,nom~2:nsubj *helfn,pres,2sg *der,ms.obl *tatte,sg,dat~2:iobj
+
+# s.u08.216
+bar-Latn/moser: {Hilf} {in} {Tatte}!
+= *helfn,imp.sg *der,ms.obl *tatte,sg,dat~1:iobj
+
+# s.u08.217
+bar-Latn/moser: {I} {siach} {dein} {hoaßn} {Kaffee}.
+= *i,nom~2:nsubj *sechn,pres,1sg *dei,ms.obl *hoaß,ms.obl *kaffee,sg,acc~2:obj
+
+# s.u08.233
+bar-Latn/moser: {I} {siach} {dein} {kloan} {Hund}.
+= *i,nom~2:nsubj *sechn,pres,1sg *dei,ms.obl *kloan,ms.obl *hund,sg,acc~2:obj
+
+# s.u08.236
+bar-Latn/moser: {I} {hon} {glernt}.
+= *i,nom~2:nsubj *hobm,pres,1sg *lernen,ptcp
+
+# s.u08.237
+bar-Latn/moser: {Er} {hot} {glernt}.
+= *er,nom~2:nsubj *hobm,pres,3sg *lernen,ptcp
+
+# s.u08.238
+bar-Latn/moser: {Mir} {hobm} {glernt}.
+= *mir,nom~2:nsubj *hobm,pres,1pl *lernen,ptcp
+
+# s.u08.240
+bar-Latn/moser: {I} {siach} {dein} {liabm} {Hund}.
+= *i,nom~2:nsubj *sechn,pres,1sg *dei,ms.obl *liab,ms.obl *hund,sg,acc~2:obj
+
+# s.u08.241
+bar-Latn/moser: {I} {siach} {dei} {liabe} {Oma}.
+= *i,nom~2:nsubj *sechn,pres,1sg *dei,fs.dir *liab,fs.dir *oma,sg,acc~2:obj
+
+# s.u08.242
+bar-Latn/moser: {I} {siach} {dei} {liabs} {Kind}.
+= *i,nom~2:nsubj *sechn,pres,1sg *dei,ns.dir *liab,ns.dir *kind,sg,acc~2:obj
+
+# s.u08.244
+bar-Latn/moser: {Er} {hot} {nit} {miassn}.
+= *er,nom~2:nsubj *hobm,pres,3sg nit *miassn,ptcp
+
+# s.u08.245
+bar-Latn/moser: {I} {siach} {dei} {schiane} {Stodt}.
+= *i,nom~2:nsubj *sechn,pres,1sg *dei,fs.dir *schian,fs.dir *stodt,sg,acc~2:obj
+
+# s.u08.246
+bar-Latn/moser: {I} {siach} {dei} {schians} {Haus}.
+= *i,nom~2:nsubj *sechn,pres,1sg *dei,ns.dir *schian,ns.dir *haus,sg,acc~2:obj
+
+# s.u08.247
+bar-Latn/moser: {I} {hon} {des} {verstondn}.
+= *i,nom~2:nsubj *hobm,pres,1sg *des,acc *versteahn,ptcp
+
+# s.u08.248
+bar-Latn/moser: {Er} {hot} {des} {verstondn}.
+= *er,nom~2:nsubj *hobm,pres,3sg *des,acc *versteahn,ptcp
+
+# s.u08.249
+bar-Latn/moser: {Mir} {hobm} {des} {verstondn}.
+= *mir,nom~2:nsubj *hobm,pres,1pl *des,acc *versteahn,ptcp
+
+# s.u08.251
+bar-Latn/moser: {Du} {wosch} {in} {Apfl}.
+= *du,nom~2:nsubj *woschn,pres,2sg *der,ms.obl *apfl,sg,acc~2:obj
+
+# s.u08.272
+bar-Latn/moser: {Sie} {hobm} {nix} {kaft}.
+= *sie.pl,nom~2:nsubj *hobm,pres,3pl *nix,acc *kafn,ptcp
+
+# s.u08.275
+bar-Latn/moser: {Es} {wor} {kolt}.
+= *es.it,nom~2:nsubj *sein,past,3sg.past kolt
+
+# s.u08.276
+bar-Latn/moser: {Wosch} {du} {in} {Apfl}?
+= *woschn,pres,2sg *du,nom~1:nsubj *der,ms.obl *apfl,sg,acc~1:obj
+
+# s.u08.277
+bar-Latn/moser: {Du} {wosch} {'s} {Bett}.
+= *du,nom~2:nsubj *woschn,pres,2sg *der,ns.dir *bett,sg,acc~2:obj
+
+# s.u08.278
+bar-Latn/moser: {Mir} {hobm} {zwoa} {Biacher}.
+= *mir,nom~2:nsubj *hobm,pres,1pl zwoa *buach,pl,acc~2:obj
+
+# s.u08.279
+bar-Latn/moser: {Di} {Biacher} {sein} {untn}.
+= *der,pl,nom *buach,pl,nom~3:nsubj *sein,pres,3pl untn
+
+# s.u08.280
+bar-Latn/moser: {Sie} {hot} {vier} {Biacher}.
+= *sie,nom~2:nsubj *hobm,pres,3sg vier *buach,pl,acc~2:obj
+
+# s.u08.281
+bar-Latn/moser: {Der} {Opa} {muaß} {huastn}.
+= *der,ms.nom *opa,sg,nom~3:nsubj *miassn,pres,3sg *huastn,inf
+
+# s.u08.282
+bar-Latn/moser: {I} {will} {nit} {sterbm}.
+= *i,nom~2:nsubj *welln,pres,1sg nit *sterbm,inf
+
+# s.u08.283
+bar-Latn/moser: {Der} {Hund} {stirp}.
+= *der,ms.nom *hund,sg,nom~3:nsubj *sterbm,pres,3sg
+
+# s.u08.284
+bar-Latn/moser: {Di} {Maus} {stirp}.
+= *der,fs.dir *maus,sg,nom~3:nsubj *sterbm,pres,3sg
+
+# s.u08.285
+bar-Latn/moser: {Di} {Kotz} {isch} {gstorbm}.
+= *der,fs.dir *kotz,sg,nom~3:nsubj *sein,pres,3sg *sterbm,ptcp
+
+# s.u08.286
+bar-Latn/moser: {Der} {Hund} {isch} {geschter} {gstorbm}.
+= *der,ms.nom *hund,sg,nom~3:nsubj *sein,pres,3sg geschter *sterbm,ptcp
+
+# s.u08.287
+bar-Latn/moser: {Der} {Opa} {huaschtet}.
+= *der,ms.nom *opa,sg,nom~3:nsubj *huastn,pres,3sg
+
+# s.u08.288
+bar-Latn/moser: {Di} {Oma} {huaschtet}.
+= *der,fs.dir *oma,sg,nom~3:nsubj *huastn,pres,3sg
+
+# s.u08.289
+bar-Latn/moser: {I} {siach} {mi} {nit}.
+= *i,nom~2:nsubj *sechn,pres,1sg *mi,acc nit
+
+# s.u08.290
+bar-Latn/moser: {Siachsch} {di} {nit}?
+= *sechn,pres,2sg *di,acc nit
+
+# s.u08.291
+bar-Latn/moser: {Sechts} {enk} {nit}?
+= *sechn,pres,2pl *enk,acc nit
+
+# s.u08.296
+bar-Latn/moser: {I} {siach} {in} {liabm} {Hund}.
+= *i,nom~2:nsubj *sechn,pres,1sg *der,ms.obl *liab,ms.obl.def *hund,sg,acc~2:obj
+
+# s.u08.297
+bar-Latn/moser: {I} {siach} {in} {jungn} {Bua}.
+= *i,nom~2:nsubj *sechn,pres,1sg *der,ms.obl *jung,ms.obl.def *bua,sg,acc~2:obj
+
+# s.u08.298
+bar-Latn/moser: {I} {siach} {in} {guatn} {Wein}.
+= *i,nom~2:nsubj *sechn,pres,1sg *der,ms.obl *guat,ms.obl.def *wein,sg,acc~2:obj
+
+# s.u08.299
+bar-Latn/moser: {I} {bin} {bei} {der} {liabm} {Oma}.
+= *i,nom~2:nsubj *sein,pres,1sg bei *der,fs.dat *liab,fn.dat.def *oma,sg,dat
+
+# s.u08.300
+bar-Latn/moser: {I} {bin} {bei} {der} {jungn} {Frau}.
+= *i,nom~2:nsubj *sein,pres,1sg bei *der,fs.dat *jung,fn.dat.def *frau,sg,dat
+
+# s.u08.301
+bar-Latn/moser: {I} {bin} {in} {der} {guatn} {Bar}.
+= *i,nom~2:nsubj *sein,pres,1sg in *der,fs.dat *guat,fn.dat.def *bar,sg,dat
+
+# s.u08.302
+bar-Latn/moser: {Mir} {hobm} {a} {deitsches} {Buach}.
+= *mir,nom~2:nsubj *hobm,pres,1pl *a,ns.dir *deitsch,ns.dir *buach,sg,acc~2:obj
+
+# bar.story.u08#0
+bar-Latn/moser: {Servus}, {Lena}! {Wia} {wor} {dei} {Wochnend}?
+= servus *lena,sg,nom>4:vocative wia *sein,past,3sg.past *dei,ns.dir *wochnend,sg,nom~4:nsubj
+
+# bar.story.u08#1
+bar-Latn/moser: {Schian}! {I} {bin} {afn} {Ritten} {gfohrn}.
+= schian *i,nom~3:nsubj *sein,pres,1sg *af,der,ms.obl *ritten,sg,acc~6:obl *fohrn,ptcp
+
+# bar.story.u08#2
+bar-Latn/moser: {Za} {der} {Oma}?
+= za *der,fs.dat *oma,sg,dat
+
+# bar.story.u08#3
+bar-Latn/moser: {Jo}. {Mir} {hobm} {Marende} {gmocht} {und} {viel} {gratscht}.
+= jo *mir,nom~3:nsubj *hobm,pres,1pl *marende,sg,acc~5:obj *mochn,ptcp und viel *ratschn,ptcp
+
+# bar.story.u08#4
+bar-Latn/moser: {Und} {wos} {hosch} {du} {gmocht}?
+= und *wos,acc *hobm,pres,2sg *du,nom~3:nsubj *mochn,ptcp
+
+# bar.story.u08#5
+bar-Latn/moser: {I} {wor} {kronk}. {I} {bin} {dahoam} {gwesn}.
+= *i,nom>2:nsubj *sein,past,1sg kronk *i,nom>5:nsubj *sein,pres,1sg dahoam *sein,ptcp
+
+# bar.story.u08#7
+bar-Latn/moser: {Und} {iatz}? {Geat's} {dir} {guat}?
+= und iatz *gian,pres,3sg,es.it,nom *du,dat guat
+
+# bar.story.u08#8
+bar-Latn/moser: {Jo}, {iatz} {geat's} {mir} {guat}.
+= jo iatz *gian,pres,3sg,es.it,nom *i,dat guat
+
+# bar.story.u08#9
+bar-Latn/moser: {Hannes} {hot} {mir} {Suppe} {brocht}.
+= *hannes,sg,nom~2:nsubj *hobm,pres,3sg *i,dat *suppe,sg,acc~5:obj *bringen,ptcp
+
+# s.u09.1
+bar-Latn/moser: {Wia} {isch} {'s} {Wetter}?
+= wia *sein,pres,3sg *der,ns.dir *wetter,sg,nom~2:nsubj
+
+# s.u09.2
+bar-Latn/moser: {'s} {Wetter} {isch} {schian}.
+= *der,ns.dir *wetter,sg,nom~3:nsubj *sein,pres,3sg schian
+
+# s.u09.3
+bar-Latn/moser: {Heint} {regnet's}.
+= heint *regnen,pres,3sg,es.it,nom
+
+# s.u09.4
+bar-Latn/moser: {Af} {der} {Olm} {schneibt's}.
+= af *der,fs.dat *olm,sg,dat *schneibm,pres,3sg,es.it,nom
+
+# s.u09.5
+bar-Latn/moser: {Di} {Sunn} {isch} {hoaß}.
+= *der,fs.dir *sunn,sg,nom~3:nsubj *sein,pres,3sg hoaß
+
+# s.u09.6
+bar-Latn/moser: {Mir} {megn} {koan} {Regn}.
+= *mir,nom~2:nsubj *megn,pres,1pl *koan,ms.obl *regn,sg,acc~2:obj
+
+# s.u09.7
+bar-Latn/moser: {Gip's} {morgn} {Schnee}?
+= *gebm,pres,3sg,es.it,nom morgn *schnee,sg,acc
+
+# s.u09.8
+bar-Latn/moser: {'s} {Wetter} {isch} {schiach}.
+= *der,ns.dir *wetter,sg,nom~3:nsubj *sein,pres,3sg schiach
+
+# s.u09.9
+bar-Latn/moser: {Mir} {gian} {af} {di} {Olm}.
+= *mir,nom~2:nsubj *gian,pres,1pl af *der,fs.dir *olm,sg,acc~2:obl
+
+# s.u09.10
+bar-Latn/moser: {Af} {der} {Olm} {isch} {a} {Hittn}.
+= af *der,fs.dat *olm,sg,dat *sein,pres,3sg *a,fs.dir *hittn,sg,nom~4:nsubj
+
+# s.u09.11
+bar-Latn/moser: {Der} {Berg} {isch} {hoach}.
+= *der,ms.nom *berg,sg,nom~3:nsubj *sein,pres,3sg hoach
+
+# s.u09.12
+bar-Latn/moser: {Do} {isch} {a} {schianer} {See}.
+= do *sein,pres,3sg *a,ms.nom *schian,ms.nom *see,sg,nom~2:nsubj
+
+# s.u09.13
+bar-Latn/moser: {Der} {Wold} {isch} {groaß}.
+= *der,ms.nom *wold,sg,nom~3:nsubj *sein,pres,3sg groaß
+
+# s.u09.14
+bar-Latn/moser: {Di} {Berg} {sein} {schian}.
+= *der,pl,nom *berg,pl,nom~3:nsubj *sein,pres,3pl schian
+
+# s.u09.15
+bar-Latn/moser: {Wo} {isch} {der} {Weg}?
+= wo *sein,pres,3sg *der,ms.nom *weg,sg,nom~2:nsubj
+
+# s.u09.16
+bar-Latn/moser: {In} {der} {Hittn} {gip's} {Knedl}.
+= in *der,fs.dat *hittn,sg,dat *gebm,pres,3sg,es.it,nom *knedl,pl,acc
+
+# s.u09.17
+bar-Latn/moser: {Mir} {wondern} {af} {di} {Olm}.
+= *mir,nom~2:nsubj *wondern,pres,1pl af *der,fs.dir *olm,sg,acc
+
+# s.u09.18
+bar-Latn/moser: {Wondersch} {du} {gearn}?
+= *wondern,pres,2sg *du,nom~1:nsubj gearn
+
+# s.u09.19
+bar-Latn/moser: {Der} {Weg} {isch} {steil}.
+= *der,ms.nom *weg,sg,nom~3:nsubj *sein,pres,3sg steil
+
+# s.u09.20
+bar-Latn/moser: {Des} {isch} {a} {gacher} {Weg}.
+= *des,nom *sein,pres,3sg *a,ms.nom *gach,ms.nom *weg,sg,nom~2:nsubj
+
+# s.u09.21
+bar-Latn/moser: {Mir} {sein} {viel} {gwondert}.
+= *mir,nom~2:nsubj *sein,pres,1pl viel *wondern,ptcp
+
+# s.u09.22
+bar-Latn/moser: {Der} {Berg} {isch} {sehr} {hoach}.
+= *der,ms.nom *berg,sg,nom~3:nsubj *sein,pres,3sg sehr hoach
+
+# s.u09.23
+bar-Latn/moser: {I} {bin} {miad}, {ober} {zfriedn}.
+= *i,nom~2:nsubj *sein,pres,1sg miad ober zfriedn
+
+# s.u09.24
+bar-Latn/moser: {Af} {der} {Olm} {isch} {es} {kolt}.
+= af *der,fs.dat *olm,sg,dat *sein,pres,3sg *es.it,nom~4:nsubj kolt
+
+# s.u09.25
+bar-Latn/moser: {In} {Bozn} {isch} {es} {hoaß}.
+= in *bozn,sg,dat *sein,pres,3sg *es.it,nom~3:nsubj hoaß
+
+# s.u09.26
+bar-Latn/moser: {Di} {Fiaß} {sein} {miad}.
+= *der,pl,nom *fuass,pl,nom~3:nsubj *sein,pres,3pl miad
+
+# s.u09.27
+bar-Latn/moser: {Do} {obm} {isch} {a} {Schelle}.
+= do obm *sein,pres,3sg *a,fs.dir *schelle,sg,nom~3:nsubj
+
+# s.u09.28
+bar-Latn/moser: {Er} {steat} {do} {obm}.
+= *er,nom~2:nsubj *stian,pres,3sg do obm
+
+# s.u09.29
+bar-Latn/moser: {Di} {Tattn} {sein} {af} {der} {Olm}.
+= *der,pl,nom *tatte,pl,nom~3:nsubj *sein,pres,3pl af *der,fs.dat *olm,sg,dat
+
+# s.u09.30
+bar-Latn/moser: {I} {hon} {in} {Weg} {gfundn}.
+= *i,nom~2:nsubj *hobm,pres,1sg *der,ms.obl *weg,sg,acc~5:obj *findn,ptcp
+
+# s.u09.31
+bar-Latn/moser: {Olle} {Tattn} {sein} {do}.
+= *olle,pl,nom *tatte,pl,nom~3:nsubj *sein,pres,3pl do
+
+# s.u09.37
+bar-Latn/moser: {Es} {regnet}.
+= *es.it,nom~2:nsubj *regnen,pres,3sg
+
+# s.u09.43
+bar-Latn/moser: {Di} {Schelln} {sein} {do}.
+= *der,pl,nom *schelle,pl,nom~3:nsubj *sein,pres,3pl do
+
+# s.u09.44
+bar-Latn/moser: {I} {hon} {drei} {Schelln}.
+= *i,nom~2:nsubj *hobm,pres,1sg drei *schelle,pl,acc~2:obj
+
+# s.u09.45
+bar-Latn/moser: {Mir} {hobm} {vier} {Schelln}.
+= *mir,nom~2:nsubj *hobm,pres,1pl vier *schelle,pl,acc~2:obj
+
+# s.u09.46
+bar-Latn/moser: {Wo} {sein} {di} {Schelln}?
+= wo *sein,pres,3pl *der,pl,nom *schelle,pl,nom~2:nsubj
+
+# s.u09.53
+bar-Latn/moser: {Es} {schneibt}.
+= *es.it,nom~2:nsubj *schneibm,pres,3sg
+
+# s.u09.60
+bar-Latn/moser: {Mir} {stian} {do}.
+= *mir,nom~2:nsubj *stian,pres,1pl do
+
+# s.u09.62
+bar-Latn/moser: {Sie} {stian} {do}.
+= *sie.pl,nom~2:nsubj *stian,pres,3pl do
+
+# s.u09.63
+bar-Latn/moser: {I} {hon} {do} {gstondn}.
+= *i,nom~2:nsubj *hobm,pres,1sg do *stian,ptcp
+
+# s.u09.64
+bar-Latn/moser: {Er} {hot} {do} {gstondn}.
+= *er,nom~2:nsubj *hobm,pres,3sg do *stian,ptcp
+
+# s.u09.65
+bar-Latn/moser: {Mir} {hobm} {do} {gstondn}.
+= *mir,nom~2:nsubj *hobm,pres,1pl do *stian,ptcp
+
+# s.u09.67
+bar-Latn/moser: {I} {konn} {do} {stian}.
+= *i,nom~2:nsubj *kinnen,pres,1sg do *stian,inf
+
+# s.u09.69
+bar-Latn/moser: {Stea} {do}!
+= *stian,imp.sg do
+
+# s.u09.70
+bar-Latn/moser: {Di} {Kotz} {isch} {afn} {Berg}.
+= *der,fs.dir *kotz,sg,nom~3:nsubj *sein,pres,3sg *af,der,ms.obl *berg,sg,dat
+
+# s.u09.71
+bar-Latn/moser: {I} {bin} {afn} {Berg}.
+= *i,nom~2:nsubj *sein,pres,1sg *af,der,ms.obl *berg,sg,dat
+
+# s.u09.72
+bar-Latn/moser: {Olle} {Tattn} {sein} {miad}.
+= *olle,pl,nom *tatte,pl,nom~3:nsubj *sein,pres,3pl miad
+
+# s.u09.73
+bar-Latn/moser: {Mir} {schwimmen} {gearn}.
+= *mir,nom~2:nsubj *schwimmen,pres,1pl gearn
+
+# s.u09.74
+bar-Latn/moser: {I} {schwimm} {heint} {nit}.
+= *i,nom~2:nsubj *schwimmen,pres,1sg heint nit
+
+# s.u09.75
+bar-Latn/moser: {Di} {Biacher} {sein} {do}.
+= *der,pl,nom *buach,pl,nom~3:nsubj *sein,pres,3pl do
+
+# s.u09.76
+bar-Latn/moser: {Wo} {sein} {di} {Biacher}?
+= wo *sein,pres,3pl *der,pl,nom *buach,pl,nom~2:nsubj
+
+# s.u09.77
+bar-Latn/moser: {I} {hon} {drei} {Biacher}.
+= *i,nom~2:nsubj *hobm,pres,1sg drei *buach,pl,acc~2:obj
+
+# s.u09.78
+bar-Latn/moser: {I} {bin} {gschwummen}.
+= *i,nom~2:nsubj *sein,pres,1sg *schwimmen,ptcp
+
+# s.u09.79
+bar-Latn/moser: {Mir} {sein} {heint} {gschwummen}.
+= *mir,nom~2:nsubj *sein,pres,1pl heint *schwimmen,ptcp
+
+# s.u09.80
+bar-Latn/moser: {Bisch} {du} {gschwummen}?
+= *sein,pres,2sg *du,nom~1:nsubj *schwimmen,ptcp
+
+# s.u09.81
+bar-Latn/moser: {Der} {Opa} {segnet} {'s} {Brot}.
+= *der,ms.nom *opa,sg,nom~3:nsubj *segnen,pres,3sg *der,ns.dir *brot,sg,acc
+
+# s.u09.82
+bar-Latn/moser: {Sie} {segnet} {'s} {Essn}.
+= *sie,nom~2:nsubj *segnen,pres,3sg *der,ns.dir *essn.noun,sg,acc
+
+# s.u09.83
+bar-Latn/moser: {Es} {segnets} {'s} {Brot}.
+= *es,nom~2:nsubj *segnen,pres,2pl *der,ns.dir *brot,sg,acc
+
+# bar.story.u09#0
+bar-Latn/moser: {Heint} {isch} {'s} {Wetter} {schian}. {Mir} {gian} {af} {di} {Olm}!
+= heint *sein,pres,3sg *der,ns.dir *wetter,sg,nom~2:nsubj schian *mir,nom~7:nsubj *gian,pres,1pl af *der,fs.dir *olm,sg,acc~7:obl
+
+# bar.story.u09#2
+bar-Latn/moser: {Na}, {ober} {der} {Weg} {isch} {steil}.
+= na ober *der,ms.nom *weg,sg,nom~5:nsubj *sein,pres,3sg steil
+
+# bar.story.u09#3
+bar-Latn/moser: {Do} {isch} {a} {schianer} {See}!
+= do *sein,pres,3sg *a,ms.nom *schian,ms.nom *see,sg,nom~2:nsubj
+
+# bar.story.u09#4
+bar-Latn/moser: {I} {bin} {miad}. {Gip's} {af} {der} {Olm} {a} {Hittn}?
+= *i,nom~2:nsubj *sein,pres,1sg miad *gebm,pres,3sg,es.it,nom af *der,fs.dat *olm,sg,dat *a,fs.dir *hittn,sg,acc
+
+# bar.story.u09#5
+bar-Latn/moser: {Jo}, {in} {der} {Hittn} {gip's} {Knedl} {und} {Kaffee}.
+= jo in *der,fs.dat *hittn,sg,dat *gebm,pres,3sg,es.it,nom *knedl,pl,acc und *kaffee,sg,acc
+
+# bar.story.u09#7
+bar-Latn/moser: {Schaug}, {es} {schneibt}!
+= *schaugn,imp.sg *es.it,nom~3:nsubj *schneibm,pres,3sg
+
+# bar.story.u09#8
+bar-Latn/moser: {Af} {der} {Olm} {isch} {es} {kolt}!
+= af *der,fs.dat *olm,sg,dat *sein,pres,3sg *es.it,nom~4:nsubj kolt
+
+# s.u10.1
+bar-Latn/moser: {Iatz} {isch} {Herbscht}.
+= iatz *sein,pres,3sg *herbscht,sg,nom~2:nsubj
+
+# s.u10.2
+bar-Latn/moser: {Mir} {gian} {törggelen}.
+= *mir,nom~2:nsubj *gian,pres,1pl *törggelen,inf
+
+# s.u10.3
+bar-Latn/moser: {Di} {Keschtn} {sein} {fein}.
+= *der,pl,nom *keschtn,pl,nom~3:nsubj *sein,pres,3pl fein
+
+# s.u10.4
+bar-Latn/moser: {Mir} {essn} {Keschtn} {und} {trinkn} {Wein}.
+= *mir,nom>2:nsubj *essn,pres,1pl *keschtn,pl,acc~2:obj und *trinkn,pres,1pl *wein,sg,acc~5:obj
+
+# s.u10.5
+bar-Latn/moser: {'s} {Goschthaus} {isch} {olt}.
+= *der,ns.dir *goschthaus,sg,nom~3:nsubj *sein,pres,3sg olt
+
+# s.u10.6
+bar-Latn/moser: {Der} {Herbscht} {isch} {schian} {in} {Sidtirol}.
+= *der,ms.nom *herbscht,sg,nom~3:nsubj *sein,pres,3sg schian in *sidtirol,sg,dat
+
+# s.u10.7
+bar-Latn/moser: {I} {hatt} {gearn} {a} {Wosser}.
+= *i,nom~2:nsubj *hobm,sub,1sg gearn *a,ns.dir *wosser,sg,acc~2:obj
+
+# s.u10.8
+bar-Latn/moser: {Hattsch} {du} {gearn} {an} {Krapfn}?
+= *hobm,sub,2sg *du,nom~1:nsubj gearn *a,ms.obl *krapfn,sg,acc~1:obj
+
+# s.u10.9
+bar-Latn/moser: {Mir} {hattn} {gearn} {nou} {Wein}.
+= *mir,nom~2:nsubj *hobm,sub,1pl gearn nou *wein,sg,acc~2:obj
+
+# s.u10.10
+bar-Latn/moser: {Der} {Wirt} {bringt} {Krapfn}.
+= *der,ms.nom *wirt,sg,nom~3:nsubj *bringen,pres,3sg *krapfn,pl,acc~3:obj
+
+# s.u10.11
+bar-Latn/moser: {Wos} {hattn} {Sie} {gearn}?
+= *wos,acc *hobm,sub,3pl *sie.formal,nom~2:nsubj gearn
+
+# s.u10.12
+bar-Latn/moser: {I} {hatt} {gearn} {Keschtn}, {bitte}.
+= *i,nom~2:nsubj *hobm,sub,1sg gearn *keschtn,pl,acc~2:obj bitte
+
+# s.u10.13
+bar-Latn/moser: {I} {tat} {gearn} {kemmen}.
+= *i,nom~2:nsubj *tian,sub,1sg gearn *kemmen,inf
+
+# s.u10.14
+bar-Latn/moser: {Tatsch} {du} {a} {kemmen}?
+= *tian,sub,2sg *du,nom~1:nsubj a.auch *kemmen,inf
+
+# s.u10.15
+bar-Latn/moser: {Mir} {tatn} {gearn} {törggelen} {gian}.
+= *mir,nom~2:nsubj *tian,sub,1pl gearn *törggelen,inf *gian,inf
+
+# s.u10.16
+bar-Latn/moser: {Wos} {tatsch} {du} {gearn} {essn}?
+= *wos,acc *tian,sub,2sg *du,nom~2:nsubj gearn *essn,inf
+
+# s.u10.17
+bar-Latn/moser: {I} {tat} {Knedl} {essn}.
+= *i,nom~2:nsubj *tian,sub,1sg *knedl,pl,acc~4:obj *essn,inf
+
+# s.u10.18
+bar-Latn/moser: {Des} {tat} {mir} {gfolln}.
+= *des,nom *tian,sub,3sg.past *i,dat *gfolln,inf
+
+# s.u10.19
+bar-Latn/moser: {Mir} {feiern} {heint}.
+= *mir,nom~2:nsubj *feiern,pres,1pl heint
+
+# s.u10.20
+bar-Latn/moser: {Di} {Leit} {singen}.
+= *der,pl,nom *leit,pl,nom~3:nsubj *singen,pres,3pl
+
+# s.u10.21
+bar-Latn/moser: {Di} {Musig} {gfollt} {mir}.
+= *der,fs.dir *musig,sg,nom~3:nsubj *gfolln,pres,3sg *i,dat
+
+# s.u10.22
+bar-Latn/moser: {Gfollt} {dir} {'s} {Goschthaus}?
+= *gfolln,pres,3sg *du,dat *der,ns.dir *goschthaus,sg,nom~1:nsubj
+
+# s.u10.23
+bar-Latn/moser: {Jo}, {es} {gfollt} {mir} {sehr}.
+= jo *es.it,nom~3:nsubj *gfolln,pres,3sg *i,dat sehr
+
+# s.u10.24
+bar-Latn/moser: {Mir} {singen} {und} {feiern} {zomm}.
+= *mir,nom>2:nsubj *singen,pres,1pl und *feiern,pres,1pl zomm
+
+# s.u10.25 unspelled
+bar-Latn/moser: {Vergelts} {Gott}!
+= *vergelts-gott,es.it,acc vergelts-gott
+
+# s.u10.26
+bar-Latn/moser: {I} {nimm} {an} {Krapfn}.
+= *i,nom~2:nsubj *nemmen,pres,1sg *a,ms.obl *krapfn,sg,acc~2:obj
+
+# s.u10.27
+bar-Latn/moser: {Mir} {hobm} {gsungen}.
+= *mir,nom~2:nsubj *hobm,pres,1pl *singen,ptcp
+
+# s.u10.28
+bar-Latn/moser: {Wos} {tian} {mir} {heint}?
+= *wos,acc *tian,pres,1pl *mir,nom~2:nsubj heint
+
+# s.u10.29
+bar-Latn/moser: {Konnsch} {du} {mir} {a} {Wosser} {gebm}?
+= *kinnen,pres,2sg *du,nom~1:nsubj *i,dat *a,ns.dir *wosser,sg,acc~6:obj *gebm,inf
+
+# s.u10.30
+bar-Latn/moser: {Der} {Wirt} {tiwaggnet} {nit}.
+= *der,ms.nom *wirt,sg,nom~3:nsubj *tiwaggnen,pres,3sg nit
+
+# s.u10.31
+bar-Latn/moser: {I} {hon} {drei} {Keschtn}.
+= *i,nom~2:nsubj *hobm,pres,1sg drei *keschtn,pl,acc~2:obj
+
+# s.u10.32
+bar-Latn/moser: {I} {hon} {fimf} {Keschtn}.
+= *i,nom~2:nsubj *hobm,pres,1sg fimf *keschtn,pl,acc~2:obj
+
+# s.u10.33
+bar-Latn/moser: {I} {hon} {nein} {Keschtn}.
+= *i,nom~2:nsubj *hobm,pres,1sg nein *keschtn,pl,acc~2:obj
+
+# s.u10.34
+bar-Latn/moser: {I} {hon} {ocht} {Keschtn}.
+= *i,nom~2:nsubj *hobm,pres,1sg ocht *keschtn,pl,acc~2:obj
+
+# s.u10.39
+bar-Latn/moser: {I} {hon} {sechs} {Keschtn}.
+= *i,nom~2:nsubj *hobm,pres,1sg sechs *keschtn,pl,acc~2:obj
+
+# s.u10.40
+bar-Latn/moser: {I} {hon} {siebm} {Keschtn}.
+= *i,nom~2:nsubj *hobm,pres,1sg siebm *keschtn,pl,acc~2:obj
+
+# s.u10.41
+bar-Latn/moser: {Mir} {tatn} {gearn} {Speck} {essn}.
+= *mir,nom~2:nsubj *tian,sub,1pl gearn *speck,sg,acc~5:obj *essn,inf
+
+# s.u10.42
+bar-Latn/moser: {Mir} {tatn} {gearn} {Milch} {kafn}.
+= *mir,nom~2:nsubj *tian,sub,1pl gearn *milch,sg,acc~5:obj *kafn,inf
+
+# s.u10.44
+bar-Latn/moser: {I} {tat} {gearn} {Brot} {essn}.
+= *i,nom~2:nsubj *tian,sub,1sg gearn *brot,sg,acc~5:obj *essn,inf
+
+# s.u10.50
+bar-Latn/moser: {I} {hon} {vier} {Keschtn}.
+= *i,nom~2:nsubj *hobm,pres,1sg vier *keschtn,pl,acc~2:obj
+
+# s.u10.52
+bar-Latn/moser: {I} {hon} {zehn} {Keschtn}.
+= *i,nom~2:nsubj *hobm,pres,1sg zehn *keschtn,pl,acc~2:obj
+
+# s.u10.53
+bar-Latn/moser: {I} {hon} {zwelf} {Keschtn}.
+= *i,nom~2:nsubj *hobm,pres,1sg zwelf *keschtn,pl,acc~2:obj
+
+# s.u10.54
+bar-Latn/moser: {I} {hon} {zwoa} {Keschtn}.
+= *i,nom~2:nsubj *hobm,pres,1sg zwoa *keschtn,pl,acc~2:obj
+
+# s.u10.66
+bar-Latn/moser: {I} {konn} {feiern}.
+= *i,nom~2:nsubj *kinnen,pres,1sg *feiern,inf
+
+# s.u10.71
+bar-Latn/moser: {Er} {nimp} {in} {Apfl}.
+= *er,nom~2:nsubj *nemmen,pres,3sg *der,ms.obl *apfl,sg,acc~2:obj
+
+# s.u10.72
+bar-Latn/moser: {Sie} {nimp} {in} {Apfl}.
+= *sie,nom~2:nsubj *nemmen,pres,3sg *der,ms.obl *apfl,sg,acc~2:obj
+
+# s.u10.82
+bar-Latn/moser: {Nimm} {in} {Apfl}!
+= *nemmen,imp.sg *der,ms.obl *apfl,sg,acc~1:obj
+
+# s.u10.83
+bar-Latn/moser: {I} {tiwaggn} {nit}.
+= *i,nom~2:nsubj *tiwaggnen,pres,1sg nit
+
+# s.u10.85
+bar-Latn/moser: {Er} {tiwaggnet} {nit}.
+= *er,nom~2:nsubj *tiwaggnen,pres,3sg nit
+
+# s.u10.86
+bar-Latn/moser: {Sie} {tiwaggnet} {nit}.
+= *sie,nom~2:nsubj *tiwaggnen,pres,3sg nit
+
+# s.u10.90
+bar-Latn/moser: {I} {hon} {tiwaggnet}.
+= *i,nom~2:nsubj *hobm,pres,1sg *tiwaggnen,ptcp
+
+# s.u10.91
+bar-Latn/moser: {Er} {hot} {tiwaggnet}.
+= *er,nom~2:nsubj *hobm,pres,3sg *tiwaggnen,ptcp
+
+# s.u10.92
+bar-Latn/moser: {Mir} {hobm} {tiwaggnet}.
+= *mir,nom~2:nsubj *hobm,pres,1pl *tiwaggnen,ptcp
+
+# s.u10.97
+bar-Latn/moser: {I} {nimm} {oans}.
+= *i,nom~2:nsubj *nemmen,pres,1sg oans
+
+# s.u10.104
+bar-Latn/moser: {Mir} {tian} {des} {gearn}.
+= *mir,nom~2:nsubj *tian,pres,1pl *des,acc gearn
+
+# s.u10.105
+bar-Latn/moser: {Wos} {willsch} {du} {tian}?
+= *wos,acc *welln,pres,2sg *du,nom~2:nsubj *tian,inf
+
+# bar.story.u10#0
+bar-Latn/moser: {Heint} {gian} {mir} {törggelen}!
+= heint *gian,pres,1pl *mir,nom~2:nsubj *törggelen,inf
+
+# bar.story.u10#1
+bar-Latn/moser: {Wos} {mochn} {mir} {do}?
+= *wos,acc *mochn,pres,1pl *mir,nom~2:nsubj do
+
+# bar.story.u10#3
+bar-Latn/moser: {Griaß} {enk}! {Wos} {wellts} {es}?
+= griaß-enk *griaß-enk,acc *wos,acc *welln,pres,2pl *es,nom~4:nsubj
+
+# bar.story.u10#4
+bar-Latn/moser: {Mir} {hattn} {gearn} {Keschtn} {und} {Krapfn}.
+= *mir,nom~2:nsubj *hobm,sub,1pl gearn *keschtn,pl,acc und *krapfn,pl,acc
+
+# bar.story.u10#5
+bar-Latn/moser: {I} {hatt} {gearn} {a} {Wosser}, {bitte}.
+= *i,nom~2:nsubj *hobm,sub,1sg gearn *a,ns.dir *wosser,sg,acc~2:obj bitte
+
+# bar.story.u10#7
+bar-Latn/moser: {Gearn}!
+= gearn
+
+# bar.story.u10#9
+bar-Latn/moser: {Mir} {a}! {Des} {isch} {a} {schians} {Fescht}.
+= *i,dat a.auch *des,nom *sein,pres,3sg *a,ns.dir *schian,ns.dir *fescht,sg,nom~4:nsubj
+
+# bar.story.u10#10
+bar-Latn/moser: {Gfollt} {dir} {Sidtirol}, {Giulia}?
+= *gfolln,pres,3sg *du,dat *sidtirol,sg,nom>1:nsubj *giulia,sg,nom
+
+# bar.story.u10#11
+bar-Latn/moser: {Jo}, {sehr}! {Und} {iatz} {versteah} {i} {a} {a} {bissl} {Dialekt}!
+= jo sehr und iatz *versteahn,pres,1sg *i,nom~5:nsubj a.auch a-bissl a-bissl *dialekt,sg,acc~5:obj
+
+# s.cf01.1
+bar-Latn/moser: {Miad}?
+= miad
+
+# s.cf01.2
+bar-Latn/moser: {I} {bin} {miad}.
+= *i,nom~2:nsubj *sein,pres,1sg miad
+
+# s.cf01.3
+bar-Latn/moser: {Jo}, {i} {bin} {miad}.
+= jo *i,nom~3:nsubj *sein,pres,1sg miad
+
+# s.cf01.4
+bar-Latn/moser: {Du} {bisch} {miad}.
+= *du,nom~2:nsubj *sein,pres,2sg miad
+
+# s.cf01.5
+bar-Latn/moser: {Bisch} {du} {miad}?
+= *sein,pres,2sg *du,nom~1:nsubj miad
+
+# s.cf01.6
+bar-Latn/moser: {Na}, {i} {bin} {nit} {miad}.
+= na *i,nom~3:nsubj *sein,pres,1sg nit miad
+
+# s.cf01.7
+bar-Latn/moser: {I} {bin} {do}.
+= *i,nom~2:nsubj *sein,pres,1sg do
+
+# s.cf01.8
+bar-Latn/moser: {Bisch} {du} {do}?
+= *sein,pres,2sg *du,nom~1:nsubj do
+
+# s.cf01.9
+bar-Latn/moser: {Er} {isch} {do}.
+= *er,nom~2:nsubj *sein,pres,3sg do
+
+# s.cf01.10
+bar-Latn/moser: {Sie} {isch} {miad}.
+= *sie,nom~2:nsubj *sein,pres,3sg miad
+
+# s.cf01.11
+bar-Latn/moser: {Er} {isch} {nit} {do}.
+= *er,nom~2:nsubj *sein,pres,3sg nit do
+
+# s.cf01.12
+bar-Latn/moser: {Isch} {sie} {do}?
+= *sein,pres,3sg *sie,nom~1:nsubj do
+
+# s.cf01.13
+bar-Latn/moser: {Es} {isch} {guat}.
+= *es.it,nom~2:nsubj *sein,pres,3sg guat
+
+# s.cf01.14
+bar-Latn/moser: {Des} {isch} {guat}.
+= *des,nom *sein,pres,3sg guat
+
+# s.cf01.15
+bar-Latn/moser: {Des} {isch} {nit} {guat}.
+= *des,nom *sein,pres,3sg nit guat
+
+# s.cf01.16
+bar-Latn/moser: {Er} {isch} {miad} {und} {i} {bin} {a} {miad}.
+= *er,nom~2:nsubj *sein,pres,3sg miad und *i,nom~6:nsubj *sein,pres,1sg a.auch miad
+
+# s.cf01.17
+bar-Latn/moser: {Mir} {sein} {do}.
+= *mir,nom~2:nsubj *sein,pres,1pl do
+
+# s.cf01.18
+bar-Latn/moser: {Mir} {sein} {miad}.
+= *mir,nom~2:nsubj *sein,pres,1pl miad
+
+# s.cf01.19
+bar-Latn/moser: {Es} {seids} {do}.
+= *es,nom~2:nsubj *sein,pres,2pl do
+
+# s.cf01.20
+bar-Latn/moser: {Seids} {es} {miad}?
+= *sein,pres,2pl *es,nom~1:nsubj miad
+
+# s.cf01.21
+bar-Latn/moser: {Sie} {sein} {do}.
+= *sie.pl,nom~2:nsubj *sein,pres,3pl do
+
+# s.cf01.22
+bar-Latn/moser: {Sie} {sein} {nit} {miad}.
+= *sie.pl,nom~2:nsubj *sein,pres,3pl nit miad
+
+# s.cf01.23
+bar-Latn/moser: {Sein} {Sie} {miad}?
+= *sein,pres,3pl *sie.formal,nom~1:nsubj miad
+
+# s.cf01.24
+bar-Latn/moser: {Jo}, {mir} {sein} {sehr} {miad}.
+= jo *mir,nom~3:nsubj *sein,pres,1pl sehr miad
+
+# s.cf01.25
+bar-Latn/moser: {Du} {bisch} {a} {miad}.
+= *du,nom~2:nsubj *sein,pres,2sg a.auch miad
+
+# s.cf01.26
+bar-Latn/moser: {Du} {bisch} {do}.
+= *du,nom~2:nsubj *sein,pres,2sg do
+
+# s.cf01.27
+bar-Latn/moser: {Sie} {isch} {do}.
+= *sie,nom~2:nsubj *sein,pres,3sg do
+
+# s.cf02.2
+bar-Latn/moser: {Des} {isch} {Lena}.
+= *des,nom *sein,pres,3sg *lena,sg,nom~2:nsubj
+
+# s.cf02.3
+bar-Latn/moser: {Isch} {des} {Hannes}?
+= *sein,pres,3sg *des,nom *hannes,sg,nom~1:nsubj
+
+# s.cf02.4
+bar-Latn/moser: {Na}, {des} {isch} {nit} {Hannes}, {des} {isch} {Luis}.
+= na *des,nom>3:nsubj *sein,pres,3sg nit *hannes,sg,nom>3:xcomp *des,nom>7:nsubj *sein,pres,3sg *luis,sg,nom>7:xcomp
+
+# s.cf02.7
+bar-Latn/moser: {Wer} {sein} {sie}?
+= *wer,nom *sein,pres,3pl *sie.pl,nom~2:nsubj
+
+# s.cf02.8
+bar-Latn/moser: {Wo} {isch} {Lena}?
+= wo *sein,pres,3sg *lena,sg,nom~2:nsubj
+
+# s.cf02.9
+bar-Latn/moser: {Lena} {isch} {dert}.
+= *lena,sg,nom~2:nsubj *sein,pres,3sg dert
+
+# s.cf02.10
+bar-Latn/moser: {Wo} {bisch} {du}?
+= wo *sein,pres,2sg *du,nom~2:nsubj
+
+# s.cf02.11
+bar-Latn/moser: {I} {bin} {dert}.
+= *i,nom~2:nsubj *sein,pres,1sg dert
+
+# s.cf02.12
+bar-Latn/moser: {Isch} {Hannes} {do} {oder} {dert}?
+= *sein,pres,3sg *hannes,sg,nom~1:nsubj do oder dert
+
+# s.cf02.13
+bar-Latn/moser: {Luis} {isch} {nit} {do}, {ober} {Lena} {isch} {do}.
+= *luis,sg,nom>2:nsubj *sein,pres,3sg nit do ober *lena,sg,nom>7:nsubj *sein,pres,3sg do
+
+# s.cf02.14
+bar-Latn/moser: {Wo} {sein} {mir}?
+= wo *sein,pres,1pl *mir,nom~2:nsubj
+
+# s.cf02.15
+bar-Latn/moser: {Wo} {seids} {es}?
+= wo *sein,pres,2pl *es,nom~2:nsubj
+
+# s.cf02.18
+bar-Latn/moser: {Er} {hoaßt} {Luis}.
+= *er,nom~2:nsubj *hoaßn,pres,3sg *luis,sg,nom
+
+# s.cf02.20
+bar-Latn/moser: {Wia} {hoaßt} {sie}?
+= wia *hoaßn,pres,3sg *sie,nom~2:nsubj
+
+# s.cf02.21
+bar-Latn/moser: {Wos} {isch} {des}?
+= *wos,nom *sein,pres,3sg *des,nom
+
+# s.cf02.22
+bar-Latn/moser: {Des} {isch} {guat}, {ober} {i} {bin} {miad}.
+= *des,nom *sein,pres,3sg guat ober *i,nom~6:nsubj *sein,pres,1sg miad
+
+# s.cf02.23
+bar-Latn/moser: {Du} {bisch} {dert}.
+= *du,nom~2:nsubj *sein,pres,2sg dert
+
+# s.cf02.24
+bar-Latn/moser: {Sie} {isch} {dert}.
+= *sie,nom~2:nsubj *sein,pres,3sg dert
+
+# s.cf02.25
+bar-Latn/moser: {Es} {seids} {dert}.
+= *es,nom~2:nsubj *sein,pres,2pl dert
+
+# s.cf02.26
+bar-Latn/moser: {Lena} {isch} {do}, {ober} {Luis} {isch} {nit} {do}.
+= *lena,sg,nom>2:nsubj *sein,pres,3sg do ober *luis,sg,nom>6:nsubj *sein,pres,3sg nit do
+
+# s.cf02.27
+bar-Latn/moser: {Hannes} {isch} {do}, {ober} {Luis} {isch} {nit} {do}.
+= *hannes,sg,nom>2:nsubj *sein,pres,3sg do ober *luis,sg,nom>6:nsubj *sein,pres,3sg nit do
+
+# s.cf02.28
+bar-Latn/moser: {Isch} {Lena} {oder} {Luis} {do}?
+= *sein,pres,3sg *lena,sg,nom oder *luis,sg,nom do
+
+# s.cf02.29
+bar-Latn/moser: {Isch} {Hannes} {oder} {Luis} {do}?
+= *sein,pres,3sg *hannes,sg,nom oder *luis,sg,nom do
+
+# s.cf02.30
+bar-Latn/moser: {Lena} {und} {Luis} {sein} {do}.
+= *lena,sg,nom und *luis,sg,nom *sein,pres,3pl do
+
+# s.cf02.31
+bar-Latn/moser: {Hannes} {und} {Luis} {sein} {do}.
+= *hannes,sg,nom und *luis,sg,nom *sein,pres,3pl do
+
+# s.cf02.32
+bar-Latn/moser: {Wer} {isch} {Hannes}?
+= *wer,nom *sein,pres,3sg *hannes,sg,nom~2:nsubj
+
+# s.cf02.33
+bar-Latn/moser: {Wer} {isch} {Giulia}?
+= *wer,nom *sein,pres,3sg *giulia,sg,nom~2:nsubj
+
+# s.cf02.34
+bar-Latn/moser: {Wo} {isch} {Hannes}?
+= wo *sein,pres,3sg *hannes,sg,nom~2:nsubj
+
+# s.cf02.35
+bar-Latn/moser: {Wo} {isch} {Giulia}?
+= wo *sein,pres,3sg *giulia,sg,nom~2:nsubj
+
+# s.cf03.1
+bar-Latn/moser: {Tatte}!
+= *tatte,sg,nom
+
+# s.cf03.2
+bar-Latn/moser: {Der} {Tatte} {isch} {do}.
+= *der,ms.nom *tatte,sg,nom~3:nsubj *sein,pres,3sg do
+
+# s.cf03.3
+bar-Latn/moser: {Mamme}!
+= *mamme,sg,nom
+
+# s.cf03.4
+bar-Latn/moser: {Di} {Mamme} {isch} {miad}.
+= *der,fs.dir *mamme,sg,nom~3:nsubj *sein,pres,3sg miad
+
+# s.cf03.5
+bar-Latn/moser: {'s} {Kind} {isch} {do}.
+= *der,ns.dir *kind,sg,nom~3:nsubj *sein,pres,3sg do
+
+# s.cf03.6
+bar-Latn/moser: {Wo} {isch} {der} {Tatte}?
+= wo *sein,pres,3sg *der,ms.nom *tatte,sg,nom~2:nsubj
+
+# s.cf03.7
+bar-Latn/moser: {Di} {Mamme} {isch} {do}, {ober} {der} {Tatte} {isch} {dert}.
+= *der,fs.dir *mamme,sg,nom>3:nsubj *sein,pres,3sg do ober *der,ms.nom *tatte,sg,nom>8:nsubj *sein,pres,3sg dert
+
+# s.cf03.8
+bar-Latn/moser: {Des} {isch} {a} {Kind}.
+= *des,nom *sein,pres,3sg *a,ns.dir *kind,sg,nom~2:nsubj
+
+# s.cf03.9
+bar-Latn/moser: {Des} {isch} {a} {Hund}.
+= *des,nom *sein,pres,3sg *a,ms.nom *hund,sg,nom~2:nsubj
+
+# s.cf03.10
+bar-Latn/moser: {Des} {isch} {a} {Kotz}.
+= *des,nom *sein,pres,3sg *a,fs.dir *kotz,sg,nom~2:nsubj
+
+# s.cf03.11
+bar-Latn/moser: {Des} {isch} {koan} {Hund}.
+= *des,nom *sein,pres,3sg *koan,ms.nom *hund,sg,nom~2:nsubj
+
+# s.cf03.12
+bar-Latn/moser: {Des} {isch} {koane} {Kotz}.
+= *des,nom *sein,pres,3sg *koan,fs.dir *kotz,sg,nom~2:nsubj
+
+# s.cf03.13
+bar-Latn/moser: {Isch} {des} {a} {Haus}?
+= *sein,pres,3sg *des,nom *a,ns.dir *haus,sg,nom~1:nsubj
+
+# s.cf03.14
+bar-Latn/moser: {Na}, {des} {isch} {koan} {Haus}.
+= na *des,nom *sein,pres,3sg *koan,ns.dir *haus,sg,nom~3:nsubj
+
+# s.cf03.15
+bar-Latn/moser: {Di} {Kinder} {sein} {do}.
+= *der,pl,nom *kind,pl,nom~3:nsubj *sein,pres,3pl do
+
+# s.cf03.16
+bar-Latn/moser: {Di} {Hund} {sein} {miad}.
+= *der,pl,nom *hund,pl,nom~3:nsubj *sein,pres,3pl miad
+
+# s.cf03.17
+bar-Latn/moser: {Di} {Tattn} {sein} {dert}.
+= *der,pl,nom *tatte,pl,nom~3:nsubj *sein,pres,3pl dert
+
+# s.cf03.18
+bar-Latn/moser: {'s} {Haus} {isch} {groaß}.
+= *der,ns.dir *haus,sg,nom~3:nsubj *sein,pres,3sg groaß
+
+# s.cf03.19
+bar-Latn/moser: {Di} {Heiser} {sein} {kloan}.
+= *der,pl,nom *haus,pl,nom~3:nsubj *sein,pres,3pl kloan
+
+# s.cf03.20
+bar-Latn/moser: {Olle} {Kinder} {sein} {do}.
+= *olle,pl,nom *kind,pl,nom~3:nsubj *sein,pres,3pl do
+
+# s.cf03.21
+bar-Latn/moser: {Olle} {sein} {miad}.
+= *olle,pl,nom *sein,pres,3pl miad
+
+# s.cf03.22
+bar-Latn/moser: {Des} {isch} {mei} {Hund}.
+= *des,nom *sein,pres,3sg *mei,ms.nom *hund,sg,nom~2:nsubj
+
+# s.cf03.24
+bar-Latn/moser: {Isch} {des} {dei} {Kotz}?
+= *sein,pres,3sg *des,nom *dei,fs.dir *kotz,sg,nom~1:nsubj
+
+# s.cf03.25
+bar-Latn/moser: {Des} {isch} {sei} {Haus}.
+= *des,nom *sein,pres,3sg *sei,ns.dir *haus,sg,nom~2:nsubj
+
+# s.cf03.26
+bar-Latn/moser: {Des} {isch} {ihr} {Hund}.
+= *des,nom *sein,pres,3sg *ihr.poss,ms.nom *hund,sg,nom~2:nsubj
+
+# s.cf03.27
+bar-Latn/moser: {Wo} {isch} {mei} {Kind}?
+= wo *sein,pres,3sg *mei,ns.dir *kind,sg,nom~2:nsubj
+
+# s.cf03.28
+bar-Latn/moser: {Des} {isch} {a} {groaßer} {Hund}.
+= *des,nom *sein,pres,3sg *a,ms.nom *groaß,ms.nom *hund,sg,nom~2:nsubj
+
+# s.cf03.29
+bar-Latn/moser: {Des} {isch} {a} {kloane} {Kotz}.
+= *des,nom *sein,pres,3sg *a,fs.dir *kloan,fs.dir *kotz,sg,nom~2:nsubj
+
+# s.cf03.30
+bar-Latn/moser: {Des} {isch} {a} {kloans} {Haus}.
+= *des,nom *sein,pres,3sg *a,ns.dir *kloan,ns.dir *haus,sg,nom~2:nsubj
+
+# s.cf03.31
+bar-Latn/moser: {Dei} {Mamme} {isch} {do}.
+= *dei,fs.dir *mamme,sg,nom~3:nsubj *sein,pres,3sg do
+
+# s.cf03.32
+bar-Latn/moser: {Ihr} {Mamme} {isch} {do}.
+= *ihr.poss,fs.dir *mamme,sg,nom~3:nsubj *sein,pres,3sg do
+
+# s.cf03.33
+bar-Latn/moser: {Mei} {Mamme} {isch} {do}.
+= *mei,fs.dir *mamme,sg,nom~3:nsubj *sein,pres,3sg do
+
+# s.cf03.34
+bar-Latn/moser: {Olle} {Hund} {sein} {do}.
+= *olle,pl,nom *hund,pl,nom~3:nsubj *sein,pres,3pl do
+
+# s.cf03.36
+bar-Latn/moser: {Sei} {Mamme} {isch} {do}.
+= *sei,fs.dir *mamme,sg,nom~3:nsubj *sein,pres,3sg do
+
+# s.cf03.37
+bar-Latn/moser: {Des} {isch} {koan} {kloaner} {Hund}.
+= *des,nom *sein,pres,3sg *koan,ms.nom *kloan,ms.nom *hund,sg,nom~2:nsubj
+
+# s.cf03.39
+bar-Latn/moser: {Des} {isch} {koan} {kloans} {Haus}.
+= *des,nom *sein,pres,3sg *koan,ns.dir *kloan,ns.dir *haus,sg,nom~2:nsubj
+
+# s.cf04.2
+bar-Latn/moser: {Du} {redsch} {deitsch}.
+= *du,nom~2:nsubj *redn,pres,2sg deitsch
+
+# s.cf04.3
+bar-Latn/moser: {Er} {redt} {deitsch}.
+= *er,nom~2:nsubj *redn,pres,3sg deitsch
+
+# s.cf04.4
+bar-Latn/moser: {Mir} {redn} {deitsch}.
+= *mir,nom~2:nsubj *redn,pres,1pl deitsch
+
+# s.cf04.5
+bar-Latn/moser: {Es} {redts} {deitsch}.
+= *es,nom~2:nsubj *redn,pres,2pl deitsch
+
+# s.cf04.6
+bar-Latn/moser: {Sie} {redn} {nit} {deitsch}.
+= *sie.pl,nom~2:nsubj *redn,pres,3pl nit deitsch
+
+# s.cf04.8
+bar-Latn/moser: {Wosser}?
+= *wosser,sg,nom
+
+# s.cf04.9
+bar-Latn/moser: {I} {trink} {Wosser}.
+= *i,nom~2:nsubj *trinkn,pres,1sg *wosser,sg,acc~2:obj
+
+# s.cf04.10
+bar-Latn/moser: {Er} {trinkt} {Kaffee}.
+= *er,nom~2:nsubj *trinkn,pres,3sg *kaffee,sg,acc~2:obj
+
+# s.cf04.13
+bar-Latn/moser: {Du} {isch} {nix}.
+= *du,nom~2:nsubj *essn,pres,2sg *nix,acc
+
+# s.cf04.14
+bar-Latn/moser: {Er} {isst} {eppes}.
+= *er,nom~2:nsubj *essn,pres,3sg *eppes,acc
+
+# s.cf04.15
+bar-Latn/moser: {Wos} {essn} {mir}?
+= *wos,acc *essn,pres,1pl *mir,nom~2:nsubj
+
+# s.cf04.16
+bar-Latn/moser: {I} {hon} {an} {Hund}.
+= *i,nom~2:nsubj *hobm,pres,1sg *a,ms.obl *hund,sg,acc~2:obj
+
+# s.cf04.17
+bar-Latn/moser: {Hosch} {du} {a} {Kotz}?
+= *hobm,pres,2sg *du,nom~1:nsubj *a,fs.dir *kotz,sg,acc~1:obj
+
+# s.cf04.18
+bar-Latn/moser: {Er} {hot} {koan} {Hund}.
+= *er,nom~2:nsubj *hobm,pres,3sg *koan,ms.obl *hund,sg,acc~2:obj
+
+# s.cf04.19
+bar-Latn/moser: {Mir} {hobm} {a} {Haus}.
+= *mir,nom~2:nsubj *hobm,pres,1pl *a,ns.dir *haus,sg,acc~2:obj
+
+# s.cf04.21
+bar-Latn/moser: {Sie} {hobm} {nix}.
+= *sie.pl,nom~2:nsubj *hobm,pres,3pl *nix,acc
+
+# s.cf04.22
+bar-Latn/moser: {Der} {Tatte} {hot} {in} {Hund}.
+= *der,ms.nom *tatte,sg,nom~3:nsubj *hobm,pres,3sg *der,ms.obl *hund,sg,acc~3:obj
+
+# s.cf04.65
+bar-Latn/moser: {Lena} {hot} {in} {groaßn} {Hund}.
+= *lena,sg,nom~2:nsubj *hobm,pres,3sg *der,ms.obl *groaß,ms.obl.def *hund,sg,acc~2:obj
+
+# s.cf04.66
+bar-Latn/moser: {I} {trink} {in} {guatn} {Kaffee}.
+= *i,nom~2:nsubj *trinkn,pres,1sg *der,ms.obl *guat,ms.obl.def *kaffee,sg,acc~2:obj
+
+# s.cf04.23
+bar-Latn/moser: {I} {siach} {di}.
+= *i,nom~2:nsubj *sechn,pres,1sg *du,acc
+
+# s.cf04.24
+bar-Latn/moser: {Siachsch} {du} {mi}?
+= *sechn,pres,2sg *du,nom~1:nsubj *i,acc
+
+# s.cf04.25
+bar-Latn/moser: {Mir} {sechn} {di}.
+= *mir,nom~2:nsubj *sechn,pres,1pl *du,acc
+
+# s.cf04.26
+bar-Latn/moser: {Er} {siacht} {mi}.
+= *er,nom~2:nsubj *sechn,pres,3sg *i,acc
+
+# s.cf04.27
+bar-Latn/moser: {I} {siach} {enk}.
+= *i,nom~2:nsubj *sechn,pres,1sg *es,acc
+
+# s.cf04.28
+bar-Latn/moser: {Sie} {siacht} {sie}.
+= *sie,nom~2:nsubj *sechn,pres,3sg *sie.pl,acc
+
+# s.cf04.29
+bar-Latn/moser: {Wos} {siachsch} {du}?
+= *wos,acc *sechn,pres,2sg *du,nom~2:nsubj
+
+# s.cf04.67
+bar-Latn/moser: {Der} {groaße} {Hund} {isch} {do}.
+= *der,ms.nom *groaß,ms.nom.def *hund,sg,nom~4:nsubj *sein,pres,3sg do
+
+# s.cf04.68
+bar-Latn/moser: {Der} {guate} {Kaffee} {isch} {dert}.
+= *der,ms.nom *guat,ms.nom.def *kaffee,sg,nom~4:nsubj *sein,pres,3sg dert
+
+# s.cf04.69
+bar-Latn/moser: {I} {siach} {di} {groaße} {Kotz}.
+= *i,nom~2:nsubj *sechn,pres,1sg *der,fs.dir *groaß,fn.dir.def *kotz,sg,acc~2:obj
+
+# s.cf04.70
+bar-Latn/moser: {'s} {guate} {Brot} {isch} {do}.
+= *der,ns.dir *guat,fn.dir.def *brot,sg,nom~4:nsubj *sein,pres,3sg do
+
+# s.cf04.57
+bar-Latn/moser: {I} {siach} {mi}.
+= *i,nom~2:nsubj *sechn,pres,1sg *mi,acc>2:expl:pv
+
+# s.cf04.58
+bar-Latn/moser: {Siachsch} {di}?
+= *sechn,pres,2sg *di,acc>1:expl:pv
+
+# s.cf04.59
+bar-Latn/moser: {Er} {siacht} {si}.
+= *er,nom~2:nsubj *sechn,pres,3sg *si,acc>2:expl:pv
+
+# s.cf04.60
+bar-Latn/moser: {Mir} {sechn} {ins}.
+= *mir,nom~2:nsubj *sechn,pres,1pl *ins,acc>2:expl:pv
+
+# s.cf04.61
+bar-Latn/moser: {Sechts} {enk}?
+= *sechn,pres,2pl *enk,acc>1:expl:pv
+
+# s.cf04.62
+bar-Latn/moser: {Di} {Kotz} {siacht} {si} {nit}.
+= *der,fs.dir *kotz,sg,nom~3:nsubj *sechn,pres,3sg *si,acc>3:expl:pv nit
+
+# s.cf04.30
+bar-Latn/moser: {Mir} {hobm} {a} {Brot}.
+= *mir,nom~2:nsubj *hobm,pres,1pl *a,ns.dir *brot,sg,acc~2:obj
+
+# s.cf04.31
+bar-Latn/moser: {I} {hon} {a} {Wosser}.
+= *i,nom~2:nsubj *hobm,pres,1sg *a,ns.dir *wosser,sg,acc~2:obj
+
+# s.cf04.32
+bar-Latn/moser: {Sie} {hobm} {a} {Wosser}.
+= *sie.pl,nom~2:nsubj *hobm,pres,3pl *a,ns.dir *wosser,sg,acc~2:obj
+
+# s.cf04.34
+bar-Latn/moser: {Mir} {sechn} {enk}.
+= *mir,nom~2:nsubj *sechn,pres,1pl *es,acc
+
+# s.cf04.35
+bar-Latn/moser: {Mir} {sechn} {sie}.
+= *mir,nom~2:nsubj *sechn,pres,1pl *sie,acc
+
+# s.cf04.36
+bar-Latn/moser: {I} {trink} {in} {Kaffee}.
+= *i,nom~2:nsubj *trinkn,pres,1sg *der,ms.obl *kaffee,sg,acc~2:obj
+
+# s.cf04.37
+bar-Latn/moser: {I} {trink} {'s} {Wosser}.
+= *i,nom~2:nsubj *trinkn,pres,1sg *der,ns.dir *wosser,sg,acc~2:obj
+
+# s.cf04.38
+bar-Latn/moser: {Mir} {hobm} {'s} {Brot}.
+= *mir,nom~2:nsubj *hobm,pres,1pl *der,ns.dir *brot,sg,acc~2:obj
+
+# s.cf04.39
+bar-Latn/moser: {I} {hon} {'s} {Wosser}.
+= *i,nom~2:nsubj *hobm,pres,1sg *der,ns.dir *wosser,sg,acc~2:obj
+
+# s.cf04.40
+bar-Latn/moser: {Sie} {hobm} {'s} {Wosser}.
+= *sie.pl,nom~2:nsubj *hobm,pres,3pl *der,ns.dir *wosser,sg,acc~2:obj
+
+# s.cf04.41
+bar-Latn/moser: {Mir} {hobm} {koan} {Brot}.
+= *mir,nom~2:nsubj *hobm,pres,1pl *koan,ns.dir *brot,sg,acc~2:obj
+
+# s.cf04.42
+bar-Latn/moser: {I} {hon} {koan} {Wosser}.
+= *i,nom~2:nsubj *hobm,pres,1sg *koan,ns.dir *wosser,sg,acc~2:obj
+
+# s.cf04.44
+bar-Latn/moser: {Mir} {trinkn} {'s} {Wosser}.
+= *mir,nom~2:nsubj *trinkn,pres,1pl *der,ns.dir *wosser,sg,acc~2:obj
+
+# s.cf04.45
+bar-Latn/moser: {Es} {trinkts} {'s} {Wosser}.
+= *es,nom~2:nsubj *trinkn,pres,2pl *der,ns.dir *wosser,sg,acc~2:obj
+
+# s.cf04.46
+bar-Latn/moser: {Du} {trinksch} {in} {Kaffee}.
+= *du,nom~2:nsubj *trinkn,pres,2sg *der,ms.obl *kaffee,sg,acc~2:obj
+
+# s.cf04.47
+bar-Latn/moser: {Sie} {trinkn} {'s} {Wosser}.
+= *sie.pl,nom~2:nsubj *trinkn,pres,3pl *der,ns.dir *wosser,sg,acc~2:obj
+
+# s.cf04.48
+bar-Latn/moser: {Er} {trinkt} {'s} {Wosser}.
+= *er,nom~2:nsubj *trinkn,pres,3sg *der,ns.dir *wosser,sg,acc~2:obj
+
+# s.cf04.49
+bar-Latn/moser: {Sie} {trinkt} {'s} {Wosser}.
+= *sie,nom~2:nsubj *trinkn,pres,3sg *der,ns.dir *wosser,sg,acc~2:obj
+
+# s.cf04.50
+bar-Latn/moser: {Sie} {trinkn} {'s} {Wosser}.
+= *sie.formal,nom~2:nsubj *trinkn,pres,3pl *der,ns.dir *wosser,sg,acc~2:obj
+
+# s.cf04.53
+bar-Latn/moser: {Mir} {sechn} {dein} {kloan} {Hund}.
+= *mir,nom~2:nsubj *sechn,pres,1pl *dei,ms.obl *kloan,ms.obl *hund,sg,acc~2:obj
+
+# s.cf04.56
+bar-Latn/moser: {Mir} {sechn} {dei} {kloans} {Haus}.
+= *mir,nom~2:nsubj *sechn,pres,1pl *dei,ns.dir *kloan,ns.dir *haus,sg,acc~2:obj
+
+# s.cf04.63
+bar-Latn/moser: {Di} {Kotz} {siacht} {si}.
+= *der,fs.dir *kotz,sg,nom~3:nsubj *sechn,pres,3sg *si,acc
+
+# s.cf04.64
+bar-Latn/moser: {Der} {Hund} {siacht} {si} {nit}.
+= *der,ms.nom *hund,sg,nom~3:nsubj *sechn,pres,3sg *si,acc nit
+
+# s.cf04.71
+bar-Latn/moser: {Der} {kloane} {Hund} {isch} {dert}.
+= *der,ms.nom *kloan,ms.nom.def *hund,sg,nom~4:nsubj *sein,pres,3sg dert
+
+# s.cf05.2
+bar-Latn/moser: {Bisch} {du} {va} {Meran}?
+= *sein,pres,2sg *du,nom~1:nsubj va *meran,sg,dat
+
+# s.cf05.3
+bar-Latn/moser: {Er} {isch} {in} {Bozn}.
+= *er,nom~2:nsubj *sein,pres,3sg in *bozn,sg,dat
+
+# s.cf05.4
+bar-Latn/moser: {Mir} {sein} {in} {Meran}.
+= *mir,nom~2:nsubj *sein,pres,1pl in *meran,sg,dat
+
+# s.cf05.5
+bar-Latn/moser: {Mir} {sein} {bei} {der} {Mamme}.
+= *mir,nom~2:nsubj *sein,pres,1pl bei *der,fs.dat *mamme,sg,dat
+
+# s.cf05.6
+bar-Latn/moser: {Lena} {isch} {mitn} {Tatte} {do}.
+= *lena,sg,nom~2:nsubj *sein,pres,3sg *mit,der,ms.obl *tatte,sg,dat do
+
+# s.cf05.7
+bar-Latn/moser: {I} {gea} {za} {der} {Mamme}.
+= *i,nom~2:nsubj *gian,pres,1sg za *der,fs.dat *mamme,sg,dat~2:obl
+
+# s.cf05.8
+bar-Latn/moser: {Er} {geat} {noch} {Meran}.
+= *er,nom~2:nsubj *gian,pres,3sg noch *meran,sg,dat
+
+# s.cf05.9
+bar-Latn/moser: {Kimmsch} {du} {mit} {mir}?
+= *kemmen,pres,2sg *du,nom~1:nsubj mit *i,dat
+
+# s.cf05.10
+bar-Latn/moser: {I} {gea} {mit} {dir}.
+= *i,nom~2:nsubj *gian,pres,1sg mit *du,dat
+
+# s.cf05.11
+bar-Latn/moser: {Er} {isch} {bei} {ins}.
+= *er,nom~2:nsubj *sein,pres,3sg bei *mir,dat
+
+# s.cf05.12
+bar-Latn/moser: {Di} {Kinder} {kemmen} {za} {ins}.
+= *der,pl,nom *kind,pl,nom~3:nsubj *kemmen,pres,3pl za *mir,dat
+
+# s.cf05.39
+bar-Latn/moser: {I} {kimm} {mit} {der} {groaßn} {Kotz}.
+= *i,nom~2:nsubj *kemmen,pres,1sg mit *der,fs.dat *groaß,fn.dat.def *kotz,sg,dat
+
+# s.cf05.40
+bar-Latn/moser: {I} {gea} {za} {der} {guatn} {Mamme}.
+= *i,nom~2:nsubj *gian,pres,1sg za *der,fs.dat *guat,fn.dat.def *mamme,sg,dat~2:obl
+
+# s.cf05.41
+bar-Latn/moser: {Di} {groaßn} {Kinder} {kemmen} {mit} {mir}.
+= *der,pl,nom *groaß,pl.def,nom *kind,pl,nom~4:nsubj *kemmen,pres,3pl mit *i,dat
+
+# s.cf05.42
+bar-Latn/moser: {Di} {guatn} {Kinder} {gian} {noch} {Meran}.
+= *der,pl,nom *guat,pl.def,nom *kind,pl,nom~4:nsubj *gian,pres,3pl noch *meran,sg,dat
+
+# s.cf05.13
+bar-Latn/moser: {Des} {isch} {fir} {di}.
+= *des,nom *sein,pres,3sg fir *du,acc
+
+# s.cf05.15
+bar-Latn/moser: {Di} {Kotz} {isch} {afn} {Tisch}.
+= *der,fs.dir *kotz,sg,nom~3:nsubj *sein,pres,3sg *af,der,ms.obl *tisch,sg,dat
+
+# s.cf05.16
+bar-Latn/moser: {Di} {Kotz} {geat} {afn} {Tisch}.
+= *der,fs.dir *kotz,sg,nom~3:nsubj *gian,pres,3sg *af,der,ms.obl *tisch,sg,acc
+
+# s.cf05.17
+bar-Latn/moser: {'s} {Kind} {isch} {bei} {der} {Oma}.
+= *der,ns.dir *kind,sg,nom~3:nsubj *sein,pres,3sg bei *der,fs.dat *oma,sg,dat
+
+# s.cf05.18
+bar-Latn/moser: {I} {gea} {in} {'s} {Haus}.
+= *i,nom~2:nsubj *gian,pres,1sg in *der,ns.dir *haus,sg,acc~2:obl
+
+# s.cf05.19
+bar-Latn/moser: {Der} {Hund} {isch} {um} {'s} {Haus}.
+= *der,ms.nom *hund,sg,nom~3:nsubj *sein,pres,3sg um *der,ns.dir *haus,sg,acc
+
+# s.cf05.37
+bar-Latn/moser: {Der} {Hund} {isch} {in} {mein} {Haus}.
+= *der,ms.nom *hund,sg,nom~3:nsubj *sein,pres,3sg in *mei,ns.dat *haus,sg,dat
+
+# s.cf05.38
+bar-Latn/moser: {Lena} {isch} {bei} {dein} {Kind}.
+= *lena,sg,nom~2:nsubj *sein,pres,3sg bei *dei,ns.dat *kind,sg,dat
+
+# s.cf05.20
+bar-Latn/moser: {I} {bin} {bei} {Hannes}.
+= *i,nom~2:nsubj *sein,pres,1sg bei *hannes,sg,dat
+
+# s.cf05.21
+bar-Latn/moser: {I} {bin} {bei} {Giulia}.
+= *i,nom~2:nsubj *sein,pres,1sg bei *giulia,sg,dat
+
+# s.cf05.22
+bar-Latn/moser: {Du} {bisch} {bei} {Lena}.
+= *du,nom~2:nsubj *sein,pres,2sg bei *lena,sg,dat
+
+# s.cf05.23
+bar-Latn/moser: {Des} {isch} {fir} {Hannes}.
+= *des,nom *sein,pres,3sg fir *hannes,sg,acc
+
+# s.cf05.24
+bar-Latn/moser: {Des} {isch} {fir} {Giulia}.
+= *des,nom *sein,pres,3sg fir *giulia,sg,acc
+
+# s.cf05.25
+bar-Latn/moser: {I} {bin} {in} {Meran}.
+= *i,nom~2:nsubj *sein,pres,1sg in *meran,sg,dat
+
+# s.cf05.26
+bar-Latn/moser: {Du} {bisch} {in} {Bozn}.
+= *du,nom~2:nsubj *sein,pres,2sg in *bozn,sg,dat
+
+# s.cf05.27
+bar-Latn/moser: {I} {bin} {mit} {Hannes} {do}.
+= *i,nom~2:nsubj *sein,pres,1sg mit *hannes,sg,dat do
+
+# s.cf05.28
+bar-Latn/moser: {I} {bin} {mit} {Giulia} {do}.
+= *i,nom~2:nsubj *sein,pres,1sg mit *giulia,sg,dat do
+
+# s.cf05.29
+bar-Latn/moser: {Du} {bisch} {mit} {Lena} {do}.
+= *du,nom~2:nsubj *sein,pres,2sg mit *lena,sg,dat do
+
+# s.cf05.30
+bar-Latn/moser: {I} {gea} {noch} {Meran}.
+= *i,nom~2:nsubj *gian,pres,1sg noch *meran,sg,dat
+
+# s.cf05.31
+bar-Latn/moser: {Du} {geasch} {noch} {Bozn}.
+= *du,nom~2:nsubj *gian,pres,2sg noch *bozn,sg,dat
+
+# s.cf05.32
+bar-Latn/moser: {I} {bin} {va} {Meran}.
+= *i,nom~2:nsubj *sein,pres,1sg va *meran,sg,dat
+
+# s.cf05.33
+bar-Latn/moser: {Du} {bisch} {va} {Bozn}.
+= *du,nom~2:nsubj *sein,pres,2sg va *bozn,sg,dat
+
+# s.cf05.34
+bar-Latn/moser: {I} {gea} {za} {Hannes}.
+= *i,nom~2:nsubj *gian,pres,1sg za *hannes,sg,dat~2:obl
+
+# s.cf05.35
+bar-Latn/moser: {I} {gea} {za} {Giulia}.
+= *i,nom~2:nsubj *gian,pres,1sg za *giulia,sg,dat~2:obl
+
+# s.cf05.36
+bar-Latn/moser: {Du} {geasch} {za} {Lena}.
+= *du,nom~2:nsubj *gian,pres,2sg za *lena,sg,dat~2:obl
+
+# s.cf06.1
+bar-Latn/moser: {I} {konn} {deitsch} {redn}.
+= *i,nom~2:nsubj *kinnen,pres,1sg deitsch *redn,inf
+
+# s.cf06.2
+bar-Latn/moser: {Konnsch} {du} {deitsch} {redn}?
+= *kinnen,pres,2sg *du,nom~1:nsubj deitsch *redn,inf
+
+# s.cf06.3
+bar-Latn/moser: {I} {muaß} {gian}.
+= *i,nom~2:nsubj *miassn,pres,1sg *gian,inf
+
+# s.cf06.4
+bar-Latn/moser: {Mir} {miassn} {nit} {gian}.
+= *mir,nom~2:nsubj *miassn,pres,1pl nit *gian,inf
+
+# s.cf06.5
+bar-Latn/moser: {Er} {derf} {nit} {kemmen}.
+= *er,nom~2:nsubj *derfn,pres,3sg nit *kemmen,inf
+
+# s.cf06.6
+bar-Latn/moser: {Derf} {i}?
+= *derfn,pres,1sg *i,nom~1:nsubj
+
+# s.cf06.7
+bar-Latn/moser: {Kinnen} {sie} {kemmen}?
+= *kinnen,pres,3pl *sie.pl,nom~1:nsubj *kemmen,inf
+
+# s.cf06.8
+bar-Latn/moser: {I} {will} {Wosser}.
+= *i,nom~2:nsubj *welln,pres,1sg *wosser,sg,acc~2:obj
+
+# s.cf06.9
+bar-Latn/moser: {Willsch} {du} {eppes} {trinkn}?
+= *welln,pres,2sg *du,nom~1:nsubj *eppes,acc *trinkn,inf
+
+# s.cf06.10
+bar-Latn/moser: {I} {mog} {Kaffee}.
+= *i,nom~2:nsubj *megn,pres,1sg *kaffee,sg,acc~2:obj
+
+# s.cf06.11
+bar-Latn/moser: {Mogsch} {du} {Hund}?
+= *megn,pres,2sg *du,nom~1:nsubj *hund,pl,acc~1:obj
+
+# s.cf06.12
+bar-Latn/moser: {I} {trink} {gearn} {Kaffee}.
+= *i,nom~2:nsubj *trinkn,pres,1sg gearn *kaffee,sg,acc~2:obj
+
+# s.cf06.14
+bar-Latn/moser: {Er} {will} {nit} {essn}.
+= *er,nom~2:nsubj *welln,pres,3sg nit *essn,inf
+
+# s.cf06.15
+bar-Latn/moser: {Kimm}!
+= *kemmen,imp.sg
+
+# s.cf06.16
+bar-Latn/moser: {Gea}!
+= *gian,imp.sg
+
+# s.cf06.17
+bar-Latn/moser: {Kemmts}!
+= *kemmen,imp.pl
+
+# s.cf06.18
+bar-Latn/moser: {Trink} {Wosser}!
+= *trinkn,imp.sg *wosser,sg,acc~1:obj
+
+# s.cf06.19
+bar-Latn/moser: {Essts} {Brot}!
+= *essn,imp.pl *brot,sg,acc~1:obj
+
+# s.cf06.20
+bar-Latn/moser: {I} {tat} {gearn} {Kaffee} {trinkn}.
+= *i,nom~2:nsubj *tian,sub,1sg gearn *kaffee,sg,acc~5:obj *trinkn,inf
+
+# s.cf06.21
+bar-Latn/moser: {Tatsch} {du} {kemmen}?
+= *tian,sub,2sg *du,nom~1:nsubj *kemmen,inf
+
+# s.cf06.22
+bar-Latn/moser: {I} {hatt} {gearn} {an} {Kaffee}.
+= *i,nom~2:nsubj *hobm,sub,1sg gearn *a,ms.obl *kaffee,sg,acc~2:obj
+
+# s.cf06.23
+bar-Latn/moser: {Hattsch} {du} {gearn} {Wosser}?
+= *hobm,sub,2sg *du,nom~1:nsubj gearn *wosser,sg,acc~1:obj
+
+# s.cf06.24
+bar-Latn/moser: {Mir} {tatn} {gearn} {kemmen}.
+= *mir,nom~2:nsubj *tian,sub,1pl gearn *kemmen,inf
+
+# s.cf06.27
+bar-Latn/moser: {I} {trink} {gearn} {Wosser}.
+= *i,nom~2:nsubj *trinkn,pres,1sg gearn *wosser,sg,acc~2:obj
+
+# s.cf06.28
+bar-Latn/moser: {Essts} {'s} {Brot}!
+= *essn,imp.pl *der,ns.dir *brot,sg,acc~1:obj
+
+# s.cf06.29
+bar-Latn/moser: {Trinkts} {'s} {Wosser}!
+= *trinkn,imp.pl *der,ns.dir *wosser,sg,acc~1:obj
+
+# s.cf06.30
+bar-Latn/moser: {Trinkts} {in} {Kaffee}!
+= *trinkn,imp.pl *der,ms.obl *kaffee,sg,acc~1:obj
+
+# s.cf06.31
+bar-Latn/moser: {Trink} {'s} {Wosser}!
+= *trinkn,imp.sg *der,ns.dir *wosser,sg,acc~1:obj
+
+# s.cf06.32
+bar-Latn/moser: {Du} {konnsch} {'s} {Brot} {essn}.
+= *du,nom~2:nsubj *kinnen,pres,2sg *der,ns.dir *brot,sg,acc~5:obj *essn,inf
+
+# s.cf06.34
+bar-Latn/moser: {Du} {konnsch} {'s} {Wosser} {trinkn}.
+= *du,nom~2:nsubj *kinnen,pres,2sg *der,ns.dir *wosser,sg,acc~5:obj *trinkn,inf
+
+# s.cf06.36
+bar-Latn/moser: {Du} {mogsch} {'s} {Brot} {essn}.
+= *du,nom~2:nsubj *megn,pres,2sg *der,ns.dir *brot,sg,acc>5:obj *essn,inf
+
+# s.cf06.37
+bar-Latn/moser: {Mir} {megn} {'s} {Brot} {essn}.
+= *mir,nom~2:nsubj *megn,pres,1pl *der,ns.dir *brot,sg,acc>5:obj *essn,inf
+
+# s.cf06.40
+bar-Latn/moser: {I} {tat} {gearn} {Wosser} {trinkn}.
+= *i,nom~2:nsubj *tian,sub,1sg gearn *wosser,sg,acc~5:obj *trinkn,inf
+
+# s.cf06.41
+bar-Latn/moser: {Du} {willsch} {'s} {Brot} {essn}.
+= *du,nom~2:nsubj *welln,pres,2sg *der,ns.dir *brot,sg,acc>5:obj *essn,inf
+
+# s.cf06.42
+bar-Latn/moser: {Mir} {welln} {'s} {Brot} {essn}.
+= *mir,nom~2:nsubj *welln,pres,1pl *der,ns.dir *brot,sg,acc>5:obj *essn,inf
+
+# s.cf06.43
+bar-Latn/moser: {I} {konn} {mi} {sechn}.
+= *i,nom~2:nsubj *kinnen,pres,1sg *mi,acc *sechn,inf
+
+# s.cf06.44
+bar-Latn/moser: {Konnsch} {di} {sechn}?
+= *kinnen,pres,2sg *di,acc *sechn,inf
+
+# s.cf06.45
+bar-Latn/moser: {Mir} {kinnen} {ins} {sechn}.
+= *mir,nom~2:nsubj *kinnen,pres,1pl *ins,acc *sechn,inf
+
+# s.cf06.46
+bar-Latn/moser: {Kinnts} {enk} {sechn}?
+= *kinnen,pres,2pl *enk,acc *sechn,inf
+
+# s.cf07.1
+bar-Latn/moser: {I} {hon} {Kaffee} {trunkn}.
+= *i,nom~2:nsubj *hobm,pres,1sg *kaffee,sg,acc~4:obj *trinkn,ptcp
+
+# s.cf07.2
+bar-Latn/moser: {Hosch} {du} {schun} {Brot} {gessn}?
+= *hobm,pres,2sg *du,nom~1:nsubj schun *brot,sg,acc~5:obj *essn,ptcp
+
+# s.cf07.3
+bar-Latn/moser: {Mir} {hobm} {deitsch} {gredt}.
+= *mir,nom~2:nsubj *hobm,pres,1pl deitsch *redn,ptcp
+
+# s.cf07.4
+bar-Latn/moser: {Er} {hot} {mi} {gsechn}.
+= *er,nom~2:nsubj *hobm,pres,3sg *i,acc *sechn,ptcp
+
+# s.cf07.5
+bar-Latn/moser: {Er} {isch} {kemmen}.
+= *er,nom~2:nsubj *sein,pres,3sg *kemmen,ptcp
+
+# s.cf07.6
+bar-Latn/moser: {I} {bin} {noch} {Bozn} {gongen}.
+= *i,nom~2:nsubj *sein,pres,1sg noch *bozn,sg,dat *gian,ptcp
+
+# s.cf07.7
+bar-Latn/moser: {I} {wor} {do}.
+= *i,nom~2:nsubj *sein,past,1sg do
+
+# s.cf07.8
+bar-Latn/moser: {Worsch} {du} {do}?
+= *sein,past,2sg *du,nom~1:nsubj do
+
+# s.cf07.9
+bar-Latn/moser: {Es} {wor} {guat}.
+= *es.it,nom~2:nsubj *sein,past,3sg.past guat
+
+# s.cf07.10
+bar-Latn/moser: {Mir} {worn} {miad}.
+= *mir,nom~2:nsubj *sein,past,1pl miad
+
+# s.cf07.11
+bar-Latn/moser: {Sie} {worn} {in} {Meran}.
+= *sie.pl,nom~2:nsubj *sein,past,3pl in *meran,sg,dat
+
+# s.cf07.12
+bar-Latn/moser: {Iatz} {bin} {i} {do}.
+= iatz *sein,pres,1sg *i,nom~2:nsubj do
+
+# s.cf07.13
+bar-Latn/moser: {I} {bin} {nou} {miad}.
+= *i,nom~2:nsubj *sein,pres,1sg nou miad
+
+# s.cf07.14
+bar-Latn/moser: {I} {hon} {lei} {Wosser}.
+= *i,nom~2:nsubj *hobm,pres,1sg lei *wosser,sg,acc~2:obj
+
+# s.cf07.15
+bar-Latn/moser: {Nor} {gian} {mir}.
+= nor *gian,pres,1pl *mir,nom~2:nsubj
+
+# s.cf07.16
+bar-Latn/moser: {I} {red} {a} {bissl} {deitsch}.
+= *i,nom~2:nsubj *redn,pres,1sg a-bissl a-bissl deitsch
+
+# s.cf07.17
+bar-Latn/moser: {Er} {isch} {schun} {do}.
+= *er,nom~2:nsubj *sein,pres,3sg schun do
+
+# s.cf07.18
+bar-Latn/moser: {Iatz} {bisch} {du} {miad}.
+= iatz *sein,pres,2sg *du,nom~2:nsubj miad
+
+# s.cf07.19
+bar-Latn/moser: {Du} {hosch} {lei} {'s} {Brot} {gessn}.
+= *du,nom~2:nsubj *hobm,pres,2sg lei *der,ns.dir *brot,sg,acc~6:obj *essn,ptcp
+
+# s.cf07.20
+bar-Latn/moser: {Mir} {hobm} {lei} {'s} {Brot} {gessn}.
+= *mir,nom~2:nsubj *hobm,pres,1pl lei *der,ns.dir *brot,sg,acc~6:obj *essn,ptcp
+
+# s.cf07.21
+bar-Latn/moser: {Du} {bisch} {nou} {miad}.
+= *du,nom~2:nsubj *sein,pres,2sg nou miad
+
+# s.cf07.22
+bar-Latn/moser: {Du} {hosch} {'s} {Brot} {gessn}.
+= *du,nom~2:nsubj *hobm,pres,2sg *der,ns.dir *brot,sg,acc~5:obj *essn,ptcp
+
+# s.cf07.27
+bar-Latn/moser: {Du} {bisch} {schun} {miad}.
+= *du,nom~2:nsubj *sein,pres,2sg schun miad
+
+# s.cf07.28
+bar-Latn/moser: {Du} {worsch} {miad}.
+= *du,nom~2:nsubj *sein,past,2sg miad
+
+# s.cf07.29
+bar-Latn/moser: {I} {muaß} {iatz} {'s} {Brot} {essn}.
+= *i,nom~2:nsubj *miassn,pres,1sg iatz *der,ns.dir *brot,sg,acc~6:obj *essn,inf
+
+# s.cf07.30
+bar-Latn/moser: {Du} {muasch} {iatz} {'s} {Brot} {essn}.
+= *du,nom~2:nsubj *miassn,pres,2sg iatz *der,ns.dir *brot,sg,acc~6:obj *essn,inf
+
+# s.cf07.31
+bar-Latn/moser: {Er} {muaß} {iatz} {'s} {Brot} {essn}.
+= *er,nom~2:nsubj *miassn,pres,3sg iatz *der,ns.dir *brot,sg,acc~6:obj *essn,inf
+
+# s.cf07.32
+bar-Latn/moser: {Mir} {miassn} {iatz} {'s} {Brot} {essn}.
+= *mir,nom~2:nsubj *miassn,pres,1pl iatz *der,ns.dir *brot,sg,acc~6:obj *essn,inf
+
+# s.cf07.33
+bar-Latn/moser: {Es} {miassts} {iatz} {'s} {Brot} {essn}.
+= *es,nom~2:nsubj *miassn,pres,2pl iatz *der,ns.dir *brot,sg,acc~6:obj *essn,inf
+
+# s.cf07.35
+bar-Latn/moser: {I} {bin} {iatz} {afn} {Tisch}.
+= *i,nom~2:nsubj *sein,pres,1sg iatz *af,der,ms.obl *tisch,sg,dat
+
+# s.cf07.36
+bar-Latn/moser: {Er} {konn} {iatz} {nit} {kemmen}.
+= *er,nom~2:nsubj *kinnen,pres,3sg iatz nit *kemmen,inf
+
+# s.cf07.39
+bar-Latn/moser: {Tua} {iatz} {des} {nit}!
+= *tian,imp.sg iatz *des,acc nit
+
+# s.cf07.40
+bar-Latn/moser: {Iatz} {siach} {i} {mi}.
+= iatz *sechn,pres,1sg *i,nom~2:nsubj *mi,acc
+
+# s.cf07.41
+bar-Latn/moser: {Iatz} {siachsch} {di}.
+= iatz *sechn,pres,2sg *di,acc
+
+# s.cf07.42
+bar-Latn/moser: {Iatz} {sechn} {mir} {ins}.
+= iatz *sechn,pres,1pl *mir,nom~2:nsubj *ins,acc
+
+# s.cf07.43
+bar-Latn/moser: {Iatz} {sechts} {enk}.
+= iatz *sechn,pres,2pl *enk,acc
+
+# s.cf08.1
+bar-Latn/moser: {Oans}, {zwoa}.
+= oans zwoa
+
+# s.cf08.2
+bar-Latn/moser: {Oans}, {zwoa}, {drei}, {vier}.
+= oans zwoa drei vier
+
+# s.cf08.3
+bar-Latn/moser: {Fimf}, {sechs}.
+= fimf sechs
+
+# s.cf08.4
+bar-Latn/moser: {Siebm}, {ocht}.
+= siebm ocht
+
+# s.cf08.5
+bar-Latn/moser: {Nein}, {zehn}.
+= nein zehn
+
+# s.cf08.6
+bar-Latn/moser: {Zehn}, {zwelf}.
+= zehn zwelf
+
+# s.cf08.7
+bar-Latn/moser: {I} {hon} {zwoa} {Hund}.
+= *i,nom~2:nsubj *hobm,pres,1sg zwoa *hund,pl,acc~2:obj
+
+# s.cf08.8
+bar-Latn/moser: {Mir} {hobm} {drei} {Heiser}.
+= *mir,nom~2:nsubj *hobm,pres,1pl drei *haus,pl,acc~2:obj
+
+# s.cf08.9
+bar-Latn/moser: {Wiaviel} {Kinder} {hosch} {du}?
+= wiaviel *kind,pl,acc~3:obj *hobm,pres,2sg *du,nom~3:nsubj
+
+# s.cf08.10
+bar-Latn/moser: {I} {hon} {vier} {Kinder}.
+= *i,nom~2:nsubj *hobm,pres,1sg vier *kind,pl,acc~2:obj
+
+# s.cf08.11
+bar-Latn/moser: {Wiaviel} {isch} {zwoa} {und} {drei}?
+= wiaviel *sein,pres,3sg zwoa und drei
+
+# s.cf08.12
+bar-Latn/moser: {Zwoa} {und} {drei} {isch} {fimf}.
+= zwoa und drei *sein,pres,3sg fimf
+
+# s.cf08.13
+bar-Latn/moser: {Sechs} {und} {sechs} {isch} {zwelf}.
+= sechs und sechs *sein,pres,3sg zwelf
+
+# s.cf08.14
+bar-Latn/moser: {Um} {ocht} {gea} {i}.
+= um ocht *gian,pres,1sg *i,nom~3:nsubj
+
+# s.cf08.15
+bar-Latn/moser: {Um} {zehn} {kimp} {er}.
+= um zehn *kemmen,pres,3sg *er,nom~3:nsubj
+
+# s.cf08.16
+bar-Latn/moser: {Um} {siebm} {essn} {mir}.
+= um siebm *essn,pres,1pl *mir,nom~3:nsubj
+
+# s.cf08.17
+bar-Latn/moser: {Um} {nein} {bin} {i} {do}.
+= um nein *sein,pres,1sg *i,nom~3:nsubj do
+
+# s.cf08.18
+bar-Latn/moser: {I} {hon} {drei} {Kinder}.
+= *i,nom~2:nsubj *hobm,pres,1sg drei *kind,pl,acc~2:obj
+
+# s.cf08.19
+bar-Latn/moser: {I} {hon} {fimf} {Kinder}.
+= *i,nom~2:nsubj *hobm,pres,1sg fimf *kind,pl,acc~2:obj
+
+# s.cf08.20
+bar-Latn/moser: {I} {hon} {nein} {Kinder}.
+= *i,nom~2:nsubj *hobm,pres,1sg nein *kind,pl,acc~2:obj
+
+# s.cf08.21
+bar-Latn/moser: {Mir} {hobm} {lei} {oans}.
+= *mir,nom~2:nsubj *hobm,pres,1pl lei oans
+
+# s.cf08.22
+bar-Latn/moser: {I} {hon} {ocht} {Kinder}.
+= *i,nom~2:nsubj *hobm,pres,1sg ocht *kind,pl,acc~2:obj
+
+# s.cf08.23
+bar-Latn/moser: {I} {hon} {sechs} {Kinder}.
+= *i,nom~2:nsubj *hobm,pres,1sg sechs *kind,pl,acc~2:obj
+
+# s.cf08.24
+bar-Latn/moser: {I} {hon} {siebm} {Kinder}.
+= *i,nom~2:nsubj *hobm,pres,1sg siebm *kind,pl,acc~2:obj
+
+# s.cf08.25
+bar-Latn/moser: {Um} {zwoa} {kimp} {er}.
+= um zwoa *kemmen,pres,3sg *er,nom~3:nsubj
+
+# s.cf08.26
+bar-Latn/moser: {Um} {drei} {kimp} {er}.
+= um drei *kemmen,pres,3sg *er,nom~3:nsubj
+
+# s.cf08.27
+bar-Latn/moser: {Um} {vier} {kimp} {er}.
+= um vier *kemmen,pres,3sg *er,nom~3:nsubj
+
+# s.cf08.30
+bar-Latn/moser: {I} {hon} {zehn} {Kinder}.
+= *i,nom~2:nsubj *hobm,pres,1sg zehn *kind,pl,acc~2:obj
+
+# s.cf08.31
+bar-Latn/moser: {I} {hon} {zwelf} {Kinder}.
+= *i,nom~2:nsubj *hobm,pres,1sg zwelf *kind,pl,acc~2:obj
+
+# s.cf08.32
+bar-Latn/moser: {I} {hon} {zwoa} {Kinder}.
+= *i,nom~2:nsubj *hobm,pres,1sg zwoa *kind,pl,acc~2:obj
+
+# s.cf08.33
+bar-Latn/moser: {Wiaviel} {Kinder} {sein} {do}?
+= wiaviel *kind,pl,nom~3:nsubj *sein,pres,3pl do
+
+# s.cv01.1
+bar-Latn/moser: {Griaß} {di}, {Lena}!
+= griaß-di *griaß-di,acc *lena,sg,nom
+
+# s.cv01.3
+bar-Latn/moser: {Servus}, {Hannes}!
+= servus *hannes,sg,nom
+
+# s.cv01.4
+bar-Latn/moser: {Ciao}, {Mamme}!
+= ciao *mamme,sg,nom
+
+# s.cv01.5
+bar-Latn/moser: {Pfiat} {di}, {Luis}!
+= pfiat-di *pfiat-di,acc *luis,sg,nom
+
+# s.cv01.7
+bar-Latn/moser: {Danke}, {Oma}!
+= danke *oma,sg,nom
+
+# s.cv01.8
+bar-Latn/moser: {Jo}, {bitte}!
+= jo bitte
+
+# s.cv01.9
+bar-Latn/moser: {Guatn} {Morgn}, {Tatte}!
+= *guatn-morgn,ms.obl guatn-morgn *tatte,sg,nom
+
+# s.cv01.10
+bar-Latn/moser: {Guate} {Nocht}, {Kinder}!
+= *guate-nocht,fs.dir guate-nocht *kind,pl,nom
+
+# s.cv01.13
+bar-Latn/moser: {Der} {Herr} {Gruber} {isch} {do}.
+= *der,ms.nom *herr,sg,nom>4:nsubj *gruber,sg,nom *sein,pres,3sg do
+
+# s.cv01.15
+bar-Latn/moser: {Danke}, {Herr} {Gruber}!
+= danke *herr,sg,nom *gruber,sg,nom
+
+# s.cv01.18
+bar-Latn/moser: {Er} {isch} {va} {Brixn}.
+= *er,nom~2:nsubj *sein,pres,3sg va *brixn,sg,dat
+
+# s.cv01.19
+bar-Latn/moser: {Sie} {isch} {va} {Italien}.
+= *sie,nom~2:nsubj *sein,pres,3sg va *italien,sg,dat
+
+# s.cv01.20
+bar-Latn/moser: {Mir} {wohnen} {in} {Wien}.
+= *mir,nom~2:nsubj *wohnen,pres,1pl in *wien,sg,dat
+
+# s.cv01.21
+bar-Latn/moser: {Wohnsch} {du} {in} {Innsbruck}?
+= *wohnen,pres,2sg *du,nom~1:nsubj in *innsbruck,sg,dat
+
+# s.cv01.22
+bar-Latn/moser: {I} {red} {englisch}.
+= *i,nom~2:nsubj *redn,pres,1sg englisch
+
+# s.cv01.23
+bar-Latn/moser: {Er} {redt} {italienisch}.
+= *er,nom~2:nsubj *redn,pres,3sg italienisch
+
+# s.cv01.26
+bar-Latn/moser: {I} {versteah} {di} {nit}.
+= *i,nom~2:nsubj *versteahn,pres,1sg *du,acc nit
+
+# s.cv01.27
+bar-Latn/moser: {Versteahsch} {du} {deitsch}?
+= *versteahn,pres,2sg *du,nom~1:nsubj deitsch
+
+# s.cv01.28
+bar-Latn/moser: {I} {lern} {deitsch}.
+= *i,nom~2:nsubj *lernen,pres,1sg deitsch
+
+# s.cv01.29
+bar-Latn/moser: {Er} {redt} {viel}.
+= *er,nom~2:nsubj *redn,pres,3sg viel
+
+# s.cv01.30
+bar-Latn/moser: {Dialekt} {isch} {a} {schiane} {Sproch}.
+= *dialekt,sg,nom~2:nsubj *sein,pres,3sg *a,fs.dir *schian,fs.dir *sproch,sg,nom~2:xcomp
+
+# s.cv01.31
+bar-Latn/moser: {I} {bin} {in} {Wien}.
+= *i,nom~2:nsubj *sein,pres,1sg in *wien,sg,dat
+
+# s.cv01.32
+bar-Latn/moser: {I} {gea} {noch} {Wien}.
+= *i,nom~2:nsubj *gian,pres,1sg noch *wien,sg,dat
+
+# s.cv01.33
+bar-Latn/moser: {I} {bin} {va} {Wien}.
+= *i,nom~2:nsubj *sein,pres,1sg va *wien,sg,dat
+
+# s.cv01.38
+bar-Latn/moser: {Mir} {sechn} {dei} {schians} {Haus}.
+= *mir,nom~2:nsubj *sechn,pres,1pl *dei,ns.dir *schian,ns.dir *haus,sg,acc~2:obj
+
+# s.cv01.39
+bar-Latn/moser: {I} {versteah} {iatz} {des}.
+= *i,nom~2:nsubj *versteahn,pres,1sg iatz *des,acc
+
+# s.cv01.40
+bar-Latn/moser: {Du} {versteahsch} {iatz} {des}.
+= *du,nom~2:nsubj *versteahn,pres,2sg iatz *des,acc
+
+# s.cv01.47
+bar-Latn/moser: {I} {will} {des} {versteahn}.
+= *i,nom~2:nsubj *welln,pres,1sg *des,acc *versteahn,inf
+
+# s.cv01.48
+bar-Latn/moser: {Versteah} {iatz} {des}!
+= *versteahn,imp.sg iatz *des,acc
+
+# s.cv01.49
+bar-Latn/moser: {Versteahts} {iatz} {des}!
+= *versteahn,imp.pl iatz *des,acc
+
+# s.cv02.4
+bar-Latn/moser: {Er} {hot} {zwoa} {Briader}.
+= *er,nom~2:nsubj *hobm,pres,3sg zwoa *bruader,pl,acc~2:obj
+
+# s.cv02.5
+bar-Latn/moser: {I} {hon} {koane} {Briader}.
+= *i,nom~2:nsubj *hobm,pres,1sg *koan,pl,acc *bruader,pl,acc~2:obj
+
+# s.cv02.6
+bar-Latn/moser: {Mei} {Schwester} {hot} {koane} {Kinder}.
+= *mei,fs.dir *schwester,sg,nom~3:nsubj *hobm,pres,3sg *koan,pl,acc *kind,pl,acc~3:obj
+
+# s.cv02.7
+bar-Latn/moser: {Der} {Opa} {isch} {olt}.
+= *der,ms.nom *opa,sg,nom~3:nsubj *sein,pres,3sg olt
+
+# s.cv02.8
+bar-Latn/moser: {Di} {Oma} {isch} {nit} {olt}.
+= *der,fs.dir *oma,sg,nom~3:nsubj *sein,pres,3sg nit olt
+
+# s.cv02.9
+bar-Latn/moser: {'s} {Kind} {isch} {jung}.
+= *der,ns.dir *kind,sg,nom~3:nsubj *sein,pres,3sg jung
+
+# s.cv02.10
+bar-Latn/moser: {Flori} {isch} {zehn} {Johr} {olt}.
+= *flori,sg,nom~2:nsubj *sein,pres,3sg zehn *johr,pl,nom olt
+
+# s.cv02.12
+bar-Latn/moser: {Der} {Bua} {isch} {sechs}.
+= *der,ms.nom *bua,sg,nom~3:nsubj *sein,pres,3sg sechs
+
+# s.cv02.13
+bar-Latn/moser: {Des} {isch} {a} {liabs} {Madl}.
+= *des,nom *sein,pres,3sg *a,ns.dir *liab,ns.dir *madl,sg,nom~2:nsubj
+
+# s.cv02.14
+bar-Latn/moser: {Des} {isch} {a} {schians} {Haus}.
+= *des,nom *sein,pres,3sg *a,ns.dir *schian,ns.dir *haus,sg,nom~2:nsubj
+
+# s.cv02.15
+bar-Latn/moser: {Di} {Leit} {sein} {liab}.
+= *der,pl,nom *leit,pl,nom~3:nsubj *sein,pres,3pl liab
+
+# s.cv02.17
+bar-Latn/moser: {Na}, {i} {bin} {nit} {verheiratet}.
+= na *i,nom~3:nsubj *sein,pres,1sg nit verheiratet
+
+# s.cv02.18
+bar-Latn/moser: {Er} {redt} {mit} {an} {Madl}.
+= *er,nom~2:nsubj *redn,pres,3sg mit *a,ns.dat *madl,sg,dat
+
+# s.cv02.19
+bar-Latn/moser: {Mir} {wohnen} {in} {an} {Haus}.
+= *mir,nom~2:nsubj *wohnen,pres,1pl in *a,ns.dat *haus,sg,dat
+
+# s.cv02.22
+bar-Latn/moser: {Ihr} {Opa} {isch} {do}.
+= *ihr.poss,ms.nom *opa,sg,nom~3:nsubj *sein,pres,3sg do
+
+# s.cv02.23
+bar-Latn/moser: {Ihr} {Bua} {isch} {do}.
+= *ihr.poss,ms.nom *bua,sg,nom~3:nsubj *sein,pres,3sg do
+
+# s.cv02.24
+bar-Latn/moser: {Mei} {Opa} {isch} {do}.
+= *mei,ms.nom *opa,sg,nom~3:nsubj *sein,pres,3sg do
+
+# s.cv02.25
+bar-Latn/moser: {Mei} {Bua} {isch} {do}.
+= *mei,ms.nom *bua,sg,nom~3:nsubj *sein,pres,3sg do
+
+# s.cv02.26
+bar-Latn/moser: {Lena} {isch} {do}, {ober} {Flori} {isch} {nit} {do}.
+= *lena,sg,nom>2:nsubj *sein,pres,3sg do ober *flori,sg,nom>6:nsubj *sein,pres,3sg nit do
+
+# s.cv02.27
+bar-Latn/moser: {Isch} {Lena} {oder} {Flori} {do}?
+= *sein,pres,3sg *lena,sg,nom oder *flori,sg,nom do
+
+# s.cv02.28
+bar-Latn/moser: {Sei} {Opa} {isch} {do}.
+= *sei,ms.nom *opa,sg,nom~3:nsubj *sein,pres,3sg do
+
+# s.cv02.29
+bar-Latn/moser: {Sei} {Bua} {isch} {do}.
+= *sei,ms.nom *bua,sg,nom~3:nsubj *sein,pres,3sg do
+
+# s.cv02.30
+bar-Latn/moser: {Lena} {und} {Flori} {sein} {do}.
+= *lena,sg,nom und *flori,sg,nom *sein,pres,3pl do
+
+# s.cv02.32
+bar-Latn/moser: {'s} {Johr} {isch} {dert}.
+= *der,ns.dir *johr,sg,nom~3:nsubj *sein,pres,3sg dert
+
+# s.cv02.35
+bar-Latn/moser: {Sie} {hobm} {drei} {Johr}.
+= *sie.pl,nom~2:nsubj *hobm,pres,3pl drei *johr,pl,acc~2:obj
+
+# s.cv02.36
+bar-Latn/moser: {Du} {hosch} {vier} {Johr}.
+= *du,nom~2:nsubj *hobm,pres,2sg vier *johr,pl,acc~2:obj
+
+# s.cv02.37
+bar-Latn/moser: {Des} {isch} {koan} {liaber} {Hund}.
+= *des,nom *sein,pres,3sg *koan,ms.nom *liab,ms.nom *hund,sg,nom~2:nsubj
+
+# s.cv02.38
+bar-Latn/moser: {Sie} {hobm} {an} {liabm} {Hund}.
+= *sie.pl,nom~2:nsubj *hobm,pres,3pl *a,ms.obl *liab,ms.obl *hund,sg,acc~2:obj
+
+# s.cv02.40
+bar-Latn/moser: {Du} {hosch} {koan} {liabm} {Hund}.
+= *du,nom~2:nsubj *hobm,pres,2sg *koan,ms.obl *liab,ms.obl *hund,sg,acc~2:obj
+
+# s.cv02.41
+bar-Latn/moser: {Mir} {sechn} {dein} {liabm} {Hund}.
+= *mir,nom~2:nsubj *sechn,pres,1pl *dei,ms.obl *liab,ms.obl *hund,sg,acc~2:obj
+
+# s.cv02.43
+bar-Latn/moser: {Des} {isch} {koane} {liabe} {Oma}.
+= *des,nom *sein,pres,3sg *koan,fs.dir *liab,fs.dir *oma,sg,nom~2:nsubj
+
+# s.cv02.45
+bar-Latn/moser: {Di} {liabe} {Oma} {isch} {dert}.
+= *der,fs.dir *liab,fn.dir.def *oma,sg,nom~4:nsubj *sein,pres,3sg dert
+
+# s.cv02.46
+bar-Latn/moser: {Du} {hosch} {koane} {liabe} {Oma}.
+= *du,nom~2:nsubj *hobm,pres,2sg *koan,fs.dir *liab,fs.dir *oma,sg,acc~2:obj
+
+# s.cv02.52
+bar-Latn/moser: {Mir} {sechn} {dei} {liabs} {Kind}.
+= *mir,nom~2:nsubj *sechn,pres,1pl *dei,ns.dir *liab,ns.dir *kind,sg,acc~2:obj
+
+# s.cv02.53
+bar-Latn/moser: {Meine} {Kinder} {sein} {dert}.
+= *mei,pl,nom *kind,pl,nom~3:nsubj *sein,pres,3pl dert
+
+# s.cv02.54
+bar-Latn/moser: {I} {bin} {iatz} {mit} {mein} {Kind} {do}.
+= *i,nom~2:nsubj *sein,pres,1sg iatz mit *mei,ns.dat *kind,sg,dat do
+
+# s.cv02.55
+bar-Latn/moser: {Deine} {Kinder} {sein} {dert}.
+= *dei,pl,nom *kind,pl,nom~3:nsubj *sein,pres,3pl dert
+
+# s.cv02.56
+bar-Latn/moser: {I} {bin} {iatz} {mit} {dein} {Kind} {do}.
+= *i,nom~2:nsubj *sein,pres,1sg iatz mit *dei,ns.dat *kind,sg,dat do
+
+# s.cv02.57
+bar-Latn/moser: {Seine} {Kinder} {sein} {dert}.
+= *sei,pl,nom *kind,pl,nom~3:nsubj *sein,pres,3pl dert
+
+# s.cv02.58
+bar-Latn/moser: {I} {bin} {iatz} {mit} {sein} {Kind} {do}.
+= *i,nom~2:nsubj *sein,pres,1sg iatz mit *sei,ns.dat *kind,sg,dat do
+
+# s.cv02.59
+bar-Latn/moser: {Der} {olte} {Opa} {isch} {dert}.
+= *der,ms.nom *olt,ms.nom.def *opa,sg,nom~4:nsubj *sein,pres,3sg dert
+
+# s.cv02.60
+bar-Latn/moser: {Der} {liabe} {Hund} {isch} {dert}.
+= *der,ms.nom *liab,ms.nom.def *hund,sg,nom~4:nsubj *sein,pres,3sg dert
+
+# s.cv02.61
+bar-Latn/moser: {I} {siach} {in} {oltn} {Opa}.
+= *i,nom~2:nsubj *sechn,pres,1sg *der,ms.obl *olt,ms.obl.def *opa,sg,acc~2:obj
+
+# s.cv02.62
+bar-Latn/moser: {Mir} {sechn} {in} {liabm} {Hund}.
+= *mir,nom~2:nsubj *sechn,pres,1pl *der,ms.obl *liab,ms.obl.def *hund,sg,acc~2:obj
+
+# s.cv02.63
+bar-Latn/moser: {Mir} {sechn} {in} {jungn} {Bua}.
+= *mir,nom~2:nsubj *sechn,pres,1pl *der,ms.obl *jung,ms.obl.def *bua,sg,acc~2:obj
+
+# s.cv02.64
+bar-Latn/moser: {I} {bin} {bei} {der} {oltn} {Oma}.
+= *i,nom~2:nsubj *sein,pres,1sg bei *der,fs.dat *olt,fn.dat.def *oma,sg,dat
+
+# s.cv02.65
+bar-Latn/moser: {Er} {isch} {bei} {der} {liabm} {Oma}.
+= *er,nom~2:nsubj *sein,pres,3sg bei *der,fs.dat *liab,fn.dat.def *oma,sg,dat
+
+# s.cv02.66
+bar-Latn/moser: {Er} {isch} {bei} {der} {jungn} {Frau}.
+= *er,nom~2:nsubj *sein,pres,3sg bei *der,fs.dat *jung,fn.dat.def *frau,sg,dat
+
+# s.cv02.67
+bar-Latn/moser: {Di} {oltn} {Leit} {sein} {dert}.
+= *der,pl,nom *olt,pl.def,nom *leit,pl,nom~4:nsubj *sein,pres,3pl dert
+
+# s.cv02.68
+bar-Latn/moser: {Di} {liabm} {Kinder} {sein} {dert}.
+= *der,pl,nom *liab,pl.def,nom *kind,pl,nom~4:nsubj *sein,pres,3pl dert
+
+# s.cv02.69
+bar-Latn/moser: {Di} {jungn} {Leit} {sein} {dert}.
+= *der,pl,nom *jung,pl.def,nom *leit,pl,nom~4:nsubj *sein,pres,3pl dert
+
+# s.cv03.4
+bar-Latn/moser: {I} {iss} {Speck} {und} {Kas}.
+= *i,nom~2:nsubj *essn,pres,1sg *speck,sg,acc und *kas,sg,acc
+
+# s.cv03.5
+bar-Latn/moser: {Der} {Speck} {isch} {fein}.
+= *der,ms.nom *speck,sg,nom~3:nsubj *sein,pres,3sg fein
+
+# s.cv03.6
+bar-Latn/moser: {Willsch} {du} {Schittlbrot}?
+= *welln,pres,2sg *du,nom~1:nsubj *schittlbrot,sg,acc~1:obj
+
+# s.cv03.7
+bar-Latn/moser: {Er} {trinkt} {a} {Bier}.
+= *er,nom~2:nsubj *trinkn,pres,3sg *a,ns.dir *bier,sg,acc~2:obj
+
+# s.cv03.8
+bar-Latn/moser: {Der} {Wein} {isch} {guat}.
+= *der,ms.nom *wein,sg,nom~3:nsubj *sein,pres,3sg guat
+
+# s.cv03.9
+bar-Latn/moser: {Di} {Kinder} {trinkn} {Milch}.
+= *der,pl,nom *kind,pl,nom~3:nsubj *trinkn,pres,3pl *milch,sg,acc~3:obj
+
+# s.cv03.10
+bar-Latn/moser: {Di} {Milch} {isch} {frisch}.
+= *der,fs.dir *milch,sg,nom~3:nsubj *sein,pres,3sg frisch
+
+# s.cv03.12
+bar-Latn/moser: {'s} {Bier} {isch} {kolt}.
+= *der,ns.dir *bier,sg,nom~3:nsubj *sein,pres,3sg kolt
+
+# s.cv03.13
+bar-Latn/moser: {Di} {Suppe} {isch} {nou} {worm}.
+= *der,fs.dir *suppe,sg,nom~3:nsubj *sein,pres,3sg nou worm
+
+# s.cv03.14
+bar-Latn/moser: {I} {iss} {gearn} {Knedl}.
+= *i,nom~2:nsubj *essn,pres,1sg gearn *knedl,pl,acc~2:obj
+
+# s.cv03.15
+bar-Latn/moser: {Mogsch} {du} {Epfl}?
+= *megn,pres,2sg *du,nom~1:nsubj *apfl,pl,acc~1:obj
+
+# s.cv03.16
+bar-Latn/moser: {Di} {Epfl} {sein} {frisch}.
+= *der,pl,nom *apfl,pl,nom~3:nsubj *sein,pres,3pl frisch
+
+# s.cv03.17
+bar-Latn/moser: {'s} {Essn} {isch} {fein}.
+= *der,ns.dir *essn.noun,sg,nom~3:nsubj *sein,pres,3sg fein
+
+# s.cv03.18
+bar-Latn/moser: {Er} {isst} {an} {Apfl}.
+= *er,nom~2:nsubj *essn,pres,3sg *a,ms.obl *apfl,sg,acc~2:obj
+
+# s.cv03.19
+bar-Latn/moser: {Wos} {essts} {es} {gearn}?
+= *wos,acc *essn,pres,2pl *es,nom~2:nsubj gearn
+
+# s.cv03.20
+bar-Latn/moser: {Des} {isch} {a} {frisches} {Brot}.
+= *des,nom *sein,pres,3sg *a,ns.dir *frisch,ns.dir *brot,sg,nom~2:nsubj
+
+# s.cv03.21
+bar-Latn/moser: {I} {trink} {di} {Milch}.
+= *i,nom~2:nsubj *trinkn,pres,1sg *der,fs.dir *milch,sg,acc~2:obj
+
+# s.cv03.22
+bar-Latn/moser: {Du} {trinksch} {di} {Milch}.
+= *du,nom~2:nsubj *trinkn,pres,2sg *der,fs.dir *milch,sg,acc~2:obj
+
+# s.cv03.23
+bar-Latn/moser: {Di} {Milch} {isch} {fein}.
+= *der,fs.dir *milch,sg,nom~3:nsubj *sein,pres,3sg fein
+
+# s.cv03.24
+bar-Latn/moser: {Di} {Milch} {isch} {kolt}.
+= *der,fs.dir *milch,sg,nom~3:nsubj *sein,pres,3sg kolt
+
+# s.cv03.26
+bar-Latn/moser: {Der} {Kaffee} {isch} {fein}.
+= *der,ms.nom *kaffee,sg,nom~3:nsubj *sein,pres,3sg fein
+
+# s.cv03.27
+bar-Latn/moser: {Der} {Kaffee} {isch} {kolt}.
+= *der,ms.nom *kaffee,sg,nom~3:nsubj *sein,pres,3sg kolt
+
+# s.cv03.28
+bar-Latn/moser: {'s} {Brot} {isch} {fein}.
+= *der,ns.dir *brot,sg,nom~3:nsubj *sein,pres,3sg fein
+
+# s.cv03.30
+bar-Latn/moser: {Du} {derfsch} {in} {Kas} {essn}.
+= *du,nom~2:nsubj *derfn,pres,2sg *der,ms.obl *kas,sg,acc~5:obj *essn,inf
+
+# s.cv03.32
+bar-Latn/moser: {Des} {isch} {kolt}.
+= *des,nom *sein,pres,3sg kolt
+
+# s.cv03.33
+bar-Latn/moser: {Essts} {in} {Kas}!
+= *essn,imp.pl *der,ms.obl *kas,sg,acc~1:obj
+
+# s.cv03.35
+bar-Latn/moser: {Trinkts} {di} {Milch}!
+= *trinkn,imp.pl *der,fs.dir *milch,sg,acc~1:obj
+
+# s.cv03.39
+bar-Latn/moser: {Du} {konnsch} {in} {Kas} {essn}.
+= *du,nom~2:nsubj *kinnen,pres,2sg *der,ms.obl *kas,sg,acc~5:obj *essn,inf
+
+# s.cv03.41
+bar-Latn/moser: {I} {hon} {lei} {in} {Kas} {gessn}.
+= *i,nom~2:nsubj *hobm,pres,1sg lei *der,ms.obl *kas,sg,acc~6:obj *essn,ptcp
+
+# s.cv03.42
+bar-Latn/moser: {I} {trink} {liaber} {Bier}.
+= *i,nom~2:nsubj *trinkn,pres,1sg liaber *bier,sg,acc~2:obj
+
+# s.cv03.43
+bar-Latn/moser: {Du} {mogsch} {in} {Kas} {essn}.
+= *du,nom~2:nsubj *megn,pres,2sg *der,ms.obl *kas,sg,acc>5:obj *essn,inf
+
+# s.cv03.44
+bar-Latn/moser: {Du} {muasch} {in} {Kas} {essn}.
+= *du,nom~2:nsubj *miassn,pres,2sg *der,ms.obl *kas,sg,acc~5:obj *essn,inf
+
+# s.cv03.45
+bar-Latn/moser: {'s} {Brot} {isch} {nit} {fein}.
+= *der,ns.dir *brot,sg,nom~3:nsubj *sein,pres,3sg nit fein
+
+# s.cv03.46
+bar-Latn/moser: {'s} {Brot} {isch} {nit} {kolt}.
+= *der,ns.dir *brot,sg,nom~3:nsubj *sein,pres,3sg nit kolt
+
+# s.cv03.47
+bar-Latn/moser: {Nor} {isch} {es} {fein}.
+= nor *sein,pres,3sg *es.it,nom~2:nsubj fein
+
+# s.cv03.48
+bar-Latn/moser: {Nor} {isch} {es} {kolt}.
+= nor *sein,pres,3sg *es.it,nom~2:nsubj kolt
+
+# s.cv03.49
+bar-Latn/moser: {Olle} {Epfl} {sein} {do}.
+= *olle,pl,nom *apfl,pl,nom~3:nsubj *sein,pres,3pl do
+
+# s.cv03.50
+bar-Latn/moser: {Mir} {essn} {in} {Kas}.
+= *mir,nom~2:nsubj *essn,pres,1pl *der,ms.obl *kas,sg,acc~2:obj
+
+# s.cv03.51
+bar-Latn/moser: {Mir} {essn} {in} {Apfl}.
+= *mir,nom~2:nsubj *essn,pres,1pl *der,ms.obl *apfl,sg,acc~2:obj
+
+# s.cv03.52
+bar-Latn/moser: {Es} {essts} {in} {Kas}.
+= *es,nom~2:nsubj *essn,pres,2pl *der,ms.obl *kas,sg,acc~2:obj
+
+# s.cv03.53
+bar-Latn/moser: {Es} {essts} {in} {Apfl}.
+= *es,nom~2:nsubj *essn,pres,2pl *der,ms.obl *apfl,sg,acc~2:obj
+
+# s.cv03.56
+bar-Latn/moser: {Sie} {essn} {in} {Kas}.
+= *sie.pl,nom~2:nsubj *essn,pres,3pl *der,ms.obl *kas,sg,acc~2:obj
+
+# s.cv03.57
+bar-Latn/moser: {Sie} {essn} {in} {Apfl}.
+= *sie.pl,nom~2:nsubj *essn,pres,3pl *der,ms.obl *apfl,sg,acc~2:obj
+
+# s.cv03.58
+bar-Latn/moser: {Er} {isst} {in} {Kas}.
+= *er,nom~2:nsubj *essn,pres,3sg *der,ms.obl *kas,sg,acc~2:obj
+
+# s.cv03.59
+bar-Latn/moser: {Er} {isst} {in} {Apfl}.
+= *er,nom~2:nsubj *essn,pres,3sg *der,ms.obl *apfl,sg,acc~2:obj
+
+# s.cv03.64
+bar-Latn/moser: {Es} {trinkts} {di} {Milch}.
+= *es,nom~2:nsubj *trinkn,pres,2pl *der,fs.dir *milch,sg,acc~2:obj
+
+# s.cv03.65
+bar-Latn/moser: {Es} {trinkts} {'s} {Bier}.
+= *es,nom~2:nsubj *trinkn,pres,2pl *der,ns.dir *bier,sg,acc~2:obj
+
+# s.cv03.66
+bar-Latn/moser: {Mir} {trinkn} {di} {Milch}.
+= *mir,nom~2:nsubj *trinkn,pres,1pl *der,fs.dir *milch,sg,acc~2:obj
+
+# s.cv03.67
+bar-Latn/moser: {Mir} {trinkn} {'s} {Bier}.
+= *mir,nom~2:nsubj *trinkn,pres,1pl *der,ns.dir *bier,sg,acc~2:obj
+
+# s.cv03.68
+bar-Latn/moser: {Sie} {isst} {in} {Kas}.
+= *sie,nom~2:nsubj *essn,pres,3sg *der,ms.obl *kas,sg,acc~2:obj
+
+# s.cv03.70
+bar-Latn/moser: {Sie} {essn} {in} {Kas}.
+= *sie.formal,nom~2:nsubj *essn,pres,3pl *der,ms.obl *kas,sg,acc~2:obj
+
+# s.cv03.71
+bar-Latn/moser: {Sie} {essn} {in} {Apfl}.
+= *sie.formal,nom~2:nsubj *essn,pres,3pl *der,ms.obl *apfl,sg,acc~2:obj
+
+# s.cv03.72
+bar-Latn/moser: {Sie} {trinkn} {di} {Milch}.
+= *sie.pl,nom~2:nsubj *trinkn,pres,3pl *der,fs.dir *milch,sg,acc~2:obj
+
+# s.cv03.73
+bar-Latn/moser: {Sie} {trinkn} {'s} {Bier}.
+= *sie.pl,nom~2:nsubj *trinkn,pres,3pl *der,ns.dir *bier,sg,acc~2:obj
+
+# s.cv03.76
+bar-Latn/moser: {'s} {Brot} {isch} {sehr} {fein}.
+= *der,ns.dir *brot,sg,nom~3:nsubj *sein,pres,3sg sehr fein
+
+# s.cv03.77
+bar-Latn/moser: {'s} {Brot} {isch} {sehr} {kolt}.
+= *der,ns.dir *brot,sg,nom~3:nsubj *sein,pres,3sg sehr kolt
+
+# s.cv03.78
+bar-Latn/moser: {Mir} {tatn} {gearn} {Bier} {trinkn}.
+= *mir,nom~2:nsubj *tian,sub,1pl gearn *bier,sg,acc~5:obj *trinkn,inf
+
+# s.cv03.84
+bar-Latn/moser: {Sie} {trinkn} {di} {Milch}.
+= *sie.formal,nom~2:nsubj *trinkn,pres,3pl *der,fs.dir *milch,sg,acc~2:obj
+
+# s.cv03.85
+bar-Latn/moser: {Du} {willsch} {in} {Kas} {essn}.
+= *du,nom~2:nsubj *welln,pres,2sg *der,ms.obl *kas,sg,acc>5:obj *essn,inf
+
+# s.cv03.86
+bar-Latn/moser: {Wia} {fein} {isch} {'s} {Haus}?
+= wia fein *sein,pres,3sg *der,ns.dir *haus,sg,nom~3:nsubj
+
+# s.cv03.87
+bar-Latn/moser: {Wia} {kolt} {isch} {'s} {Haus}?
+= wia kolt *sein,pres,3sg *der,ns.dir *haus,sg,nom~3:nsubj
+
+# s.cv03.88
+bar-Latn/moser: {Wos} {isch} {fein}?
+= *wos,nom *sein,pres,3sg fein
+
+# s.cv03.89
+bar-Latn/moser: {Wos} {isch} {kolt}?
+= *wos,nom *sein,pres,3sg kolt
+
+# s.cv03.94
+bar-Latn/moser: {Mir} {sechn} {dein} {fein} {Wein}.
+= *mir,nom~2:nsubj *sechn,pres,1pl *dei,ms.obl *fein,ms.obl *wein,sg,acc~2:obj
+
+# s.cv03.103
+bar-Latn/moser: {'s} {feine} {Brot} {isch} {dert}.
+= *der,ns.dir *fein,fn.dir.def *brot,sg,nom~4:nsubj *sein,pres,3sg dert
+
+# s.cv03.105
+bar-Latn/moser: {Mir} {sechn} {dei} {feins} {Brot}.
+= *mir,nom~2:nsubj *sechn,pres,1pl *dei,ns.dir *fein,ns.dir *brot,sg,acc~2:obj
+
+# s.cv03.110
+bar-Latn/moser: {Mir} {sechn} {dein} {fein} {Kas}.
+= *mir,nom~2:nsubj *sechn,pres,1pl *dei,ms.obl *fein,ms.obl *kas,sg,acc~2:obj
+
+# s.cv03.113
+bar-Latn/moser: {Sie} {hobm} {an} {hoaßn} {Kaffee}.
+= *sie.pl,nom~2:nsubj *hobm,pres,3pl *a,ms.obl *hoaß,ms.obl *kaffee,sg,acc~2:obj
+
+# s.cv03.116
+bar-Latn/moser: {Mir} {sechn} {dein} {hoaßn} {Kaffee}.
+= *mir,nom~2:nsubj *sechn,pres,1pl *dei,ms.obl *hoaß,ms.obl *kaffee,sg,acc~2:obj
+
+# s.cv03.125
+bar-Latn/moser: {'s} {hoaße} {Wosser} {isch} {dert}.
+= *der,ns.dir *hoaß,fn.dir.def *wosser,sg,nom~4:nsubj *sein,pres,3sg dert
+
+# s.cv03.127
+bar-Latn/moser: {Mir} {sechn} {dei} {hoaßes} {Wosser}.
+= *mir,nom~2:nsubj *sechn,pres,1pl *dei,ns.dir *hoaß,ns.dir *wosser,sg,acc~2:obj
+
+# s.cv03.128
+bar-Latn/moser: {Es} {wor} {iatz} {kolt}.
+= *es.it,nom~2:nsubj *sein,past,3sg.past iatz kolt
+
+# s.cv03.129
+bar-Latn/moser: {Mir} {hobm} {a} {hoaßes} {Wosser}.
+= *mir,nom~2:nsubj *hobm,pres,1pl *a,ns.dir *hoaß,ns.dir *wosser,sg,acc~2:obj
+
+# s.cv04.2
+bar-Latn/moser: {Di} {Kuchl} {isch} {kloan}.
+= *der,fs.dir *kuchl,sg,nom~3:nsubj *sein,pres,3sg kloan
+
+# s.cv04.3
+bar-Latn/moser: {Di} {Stube} {isch} {schian}.
+= *der,fs.dir *stube,sg,nom~3:nsubj *sein,pres,3sg schian
+
+# s.cv04.5
+bar-Latn/moser: {Di} {Kuchl} {isch} {untn}.
+= *der,fs.dir *kuchl,sg,nom~3:nsubj *sein,pres,3sg untn
+
+# s.cv04.6
+bar-Latn/moser: {Der} {Gortn} {isch} {groaß}.
+= *der,ms.nom *gortn,sg,nom~3:nsubj *sein,pres,3sg groaß
+
+# s.cv04.7
+bar-Latn/moser: {Des} {isch} {a} {groaßes} {Zimmer}.
+= *des,nom *sein,pres,3sg *a,ns.dir *groaß,ns.dir *zimmer,sg,nom~2:nsubj
+
+# s.cv04.8
+bar-Latn/moser: {Des} {isch} {a} {nuis} {Bett}.
+= *des,nom *sein,pres,3sg *a,ns.dir *nui,ns.dir *bett,sg,nom~2:nsubj
+
+# s.cv04.9
+bar-Latn/moser: {'s} {Fenschter} {isch} {schiach}.
+= *der,ns.dir *fenschter,sg,nom~3:nsubj *sein,pres,3sg schiach
+
+# s.cv04.10
+bar-Latn/moser: {Der} {Hof} {isch} {olt}.
+= *der,ms.nom *hof,sg,nom~3:nsubj *sein,pres,3sg olt
+
+# s.cv04.11
+bar-Latn/moser: {Gib} {mir} {in} {Kas}, {bitte}!
+= *gebm,imp.sg *i,dat *der,ms.obl *kas,sg,acc~1:obj bitte
+
+# s.cv04.12
+bar-Latn/moser: {Di} {Mamme} {gip} {in} {Kind} {an} {Apfl}.
+= *der,fs.dir *mamme,sg,nom~3:nsubj *gebm,pres,3sg *der,ns.dat *kind,sg,dat~3:iobj *a,ms.obl *apfl,sg,acc~3:obj
+
+# s.cv04.13
+bar-Latn/moser: {Konnsch} {du} {mir} {in} {Kas} {gebm}?
+= *kinnen,pres,2sg *du,nom~1:nsubj *i,dat *der,ms.obl *kas,sg,acc~6:obj *gebm,inf
+
+# s.cv04.14
+bar-Latn/moser: {Huckts} {enk} {her}!
+= *huckn,imp.pl *enk,acc>1:expl:pv her
+
+# s.cv04.15
+bar-Latn/moser: {I} {schlof} {obm}.
+= *i,nom~2:nsubj *schlofn,pres,1sg obm
+
+# s.cv04.16
+bar-Latn/moser: {Schlofsch} {du} {schun}?
+= *schlofn,pres,2sg *du,nom~1:nsubj schun
+
+# s.cv04.17
+bar-Latn/moser: {I} {gea} {hoam}.
+= *i,nom~2:nsubj *gian,pres,1sg hoam
+
+# s.cv04.18
+bar-Latn/moser: {Du} {wosch} {di} {Epfl}.
+= *du,nom~2:nsubj *woschn,pres,2sg *der,pl,acc *apfl,pl,acc~2:obj
+
+# s.cv04.19
+bar-Latn/moser: {Der} {Opa} {woscht} {in} {Hund}.
+= *der,ms.nom *opa,sg,nom~3:nsubj *woschn,pres,3sg *der,ms.obl *hund,sg,acc~3:obj
+
+# s.cv04.20
+bar-Latn/moser: {In} {der} {Kuchl} {isch} {a} {Maus}.
+= in *der,fs.dat *kuchl,sg,dat *sein,pres,3sg *a,fs.dir *maus,sg,nom~4:nsubj
+
+# s.cv04.21
+bar-Latn/moser: {Iatz} {isch} {di} {Maus} {untn}.
+= iatz *sein,pres,3sg *der,fs.dir *maus,sg,nom~2:nsubj untn
+
+# s.cv04.23
+bar-Latn/moser: {Du} {hosch} {in} {Apfl} {gwoschn}.
+= *du,nom~2:nsubj *hobm,pres,2sg *der,ms.obl *apfl,sg,acc~5:obj *woschn,ptcp
+
+# s.cv04.28
+bar-Latn/moser: {I} {gib} {iatz} {in} {Tatte} {eppes}.
+= *i,nom~2:nsubj *gebm,pres,1sg iatz *der,ms.obl *tatte,sg,dat~2:iobj *eppes,acc
+
+# s.cv04.30
+bar-Latn/moser: {Er} {gip} {iatz} {in} {Tatte} {eppes}.
+= *er,nom~2:nsubj *gebm,pres,3sg iatz *der,ms.obl *tatte,sg,dat~2:iobj *eppes,acc
+
+# s.cv04.41
+bar-Latn/moser: {Gib} {iatz} {in} {Tatte} {eppes}!
+= *gebm,imp.sg iatz *der,ms.obl *tatte,sg,dat~1:iobj *eppes,acc
+
+# s.cv04.45
+bar-Latn/moser: {Wo} {isch} {iatz} {'s} {Zimmer}?
+= wo *sein,pres,3sg iatz *der,ns.dir *zimmer,sg,nom~2:nsubj
+
+# s.cv04.46
+bar-Latn/moser: {Di} {Zimmer} {sein} {dert}.
+= *der,pl,nom *zimmer,pl,nom~3:nsubj *sein,pres,3pl dert
+
+# s.cv04.47
+bar-Latn/moser: {Sie} {hobm} {drei} {Zimmer}.
+= *sie.pl,nom~2:nsubj *hobm,pres,3pl drei *zimmer,pl,acc~2:obj
+
+# s.cv04.48
+bar-Latn/moser: {Du} {hosch} {vier} {Zimmer}.
+= *du,nom~2:nsubj *hobm,pres,2sg vier *zimmer,pl,acc~2:obj
+
+# s.cv04.49
+bar-Latn/moser: {I} {wisch} {in} {Tisch}.
+= *i,nom~2:nsubj *wischn,pres,1sg *der,ms.obl *tisch,sg,acc~2:obj
+
+# s.cv04.50
+bar-Latn/moser: {Wisch} {in} {Tisch}!
+= *wischn,imp.sg *der,ms.obl *tisch,sg,acc~1:obj
+
+# s.cv04.51
+bar-Latn/moser: {I} {loss} {in} {Hund} {dahoam}.
+= *i,nom~2:nsubj *lossn,pres,1sg *der,ms.obl *hund,sg,acc~2:obj dahoam
+
+# s.cv04.52
+bar-Latn/moser: {Sie} {lossn} {in} {Hund} {dahoam}.
+= *sie.pl,nom~2:nsubj *lossn,pres,3pl *der,ms.obl *hund,sg,acc~2:obj dahoam
+
+# s.cv04.56
+bar-Latn/moser: {Di} {Stubn} {sein} {obm}.
+= *der,pl,nom *stube,pl,nom~3:nsubj *sein,pres,3pl obm
+
+# s.cv04.57
+bar-Latn/moser: {Wo} {sein} {di} {Stubn}?
+= wo *sein,pres,3pl *der,pl,nom *stube,pl,nom~2:nsubj
+
+# s.cv04.58
+bar-Latn/moser: {Mir} {hobm} {zwoa} {Stubn}.
+= *mir,nom~2:nsubj *hobm,pres,1pl zwoa *stube,pl,acc~2:obj
+
+# s.cv04.59
+bar-Latn/moser: {Di} {Stubn} {sein} {schian}.
+= *der,pl,nom *stube,pl,nom~3:nsubj *sein,pres,3pl schian
+
+# s.cv04.60
+bar-Latn/moser: {Di} {Stubn} {sein} {untn}.
+= *der,pl,nom *stube,pl,nom~3:nsubj *sein,pres,3pl untn
+
+# s.cv04.61
+bar-Latn/moser: {I} {hon} {drei} {Stubn}.
+= *i,nom~2:nsubj *hobm,pres,1sg drei *stube,pl,acc~2:obj
+
+# s.cv04.63
+bar-Latn/moser: {In} {der} {Kuchl} {sein} {Meis}.
+= in *der,fs.dat *kuchl,sg,dat *sein,pres,3pl *maus,pl,nom~4:nsubj
+
+# s.cv04.65
+bar-Latn/moser: {Du} {wisch} {in} {Tisch}.
+= *du,nom~2:nsubj *wischn,pres,2sg *der,ms.obl *tisch,sg,acc~2:obj
+
+# s.cv04.66
+bar-Latn/moser: {Wisch} {du} {in} {Tisch}?
+= *wischn,pres,2sg *du,nom~1:nsubj *der,ms.obl *tisch,sg,acc~1:obj
+
+# s.cv04.67
+bar-Latn/moser: {Du} {wisch} {iatz} {in} {Tisch}.
+= *du,nom~2:nsubj *wischn,pres,2sg iatz *der,ms.obl *tisch,sg,acc~2:obj
+
+# s.cv04.68
+bar-Latn/moser: {Du} {losch} {in} {Hund} {dahoam}.
+= *du,nom~2:nsubj *lossn,pres,2sg *der,ms.obl *hund,sg,acc~2:obj dahoam
+
+# s.cv04.69
+bar-Latn/moser: {Losch} {du} {in} {Hund} {dahoam}?
+= *lossn,pres,2sg *du,nom~1:nsubj *der,ms.obl *hund,sg,acc~1:obj dahoam
+
+# s.cv04.70
+bar-Latn/moser: {Di} {Gertn} {sein} {nui}.
+= *der,pl,nom *gortn,pl,nom~3:nsubj *sein,pres,3pl nui
+
+# s.cv04.71
+bar-Latn/moser: {Do} {sein} {zwoa} {Gertn}.
+= do *sein,pres,3pl zwoa *gortn,pl,nom~2:nsubj
+
+# s.cv04.72
+bar-Latn/moser: {I} {hon} {drei} {Gertn}.
+= *i,nom~2:nsubj *hobm,pres,1sg drei *gortn,pl,acc~2:obj
+
+# s.cv04.73
+bar-Latn/moser: {Di} {Meis} {sein} {untn}.
+= *der,pl,nom *maus,pl,nom~3:nsubj *sein,pres,3pl untn
+
+# s.cv04.74
+bar-Latn/moser: {Do} {sein} {zwoa} {Meis}.
+= do *sein,pres,3pl zwoa *maus,pl,nom~2:nsubj
+
+# s.cv05.4
+bar-Latn/moser: {Heint} {isch} {Freitog}.
+= heint *sein,pres,3sg *freitog,sg,nom~2:nsubj
+
+# s.cv05.5
+bar-Latn/moser: {Morgn} {isch} {Samstog}.
+= morgn *sein,pres,3sg *samstog,sg,nom~2:nsubj
+
+# s.cv05.6
+bar-Latn/moser: {Isch} {heint} {Sunntig}?
+= *sein,pres,3sg heint *sunntig,sg,nom~1:nsubj
+
+# s.cv05.8
+bar-Latn/moser: {Der} {Tog} {isch} {schian}.
+= *der,ms.nom *tog,sg,nom~3:nsubj *sein,pres,3sg schian
+
+# s.cv05.9
+bar-Latn/moser: {I} {orbat} {heint}.
+= *i,nom~2:nsubj *orbatn,pres,1sg heint
+
+# s.cv05.10
+bar-Latn/moser: {Er} {orbatet} {viel}.
+= *er,nom~2:nsubj *orbatn,pres,3sg viel
+
+# s.cv05.11
+bar-Latn/moser: {Sie} {geat} {in} {di} {Orbet}.
+= *sie,nom~2:nsubj *gian,pres,3sg in *der,fs.dir *orbet,sg,acc~2:obl
+
+# s.cv05.12
+bar-Latn/moser: {Mei} {Mamme} {orbatet} {in} {an} {Spitol}.
+= *mei,fs.dir *mamme,sg,nom~3:nsubj *orbatn,pres,3sg in *a,ns.dat *spitol,sg,dat
+
+# s.cv05.13
+bar-Latn/moser: {Flori} {geat} {heint} {nit} {in} {di} {Schual}.
+= *flori,sg,nom~2:nsubj *gian,pres,3sg heint nit in *der,fs.dir *schual,sg,acc~2:obl
+
+# s.cv05.14
+bar-Latn/moser: {Wos} {mochsch} {du} {heint}?
+= *wos,acc *mochn,pres,2sg *du,nom~2:nsubj heint
+
+# s.cv05.15
+bar-Latn/moser: {I} {bin} {oft} {dahoam}.
+= *i,nom~2:nsubj *sein,pres,1sg oft dahoam
+
+# s.cv05.16
+bar-Latn/moser: {Wiaviel} {Uhr} {isch} {es}?
+= wiaviel *uhr,sg,nom *sein,pres,3sg *es.it,nom~3:nsubj
+
+# s.cv05.17
+bar-Latn/moser: {Es} {isch} {ocht} {Uhr}.
+= *es.it,nom~2:nsubj *sein,pres,3sg ocht *uhr,sg,nom
+
+# s.cv05.18
+bar-Latn/moser: {I} {orbat} {in} {der} {Friah}.
+= *i,nom~2:nsubj *orbatn,pres,1sg in *der,fs.dat *friah,sg,dat
+
+# s.cv05.19
+bar-Latn/moser: {In} {der} {Nocht} {schlofn} {mir}.
+= in *der,fs.dat *nocht,sg,dat *schlofn,pres,1pl *mir,nom~4:nsubj
+
+# s.cv05.20
+bar-Latn/moser: {Um} {zwelf} {essn} {mir} {Mittog}.
+= um zwelf *essn,pres,1pl *mir,nom~3:nsubj *mittog,sg,acc
+
+# s.cv05.24
+bar-Latn/moser: {Du} {hosch} {di} {Suppe} {gmocht}.
+= *du,nom~2:nsubj *hobm,pres,2sg *der,fs.dir *suppe,sg,acc~5:obj *mochn,ptcp
+
+# s.cv05.25
+bar-Latn/moser: {Mir} {hobm} {di} {Suppe} {gmocht}.
+= *mir,nom~2:nsubj *hobm,pres,1pl *der,fs.dir *suppe,sg,acc~5:obj *mochn,ptcp
+
+# s.cv05.26
+bar-Latn/moser: {I} {hon} {in} {Kaffee} {gmocht}.
+= *i,nom~2:nsubj *hobm,pres,1sg *der,ms.obl *kaffee,sg,acc~5:obj *mochn,ptcp
+
+# s.cv05.28
+bar-Latn/moser: {Er} {mocht} {di} {Suppe}.
+= *er,nom~2:nsubj *mochn,pres,3sg *der,fs.dir *suppe,sg,acc~2:obj
+
+# s.cv05.29
+bar-Latn/moser: {Sie} {mocht} {di} {Suppe}.
+= *sie,nom~2:nsubj *mochn,pres,3sg *der,fs.dir *suppe,sg,acc~2:obj
+
+# s.cv06.1
+bar-Latn/moser: {Di} {Stodt} {isch} {groaß}.
+= *der,fs.dir *stodt,sg,nom~3:nsubj *sein,pres,3sg groaß
+
+# s.cv06.2
+bar-Latn/moser: {Di} {Kirch} {isch} {links}.
+= *der,fs.dir *kirch,sg,nom~3:nsubj *sein,pres,3sg links
+
+# s.cv06.3
+bar-Latn/moser: {Der} {Bohnhof} {isch} {rechts}.
+= *der,ms.nom *bohnhof,sg,nom~3:nsubj *sein,pres,3sg rechts
+
+# s.cv06.4
+bar-Latn/moser: {Gea} {gradaus}!
+= *gian,imp.sg gradaus
+
+# s.cv06.5
+bar-Latn/moser: {Isch} {der} {Morkt} {weit}?
+= *sein,pres,3sg *der,ms.nom *morkt,sg,nom~1:nsubj weit
+
+# s.cv06.6
+bar-Latn/moser: {Na}, {der} {Morkt} {isch} {nohent}.
+= na *der,ms.nom *morkt,sg,nom~4:nsubj *sein,pres,3sg nohent
+
+# s.cv06.7
+bar-Latn/moser: {Mir} {sein} {afn} {Plotz}.
+= *mir,nom~2:nsubj *sein,pres,1pl *af,der,ms.obl *plotz,sg,dat
+
+# s.cv06.8
+bar-Latn/moser: {Di} {Bar} {isch} {dert}.
+= *der,fs.dir *bar,sg,nom~3:nsubj *sein,pres,3sg dert
+
+# s.cv06.9
+bar-Latn/moser: {I} {fohr} {mitn} {Bus}.
+= *i,nom~2:nsubj *fohrn,pres,1sg *mit,der,ms.obl *bus,sg,dat
+
+# s.cv06.10
+bar-Latn/moser: {Er} {fohrt} {mitn} {Zug} {noch} {Bozn}.
+= *er,nom~2:nsubj *fohrn,pres,3sg *mit,der,ms.obl *zug,sg,dat noch *bozn,sg,dat~2:obl
+
+# s.cv06.11
+bar-Latn/moser: {Mir} {gian} {zomm}.
+= *mir,nom~2:nsubj *gian,pres,1pl zomm
+
+# s.cv06.12
+bar-Latn/moser: {I} {kaf} {Brot}.
+= *i,nom~2:nsubj *kafn,pres,1sg *brot,sg,acc~2:obj
+
+# s.cv06.13
+bar-Latn/moser: {Wiaviel} {koschtet} {'s} {Brot}?
+= wiaviel *kostn,pres,3sg *der,ns.dir *brot,sg,nom~2:nsubj
+
+# s.cv06.14
+bar-Latn/moser: {Es} {koschtet} {drei} {Euro}.
+= *es.it,nom~2:nsubj *kostn,pres,3sg drei *euro,pl,acc~2:obj
+
+# s.cv06.15
+bar-Latn/moser: {Des} {isch} {teier}.
+= *des,nom *sein,pres,3sg teier
+
+# s.cv06.16
+bar-Latn/moser: {Des} {isch} {billig}.
+= *des,nom *sein,pres,3sg billig
+
+# s.cv06.17
+bar-Latn/moser: {I} {zohl} {glei}.
+= *i,nom~2:nsubj *zohln,pres,1sg glei
+
+# s.cv06.18
+bar-Latn/moser: {Des} {isch} {a} {schians} {Gscheft}.
+= *des,nom *sein,pres,3sg *a,ns.dir *schian,ns.dir *gscheft,sg,nom~2:nsubj
+
+# s.cv06.20
+bar-Latn/moser: {I} {hon} {in} {Bohnhof} {gfundn}.
+= *i,nom~2:nsubj *hobm,pres,1sg *der,ms.obl *bohnhof,sg,acc~5:obj *findn,ptcp
+
+# s.cv06.21
+bar-Latn/moser: {Er} {hot} {nit} {kinnen}.
+= *er,nom~2:nsubj *hobm,pres,3sg nit *kinnen,ptcp
+
+# s.cv06.22
+bar-Latn/moser: {I} {hon} {nit} {miassn}.
+= *i,nom~2:nsubj *hobm,pres,1sg nit *miassn,ptcp
+
+# s.cv06.25
+bar-Latn/moser: {Der} {Kaffee} {isch} {teier}.
+= *der,ms.nom *kaffee,sg,nom~3:nsubj *sein,pres,3sg teier
+
+# s.cv06.29
+bar-Latn/moser: {I} {hon} {drei} {Euro}.
+= *i,nom~2:nsubj *hobm,pres,1sg drei *euro,pl,acc~2:obj
+
+# s.cv06.30
+bar-Latn/moser: {Er} {kaft} {eppes}.
+= *er,nom~2:nsubj *kafn,pres,3sg *eppes,acc
+
+# s.cv06.31
+bar-Latn/moser: {I} {hon} {fimf} {Euro}.
+= *i,nom~2:nsubj *hobm,pres,1sg fimf *euro,pl,acc~2:obj
+
+# s.cv06.38
+bar-Latn/moser: {I} {find} {liaber} {Apfl}.
+= *i,nom~2:nsubj *findn,pres,1sg liaber *apfl,sg,acc~2:obj
+
+# s.cv06.39
+bar-Latn/moser: {I} {hon} {nein} {Euro}.
+= *i,nom~2:nsubj *hobm,pres,1sg nein *euro,pl,acc~2:obj
+
+# s.cv06.40
+bar-Latn/moser: {'s} {Brot} {isch} {nit} {teier}.
+= *der,ns.dir *brot,sg,nom~3:nsubj *sein,pres,3sg nit teier
+
+# s.cv06.41
+bar-Latn/moser: {Er} {kaft} {nix}.
+= *er,nom~2:nsubj *kafn,pres,3sg *nix,acc
+
+# s.cv06.42
+bar-Latn/moser: {Nor} {isch} {es} {teier}.
+= nor *sein,pres,3sg *es.it,nom~2:nsubj teier
+
+# s.cv06.43
+bar-Latn/moser: {I} {hon} {ocht} {Euro}.
+= *i,nom~2:nsubj *hobm,pres,1sg ocht *euro,pl,acc~2:obj
+
+# s.cv06.44
+bar-Latn/moser: {Du} {kafsch} {in} {Kas}.
+= *du,nom~2:nsubj *kafn,pres,2sg *der,ms.obl *kas,sg,acc~2:obj
+
+# s.cv06.52
+bar-Latn/moser: {Du} {hosch} {'s} {Brot} {kaft}.
+= *du,nom~2:nsubj *hobm,pres,2sg *der,ns.dir *brot,sg,acc~5:obj *kafn,ptcp
+
+# s.cv06.53
+bar-Latn/moser: {Mir} {hobm} {'s} {Brot} {kaft}.
+= *mir,nom~2:nsubj *hobm,pres,1pl *der,ns.dir *brot,sg,acc~5:obj *kafn,ptcp
+
+# s.cv06.54
+bar-Latn/moser: {I} {hon} {in} {Kas} {kaft}.
+= *i,nom~2:nsubj *hobm,pres,1sg *der,ms.obl *kas,sg,acc~5:obj *kafn,ptcp
+
+# s.cv06.56
+bar-Latn/moser: {I} {hon} {sechs} {Euro}.
+= *i,nom~2:nsubj *hobm,pres,1sg sechs *euro,pl,acc~2:obj
+
+# s.cv06.57
+bar-Latn/moser: {'s} {Brot} {isch} {sehr} {teier}.
+= *der,ns.dir *brot,sg,nom~3:nsubj *sein,pres,3sg sehr teier
+
+# s.cv06.58
+bar-Latn/moser: {I} {hon} {siebm} {Euro}.
+= *i,nom~2:nsubj *hobm,pres,1sg siebm *euro,pl,acc~2:obj
+
+# s.cv06.59
+bar-Latn/moser: {Mir} {tatn} {gearn} {Apfl} {findn}.
+= *mir,nom~2:nsubj *tian,sub,1pl gearn *apfl,sg,acc~5:obj *findn,inf
+
+# s.cv06.60
+bar-Latn/moser: {Du} {findsch} {in} {Apfl}.
+= *du,nom~2:nsubj *findn,pres,2sg *der,ms.obl *apfl,sg,acc~2:obj
+
+# s.cv06.68
+bar-Latn/moser: {I} {hon} {vier} {Euro}.
+= *i,nom~2:nsubj *hobm,pres,1sg vier *euro,pl,acc~2:obj
+
+# s.cv06.69
+bar-Latn/moser: {Wia} {teier} {isch} {'s} {Haus}?
+= wia teier *sein,pres,3sg *der,ns.dir *haus,sg,nom~3:nsubj
+
+# s.cv06.70
+bar-Latn/moser: {Wiaviel} {Euro} {hosch} {du}?
+= wiaviel *euro,pl,acc~3:obj *hobm,pres,2sg *du,nom~3:nsubj
+
+# s.cv06.71
+bar-Latn/moser: {Wos} {isch} {teier}?
+= *wos,nom *sein,pres,3sg teier
+
+# s.cv06.72
+bar-Latn/moser: {I} {hon} {zehn} {Euro}.
+= *i,nom~2:nsubj *hobm,pres,1sg zehn *euro,pl,acc~2:obj
+
+# s.cv06.73
+bar-Latn/moser: {I} {hon} {zwelf} {Euro}.
+= *i,nom~2:nsubj *hobm,pres,1sg zwelf *euro,pl,acc~2:obj
+
+# s.cv06.74
+bar-Latn/moser: {I} {hon} {zwoa} {Euro}.
+= *i,nom~2:nsubj *hobm,pres,1sg zwoa *euro,pl,acc~2:obj
+
+# s.cv06.79
+bar-Latn/moser: {Mir} {sechn} {dein} {billign} {Wein}.
+= *mir,nom~2:nsubj *sechn,pres,1pl *dei,ms.obl *billig,ms.obl *wein,sg,acc~2:obj
+
+# s.cv06.86
+bar-Latn/moser: {Sie} {hobm} {an} {Euro}.
+= *sie.pl,nom~2:nsubj *hobm,pres,3pl *a,ms.obl *euro,sg,acc~2:obj
+
+# s.cv06.91
+bar-Latn/moser: {Du} {hosch} {vier} {Euro}.
+= *du,nom~2:nsubj *hobm,pres,2sg vier *euro,pl,acc~2:obj
+
+# s.cv06.99
+bar-Latn/moser: {I} {bin} {schun} {noch} {Bozn} {gfohrn}.
+= *i,nom~2:nsubj *sein,pres,1sg schun noch *bozn,sg,dat~6:obl *fohrn,ptcp
+
+# s.cv06.100
+bar-Latn/moser: {Er} {isch} {schun} {noch} {Bozn} {gfohrn}.
+= *er,nom~2:nsubj *sein,pres,3sg schun noch *bozn,sg,dat~6:obl *fohrn,ptcp
+
+# s.cv06.104
+bar-Latn/moser: {I} {will} {noch} {Bozn} {fohrn}.
+= *i,nom~2:nsubj *welln,pres,1sg noch *bozn,sg,dat~5:obl *fohrn,inf
+
+# s.cv06.105
+bar-Latn/moser: {Fohr} {iatz} {noch} {Bozn}!
+= *fohrn,imp.sg iatz noch *bozn,sg,dat~1:obl
+
+# s.cv06.107
+bar-Latn/moser: {Des} {isch} {koane} {kloane} {Stodt}.
+= *des,nom *sein,pres,3sg *koan,fs.dir *kloan,fs.dir *stodt,sg,nom~2:nsubj
+
+# s.cv06.110
+bar-Latn/moser: {Du} {hosch} {koane} {kloane} {Stodt}.
+= *du,nom~2:nsubj *hobm,pres,2sg *koan,fs.dir *kloan,fs.dir *stodt,sg,acc~2:obj
+
+# s.cv06.111
+bar-Latn/moser: {Mir} {sechn} {dei} {kloane} {Stodt}.
+= *mir,nom~2:nsubj *sechn,pres,1pl *dei,fs.dir *kloan,fs.dir *stodt,sg,acc~2:obj
+
+# s.cv06.112
+bar-Latn/moser: {Er} {hot} {schun} {nit} {miassn}.
+= *er,nom~2:nsubj *hobm,pres,3sg schun nit *miassn,ptcp
+
+# s.cv06.113
+bar-Latn/moser: {Des} {isch} {koane} {schiane} {Stodt}.
+= *des,nom *sein,pres,3sg *koan,fs.dir *schian,fs.dir *stodt,sg,nom~2:nsubj
+
+# s.cv06.117
+bar-Latn/moser: {Mir} {sechn} {dei} {schiane} {Stodt}.
+= *mir,nom~2:nsubj *sechn,pres,1pl *dei,fs.dir *schian,fs.dir *stodt,sg,acc~2:obj
+
+# s.cv06.118
+bar-Latn/moser: {Sie} {hobm} {schun} {nix} {kaft}.
+= *sie.pl,nom~2:nsubj *hobm,pres,3pl schun *nix,acc *kafn,ptcp
+
+# s.cv06.119
+bar-Latn/moser: {Du} {muasch} {iatz} {'s} {Brot} {kafn}.
+= *du,nom~2:nsubj *miassn,pres,2sg iatz *der,ns.dir *brot,sg,acc~6:obj *kafn,inf
+
+# s.cv06.120
+bar-Latn/moser: {Nor} {kafn} {iatz} {mir} {'s} {Brot}.
+= nor *kafn,pres,1pl iatz *mir,nom~2:nsubj *der,ns.dir *brot,sg,acc~2:obj
+
+# s.cv06.122
+bar-Latn/moser: {Nor} {kafn} {iatz} {mir} {in} {Kas}.
+= nor *kafn,pres,1pl iatz *mir,nom~2:nsubj *der,ms.obl *kas,sg,acc~2:obj
+
+# s.cv06.124
+bar-Latn/moser: {Nor} {kafn} {iatz} {mir} {in} {Wein}.
+= nor *kafn,pres,1pl iatz *mir,nom~2:nsubj *der,ms.obl *wein,sg,acc~2:obj
+
+# s.cv06.125
+bar-Latn/moser: {I} {hon} {nit} {kinnen}.
+= *i,nom~2:nsubj *hobm,pres,1sg nit *kinnen,ptcp
+
+# s.cv06.126
+bar-Latn/moser: {Mir} {hobm} {nit} {miassn}.
+= *mir,nom~2:nsubj *hobm,pres,1pl nit *miassn,ptcp
+
+# s.cv06.127
+bar-Latn/moser: {Wiaviel} {Euro} {hobts} {es}?
+= wiaviel *euro,pl,acc~3:obj *hobm,pres,2pl *es,nom~3:nsubj
+
+# s.cv06.132
+bar-Latn/moser: {Der} {Opa} {betet}.
+= *der,ms.nom *opa,sg,nom~3:nsubj *betn,pres,3sg
+
+# s.cv06.133
+bar-Latn/moser: {Sie} {betet} {iatz}.
+= *sie,nom~2:nsubj *betn,pres,3sg iatz
+
+# s.cv06.134
+bar-Latn/moser: {Betets} {es}?
+= *betn,pres,2pl *es,nom~1:nsubj
+
+# s.cv07.1
+bar-Latn/moser: {Geschter} {wor} {i} {kronk}.
+= geschter *sein,past,1sg *i,nom~2:nsubj kronk
+
+# s.cv07.2
+bar-Latn/moser: {Mei} {Freind} {isch} {do}.
+= *mei,ms.nom *freind,sg,nom~3:nsubj *sein,pres,3sg do
+
+# s.cv07.3
+bar-Latn/moser: {Mei} {Freindin} {hoaßt} {Giulia}.
+= *mei,fs.dir *freindin,sg,nom~3:nsubj *hoaßn,pres,3sg *giulia,sg,nom~3:xcomp
+
+# s.cv07.4
+bar-Latn/moser: {'s} {Wochnend} {wor} {schian}.
+= *der,ns.dir *wochnend,sg,nom~3:nsubj *sein,past,3sg.past schian
+
+# s.cv07.5
+bar-Latn/moser: {'s} {Fescht} {wor} {sehr} {fein}.
+= *der,ns.dir *fescht,sg,nom~3:nsubj *sein,past,3sg.past sehr fein
+
+# s.cv07.6
+bar-Latn/moser: {I} {bin} {zfriedn}.
+= *i,nom~2:nsubj *sein,pres,1sg zfriedn
+
+# s.cv07.7
+bar-Latn/moser: {Mir} {hobm} {an} {Film} {gschaugt}.
+= *mir,nom~2:nsubj *hobm,pres,1pl *a,ms.obl *film,sg,acc~2:obj *schaugn,ptcp
+
+# s.cv07.8
+bar-Latn/moser: {Des} {isch} {mei} {Buach}.
+= *des,nom *sein,pres,3sg *mei,ns.dir *buach,sg,nom~2:nsubj
+
+# s.cv07.9
+bar-Latn/moser: {Wos} {hosch} {du} {gsogt}?
+= *wos,acc *hobm,pres,2sg *du,nom~2:nsubj *sogn,ptcp
+
+# s.cv07.10
+bar-Latn/moser: {Er} {hot} {mi} {gfrogt}.
+= *er,nom~2:nsubj *hobm,pres,3sg *i,acc *frogn,ptcp
+
+# s.cv07.11
+bar-Latn/moser: {Di} {Oma} {hot} {mir} {gholfn}.
+= *der,fs.dir *oma,sg,nom~3:nsubj *hobm,pres,3sg *i,dat *helfn,ptcp
+
+# s.cv07.12
+bar-Latn/moser: {Di} {Kinder} {spieln} {dahoam}.
+= *der,pl,nom *kind,pl,nom~3:nsubj *spieln,pres,3pl dahoam
+
+# s.cv07.13
+bar-Latn/moser: {Du} {ratsch} {viel}.
+= *du,nom~2:nsubj *ratschn,pres,2sg viel
+
+# s.cv07.14
+bar-Latn/moser: {Bringsch} {du} {in} {Wein}?
+= *bringen,pres,2sg *du,nom~1:nsubj *der,ms.obl *wein,sg,acc~1:obj
+
+# s.cv07.15
+bar-Latn/moser: {I} {hon} {'s} {Buach} {vergessn}.
+= *i,nom~2:nsubj *hobm,pres,1sg *der,ns.dir *buach,sg,acc~5:obj *vergessn,ptcp
+
+# s.cv07.16
+bar-Latn/moser: {Vergisch} {du} {oft} {eppes}?
+= *vergessn,pres,2sg *du,nom~1:nsubj oft *eppes,acc
+
+# s.cv07.17
+bar-Latn/moser: {I} {bin} {a} {kronk}.
+= *i,nom~2:nsubj *sein,pres,1sg a.auch kronk
+
+# s.cv07.18
+bar-Latn/moser: {Du} {bisch} {a} {zfriedn}.
+= *du,nom~2:nsubj *sein,pres,2sg a.auch zfriedn
+
+# s.cv07.23
+bar-Latn/moser: {I} {bring} {gearn} {Wein}.
+= *i,nom~2:nsubj *bringen,pres,1sg gearn *wein,sg,acc~2:obj
+
+# s.cv07.24
+bar-Latn/moser: {I} {find} {gearn} {Buach}.
+= *i,nom~2:nsubj *findn,pres,1sg gearn *buach,sg,acc~2:obj
+
+# s.cv07.36
+bar-Latn/moser: {I} {bring} {liaber} {Brot}.
+= *i,nom~2:nsubj *bringen,pres,1sg liaber *brot,sg,acc~2:obj
+
+# s.cv07.37
+bar-Latn/moser: {I} {bin} {nou} {kronk}.
+= *i,nom~2:nsubj *sein,pres,1sg nou kronk
+
+# s.cv07.38
+bar-Latn/moser: {Du} {bisch} {nou} {zfriedn}.
+= *du,nom~2:nsubj *sein,pres,2sg nou zfriedn
+
+# s.cv07.55
+bar-Latn/moser: {I} {bin} {schun} {kronk}.
+= *i,nom~2:nsubj *sein,pres,1sg schun kronk
+
+# s.cv07.56
+bar-Latn/moser: {Du} {bisch} {schun} {zfriedn}.
+= *du,nom~2:nsubj *sein,pres,2sg schun zfriedn
+
+# s.cv07.61
+bar-Latn/moser: {Mir} {tatn} {gearn} {Brot} {bringen}.
+= *mir,nom~2:nsubj *tian,sub,1pl gearn *brot,sg,acc~5:obj *bringen,inf
+
+# s.cv07.62
+bar-Latn/moser: {I} {tat} {gearn} {Wein} {bringen}.
+= *i,nom~2:nsubj *tian,sub,1sg gearn *wein,sg,acc~5:obj *bringen,inf
+
+# s.cv07.73
+bar-Latn/moser: {'s} {billige} {Buach} {isch} {dert}.
+= *der,ns.dir *billig,fn.dir.def *buach,sg,nom~4:nsubj *sein,pres,3sg dert
+
+# s.cv07.78
+bar-Latn/moser: {'s} {deitsche} {Buach} {isch} {dert}.
+= *der,ns.dir *deitsch,fn.dir.def *buach,sg,nom~4:nsubj *sein,pres,3sg dert
+
+# s.cv07.86
+bar-Latn/moser: {I} {hilf} {iatz} {in} {Tatte}.
+= *i,nom~2:nsubj *helfn,pres,1sg iatz *der,ms.obl *tatte,sg,dat~2:iobj
+
+# s.cv07.87
+bar-Latn/moser: {Du} {hilfsch} {iatz} {in} {Tatte}.
+= *du,nom~2:nsubj *helfn,pres,2sg iatz *der,ms.obl *tatte,sg,dat~2:iobj
+
+# s.cv07.99
+bar-Latn/moser: {Hilf} {iatz} {in} {Tatte}!
+= *helfn,imp.sg iatz *der,ms.obl *tatte,sg,dat~1:iobj
+
+# s.cv07.106
+bar-Latn/moser: {I} {hon} {schun} {des} {verstondn}.
+= *i,nom~2:nsubj *hobm,pres,1sg schun *des,acc *versteahn,ptcp
+
+# s.cv07.107
+bar-Latn/moser: {Er} {hot} {schun} {des} {verstondn}.
+= *er,nom~2:nsubj *hobm,pres,3sg schun *des,acc *versteahn,ptcp
+
+# s.cv07.108
+bar-Latn/moser: {Mir} {hobm} {schun} {des} {verstondn}.
+= *mir,nom~2:nsubj *hobm,pres,1pl schun *des,acc *versteahn,ptcp
+
+# s.cv07.112
+bar-Latn/moser: {Mir} {hobm} {vier} {Biacher}.
+= *mir,nom~2:nsubj *hobm,pres,1pl vier *buach,pl,acc~2:obj
+
+# s.cv07.113
+bar-Latn/moser: {Di} {Biacher} {sein} {nui}.
+= *der,pl,nom *buach,pl,nom~3:nsubj *sein,pres,3pl nui
+
+# s.cv07.114
+bar-Latn/moser: {Du} {hosch} {zwoa} {Biacher}.
+= *du,nom~2:nsubj *hobm,pres,2sg zwoa *buach,pl,acc~2:obj
+
+# s.cv07.115
+bar-Latn/moser: {Du} {losch} {'s} {Buach} {dahoam}.
+= *du,nom~2:nsubj *lossn,pres,2sg *der,ns.dir *buach,sg,acc~2:obj dahoam
+
+# s.cv07.116
+bar-Latn/moser: {Di} {Biacher} {sein} {obm}.
+= *der,pl,nom *buach,pl,nom~3:nsubj *sein,pres,3pl obm
+
+# s.cv07.118
+bar-Latn/moser: {Er} {hot} {drei} {Biacher}.
+= *er,nom~2:nsubj *hobm,pres,3sg drei *buach,pl,acc~2:obj
+
+# s.cv07.119
+bar-Latn/moser: {Di} {Biacher} {sein} {dahoam}.
+= *der,pl,nom *buach,pl,nom~3:nsubj *sein,pres,3pl dahoam
+
+# s.cv07.122
+bar-Latn/moser: {Mei} {Hund} {stirp}.
+= *mei,ms.nom *hund,sg,nom~3:nsubj *sterbm,pres,3sg
+
+# s.cv07.123
+bar-Latn/moser: {Di} {Kotz} {stirp}.
+= *der,fs.dir *kotz,sg,nom~3:nsubj *sterbm,pres,3sg
+
+# s.cv07.124
+bar-Latn/moser: {Der} {Hund} {isch} {gstorbm}.
+= *der,ms.nom *hund,sg,nom~3:nsubj *sein,pres,3sg *sterbm,ptcp
+
+# s.cv07.125
+bar-Latn/moser: {Mei} {Kotz} {isch} {gstorbm}.
+= *mei,fs.dir *kotz,sg,nom~3:nsubj *sein,pres,3sg *sterbm,ptcp
+
+# s.cv07.126
+bar-Latn/moser: {Der} {Tatte} {huaschtet}.
+= *der,ms.nom *tatte,sg,nom~3:nsubj *huastn,pres,3sg
+
+# s.cv07.127
+bar-Latn/moser: {Mei} {Oma} {huaschtet}.
+= *mei,fs.dir *oma,sg,nom~3:nsubj *huastn,pres,3sg
+
+# s.cv07.128
+bar-Latn/moser: {I} {hon} {a} {deitsches} {Buach}.
+= *i,nom~2:nsubj *hobm,pres,1sg *a,ns.dir *deitsch,ns.dir *buach,sg,acc~2:obj
+
+# s.cv08.2
+bar-Latn/moser: {Di} {Sunn} {isch} {do}.
+= *der,fs.dir *sunn,sg,nom~3:nsubj *sein,pres,3sg do
+
+# s.cv08.3
+bar-Latn/moser: {Iatz} {regnet} {es}.
+= iatz *regnen,pres,3sg *es.it,nom~2:nsubj
+
+# s.cv08.4
+bar-Latn/moser: {Es} {konn} {morgn} {schneibm}.
+= *es.it,nom~2:nsubj *kinnen,pres,3sg morgn *schneibm,inf
+
+# s.cv08.5
+bar-Latn/moser: {Der} {Schnee} {isch} {kolt}.
+= *der,ms.nom *schnee,sg,nom~3:nsubj *sein,pres,3sg kolt
+
+# s.cv08.6
+bar-Latn/moser: {I} {mog} {in} {Regn} {nit}.
+= *i,nom~2:nsubj *megn,pres,1sg *der,ms.obl *regn,sg,acc~2:obj nit
+
+# s.cv08.9
+bar-Latn/moser: {Di} {Berg} {sein} {steil}.
+= *der,pl,nom *berg,pl,nom~3:nsubj *sein,pres,3pl steil
+
+# s.cv08.10
+bar-Latn/moser: {Der} {Weg} {isch} {gach}.
+= *der,ms.nom *weg,sg,nom~3:nsubj *sein,pres,3sg gach
+
+# s.cv08.11
+bar-Latn/moser: {Der} {Wold} {isch} {nohent}.
+= *der,ms.nom *wold,sg,nom~3:nsubj *sein,pres,3sg nohent
+
+# s.cv08.12
+bar-Latn/moser: {Der} {See} {isch} {kolt}.
+= *der,ms.nom *see,sg,nom~3:nsubj *sein,pres,3sg kolt
+
+# s.cv08.13
+bar-Latn/moser: {Di} {Hittn} {isch} {obm}.
+= *der,fs.dir *hittn,sg,nom~3:nsubj *sein,pres,3sg obm
+
+# s.cv08.14
+bar-Latn/moser: {Mir} {wondern} {gearn}.
+= *mir,nom~2:nsubj *wondern,pres,1pl gearn
+
+# s.cv08.15
+bar-Latn/moser: {Wosch} {dir} {di} {Fiaß}!
+= *woschn,imp.sg *di,dat>1:expl:pv *der,pl,acc *fuass,pl,acc~1:obj
+
+# s.cv08.16
+bar-Latn/moser: {Di} {Schelle} {isch} {groaß}.
+= *der,fs.dir *schelle,sg,nom~3:nsubj *sein,pres,3sg groaß
+
+# s.cv08.17
+bar-Latn/moser: {I} {siach} {drei} {Schelln}.
+= *i,nom~2:nsubj *sechn,pres,1sg drei *schelle,pl,acc~2:obj
+
+# s.cv08.18
+bar-Latn/moser: {Er} {steat} {afn} {Weg}.
+= *er,nom~2:nsubj *stian,pres,3sg *af,der,ms.obl *weg,sg,dat
+
+# s.cv08.19
+bar-Latn/moser: {Sie} {hobm} {an} {Fuaß}.
+= *sie.pl,nom~2:nsubj *hobm,pres,3pl *a,ms.obl *fuass,sg,acc~2:obj
+
+# s.cv08.35
+bar-Latn/moser: {Mir} {stian} {iatz} {do}.
+= *mir,nom~2:nsubj *stian,pres,1pl iatz do
+
+# s.cv08.37
+bar-Latn/moser: {Sie} {stian} {iatz} {do}.
+= *sie.pl,nom~2:nsubj *stian,pres,3pl iatz do
+
+# s.cv08.43
+bar-Latn/moser: {I} {will} {do} {stian}.
+= *i,nom~2:nsubj *welln,pres,1sg do *stian,inf
+
+# s.cv08.44
+bar-Latn/moser: {Stea} {iatz} {do}!
+= *stian,imp.sg iatz do
+
+# s.cv08.46
+bar-Latn/moser: {I} {bin} {iatz} {afn} {Berg}.
+= *i,nom~2:nsubj *sein,pres,1sg iatz *af,der,ms.obl *berg,sg,dat
+
+# s.cv08.49
+bar-Latn/moser: {Er} {isch} {gschwummen}.
+= *er,nom~2:nsubj *sein,pres,3sg *schwimmen,ptcp
+
+# s.cv08.50
+bar-Latn/moser: {Geschter} {sein} {mir} {gschwummen}.
+= geschter *sein,pres,1pl *mir,nom~2:nsubj *schwimmen,ptcp
+
+# s.cv08.51
+bar-Latn/moser: {Seids} {es} {gschwummen}?
+= *sein,pres,2pl *es,nom~1:nsubj *schwimmen,ptcp
+
+# s.cv08.52
+bar-Latn/moser: {Di} {Oma} {segnet} {'s} {Essn}.
+= *der,fs.dir *oma,sg,nom~3:nsubj *segnen,pres,3sg *der,ns.dir *essn.noun,sg,acc
+
+# s.cv08.53
+bar-Latn/moser: {Er} {segnet} {'s} {Brot}.
+= *er,nom~2:nsubj *segnen,pres,3sg *der,ns.dir *brot,sg,acc
+
+# s.cv08.54
+bar-Latn/moser: {Segnets} {es} {'s} {Essn}?
+= *segnen,pres,2pl *es,nom~1:nsubj *der,ns.dir *essn.noun,sg,acc
+
+# s.cv09.1
+bar-Latn/moser: {Der} {Herbscht} {isch} {do}.
+= *der,ms.nom *herbscht,sg,nom~3:nsubj *sein,pres,3sg do
+
+# s.cv09.2
+bar-Latn/moser: {Geats} {es} {törggelen}?
+= *gian,pres,2pl *es,nom~1:nsubj *törggelen,inf
+
+# s.cv09.3
+bar-Latn/moser: {Di} {Keschtn} {sein} {hoaß}.
+= *der,pl,nom *keschtn,pl,nom~3:nsubj *sein,pres,3pl hoaß
+
+# s.cv09.5
+bar-Latn/moser: {Der} {Wirt} {isch} {liab}.
+= *der,ms.nom *wirt,sg,nom~3:nsubj *sein,pres,3sg liab
+
+# s.cv09.6
+bar-Latn/moser: {I} {iss} {zwoa} {Krapfn}.
+= *i,nom~2:nsubj *essn,pres,1sg zwoa *krapfn,pl,acc~2:obj
+
+# s.cv09.7
+bar-Latn/moser: {Mir} {nemmen} {in} {Wein}.
+= *mir,nom~2:nsubj *nemmen,pres,1pl *der,ms.obl *wein,sg,acc~2:obj
+
+# s.cv09.8
+bar-Latn/moser: {Des} {gfollt} {mir}.
+= *des,nom *gfolln,pres,3sg *i,dat
+
+# s.cv09.10
+bar-Latn/moser: {Wos} {tian} {sie}?
+= *wos,acc *tian,pres,3pl *sie.pl,nom~2:nsubj
+
+# s.cv09.11
+bar-Latn/moser: {Mir} {hobm} {viel} {gsungen}.
+= *mir,nom~2:nsubj *hobm,pres,1pl viel *singen,ptcp
+
+# s.cv09.12
+bar-Latn/moser: {Di} {Musig} {isch} {guat}.
+= *der,fs.dir *musig,sg,nom~3:nsubj *sein,pres,3sg guat
+
+# s.cv09.13
+bar-Latn/moser: {Der} {Opa} {tiwaggnet}.
+= *der,ms.nom *opa,sg,nom~3:nsubj *tiwaggnen,pres,3sg
+
+# s.cv09.18
+bar-Latn/moser: {Du} {hosch} {'s} {Brot} {gnommen}.
+= *du,nom~2:nsubj *hobm,pres,2sg *der,ns.dir *brot,sg,acc~5:obj *nemmen,ptcp
+
+# s.cv09.30
+bar-Latn/moser: {I} {nimm} {iatz} {oans}.
+= *i,nom~2:nsubj *nemmen,pres,1sg iatz oans
+
+# s.cv09.31
+bar-Latn/moser: {Mir} {derfn} {iatz} {'s} {Brot} {nemmen}.
+= *mir,nom~2:nsubj *derfn,pres,1pl iatz *der,ns.dir *brot,sg,acc~6:obj *nemmen,inf
+
+# s.cv09.32
+bar-Latn/moser: {Mir} {derfn} {iatz} {in} {Kas} {nemmen}.
+= *mir,nom~2:nsubj *derfn,pres,1pl iatz *der,ms.obl *kas,sg,acc~6:obj *nemmen,inf
+
+# s.cv09.34
+bar-Latn/moser: {Wos} {tian} {mir} {iatz}?
+= *wos,acc *tian,pres,1pl *mir,nom~2:nsubj iatz
+
+# s.cv09.35
+bar-Latn/moser: {Sie} {tian} {des} {nit} {gearn}.
+= *sie.pl,nom~2:nsubj *tian,pres,3pl *des,acc nit gearn
+
+# s.cv09.36
+bar-Latn/moser: {Wos} {kinnen} {mir} {tian}?
+= *wos,acc *kinnen,pres,1pl *mir,nom~2:nsubj *tian,inf
+
+# s.cv09.37
+bar-Latn/moser: {Der} {Wirt} {nimp} {in} {Wein}.
+= *der,ms.nom *wirt,sg,nom~3:nsubj *nemmen,pres,3sg *der,ms.obl *wein,sg,acc~3:obj
+
+# s.cv09.38
+bar-Latn/moser: {Er} {nimp} {'s} {Brot}.
+= *er,nom~2:nsubj *nemmen,pres,3sg *der,ns.dir *brot,sg,acc~2:obj
+
+# s.cv09.39
+bar-Latn/moser: {Sie} {nimp} {in} {Kaffee}.
+= *sie,nom~2:nsubj *nemmen,pres,3sg *der,ms.obl *kaffee,sg,acc~2:obj

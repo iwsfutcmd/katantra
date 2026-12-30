@@ -25,7 +25,7 @@ export interface Vector {
   readonly error?: string;
 }
 
-const INVISIBLE = /[\u00AD\u061C\u180E\u200B-\u200F\u202A-\u202E\u2060-\u2064\u2066-\u2069\uFEFF]/gu;
+export const INVISIBLE = /[\u00AD\u061C\u180E\u200B-\u200F\u202A-\u202E\u2060-\u2064\u2066-\u2069\uFEFF]/gu;
 
 /** With NOTES_CHECK set, nothing is written: a file that would change is an error (`npm run notes -- --check`). */
 const write = (path: string, data: string): void => {
@@ -52,15 +52,15 @@ export const readOrthography = (id: string): Orthography => {
   return parse(text(`languages/${language}/orthographies/${file}`)) as Orthography;
 };
 
-/** Every source document with its schema's name, for the checks. */
-export const documents = (): readonly { readonly path: string; readonly schema: string; readonly data: unknown }[] => [
+/** Every source document with its schema's name, for the checks; `of`: of these languages alone. */
+export const documents = (of: readonly string[] = languages()): readonly { readonly path: string; readonly schema: string; readonly data: unknown }[] => [
   { path: "languages/gloss-labels.yaml", schema: "gloss-labels", data: parse(text("languages/gloss-labels.yaml")) },
   ...list("characters").filter((f) => f.endsWith(".json")).map((f) => ({ path: `characters/${f}`, schema: "character-table", data: JSON.parse(text(`characters/${f}`)) as unknown })),
   ...list("numbers").filter((f) => f.endsWith(".json")).map((f) => ({ path: `numbers/${f}`, schema: "numbers", data: JSON.parse(text(`numbers/${f}`)) as unknown })),
   ...list("words").filter((f) => !f.includes(".")).map((id) => ({ path: `words/${id}/lists.json`, schema: "word-lists", data: JSON.parse(text(`words/${id}/lists.json`)) as unknown })),
   ...list("keyboards").map((f) => ({ path: `keyboards/${f}`, schema: "keyboard-layout", data: parse(text(`keyboards/${f}`)) as unknown })),
   ...list("schemes").map((f) => ({ path: `schemes/${f}`, schema: "reading-scheme", data: parse(text(`schemes/${f}`)) as unknown })),
-  ...languages().flatMap((id) => [
+  ...of.flatMap((id) => [
     ...(["language", "lexicon"] as const).flatMap((schema) => {
       const path = `languages/${id}/${schema === "lexicon" ? "lexemes" : "language"}.yaml`;
       return existsSync(join(ROOT, path)) ? [{ path, schema, data: parse(text(path)) as unknown }] : [];
@@ -73,7 +73,7 @@ export const documents = (): readonly { readonly path: string; readonly schema: 
 const at = <T>(docs: ReturnType<typeof documents>, path: string): T | undefined => docs.find((d) => d.path === path)?.data as T | undefined;
 
 /** A language as it ships: one object with everything the engine reads, and only the schemes its orthographies use. */
-export const grammarOf = (id: string, docs: ReturnType<typeof documents> = documents()): GrammarFile => {
+export const grammarOf = (id: string, docs: ReturnType<typeof documents> = documents([id])): GrammarFile => {
   const language = at<LanguageDeclaration>(docs, `languages/${id}/language.yaml`);
   const lexicon = at<Lexicon>(docs, `languages/${id}/lexemes.yaml`);
   const orthographies = docs.filter((d) => d.path.startsWith(`languages/${id}/orthographies/`)).map((d) => d.data as Orthography);

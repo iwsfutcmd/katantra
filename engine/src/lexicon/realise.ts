@@ -264,6 +264,11 @@ export interface CompiledLanguage {
   readonly rootClasses: readonly { readonly id: string; readonly test: (radicals: readonly string[]) => boolean }[];
   readonly stems: readonly { readonly source: Stem; readonly fits: (radicals: readonly string[], vowels: Readonly<Record<string, string>>) => boolean; readonly conditions: number }[];
   readonly rules: readonly CompiledRule[];
+  /**
+   * The tokens realised so far, by what was asked (`realiseToken`): a search over a phrase asks for the same words again and
+   * again. Never read by anything else, and emptied when it is full.
+   */
+  readonly made: Map<string, Result<Realisation, RealiseError>>;
   /** Each lexeme's own values (`Condition.own`): what its entry stores, else what a default gives. */
   readonly own: ReadonlyMap<string, UdFeatures>;
   /** The rewrite rules, in order, each with the condition on the token's base it holds of (`when`); an accent rule has `accent` in place of `rewrite`. */
@@ -611,7 +616,7 @@ export const compileLanguage = (declared: LanguageDeclaration, lexicon: Lexicon)
   for (const d of declared.defaults ?? []) conditionPatterns(`default ${d.id}`, d.when);
 
   if (errors.length > 0) return err(errors);
-  const raw: CompiledLanguage = { declared, notation, lexemes, rootClasses, stems, rules, own: new Map(), phonology, patterns, composites: new Map(), saidIn: new Map(), ...(prosody !== undefined && { prosody }), ...(stress !== undefined && { stress }) };
+  const raw: CompiledLanguage = { declared, notation, lexemes, rootClasses, stems, rules, made: new Map(), own: new Map(), phonology, patterns, composites: new Map(), saidIn: new Map(), ...(prosody !== undefined && { prosody }), ...(stress !== undefined && { stress }) };
   // Composites are derived once, here (ADR 0170): nothing after this step knows a lexeme's form or part of speech
   // came from its parts.
   const composites = composeAll(raw);
@@ -619,7 +624,7 @@ export const compileLanguage = (declared: LanguageDeclaration, lexicon: Lexicon)
   for (const [id, lexeme] of lexemes) resolved.set(id, resolvedLexeme(lexeme, composites.get(id)));
   const own = new Map<string, UdFeatures>();
   for (const lexeme of resolved.values()) own.set(lexeme.id, ownOf(declared, lexeme));
-  return ok({ ...raw, lexemes: resolved, own, composites, saidIn: saidInOf(declared, resolved.values(), own) });
+  return ok({ ...raw, made: new Map(), lexemes: resolved, own, composites, saidIn: saidInOf(declared, resolved.values(), own) });
 };
 
 /** A lexeme with what its parts give filled in where its entry stores none (ADR 0170). */
@@ -2468,6 +2473,9 @@ const ontoWords = (lang: CompiledLanguage, given: readonly WrittenLexeme[], onto
   return ok({ ...made.value, ...(morphs !== undefined && { morphs }), ...(lacking.length > 0 && { missing: lacking }) });
 };
 
+/** How many tokens a language remembers. */
+const REMEMBERED = 20_000;
+
 /**
  * A token realised: its base lexeme in its cell, the token's other lexemes in their allomorphs, each
  * joined at a boundary, then the rewrite rules over the whole. Allomorphs are chosen twice over, so
@@ -2495,6 +2503,16 @@ export const stressFromEnd = (lang: CompiledLanguage, form: string): number | un
   lang.stress === undefined ? undefined : syllablesAfterStress(placeStress(unitsOf(form.normalize("NFC")), lang.stress).units, lang.stress);
 
 export const realiseToken = (lang: CompiledLanguage, given: readonly WrittenLexeme[], options: RealiseOptions = {}): Result<Realisation, RealiseError> => {
+  const key = JSON.stringify([given, options]);
+  const had = lang.made.get(key);
+  if (had !== undefined) return had;
+  const result = tokenOf(lang, given, options);
+  if (lang.made.size >= REMEMBERED) lang.made.clear();
+  lang.made.set(key, result);
+  return result;
+};
+
+const tokenOf = (lang: CompiledLanguage, given: readonly WrittenLexeme[], options: RealiseOptions): Result<Realisation, RealiseError> => {
   const baseAt = given.length === 1 ? 0 : given.findIndex((w) => w.base === true);
   if (baseAt < 0) return given.length > 1 && options.word === undefined ? equals(lang, given, options) : err({ kind: "no-rule", cell: {} });
   const phrase = lang.lexemes.get(lexemeId((given[baseAt] as WrittenLexeme).lexeme));
@@ -2750,7 +2768,7 @@ export const realiseToken = (lang: CompiledLanguage, given: readonly WrittenLexe
       const taken = (r: { readonly id: string; readonly branch?: string | undefined } | undefined): boolean => r?.id === step.rule && r.branch === step.branch;
       const phonology = lang.phonology.filter((p) => !taken(p.rewrite) && !taken(p.accent));
       if (phonology.length === lang.phonology.length) continue;
-      const without = finish(forms, settled.value.around, settled.value.picked, { ...lang, phonology });
+      const without = finish(forms, settled.value.around, settled.value.picked, { ...lang, phonology, made: new Map() });
       add({ atom: step.branch === undefined ? step.rule : `${step.rule}|${step.branch}`, form: textOf(without.units) });
     }
   }
