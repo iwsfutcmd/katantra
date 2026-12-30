@@ -5013,19 +5013,23 @@
       "lexeme": "lexeme:impf"
      },
      {
-      "lexeme": "lexeme:1sg"
+      "lexeme": "lexeme:1sg.mid.past"
      }
     ]
    },
    "expected": {
     "ok": true,
     "value": {
-     "form": "δῐ+ῃ-τ+ώμην",
+     "form": "δῐ+ῃ-τ+ώ+μην",
      "status": "given",
      "steps": [
       {
        "rule": "rule:grc-augment",
        "branch": "temporal"
+      },
+      {
+       "rule": "rule:grc-theme",
+       "branch": "o"
       },
       {
        "rule": "rule:grc-accent",
@@ -5064,16 +5068,20 @@
       "lexeme": "lexeme:impf"
      },
      {
-      "lexeme": "lexeme:2sg"
+      "lexeme": "lexeme:2sg.mid.past"
      }
     ]
    },
    "expected": {
     "ok": true,
     "value": {
-     "form": "ᾰ̓φ-ῑκν+οῦ",
+     "form": "ᾰ̓φ-ῑκν++οῦ",
      "status": "given",
      "steps": [
+      {
+       "rule": "rule:grc-theme",
+       "branch": "drop"
+      },
       {
        "rule": "rule:grc-contraction",
        "branch": "e-o"
@@ -5107,14 +5115,14 @@
       "lexeme": "lexeme:impf"
      },
      {
-      "lexeme": "lexeme:3sg"
+      "lexeme": "lexeme:3sg.mid.past"
      }
     ]
    },
    "expected": {
     "ok": true,
     "value": {
-     "form": "ᾰ̓φ-ῑκν+εῖτο",
+     "form": "ᾰ̓φ-ῑκν+εῖ+το",
      "status": "given",
      "steps": [
       {
@@ -5150,16 +5158,20 @@
       "lexeme": "lexeme:impf"
      },
      {
-      "lexeme": "lexeme:1pl"
+      "lexeme": "lexeme:1pl.mid"
      }
     ]
    },
    "expected": {
     "ok": true,
     "value": {
-     "form": "ᾰ̓φ-ῑκν+ούμεθᾰ",
+     "form": "ᾰ̓φ-ῑκν+ού+μεθᾰ",
      "status": "given",
      "steps": [
+      {
+       "rule": "rule:grc-theme",
+       "branch": "o"
+      },
       {
        "rule": "rule:grc-accent",
        "branch": "recessive"
@@ -5197,14 +5209,14 @@
       "lexeme": "lexeme:impf"
      },
      {
-      "lexeme": "lexeme:2pl"
+      "lexeme": "lexeme:2pl.mid"
      }
     ]
    },
    "expected": {
     "ok": true,
     "value": {
-     "form": "ᾰ̓φ-ῑκν+εῖσθε",
+     "form": "ᾰ̓φ-ῑκν+εῖ+σθε",
      "status": "given",
      "steps": [
       {
@@ -5240,16 +5252,20 @@
       "lexeme": "lexeme:impf"
      },
      {
-      "lexeme": "lexeme:3pl"
+      "lexeme": "lexeme:3pl.mid.past"
      }
     ]
    },
    "expected": {
     "ok": true,
     "value": {
-     "form": "ᾰ̓φ-ῑκν+οῦντο",
+     "form": "ᾰ̓φ-ῑκν+οῦ+ντο",
      "status": "given",
      "steps": [
+      {
+       "rule": "rule:grc-theme",
+       "branch": "o"
+      },
       {
        "rule": "rule:grc-contraction",
        "branch": "e-o"
@@ -5283,19 +5299,23 @@
       "lexeme": "lexeme:impf"
      },
      {
-      "lexeme": "lexeme:1sg"
+      "lexeme": "lexeme:1sg.past"
      }
     ]
    },
    "expected": {
     "ok": true,
     "value": {
-     "form": "+ἤ-κου+ον",
+     "form": "+ἤ-κου+ο+ν",
      "status": "given",
      "steps": [
       {
        "rule": "rule:grc-augment",
        "branch": "temporal"
+      },
+      {
+       "rule": "rule:grc-theme",
+       "branch": "o"
       },
       {
        "rule": "rule:grc-accent",
@@ -5330,14 +5350,14 @@
       "lexeme": "lexeme:impf"
      },
      {
-      "lexeme": "lexeme:2sg"
+      "lexeme": "lexeme:2sg.past"
      }
     ]
    },
    "expected": {
     "ok": true,
     "value": {
-     "form": "+ἤ-κου+ες",
+     "form": "+ἤ-κου+ε+ς",
      "status": "given",
      "steps": [
       {
@@ -5377,19 +5397,23 @@
       "lexeme": "lexeme:impf"
      },
      {
-      "lexeme": "lexeme:3sg"
+      "lexeme": "lexeme:3sg.past"
      }
     ]
    },
    "expected": {
     "ok": true,
     "value": {
-     "form": "+ἐ-θήλᾰζ+ε(ν)",
+     "form": "+ἐ-θήλᾰζ++ε(ν)",
      "status": "given",
      "steps": [
       {
        "rule": "rule:grc-augment",
        "branch": "syllabic"
+      },
+      {
+       "rule": "rule:grc-theme",
+       "branch": "drop"
       },
       {
        "rule": "rule:grc-accent",
@@ -5431,12 +5455,16 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "+ἠ-κού+ομεν",
+     "form": "+ἠ-κού+ο+μεν",
      "status": "given",
      "steps": [
       {
        "rule": "rule:grc-augment",
        "branch": "temporal"
+      },
+      {
+       "rule": "rule:grc-theme",
+       "branch": "o"
       }
      ],
      "feats": {
@@ -5474,7 +5502,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "+ἠ-κού+ετε",
+     "form": "+ἠ-κού+ε+τε",
      "status": "given",
      "steps": [
       {
@@ -5510,19 +5538,23 @@
       "lexeme": "lexeme:impf"
      },
      {
-      "lexeme": "lexeme:3pl"
+      "lexeme": "lexeme:3pl.past"
      }
     ]
    },
    "expected": {
     "ok": true,
     "value": {
-     "form": "+ἔ-θε+ον",
+     "form": "+ἔ-θε+ο+ν",
      "status": "given",
      "steps": [
       {
        "rule": "rule:grc-augment",
        "branch": "syllabic"
+      },
+      {
+       "rule": "rule:grc-theme",
+       "branch": "o"
       },
       {
        "rule": "rule:grc-accent",
@@ -5557,7 +5589,7 @@
       "lexeme": "lexeme:aor"
      },
      {
-      "lexeme": "lexeme:1sg"
+      "lexeme": "lexeme:1sg.past"
      }
     ]
    },
@@ -5608,7 +5640,7 @@
       "lexeme": "lexeme:aor"
      },
      {
-      "lexeme": "lexeme:2sg"
+      "lexeme": "lexeme:2sg.past"
      }
     ]
    },
@@ -5655,7 +5687,7 @@
       "lexeme": "lexeme:aor"
      },
      {
-      "lexeme": "lexeme:3sg"
+      "lexeme": "lexeme:3sg.past"
      }
     ]
    },
@@ -5796,7 +5828,7 @@
       "lexeme": "lexeme:aor"
      },
      {
-      "lexeme": "lexeme:3pl"
+      "lexeme": "lexeme:3pl.past"
      }
     ]
    },
@@ -5850,9 +5882,13 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "-χᾰρ+ῶ",
+     "form": "-χᾰρ++ῶ",
      "status": "listed",
      "steps": [
+      {
+       "rule": "rule:grc-theme",
+       "branch": "drop"
+      },
       {
        "rule": "rule:grc-accent",
        "branch": "recessive"
@@ -5897,9 +5933,13 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "-χᾰρ+ῇς",
+     "form": "-χᾰρ++ῇς",
      "status": "listed",
      "steps": [
+      {
+       "rule": "rule:grc-theme",
+       "branch": "drop"
+      },
       {
        "rule": "rule:grc-accent",
        "branch": "recessive"
@@ -5944,9 +5984,13 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "-χᾰρ+ῇ",
+     "form": "-χᾰρ++ῇ",
      "status": "listed",
      "steps": [
+      {
+       "rule": "rule:grc-theme",
+       "branch": "drop"
+      },
       {
        "rule": "rule:grc-accent",
        "branch": "recessive"
@@ -5991,9 +6035,13 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "-χᾰρ+ῶμεν",
+     "form": "-χᾰρ+ῶ+μεν",
      "status": "listed",
      "steps": [
+      {
+       "rule": "rule:grc-theme",
+       "branch": "o"
+      },
       {
        "rule": "rule:grc-accent",
        "branch": "recessive"
@@ -6038,7 +6086,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "-χᾰρ+ῆτε",
+     "form": "-χᾰρ+ῆ+τε",
      "status": "listed",
      "steps": [
       {
@@ -6085,9 +6133,13 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "-χᾰρ+ῶσῐ(ν)",
+     "form": "-χᾰρ+ῶ+σῐ(ν)",
      "status": "listed",
      "steps": [
+      {
+       "rule": "rule:grc-theme",
+       "branch": "ou"
+      },
       {
        "rule": "rule:grc-accent",
        "branch": "recessive"
@@ -6125,19 +6177,23 @@
       "lexeme": "lexeme:aor"
      },
      {
-      "lexeme": "lexeme:1sg"
+      "lexeme": "lexeme:1sg.mid.past"
      }
     ]
    },
    "expected": {
     "ok": true,
     "value": {
-     "form": "ᾰ̓φ+ῑ-κ+όμην",
+     "form": "ᾰ̓φ+ῑ-κ+ό+μην",
      "status": "listed",
      "steps": [
       {
        "rule": "rule:grc-augment",
        "branch": "temporal"
+      },
+      {
+       "rule": "rule:grc-theme",
+       "branch": "o"
       },
       {
        "rule": "rule:grc-accent",
@@ -6172,19 +6228,23 @@
       "lexeme": "lexeme:aor"
      },
      {
-      "lexeme": "lexeme:2sg"
+      "lexeme": "lexeme:2sg.mid.past"
      }
     ]
    },
    "expected": {
     "ok": true,
     "value": {
-     "form": "ᾰ̓φ+ῑ́-κ+ου",
+     "form": "ᾰ̓φ+ῑ́-κ++ου",
      "status": "listed",
      "steps": [
       {
        "rule": "rule:grc-augment",
        "branch": "temporal"
+      },
+      {
+       "rule": "rule:grc-theme",
+       "branch": "drop"
       },
       {
        "rule": "rule:grc-accent",
@@ -6220,14 +6280,14 @@
       "lexeme": "lexeme:aor"
      },
      {
-      "lexeme": "lexeme:3sg"
+      "lexeme": "lexeme:3sg.mid.past"
      }
     ]
    },
    "expected": {
     "ok": true,
     "value": {
-     "form": "+ἐ-γέν+ετο",
+     "form": "+ἐ-γέν+ε+το",
      "status": "listed",
      "steps": [
       {
@@ -6267,19 +6327,23 @@
       "lexeme": "lexeme:aor"
      },
      {
-      "lexeme": "lexeme:1pl"
+      "lexeme": "lexeme:1pl.mid"
      }
     ]
    },
    "expected": {
     "ok": true,
     "value": {
-     "form": "ᾰ̓φ+ῑ-κ+όμεθᾰ",
+     "form": "ᾰ̓φ+ῑ-κ+ό+μεθᾰ",
      "status": "listed",
      "steps": [
       {
        "rule": "rule:grc-augment",
        "branch": "temporal"
+      },
+      {
+       "rule": "rule:grc-theme",
+       "branch": "o"
       },
       {
        "rule": "rule:grc-accent",
@@ -6314,14 +6378,14 @@
       "lexeme": "lexeme:aor"
      },
      {
-      "lexeme": "lexeme:2pl"
+      "lexeme": "lexeme:2pl.mid"
      }
     ]
    },
    "expected": {
     "ok": true,
     "value": {
-     "form": "ᾰ̓φ+ῑ́-κ+εσθε",
+     "form": "ᾰ̓φ+ῑ́-κ+ε+σθε",
      "status": "listed",
      "steps": [
       {
@@ -6361,19 +6425,23 @@
       "lexeme": "lexeme:aor"
      },
      {
-      "lexeme": "lexeme:3pl"
+      "lexeme": "lexeme:3pl.mid.past"
      }
     ]
    },
    "expected": {
     "ok": true,
     "value": {
-     "form": "ᾰ̓φ+ῑ́-κ+οντο",
+     "form": "ᾰ̓φ+ῑ́-κ+ο+ντο",
      "status": "listed",
      "steps": [
       {
        "rule": "rule:grc-augment",
        "branch": "temporal"
+      },
+      {
+       "rule": "rule:grc-theme",
+       "branch": "o"
       },
       {
        "rule": "rule:grc-accent",
@@ -6408,16 +6476,20 @@
       "lexeme": "lexeme:aor.sub"
      },
      {
-      "lexeme": "lexeme:1sg"
+      "lexeme": "lexeme:1sg.mid"
      }
     ]
    },
    "expected": {
     "ok": true,
     "value": {
-     "form": "ᾰ̓φ-ῐ́κ+ωμαι",
+     "form": "ᾰ̓φ-ῐ́κ+ω+μαι",
      "status": "listed",
      "steps": [
+      {
+       "rule": "rule:grc-theme",
+       "branch": "o"
+      },
       {
        "rule": "rule:grc-accent",
        "branch": "recessive"
@@ -6451,16 +6523,20 @@
       "lexeme": "lexeme:aor.sub"
      },
      {
-      "lexeme": "lexeme:2sg"
+      "lexeme": "lexeme:2sg.mid"
      }
     ]
    },
    "expected": {
     "ok": true,
     "value": {
-     "form": "ᾰ̓φ-ῐ́κ+ῃ",
+     "form": "ᾰ̓φ-ῐ́κ++ῃ",
      "status": "listed",
      "steps": [
+      {
+       "rule": "rule:grc-theme",
+       "branch": "drop"
+      },
       {
        "rule": "rule:grc-accent",
        "branch": "recessive"
@@ -6494,14 +6570,14 @@
       "lexeme": "lexeme:aor.sub"
      },
      {
-      "lexeme": "lexeme:3sg"
+      "lexeme": "lexeme:3sg.mid"
      }
     ]
    },
    "expected": {
     "ok": true,
     "value": {
-     "form": "ᾰ̓φ-ῐ́κ+ηται",
+     "form": "ᾰ̓φ-ῐ́κ+η+ται",
      "status": "listed",
      "steps": [
       {
@@ -6537,16 +6613,20 @@
       "lexeme": "lexeme:aor.sub"
      },
      {
-      "lexeme": "lexeme:1pl"
+      "lexeme": "lexeme:1pl.mid"
      }
     ]
    },
    "expected": {
     "ok": true,
     "value": {
-     "form": "ᾰ̓φ-ῐκ+ώμεθᾰ",
+     "form": "ᾰ̓φ-ῐκ+ώ+μεθᾰ",
      "status": "listed",
      "steps": [
+      {
+       "rule": "rule:grc-theme",
+       "branch": "o"
+      },
       {
        "rule": "rule:grc-accent",
        "branch": "recessive"
@@ -6580,14 +6660,14 @@
       "lexeme": "lexeme:aor.sub"
      },
      {
-      "lexeme": "lexeme:2pl"
+      "lexeme": "lexeme:2pl.mid"
      }
     ]
    },
    "expected": {
     "ok": true,
     "value": {
-     "form": "ᾰ̓φ-ῐ́κ+ησθε",
+     "form": "ᾰ̓φ-ῐ́κ+η+σθε",
      "status": "listed",
      "steps": [
       {
@@ -6623,16 +6703,20 @@
       "lexeme": "lexeme:aor.sub"
      },
      {
-      "lexeme": "lexeme:3pl"
+      "lexeme": "lexeme:3pl.mid"
      }
     ]
    },
    "expected": {
     "ok": true,
     "value": {
-     "form": "ᾰ̓φ-ῐ́κ+ωνται",
+     "form": "ᾰ̓φ-ῐ́κ+ω+νται",
      "status": "listed",
      "steps": [
+      {
+       "rule": "rule:grc-theme",
+       "branch": "o"
+      },
       {
        "rule": "rule:grc-accent",
        "branch": "recessive"
@@ -6666,19 +6750,23 @@
       "lexeme": "lexeme:aor"
      },
      {
-      "lexeme": "lexeme:1sg"
+      "lexeme": "lexeme:1sg.past"
      }
     ]
    },
    "expected": {
     "ok": true,
     "value": {
-     "form": "+ἔ-σχ+ον",
+     "form": "+ἔ-σχ+ο+ν",
      "status": "listed",
      "steps": [
       {
        "rule": "rule:grc-augment",
        "branch": "syllabic"
+      },
+      {
+       "rule": "rule:grc-theme",
+       "branch": "o"
       },
       {
        "rule": "rule:grc-accent",
@@ -6713,14 +6801,14 @@
       "lexeme": "lexeme:aor"
      },
      {
-      "lexeme": "lexeme:2sg"
+      "lexeme": "lexeme:2sg.past"
      }
     ]
    },
    "expected": {
     "ok": true,
     "value": {
-     "form": "+ἔ-σχ+ες",
+     "form": "+ἔ-σχ+ε+ς",
      "status": "listed",
      "steps": [
       {
@@ -6760,19 +6848,23 @@
       "lexeme": "lexeme:aor"
      },
      {
-      "lexeme": "lexeme:3sg"
+      "lexeme": "lexeme:3sg.past"
      }
     ]
    },
    "expected": {
     "ok": true,
     "value": {
-     "form": "+ἔ-σχ+ε(ν)",
+     "form": "+ἔ-σχ++ε(ν)",
      "status": "listed",
      "steps": [
       {
        "rule": "rule:grc-augment",
        "branch": "syllabic"
+      },
+      {
+       "rule": "rule:grc-theme",
+       "branch": "drop"
       },
       {
        "rule": "rule:grc-accent",
@@ -6814,12 +6906,16 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "+ἔ-σχ+ομεν",
+     "form": "+ἔ-σχ+ο+μεν",
      "status": "listed",
      "steps": [
       {
        "rule": "rule:grc-augment",
        "branch": "syllabic"
+      },
+      {
+       "rule": "rule:grc-theme",
+       "branch": "o"
       },
       {
        "rule": "rule:grc-accent",
@@ -6861,7 +6957,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "+ἔ-σχ+ετε",
+     "form": "+ἔ-σχ+ε+τε",
      "status": "listed",
      "steps": [
       {
@@ -6901,19 +6997,23 @@
       "lexeme": "lexeme:aor"
      },
      {
-      "lexeme": "lexeme:3pl"
+      "lexeme": "lexeme:3pl.past"
      }
     ]
    },
    "expected": {
     "ok": true,
     "value": {
-     "form": "+ἔ-σχ+ον",
+     "form": "+ἔ-σχ+ο+ν",
      "status": "listed",
      "steps": [
       {
        "rule": "rule:grc-augment",
        "branch": "syllabic"
+      },
+      {
+       "rule": "rule:grc-theme",
+       "branch": "o"
       },
       {
        "rule": "rule:grc-accent",
@@ -6955,9 +7055,13 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "-σχ+ῶ",
+     "form": "-σχ++ῶ",
      "status": "listed",
      "steps": [
+      {
+       "rule": "rule:grc-theme",
+       "branch": "drop"
+      },
       {
        "rule": "rule:grc-accent",
        "branch": "recessive"
@@ -6998,9 +7102,13 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "-σχ+ῇς",
+     "form": "-σχ++ῇς",
      "status": "listed",
      "steps": [
+      {
+       "rule": "rule:grc-theme",
+       "branch": "drop"
+      },
       {
        "rule": "rule:grc-accent",
        "branch": "recessive"
@@ -7041,9 +7149,13 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "-σχ+ῇ",
+     "form": "-σχ++ῇ",
      "status": "listed",
      "steps": [
+      {
+       "rule": "rule:grc-theme",
+       "branch": "drop"
+      },
       {
        "rule": "rule:grc-accent",
        "branch": "recessive"
@@ -7084,9 +7196,13 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "-σχ+ῶμεν",
+     "form": "-σχ+ῶ+μεν",
      "status": "listed",
      "steps": [
+      {
+       "rule": "rule:grc-theme",
+       "branch": "o"
+      },
       {
        "rule": "rule:grc-accent",
        "branch": "recessive"
@@ -7127,7 +7243,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "-σχ+ῆτε",
+     "form": "-σχ+ῆ+τε",
      "status": "listed",
      "steps": [
       {
@@ -7170,9 +7286,13 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "-σχ+ῶσῐ(ν)",
+     "form": "-σχ+ῶ+σῐ(ν)",
      "status": "listed",
      "steps": [
+      {
+       "rule": "rule:grc-theme",
+       "branch": "ou"
+      },
       {
        "rule": "rule:grc-accent",
        "branch": "recessive"
@@ -7206,7 +7326,7 @@
       "lexeme": "lexeme:aor"
      },
      {
-      "lexeme": "lexeme:1sg"
+      "lexeme": "lexeme:1sg.past"
      }
     ]
    },
@@ -7257,14 +7377,14 @@
       "lexeme": "lexeme:aor"
      },
      {
-      "lexeme": "lexeme:2sg"
+      "lexeme": "lexeme:2sg.past"
      }
     ]
    },
    "expected": {
     "ok": true,
     "value": {
-     "form": "περῐ+έ-μειν+ᾰς",
+     "form": "περῐ+έ-μειν+ᾰ+ς",
      "status": "given",
      "steps": [
       {
@@ -7308,14 +7428,14 @@
       "lexeme": "lexeme:aor"
      },
      {
-      "lexeme": "lexeme:3sg"
+      "lexeme": "lexeme:3sg.past"
      }
     ]
    },
    "expected": {
     "ok": true,
     "value": {
-     "form": "περῐ+έ-μειν+ε(ν)",
+     "form": "περῐ+έ-μειν++ε(ν)",
      "status": "given",
      "steps": [
       {
@@ -7325,6 +7445,10 @@
       {
        "rule": "rule:grc-liquid-aorist",
        "branch": "lengthening"
+      },
+      {
+       "rule": "rule:grc-theme",
+       "branch": "alpha"
       },
       {
        "rule": "rule:grc-accent",
@@ -7366,7 +7490,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "περῐ+ε-μείν+ᾰμεν",
+     "form": "περῐ+ε-μείν+ᾰ+μεν",
      "status": "given",
      "steps": [
       {
@@ -7413,7 +7537,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "περῐ+ε-μείν+ᾰτε",
+     "form": "περῐ+ε-μείν+ᾰ+τε",
      "status": "given",
      "steps": [
       {
@@ -7453,14 +7577,14 @@
       "lexeme": "lexeme:aor"
      },
      {
-      "lexeme": "lexeme:3pl"
+      "lexeme": "lexeme:3pl.past"
      }
     ]
    },
    "expected": {
     "ok": true,
     "value": {
-     "form": "περῐ+έ-μειν+ᾰν",
+     "form": "περῐ+έ-μειν+ᾰ+ν",
      "status": "given",
      "steps": [
       {
@@ -7511,12 +7635,16 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "περῐ-μείν+ω",
+     "form": "περῐ-μείν++ω",
      "status": "given",
      "steps": [
       {
        "rule": "rule:grc-liquid-aorist",
        "branch": "lengthening"
+      },
+      {
+       "rule": "rule:grc-theme",
+       "branch": "drop"
       }
      ],
      "morphs": [
@@ -7568,12 +7696,16 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "περῐ-μείν+ῃς",
+     "form": "περῐ-μείν++ῃς",
      "status": "given",
      "steps": [
       {
        "rule": "rule:grc-liquid-aorist",
        "branch": "lengthening"
+      },
+      {
+       "rule": "rule:grc-theme",
+       "branch": "drop"
       }
      ],
      "morphs": [
@@ -7625,12 +7757,16 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "περῐ-μείν+ῃ",
+     "form": "περῐ-μείν++ῃ",
      "status": "given",
      "steps": [
       {
        "rule": "rule:grc-liquid-aorist",
        "branch": "lengthening"
+      },
+      {
+       "rule": "rule:grc-theme",
+       "branch": "drop"
       }
      ],
      "morphs": [
@@ -7682,12 +7818,16 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "περῐ-μείν+ωμεν",
+     "form": "περῐ-μείν+ω+μεν",
      "status": "given",
      "steps": [
       {
        "rule": "rule:grc-liquid-aorist",
        "branch": "lengthening"
+      },
+      {
+       "rule": "rule:grc-theme",
+       "branch": "o"
       }
      ],
      "morphs": [
@@ -7697,7 +7837,7 @@
       },
       {
        "lexeme": "lexeme:aor.sub",
-       "written": false
+       "written": true
       },
       {
        "lexeme": "lexeme:1pl",
@@ -7739,7 +7879,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "περῐ-μείν+ητε",
+     "form": "περῐ-μείν+η+τε",
      "status": "given",
      "steps": [
       {
@@ -7754,7 +7894,7 @@
       },
       {
        "lexeme": "lexeme:aor.sub",
-       "written": false
+       "written": true
       },
       {
        "lexeme": "lexeme:2pl",
@@ -7796,12 +7936,16 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "περῐ-μείν+ωσῐ(ν)",
+     "form": "περῐ-μείν+ω+σῐ(ν)",
      "status": "given",
      "steps": [
       {
        "rule": "rule:grc-liquid-aorist",
        "branch": "lengthening"
+      },
+      {
+       "rule": "rule:grc-theme",
+       "branch": "ou"
       }
      ],
      "morphs": [
@@ -7811,7 +7955,7 @@
       },
       {
        "lexeme": "lexeme:aor.sub",
-       "written": false
+       "written": true
       },
       {
        "lexeme": "lexeme:3pl",
@@ -7846,14 +7990,14 @@
       "lexeme": "lexeme:aor"
      },
      {
-      "lexeme": "lexeme:3sg"
+      "lexeme": "lexeme:3sg.mid.past"
      }
     ]
    },
    "expected": {
     "ok": true,
     "value": {
-     "form": "δῐ+ῃ-τή+σ+ᾰτο",
+     "form": "δῐ+ῃ-τή+σᾰ+το",
      "status": "given",
      "steps": [
       {
@@ -7896,14 +8040,14 @@
       "lexeme": "lexeme:aor"
      },
      {
-      "lexeme": "lexeme:1sg"
+      "lexeme": "lexeme:1sg.mid.past"
      }
     ]
    },
    "expected": {
     "ok": true,
     "value": {
-     "form": "δῐ+ῃ-τη+σ+ᾰ́μην",
+     "form": "δῐ+ῃ-τη+σᾰ́+μην",
      "status": "given",
      "steps": [
       {
@@ -7946,7 +8090,7 @@
       "lexeme": "lexeme:aor"
      },
      {
-      "lexeme": "lexeme:2sg"
+      "lexeme": "lexeme:2sg.mid.past"
      }
     ]
    },
@@ -7963,6 +8107,10 @@
       {
        "rule": "rule:grc-contract-length",
        "branch": "long"
+      },
+      {
+       "rule": "rule:grc-theme",
+       "branch": "alpha"
       },
       {
        "rule": "rule:grc-accent",
@@ -7996,14 +8144,14 @@
       "lexeme": "lexeme:aor"
      },
      {
-      "lexeme": "lexeme:3sg"
+      "lexeme": "lexeme:3sg.mid.past"
      }
     ]
    },
    "expected": {
     "ok": true,
     "value": {
-     "form": "δῐ+ῃ-τή+σ+ᾰτο",
+     "form": "δῐ+ῃ-τή+σᾰ+το",
      "status": "given",
      "steps": [
       {
@@ -8046,14 +8194,14 @@
       "lexeme": "lexeme:aor"
      },
      {
-      "lexeme": "lexeme:1pl"
+      "lexeme": "lexeme:1pl.mid"
      }
     ]
    },
    "expected": {
     "ok": true,
     "value": {
-     "form": "δῐ+ῃ-τη+σ+ᾰ́μεθᾰ",
+     "form": "δῐ+ῃ-τη+σᾰ́+μεθᾰ",
      "status": "given",
      "steps": [
       {
@@ -8096,14 +8244,14 @@
       "lexeme": "lexeme:aor"
      },
      {
-      "lexeme": "lexeme:2pl"
+      "lexeme": "lexeme:2pl.mid"
      }
     ]
    },
    "expected": {
     "ok": true,
     "value": {
-     "form": "δῐ+ῃ-τή+σ+ᾰσθε",
+     "form": "δῐ+ῃ-τή+σᾰ+σθε",
      "status": "given",
      "steps": [
       {
@@ -8146,14 +8294,14 @@
       "lexeme": "lexeme:aor"
      },
      {
-      "lexeme": "lexeme:3pl"
+      "lexeme": "lexeme:3pl.mid.past"
      }
     ]
    },
    "expected": {
     "ok": true,
     "value": {
-     "form": "δῐ+ῃ-τή+σ+ᾰντο",
+     "form": "δῐ+ῃ-τή+σᾰ+ντο",
      "status": "given",
      "steps": [
       {
@@ -8196,19 +8344,23 @@
       "lexeme": "lexeme:aor.sub"
      },
      {
-      "lexeme": "lexeme:1sg"
+      "lexeme": "lexeme:1sg.mid"
      }
     ]
    },
    "expected": {
     "ok": true,
     "value": {
-     "form": "δῐ-αιτή+σ+ωμαι",
+     "form": "δῐ-αιτή+σω+μαι",
      "status": "given",
      "steps": [
       {
        "rule": "rule:grc-contract-length",
        "branch": "long"
+      },
+      {
+       "rule": "rule:grc-theme",
+       "branch": "o"
       },
       {
        "rule": "rule:grc-accent",
@@ -8242,7 +8394,7 @@
       "lexeme": "lexeme:aor.sub"
      },
      {
-      "lexeme": "lexeme:2sg"
+      "lexeme": "lexeme:2sg.mid"
      }
     ]
    },
@@ -8255,6 +8407,10 @@
       {
        "rule": "rule:grc-contract-length",
        "branch": "long"
+      },
+      {
+       "rule": "rule:grc-theme",
+       "branch": "drop"
       },
       {
        "rule": "rule:grc-accent",
@@ -8288,14 +8444,14 @@
       "lexeme": "lexeme:aor.sub"
      },
      {
-      "lexeme": "lexeme:3sg"
+      "lexeme": "lexeme:3sg.mid"
      }
     ]
    },
    "expected": {
     "ok": true,
     "value": {
-     "form": "δῐ-αιτή+σ+ηται",
+     "form": "δῐ-αιτή+ση+ται",
      "status": "given",
      "steps": [
       {
@@ -8334,19 +8490,23 @@
       "lexeme": "lexeme:aor.sub"
      },
      {
-      "lexeme": "lexeme:1pl"
+      "lexeme": "lexeme:1pl.mid"
      }
     ]
    },
    "expected": {
     "ok": true,
     "value": {
-     "form": "δῐ-αιτη+σ+ώμεθᾰ",
+     "form": "δῐ-αιτη+σώ+μεθᾰ",
      "status": "given",
      "steps": [
       {
        "rule": "rule:grc-contract-length",
        "branch": "long"
+      },
+      {
+       "rule": "rule:grc-theme",
+       "branch": "o"
       },
       {
        "rule": "rule:grc-accent",
@@ -8380,14 +8540,14 @@
       "lexeme": "lexeme:aor.sub"
      },
      {
-      "lexeme": "lexeme:2pl"
+      "lexeme": "lexeme:2pl.mid"
      }
     ]
    },
    "expected": {
     "ok": true,
     "value": {
-     "form": "δῐ-αιτή+σ+ησθε",
+     "form": "δῐ-αιτή+ση+σθε",
      "status": "given",
      "steps": [
       {
@@ -8426,19 +8586,23 @@
       "lexeme": "lexeme:aor.sub"
      },
      {
-      "lexeme": "lexeme:3pl"
+      "lexeme": "lexeme:3pl.mid"
      }
     ]
    },
    "expected": {
     "ok": true,
     "value": {
-     "form": "δῐ-αιτή+σ+ωνται",
+     "form": "δῐ-αιτή+σω+νται",
      "status": "given",
      "steps": [
       {
        "rule": "rule:grc-contract-length",
        "branch": "long"
+      },
+      {
+       "rule": "rule:grc-theme",
+       "branch": "o"
       },
       {
        "rule": "rule:grc-accent",
@@ -8479,7 +8643,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "-ᾰ̓μελή+σ+ητε",
+     "form": "-ᾰ̓μελή+ση+τε",
      "status": "given",
      "steps": [
       {
@@ -8518,14 +8682,14 @@
       "lexeme": "lexeme:aor"
      },
      {
-      "lexeme": "lexeme:1sg"
+      "lexeme": "lexeme:1sg.past"
      }
     ]
    },
    "expected": {
     "ok": true,
     "value": {
-     "form": "+ἤ-κου+σ+ᾰ",
+     "form": "+ἤ-κου+σᾰ",
      "status": "given",
      "steps": [
       {
@@ -8564,14 +8728,14 @@
       "lexeme": "lexeme:aor"
      },
      {
-      "lexeme": "lexeme:2sg"
+      "lexeme": "lexeme:2sg.past"
      }
     ]
    },
    "expected": {
     "ok": true,
     "value": {
-     "form": "+ἤ-κου+σ+ᾰς",
+     "form": "+ἤ-κου+σᾰ+ς",
      "status": "given",
      "steps": [
       {
@@ -8610,7 +8774,7 @@
       "lexeme": "lexeme:aor"
      },
      {
-      "lexeme": "lexeme:3sg"
+      "lexeme": "lexeme:3sg.past"
      }
     ]
    },
@@ -8623,6 +8787,10 @@
       {
        "rule": "rule:grc-augment",
        "branch": "temporal"
+      },
+      {
+       "rule": "rule:grc-theme",
+       "branch": "alpha"
       },
       {
        "rule": "rule:grc-accent",
@@ -8663,7 +8831,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "+ἠ-κού+σ+ᾰμεν",
+     "form": "+ἠ-κού+σᾰ+μεν",
      "status": "given",
      "steps": [
       {
@@ -8705,7 +8873,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "+ἠ-κού+σ+ᾰτε",
+     "form": "+ἠ-κού+σᾰ+τε",
      "status": "given",
      "steps": [
       {
@@ -8740,14 +8908,14 @@
       "lexeme": "lexeme:aor"
      },
      {
-      "lexeme": "lexeme:3pl"
+      "lexeme": "lexeme:3pl.past"
      }
     ]
    },
    "expected": {
     "ok": true,
     "value": {
-     "form": "+ἤ-κου+σ+ᾰν",
+     "form": "+ἤ-κου+σᾰ+ν",
      "status": "given",
      "steps": [
       {
@@ -8795,7 +8963,12 @@
     "value": {
      "form": "-ᾰ̓κού+σ+ω",
      "status": "given",
-     "steps": [],
+     "steps": [
+      {
+       "rule": "rule:grc-theme",
+       "branch": "drop"
+      }
+     ],
      "feats": {
       "Mood": "Sub",
       "Tense": "Past",
@@ -8832,7 +9005,12 @@
     "value": {
      "form": "-ᾰ̓κού+σ+ῃς",
      "status": "given",
-     "steps": [],
+     "steps": [
+      {
+       "rule": "rule:grc-theme",
+       "branch": "drop"
+      }
+     ],
      "feats": {
       "Mood": "Sub",
       "Tense": "Past",
@@ -8869,7 +9047,12 @@
     "value": {
      "form": "-ᾰ̓κού+σ+ῃ",
      "status": "given",
-     "steps": [],
+     "steps": [
+      {
+       "rule": "rule:grc-theme",
+       "branch": "drop"
+      }
+     ],
      "feats": {
       "Mood": "Sub",
       "Tense": "Past",
@@ -8904,9 +9087,14 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "-ᾰ̓κού+σ+ωμεν",
+     "form": "-ᾰ̓κού+σω+μεν",
      "status": "given",
-     "steps": [],
+     "steps": [
+      {
+       "rule": "rule:grc-theme",
+       "branch": "o"
+      }
+     ],
      "feats": {
       "Mood": "Sub",
       "Tense": "Past",
@@ -8941,7 +9129,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "-ᾰ̓μελή+σ+ητε",
+     "form": "-ᾰ̓μελή+ση+τε",
      "status": "given",
      "steps": [
       {
@@ -8987,9 +9175,14 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "-ᾰ̓κού+σ+ωσῐ(ν)",
+     "form": "-ᾰ̓κού+σω+σῐ(ν)",
      "status": "given",
-     "steps": [],
+     "steps": [
+      {
+       "rule": "rule:grc-theme",
+       "branch": "ou"
+      }
+     ],
      "feats": {
       "Mood": "Sub",
       "Tense": "Past",
@@ -9017,19 +9210,23 @@
       "lexeme": "lexeme:fut"
      },
      {
-      "lexeme": "lexeme:1sg"
+      "lexeme": "lexeme:1sg.mid"
      }
     ]
    },
    "expected": {
     "ok": true,
     "value": {
-     "form": "-βᾰδῐ++οῦμαι",
+     "form": "-βᾰδῐ+οῦ+μαι",
      "status": "given",
      "steps": [
       {
        "rule": "rule:grc-attic-future",
        "branch": "iz"
+      },
+      {
+       "rule": "rule:grc-theme",
+       "branch": "o"
       },
       {
        "rule": "rule:grc-accent",
@@ -9047,10 +9244,10 @@
       },
       {
        "lexeme": "lexeme:fut",
-       "written": false
+       "written": true
       },
       {
-       "lexeme": "lexeme:1sg",
+       "lexeme": "lexeme:1sg.mid",
        "written": true
       }
      ],
@@ -9081,7 +9278,7 @@
       "lexeme": "lexeme:fut"
      },
      {
-      "lexeme": "lexeme:2sg"
+      "lexeme": "lexeme:2sg.mid"
      }
     ]
    },
@@ -9094,6 +9291,10 @@
       {
        "rule": "rule:grc-attic-future",
        "branch": "iz"
+      },
+      {
+       "rule": "rule:grc-theme",
+       "branch": "drop"
       },
       {
        "rule": "rule:grc-accent",
@@ -9114,7 +9315,7 @@
        "written": false
       },
       {
-       "lexeme": "lexeme:2sg",
+       "lexeme": "lexeme:2sg.mid",
        "written": true
       }
      ],
@@ -9145,14 +9346,14 @@
       "lexeme": "lexeme:fut"
      },
      {
-      "lexeme": "lexeme:3sg"
+      "lexeme": "lexeme:3sg.mid"
      }
     ]
    },
    "expected": {
     "ok": true,
     "value": {
-     "form": "-βᾰδῐ++εῖται",
+     "form": "-βᾰδῐ+εῖ+ται",
      "status": "given",
      "steps": [
       {
@@ -9175,10 +9376,10 @@
       },
       {
        "lexeme": "lexeme:fut",
-       "written": false
+       "written": true
       },
       {
-       "lexeme": "lexeme:3sg",
+       "lexeme": "lexeme:3sg.mid",
        "written": true
       }
      ],
@@ -9209,19 +9410,23 @@
       "lexeme": "lexeme:fut"
      },
      {
-      "lexeme": "lexeme:1pl"
+      "lexeme": "lexeme:1pl.mid"
      }
     ]
    },
    "expected": {
     "ok": true,
     "value": {
-     "form": "-βᾰδῐ++ούμεθᾰ",
+     "form": "-βᾰδῐ+ού+μεθᾰ",
      "status": "given",
      "steps": [
       {
        "rule": "rule:grc-attic-future",
        "branch": "iz"
+      },
+      {
+       "rule": "rule:grc-theme",
+       "branch": "o"
       },
       {
        "rule": "rule:grc-accent",
@@ -9239,10 +9444,10 @@
       },
       {
        "lexeme": "lexeme:fut",
-       "written": false
+       "written": true
       },
       {
-       "lexeme": "lexeme:1pl",
+       "lexeme": "lexeme:1pl.mid",
        "written": true
       }
      ],
@@ -9273,14 +9478,14 @@
       "lexeme": "lexeme:fut"
      },
      {
-      "lexeme": "lexeme:2pl"
+      "lexeme": "lexeme:2pl.mid"
      }
     ]
    },
    "expected": {
     "ok": true,
     "value": {
-     "form": "-βᾰδῐ++εῖσθε",
+     "form": "-βᾰδῐ+εῖ+σθε",
      "status": "given",
      "steps": [
       {
@@ -9303,10 +9508,10 @@
       },
       {
        "lexeme": "lexeme:fut",
-       "written": false
+       "written": true
       },
       {
-       "lexeme": "lexeme:2pl",
+       "lexeme": "lexeme:2pl.mid",
        "written": true
       }
      ],
@@ -9337,19 +9542,23 @@
       "lexeme": "lexeme:fut"
      },
      {
-      "lexeme": "lexeme:3pl"
+      "lexeme": "lexeme:3pl.mid"
      }
     ]
    },
    "expected": {
     "ok": true,
     "value": {
-     "form": "-βᾰδῐ++οῦνται",
+     "form": "-βᾰδῐ+οῦ+νται",
      "status": "given",
      "steps": [
       {
        "rule": "rule:grc-attic-future",
        "branch": "iz"
+      },
+      {
+       "rule": "rule:grc-theme",
+       "branch": "o"
       },
       {
        "rule": "rule:grc-accent",
@@ -9367,10 +9576,10 @@
       },
       {
        "lexeme": "lexeme:fut",
-       "written": false
+       "written": true
       },
       {
-       "lexeme": "lexeme:3pl",
+       "lexeme": "lexeme:3pl.mid",
        "written": true
       }
      ],
@@ -9414,6 +9623,10 @@
       {
        "rule": "rule:grc-attic-future",
        "branch": "iz"
+      },
+      {
+       "rule": "rule:grc-theme",
+       "branch": "drop"
       },
       {
        "rule": "rule:grc-accent",
@@ -9480,6 +9693,10 @@
        "branch": "iz"
       },
       {
+       "rule": "rule:grc-theme",
+       "branch": "drop"
+      },
+      {
        "rule": "rule:grc-accent",
        "branch": "recessive"
       },
@@ -9544,6 +9761,10 @@
        "branch": "iz"
       },
       {
+       "rule": "rule:grc-theme",
+       "branch": "drop"
+      },
+      {
        "rule": "rule:grc-accent",
        "branch": "recessive"
       },
@@ -9600,9 +9821,13 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "περῐ-μεν++οῦμεν",
+     "form": "περῐ-μεν+οῦ+μεν",
      "status": "given",
      "steps": [
+      {
+       "rule": "rule:grc-theme",
+       "branch": "o"
+      },
       {
        "rule": "rule:grc-accent",
        "branch": "recessive"
@@ -9619,7 +9844,7 @@
       },
       {
        "lexeme": "lexeme:fut",
-       "written": false
+       "written": true
       },
       {
        "lexeme": "lexeme:1pl",
@@ -9660,7 +9885,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "-ἑλληνῐ++εῖτε",
+     "form": "-ἑλληνῐ+εῖ+τε",
      "status": "given",
      "steps": [
       {
@@ -9683,7 +9908,7 @@
       },
       {
        "lexeme": "lexeme:fut",
-       "written": false
+       "written": true
       },
       {
        "lexeme": "lexeme:2pl",
@@ -9724,12 +9949,16 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "-ἑλληνῐ++οῦσῐ(ν)",
+     "form": "-ἑλληνῐ+οῦ+σῐ(ν)",
      "status": "given",
      "steps": [
       {
        "rule": "rule:grc-attic-future",
        "branch": "iz"
+      },
+      {
+       "rule": "rule:grc-theme",
+       "branch": "ou"
       },
       {
        "rule": "rule:grc-accent",
@@ -9747,7 +9976,7 @@
       },
       {
        "lexeme": "lexeme:fut",
-       "written": false
+       "written": true
       },
       {
        "lexeme": "lexeme:3pl",
@@ -9781,14 +10010,14 @@
       "lexeme": "lexeme:fut"
      },
      {
-      "lexeme": "lexeme:3sg"
+      "lexeme": "lexeme:3sg.mid"
      }
     ]
    },
    "expected": {
     "ok": true,
     "value": {
-     "form": "ᾰ̓φ-ῑ́+ξ+εται",
+     "form": "ᾰ̓φ-ῑ́+ξε+ται",
      "status": "listed",
      "steps": [
       {
@@ -9828,19 +10057,23 @@
       "lexeme": "lexeme:fut"
      },
      {
-      "lexeme": "lexeme:1sg"
+      "lexeme": "lexeme:1sg.mid"
      }
     ]
    },
    "expected": {
     "ok": true,
     "value": {
-     "form": "ᾰ̓φ-ῑ́+ξ+ομαι",
+     "form": "ᾰ̓φ-ῑ́+ξο+μαι",
      "status": "listed",
      "steps": [
       {
        "rule": "rule:grc-sigma",
        "branch": "velar"
+      },
+      {
+       "rule": "rule:grc-theme",
+       "branch": "o"
       },
       {
        "rule": "rule:grc-accent",
@@ -9875,7 +10108,7 @@
       "lexeme": "lexeme:fut"
      },
      {
-      "lexeme": "lexeme:2sg"
+      "lexeme": "lexeme:2sg.mid"
      }
     ]
    },
@@ -9888,6 +10121,10 @@
       {
        "rule": "rule:grc-sigma",
        "branch": "velar"
+      },
+      {
+       "rule": "rule:grc-theme",
+       "branch": "drop"
       },
       {
        "rule": "rule:grc-accent",
@@ -9922,14 +10159,14 @@
       "lexeme": "lexeme:fut"
      },
      {
-      "lexeme": "lexeme:3sg"
+      "lexeme": "lexeme:3sg.mid"
      }
     ]
    },
    "expected": {
     "ok": true,
     "value": {
-     "form": "ᾰ̓φ-ῑ́+ξ+εται",
+     "form": "ᾰ̓φ-ῑ́+ξε+ται",
      "status": "listed",
      "steps": [
       {
@@ -9969,19 +10206,23 @@
       "lexeme": "lexeme:fut"
      },
      {
-      "lexeme": "lexeme:1pl"
+      "lexeme": "lexeme:1pl.mid"
      }
     ]
    },
    "expected": {
     "ok": true,
     "value": {
-     "form": "ᾰ̓φ-ῑ+ξ+όμεθᾰ",
+     "form": "ᾰ̓φ-ῑ+ξό+μεθᾰ",
      "status": "listed",
      "steps": [
       {
        "rule": "rule:grc-sigma",
        "branch": "velar"
+      },
+      {
+       "rule": "rule:grc-theme",
+       "branch": "o"
       },
       {
        "rule": "rule:grc-accent",
@@ -10016,14 +10257,14 @@
       "lexeme": "lexeme:fut"
      },
      {
-      "lexeme": "lexeme:2pl"
+      "lexeme": "lexeme:2pl.mid"
      }
     ]
    },
    "expected": {
     "ok": true,
     "value": {
-     "form": "ᾰ̓φ-ῑ́+ξ+εσθε",
+     "form": "ᾰ̓φ-ῑ́+ξε+σθε",
      "status": "listed",
      "steps": [
       {
@@ -10063,19 +10304,23 @@
       "lexeme": "lexeme:fut"
      },
      {
-      "lexeme": "lexeme:3pl"
+      "lexeme": "lexeme:3pl.mid"
      }
     ]
    },
    "expected": {
     "ok": true,
     "value": {
-     "form": "ᾰ̓φ-ῑ́+ξ+ονται",
+     "form": "ᾰ̓φ-ῑ́+ξο+νται",
      "status": "listed",
      "steps": [
       {
        "rule": "rule:grc-sigma",
        "branch": "velar"
+      },
+      {
+       "rule": "rule:grc-theme",
+       "branch": "o"
       },
       {
        "rule": "rule:grc-accent",
@@ -10110,14 +10355,14 @@
       "lexeme": "lexeme:fut"
      },
      {
-      "lexeme": "lexeme:3sg"
+      "lexeme": "lexeme:3sg.mid"
      }
     ]
    },
    "expected": {
     "ok": true,
     "value": {
-     "form": "-ᾰ̓κού+σ+εται",
+     "form": "-ᾰ̓κού+σε+ται",
      "status": "given",
      "steps": [],
      "feats": {
@@ -10147,16 +10392,21 @@
       "lexeme": "lexeme:fut"
      },
      {
-      "lexeme": "lexeme:1sg"
+      "lexeme": "lexeme:1sg.mid"
      }
     ]
    },
    "expected": {
     "ok": true,
     "value": {
-     "form": "-ᾰ̓κού+σ+ομαι",
+     "form": "-ᾰ̓κού+σο+μαι",
      "status": "given",
-     "steps": [],
+     "steps": [
+      {
+       "rule": "rule:grc-theme",
+       "branch": "o"
+      }
+     ],
      "feats": {
       "Mood": "Ind",
       "Tense": "Fut",
@@ -10184,7 +10434,7 @@
       "lexeme": "lexeme:fut"
      },
      {
-      "lexeme": "lexeme:2sg"
+      "lexeme": "lexeme:2sg.mid"
      }
     ]
    },
@@ -10193,7 +10443,12 @@
     "value": {
      "form": "-ᾰ̓κού+σ+ῃ",
      "status": "given",
-     "steps": [],
+     "steps": [
+      {
+       "rule": "rule:grc-theme",
+       "branch": "drop"
+      }
+     ],
      "feats": {
       "Mood": "Ind",
       "Tense": "Fut",
@@ -10221,14 +10476,14 @@
       "lexeme": "lexeme:fut"
      },
      {
-      "lexeme": "lexeme:3sg"
+      "lexeme": "lexeme:3sg.mid"
      }
     ]
    },
    "expected": {
     "ok": true,
     "value": {
-     "form": "-ᾰ̓κού+σ+εται",
+     "form": "-ᾰ̓κού+σε+ται",
      "status": "given",
      "steps": [],
      "feats": {
@@ -10258,16 +10513,20 @@
       "lexeme": "lexeme:fut"
      },
      {
-      "lexeme": "lexeme:1pl"
+      "lexeme": "lexeme:1pl.mid"
      }
     ]
    },
    "expected": {
     "ok": true,
     "value": {
-     "form": "-ᾰ̓κου+σ+όμεθᾰ",
+     "form": "-ᾰ̓κου+σό+μεθᾰ",
      "status": "given",
      "steps": [
+      {
+       "rule": "rule:grc-theme",
+       "branch": "o"
+      },
       {
        "rule": "rule:grc-accent",
        "branch": "recessive"
@@ -10300,14 +10559,14 @@
       "lexeme": "lexeme:fut"
      },
      {
-      "lexeme": "lexeme:2pl"
+      "lexeme": "lexeme:2pl.mid"
      }
     ]
    },
    "expected": {
     "ok": true,
     "value": {
-     "form": "-ᾰ̓κού+σ+εσθε",
+     "form": "-ᾰ̓κού+σε+σθε",
      "status": "given",
      "steps": [],
      "feats": {
@@ -10337,16 +10596,21 @@
       "lexeme": "lexeme:fut"
      },
      {
-      "lexeme": "lexeme:3pl"
+      "lexeme": "lexeme:3pl.mid"
      }
     ]
    },
    "expected": {
     "ok": true,
     "value": {
-     "form": "-ᾰ̓κού+σ+ονται",
+     "form": "-ᾰ̓κού+σο+νται",
      "status": "given",
-     "steps": [],
+     "steps": [
+      {
+       "rule": "rule:grc-theme",
+       "branch": "o"
+      }
+     ],
      "feats": {
       "Mood": "Ind",
       "Tense": "Fut",
@@ -10387,6 +10651,10 @@
       {
        "rule": "rule:grc-contract-length",
        "branch": "long"
+      },
+      {
+       "rule": "rule:grc-theme",
+       "branch": "drop"
       },
       {
        "rule": "rule:grc-accent",
@@ -10435,6 +10703,10 @@
        "branch": "long"
       },
       {
+       "rule": "rule:grc-theme",
+       "branch": "drop"
+      },
+      {
        "rule": "rule:grc-accent",
        "branch": "recessive"
       }
@@ -10479,6 +10751,10 @@
       {
        "rule": "rule:grc-contract-length",
        "branch": "long"
+      },
+      {
+       "rule": "rule:grc-theme",
+       "branch": "drop"
       },
       {
        "rule": "rule:grc-accent",
@@ -10527,6 +10803,10 @@
        "branch": "long"
       },
       {
+       "rule": "rule:grc-theme",
+       "branch": "drop"
+      },
+      {
        "rule": "rule:grc-accent",
        "branch": "recessive"
       }
@@ -10565,12 +10845,16 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "-ᾰ̓μελή+σ+ομεν",
+     "form": "-ᾰ̓μελή+σο+μεν",
      "status": "given",
      "steps": [
       {
        "rule": "rule:grc-contract-length",
        "branch": "long"
+      },
+      {
+       "rule": "rule:grc-theme",
+       "branch": "o"
       },
       {
        "rule": "rule:grc-accent",
@@ -10611,7 +10895,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "-ᾰ̓μελή+σ+ετε",
+     "form": "-ᾰ̓μελή+σε+τε",
      "status": "given",
      "steps": [
       {
@@ -10657,12 +10941,16 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "-ᾰ̓μελή+σ+ουσῐ(ν)",
+     "form": "-ᾰ̓μελή+σου+σῐ(ν)",
      "status": "given",
      "steps": [
       {
        "rule": "rule:grc-contract-length",
        "branch": "long"
+      },
+      {
+       "rule": "rule:grc-theme",
+       "branch": "ou"
       },
       {
        "rule": "rule:grc-accent",
@@ -10696,16 +10984,21 @@
       "lexeme": "lexeme:pres"
      },
      {
-      "lexeme": "lexeme:1sg"
+      "lexeme": "lexeme:1sg.mid"
      }
     ]
    },
    "expected": {
     "ok": true,
     "value": {
-     "form": "-πορεύ+ομαι",
+     "form": "-πορεύ+ο+μαι",
      "status": "given",
-     "steps": [],
+     "steps": [
+      {
+       "rule": "rule:grc-theme",
+       "branch": "o"
+      }
+     ],
      "feats": {
       "Mood": "Ind",
       "Tense": "Pres",
@@ -10733,16 +11026,21 @@
       "lexeme": "lexeme:pres"
      },
      {
-      "lexeme": "lexeme:2sg"
+      "lexeme": "lexeme:2sg.mid"
      }
     ]
    },
    "expected": {
     "ok": true,
     "value": {
-     "form": "-πορεύ+ῃ",
+     "form": "-πορεύ++ῃ",
      "status": "given",
-     "steps": [],
+     "steps": [
+      {
+       "rule": "rule:grc-theme",
+       "branch": "drop"
+      }
+     ],
      "feats": {
       "Mood": "Ind",
       "Tense": "Pres",
@@ -10770,14 +11068,14 @@
       "lexeme": "lexeme:pres"
      },
      {
-      "lexeme": "lexeme:3sg"
+      "lexeme": "lexeme:3sg.mid"
      }
     ]
    },
    "expected": {
     "ok": true,
     "value": {
-     "form": "-πορεύ+εται",
+     "form": "-πορεύ+ε+ται",
      "status": "given",
      "steps": [],
      "feats": {
@@ -10807,16 +11105,20 @@
       "lexeme": "lexeme:pres"
      },
      {
-      "lexeme": "lexeme:1pl"
+      "lexeme": "lexeme:1pl.mid"
      }
     ]
    },
    "expected": {
     "ok": true,
     "value": {
-     "form": "ᾰ̓φ-ῑκν+ούμεθᾰ",
+     "form": "ᾰ̓φ-ῑκν+ού+μεθᾰ",
      "status": "given",
      "steps": [
+      {
+       "rule": "rule:grc-theme",
+       "branch": "o"
+      },
       {
        "rule": "rule:grc-accent",
        "branch": "recessive"
@@ -10853,14 +11155,14 @@
       "lexeme": "lexeme:pres"
      },
      {
-      "lexeme": "lexeme:2pl"
+      "lexeme": "lexeme:2pl.mid"
      }
     ]
    },
    "expected": {
     "ok": true,
     "value": {
-     "form": "ᾰ̓φ-ῑκν+εῖσθε",
+     "form": "ᾰ̓φ-ῑκν+εῖ+σθε",
      "status": "given",
      "steps": [
       {
@@ -10895,16 +11197,21 @@
       "lexeme": "lexeme:pres"
      },
      {
-      "lexeme": "lexeme:3pl"
+      "lexeme": "lexeme:3pl.mid"
      }
     ]
    },
    "expected": {
     "ok": true,
     "value": {
-     "form": "-γῐ́γν+ονται",
+     "form": "-γῐ́γν+ο+νται",
      "status": "given",
-     "steps": [],
+     "steps": [
+      {
+       "rule": "rule:grc-theme",
+       "branch": "o"
+      }
+     ],
      "feats": {
       "Mood": "Ind",
       "Tense": "Pres",
@@ -10932,19 +11239,21 @@
       "lexeme": "lexeme:pres"
      },
      {
-      "lexeme": "lexeme:mid"
-     },
-     {
-      "lexeme": "lexeme:1sg"
+      "lexeme": "lexeme:1sg.mid"
      }
     ]
    },
    "expected": {
     "ok": true,
     "value": {
-     "form": "-ᾰ̓κού+ομαι",
+     "form": "-ᾰ̓κού+ο+μαι",
      "status": "given",
-     "steps": [],
+     "steps": [
+      {
+       "rule": "rule:grc-theme",
+       "branch": "o"
+      }
+     ],
      "feats": {
       "Mood": "Ind",
       "Tense": "Pres",
@@ -10973,19 +11282,21 @@
       "lexeme": "lexeme:pres"
      },
      {
-      "lexeme": "lexeme:mid"
-     },
-     {
-      "lexeme": "lexeme:2sg"
+      "lexeme": "lexeme:2sg.mid"
      }
     ]
    },
    "expected": {
     "ok": true,
     "value": {
-     "form": "-ᾰ̓κού+ῃ",
+     "form": "-ᾰ̓κού++ῃ",
      "status": "given",
-     "steps": [],
+     "steps": [
+      {
+       "rule": "rule:grc-theme",
+       "branch": "drop"
+      }
+     ],
      "feats": {
       "Mood": "Ind",
       "Tense": "Pres",
@@ -11014,17 +11325,14 @@
       "lexeme": "lexeme:pres"
      },
      {
-      "lexeme": "lexeme:mid"
-     },
-     {
-      "lexeme": "lexeme:3sg"
+      "lexeme": "lexeme:3sg.mid"
      }
     ]
    },
    "expected": {
     "ok": true,
     "value": {
-     "form": "-ᾰ̓κού+εται",
+     "form": "-ᾰ̓κού+ε+ται",
      "status": "given",
      "steps": [],
      "feats": {
@@ -11055,19 +11363,20 @@
       "lexeme": "lexeme:pres"
      },
      {
-      "lexeme": "lexeme:mid"
-     },
-     {
-      "lexeme": "lexeme:1pl"
+      "lexeme": "lexeme:1pl.mid"
      }
     ]
    },
    "expected": {
     "ok": true,
     "value": {
-     "form": "-ᾰ̓κου+όμεθᾰ",
+     "form": "-ᾰ̓κου+ό+μεθᾰ",
      "status": "given",
      "steps": [
+      {
+       "rule": "rule:grc-theme",
+       "branch": "o"
+      },
       {
        "rule": "rule:grc-accent",
        "branch": "recessive"
@@ -11101,17 +11410,14 @@
       "lexeme": "lexeme:pres"
      },
      {
-      "lexeme": "lexeme:mid"
-     },
-     {
-      "lexeme": "lexeme:2pl"
+      "lexeme": "lexeme:2pl.mid"
      }
     ]
    },
    "expected": {
     "ok": true,
     "value": {
-     "form": "-ᾰ̓κού+εσθε",
+     "form": "-ᾰ̓κού+ε+σθε",
      "status": "given",
      "steps": [],
      "feats": {
@@ -11142,19 +11448,21 @@
       "lexeme": "lexeme:pres"
      },
      {
-      "lexeme": "lexeme:mid"
-     },
-     {
-      "lexeme": "lexeme:3pl"
+      "lexeme": "lexeme:3pl.mid"
      }
     ]
    },
    "expected": {
     "ok": true,
     "value": {
-     "form": "-ᾰ̓κού+ονται",
+     "form": "-ᾰ̓κού+ο+νται",
      "status": "given",
-     "steps": [],
+     "steps": [
+      {
+       "rule": "rule:grc-theme",
+       "branch": "o"
+      }
+     ],
      "feats": {
       "Mood": "Ind",
       "Tense": "Pres",
@@ -11190,9 +11498,14 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "-ἔχ+ω",
+     "form": "-ἔχ++ω",
      "status": "given",
-     "steps": [],
+     "steps": [
+      {
+       "rule": "rule:grc-theme",
+       "branch": "drop"
+      }
+     ],
      "feats": {
       "Mood": "Ind",
       "Tense": "Pres",
@@ -11227,9 +11540,14 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "-ἔχ+εις",
+     "form": "-ἔχ++εις",
      "status": "given",
-     "steps": [],
+     "steps": [
+      {
+       "rule": "rule:grc-theme",
+       "branch": "drop"
+      }
+     ],
      "feats": {
       "Mood": "Ind",
       "Tense": "Pres",
@@ -11264,9 +11582,14 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "-ἔχ+ει",
+     "form": "-ἔχ++ει",
      "status": "given",
-     "steps": [],
+     "steps": [
+      {
+       "rule": "rule:grc-theme",
+       "branch": "drop"
+      }
+     ],
      "feats": {
       "Mood": "Ind",
       "Tense": "Pres",
@@ -11301,9 +11624,14 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "-ἑλληνῐ́ζ+ομεν",
+     "form": "-ἑλληνῐ́ζ+ο+μεν",
      "status": "given",
-     "steps": [],
+     "steps": [
+      {
+       "rule": "rule:grc-theme",
+       "branch": "o"
+      }
+     ],
      "feats": {
       "Mood": "Ind",
       "Tense": "Pres",
@@ -11338,7 +11666,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "-ἑλληνῐ́ζ+ετε",
+     "form": "-ἑλληνῐ́ζ+ε+τε",
      "status": "given",
      "steps": [],
      "feats": {
@@ -11375,9 +11703,14 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "-ἑλληνῐ́ζ+ουσῐ(ν)",
+     "form": "-ἑλληνῐ́ζ+ου+σῐ(ν)",
      "status": "given",
-     "steps": [],
+     "steps": [
+      {
+       "rule": "rule:grc-theme",
+       "branch": "ou"
+      }
+     ],
      "feats": {
       "Mood": "Ind",
       "Tense": "Pres",
@@ -11402,7 +11735,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:imp.2sg"
+      "lexeme": "lexeme:imp.2sg.mid"
      }
     ]
    },
@@ -11440,7 +11773,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:imp.2pl"
+      "lexeme": "lexeme:imp.2pl.mid"
      }
     ]
    },
@@ -11549,7 +11882,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:inf"
+      "lexeme": "lexeme:inf.mid"
      }
     ]
    },
@@ -17313,7 +17646,7 @@
       "lexeme": "lexeme:aor"
      },
      {
-      "lexeme": "lexeme:1sg"
+      "lexeme": "lexeme:1sg.past"
      }
     ]
    },
@@ -17364,19 +17697,23 @@
       "lexeme": "lexeme:impf"
      },
      {
-      "lexeme": "lexeme:1sg"
+      "lexeme": "lexeme:1sg.mid.past"
      }
     ]
    },
    "expected": {
     "ok": true,
     "value": {
-     "form": "δῐ+ῃ-τ+ώμην",
+     "form": "δῐ+ῃ-τ+ώ+μην",
      "status": "given",
      "steps": [
       {
        "rule": "rule:grc-augment",
        "branch": "temporal"
+      },
+      {
+       "rule": "rule:grc-theme",
+       "branch": "o"
       },
       {
        "rule": "rule:grc-accent",
@@ -17415,7 +17752,7 @@
       "lexeme": "lexeme:aor"
      },
      {
-      "lexeme": "lexeme:1sg"
+      "lexeme": "lexeme:1sg.past"
      }
     ]
    },
@@ -17528,12 +17865,16 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "-γρᾰ́+ψ+ομεν",
+     "form": "-γρᾰ́+ψο+μεν",
      "status": "given",
      "steps": [
       {
        "rule": "rule:grc-sigma",
        "branch": "labial"
+      },
+      {
+       "rule": "rule:grc-theme",
+       "branch": "o"
       }
      ],
      "feats": {
@@ -17563,19 +17904,23 @@
       "lexeme": "lexeme:fut"
      },
      {
-      "lexeme": "lexeme:1pl"
+      "lexeme": "lexeme:1pl.mid"
      }
     ]
    },
    "expected": {
     "ok": true,
     "value": {
-     "form": "ᾰ̓φ-ῑ+ξ+όμεθᾰ",
+     "form": "ᾰ̓φ-ῑ+ξό+μεθᾰ",
      "status": "listed",
      "steps": [
       {
        "rule": "rule:grc-sigma",
        "branch": "velar"
+      },
+      {
+       "rule": "rule:grc-theme",
+       "branch": "o"
       },
       {
        "rule": "rule:grc-accent",
@@ -17668,7 +18013,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "-ᾰ̓μελή+σ+ητε",
+     "form": "-ᾰ̓μελή+ση+τε",
      "status": "given",
      "steps": [
       {
@@ -18193,9 +18538,13 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "-βο+ῶσῐ(ν)",
+     "form": "-βο+ῶ+σῐ(ν)",
      "status": "given",
      "steps": [
+      {
+       "rule": "rule:grc-theme",
+       "branch": "ou"
+      },
       {
        "rule": "rule:grc-contraction",
        "branch": "a-o"
@@ -18235,9 +18584,13 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "-βο+ᾷ",
+     "form": "-βο++ᾷ",
      "status": "given",
      "steps": [
+      {
+       "rule": "rule:grc-theme",
+       "branch": "drop"
+      },
       {
        "rule": "rule:grc-contraction",
        "branch": "a-ei"
@@ -18319,9 +18672,13 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "-ᾰ̓μελ+εῖ",
+     "form": "-ᾰ̓μελ++εῖ",
      "status": "given",
      "steps": [
+      {
+       "rule": "rule:grc-theme",
+       "branch": "drop"
+      },
       {
        "rule": "rule:grc-contraction",
        "branch": "e-e"
@@ -18416,9 +18773,13 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "-ᾰ̓μελ+ῶ",
+     "form": "-ᾰ̓μελ++ῶ",
      "status": "given",
      "steps": [
+      {
+       "rule": "rule:grc-theme",
+       "branch": "drop"
+      },
       {
        "rule": "rule:grc-contraction",
        "branch": "e-long"
@@ -18560,9 +18921,13 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "-χᾰρ+ῇ",
+     "form": "-χᾰρ++ῇ",
      "status": "listed",
      "steps": [
+      {
+       "rule": "rule:grc-theme",
+       "branch": "drop"
+      },
       {
        "rule": "rule:grc-accent",
        "branch": "recessive"
@@ -18757,6 +19122,10 @@
      "status": "given",
      "steps": [
       {
+       "rule": "rule:grc-theme",
+       "branch": "alpha"
+      },
+      {
        "rule": "rule:grc-accent",
        "branch": "recessive"
       }
@@ -18796,12 +19165,16 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "περῐ́-μειν+ον",
+     "form": "περῐ́-μειν++ον",
      "status": "given",
      "steps": [
       {
        "rule": "rule:grc-liquid-aorist",
        "branch": "lengthening"
+      },
+      {
+       "rule": "rule:grc-theme",
+       "branch": "alpha"
       },
       {
        "rule": "rule:grc-accent",
@@ -18850,7 +19223,7 @@
       "lexeme": "lexeme:aor.stem"
      },
      {
-      "lexeme": "lexeme:imp.2sg"
+      "lexeme": "lexeme:imp.2sg.mid"
      }
     ]
    },
@@ -18898,7 +19271,7 @@
       "lexeme": "lexeme:aor.stem"
      },
      {
-      "lexeme": "lexeme:imp.2sg"
+      "lexeme": "lexeme:imp.2sg.mid"
      }
     ]
    },
@@ -18946,7 +19319,7 @@
       "lexeme": "lexeme:aor.stem"
      },
      {
-      "lexeme": "lexeme:imp.2pl"
+      "lexeme": "lexeme:imp.2pl.mid"
      }
     ]
    },
@@ -19036,12 +19409,16 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "περῐ-μεῖν+αι",
+     "form": "περῐ-μεῖν++αι",
      "status": "given",
      "steps": [
       {
        "rule": "rule:grc-liquid-aorist",
        "branch": "lengthening"
+      },
+      {
+       "rule": "rule:grc-theme",
+       "branch": "alpha"
       },
       {
        "rule": "rule:grc-accent",
@@ -19101,6 +19478,10 @@
      "form": "-ᾰ̓κοῦ+σ+αι",
      "status": "given",
      "steps": [
+      {
+       "rule": "rule:grc-theme",
+       "branch": "alpha"
+      },
       {
        "rule": "rule:grc-accent",
        "branch": "recessive"
@@ -19225,7 +19606,7 @@
       "lexeme": "lexeme:aor.stem"
      },
      {
-      "lexeme": "lexeme:inf"
+      "lexeme": "lexeme:inf.mid"
      }
     ]
    },
@@ -19239,6 +19620,18 @@
       {
        "rule": "rule:grc-accent",
        "branch": "recessive"
+      },
+      {
+       "rule": "rule:grc-accent",
+       "branch": "aorist-infinitive"
+      },
+      {
+       "rule": "rule:grc-accent",
+       "branch": "recessive"
+      },
+      {
+       "rule": "rule:grc-accent",
+       "branch": "second-aorist-infinitive"
       },
       {
        "rule": "rule:grc-accent",
@@ -19551,20 +19944,24 @@
       "lexeme": "lexeme:aor"
      },
      {
-      "lexeme": "lexeme:2sg"
+      "lexeme": "lexeme:2sg.mid.past"
      }
     ]
    },
    "expected": {
     "ok": true,
     "value": {
-     "form": "ᾰ̓φ+ῑ́-κ+ου",
+     "form": "ᾰ̓φ+ῑ́-κ++ου",
      "status": "listed",
      "listed": "lexeme:aphikneomai|stem:ᾰ̓φ-ῐκ",
      "steps": [
       {
        "rule": "rule:grc-augment",
        "branch": "temporal"
+      },
+      {
+       "rule": "rule:grc-theme",
+       "branch": "drop"
       },
       {
        "rule": "rule:grc-accent",
@@ -20582,9 +20979,13 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "-τῑμ+ῶμεν",
+     "form": "-τῑμ+ῶ+μεν",
      "status": "given",
      "steps": [
+      {
+       "rule": "rule:grc-theme",
+       "branch": "o"
+      },
       {
        "rule": "rule:grc-contraction",
        "branch": "a-o"
@@ -20624,7 +21025,7 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "+ἐ-τῑμή+σ+ᾰμεν",
+     "form": "+ἐ-τῑμή+σᾰ+μεν",
      "status": "given",
      "steps": [
       {
@@ -20668,7 +21069,7 @@
       "lexeme": "lexeme:aor"
      },
      {
-      "lexeme": "lexeme:1sg"
+      "lexeme": "lexeme:1sg.past"
      }
     ]
    },
@@ -20730,9 +21131,13 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "κᾰτᾰ-μεν++οῦμεν",
+     "form": "κᾰτᾰ-μεν+οῦ+μεν",
      "status": "given",
      "steps": [
+      {
+       "rule": "rule:grc-theme",
+       "branch": "o"
+      },
       {
        "rule": "rule:grc-accent",
        "branch": "recessive"
@@ -20753,6 +21158,269 @@
     }
    },
    "note": "the contract future in -ε- (#634)."
+  },
+  {
+   "id": "realise/grc/passive-aorist/infinitive",
+   "op": "realise-token",
+   "args": {
+    "lang": "grc",
+    "spellings": false,
+    "strict": true,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:poreuomai",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:aor.stem"
+     },
+     {
+      "lexeme": "lexeme:inf"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "-πορευθῆ+ναι",
+     "status": "listed",
+     "steps": [
+      {
+       "rule": "rule:grc-accent",
+       "branch": "recessive"
+      },
+      {
+       "rule": "rule:grc-accent",
+       "branch": "aorist-infinitive"
+      }
+     ],
+     "listed": "lexeme:poreuomai|stem:-πορευθη",
+     "feats": {
+      "Aspect": "Perf",
+      "Tense": "Past",
+      "VerbForm": "Inf"
+     },
+     "inflected": true
+    }
+   },
+   "note": "An aorist in -θη- takes the active endings: πορευθῆναι (CGCG 14.2)."
+  },
+  {
+   "id": "realise/grc/passive-aorist/imperative-sg",
+   "op": "realise-token",
+   "args": {
+    "lang": "grc",
+    "spellings": false,
+    "strict": true,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:poreuomai",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:aor.stem"
+     },
+     {
+      "lexeme": "lexeme:imp.2sg"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "-πορεύθη+τῐ",
+     "status": "listed",
+     "steps": [
+      {
+       "rule": "rule:grc-accent",
+       "branch": "recessive"
+      }
+     ],
+     "listed": "lexeme:poreuomai|stem:-πορευθη",
+     "feats": {
+      "Aspect": "Perf",
+      "Tense": "Past",
+      "Mood": "Imp",
+      "Number": "Sing",
+      "Person": "2",
+      "VerbForm": "Fin"
+     },
+     "inflected": true
+    }
+   },
+   "note": "After -θη- the ending is -τι, not -θι: πορεύθητι (CGCG 14.2)."
+  },
+  {
+   "id": "realise/grc/passive-aorist/no-middle",
+   "op": "realise-token",
+   "args": {
+    "lang": "grc",
+    "spellings": false,
+    "strict": true,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:poreuomai",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:aor"
+     },
+     {
+      "lexeme": "lexeme:1sg.mid.past"
+     }
+    ]
+   },
+   "expected": {
+    "ok": false,
+    "error": {
+     "kind": "form",
+     "lexeme": "lexeme:1sg.mid.past"
+    }
+   },
+   "note": "No middle ending goes on an aorist in a long vowel."
+  },
+  {
+   "id": "realise/grc/persons/primary-on-past",
+   "op": "realise-token",
+   "args": {
+    "lang": "grc",
+    "spellings": false,
+    "strict": true,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:akouo",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:impf"
+     },
+     {
+      "lexeme": "lexeme:1sg"
+     }
+    ]
+   },
+   "expected": {
+    "ok": false,
+    "error": {
+     "kind": "attach",
+     "lexeme": "lexeme:1sg",
+     "has": {
+      "VerbForm": "Fin",
+      "Mood": "Ind",
+      "Tense": "Fut,Pres"
+     }
+    }
+   },
+   "note": "A primary ending never stands on a past tense."
+  },
+  {
+   "id": "realise/grc/persons/past-on-primary",
+   "op": "realise-token",
+   "args": {
+    "lang": "grc",
+    "spellings": false,
+    "strict": true,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:akouo",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:pres"
+     },
+     {
+      "lexeme": "lexeme:1sg.past"
+     }
+    ]
+   },
+   "expected": {
+    "ok": false,
+    "error": {
+     "kind": "attach",
+     "lexeme": "lexeme:1sg.past",
+     "has": {
+      "VerbForm": "Fin",
+      "Mood": "Ind",
+      "Tense": "Past"
+     }
+    }
+   },
+   "note": "Nor a past ending on the present."
+  },
+  {
+   "id": "realise/grc/persons/active-on-middle-future",
+   "op": "realise-token",
+   "args": {
+    "lang": "grc",
+    "spellings": false,
+    "strict": true,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:akouo",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:fut"
+     },
+     {
+      "lexeme": "lexeme:1sg"
+     }
+    ]
+   },
+   "expected": {
+    "ok": false,
+    "error": {
+     "kind": "no-rule",
+     "cell": {
+      "Mood": "Ind",
+      "Tense": "Fut",
+      "VerbForm": "Fin",
+      "Number": "Sing",
+      "Person": "1"
+     }
+    }
+   },
+   "note": "A verb whose future is middle has no active one (CGCG 15.40)."
+  },
+  {
+   "id": "realise/grc/persons/perfect",
+   "op": "realise-token",
+   "args": {
+    "lang": "grc",
+    "spellings": false,
+    "strict": true,
+    "lexemes": [
+     {
+      "lexeme": "lexeme:aphikneomai",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:perf"
+     },
+     {
+      "lexeme": "lexeme:2sg.mid"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "ᾰ̓φῖξαι",
+     "status": "listed",
+     "steps": [],
+     "listed": "lexeme:aphikneomai|form:Aspect=Perf;Mood=Ind;Number=Sing;Person=2;VerbForm=Fin;Voice=Mid",
+     "feats": {
+      "Aspect": "Perf",
+      "Mood": "Ind",
+      "VerbForm": "Fin",
+      "Number": "Sing",
+      "Person": "2",
+      "Voice": "Mid"
+     },
+     "inflected": true
+    }
+   },
+   "note": "The perfect takes the primary endings; this one is stored."
   }
  ]
 }

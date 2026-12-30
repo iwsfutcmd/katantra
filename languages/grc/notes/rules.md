@@ -13,6 +13,38 @@ lemma, and the paradigms grading and the Data page read.
 Since 2026-11-29 grc merges lexemes (ADR 0158; the last section): the realisation rules described below are the
 allomorphs of its affix lexemes now, and its tokens list those lexemes. The counts below are as built on 2026-11-25.
 
+## One ending for person, number and voice (Nabu's ADR 0167, #9, 2026-12-30)
+
+This replaces what the sections below say of `1sg` … `3pl`, `mid`, `inf`, `imp.2sg` and `imp.2pl`. A person's ending was one lexeme with a
+form for each tense beside it (-ω, -ον, -σα, -ομαι, -όμην …), 150 of them chosen by another lexeme. The owner left the cut to the session
+(2026-12-30: they do not know the language). Every line is REVIEW; the tables are CGCG's (van Emde Boas et al. 2019, 11.22-11.31, pp. 117-121).
+
+| | active, primary | active, past | middle, primary | middle, past |
+|---|---|---|---|---|
+| I | `1sg` -ω | `1sg.past` -ν, or nothing | `1sg.mid` -μαι | `1sg.mid.past` -μην |
+| you | `2sg` -εις | `2sg.past` -ς | `2sg.mid` -ῃ | `2sg.mid.past` -ου, -ω |
+| he, she | `3sg` -ει | `3sg.past` -ε(ν), or nothing | `3sg.mid` -ται | `3sg.mid.past` -το |
+| we | `1pl` -μεν | `1pl` | `1pl.mid` -μεθα | `1pl.mid` |
+| you (several) | `2pl` -τε | `2pl` | `2pl.mid` -σθε | `2pl.mid` |
+| they | `3pl` -σι(ν) | `3pl.past` -ν, -σαν | `3pl.mid` -νται | `3pl.mid.past` -ντο |
+
+- **Primary** is the present, the future, the perfect and every subjunctive (11.28); **past** is the imperfect and the aorist indicative.
+  We and you (several) have one ending for both (11.25-11.26), so they are one lexeme.
+- **The tense writes its own vowel**: `pres` and `impf` ε, `fut` σε, `aor` σᾰ (ᾰ after a liquid, ε in a second aorist, nothing in a root
+  aorist), `aor.sub` ση or η. What the vowel becomes is sound, and stays the tense's: ο before μ and ν (λέγομεν), ου before -σι
+  (λέγουσι: 11.27's lost ν), and it gives way to -ω, -εις, -ει, -ῃ, -ου, -ε(ν) (`rule:grc-theme`; 11.19).
+- **What is left to choose inside an ending is chosen by the sound before it**, never by a lexeme: -ν is not written after the aorist's α
+  (ἔγραψα), and he has nothing after a long vowel (ἔβη), they -σαν (ἔβησαν).
+- **The infinitive and the commands** are the same: active and middle apart (`inf`, `inf.mid`, `imp.2sg.mid`, `imp.2pl.mid`), each form by what
+  stands before it (-ειν, -ναι after a long vowel, -αι after the aorist's α). After -θη- the command is -τι (πορεύθητι).
+- **The middle is a value the ending brings** (Voice=Mid), on every verb: `mid` is gone. A verb cited in -ομαι has only those endings, said by its
+  `cells`, and is cited by them. πορεύομαι and οἴομαι keep the active endings of their aorists in -θην (14.2); ἐξέρχομαι and προσέρχομαι are
+  middle in the present alone, the rest being ἦλθον's and εἶμι's (22.9). A verb whose future is middle (ἀκούσομαι: 15.40) says so in its
+  `cells` too, so the classes `future-middle`, `attic-future-middle` and `second-aorist-middle` are gone. An active form has no Voice.
+- 2,524 words were compared before and after. Every one the course writes is the same. Four more came right: πορευθῆναι and πορεύθητι
+  (were πορεύθηναι, πορεύθηθι), and οἴομαι's two. Fifteen went that no Attic author would write (ἐξέρξομαι's persons and
+  ἐξηρχόμην's beside ἔξειμι and ἐξῇα). The middles of an active verb's other tenses are new (ἐμενόμην).
+
 ## One ending for gender, number and case (Nabu's ADR 0167, #9, 2026-12-30)
 
 This replaces what the sections below say of `masc`, `fem`, `neut` and of `nom.sg` … `dat.pl` on an adjective, the article, a pronoun or a
@@ -108,8 +140,8 @@ count short, CGCG 24.7-24.10), then `realisation` and `phonology`.
 - **Verbs (20 rules), CGCG 11-15.** A verb's form is its lemma (-ω or -ομαι, `-` at the augment); each rule's `strip`
   takes the cited ending off. The present (active, middle, and an active verb's middle-passive where the cell says
   Voice=Mid), the imperfect (active, middle), the imperative and infinitive (active, middle), the future (sigmatic;
-  a middle verb's; an active verb's middle future, class `future-middle`; the contracted Attic future and its middle),
-  and the aorist (sigmatic active and middle; thematic active and middle, `second-aorist`, `second-aorist-middle`;
+  a middle verb's; an active verb's middle future; the contracted Attic future and its middle),
+  and the aorist (sigmatic active and middle; thematic active and middle, `second-aorist`;
   root and passive-form aorists in -ην, `root-aorist`; the liquid aorist, `liquid-aorist`), with the aorist
   subjunctive where the course has it. Stems Greek has no rule for (εἶπον, ἐρῶ, εἶδον, ὄψομαι, ἔσχον, ἕξω, ἦλθον,
   μαθήσομαι, ἐγενόμην) are listed on each verb. The augment is a rewrite at `-` (syllabic, temporal, a preverb's
@@ -130,8 +162,8 @@ count short, CGCG 24.7-24.10), then `realisation` and `phonology`.
   other nominal), contraction (40: CGCG 1.58-1.63, 12.15-12.17, the accent as 24.12 places it; εε and εει in every
   verb, the rest in class `contract`; a contracted 3sg takes no movable ν), and a final stop dropped in a vocative
   (παῖ: 1.73, 4.44).
-- **Classes (21):** third, third-neuter, long-nominative, delta-stem, kappa-stem, mobile, syncopated (πατήρ, μήτηρ, θυγάτηρ: πατρός, 4.62-4.63), contract,
-  second-aorist, second-aorist-middle, root-aorist, liquid-aorist, future-middle, attic-future, attic-future-middle,
+- **Classes (18):** third, third-neuter, long-nominative, delta-stem, kappa-stem, mobile, syncopated (πατήρ, μήτηρ, θυγάτηρ: πατρός, 4.62-4.63), contract,
+  second-aorist, root-aorist, liquid-aorist, attic-future,
   pronominal, two-ending, sigma-stem, sigma-name, contracted, comparable.
 - **Listed (162):** third-declension stems (Ἕλληνος, νυκτός, ἀνδρός, γυναικός, πατρός and πατέρα: CGCG 4.33, the
   stem not derivable from the nominative); the irregular vocatives (ἄνερ, πάτερ, μῆτερ, θύγατερ: 4.62-4.64; γύναι:

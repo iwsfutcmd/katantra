@@ -2237,14 +2237,16 @@ export const paradigmMerges = (
     seen.add(key);
     if (--left < 0) return;
     const word = assess(lang, baseLexeme, {}, chosen, { searching: true });
-    if (!word.ok) return;
-    const { cell, missing } = word.value;
+    // A complete word that is no cell of the base (a defective paradigm) is none of its words, but one with more merged may
+    // be (grc πορεύθητι, an aorist, where the bare command is only the middle's).
+    const cell = word.ok ? word.value.cell : word.error.kind === "no-rule" ? word.error.cell : undefined;
+    if (cell === undefined) return;
     const fits = (l: Lexeme): boolean => !chosen.includes(l) && Object.keys(l.realises ?? {}).every((f) => cell[f] === undefined);
-    if (missing.length > 0) {
+    if (word.ok && word.value.missing.length > 0) {
       for (const l of pool) if ((advances(word.value, l) || chooses.some((f) => l.realises?.[f] !== undefined)) && fits(l)) visit([...chosen, l]);
       return;
     }
-    if (chosen.length > 0 && !found.has(key)) {
+    if (word.ok && chosen.length > 0 && !found.has(key)) {
       found.add(key);
       const order = mergeOrder(lang, base, chosen.map((l) => l.id));
       merges.push({ before: order.before, after: order.after, cell });
