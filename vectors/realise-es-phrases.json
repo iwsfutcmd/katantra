@@ -1,5 +1,5 @@
 {
- "$comment": "Cuban Spanish subjects marking their person and number on their verb, determiners and adjectives agreeing with their noun (merging across words: `marks`, `agrees`), a noun or adjective said of the subject taking its number unless it is a group noun (`notSemantic`), heads found by the merge (`find-heads`), and a pronoun subject left out, never one with words of its own (`phrase-variants`, `drop`), and a subject swapped, never for a clitic, remaking what is said of it (`phrase-swaps`), and another noun in a noun's place, one that nothing determines only within its class (`phrase-puts`, `bare`); languages/es/notes/phrases.md, written with these by tools/notes/es-phrases.ts. Every form is REVIEW.",
+ "$comment": "Cuban Spanish subjects marking their person and number on their verb, determiners and adjectives agreeing with their noun (merging across words: `marks`, `agrees`), a noun or adjective said of the subject taking its number unless it is a group noun (`notSemantic`), heads found by the merge (`find-heads`), an adjective its article refuses (`disagreements`), and a pronoun subject left out, never one with words of its own (`phrase-variants`, `drop`), and a subject swapped, never for a clitic, remaking what is said of it (`phrase-swaps`), and another noun in a noun's place, one that nothing determines only within its class (`phrase-puts`, `bare`); languages/es/notes/phrases.md, written with these by tools/notes/es-phrases.ts. Every form is REVIEW.",
  "vectors": [
   {
    "id": "realise/es/phrase/agua-por-favor",
@@ -7308,6 +7308,192 @@
     }
    },
    "note": "frame-list: so does a list."
+  },
+  {
+   "id": "disagreements/es/masc-after-la",
+   "op": "disagreements",
+   "args": {
+    "lang": "es",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:el",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:fem"
+       },
+       {
+        "lexeme": "lexeme:sg"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:bueno",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:masc"
+       },
+       {
+        "lexeme": "lexeme:sg"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:casa",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:sg"
+       }
+      ]
+     }
+    ],
+    "spellings": false
+   },
+   "expected": [
+    {
+     "n": 2,
+     "head": 3,
+     "rel": "amod",
+     "from": 1,
+     "error": {
+      "kind": "word",
+      "n": 2,
+      "error": {
+       "kind": "twice",
+       "feature": "Gender",
+       "lexemes": [
+        "lexeme:masc",
+        "lexeme:casa"
+       ]
+      }
+     }
+    }
+   ],
+   "note": "masc-after-la: la buen casa: a masculine adjective."
+  },
+  {
+   "id": "disagreements/es/fem-after-la",
+   "op": "disagreements",
+   "args": {
+    "lang": "es",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:el",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:fem"
+       },
+       {
+        "lexeme": "lexeme:sg"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:bueno",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:fem"
+       },
+       {
+        "lexeme": "lexeme:sg"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:casa",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:sg"
+       }
+      ]
+     }
+    ],
+    "spellings": false
+   },
+   "expected": [],
+   "note": "fem-after-la: la buena casa."
+  },
+  {
+   "id": "disagreements/es/noun-between",
+   "op": "disagreements",
+   "args": {
+    "lang": "es",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:el",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:masc"
+       },
+       {
+        "lexeme": "lexeme:sg"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:fin",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:sg"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:de"
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:semana",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:sg"
+       }
+      ]
+     }
+    ],
+    "spellings": false
+   },
+   "expected": [],
+   "note": "noun-between: el fin de semana: el is fin's."
   },
   {
    "id": "phrase-variants/es/yo-before",

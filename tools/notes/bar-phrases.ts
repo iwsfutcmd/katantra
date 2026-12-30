@@ -10,7 +10,7 @@ import { readFileSync } from "node:fs";
 import { resolve } from "node:path";
 import type { LanguageDeclaration, Lexicon } from "../../engine/src/index.ts";
 import { parse } from "yaml";
-import { compileLanguage, compileSpeller, findHeads, phraseVariants, putsAt, realisePhrase, spell, swapsAt, type PhraseRealisedWord, type PhraseWord } from "../../engine/src/index.ts";
+import { compileLanguage, compileSpeller, disagreements, findHeads, phraseVariants, putsAt, realisePhrase, spell, swapsAt, type PhraseRealisedWord, type PhraseWord } from "../../engine/src/index.ts";
 import { readOrthography, writeNote, writeVectors } from "../sources.ts";
 
 const ROOT = resolve(import.meta.dirname, "../..");
@@ -248,6 +248,30 @@ for (const [id, spec, why] of FOUND) {
 }
 
 out += `
+## An adjective its article refuses
+
+Agreement finds no head, so an adjective in the wrong form finds none and nothing says so: ten of Nabu's gates had the
+strong ending after *der*, *di* or *'s* (nabu#770). Between an article or a preposition and its noun an adjective can only be
+the noun's, and core \`disagreements\` names one those two refuse.
+
+| the words | refused |
+|---|---|
+`;
+for (const [id, spec, why] of [
+  ["strong-after-s", "*der,ns.dir *kloan,ns.dir *haus,sg,nom", "'s kloans Haus: strong after the definite article"],
+  ["weak-after-s", "*der,ns.dir *kloan,fn.dir.def *haus,sg,nom", "'s kloane Haus"],
+  ["strong-after-mei", "*mei,ns.dir *kloan,ns.dir *haus,sg,nom", "mei kloans Haus"],
+  ["weak-after-mei", "*mei,ns.dir *kloan,fn.dir.def *haus,sg,nom", "mei kloane Haus: weak after a possessive"],
+  ["second-of-two", "*der,ns.dir *kloan,fn.dir.def *olt,ns.dir *haus,sg,nom", "the second of two adjectives"],
+  ["predicate", "*der,ns.dir *haus,sg,nom *sein,pres,3sg *kloan", "a predicate is outside the phrase"],
+] as const) {
+  const words = parsePhrase(spec);
+  const r = disagreements(lang.value, words, { spellings: false });
+  vectors.push({ id: `disagreements/bar/${id}`, op: "disagreements", args: { lang: "bar", words, spellings: false }, expected: r, note: `${id}: ${why}.` });
+  out += `| ${why} | ${r.map((x) => `word ${String(x.n)}, ${x.rel} of ${String(x.head)}`).join("; ") || "none"} |\n`;
+}
+
+out += `
 ## Left out
 
 What the prompt does not decide, the learner may choose (ADR 0085): the phrase says what a sentence may leave out (core
@@ -355,7 +379,7 @@ for (const [id, spec, why] of [
 writeNote("bar", "phrases", out);
 writeVectors("realise-bar-phrases", {
       $comment:
-        "South Tyrolean subjects marking their person and number on their verb, articles and adjectives agreeing with their noun, prepositions governing its case (merging across words: `marks`, `agrees`, `as`), heads found by the merge (`find-heads`), and the second person's pronoun left out after its verb (`phrase-variants`, `drop` with `where` and `at`), and another noun in a noun's place, one with no article only within its class (`phrase-puts`, `bare`); languages/bar/notes/phrases.md, written with these by tools/notes/bar-phrases.ts. Every form is REVIEW.",
+        "South Tyrolean subjects marking their person and number on their verb, articles and adjectives agreeing with their noun, prepositions governing its case (merging across words: `marks`, `agrees`, `as`), heads found by the merge (`find-heads`), an adjective its article refuses (`disagreements`), and the second person's pronoun left out after its verb (`phrase-variants`, `drop` with `where` and `at`), and another noun in a noun's place, one with no article only within its class (`phrase-puts`, `bare`); languages/bar/notes/phrases.md, written with these by tools/notes/bar-phrases.ts. Every form is REVIEW.",
       vectors,
     });
 console.log(`${String(vectors.length)} vectors`);

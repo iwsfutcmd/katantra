@@ -1,5 +1,5 @@
 {
- "$comment": "South Tyrolean subjects marking their person and number on their verb, articles and adjectives agreeing with their noun, prepositions governing its case (merging across words: `marks`, `agrees`, `as`), heads found by the merge (`find-heads`), and the second person's pronoun left out after its verb (`phrase-variants`, `drop` with `where` and `at`), and another noun in a noun's place, one with no article only within its class (`phrase-puts`, `bare`); languages/bar/notes/phrases.md, written with these by tools/notes/bar-phrases.ts. Every form is REVIEW.",
+ "$comment": "South Tyrolean subjects marking their person and number on their verb, articles and adjectives agreeing with their noun, prepositions governing its case (merging across words: `marks`, `agrees`, `as`), heads found by the merge (`find-heads`), an adjective its article refuses (`disagreements`), and the second person's pronoun left out after its verb (`phrase-variants`, `drop` with `where` and `at`), and another noun in a noun's place, one with no article only within its class (`phrase-puts`, `bare`); languages/bar/notes/phrases.md, written with these by tools/notes/bar-phrases.ts. Every form is REVIEW.",
  "vectors": [
   {
    "id": "realise/bar/phrase/sein/i",
@@ -10635,6 +10635,392 @@
     }
    },
    "note": "frame-where: where to, by its preposition."
+  },
+  {
+   "id": "disagreements/bar/strong-after-s",
+   "op": "disagreements",
+   "args": {
+    "lang": "bar",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:der",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:ns.dir"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:kloan",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:ns.dir"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:haus",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:sg"
+       },
+       {
+        "lexeme": "lexeme:nom"
+       }
+      ]
+     }
+    ],
+    "spellings": false
+   },
+   "expected": [
+    {
+     "n": 2,
+     "head": 3,
+     "rel": "amod",
+     "from": 1,
+     "error": {
+      "kind": "word",
+      "n": 2,
+      "error": {
+       "kind": "twice",
+       "feature": "Case",
+       "lexemes": [
+        "lexeme:ns.dir",
+        "lexeme:haus"
+       ]
+      }
+     }
+    }
+   ],
+   "note": "strong-after-s: 's kloans Haus: strong after the definite article."
+  },
+  {
+   "id": "disagreements/bar/weak-after-s",
+   "op": "disagreements",
+   "args": {
+    "lang": "bar",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:der",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:ns.dir"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:kloan",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:fn.dir.def"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:haus",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:sg"
+       },
+       {
+        "lexeme": "lexeme:nom"
+       }
+      ]
+     }
+    ],
+    "spellings": false
+   },
+   "expected": [],
+   "note": "weak-after-s: 's kloane Haus."
+  },
+  {
+   "id": "disagreements/bar/strong-after-mei",
+   "op": "disagreements",
+   "args": {
+    "lang": "bar",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:mei",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:ns.dir"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:kloan",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:ns.dir"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:haus",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:sg"
+       },
+       {
+        "lexeme": "lexeme:nom"
+       }
+      ]
+     }
+    ],
+    "spellings": false
+   },
+   "expected": [],
+   "note": "strong-after-mei: mei kloans Haus."
+  },
+  {
+   "id": "disagreements/bar/weak-after-mei",
+   "op": "disagreements",
+   "args": {
+    "lang": "bar",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:mei",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:ns.dir"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:kloan",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:fn.dir.def"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:haus",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:sg"
+       },
+       {
+        "lexeme": "lexeme:nom"
+       }
+      ]
+     }
+    ],
+    "spellings": false
+   },
+   "expected": [
+    {
+     "n": 2,
+     "head": 3,
+     "rel": "amod",
+     "from": 1,
+     "error": {
+      "kind": "word",
+      "n": 2,
+      "error": {
+       "kind": "twice",
+       "feature": "Definite",
+       "lexemes": [
+        "lexeme:fn.dir.def",
+        "lexeme:haus"
+       ]
+      }
+     }
+    }
+   ],
+   "note": "weak-after-mei: mei kloane Haus: weak after a possessive."
+  },
+  {
+   "id": "disagreements/bar/second-of-two",
+   "op": "disagreements",
+   "args": {
+    "lang": "bar",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:der",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:ns.dir"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:kloan",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:fn.dir.def"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:olt",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:ns.dir"
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:haus",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:sg"
+       },
+       {
+        "lexeme": "lexeme:nom"
+       }
+      ]
+     }
+    ],
+    "spellings": false
+   },
+   "expected": [
+    {
+     "n": 3,
+     "head": 4,
+     "rel": "amod",
+     "from": 1,
+     "error": {
+      "kind": "word",
+      "n": 3,
+      "error": {
+       "kind": "twice",
+       "feature": "Case",
+       "lexemes": [
+        "lexeme:ns.dir",
+        "lexeme:haus"
+       ]
+      }
+     }
+    }
+   ],
+   "note": "second-of-two: the second of two adjectives."
+  },
+  {
+   "id": "disagreements/bar/predicate",
+   "op": "disagreements",
+   "args": {
+    "lang": "bar",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:der",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:ns.dir"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:haus",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:sg"
+       },
+       {
+        "lexeme": "lexeme:nom"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:sein",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:pres"
+       },
+       {
+        "lexeme": "lexeme:3sg"
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:kloan"
+       }
+      ]
+     }
+    ],
+    "spellings": false
+   },
+   "expected": [],
+   "note": "predicate: a predicate is outside the phrase."
   },
   {
    "id": "phrase-variants/bar/du-after",

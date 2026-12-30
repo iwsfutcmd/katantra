@@ -246,6 +246,21 @@ in both), else a noun with the definite article, else the first; beside hoaßn o
 | frame-dative: whom one helps stands in the dative | <bdi lang="bar-Latn-IT">i hilf in Tatte</bdi> | 1 → 2 nsubj, 4 → 2 iobj |  |
 | frame-where: where to, by its preposition | <bdi lang="bar-Latn-IT">i gea in di Schual</bdi> | 1 → 2 nsubj, 5 → 2 obl |  |
 
+## An adjective its article refuses
+
+Agreement finds no head, so an adjective in the wrong form finds none and nothing says so: ten of Nabu's gates had the
+strong ending after *der*, *di* or *'s* (nabu#770). Between an article or a preposition and its noun an adjective can only be
+the noun's, and core `disagreements` names one those two refuse.
+
+| the words | refused |
+|---|---|
+| 's kloans Haus: strong after the definite article | word 2, amod of 3 |
+| 's kloane Haus | none |
+| mei kloans Haus | none |
+| mei kloane Haus: weak after a possessive | word 2, amod of 3 |
+| the second of two adjectives | word 3, amod of 4 |
+| a predicate is outside the phrase | none |
+
 ## Left out
 
 What the prompt does not decide, the learner may choose (ADR 0085): the phrase says what a sentence may leave out (core

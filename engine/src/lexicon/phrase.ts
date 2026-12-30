@@ -776,6 +776,78 @@ export const realisePhrase = (lang: CompiledLanguage, words: readonly PhraseWord
   return ok(out);
 };
 
+/** A word its phrase refuses: `n` stands inside the phrase of `head`, by `rel`, and cannot merge onto it as it is written. */
+export interface Disagreement {
+  readonly n: number;
+  readonly head: number;
+  readonly rel: string;
+  /** The word the phrase begins with: an article, a preposition. */
+  readonly from: number;
+  readonly error: PhraseError;
+}
+
+/** The relations that open a noun's phrase from its far side: what stands between such a word and the noun is the noun's. */
+const OPENS_PHRASE = ["det", "case"];
+/** The relation of a word that describes the noun. */
+const DESCRIBES = "amod";
+
+/**
+ * The words a phrase holds that it refuses. Agreement proves no relation (`findHeads`), so a word written in the wrong
+ * form finds no head and nothing says so. Place proves one: a word between an article or a preposition and the noun it
+ * goes with is that noun's (bar *'s kloans Haus*: *kloans* is no predicate there). Each such word is merged with those
+ * two alone; one they refuse, where the two without it are a phrase, disagrees (bar *'s*, definite, beside -s, which is
+ * not). Only what describes a noun (`amod`) is judged, and any other word between ends the search: a noun there may be
+ * another's (grc ἡ μήτηρ Παρύσατις, es el fin de semana). A word the merge would only add a lexeme to is let through, and so is one after its noun.
+ */
+export const disagreements = (lang: CompiledLanguage, words: readonly PhraseWord[], options: Pick<RealiseOptions, "blocking" | "pinned" | "spellings"> = {}): readonly Disagreement[] => {
+  const posOf = (w: PhraseWord): string | undefined => {
+    const base = baseOf(w);
+    return base === undefined ? undefined : lang.lexemes.get(lexemeId(base.lexeme))?.pos;
+  };
+  const relsOnto = (w: PhraseWord, hostPos: string): readonly string[] => {
+    const on = lang.declared.phrase?.[posOf(w) ?? ""]?.on;
+    if (on === undefined) return [];
+    const { or, ...first } = on;
+    return [first, ...(or ?? [])].flatMap((c) => {
+      const at = c.at ?? on.at;
+      const rel = c.rel ?? on.rel;
+      return rel !== undefined && (at === undefined || at === "before") && (c.pos === undefined || c.pos.some((p) => p === hostPos)) ? [rel] : [];
+    });
+  };
+  const refused = (parts: readonly PhraseWord[]): PhraseError | undefined => {
+    const made = realisePhrase(lang, parts, options);
+    return made.ok ? undefined : made.error;
+  };
+  const out: Disagreement[] = [];
+  words.forEach((h, at) => {
+    const hostPos = posOf(h);
+    if (hostPos === undefined) return;
+    const host: PhraseWord = { n: h.n, lexemes: h.lexemes };
+    const under = (w: PhraseWord, rel: string): PhraseWord => ({ n: w.n, lexemes: w.lexemes, head: h.n, rel });
+    const inside: PhraseWord[] = [];
+    for (let i = at - 1; i >= 0; i--) {
+      const w = words[i] as PhraseWord;
+      // A word stated to be another's, or no one's here, ends the phrase.
+      if (w.head !== undefined && w.head !== h.n) return;
+      const rels = relsOnto(w, hostPos);
+      const opens = rels.find((r) => OPENS_PHRASE.includes(r) && (w.rel === undefined || w.rel === r));
+      if (opens !== undefined) {
+        const first = under(w, opens);
+        if (inside.length > 0 && refused([first, host]) === undefined) {
+          for (const word of [...inside].reverse()) {
+            const error = refused([first, under(word, DESCRIBES), host]);
+            if (error !== undefined) out.push({ n: word.n, head: h.n, rel: DESCRIBES, from: w.n, error });
+          }
+        }
+        return;
+      }
+      if (!rels.includes(DESCRIBES) || (w.rel !== undefined && w.rel !== DESCRIBES)) return;
+      inside.push(w);
+    }
+  });
+  return out;
+};
+
 /** A relation the merge found: the word `n` merges onto the word `head` by `rel`. */
 export interface FoundHead {
   readonly n: number;
