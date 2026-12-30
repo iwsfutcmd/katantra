@@ -13,6 +13,39 @@ lemma, and the paradigms grading and the Data page read.
 Since 2026-11-29 grc merges lexemes (ADR 0158; the last section): the realisation rules described below are the
 allomorphs of its affix lexemes now, and its tokens list those lexemes. The counts below are as built on 2026-11-25.
 
+## One ending for gender, number and case (Nabu's ADR 0167, #9, 2026-12-30)
+
+This replaces what the sections below say of `masc`, `fem`, `neut` and of `nom.sg` … `dat.pl` on an adjective, the article, a pronoun or a
+participle: those are a noun's alone now. An agreeing word's case ending read the silent gender beside it, and the comparative's its degree.
+The owner left the cut to the session (2026-12-30: they do not know the language). Every line is REVIEW; the tables are CGCG's (5.1-5.8 the
+adjectives, 5.28-5.29 those in -ής, 5.17-5.18 the participle, 7.10 the pronouns).
+
+| | masculine | neuter | feminine |
+|---|---|---|---|
+| nominative | `ms.nom` -ος | `ns.dir` -ον, -ο | `fs.nom` -η |
+| vocative | `ms.voc` -ε | `ns.dir` | `fs.voc` -η |
+| accusative | `ms.acc` -ον | `ns.dir` | `fs.acc` -ην |
+| genitive | `mn.gen` -ου | `mn.gen` | `fs.gen` -ης |
+| dative | `mn.dat` -ῳ | `mn.dat` | `fs.dat` -ῃ |
+
+| plural | masculine | neuter | feminine |
+|---|---|---|---|
+| nominative, vocative | `mp.nom` -οι | `np.dir` -ᾰ | `fp.nom` -αι |
+| accusative | `mp.acc` -ους | `np.dir` | `fp.acc` -ᾱς |
+| genitive | `mnp.gen` -ων | `mnp.gen` | `fp.gen` -ων |
+| dative | `mnp.dat` -οις | `mnp.dat` | `fp.dat` -αις |
+
+- **Two cells are one ending where no agreeing word of any declension tells them apart.** So the feminine genitive plural is its own though
+  τῶν, σοφῶν are both: βοώντων is not βοωσῶν (5.17-5.18). The feminine vocative is not the nominative: ἀληθές, ἀληθής.
+- **Why sound does not explain it** (the owner's condition, 2026-12-22): σοφός, σοφή, σοφόν, σοφοῦ are one stem before endings that share
+  nothing a gender, a number or a case could own. What sound does explain stays one lexeme's: -ᾱ, -ᾱς, -ᾳ for -η, -ης, -ῃ after ε, ι, ρ
+  (`rule:grc-alpha`).
+- **Which declension** is the word's own class, as a noun's is. An adjective of two endings (βάρβαρος) has the masculine's in the feminine
+  too: `fs.nom` is -ος after that class. The comparative's endings are chosen by the -τερ- before them, no longer by the degree.
+- **`np.dir` is the vocative too** (`dir.pl` says nominative and accusative alone), as `ns.dir` is: a neuter's three are one form. With it
+  went a wrong form the rules made, τίνες and τινες said of neuters: it is τίνα, τινα.
+- No other form changed: 2,767 words were compared before and after.
+
 ## Counts
 
 - **Lexemes:** 170, every one with a form (all strings: Greek has no radical forms). `form.projection` is at zero:
@@ -389,6 +422,5 @@ distance, and neither does δεῦρο, to here: they differ in motion, and a di
 
 ## Gender chosen on a noun
 
-The only noun here that chooses its gender is παῖς (ὁ παῖς, ἡ παῖς). Its two choices are `masc` and `fem`.
-Neuter nouns such as ἄστυ already have their gender. The zero `neut` remains available to adjectives,
-determiners, pronouns and participles. REVIEW if another noun with a choice of gender is added.
+The only noun here that chooses its gender is παῖς (ὁ παῖς, ἡ παῖς). Its two choices are `masc` and `fem`, which no other word takes
+(2026-12-30). REVIEW if another noun with a choice of gender is added.

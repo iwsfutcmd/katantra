@@ -43,8 +43,8 @@ bare:
   VERB: {Mood: Ind, Tense: Pres, Person: '1', Number: Sing, VerbForm: Fin}
 # What a word must have before it is written (ADR 0158): a verb its form (VerbForm), and a finite one, whose tense
 # lexeme brings it (pres, impf, aor, fut …), its person and number; a noun, a name or a pronoun its case and number;
-# an adjective and a determiner their gender too, which a zero brings (masc, fem, neut). τί is τίς's neuter (CGCG
-# 7.24: one pronoun of two endings), so its tokens are τίς + neut + dir.sg, as the indefinite τι is. Every token lists
+# an adjective and a determiner their gender too, in the one ending (ms.nom, fs.acc). τί is τίς's neuter (CGCG
+# 7.24: one pronoun of two endings), so its tokens are τίς + ns.dir, as the indefinite τι is. Every token lists
 # the lexemes that bring its values (notes/rules.md); the personal pronouns (ἐγώ, σύ, ἡμεῖς, ὑμεῖς) merge their
 # case alone, their number their own (the owner, 2026-12-08). REVIEW.
 requires:
@@ -376,7 +376,7 @@ notation:
     EA: "[εέᾰ]"
 realisation:
 # The stems (ADR 0158). A word's endings are the lexemes merged with its stem (lexemes.yaml: a verb's tense, then its
-# person and number, pres + 1sg; a nominal's gender, if it agrees, then its case and number, fem + gen.sg; the
+# person and number, pres + 1sg; a noun's case and number, gen.sg; an agreeing word's gender, case and number, fs.gen; the
 # comparative, cmp), each chosen by the stem's class and by the ending its lemma is cited with (an allomorph's
 # `base`). A lemma is cited with an ending: these rules take it off (`strip`) and add nothing. A stem listed on the
 # lexeme (a second aorist's, a third declension's genitive) stands for the stem. Every rule is REVIEW.

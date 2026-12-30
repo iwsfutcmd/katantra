@@ -89,10 +89,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:neut"
-     },
-     {
-      "lexeme": "lexeme:nom.sg"
+      "lexeme": "lexeme:ns.dir"
      }
     ]
    },
@@ -100,7 +97,7 @@
     "ok": false,
     "error": {
      "kind": "attach",
-     "lexeme": "lexeme:neut"
+     "lexeme": "lexeme:ns.dir"
     }
    }
   },
