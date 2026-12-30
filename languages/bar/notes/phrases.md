@@ -14,8 +14,8 @@ merges onto its head's phrase as a lexeme merges onto its word, by its part of s
   does (Weiß 1998, pp. 44–48, for Bavarian as a whole). A predicative adjective (der Wein isch guat) takes none.
 - The article brings its definiteness onto its noun's phrase (`brings`), and an adjective agrees in it as in the rest:
   the article sets the adjective's strong or weak ending (Weiß 1998, p. 84: roude Haisa, de roudn Haisa). A noun's
-  phrase with no article, or with koan or a possessive, is indefinite (`default`). The adjective's definiteness is a
-  zero it merges (`def`, `ind`), as UD's Scandinavian adjectives carry Definite.
+  phrase with no article, or with koan or a possessive, is indefinite (`default`). The weak endings say Def themselves
+  (`ms.nom.def`), as UD's Scandinavian adjectives carry Definite; an adjective with a strong one is indefinite by default.
 - A preposition (`case`) governs its noun's case: its own `Case` (UD's convention for a preposition), which its noun's
   phrase must have (`agrees`). in and af store both (Acc,Dat: where something is, where it goes); a word fits any of a
   value its base stores.
@@ -77,13 +77,13 @@ its lexemes apart by commas, the base marked *, then `>head:rel`).
 |---|---|---|---|
 | i | I | <bdi lang="bar-Latn-IT">i wor</bdi> | **sein** + past + 1sg |
 | du | you (one, familiar) | <bdi lang="bar-Latn-IT">du worsch</bdi> | **sein** + past + 2sg (in place of 1sg) |
-| er | he | <bdi lang="bar-Latn-IT">er wor</bdi> | **sein** + past + 3sg (in place of 1sg) |
-| sie | she | <bdi lang="bar-Latn-IT">sie wor</bdi> | **sein** + past + 3sg (in place of 1sg) |
+| er | he | <bdi lang="bar-Latn-IT">er wor</bdi> | **sein** + past + 3sg.past (in place of 1sg) |
+| sie | she | <bdi lang="bar-Latn-IT">sie wor</bdi> | **sein** + past + 3sg.past (in place of 1sg) |
 | mir | we | <bdi lang="bar-Latn-IT">mir worn</bdi> | **sein** + past + 1pl (in place of 1sg) |
 | es | you (several) | <bdi lang="bar-Latn-IT">es worts</bdi> | **sein** + past + 2pl (in place of 1sg) |
 | sie | they | <bdi lang="bar-Latn-IT">sie worn</bdi> | **sein** + past + 3pl (in place of 1sg) |
 | Sie | you (polite) | <bdi lang="bar-Latn-IT">Sie worn</bdi> | **sein** + past + 3pl (in place of 1sg) |
-| Tatte | dad | <bdi lang="bar-Latn-IT">Tatte wor</bdi> | **sein** + past + 3sg (in place of 1sg) |
+| Tatte | dad | <bdi lang="bar-Latn-IT">Tatte wor</bdi> | **sein** + past + 3sg.past (in place of 1sg) |
 | Kinder | the children | <bdi lang="bar-Latn-IT">Kinder worn</bdi> | **sein** + past + 3pl (in place of 1sg) |
 
 ## The noun phrase: the article takes the noun's values
@@ -92,15 +92,15 @@ Each article is given bare: the merge finds its gender, number and case.
 
 | noun | case | the phrase | the article |
 |---|---|---|---|
-| Tatte, dad (masculine) | nom | <bdi lang="bar-Latn-IT">der Tatte</bdi> | **der** + ms + nom |
-| Tatte, dad (masculine) | acc | <bdi lang="bar-Latn-IT">in Tatte</bdi> | **der** + ms + acc |
-| Tatte, dad (masculine) | dat | <bdi lang="bar-Latn-IT">in Tatte</bdi> | **der** + ms + dat |
-| Mamme, mum (feminine) | nom | <bdi lang="bar-Latn-IT">di Mamme</bdi> | **der** + fs + nom |
-| Mamme, mum (feminine) | acc | <bdi lang="bar-Latn-IT">di Mamme</bdi> | **der** + fs + acc |
-| Mamme, mum (feminine) | dat | <bdi lang="bar-Latn-IT">der Mamme</bdi> | **der** + fs + dat |
-| Kind, child (neuter) | nom | <bdi lang="bar-Latn-IT">'s Kind</bdi> | **der** + ns + nom |
-| Kind, child (neuter) | acc | <bdi lang="bar-Latn-IT">'s Kind</bdi> | **der** + ns + acc |
-| Kind, child (neuter) | dat | <bdi lang="bar-Latn-IT">in Kind</bdi> | **der** + ns + dat |
+| Tatte, dad (masculine) | nom | <bdi lang="bar-Latn-IT">der Tatte</bdi> | **der** + ms.nom |
+| Tatte, dad (masculine) | acc | <bdi lang="bar-Latn-IT">in Tatte</bdi> | **der** + ms.obl |
+| Tatte, dad (masculine) | dat | <bdi lang="bar-Latn-IT">in Tatte</bdi> | **der** + ms.obl |
+| Mamme, mum (feminine) | nom | <bdi lang="bar-Latn-IT">di Mamme</bdi> | **der** + fs.dir |
+| Mamme, mum (feminine) | acc | <bdi lang="bar-Latn-IT">di Mamme</bdi> | **der** + fs.dir |
+| Mamme, mum (feminine) | dat | <bdi lang="bar-Latn-IT">der Mamme</bdi> | **der** + fs.dat |
+| Kind, child (neuter) | nom | <bdi lang="bar-Latn-IT">'s Kind</bdi> | **der** + ns.dir |
+| Kind, child (neuter) | acc | <bdi lang="bar-Latn-IT">'s Kind</bdi> | **der** + ns.dir |
+| Kind, child (neuter) | dat | <bdi lang="bar-Latn-IT">in Kind</bdi> | **der** + ns.dat |
 | Tattn, dads | nom | <bdi lang="bar-Latn-IT">di Tattn</bdi> | **der** + pl + nom |
 | Tattn, dads | acc | <bdi lang="bar-Latn-IT">di Tattn</bdi> | **der** + pl + acc |
 | Tattn, dads | dat | <bdi lang="bar-Latn-IT">di Tattn</bdi> | **der** + pl + dat |
@@ -110,15 +110,15 @@ Each article is given bare: the merge finds its gender, number and case.
 | Kinder, children | nom | <bdi lang="bar-Latn-IT">di Kinder</bdi> | **der** + pl + nom |
 | Kinder, children | acc | <bdi lang="bar-Latn-IT">di Kinder</bdi> | **der** + pl + acc |
 | Kinder, children | dat | <bdi lang="bar-Latn-IT">di Kinder</bdi> | **der** + pl + dat |
-| Tatte, dad (masculine), a | nom | <bdi lang="bar-Latn-IT">a Tatte</bdi> | **a** + ms + nom |
-| Tatte, dad (masculine), a | acc | <bdi lang="bar-Latn-IT">an Tatte</bdi> | **a** + ms + acc |
-| Tatte, dad (masculine), a | dat | <bdi lang="bar-Latn-IT">an Tatte</bdi> | **a** + ms + dat |
-| Mamme, mum (feminine), a | nom | <bdi lang="bar-Latn-IT">a Mamme</bdi> | **a** + fs + nom |
-| Mamme, mum (feminine), a | acc | <bdi lang="bar-Latn-IT">a Mamme</bdi> | **a** + fs + acc |
-| Mamme, mum (feminine), a | dat | <bdi lang="bar-Latn-IT">ar Mamme</bdi> | **a** + fs + dat |
-| Kind, child (neuter), a | nom | <bdi lang="bar-Latn-IT">a Kind</bdi> | **a** + ns + nom |
-| Kind, child (neuter), a | acc | <bdi lang="bar-Latn-IT">a Kind</bdi> | **a** + ns + acc |
-| Kind, child (neuter), a | dat | <bdi lang="bar-Latn-IT">an Kind</bdi> | **a** + ns + dat |
+| Tatte, dad (masculine), a | nom | <bdi lang="bar-Latn-IT">a Tatte</bdi> | **a** + ms.nom |
+| Tatte, dad (masculine), a | acc | <bdi lang="bar-Latn-IT">an Tatte</bdi> | **a** + ms.obl |
+| Tatte, dad (masculine), a | dat | <bdi lang="bar-Latn-IT">an Tatte</bdi> | **a** + ms.obl |
+| Mamme, mum (feminine), a | nom | <bdi lang="bar-Latn-IT">a Mamme</bdi> | **a** + fs.dir |
+| Mamme, mum (feminine), a | acc | <bdi lang="bar-Latn-IT">a Mamme</bdi> | **a** + fs.dir |
+| Mamme, mum (feminine), a | dat | <bdi lang="bar-Latn-IT">ar Mamme</bdi> | **a** + fs.dat |
+| Kind, child (neuter), a | nom | <bdi lang="bar-Latn-IT">a Kind</bdi> | **a** + ns.dir |
+| Kind, child (neuter), a | acc | <bdi lang="bar-Latn-IT">a Kind</bdi> | **a** + ns.dir |
+| Kind, child (neuter), a | dat | <bdi lang="bar-Latn-IT">an Kind</bdi> | **a** + ns.dat |
 
 ## The adjective before its noun
 
@@ -131,63 +131,63 @@ form not cited is Claude's (REVIEW).
 
 | before it | noun | case | the phrase | the adjective |
 |---|---|---|---|---|
-| der | Tatte, dad (masculine) | nom | <bdi lang="bar-Latn-IT">der schiane Tatte</bdi> | **schian** + def + ms + nom |
-| der | Tatte, dad (masculine) | acc | <bdi lang="bar-Latn-IT">in schian Tatte</bdi> | **schian** + def + ms + acc |
-| der | Tatte, dad (masculine) | dat | <bdi lang="bar-Latn-IT">in schian Tatte</bdi> | **schian** + def + ms + dat |
-| der | Mamme, mum (feminine) | nom | <bdi lang="bar-Latn-IT">di schiane Mamme</bdi> | **schian** + def + fs + nom |
-| der | Mamme, mum (feminine) | acc | <bdi lang="bar-Latn-IT">di schiane Mamme</bdi> | **schian** + def + fs + acc |
-| der | Mamme, mum (feminine) | dat | <bdi lang="bar-Latn-IT">der schian Mamme</bdi> | **schian** + def + fs + dat |
-| der | Kind, child (neuter) | nom | <bdi lang="bar-Latn-IT">'s schiane Kind</bdi> | **schian** + def + ns + nom |
-| der | Kind, child (neuter) | acc | <bdi lang="bar-Latn-IT">'s schiane Kind</bdi> | **schian** + def + ns + acc |
-| der | Kind, child (neuter) | dat | <bdi lang="bar-Latn-IT">in schian Kind</bdi> | **schian** + def + ns + dat |
-| der | Kinder, children | nom | <bdi lang="bar-Latn-IT">di schian Kinder</bdi> | **schian** + def + pl + nom |
-| der | Kinder, children | acc | <bdi lang="bar-Latn-IT">di schian Kinder</bdi> | **schian** + def + pl + acc |
-| der | Kinder, children | dat | <bdi lang="bar-Latn-IT">di schian Kinder</bdi> | **schian** + def + pl + dat |
-| a | Tatte, dad (masculine) | nom | <bdi lang="bar-Latn-IT">a schianer Tatte</bdi> | **schian** + ind + ms + nom |
-| a | Tatte, dad (masculine) | acc | <bdi lang="bar-Latn-IT">an schian Tatte</bdi> | **schian** + ind + ms + acc |
-| a | Tatte, dad (masculine) | dat | <bdi lang="bar-Latn-IT">an schian Tatte</bdi> | **schian** + ind + ms + dat |
-| a | Mamme, mum (feminine) | nom | <bdi lang="bar-Latn-IT">a schiane Mamme</bdi> | **schian** + ind + fs + nom |
-| a | Mamme, mum (feminine) | acc | <bdi lang="bar-Latn-IT">a schiane Mamme</bdi> | **schian** + ind + fs + acc |
-| a | Mamme, mum (feminine) | dat | <bdi lang="bar-Latn-IT">ar schian Mamme</bdi> | **schian** + ind + fs + dat |
-| a | Kind, child (neuter) | nom | <bdi lang="bar-Latn-IT">a schians Kind</bdi> | **schian** + ind + ns + nom |
-| a | Kind, child (neuter) | acc | <bdi lang="bar-Latn-IT">a schians Kind</bdi> | **schian** + ind + ns + acc |
-| a | Kind, child (neuter) | dat | <bdi lang="bar-Latn-IT">an schian Kind</bdi> | **schian** + ind + ns + dat |
-| koan | Tatte, dad (masculine) | nom | <bdi lang="bar-Latn-IT">koan schianer Tatte</bdi> | **schian** + ind + ms + nom |
-| koan | Tatte, dad (masculine) | acc | <bdi lang="bar-Latn-IT">koan schian Tatte</bdi> | **schian** + ind + ms + acc |
-| koan | Tatte, dad (masculine) | dat | <bdi lang="bar-Latn-IT">koan schian Tatte</bdi> | **schian** + ind + ms + dat |
-| koan | Mamme, mum (feminine) | nom | <bdi lang="bar-Latn-IT">koane schiane Mamme</bdi> | **schian** + ind + fs + nom |
-| koan | Mamme, mum (feminine) | acc | <bdi lang="bar-Latn-IT">koane schiane Mamme</bdi> | **schian** + ind + fs + acc |
-| koan | Mamme, mum (feminine) | dat | <bdi lang="bar-Latn-IT">koaner schian Mamme</bdi> | **schian** + ind + fs + dat |
-| koan | Kind, child (neuter) | nom | <bdi lang="bar-Latn-IT">koan schians Kind</bdi> | **schian** + ind + ns + nom |
-| koan | Kind, child (neuter) | acc | <bdi lang="bar-Latn-IT">koan schians Kind</bdi> | **schian** + ind + ns + acc |
-| koan | Kind, child (neuter) | dat | <bdi lang="bar-Latn-IT">koan schian Kind</bdi> | **schian** + ind + ns + dat |
-| koan | Kinder, children | nom | <bdi lang="bar-Latn-IT">koane schiane Kinder</bdi> | **schian** + ind + pl + nom |
-| koan | Kinder, children | acc | <bdi lang="bar-Latn-IT">koane schiane Kinder</bdi> | **schian** + ind + pl + acc |
-| koan | Kinder, children | dat | <bdi lang="bar-Latn-IT">koane schiane Kinder</bdi> | **schian** + ind + pl + dat |
-| mei | Tatte, dad (masculine) | nom | <bdi lang="bar-Latn-IT">mei schianer Tatte</bdi> | **schian** + ind + ms + nom |
-| mei | Tatte, dad (masculine) | acc | <bdi lang="bar-Latn-IT">mein schian Tatte</bdi> | **schian** + ind + ms + acc |
-| mei | Tatte, dad (masculine) | dat | <bdi lang="bar-Latn-IT">mein schian Tatte</bdi> | **schian** + ind + ms + dat |
-| mei | Mamme, mum (feminine) | nom | <bdi lang="bar-Latn-IT">mei schiane Mamme</bdi> | **schian** + ind + fs + nom |
-| mei | Mamme, mum (feminine) | acc | <bdi lang="bar-Latn-IT">mei schiane Mamme</bdi> | **schian** + ind + fs + acc |
-| mei | Mamme, mum (feminine) | dat | <bdi lang="bar-Latn-IT">meiner schian Mamme</bdi> | **schian** + ind + fs + dat |
-| mei | Kind, child (neuter) | nom | <bdi lang="bar-Latn-IT">mei schians Kind</bdi> | **schian** + ind + ns + nom |
-| mei | Kind, child (neuter) | acc | <bdi lang="bar-Latn-IT">mei schians Kind</bdi> | **schian** + ind + ns + acc |
-| mei | Kind, child (neuter) | dat | <bdi lang="bar-Latn-IT">mein schian Kind</bdi> | **schian** + ind + ns + dat |
-| mei | Kinder, children | nom | <bdi lang="bar-Latn-IT">meine schiane Kinder</bdi> | **schian** + ind + pl + nom |
-| mei | Kinder, children | acc | <bdi lang="bar-Latn-IT">meine schiane Kinder</bdi> | **schian** + ind + pl + acc |
-| mei | Kinder, children | dat | <bdi lang="bar-Latn-IT">meine schiane Kinder</bdi> | **schian** + ind + pl + dat |
-| nothing | Tatte, dad (masculine) | nom | <bdi lang="bar-Latn-IT">schianer Tatte</bdi> | **schian** + ind + ms + nom |
-| nothing | Tatte, dad (masculine) | acc | <bdi lang="bar-Latn-IT">schian Tatte</bdi> | **schian** + ind + ms + acc |
-| nothing | Tatte, dad (masculine) | dat | <bdi lang="bar-Latn-IT">schian Tatte</bdi> | **schian** + ind + ms + dat |
-| nothing | Mamme, mum (feminine) | nom | <bdi lang="bar-Latn-IT">schiane Mamme</bdi> | **schian** + ind + fs + nom |
-| nothing | Mamme, mum (feminine) | acc | <bdi lang="bar-Latn-IT">schiane Mamme</bdi> | **schian** + ind + fs + acc |
-| nothing | Mamme, mum (feminine) | dat | <bdi lang="bar-Latn-IT">schian Mamme</bdi> | **schian** + ind + fs + dat |
-| nothing | Kind, child (neuter) | nom | <bdi lang="bar-Latn-IT">schians Kind</bdi> | **schian** + ind + ns + nom |
-| nothing | Kind, child (neuter) | acc | <bdi lang="bar-Latn-IT">schians Kind</bdi> | **schian** + ind + ns + acc |
-| nothing | Kind, child (neuter) | dat | <bdi lang="bar-Latn-IT">schian Kind</bdi> | **schian** + ind + ns + dat |
-| nothing | Kinder, children | nom | <bdi lang="bar-Latn-IT">schiane Kinder</bdi> | **schian** + ind + pl + nom |
-| nothing | Kinder, children | acc | <bdi lang="bar-Latn-IT">schiane Kinder</bdi> | **schian** + ind + pl + acc |
-| nothing | Kinder, children | dat | <bdi lang="bar-Latn-IT">schiane Kinder</bdi> | **schian** + ind + pl + dat |
+| der | Tatte, dad (masculine) | nom | <bdi lang="bar-Latn-IT">der schiane Tatte</bdi> | **schian** + ms.nom.def |
+| der | Tatte, dad (masculine) | acc | <bdi lang="bar-Latn-IT">in schian Tatte</bdi> | **schian** + ms.obl.def |
+| der | Tatte, dad (masculine) | dat | <bdi lang="bar-Latn-IT">in schian Tatte</bdi> | **schian** + ms.obl.def |
+| der | Mamme, mum (feminine) | nom | <bdi lang="bar-Latn-IT">di schiane Mamme</bdi> | **schian** + fn.dir.def |
+| der | Mamme, mum (feminine) | acc | <bdi lang="bar-Latn-IT">di schiane Mamme</bdi> | **schian** + fn.dir.def |
+| der | Mamme, mum (feminine) | dat | <bdi lang="bar-Latn-IT">der schian Mamme</bdi> | **schian** + fn.dat.def |
+| der | Kind, child (neuter) | nom | <bdi lang="bar-Latn-IT">'s schiane Kind</bdi> | **schian** + fn.dir.def |
+| der | Kind, child (neuter) | acc | <bdi lang="bar-Latn-IT">'s schiane Kind</bdi> | **schian** + fn.dir.def |
+| der | Kind, child (neuter) | dat | <bdi lang="bar-Latn-IT">in schian Kind</bdi> | **schian** + fn.dat.def |
+| der | Kinder, children | nom | <bdi lang="bar-Latn-IT">di schian Kinder</bdi> | **schian** + pl.def + nom |
+| der | Kinder, children | acc | <bdi lang="bar-Latn-IT">di schian Kinder</bdi> | **schian** + pl.def + acc |
+| der | Kinder, children | dat | <bdi lang="bar-Latn-IT">di schian Kinder</bdi> | **schian** + pl.def + dat |
+| a | Tatte, dad (masculine) | nom | <bdi lang="bar-Latn-IT">a schianer Tatte</bdi> | **schian** + ms.nom |
+| a | Tatte, dad (masculine) | acc | <bdi lang="bar-Latn-IT">an schian Tatte</bdi> | **schian** + ms.obl |
+| a | Tatte, dad (masculine) | dat | <bdi lang="bar-Latn-IT">an schian Tatte</bdi> | **schian** + ms.obl |
+| a | Mamme, mum (feminine) | nom | <bdi lang="bar-Latn-IT">a schiane Mamme</bdi> | **schian** + fs.dir |
+| a | Mamme, mum (feminine) | acc | <bdi lang="bar-Latn-IT">a schiane Mamme</bdi> | **schian** + fs.dir |
+| a | Mamme, mum (feminine) | dat | <bdi lang="bar-Latn-IT">ar schian Mamme</bdi> | **schian** + fs.dat |
+| a | Kind, child (neuter) | nom | <bdi lang="bar-Latn-IT">a schians Kind</bdi> | **schian** + ns.dir |
+| a | Kind, child (neuter) | acc | <bdi lang="bar-Latn-IT">a schians Kind</bdi> | **schian** + ns.dir |
+| a | Kind, child (neuter) | dat | <bdi lang="bar-Latn-IT">an schian Kind</bdi> | **schian** + ns.dat |
+| koan | Tatte, dad (masculine) | nom | <bdi lang="bar-Latn-IT">koan schianer Tatte</bdi> | **schian** + ms.nom |
+| koan | Tatte, dad (masculine) | acc | <bdi lang="bar-Latn-IT">koan schian Tatte</bdi> | **schian** + ms.obl |
+| koan | Tatte, dad (masculine) | dat | <bdi lang="bar-Latn-IT">koan schian Tatte</bdi> | **schian** + ms.obl |
+| koan | Mamme, mum (feminine) | nom | <bdi lang="bar-Latn-IT">koane schiane Mamme</bdi> | **schian** + fs.dir |
+| koan | Mamme, mum (feminine) | acc | <bdi lang="bar-Latn-IT">koane schiane Mamme</bdi> | **schian** + fs.dir |
+| koan | Mamme, mum (feminine) | dat | <bdi lang="bar-Latn-IT">koaner schian Mamme</bdi> | **schian** + fs.dat |
+| koan | Kind, child (neuter) | nom | <bdi lang="bar-Latn-IT">koan schians Kind</bdi> | **schian** + ns.dir |
+| koan | Kind, child (neuter) | acc | <bdi lang="bar-Latn-IT">koan schians Kind</bdi> | **schian** + ns.dir |
+| koan | Kind, child (neuter) | dat | <bdi lang="bar-Latn-IT">koan schian Kind</bdi> | **schian** + ns.dat |
+| koan | Kinder, children | nom | <bdi lang="bar-Latn-IT">koane schiane Kinder</bdi> | **schian** + pl + nom |
+| koan | Kinder, children | acc | <bdi lang="bar-Latn-IT">koane schiane Kinder</bdi> | **schian** + pl + acc |
+| koan | Kinder, children | dat | <bdi lang="bar-Latn-IT">koane schiane Kinder</bdi> | **schian** + pl + dat |
+| mei | Tatte, dad (masculine) | nom | <bdi lang="bar-Latn-IT">mei schianer Tatte</bdi> | **schian** + ms.nom |
+| mei | Tatte, dad (masculine) | acc | <bdi lang="bar-Latn-IT">mein schian Tatte</bdi> | **schian** + ms.obl |
+| mei | Tatte, dad (masculine) | dat | <bdi lang="bar-Latn-IT">mein schian Tatte</bdi> | **schian** + ms.obl |
+| mei | Mamme, mum (feminine) | nom | <bdi lang="bar-Latn-IT">mei schiane Mamme</bdi> | **schian** + fs.dir |
+| mei | Mamme, mum (feminine) | acc | <bdi lang="bar-Latn-IT">mei schiane Mamme</bdi> | **schian** + fs.dir |
+| mei | Mamme, mum (feminine) | dat | <bdi lang="bar-Latn-IT">meiner schian Mamme</bdi> | **schian** + fs.dat |
+| mei | Kind, child (neuter) | nom | <bdi lang="bar-Latn-IT">mei schians Kind</bdi> | **schian** + ns.dir |
+| mei | Kind, child (neuter) | acc | <bdi lang="bar-Latn-IT">mei schians Kind</bdi> | **schian** + ns.dir |
+| mei | Kind, child (neuter) | dat | <bdi lang="bar-Latn-IT">mein schian Kind</bdi> | **schian** + ns.dat |
+| mei | Kinder, children | nom | <bdi lang="bar-Latn-IT">meine schiane Kinder</bdi> | **schian** + pl + nom |
+| mei | Kinder, children | acc | <bdi lang="bar-Latn-IT">meine schiane Kinder</bdi> | **schian** + pl + acc |
+| mei | Kinder, children | dat | <bdi lang="bar-Latn-IT">meine schiane Kinder</bdi> | **schian** + pl + dat |
+| nothing | Tatte, dad (masculine) | nom | <bdi lang="bar-Latn-IT">schianer Tatte</bdi> | **schian** + ms.nom |
+| nothing | Tatte, dad (masculine) | acc | <bdi lang="bar-Latn-IT">schian Tatte</bdi> | **schian** + ms.obl |
+| nothing | Tatte, dad (masculine) | dat | <bdi lang="bar-Latn-IT">schian Tatte</bdi> | **schian** + ms.obl |
+| nothing | Mamme, mum (feminine) | nom | <bdi lang="bar-Latn-IT">schiane Mamme</bdi> | **schian** + fs.dir |
+| nothing | Mamme, mum (feminine) | acc | <bdi lang="bar-Latn-IT">schiane Mamme</bdi> | **schian** + fs.dir |
+| nothing | Mamme, mum (feminine) | dat | <bdi lang="bar-Latn-IT">schian Mamme</bdi> | **schian** + fs.dat |
+| nothing | Kind, child (neuter) | nom | <bdi lang="bar-Latn-IT">schians Kind</bdi> | **schian** + ns.dir |
+| nothing | Kind, child (neuter) | acc | <bdi lang="bar-Latn-IT">schians Kind</bdi> | **schian** + ns.dir |
+| nothing | Kind, child (neuter) | dat | <bdi lang="bar-Latn-IT">schian Kind</bdi> | **schian** + ns.dat |
+| nothing | Kinder, children | nom | <bdi lang="bar-Latn-IT">schiane Kinder</bdi> | **schian** + pl + nom |
+| nothing | Kinder, children | acc | <bdi lang="bar-Latn-IT">schiane Kinder</bdi> | **schian** + pl + acc |
+| nothing | Kinder, children | dat | <bdi lang="bar-Latn-IT">schiane Kinder</bdi> | **schian** + pl + dat |
 
 ## Prepositions govern the case
 
@@ -209,8 +209,8 @@ form not cited is Claude's (REVIEW).
 |---|---|
 | ✗ twice Case (mit, tatte) | mit with an accusative: mit governs the dative. |
 | ✗ twice Case (fir, tatte) | fir with a dative: fir governs the accusative. |
-| ✗ twice Gender (fs, tatte) | A feminine article before a masculine noun: the article takes its noun's gender. |
-| ✗ twice Number (ms, tatte) | A singular article before a plural noun. |
+| ✗ twice Gender (fs.dir, tatte) | A feminine article before a masculine noun: the article takes its noun's gender. |
+| ✗ twice Number (ms.nom, tatte) | A singular article before a plural noun. |
 | ✗ twice Case (acc, sein) | A subject in the accusative: a subject is nominative. |
 | ✗ twice Person (1, 2) | Two subjects marking two persons on one verb: the person is marked twice. |
 | ✗ form pl | a before a plural noun: a has no plural. |

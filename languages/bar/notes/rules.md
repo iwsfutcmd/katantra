@@ -6,6 +6,40 @@ headword or appendix section, or by the library notes' section (`nabu/notes/bar/
 without its headword; Weiß (1998) by page, only where he states it for Bavarian as a whole; the course's own forms
 (said so); or Claude's. No token text, spelling, lemma, accept set or clip changed.
 
+## No ending chosen by its neighbour (Nabu's ADR 0167, #9, 2026-12-30)
+
+This replaces what the sections below say of `ms`, `fs`, `ns`, `def`, `ind` and of `3sg` after a past. 16 allomorphs read another
+lexeme of their word (the gender's ending read the case and the article); now none does (`npm run neighbours`). The owner left the
+cut to the session (2026-12-30: they do not know the language). Every cell writes what it wrote before (1,591, and every phrase in phrases.md).
+Every ending is REVIEW.
+
+| strong: with no article, after a, koan, mei | m | f | n |
+|---|---|---|---|
+| nominative | `ms.nom` -er (a guater Wein) | `fs.dir` -e | `ns.dir` -s |
+| accusative | `ms.obl` -n | `fs.dir` -e | `ns.dir` -s |
+| dative | `ms.obl` -n | `fs.dat` -n (-er on koan, mei) | `ns.dat` -n |
+
+| weak: after der, di, 's | m | f, n | plural |
+|---|---|---|---|
+| nominative | `ms.nom.def` -e | `fn.dir.def` -e | `pl.def` -n, then its case |
+| accusative | `ms.obl.def` -n | `fn.dir.def` -e | |
+| dative | `ms.obl.def` -n | `fn.dat.def` -n | |
+
+- **The cases that are one ending** are the ones Bavarian never tells apart: the masculine's dative and accusative, and the feminine's
+  and neuter's nominative and accusative (Weiß 1998, pp. 46-47, of the articles). So the articles take the strong endings too (*an* is
+  `a` + `ms.obl`, *di* is `der` + `fs.dir`), and a word's own class chooses between them (*a guats Kind*: nothing on *a*, -s on *guat*).
+- **Gender, number and case in one lexeme**, and why sound does not explain it (the owner's condition, 2026-12-22): -er, -n, -e and -s
+  share nothing a gender or a case could own, and no rule of sound turns one into another (*schianer*, *schian(n)*, *schiane*,
+  *schians* on one stem). What sound does make stays one lexeme's: -s is -es after an s-sound (*groaßes*, *frisches*), and -n goes
+  after an n (*koan*, *schian*).
+- **Strong and weak are two sets**, for the article is another word: the weak endings bring `Definite=Def`, and an adjective with a
+  strong one is indefinite by default (language.yaml `phrase`). The silent `def` and `ind` are gone. The course writes no weak ending yet.
+- **The plural keeps its case apart** (`pl`, then `nom`, `acc`, `dat`): -e or -n is the same in every case, so nothing is chosen.
+- **`3sg.past`**: the old preterites' own he, she, it, which writes nothing (*er wor*, *er hatt*, *sie tat*), beside the present's -t. The
+  modals' nothing (*er konn*) is their class's, so it is still `3sg`.
+- Not settled: an adjective's dative feminine with nothing before it. It is -n here, as after *der* and *ar*; the -er of *koaner* and *meiner*
+  (Standard German's *guter*) may stand there. No source read says, and the course writes none.
+
 ## Stage 1: lexical forms and their spelling
 
 - **Every lexeme has a form** (269): its spelling, letter for letter (nouns keep their capital, phrases their space, the

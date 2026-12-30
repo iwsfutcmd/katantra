@@ -33,7 +33,7 @@ citation:
 stemmed: [VERB, AUX]
 # What a word requires before it is whole (ADR 0158; notes/rules.md): a verb or an auxiliary a form (a tense or
 # mood, the imperative, the infinitive or the participle), a tense or mood then a person; a noun, a name or an
-# article a number and a case (an article's number comes with its gender, ms, fs, ns, or is the plural). An adjective
+# article a number and a case (an article's singular endings say gender, number and case, ms.nom to ns.dat; or it is the plural). An adjective
 # and a pronoun require nothing: a predicative adjective is its lemma, and a pronoun that never changes is its own. REVIEW.
 requires:
   VERB: [VerbForm]
@@ -218,6 +218,7 @@ phrase:
       - rel: amod
         pos: [NOUN, PROPN]
         agrees: [Gender, Number, Case, Definite]
+    default: {Definite: Ind}  # the strong endings, with no article or after a; the weak ones bring Def. REVIEW
     notes: {en: 'An adjective before its noun takes its gender, number and case, as the article does: a guater Wein, a guate Suppe, a schians Madl. After sein it takes none (der Wein isch guat).'}
   ADP:
     'on':

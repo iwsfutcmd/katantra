@@ -106,8 +106,8 @@ merges onto its head's phrase as a lexeme merges onto its word, by its part of s
   does (Weiß 1998, pp. 44–48, for Bavarian as a whole). A predicative adjective (der Wein isch guat) takes none.
 - The article brings its definiteness onto its noun's phrase (\`brings\`), and an adjective agrees in it as in the rest:
   the article sets the adjective's strong or weak ending (Weiß 1998, p. 84: roude Haisa, de roudn Haisa). A noun's
-  phrase with no article, or with koan or a possessive, is indefinite (\`default\`). The adjective's definiteness is a
-  zero it merges (\`def\`, \`ind\`), as UD's Scandinavian adjectives carry Definite.
+  phrase with no article, or with koan or a possessive, is indefinite (\`default\`). The weak endings say Def themselves
+  (\`ms.nom.def\`), as UD's Scandinavian adjectives carry Definite; an adjective with a strong one is indefinite by default.
 - A preposition (\`case\`) governs its noun's case: its own \`Case\` (UD's convention for a preposition), which its noun's
   phrase must have (\`agrees\`). in and af store both (Acc,Dat: where something is, where it goes); a word fits any of a
   value its base stores.
@@ -186,8 +186,8 @@ out += `\n## What the rules refuse\n\n| | |\n|---|---|\n`;
 const refused = [
   ["mit-acc", "mit>3:case der>3:det *tatte,sg,acc", "mit with an accusative: mit governs the dative."],
   ["fir-dat", "fir>3:case der>3:det *tatte,sg,dat", "fir with a dative: fir governs the accusative."],
-  ["gender", "*der,fs,nom>2:det *tatte,sg,nom", "A feminine article before a masculine noun: the article takes its noun's gender."],
-  ["number", "*der,ms,nom>2:det *tatte,pl,nom", "A singular article before a plural noun."],
+  ["gender", "*der,fs.dir>2:det *tatte,sg,nom", "A feminine article before a masculine noun: the article takes its noun's gender."],
+  ["number", "*der,ms.nom>2:det *tatte,pl,nom", "A singular article before a plural noun."],
   ["subject-case", "*i,acc>2:nsubj *sein,pres,1sg", "A subject in the accusative: a subject is nominative."],
   ["two-subjects", "*i,nom>3:nsubj *du,nom>3:nsubj *sein,pres,1sg", "Two subjects marking two persons on one verb: the person is marked twice."],
   ["a-pl", "a>3:det schian>3:amod *kind,pl,nom", "a before a plural noun: a has no plural."],
@@ -219,14 +219,14 @@ const FOUND = [
   ["s.u04.4", "*mir,nom *essn,pres,1pl *brot,sg,acc und *trinkn,pres,1pl *milch,sg,acc", "a subject before two verbs: unsettled"],
   ["s.u04.4-stated", "*mir,nom>2:nsubj *essn,pres,1pl *brot,sg,acc und *trinkn,pres,1pl *milch,sg,acc", "stated under the first verb: shared with the second"],
   ["s.u01.34", "*sie,nom *sein,pres,3sg *giulia,sg,nom", "a pronoun and a name beside sein: the pronoun's person proves it"],
-  ["s.u03.4", "*hannes,sg,nom *sein,pres,3sg *mei,ms,nom *bruader,sg,nom", "a name and a noun beside sein: the name is described"],
-  ["name-after-sein", "*mei,ms,nom *bruader,sg,nom *sein,pres,3sg *der,ms,nom *hannes,sg,nom", "the name after the verb (Mei Bruader isch der Hannes): still the one described"],
-  ["s.cv07.3", "*mei,fs,nom *freindin,sg,nom *hoaßn,pres,3sg *giulia,sg,nom", "who is called, and the name, which is the predicate of hoaßn wherever it stands"],
-  ["s.cv01.13", "*der,ms,nom *herr,sg,nom *gruber,sg,nom *sein,pres,3sg do", "a title and a name on one side of sein: unsettled"],
-  ["frame-obj", "*i,nom *essn,pres,1sg *der,ns,acc *brot,sg,acc", "the object by its case"],
-  ["frame-aux", "*i,nom *hobm,pres,1sg *der,ns,acc *brot,sg,acc *essn,ptcp", "the object is the participle's, not the auxiliary's"],
-  ["frame-dative", "*i,nom *helfn,pres,1sg *der,ms,dat *tatte,sg,dat", "whom one helps stands in the dative"],
-  ["frame-where", "*i,nom *gian,pres,1sg in *der,fs,acc *schual,sg,acc", "where to, by its preposition"],
+  ["s.u03.4", "*hannes,sg,nom *sein,pres,3sg *mei,ms.nom *bruader,sg,nom", "a name and a noun beside sein: the name is described"],
+  ["name-after-sein", "*mei,ms.nom *bruader,sg,nom *sein,pres,3sg *der,ms.nom *hannes,sg,nom", "the name after the verb (Mei Bruader isch der Hannes): still the one described"],
+  ["s.cv07.3", "*mei,fs.dir *freindin,sg,nom *hoaßn,pres,3sg *giulia,sg,nom", "who is called, and the name, which is the predicate of hoaßn wherever it stands"],
+  ["s.cv01.13", "*der,ms.nom *herr,sg,nom *gruber,sg,nom *sein,pres,3sg do", "a title and a name on one side of sein: unsettled"],
+  ["frame-obj", "*i,nom *essn,pres,1sg *der,ns.dir *brot,sg,acc", "the object by its case"],
+  ["frame-aux", "*i,nom *hobm,pres,1sg *der,ns.dir *brot,sg,acc *essn,ptcp", "the object is the participle's, not the auxiliary's"],
+  ["frame-dative", "*i,nom *helfn,pres,1sg *der,ms.obl *tatte,sg,dat", "whom one helps stands in the dative"],
+  ["frame-where", "*i,nom *gian,pres,1sg in *der,fs.dir *schual,sg,acc", "where to, by its preposition"],
 ] as const;
 for (const [id, spec, why] of FOUND) {
   const words = parsePhrase(spec);
@@ -298,8 +298,8 @@ const PUTS = [
   ["state", "*i,nom>2:nsubj *hobm,pres,1sg *hunger,sg,acc", 3, ["durscht", "kaffee", "hund"], "hunger: thirst"],
   ["address", "danke *oma,sg,nom", 2, ["mamme", "kotz", "milch"], "spoken to: another relative"],
   ["set", "*mir,nom>2:nsubj *essn,pres,1pl *marende,sg,acc", 3, ["frau", "suppe"], "of no class: not swapped"],
-  ["article", "*der,ms,nom>2:det *hund,sg,nom *trinkn,pres,3sg", 2, ["bua", "wein"], "with an article: any noun"],
-  ["fused", "*af,der,ms,dat>2:case *berg,sg,dat", 2, ["hof", "wein"], "afn holds the article: any noun"],
+  ["article", "*der,ms.nom>2:det *hund,sg,nom *trinkn,pres,3sg", 2, ["bua", "wein"], "with an article: any noun"],
+  ["fused", "*af,der,ms.obl>2:case *berg,sg,dat", 2, ["hof", "wein"], "afn holds the article: any noun"],
   ["plural", "*er,nom>2:nsubj *essn,pres,3sg *knedl,pl,acc", 3, ["apfl"], "a bare plural: any noun"],
 ] as const;
 for (const [id, spec, n, offered, why] of PUTS) {

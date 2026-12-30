@@ -392,7 +392,7 @@
       "lexeme": "lexeme:past"
      },
      {
-      "lexeme": "lexeme:3sg"
+      "lexeme": "lexeme:3sg.past"
      }
     ]
    },
@@ -409,8 +409,7 @@
       "VerbForm": "Fin",
       "Number": "Sing",
       "Person": "3"
-     },
-     "inflected": true
+     }
     }
    },
    "note": "the course: Wia wor dei Wochnend?"
@@ -1196,10 +1195,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:ms"
-     },
-     {
-      "lexeme": "lexeme:nom"
+      "lexeme": "lexeme:ms.nom"
      }
     ]
    },
@@ -1231,10 +1227,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:ms"
-     },
-     {
-      "lexeme": "lexeme:acc"
+      "lexeme": "lexeme:ms.obl"
      }
     ]
    },
@@ -1247,7 +1240,7 @@
      "feats": {
       "Gender": "Masc",
       "Number": "Sing",
-      "Case": "Acc"
+      "Case": "Acc,Dat"
      },
      "inflected": true
     }
@@ -1266,10 +1259,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:fs"
-     },
-     {
-      "lexeme": "lexeme:nom"
+      "lexeme": "lexeme:fs.dir"
      }
     ]
    },
@@ -1282,7 +1272,7 @@
      "feats": {
       "Gender": "Fem",
       "Number": "Sing",
-      "Case": "Nom"
+      "Case": "Acc,Nom"
      },
      "inflected": true
     }
@@ -1301,10 +1291,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:ns"
-     },
-     {
-      "lexeme": "lexeme:acc"
+      "lexeme": "lexeme:ns.dir"
      }
     ]
    },
@@ -1317,7 +1304,7 @@
      "feats": {
       "Gender": "Neut",
       "Number": "Sing",
-      "Case": "Acc"
+      "Case": "Acc,Nom"
      },
      "inflected": true
     }
@@ -1336,10 +1323,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:ms"
-     },
-     {
-      "lexeme": "lexeme:acc"
+      "lexeme": "lexeme:ms.obl"
      }
     ]
    },
@@ -1354,7 +1338,7 @@
       "PronType": "Art",
       "Gender": "Masc",
       "Number": "Sing",
-      "Case": "Acc"
+      "Case": "Acc,Dat"
      },
      "inflected": true
     }
@@ -1373,10 +1357,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:ns"
-     },
-     {
-      "lexeme": "lexeme:dat"
+      "lexeme": "lexeme:ns.dat"
      }
     ]
    },
@@ -1410,10 +1391,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:fs"
-     },
-     {
-      "lexeme": "lexeme:nom"
+      "lexeme": "lexeme:fs.dir"
      }
     ]
    },
@@ -1430,7 +1408,7 @@
       "PronType": "Prs",
       "Gender": "Fem",
       "Number": "Sing",
-      "Case": "Nom"
+      "Case": "Acc,Nom"
      },
      "inflected": true
     }
@@ -1449,10 +1427,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:ns"
-     },
-     {
-      "lexeme": "lexeme:acc"
+      "lexeme": "lexeme:ns.dir"
      }
     ]
    },
@@ -1467,7 +1442,7 @@
       "PronType": "Art",
       "Gender": "Neut",
       "Number": "Sing",
-      "Case": "Acc"
+      "Case": "Acc,Nom"
      },
      "inflected": true
     }
@@ -2363,10 +2338,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:ns"
-     },
-     {
-      "lexeme": "lexeme:acc"
+      "lexeme": "lexeme:ns.dir"
      }
     ]
    },
@@ -2384,7 +2356,7 @@
      "feats": {
       "Gender": "Neut",
       "Number": "Sing",
-      "Case": "Acc"
+      "Case": "Acc,Nom"
      },
      "inflected": true
     }
@@ -2403,10 +2375,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:ns"
-     },
-     {
-      "lexeme": "lexeme:nom"
+      "lexeme": "lexeme:ns.dir"
      }
     ]
    },
@@ -2424,7 +2393,7 @@
      "feats": {
       "Gender": "Neut",
       "Number": "Sing",
-      "Case": "Nom"
+      "Case": "Acc,Nom"
      },
      "inflected": true
     }
@@ -2483,10 +2452,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:ms"
-     },
-     {
-      "lexeme": "lexeme:acc"
+      "lexeme": "lexeme:ms.obl"
      }
     ]
    },
@@ -2505,7 +2471,7 @@
       "PronType": "Neg",
       "Gender": "Masc",
       "Number": "Sing",
-      "Case": "Acc"
+      "Case": "Acc,Dat"
      },
      "inflected": true
     }
@@ -2524,10 +2490,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:fs"
-     },
-     {
-      "lexeme": "lexeme:dat"
+      "lexeme": "lexeme:fs.dat"
      }
     ]
    },
@@ -2560,10 +2523,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:fs"
-     },
-     {
-      "lexeme": "lexeme:dat"
+      "lexeme": "lexeme:fs.dat"
      }
     ]
    },
@@ -3078,10 +3038,7 @@
       "lexeme": "lexeme:der"
      },
      {
-      "lexeme": "lexeme:ms"
-     },
-     {
-      "lexeme": "lexeme:dat"
+      "lexeme": "lexeme:ms.obl"
      }
     ]
    },
@@ -3101,11 +3058,7 @@
        "written": true
       },
       {
-       "lexeme": "lexeme:ms",
-       "written": false
-      },
-      {
-       "lexeme": "lexeme:dat",
+       "lexeme": "lexeme:ms.obl",
        "written": false
       }
      ],
@@ -3129,10 +3082,7 @@
       "lexeme": "lexeme:der"
      },
      {
-      "lexeme": "lexeme:ms"
-     },
-     {
-      "lexeme": "lexeme:dat"
+      "lexeme": "lexeme:ms.obl"
      }
     ]
    },
@@ -3152,11 +3102,7 @@
        "written": true
       },
       {
-       "lexeme": "lexeme:ms",
-       "written": false
-      },
-      {
-       "lexeme": "lexeme:dat",
+       "lexeme": "lexeme:ms.obl",
        "written": false
       }
      ],
@@ -3709,11 +3655,11 @@
       "lexeme": "lexeme:der"
      },
      {
-      "lexeme": "lexeme:ms"
+      "lexeme": "lexeme:pl"
      }
     ]
    },
-   "note": "afn with no case: ms merges onto the article it follows, which still lacks its case (ADR 0158: `missing`).",
+   "note": "af and di with no case: pl merges onto the article it follows, which still lacks its case (ADR 0158: `missing`).",
    "expected": {
     "ok": true,
     "value": {
@@ -3730,7 +3676,7 @@
        "written": true
       },
       {
-       "lexeme": "lexeme:ms",
+       "lexeme": "lexeme:pl",
        "written": false
       }
      ],
@@ -3762,11 +3708,11 @@
       "lexeme": "lexeme:es.it"
      },
      {
-      "lexeme": "lexeme:ms"
+      "lexeme": "lexeme:ms.nom"
      }
     ]
    },
-   "note": "ms after the clitic 's: no host for it there (ms merges onto an adjective or a determiner), so it is the verb's, which refuses it.",
+   "note": "ms.nom after the clitic 's: no host for it there (it merges onto an adjective or a determiner), so it is the verb's, which refuses it.",
    "expected": {
     "ok": false,
     "error": {
@@ -3774,7 +3720,7 @@
      "feature": "Number",
      "lexemes": [
       "lexeme:3sg",
-      "lexeme:ms"
+      "lexeme:ms.nom"
      ]
     }
    }

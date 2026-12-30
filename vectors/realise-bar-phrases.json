@@ -2102,7 +2102,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:3sg"
+       "lexeme:3sg.past"
       ],
       "removed": [
        "lexeme:1sg"
@@ -2166,7 +2166,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:3sg"
+       "lexeme:3sg.past"
       ],
       "removed": [
        "lexeme:1sg"
@@ -2489,7 +2489,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:3sg"
+       "lexeme:3sg.past"
       ],
       "removed": [
        "lexeme:1sg"
@@ -2608,8 +2608,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:ms",
-       "lexeme:nom"
+       "lexeme:ms.nom"
       ],
       "removed": [],
       "realisation": {
@@ -2667,8 +2666,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:ms",
-       "lexeme:acc"
+       "lexeme:ms.obl"
       ],
       "removed": [],
       "realisation": {
@@ -2726,8 +2724,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:ms",
-       "lexeme:dat"
+       "lexeme:ms.obl"
       ],
       "removed": [],
       "realisation": {
@@ -2785,8 +2782,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:fs",
-       "lexeme:nom"
+       "lexeme:fs.dir"
       ],
       "removed": [],
       "realisation": {
@@ -2844,8 +2840,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:fs",
-       "lexeme:acc"
+       "lexeme:fs.dir"
       ],
       "removed": [],
       "realisation": {
@@ -2903,8 +2898,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:fs",
-       "lexeme:dat"
+       "lexeme:fs.dat"
       ],
       "removed": [],
       "realisation": {
@@ -2962,8 +2956,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:ns",
-       "lexeme:nom"
+       "lexeme:ns.dir"
       ],
       "removed": [],
       "realisation": {
@@ -3021,8 +3014,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:ns",
-       "lexeme:acc"
+       "lexeme:ns.dir"
       ],
       "removed": [],
       "realisation": {
@@ -3080,8 +3072,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:ns",
-       "lexeme:dat"
+       "lexeme:ns.dat"
       ],
       "removed": [],
       "realisation": {
@@ -3670,8 +3661,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:ms",
-       "lexeme:nom"
+       "lexeme:ms.nom"
       ],
       "removed": [],
       "realisation": {
@@ -3729,8 +3719,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:ms",
-       "lexeme:acc"
+       "lexeme:ms.obl"
       ],
       "removed": [],
       "realisation": {
@@ -3788,8 +3777,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:ms",
-       "lexeme:dat"
+       "lexeme:ms.obl"
       ],
       "removed": [],
       "realisation": {
@@ -3847,8 +3835,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:fs",
-       "lexeme:nom"
+       "lexeme:fs.dir"
       ],
       "removed": [],
       "realisation": {
@@ -3906,8 +3893,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:fs",
-       "lexeme:acc"
+       "lexeme:fs.dir"
       ],
       "removed": [],
       "realisation": {
@@ -3965,8 +3951,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:fs",
-       "lexeme:dat"
+       "lexeme:fs.dat"
       ],
       "removed": [],
       "realisation": {
@@ -4024,8 +4009,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:ns",
-       "lexeme:nom"
+       "lexeme:ns.dir"
       ],
       "removed": [],
       "realisation": {
@@ -4083,8 +4067,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:ns",
-       "lexeme:acc"
+       "lexeme:ns.dir"
       ],
       "removed": [],
       "realisation": {
@@ -4142,8 +4125,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:ns",
-       "lexeme:dat"
+       "lexeme:ns.dat"
       ],
       "removed": [],
       "realisation": {
@@ -4211,8 +4193,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:ms",
-       "lexeme:nom"
+       "lexeme:ms.nom"
       ],
       "removed": [],
       "realisation": {
@@ -4222,9 +4203,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:def",
-       "lexeme:ms",
-       "lexeme:nom"
+       "lexeme:ms.nom.def"
       ],
       "removed": [],
       "realisation": {
@@ -4292,8 +4271,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:ms",
-       "lexeme:acc"
+       "lexeme:ms.obl"
       ],
       "removed": [],
       "realisation": {
@@ -4303,9 +4281,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:def",
-       "lexeme:ms",
-       "lexeme:acc"
+       "lexeme:ms.obl.def"
       ],
       "removed": [],
       "realisation": {
@@ -4373,8 +4349,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:ms",
-       "lexeme:dat"
+       "lexeme:ms.obl"
       ],
       "removed": [],
       "realisation": {
@@ -4384,9 +4359,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:def",
-       "lexeme:ms",
-       "lexeme:dat"
+       "lexeme:ms.obl.def"
       ],
       "removed": [],
       "realisation": {
@@ -4454,8 +4427,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:fs",
-       "lexeme:nom"
+       "lexeme:fs.dir"
       ],
       "removed": [],
       "realisation": {
@@ -4465,9 +4437,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:def",
-       "lexeme:fs",
-       "lexeme:nom"
+       "lexeme:fn.dir.def"
       ],
       "removed": [],
       "realisation": {
@@ -4535,8 +4505,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:fs",
-       "lexeme:acc"
+       "lexeme:fs.dir"
       ],
       "removed": [],
       "realisation": {
@@ -4546,9 +4515,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:def",
-       "lexeme:fs",
-       "lexeme:acc"
+       "lexeme:fn.dir.def"
       ],
       "removed": [],
       "realisation": {
@@ -4616,8 +4583,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:fs",
-       "lexeme:dat"
+       "lexeme:fs.dat"
       ],
       "removed": [],
       "realisation": {
@@ -4627,9 +4593,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:def",
-       "lexeme:fs",
-       "lexeme:dat"
+       "lexeme:fn.dat.def"
       ],
       "removed": [],
       "realisation": {
@@ -4697,8 +4661,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:ns",
-       "lexeme:nom"
+       "lexeme:ns.dir"
       ],
       "removed": [],
       "realisation": {
@@ -4708,9 +4671,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:def",
-       "lexeme:ns",
-       "lexeme:nom"
+       "lexeme:fn.dir.def"
       ],
       "removed": [],
       "realisation": {
@@ -4778,8 +4739,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:ns",
-       "lexeme:acc"
+       "lexeme:ns.dir"
       ],
       "removed": [],
       "realisation": {
@@ -4789,9 +4749,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:def",
-       "lexeme:ns",
-       "lexeme:acc"
+       "lexeme:fn.dir.def"
       ],
       "removed": [],
       "realisation": {
@@ -4859,8 +4817,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:ns",
-       "lexeme:dat"
+       "lexeme:ns.dat"
       ],
       "removed": [],
       "realisation": {
@@ -4870,9 +4827,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:def",
-       "lexeme:ns",
-       "lexeme:dat"
+       "lexeme:fn.dat.def"
       ],
       "removed": [],
       "realisation": {
@@ -4951,8 +4906,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:def",
-       "lexeme:pl",
+       "lexeme:pl.def",
        "lexeme:nom"
       ],
       "removed": [],
@@ -5032,8 +4986,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:def",
-       "lexeme:pl",
+       "lexeme:pl.def",
        "lexeme:acc"
       ],
       "removed": [],
@@ -5113,8 +5066,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:def",
-       "lexeme:pl",
+       "lexeme:pl.def",
        "lexeme:dat"
       ],
       "removed": [],
@@ -5183,8 +5135,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:ms",
-       "lexeme:nom"
+       "lexeme:ms.nom"
       ],
       "removed": [],
       "realisation": {
@@ -5194,9 +5145,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:ind",
-       "lexeme:ms",
-       "lexeme:nom"
+       "lexeme:ms.nom"
       ],
       "removed": [],
       "realisation": {
@@ -5264,8 +5213,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:ms",
-       "lexeme:acc"
+       "lexeme:ms.obl"
       ],
       "removed": [],
       "realisation": {
@@ -5275,9 +5223,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:ind",
-       "lexeme:ms",
-       "lexeme:acc"
+       "lexeme:ms.obl"
       ],
       "removed": [],
       "realisation": {
@@ -5345,8 +5291,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:ms",
-       "lexeme:dat"
+       "lexeme:ms.obl"
       ],
       "removed": [],
       "realisation": {
@@ -5356,9 +5301,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:ind",
-       "lexeme:ms",
-       "lexeme:dat"
+       "lexeme:ms.obl"
       ],
       "removed": [],
       "realisation": {
@@ -5426,8 +5369,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:fs",
-       "lexeme:nom"
+       "lexeme:fs.dir"
       ],
       "removed": [],
       "realisation": {
@@ -5437,9 +5379,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:ind",
-       "lexeme:fs",
-       "lexeme:nom"
+       "lexeme:fs.dir"
       ],
       "removed": [],
       "realisation": {
@@ -5507,8 +5447,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:fs",
-       "lexeme:acc"
+       "lexeme:fs.dir"
       ],
       "removed": [],
       "realisation": {
@@ -5518,9 +5457,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:ind",
-       "lexeme:fs",
-       "lexeme:acc"
+       "lexeme:fs.dir"
       ],
       "removed": [],
       "realisation": {
@@ -5588,8 +5525,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:fs",
-       "lexeme:dat"
+       "lexeme:fs.dat"
       ],
       "removed": [],
       "realisation": {
@@ -5599,9 +5535,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:ind",
-       "lexeme:fs",
-       "lexeme:dat"
+       "lexeme:fs.dat"
       ],
       "removed": [],
       "realisation": {
@@ -5669,8 +5603,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:ns",
-       "lexeme:nom"
+       "lexeme:ns.dir"
       ],
       "removed": [],
       "realisation": {
@@ -5680,9 +5613,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:ind",
-       "lexeme:ns",
-       "lexeme:nom"
+       "lexeme:ns.dir"
       ],
       "removed": [],
       "realisation": {
@@ -5750,8 +5681,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:ns",
-       "lexeme:acc"
+       "lexeme:ns.dir"
       ],
       "removed": [],
       "realisation": {
@@ -5761,9 +5691,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:ind",
-       "lexeme:ns",
-       "lexeme:acc"
+       "lexeme:ns.dir"
       ],
       "removed": [],
       "realisation": {
@@ -5831,8 +5759,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:ns",
-       "lexeme:dat"
+       "lexeme:ns.dat"
       ],
       "removed": [],
       "realisation": {
@@ -5842,9 +5769,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:ind",
-       "lexeme:ns",
-       "lexeme:dat"
+       "lexeme:ns.dat"
       ],
       "removed": [],
       "realisation": {
@@ -5912,8 +5837,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:ms",
-       "lexeme:nom"
+       "lexeme:ms.nom"
       ],
       "removed": [],
       "realisation": {
@@ -5923,9 +5847,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:ind",
-       "lexeme:ms",
-       "lexeme:nom"
+       "lexeme:ms.nom"
       ],
       "removed": [],
       "realisation": {
@@ -5993,8 +5915,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:ms",
-       "lexeme:acc"
+       "lexeme:ms.obl"
       ],
       "removed": [],
       "realisation": {
@@ -6004,9 +5925,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:ind",
-       "lexeme:ms",
-       "lexeme:acc"
+       "lexeme:ms.obl"
       ],
       "removed": [],
       "realisation": {
@@ -6074,8 +5993,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:ms",
-       "lexeme:dat"
+       "lexeme:ms.obl"
       ],
       "removed": [],
       "realisation": {
@@ -6085,9 +6003,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:ind",
-       "lexeme:ms",
-       "lexeme:dat"
+       "lexeme:ms.obl"
       ],
       "removed": [],
       "realisation": {
@@ -6155,8 +6071,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:fs",
-       "lexeme:nom"
+       "lexeme:fs.dir"
       ],
       "removed": [],
       "realisation": {
@@ -6166,9 +6081,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:ind",
-       "lexeme:fs",
-       "lexeme:nom"
+       "lexeme:fs.dir"
       ],
       "removed": [],
       "realisation": {
@@ -6236,8 +6149,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:fs",
-       "lexeme:acc"
+       "lexeme:fs.dir"
       ],
       "removed": [],
       "realisation": {
@@ -6247,9 +6159,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:ind",
-       "lexeme:fs",
-       "lexeme:acc"
+       "lexeme:fs.dir"
       ],
       "removed": [],
       "realisation": {
@@ -6317,8 +6227,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:fs",
-       "lexeme:dat"
+       "lexeme:fs.dat"
       ],
       "removed": [],
       "realisation": {
@@ -6328,9 +6237,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:ind",
-       "lexeme:fs",
-       "lexeme:dat"
+       "lexeme:fs.dat"
       ],
       "removed": [],
       "realisation": {
@@ -6398,8 +6305,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:ns",
-       "lexeme:nom"
+       "lexeme:ns.dir"
       ],
       "removed": [],
       "realisation": {
@@ -6409,9 +6315,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:ind",
-       "lexeme:ns",
-       "lexeme:nom"
+       "lexeme:ns.dir"
       ],
       "removed": [],
       "realisation": {
@@ -6479,8 +6383,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:ns",
-       "lexeme:acc"
+       "lexeme:ns.dir"
       ],
       "removed": [],
       "realisation": {
@@ -6490,9 +6393,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:ind",
-       "lexeme:ns",
-       "lexeme:acc"
+       "lexeme:ns.dir"
       ],
       "removed": [],
       "realisation": {
@@ -6560,8 +6461,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:ns",
-       "lexeme:dat"
+       "lexeme:ns.dat"
       ],
       "removed": [],
       "realisation": {
@@ -6571,9 +6471,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:ind",
-       "lexeme:ns",
-       "lexeme:dat"
+       "lexeme:ns.dat"
       ],
       "removed": [],
       "realisation": {
@@ -6652,7 +6550,6 @@
      {
       "n": 2,
       "added": [
-       "lexeme:ind",
        "lexeme:pl",
        "lexeme:nom"
       ],
@@ -6733,7 +6630,6 @@
      {
       "n": 2,
       "added": [
-       "lexeme:ind",
        "lexeme:pl",
        "lexeme:acc"
       ],
@@ -6814,7 +6710,6 @@
      {
       "n": 2,
       "added": [
-       "lexeme:ind",
        "lexeme:pl",
        "lexeme:dat"
       ],
@@ -6884,8 +6779,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:ms",
-       "lexeme:nom"
+       "lexeme:ms.nom"
       ],
       "removed": [],
       "realisation": {
@@ -6895,9 +6789,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:ind",
-       "lexeme:ms",
-       "lexeme:nom"
+       "lexeme:ms.nom"
       ],
       "removed": [],
       "realisation": {
@@ -6965,8 +6857,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:ms",
-       "lexeme:acc"
+       "lexeme:ms.obl"
       ],
       "removed": [],
       "realisation": {
@@ -6976,9 +6867,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:ind",
-       "lexeme:ms",
-       "lexeme:acc"
+       "lexeme:ms.obl"
       ],
       "removed": [],
       "realisation": {
@@ -7046,8 +6935,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:ms",
-       "lexeme:dat"
+       "lexeme:ms.obl"
       ],
       "removed": [],
       "realisation": {
@@ -7057,9 +6945,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:ind",
-       "lexeme:ms",
-       "lexeme:dat"
+       "lexeme:ms.obl"
       ],
       "removed": [],
       "realisation": {
@@ -7127,8 +7013,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:fs",
-       "lexeme:nom"
+       "lexeme:fs.dir"
       ],
       "removed": [],
       "realisation": {
@@ -7138,9 +7023,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:ind",
-       "lexeme:fs",
-       "lexeme:nom"
+       "lexeme:fs.dir"
       ],
       "removed": [],
       "realisation": {
@@ -7208,8 +7091,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:fs",
-       "lexeme:acc"
+       "lexeme:fs.dir"
       ],
       "removed": [],
       "realisation": {
@@ -7219,9 +7101,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:ind",
-       "lexeme:fs",
-       "lexeme:acc"
+       "lexeme:fs.dir"
       ],
       "removed": [],
       "realisation": {
@@ -7289,8 +7169,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:fs",
-       "lexeme:dat"
+       "lexeme:fs.dat"
       ],
       "removed": [],
       "realisation": {
@@ -7300,9 +7179,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:ind",
-       "lexeme:fs",
-       "lexeme:dat"
+       "lexeme:fs.dat"
       ],
       "removed": [],
       "realisation": {
@@ -7370,8 +7247,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:ns",
-       "lexeme:nom"
+       "lexeme:ns.dir"
       ],
       "removed": [],
       "realisation": {
@@ -7381,9 +7257,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:ind",
-       "lexeme:ns",
-       "lexeme:nom"
+       "lexeme:ns.dir"
       ],
       "removed": [],
       "realisation": {
@@ -7451,8 +7325,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:ns",
-       "lexeme:acc"
+       "lexeme:ns.dir"
       ],
       "removed": [],
       "realisation": {
@@ -7462,9 +7335,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:ind",
-       "lexeme:ns",
-       "lexeme:acc"
+       "lexeme:ns.dir"
       ],
       "removed": [],
       "realisation": {
@@ -7532,8 +7403,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:ns",
-       "lexeme:dat"
+       "lexeme:ns.dat"
       ],
       "removed": [],
       "realisation": {
@@ -7543,9 +7413,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:ind",
-       "lexeme:ns",
-       "lexeme:dat"
+       "lexeme:ns.dat"
       ],
       "removed": [],
       "realisation": {
@@ -7624,7 +7492,6 @@
      {
       "n": 2,
       "added": [
-       "lexeme:ind",
        "lexeme:pl",
        "lexeme:nom"
       ],
@@ -7705,7 +7572,6 @@
      {
       "n": 2,
       "added": [
-       "lexeme:ind",
        "lexeme:pl",
        "lexeme:acc"
       ],
@@ -7786,7 +7652,6 @@
      {
       "n": 2,
       "added": [
-       "lexeme:ind",
        "lexeme:pl",
        "lexeme:dat"
       ],
@@ -7846,9 +7711,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:ind",
-       "lexeme:ms",
-       "lexeme:nom"
+       "lexeme:ms.nom"
       ],
       "removed": [],
       "realisation": {
@@ -7906,9 +7769,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:ind",
-       "lexeme:ms",
-       "lexeme:acc"
+       "lexeme:ms.obl"
       ],
       "removed": [],
       "realisation": {
@@ -7966,9 +7827,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:ind",
-       "lexeme:ms",
-       "lexeme:dat"
+       "lexeme:ms.obl"
       ],
       "removed": [],
       "realisation": {
@@ -8026,9 +7885,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:ind",
-       "lexeme:fs",
-       "lexeme:nom"
+       "lexeme:fs.dir"
       ],
       "removed": [],
       "realisation": {
@@ -8086,9 +7943,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:ind",
-       "lexeme:fs",
-       "lexeme:acc"
+       "lexeme:fs.dir"
       ],
       "removed": [],
       "realisation": {
@@ -8146,9 +8001,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:ind",
-       "lexeme:fs",
-       "lexeme:dat"
+       "lexeme:fs.dat"
       ],
       "removed": [],
       "realisation": {
@@ -8206,9 +8059,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:ind",
-       "lexeme:ns",
-       "lexeme:nom"
+       "lexeme:ns.dir"
       ],
       "removed": [],
       "realisation": {
@@ -8266,9 +8117,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:ind",
-       "lexeme:ns",
-       "lexeme:acc"
+       "lexeme:ns.dir"
       ],
       "removed": [],
       "realisation": {
@@ -8326,9 +8175,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:ind",
-       "lexeme:ns",
-       "lexeme:dat"
+       "lexeme:ns.dat"
       ],
       "removed": [],
       "realisation": {
@@ -8386,7 +8233,6 @@
      {
       "n": 1,
       "added": [
-       "lexeme:ind",
        "lexeme:pl",
        "lexeme:nom"
       ],
@@ -8446,7 +8292,6 @@
      {
       "n": 1,
       "added": [
-       "lexeme:ind",
        "lexeme:pl",
        "lexeme:acc"
       ],
@@ -8506,7 +8351,6 @@
      {
       "n": 1,
       "added": [
-       "lexeme:ind",
        "lexeme:pl",
        "lexeme:dat"
       ],
@@ -8584,8 +8428,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:fs",
-       "lexeme:dat"
+       "lexeme:fs.dat"
       ],
       "removed": [],
       "realisation": {
@@ -8661,8 +8504,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:ms",
-       "lexeme:dat"
+       "lexeme:ms.obl"
       ],
       "removed": [],
       "realisation": {
@@ -8738,8 +8580,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:fs",
-       "lexeme:dat"
+       "lexeme:fs.dat"
       ],
       "removed": [],
       "realisation": {
@@ -8815,8 +8656,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:ms",
-       "lexeme:acc"
+       "lexeme:ms.obl"
       ],
       "removed": [],
       "realisation": {
@@ -8892,8 +8732,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:ns",
-       "lexeme:acc"
+       "lexeme:ns.dir"
       ],
       "removed": [],
       "realisation": {
@@ -8969,8 +8808,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:fs",
-       "lexeme:dat"
+       "lexeme:fs.dat"
       ],
       "removed": [],
       "realisation": {
@@ -9046,8 +8884,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:fs",
-       "lexeme:acc"
+       "lexeme:fs.dir"
       ],
       "removed": [],
       "realisation": {
@@ -9123,8 +8960,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:fs",
-       "lexeme:dat"
+       "lexeme:fs.dat"
       ],
       "removed": [],
       "realisation": {
@@ -9200,8 +9036,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:fs",
-       "lexeme:acc"
+       "lexeme:fs.dir"
       ],
       "removed": [],
       "realisation": {
@@ -9354,10 +9189,7 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:fs"
-       },
-       {
-        "lexeme": "lexeme:nom"
+        "lexeme": "lexeme:fs.dir"
        }
       ],
       "head": 2,
@@ -9389,13 +9221,13 @@
       "kind": "twice",
       "feature": "Gender",
       "lexemes": [
-       "lexeme:fs",
+       "lexeme:fs.dir",
        "lexeme:tatte"
       ]
      }
     }
    },
-   "note": "*der,fs,nom>2:det *tatte,sg,nom: word."
+   "note": "*der,fs.dir>2:det *tatte,sg,nom: word."
   },
   {
    "id": "realise/bar/phrase/refused/number",
@@ -9411,10 +9243,7 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:ms"
-       },
-       {
-        "lexeme": "lexeme:nom"
+        "lexeme": "lexeme:ms.nom"
        }
       ],
       "head": 2,
@@ -9446,13 +9275,13 @@
       "kind": "twice",
       "feature": "Number",
       "lexemes": [
-       "lexeme:ms",
+       "lexeme:ms.nom",
        "lexeme:tatte"
       ]
      }
     }
    },
-   "note": "*der,ms,nom>2:det *tatte,pl,nom: word."
+   "note": "*der,ms.nom>2:det *tatte,pl,nom: word."
   },
   {
    "id": "realise/bar/phrase/refused/subject-case",
@@ -10127,10 +9956,7 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:ms"
-       },
-       {
-        "lexeme": "lexeme:nom"
+        "lexeme": "lexeme:ms.nom"
        }
       ]
      },
@@ -10186,10 +10012,7 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:ms"
-       },
-       {
-        "lexeme": "lexeme:nom"
+        "lexeme": "lexeme:ms.nom"
        }
       ]
      },
@@ -10231,10 +10054,7 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:ms"
-       },
-       {
-        "lexeme": "lexeme:nom"
+        "lexeme": "lexeme:ms.nom"
        }
       ]
      },
@@ -10290,10 +10110,7 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:fs"
-       },
-       {
-        "lexeme": "lexeme:nom"
+        "lexeme": "lexeme:fs.dir"
        }
       ]
      },
@@ -10379,10 +10196,7 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:ms"
-       },
-       {
-        "lexeme": "lexeme:nom"
+        "lexeme": "lexeme:ms.nom"
        }
       ]
      },
@@ -10511,10 +10325,7 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:ns"
-       },
-       {
-        "lexeme": "lexeme:acc"
+        "lexeme": "lexeme:ns.dir"
        }
       ]
      },
@@ -10597,10 +10408,7 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:ns"
-       },
-       {
-        "lexeme": "lexeme:acc"
+        "lexeme": "lexeme:ns.dir"
        }
       ]
      },
@@ -10695,10 +10503,7 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:ms"
-       },
-       {
-        "lexeme": "lexeme:dat"
+        "lexeme": "lexeme:ms.obl"
        }
       ]
      },
@@ -10789,10 +10594,7 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:fs"
-       },
-       {
-        "lexeme": "lexeme:acc"
+        "lexeme": "lexeme:fs.dir"
        }
       ]
      },
@@ -11681,10 +11483,7 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:ms"
-       },
-       {
-        "lexeme": "lexeme:nom"
+        "lexeme": "lexeme:ms.nom"
        }
       ],
       "head": 2,
@@ -11742,10 +11541,7 @@
           "base": true
          },
          {
-          "lexeme": "lexeme:ms"
-         },
-         {
-          "lexeme": "lexeme:nom"
+          "lexeme": "lexeme:ms.nom"
          }
         ],
         "added": [],
@@ -11807,10 +11603,7 @@
           "base": true
          },
          {
-          "lexeme": "lexeme:ms"
-         },
-         {
-          "lexeme": "lexeme:nom"
+          "lexeme": "lexeme:ms.nom"
          }
         ],
         "added": [],
@@ -11863,7 +11656,7 @@
      }
     ]
    },
-   "note": "*der,ms,nom>2:det *hund,sg,nom *trinkn,pres,3sg: with an article: any noun."
+   "note": "*der,ms.nom>2:det *hund,sg,nom *trinkn,pres,3sg: with an article: any noun."
   },
   {
    "id": "phrase-puts/bar/fused",
@@ -11882,10 +11675,7 @@
         "lexeme": "lexeme:der"
        },
        {
-        "lexeme": "lexeme:ms"
-       },
-       {
-        "lexeme": "lexeme:dat"
+        "lexeme": "lexeme:ms.obl"
        }
       ],
       "head": 2,
@@ -11931,10 +11721,7 @@
           "lexeme": "lexeme:der"
          },
          {
-          "lexeme": "lexeme:ms"
-         },
-         {
-          "lexeme": "lexeme:dat"
+          "lexeme": "lexeme:ms.obl"
          }
         ],
         "added": [],
@@ -11979,10 +11766,7 @@
           "lexeme": "lexeme:der"
          },
          {
-          "lexeme": "lexeme:ms"
-         },
-         {
-          "lexeme": "lexeme:dat"
+          "lexeme": "lexeme:ms.obl"
          }
         ],
         "added": [],
@@ -12015,7 +11799,7 @@
      }
     ]
    },
-   "note": "*af,der,ms,dat>2:case *berg,sg,dat: afn holds the article: any noun."
+   "note": "*af,der,ms.obl>2:case *berg,sg,dat: afn holds the article: any noun."
   },
   {
    "id": "phrase-puts/bar/plural",
@@ -12705,8 +12489,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:ns",
-       "lexeme:nom"
+       "lexeme:ns.dir"
       ],
       "removed": [],
       "realisation": {
@@ -12981,9 +12764,7 @@
       "lexeme": "lexeme:nom",
       "pos": [
        "NOUN",
-       "PROPN",
-       "ADJ",
-       "DET"
+       "PROPN"
       ]
      }
     }
