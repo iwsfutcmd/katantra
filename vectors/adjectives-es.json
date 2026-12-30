@@ -1,0 +1,822 @@
+{
+ "$comment": "What an adjective's frame says of a noun put beside it, or under its copula (es): absurd, never refused. REVIEW.",
+ "vectors": [
+  {
+   "id": "phrase-puts/es/adjective-predicate",
+   "op": "phrase-puts",
+   "args": {
+    "lang": "es",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:el",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:fem"
+       },
+       {
+        "lexeme": "lexeme:sg"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ropa",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:sg"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ser",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:pres"
+       },
+       {
+        "lexeme": "lexeme:3sg"
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:muy"
+       }
+      ]
+     },
+     {
+      "n": 5,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:caro",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:fem"
+       },
+       {
+        "lexeme": "lexeme:sg"
+       }
+      ]
+     }
+    ],
+    "n": 2,
+    "lexemes": [
+     "lexeme:cerveza",
+     "lexeme:semana"
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": [
+     {
+      "lexeme": "lexeme:cerveza",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "l+a"
+        }
+       },
+       {
+        "n": 2,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "cerveza"
+        }
+       },
+       {
+        "n": 3,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "es"
+        }
+       },
+       {
+        "n": 4,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "muy"
+        }
+       },
+       {
+        "n": 5,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "car+a"
+        }
+       }
+      ],
+      "absurd": null
+     },
+     {
+      "lexeme": "lexeme:semana",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "l+a"
+        }
+       },
+       {
+        "n": 2,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "semana"
+        }
+       },
+       {
+        "n": 3,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "es"
+        }
+       },
+       {
+        "n": 4,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "muy"
+        }
+       },
+       {
+        "n": 5,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "car+a"
+        }
+       }
+      ],
+      "absurd": true
+     }
+    ]
+   },
+   "note": "*el,fem,sg *ropa,sg *ser,pres,3sg muy *caro,fem,sg: after ser: what has a price, no stretch of time."
+  },
+  {
+   "id": "phrase-puts/es/adjective-attribute",
+   "op": "phrase-puts",
+   "args": {
+    "lang": "es",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:comer",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:pres.1sg"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:arroz",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:sg"
+       }
+      ],
+      "head": 1,
+      "rel": "obj"
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:con"
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:frijol",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:pl"
+       }
+      ]
+     },
+     {
+      "n": 5,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:negro",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:masc"
+       },
+       {
+        "lexeme": "lexeme:pl"
+       }
+      ]
+     }
+    ],
+    "n": 4,
+    "lexemes": [
+     "lexeme:zapato",
+     "lexeme:domingo"
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": [
+     {
+      "lexeme": "lexeme:zapato",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "com+o"
+        }
+       },
+       {
+        "n": 2,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "arroz"
+        }
+       },
+       {
+        "n": 3,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "con"
+        }
+       },
+       {
+        "n": 4,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "zapato+s"
+        }
+       },
+       {
+        "n": 5,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "negro+s"
+        }
+       }
+      ],
+      "absurd": null
+     },
+     {
+      "lexeme": "lexeme:domingo",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "com+o"
+        }
+       },
+       {
+        "n": 2,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "arroz"
+        }
+       },
+       {
+        "n": 3,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "con"
+        }
+       },
+       {
+        "n": 4,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "domingo+s"
+        }
+       },
+       {
+        "n": 5,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "negro+s"
+        }
+       }
+      ],
+      "absurd": true
+     }
+    ]
+   },
+   "note": "*comer,pres.1sg *arroz,sg con *frijol,pl *negro,masc,pl: beside its noun: a colour, no day."
+  },
+  {
+   "id": "phrase-puts/es/adjective-stated",
+   "op": "phrase-puts",
+   "args": {
+    "lang": "es",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:el",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:fem"
+       },
+       {
+        "lexeme": "lexeme:sg"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ropa",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:sg"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ser",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:pres"
+       },
+       {
+        "lexeme": "lexeme:3sg"
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:muy"
+       }
+      ]
+     },
+     {
+      "n": 5,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:caro",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:fem"
+       },
+       {
+        "lexeme": "lexeme:sg"
+       }
+      ],
+      "head": 3,
+      "rel": "xcomp"
+     }
+    ],
+    "n": 2,
+    "lexemes": [
+     "lexeme:cerveza",
+     "lexeme:semana"
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": [
+     {
+      "lexeme": "lexeme:cerveza",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "l+a"
+        }
+       },
+       {
+        "n": 2,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "cerveza"
+        }
+       },
+       {
+        "n": 3,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "es"
+        }
+       },
+       {
+        "n": 4,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "muy"
+        }
+       },
+       {
+        "n": 5,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "car+a"
+        }
+       }
+      ],
+      "absurd": null
+     },
+     {
+      "lexeme": "lexeme:semana",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "l+a"
+        }
+       },
+       {
+        "n": 2,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "semana"
+        }
+       },
+       {
+        "n": 3,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "es"
+        }
+       },
+       {
+        "n": 4,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "muy"
+        }
+       },
+       {
+        "n": 5,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "car+a"
+        }
+       }
+      ],
+      "absurd": true
+     }
+    ]
+   },
+   "note": "*el,fem,sg *ropa,sg *ser,pres,3sg muy *caro,fem,sg>3:xcomp: its relation to ser stated: the same."
+  },
+  {
+   "id": "phrase-puts/es/adjective-subject",
+   "op": "phrase-puts",
+   "args": {
+    "lang": "es",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:mi",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:fem"
+       },
+       {
+        "lexeme": "lexeme:sg"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:mujer",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:sg"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ser",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:pres"
+       },
+       {
+        "lexeme": "lexeme:3sg"
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:muy"
+       }
+      ]
+     },
+     {
+      "n": 5,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:joven",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:fem"
+       },
+       {
+        "lexeme": "lexeme:sg"
+       }
+      ]
+     }
+    ],
+    "n": 2,
+    "lexemes": [
+     "lexeme:mesa"
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": [
+     {
+      "lexeme": "lexeme:mesa",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "mi"
+        }
+       },
+       {
+        "n": 2,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "mesa"
+        }
+       },
+       {
+        "n": 3,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "es"
+        }
+       },
+       {
+        "n": 4,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "muy"
+        }
+       },
+       {
+        "n": 5,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "joven"
+        }
+       }
+      ],
+      "absurd": true
+     }
+    ]
+   },
+   "note": "*mi,fem,sg *mujer,sg *ser,pres,3sg muy *joven,fem,sg: young: a person or an animal."
+  },
+  {
+   "id": "phrase-puts/es/adjective-unframed",
+   "op": "phrase-puts",
+   "args": {
+    "lang": "es",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:el",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:fem"
+       },
+       {
+        "lexeme": "lexeme:sg"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:mesa",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:sg"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ser",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:pres"
+       },
+       {
+        "lexeme": "lexeme:3sg"
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:bueno",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:fem"
+       },
+       {
+        "lexeme": "lexeme:sg"
+       }
+      ]
+     }
+    ],
+    "n": 2,
+    "lexemes": [
+     "lexeme:semana",
+     "lexeme:cerveza"
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": [
+     {
+      "lexeme": "lexeme:semana",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "l+a"
+        }
+       },
+       {
+        "n": 2,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "semana"
+        }
+       },
+       {
+        "n": 3,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "es"
+        }
+       },
+       {
+        "n": 4,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "buen+a"
+        }
+       }
+      ],
+      "absurd": null
+     },
+     {
+      "lexeme": "lexeme:cerveza",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "l+a"
+        }
+       },
+       {
+        "n": 2,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "cerveza"
+        }
+       },
+       {
+        "n": 3,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "es"
+        }
+       },
+       {
+        "n": 4,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "buen+a"
+        }
+       }
+      ],
+      "absurd": null
+     }
+    ]
+   },
+   "note": "*el,fem,sg *mesa,sg *ser,pres,3sg *bueno,fem,sg: good has no frame."
+  }
+ ]
+}

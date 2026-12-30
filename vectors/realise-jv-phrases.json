@@ -3278,6 +3278,92 @@
    "note": "frame-and: two objects a conjunction joins: one place, two words, unsettled."
   },
   {
+   "id": "find-heads/jv/frame-adjective",
+   "op": "find-heads",
+   "args": {
+    "lang": "jv",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:bapak",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:ku"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:tuwa"
+       }
+      ]
+     }
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "found": [
+      {
+       "n": 1,
+       "head": 2,
+       "rel": "nsubj"
+      }
+     ],
+     "unsettled": []
+    }
+   },
+   "note": "frame-adjective: an adjective's subject before it."
+  },
+  {
+   "id": "find-heads/jv/frame-attribute",
+   "op": "find-heads",
+   "args": {
+    "lang": "jv",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:wonten"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:tas"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ageng"
+       }
+      ]
+     }
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "found": [],
+     "unsettled": []
+    }
+   },
+   "note": "frame-attribute: beside a verb an adjective may describe the noun: there is a big bag."
+  },
+  {
    "id": "find-heads/jv/frame-for",
    "op": "find-heads",
    "args": {

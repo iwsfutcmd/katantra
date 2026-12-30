@@ -1,0 +1,547 @@
+{
+ "$comment": "What an adjective's frame says of a noun put beside it, or under its copula (fa): absurd, never refused. REVIEW.",
+ "vectors": [
+  {
+   "id": "phrase-puts/fa/adjective-predicate",
+   "op": "phrase-puts",
+   "args": {
+    "lang": "fa",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ghaza"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:khoshmaze"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:budan",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:past"
+       },
+       {
+        "lexeme": "lexeme:3sg.zero"
+       }
+      ]
+     }
+    ],
+    "n": 1,
+    "lexemes": [
+     "lexeme:chay",
+     "lexeme:kelid"
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": [
+     {
+      "lexeme": "lexeme:chay",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "چای"
+        }
+       },
+       {
+        "n": 2,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "خُوشمَزِه۟"
+        }
+       },
+       {
+        "n": 3,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "بودْ"
+        }
+       }
+      ],
+      "absurd": null
+     },
+     {
+      "lexeme": "lexeme:kelid",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "کِلید"
+        }
+       },
+       {
+        "n": 2,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "خُوشمَزِه۟"
+        }
+       },
+       {
+        "n": 3,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "بودْ"
+        }
+       }
+      ],
+      "absurd": true
+     }
+    ]
+   },
+   "note": "ghaza khoshmaze *budan,past,3sg.zero: before the copula: tasty, no key."
+  },
+  {
+   "id": "phrase-puts/fa/adjective-easy",
+   "op": "phrase-puts",
+   "args": {
+    "lang": "fa",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:dars"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:asan"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:budan",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:pres"
+       },
+       {
+        "lexeme": "lexeme:3sg.zero"
+       }
+      ]
+     }
+    ],
+    "n": 1,
+    "lexemes": [
+     "lexeme:ketab",
+     "lexeme:ab"
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": [
+     {
+      "lexeme": "lexeme:ketab",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "کِتاب"
+        }
+       },
+       {
+        "n": 2,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "آسان"
+        }
+       },
+       {
+        "n": 3,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "اَست"
+        }
+       }
+      ],
+      "absurd": null
+     },
+     {
+      "lexeme": "lexeme:ab",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "آب"
+        }
+       },
+       {
+        "n": 2,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "آسان"
+        }
+       },
+       {
+        "n": 3,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "اَست"
+        }
+       }
+      ],
+      "absurd": true
+     }
+    ]
+   },
+   "note": "dars asan *budan,pres,3sg.zero: easy: no water."
+  },
+  {
+   "id": "phrase-puts/fa/adjective-attribute",
+   "op": "phrase-puts",
+   "args": {
+    "lang": "fa",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:man"
+       }
+      ],
+      "head": 5,
+      "rel": "nsubj"
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:yek"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:shalvar",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:ezafe"
+       }
+      ],
+      "head": 5,
+      "rel": "obj"
+     },
+     {
+      "n": 4,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:sabz"
+       }
+      ]
+     },
+     {
+      "n": 5,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:mi"
+       },
+       {
+        "lexeme": "lexeme:khastan",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:pres"
+       },
+       {
+        "lexeme": "lexeme:1sg"
+       }
+      ]
+     }
+    ],
+    "n": 3,
+    "lexemes": [
+     "lexeme:kif",
+     "lexeme:hafte"
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": [
+     {
+      "lexeme": "lexeme:kif",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "مَن"
+        }
+       },
+       {
+        "n": 2,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "یِک"
+        }
+       },
+       {
+        "n": 3,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "کیف=ـِ"
+        }
+       },
+       {
+        "n": 4,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "سَبز"
+        }
+       },
+       {
+        "n": 5,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "می\u200c+خو۟اهَ+م"
+        }
+       }
+      ],
+      "absurd": null
+     },
+     {
+      "lexeme": "lexeme:hafte",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "مَن"
+        }
+       },
+       {
+        "n": 2,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "یِک"
+        }
+       },
+       {
+        "n": 3,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "هَفتِه۟=ـٔ"
+        }
+       },
+       {
+        "n": 4,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "سَبز"
+        }
+       },
+       {
+        "n": 5,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "می\u200c+خو۟اهَ+م"
+        }
+       }
+      ],
+      "absurd": true
+     }
+    ]
+   },
+   "note": "man yek *shalvar,ezafe sabz mi,*khastan,pres,1sg: after its noun with the ezafe: a colour, no week."
+  },
+  {
+   "id": "phrase-puts/fa/adjective-possessed",
+   "op": "phrase-puts",
+   "args": {
+    "lang": "fa",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:lebas",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:pl"
+       },
+       {
+        "lexeme": "lexeme:ezafe"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:bachche",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:pl"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:arzan"
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:budan",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:pres"
+       },
+       {
+        "lexeme": "lexeme:3pl"
+       }
+      ]
+     }
+    ],
+    "n": 1,
+    "lexemes": [
+     "lexeme:kafsh",
+     "lexeme:hafte"
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": [
+     {
+      "lexeme": "lexeme:kafsh",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "کَفشْ+\u200cها=ی"
+        }
+       },
+       {
+        "n": 2,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "بَچِّه۟+\u200cها"
+        }
+       },
+       {
+        "n": 3,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "اَرزان"
+        }
+       },
+       {
+        "n": 4,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "هَستَ+ند"
+        }
+       }
+      ],
+      "absurd": null
+     },
+     {
+      "lexeme": "lexeme:hafte",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "هَفتِه۟+\u200cها=ی"
+        }
+       },
+       {
+        "n": 2,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "بَچِّه۟+\u200cها"
+        }
+       },
+       {
+        "n": 3,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "اَرزان"
+        }
+       },
+       {
+        "n": 4,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "هَستَ+ند"
+        }
+       }
+      ],
+      "absurd": true
+     }
+    ]
+   },
+   "note": "*lebas,pl,ezafe *bachche,pl arzan *budan,pres,3pl: of two nouns, what is owned and not who owns it."
+  }
+ ]
+}

@@ -161,6 +161,8 @@ const FOUND = [
   ["frame-sense", "ibu av,*nulis *layang saben *dina", "two nouns for one slot: the one the verb expects, a letter, and the day none"],
   ["frame-nearest", "*budi av,*mangan banjur *turu", "one subject before two verbs: the nearer one's, the other told as `across`"],
   ["frame-and", "aku av,*ngombe kopi lan *teh", "two objects a conjunction joins: one place, two words, unsettled"],
+  ["frame-adjective", "*bapak,ku tuwa", "an adjective's subject before it"],
+  ["frame-attribute", "wonten tas ageng", "beside a verb an adjective may describe the noun: there is a big bag"],
   ["frame-for", "ibu av,*nggoreng,ake adhi iwak", "-aké: the object is who it is done for, and the verb's frame says nothing of it"],
 ] as const;
 for (const [id, spec, why] of FOUND) {

@@ -208,6 +208,7 @@ lexemes:
 - id: lexeme:adikos
   pos: ADJ
   classes: [comparable, two-ending]
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [person, saying, event]}}  # REVIEW (katantra#8)
   gloss: {en: 'unjust, wrong; a wrongdoer'}
   notes: {en: 'REVIEW (#225): a second adjective of two endings beside βάρβαρος (ὁ, ἡ ἄδικος, τὸ ἄδικον: CGCG 5.11).'}
   form: ᾰ̓́δῐκος
@@ -234,6 +235,7 @@ lexemes:
 - id: lexeme:alethes
   pos: ADJ
   classes: [sigma-stem]
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [person, text, saying]}}  # REVIEW (katantra#8)
   gloss: {en: 'true'}
   notes: {en: 'REVIEW (#225): a second σ-stem adjective beside οἰκογενής (ἀληθής, ἀληθές, ἀληθοῦς: CGCG 5.25-5.27).'}
   form: ᾰ̓ληθής
@@ -413,6 +415,7 @@ lexemes:
 - id: lexeme:barbaros
   pos: ADJ
   classes: [comparable, two-ending]
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [person, animal, body, place, artefact, text, saying, event]}}  # REVIEW (katantra#8)
   gloss: {en: 'foreign, not Greek; a foreigner'}
   notes: {en: 'To a Greek a βάρβαρος was anyone whose speech was not Greek ("bar-bar"), Persians and Egyptians included; not yet "savage".'}
   form: βᾰ́ρβᾰρος
@@ -430,6 +433,7 @@ lexemes:
   - {feats: {Case: Voc, Number: Sing}, form: βᾰσῐλεῦ, status: listed, statement: {author: 'llm:claude@grc-225-v1', status: draft}}
 - id: lexeme:bathys
   pos: ADJ
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [body, place, nature, time]}}  # REVIEW (katantra#8)
   gloss: {en: deep}
   notes: {en: 'ὄρθρος βαθύς, "deep dawn": the first grey light, long before the sun is up.'}
   form: βᾰθῠ́ς
@@ -454,6 +458,7 @@ lexemes:
 - id: lexeme:chrysous
   pos: ADJ
   classes: [contracted]
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [person, animal, body, place, artefact, text]}}  # REVIEW (katantra#8)
   gloss: {en: 'golden, of gold'}
   notes: {en: 'REVIEW (#225): a second contracted adjective beside διπλοῦς (χρυσοῦς, χρυσῆ, χρυσοῦν: CGCG 5.5-5.6).'}
   form: χρῡσοῦς
@@ -1003,6 +1008,7 @@ lexemes:
 - id: lexeme:hetoimos
   pos: ADJ
   classes: [comparable]
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [person, animal, body, place, artefact, text, saying, event]}}  # REVIEW (katantra#8)
   gloss: {en: ready}
   notes: {en: 'A woman says ἑτοίμη εἰμί, a man ἕτοιμός εἰμι.'}
   form: ἕτοιμος
@@ -1442,6 +1448,7 @@ lexemes:
   form: ναί
 - id: lexeme:neoteros
   pos: ADJ
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: 'younger, the younger'}
   form: νεώτερος
   allomorphs:
@@ -1555,6 +1562,7 @@ lexemes:
 - id: lexeme:oikogenes
   pos: ADJ
   classes: [sigma-stem]
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [person]}}  # REVIEW (katantra#8)
   gloss: {en: born in the household (of a slave)}
   notes: {en: 'Meno''s boy is a slave, born in Meno''s house: he has spoken Greek since he could speak.'}
   form: οἰκογενής
@@ -1828,6 +1836,7 @@ lexemes:
   - {form: 'ε', after: {pos: VERB}}  # REVIEW: CGCG 12.3, 12.7; the vowel is ο before μ and ν (CGCG 11.19)
 - id: lexeme:presbyteros
   pos: ADJ
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: 'older, the elder'}
   form: πρεσβῠ́τερος
   allomorphs:
@@ -1899,6 +1908,7 @@ lexemes:
 - id: lexeme:sophos
   pos: ADJ
   classes: [comparable]
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [person]}}  # REVIEW (katantra#8)
   gloss: {en: 'wise, clever'}
   form: σοφός
 - id: lexeme:sphodra

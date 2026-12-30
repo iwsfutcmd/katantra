@@ -205,6 +205,7 @@ lexemes:
   form: bez
 - id: lexeme:biely
   pos: ADJ
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [person, animal, body, food, drink, place, nature, weather, vehicle, clothing, artefact, text]}}  # REVIEW (katantra#8)
   gloss: {en: white}
   form: biel+y
 - id: lexeme:blízko
@@ -228,6 +229,7 @@ lexemes:
 - id: lexeme:bryndzový
   pos: ADJ
   classes: [no-degree]
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [food]}}  # REVIEW (katantra#8)
   gloss: {en: with bryndza (soft sheep's cheese); bryndzové halušky}
   form: bryndzov+ý
 - id: lexeme:budúci
@@ -508,6 +510,7 @@ lexemes:
   - {feats: {Case: Ins, Number: Plur}, form: deťmi, status: listed, statement: {author: 'llm:claude@sk-rules-v1', status: draft}}
 - id: lexeme:dlhý
   pos: ADJ
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [body, place, nature, time, clothing, artefact, text, saying, event]}}  # REVIEW (katantra#8)
   gloss: {en: long}
   form: dlh+ý
 - id: lexeme:dnes
@@ -604,6 +607,7 @@ lexemes:
   form: doľava
 - id: lexeme:drahý
   pos: ADJ
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [person, animal, food, drink, place, nature, vehicle, clothing, artefact, text, money, event]}}  # REVIEW (katantra#8)
   gloss: {en: expensive; dear}
   form: drah+ý
 - id: lexeme:druhý
@@ -1323,6 +1327,7 @@ lexemes:
   form: kúp+i+ť
 - id: lexeme:lacný
   pos: ADJ
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [animal, food, drink, place, nature, vehicle, clothing, artefact, text, money, event]}}  # REVIEW (katantra#8)
   gloss: {en: cheap}
   form: lacn+ý
 - id: lexeme:lampa
@@ -1536,6 +1541,7 @@ lexemes:
   form: mest+o
 - id: lexeme:milý
   pos: ADJ
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: 'kind, nice; dear'}
   form: mil+ý
 - id: lexeme:minulý
@@ -1617,6 +1623,7 @@ lexemes:
   form: mobil
 - id: lexeme:modrý
   pos: ADJ
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [animal, body, food, drink, place, nature, vehicle, clothing, artefact, text]}}  # REVIEW (katantra#8)
   gloss: {en: blue}
   form: modr+ý
 - id: lexeme:more
@@ -2904,6 +2911,7 @@ lexemes:
   form: Simon+a
 - id: lexeme:sladký
   pos: ADJ
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [person, food, drink]}}  # REVIEW (katantra#8)
   gloss: {en: sweet}
   form: sladk+ý
 - id: lexeme:sliepka
@@ -3064,6 +3072,7 @@ lexemes:
   form: svet
 - id: lexeme:svetlý
   pos: ADJ
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [body, place, nature, weather, time, clothing, artefact]}}  # REVIEW (katantra#8)
   gloss: {en: 'light, bright'}
   form: svetl+ý
 - id: lexeme:svietiť
@@ -3130,6 +3139,7 @@ lexemes:
   form: ten
 - id: lexeme:tenký
   pos: ADJ
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [body, food, nature, clothing, artefact, text]}}  # REVIEW (katantra#8)
   gloss: {en: thin}
   notes: {en: 'Comparative tenší: the k drops before -ší, as in sladký, sladší (Mistrík p. 49). REVIEW (#366).'}
   form: tenk+ý
@@ -3292,6 +3302,7 @@ lexemes:
 - id: lexeme:unavený
   pos: ADJ
   classes: [ejsi]
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: tired}
   form: unaven+ý
 - id: lexeme:univerzita
@@ -3398,6 +3409,7 @@ lexemes:
   form: vedľa
 - id: lexeme:veselý
   pos: ADJ
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [person, animal, time, text, saying, event]}}  # REVIEW (katantra#8)
   gloss: {en: 'merry, cheerful'}
   form: vesel+ý
 - id: lexeme:večer
@@ -3592,6 +3604,7 @@ lexemes:
   form: vyhr+a+ť
 - id: lexeme:vysoký
   pos: ADJ
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [person, animal, place, nature, vehicle, artefact, money]}}  # REVIEW (katantra#8)
   gloss: {en: 'high, tall'}
   notes: {en: 'Comparative vyšší: higher, taller.'}
   form: vysok+ý
@@ -3716,6 +3729,7 @@ lexemes:
   form: zdravotn+ý
 - id: lexeme:zelený
   pos: ADJ
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [animal, body, food, drink, place, nature, vehicle, clothing, artefact, text]}}  # REVIEW (katantra#8)
   gloss: {en: green}
   form: zelen+ý
 - id: lexeme:zemiak
@@ -3745,6 +3759,7 @@ lexemes:
   form: zmúdr+ie+ť
 - id: lexeme:zrelý
   pos: ADJ
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [person, food, nature]}}  # REVIEW (katantra#8)
   gloss: {en: ripe}
   form: zrel+ý
 - id: lexeme:záhrada
@@ -3804,6 +3819,7 @@ lexemes:
   form: ôsm+y
 - id: lexeme:útulný
   pos: ADJ
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [place, vehicle, artefact]}}  # REVIEW (katantra#8)
   gloss: {en: 'cosy, homely'}
   form: útuln+ý
 - id: lexeme:čaj
@@ -3833,14 +3849,17 @@ lexemes:
   form: čašníčk+a
 - id: lexeme:čerstvý
   pos: ADJ
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [food, drink, nature, weather]}}  # REVIEW (katantra#8)
   gloss: {en: fresh}
   form: čerstv+ý
 - id: lexeme:červený
   pos: ADJ
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [animal, body, food, drink, place, nature, vehicle, clothing, artefact, text]}}  # REVIEW (katantra#8)
   gloss: {en: red}
   form: červen+ý
 - id: lexeme:čierny
   pos: ADJ
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [person, animal, body, food, drink, place, nature, weather, vehicle, clothing, artefact, text]}}  # REVIEW (katantra#8)
   gloss: {en: black}
   form: čiern+y
 - id: lexeme:človek
@@ -3891,6 +3910,7 @@ lexemes:
   - {feats: {Degree: Sup}, form: najďalej, status: listed, statement: {author: 'llm:claude@sk-rules-v1', status: draft}}
 - id: lexeme:ľahký
   pos: ADJ
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [food, drink, nature, vehicle, clothing, artefact, text, saying, event]}}  # REVIEW (katantra#8)
   gloss: {en: light; easy}
   notes: {en: 'Taught for its comparative ľahší, the second word (beside sladký, sladší) whose k drops before -ší (rule:sk-comparative, Mistrík p. 49). REVIEW.'}
   form: ľahk+ý
@@ -3939,6 +3959,7 @@ lexemes:
   form: štadión
 - id: lexeme:štedrý
   pos: ADJ
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [person, time]}}  # REVIEW (katantra#8)
   gloss: {en: generous}
   notes: {en: 'Štedrý večer: Christmas Eve.'}
   form: štedr+ý
@@ -4019,5 +4040,6 @@ lexemes:
   form: ži+ť
 - id: lexeme:žltý
   pos: ADJ
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [animal, body, food, drink, place, nature, vehicle, clothing, artefact, text]}}  # REVIEW (katantra#8)
   gloss: {en: yellow}
   form: žlt+ý
