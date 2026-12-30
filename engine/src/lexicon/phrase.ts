@@ -1250,8 +1250,9 @@ const searchHeads = (lang: CompiledLanguage, words: readonly PhraseWord[], optio
       // bola; apc bet kbir, a big house).
       const describes = ownOnto(j, j + 1, () => true) || ownOnto(j, j - 1, (rel) => rel === "amod");
       for (const [rel, slot] of Object.entries(frame)) {
-        // A slot of a relation its own part of speech states is evidence only where the slot says so (`alone`).
-        if ((ownRels.has(rel) && slot.alone !== true) || filled.has(`${h.n} ${rel}`) || objects.has(`${h.n} ${rel}`) || (slot.alone === true && (taken(h.n, rel) || describes)) || !fitsSlot(slot, entry, side, () => writtenOf(w)) || !cased(slot, adpositions, w) || !near(slot, adpositions, i, j)) continue;
+        // A slot of a relation its own part of speech states is evidence only where the slot says so (`alone`); so is an
+        // adjective's subject, which may as well be what it describes (`saidOf`).
+        if ((slot.alone !== true && (ownRels.has(rel) || (rel === "nsubj" && posOf(h) === "ADJ"))) || filled.has(`${h.n} ${rel}`) || objects.has(`${h.n} ${rel}`) || (slot.alone === true && (taken(h.n, rel) || describes)) || !fitsSlot(slot, entry, side, () => writtenOf(w)) || !cased(slot, adpositions, w) || !near(slot, adpositions, i, j)) continue;
         // A word that fits two slots alike (a copula's subject and what is said of it, both nominative) is placed by neither
         // alone: grc τὰ γράμματα, a neuter plural beside a singular ἐστιν, is no predicate for failing to agree. An
         // argument's slot another word has, or in which the two do not merge, is no rival (uz Otam olma oldi; Olma oldim).
@@ -1536,7 +1537,9 @@ export interface PhraseSwap {
  *
  * 1. where its relation is given, its head as `amod`, else the word its condition's `controller` reads (`controlOf`);
  * 2. with no relation given, the noun beside it that it merges onto unchanged as `amod` (sk *pekný mesiac*), where only one is;
- * 3. else, in a clause with one AUX, that AUX's subject, given or the only word of the clause that could be (mr आंबा गोड आहे).
+ * 3. else, in a clause with one AUX, that AUX's subject, given or the only word of the clause that could be (mr आंबा गोड आहे);
+ * 4. in one with no AUX and no verb, where its slot says on which side its subject stands (`at`), the only noun or pronoun
+ *    there (tok suno li seli).
  *
  * An adjective none of these places is not in it. This settles no head: it is for sense alone, and never refuses.
  */
@@ -1592,7 +1595,13 @@ const saidOf = (lang: CompiledLanguage, words: readonly PhraseWord[], options: P
     const clause = [...words.keys()].filter((j) => clauses.get((words[j] as PhraseWord).n) === clauses.get(w.n));
     const copulas = clause.filter((j) => posOf(words[j]) === "AUX");
     const copula = copulas.length === 1 ? words[copulas[0] as number] : undefined;
-    if (copula === undefined) continue;
+    if (copula === undefined) {
+      const at = frameAs(lang, w)?.["nsubj"]?.at;
+      if (at === undefined || copulas.length > 0 || clause.some((j) => posOf(words[j]) === "VERB")) continue;
+      const nominals = clause.filter((j) => (isNoun(words[j]) || posOf(words[j]) === "PRON") && at === (j < i ? "before" : "after"));
+      if (nominals.length === 1) out.set(w.n, (words[nominals[0] as number] as PhraseWord).n);
+      continue;
+    }
     const given = words.filter((d) => d.head === copula.n && d.rel === "nsubj");
     const subjects = given.length > 0 ? given : clause.filter((j) => (isNoun(words[j]) || posOf(words[j]) === "PRON") && words[j]?.head === undefined && !afterAdposition(j) && !saysMore(j) && could(j, copulas[0] as number, "nsubj")).map((j) => words[j] as PhraseWord);
     if (subjects.length === 1) out.set(w.n, (subjects[0] as PhraseWord).n);

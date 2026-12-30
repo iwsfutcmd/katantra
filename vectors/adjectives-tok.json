@@ -13,9 +13,7 @@
        {
         "lexeme": "lexeme:suno"
        }
-      ],
-      "head": 3,
-      "rel": "nsubj"
+      ]
      },
      {
       "n": 2,
@@ -301,9 +299,7 @@
        {
         "lexeme": "lexeme:kili"
        }
-      ],
-      "head": 3,
-      "rel": "nsubj"
+      ]
      },
      {
       "n": 2,
