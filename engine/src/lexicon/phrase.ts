@@ -1560,7 +1560,7 @@ const saidOf = (lang: CompiledLanguage, words: readonly PhraseWord[], options: P
     const made = realisePhrase(lang, i < j ? pair : [...pair].reverse(), options);
     return made.ok && made.value.every((x) => x.removed.length === 0 && (rel === "nsubj" || x.added.length === 0));
   };
-  // Whether a noun says more of the noun beside it: whose it is (fa لباس‌های بچه‌ها).
+  // Whether a noun says more of the noun beside it: whose it is (fa lebāshā-ye bachchehā).
   const saysMore = (i: number): boolean =>
     [i - 1, i + 1].some((j) => isNoun(words[j]) && [...new Set(conditionsOf(words[i] as PhraseWord).map((c) => c.rel))].some((rel) => rel !== undefined && rel !== "nsubj" && could(i, j, rel)));
   const clauses = clausesOf(lang, words);
