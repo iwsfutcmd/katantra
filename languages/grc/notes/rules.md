@@ -42,8 +42,8 @@ form for each tense beside it (-ω, -ον, -σα, -ομαι, -όμην …), 150
   middle in the present alone, the rest being ἦλθον's and εἶμι's (22.9). A verb whose future is middle (ἀκούσομαι: 15.40) says so in its
   `cells` too, so the classes `future-middle`, `attic-future-middle` and `second-aorist-middle` are gone. An active form has no Voice.
 - 2,524 words were compared before and after. Every one the course writes is the same. Four more came right: πορευθῆναι and πορεύθητι
-  (were πορεύθηναι, πορεύθηθι), and οἴομαι's two. Fifteen went that no Attic author would write (ἐξέρξομαι's persons and
-  ἐξηρχόμην's beside ἔξειμι and ἐξῇα). The middles of an active verb's other tenses are new (ἐμενόμην).
+  (were πορεύθηναι, πορεύθηθι), and οἴομαι's two. Fifteen went, of ἐξέρχομαι and προσέρχομαι alone (ἐξέρξομαι's persons,
+  ἐξηρχόμεθα, προσέρχου): εἶμι serves there (ἔξειμι, ἐξῇα: 22.9). The middles of an active verb's other tenses are new (ἐμενόμην).
 
 ## One ending for gender, number and case (Nabu's ADR 0167, #9, 2026-12-30)
 
