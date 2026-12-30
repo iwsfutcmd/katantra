@@ -19238,9 +19238,14 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "náš+ím",
+     "form": "naš+ím",
      "status": "given",
-     "steps": [],
+     "steps": [
+      {
+       "rule": "rule:sk-pronominal",
+       "branch": "short"
+      }
+     ],
      "feats": {
       "Poss": "Yes",
       "PronType": "Prs",

@@ -8,7 +8,7 @@ profile's `spell` is REVIEW: drafted, not signed off. The sources are cited by p
 This replaces what the sections below say of `masc`, `fem`, `neut`, `anim`, `inan` and of an adjective's `nom.sg` … `ins.pl`, which are
 a noun's alone now. 141 allomorphs read another lexeme of their word: an agreeing word's case ending read its gender and its animacy, and
 the comparative's its degree. Three are left, none an agreeing word's (`npm run neighbours sk`). The owner left the cut to the session
-(2026-12-30: they do not know the language). 12,163 words were written before and after, and none changed. Every line is REVIEW; the
+(2026-12-30: they do not know the language). 12,163 words were written before and after, and none changed by the cut. Every line is REVIEW; the
 tables are Mistrík's (1988, p. 52-53 the adjectives, 58-63 the pronouns and numerals, 94 the passive).
 
 | | masculine | neuter | feminine |
@@ -38,6 +38,8 @@ tables are Mistrík's (1988, p. 52-53 the adjectives, 58-63 the pronouns and num
 - **Which declension** (*ten*'s -oho, *môj*'s -ho) is the word's own class, as a noun's is.
 - **Animacy is said only where it shows**: the masculine accusative and the plural nominative and accusative. A noun phrase asks for it
   there alone, and the plural's other cases ask for no gender (language.yaml `phrase`: DET, ADJ, NUM).
+- **naším, vaším** (2026-12-30): the rules wrote *náším*. Mistrík p. 58 declines *náš* and *váš* as *môj*, whose stem is short before every
+  vowel (*mojím*); the instrumental was held out by mistake, and no lesson had written it.
 - *Rád* has nominatives alone. `ns.dir`, `mp.dir.inan` and `fn.dir.pl` say the accusative too, so the rules would now also call *rado* and
   *rady* accusatives; no phrase asks it, since *rád* is said of a subject.
 - **The engine**: a word of a phrase that agrees with the inflecting one takes endings of its own (*Veľkú noc*: `noc` + `acc.sg`, `veľký` +

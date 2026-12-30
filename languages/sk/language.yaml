@@ -651,14 +651,13 @@ phonology:
 - {id: 'rule:sk-shortening', branch: short, when: {class: shortening}, find: á, before: '{C}+', to: a}  # rada (rád)
 - {id: 'rule:sk-shortening', branch: short, when: {class: shortening}, find: i, before: 'e{C}+', to: ''}  # chleba
 # The pronominal declensions (Mistrík p. 58-62): ten's en gives way to an ending (t+oho); môj's and náš's long vowel is
-# short before an ending that begins with a vowel (mojom, našom; môjho, nášmu keep it), á not before the instrumental's
-# -ím (naším, p. 60; mojím, p. 58); jeden's and všetok's e or o drops before an ending, and všetok's k is c before the
+# short before an ending that begins with a vowel (mojom, našom, mojím, naším; môjho, nášmu keep it: p. 58); jeden's and všetok's e or o drops before an ending, and všetok's k is c before the
 # men's -i (všetci, as chlap's žiaci).
 - {id: 'rule:sk-pronominal', branch: ten, when: {class: ten}, find: en+, before: '{V}', to: +}  # toho (p. 59)
 - {id: 'rule:sk-pronominal', branch: kto, when: {class: kto}, find: to+, before: '{V}', to: +}  # koho (p. 60)
 - {id: 'rule:sk-pronominal', branch: co, when: {class: co}, find: o+, before: '{V}', to: +}  # čoho, niečoho (p. 60-61)
 - {id: 'rule:sk-pronominal', branch: short, when: {class: pronominal-soft}, find: ô, before: '{C}+{V}', to: o}  # moja (p. 58)
-- {id: 'rule:sk-pronominal', branch: short, when: {class: pronominal-soft}, find: á, before: '{C}+{SV}', to: a}  # naša (p. 58)
+- {id: 'rule:sk-pronominal', branch: short, when: {class: pronominal-soft}, find: á, before: '{C}+{V}', to: a}  # naša, naším (p. 58)
 - {id: 'rule:sk-pronominal', branch: fleeting, when: {class: pronominal-hard}, find: '[eo]', after: '{C}', before: '{C}+{V}', to: ''}  # jedna, všetka (p. 62)
 - {id: 'rule:sk-pronominal', branch: nom-pl-c, when: {class: pronominal-hard, feats: {Animacy: Anim, Case: Nom, Number: Plur}}, find: k+i, at: end, to: c+i}  # všetci (p. 62)
 # Soft endings after i and j (Mistrík p. 37-38, 86): televíziám, koľajam, stoja.
