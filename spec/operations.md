@@ -28,7 +28,7 @@ made is an answer, not a failure.
 
 `words` gives what the rules allow, and a rule that is too loose allows too much. tables.md lists what is known of that.
 
-Options of `realise-token`, `realise`, `paradigm`, `token-morphs`, `find-heads` and the `phrase-…` operations
+Options of `realise-token`, `realise`, `paradigm`, `token-morphs`, `find-heads`, `disagreements` and the `phrase-…` operations
 (`realise-phrase` takes `blocking` alone): `strict` (a cell no rule speaks of is refused, not given the bare
 stem), `blocking: false` (as if no form were listed: *goed*), `pinned: false`, `spellings: false` (pass over forms that
 state a spelling only), `word` (one word of a phrase, from 0), `next` and `nextText` (the word after it), `context`,
@@ -40,6 +40,7 @@ state a spelling only), `word` (one word of a phrase, from 0), `next` and `nextT
 | --- | --- | --- |
 | `realise-phrase` † | `words` | Each word as it stands in the phrase: agreement, government, what is dropped |
 | `find-heads` † | `words` | `{found, unsettled, shared?}`: the head and relation of each word that states none; what could not be settled; and the words, found or stated, that two heads share (one subject of two verbs) |
+| `disagreements` | `words` | `[{n, head, rel, from, error}]`: each word between an article or a preposition (`from`) and its noun (`head`) that the two refuse as it is written (bar *'s kloans Haus*) |
 | `phrase-variants` † | `words`, `open`? | Every order and choice of words that says the same |
 | `phrase-swaps` † | `words`, `n` | What may stand in place of word `n`, with all that changes with it |
 | `phrase-puts` † | `words`, `n`, `lexemes`, `tries`? | The same for lexemes given |
