@@ -435,6 +435,7 @@ Before one word (*ani ja nechcem*) UD has it a particle; a lexeme takes one tag,
   word or the verb's class, never another lexeme.
 - Before *-ú* and *-ia* the vowel drops, before *-jú* it is short: `rule:sk-theme|drop`, `|short`. The place it had stays as an
   empty piece (nes++ú), so the rhythmic rule (píšu, môžu) and `sk-soft|j` (boja) look past it.
-- byť lists its present whole (`listed-present`): som, si, je take no vowel. `by` has no present of its own.
+- byť lists its present whole: som, si, je. Each stored form states every value of the word (`VerbForm: Fin` too), so it stands for the
+  present and the person alike, and neither has an ending there to learn or to test. `by` has no present of its own.
 - 4,956 forms of the lexicon's verbs were compared before and after, affirmative and negative: every spelling is the same.
-- What is left in sk (144) is the agreeing word's gender, which waits for the owner on #9.
+- What was left in sk (144) was the agreeing word's gender, since given to its endings (below).
