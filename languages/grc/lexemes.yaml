@@ -174,59 +174,27 @@ lexemes:
   - {form: ''}  # REVIEW: the pronoun's listed forms hold the case (the owner, 2026-12-08: pronouns merge their case)
 - id: lexeme:acc.pl
   realises: {Case: Acc, Number: Plur}
-  'on': {at: after, pos: [NOUN, PROPN], outside: [Gender, Degree], or: [{pos: [VERB], has: {VerbForm: Part}, needs: [Gender]}, {pos: [ADJ, DET, PRON], needs: [Gender]}]}
+  'on': {at: after, pos: [NOUN, PROPN], outside: [Gender]}
   gloss: {en: 'the objects, several: its ending (-ους, -ᾱς, -ᾰς)'}
   allomorphs:
-  - {form: οντᾰς, after: {pos: VERB, feats: {VerbForm: Part, Gender: 'Masc'}}, base: {ends: ω}}  # REVIEW: the present active participle (CGCG 11.15, 5.17-5.18: παιδεύων, -οντος; παιδεύουσα)
-  - {form: ουσᾱς, after: {pos: VERB, feats: {VerbForm: Part, Gender: 'Fem'}}, base: {ends: ω}}  # REVIEW: the present active participle (CGCG 11.15, 5.17-5.18: παιδεύων, -οντος; παιδεύουσα)
   - {form: ᾰς, after: {class: third}}  # REVIEW: rule:grc-third|acc-pl (CGCG 4.31-4.35)
   - {form: ᾰ, after: {class: third-neuter}}  # REVIEW: rule:grc-third-neuter|pl (CGCG 4.40 (πρᾶγμα), 4.65 (γένος))
-  - {form: ους, after: {class: comparable, feats: {Degree: Cmp, Gender: Masc}}}  # REVIEW: rule:grc-comparative|acc-pl-m (CGCG 5.36, 5.38)
-  - {form: ᾱς, after: {class: comparable, feats: {Degree: Cmp, Gender: Fem}}}  # REVIEW: rule:grc-comparative|acc-pl-f (CGCG 5.36, 5.38)
-  - {form: ᾰ, after: {class: comparable, feats: {Degree: Cmp, Gender: Neut}}}  # REVIEW: rule:grc-comparative|pl-n (CGCG 5.36, 5.38)
-  - {form: ους, after: {class: pronominal, feats: {Gender: Masc}}}  # REVIEW: rule:grc-pronominal|acc-pl-m (CGCG 7.10 (αὐτός, αὐτή, αὐτό; ἄλλος, ἄλλο as it), 3.1 (the article on its stem τ-))
-  - {form: ᾱς, after: {class: pronominal, feats: {Gender: Fem}}}  # REVIEW: rule:grc-pronominal|acc-pl-f (CGCG 7.10 (αὐτός, αὐτή, αὐτό; ἄλλος, ἄλλο as it), 3.1 (the article on its stem τ-))
-  - {form: ᾰ, after: {class: pronominal, feats: {Gender: Neut}}}  # REVIEW: rule:grc-pronominal|pl-n (CGCG 7.10 (αὐτός, αὐτή, αὐτό; ἄλλος, ἄλλο as it), 3.1 (the article on its stem τ-))
-  - {form: εῖς, after: {class: sigma-stem, feats: {Gender: 'Fem,Masc'}}}  # REVIEW: rule:grc-sigma-adjective|acc-pl-mf (CGCG 5.28-5.29)
-  - {form: ῆ, after: {class: sigma-stem, feats: {Gender: Neut}}}  # REVIEW: rule:grc-sigma-adjective|pl-n (CGCG 5.28-5.29)
   - {none: true, after: {class: sigma-name}}  # REVIEW: rule:grc-sigma-name held and gave nothing here (CGCG 4.65-4.66)
-  - {form: οῦς, after: {class: contracted, feats: {Gender: Masc}}}  # REVIEW: rule:grc-contracted|acc-pl-m (CGCG 5.5-5.6)
-  - {form: ᾶς, after: {class: contracted, feats: {Gender: Fem}}}  # REVIEW: rule:grc-contracted|acc-pl-f (CGCG 5.5-5.6)
-  - {form: ᾶ, after: {class: contracted, feats: {Gender: Neut}}}  # REVIEW: rule:grc-contracted|pl-n (CGCG 5.5-5.6)
-  - {form: ους, after: {class: two-ending, feats: {Gender: 'Fem,Masc'}}}  # REVIEW: rule:grc-two-ending|acc-pl-mf (CGCG 5.7-5.8)
-  - {form: ᾰ, after: {class: two-ending, feats: {Gender: Neut}}}  # REVIEW: rule:grc-two-ending|pl-n (CGCG 5.7-5.8)
   - {form: ους, after: {own: {Gender: 'Fem,Masc,Neut'}}, base: {endsIn: '{OS}*ς'}}  # REVIEW: rule:grc-second|acc-pl (CGCG 4.19-4.22)
-  - {form: ους, after: {feats: {Gender: Masc}}, base: {endsIn: '{OS}*ς'}}  # REVIEW: rule:grc-adjective|acc-pl-m (CGCG 5.1-5.3)
-  - {form: ᾱς, after: {feats: {Gender: Fem}}, base: {endsIn: '{OS}*ς'}}  # REVIEW: rule:grc-adjective|acc-pl-f (CGCG 5.1-5.3)
-  - {form: ᾰ, after: {feats: {Gender: Neut}}, base: {endsIn: '{OS}*ς'}}  # REVIEW: rule:grc-adjective|pl-n (CGCG 5.1-5.3)
   - {form: ᾱς, base: {endsIn: '{FA}*'}}  # REVIEW: rule:grc-first|acc-pl (CGCG 4.3-4.6)
   - {form: ᾱς, base: {ends: ᾰ}}  # REVIEW: rule:grc-first-short|acc-pl (CGCG 4.3-4.5)
   - {form: ᾱς, base: {endsIn: '{FA}*ς'}}  # REVIEW: rule:grc-first-masculine|acc-pl (CGCG 4.8-4.12)
   - {form: ᾰ, base: {endsIn: '{OS}*ν'}}  # REVIEW: rule:grc-second-neuter|pl (CGCG 4.24)
 - id: lexeme:acc.sg
   realises: {Case: Acc, Number: Sing}
-  'on': {at: after, pos: [NOUN, PROPN], outside: [Gender, Degree], or: [{pos: [VERB], has: {VerbForm: Part}, needs: [Gender]}, {pos: [ADJ, DET, PRON], needs: [Gender]}]}
+  'on': {at: after, pos: [NOUN, PROPN], outside: [Gender]}
   gloss: {en: 'the object, one: its ending (-ον, -ην, -ᾰ)'}
   allomorphs:
-  - {form: οντᾰ, after: {pos: VERB, feats: {VerbForm: Part, Gender: 'Masc'}}, base: {ends: ω}}  # REVIEW: the present active participle (CGCG 11.15, 5.17-5.18: παιδεύων, -οντος; παιδεύουσα)
-  - {form: ουσᾰν, after: {pos: VERB, feats: {VerbForm: Part, Gender: 'Fem'}}, base: {ends: ω}}  # REVIEW: the present active participle (CGCG 11.15, 5.17-5.18: παιδεύων, -οντος; παιδεύουσα)
   - {form: ν, after: {class: delta-stem}, base: {ends: ῐς}}  # a barytone -ις takes -ιν (CGCG 4.43)
   - {form: ᾰ, after: {class: third}}  # REVIEW: rule:grc-third|acc-sg (CGCG 4.31-4.35)
   - {form: '', after: {class: third-neuter}}  # REVIEW: rule:grc-third-neuter|sg (CGCG 4.40 (πρᾶγμα), 4.65 (γένος))
-  - {form: ον, after: {class: comparable, feats: {Degree: Cmp, Gender: 'Masc,Neut'}}}  # REVIEW: rule:grc-comparative|acc-sg-m,sg-n (CGCG 5.36, 5.38)
-  - {form: ην, after: {class: comparable, feats: {Degree: Cmp, Gender: Fem}}}  # REVIEW: rule:grc-comparative|acc-sg-f (CGCG 5.36, 5.38)
-  - {form: ον, after: {class: pronominal, feats: {Gender: Masc}}}  # REVIEW: rule:grc-pronominal|acc-sg-m (CGCG 7.10 (αὐτός, αὐτή, αὐτό; ἄλλος, ἄλλο as it), 3.1 (the article on its stem τ-))
-  - {form: ην, after: {class: pronominal, feats: {Gender: Fem}}}  # REVIEW: rule:grc-pronominal|acc-sg-f (CGCG 7.10 (αὐτός, αὐτή, αὐτό; ἄλλος, ἄλλο as it), 3.1 (the article on its stem τ-))
-  - {form: ο, after: {class: pronominal, feats: {Gender: Neut}}}  # REVIEW: rule:grc-pronominal|sg-n (CGCG 7.10 (αὐτός, αὐτή, αὐτό; ἄλλος, ἄλλο as it), 3.1 (the article on its stem τ-))
-  - {form: ῆ, after: {class: sigma-stem, feats: {Gender: 'Fem,Masc'}}}  # REVIEW: rule:grc-sigma-adjective|acc-sg-mf (CGCG 5.28-5.29)
-  - {form: ές, after: {class: sigma-stem, feats: {Gender: Neut}}}  # REVIEW: rule:grc-sigma-adjective|sg-n (CGCG 5.28-5.29)
   - {form: η, after: {class: sigma-name}}  # REVIEW: rule:grc-sigma-name|acc-sg (CGCG 4.65-4.66)
-  - {form: οῦν, after: {class: contracted, feats: {Gender: 'Masc,Neut'}}}  # REVIEW: rule:grc-contracted|acc-sg-m,sg-n (CGCG 5.5-5.6)
-  - {form: ῆν, after: {class: contracted, feats: {Gender: Fem}}}  # REVIEW: rule:grc-contracted|acc-sg-f (CGCG 5.5-5.6)
-  - {form: ον, after: {class: two-ending, feats: {Gender: 'Fem,Masc,Neut'}}}  # REVIEW: rule:grc-two-ending|acc-sg-mf,sg-n (CGCG 5.7-5.8)
   - {form: ον, after: {own: {Gender: 'Fem,Masc,Neut'}}, base: {endsIn: '{OS}*ς'}}  # REVIEW: rule:grc-second|acc-sg (CGCG 4.19-4.22)
-  - {form: ον, after: {feats: {Gender: 'Masc,Neut'}}, base: {endsIn: '{OS}*ς'}}  # REVIEW: rule:grc-adjective|acc-sg-m,sg-n (CGCG 5.1-5.3)
-  - {form: ην, after: {feats: {Gender: Fem}}, base: {endsIn: '{OS}*ς'}}  # REVIEW: rule:grc-adjective|acc-sg-f (CGCG 5.1-5.3)
   - {form: ην, base: {endsIn: '{FA}*'}}  # REVIEW: rule:grc-first|acc-sg (CGCG 4.3-4.6)
   - {form: ᾰν, base: {ends: ᾰ}}  # REVIEW: rule:grc-first-short|acc-sg (CGCG 4.3-4.5)
   - {form: ην, base: {endsIn: '{FA}*ς'}}  # REVIEW: rule:grc-first-masculine|acc-sg (CGCG 4.8-4.12)
@@ -519,50 +487,26 @@ lexemes:
   - {form: ''}  # REVIEW: the pronoun's listed forms hold the case (the owner, 2026-12-08: pronouns merge their case)
 - id: lexeme:dat.pl
   realises: {Case: Dat, Number: Plur}
-  'on': {at: after, pos: [NOUN, PROPN], outside: [Gender, Degree], or: [{pos: [VERB], has: {VerbForm: Part}, needs: [Gender]}, {pos: [ADJ, DET, PRON], needs: [Gender]}]}
+  'on': {at: after, pos: [NOUN, PROPN], outside: [Gender]}
   gloss: {en: 'to, for, several: its ending (-οις, -αις, -σι(ν))'}
   allomorphs:
-  - {form: ουσῐ(ν), after: {pos: VERB, feats: {VerbForm: Part, Gender: 'Masc,Neut'}}, base: {ends: ω}}  # REVIEW: the present active participle (CGCG 11.15, 5.17-5.18: παιδεύων, -οντος; παιδεύουσα)
-  - {form: ουσαις, after: {pos: VERB, feats: {VerbForm: Part, Gender: 'Fem'}}, base: {ends: ω}}  # REVIEW: the present active participle (CGCG 11.15, 5.17-5.18: παιδεύων, -οντος; παιδεύουσα)
   - {form: σῐ(ν), after: {class: third}}  # REVIEW: rule:grc-third|dat-pl (CGCG 4.31-4.35)
   - {form: σῐ(ν), after: {class: third-neuter}}  # REVIEW: rule:grc-third-neuter|dat-pl (CGCG 4.40 (πρᾶγμα), 4.65 (γένος))
-  - {form: οις, after: {class: comparable, feats: {Degree: Cmp, Gender: 'Masc,Neut'}}}  # REVIEW: rule:grc-comparative|dat-pl-mn (CGCG 5.36, 5.38)
-  - {form: αις, after: {class: comparable, feats: {Degree: Cmp, Gender: Fem}}}  # REVIEW: rule:grc-comparative|dat-pl-f (CGCG 5.36, 5.38)
-  - {form: οις, after: {class: pronominal, feats: {Gender: 'Masc,Neut'}}}  # REVIEW: rule:grc-pronominal|dat-pl-mn (CGCG 7.10 (αὐτός, αὐτή, αὐτό; ἄλλος, ἄλλο as it), 3.1 (the article on its stem τ-))
-  - {form: αις, after: {class: pronominal, feats: {Gender: Fem}}}  # REVIEW: rule:grc-pronominal|dat-pl-f (CGCG 7.10 (αὐτός, αὐτή, αὐτό; ἄλλος, ἄλλο as it), 3.1 (the article on its stem τ-))
-  - {form: έσῐ(ν), after: {class: sigma-stem, feats: {Gender: 'Fem,Masc,Neut'}}}  # REVIEW: rule:grc-sigma-adjective|dat-pl (CGCG 5.28-5.29)
   - {none: true, after: {class: sigma-name}}  # REVIEW: rule:grc-sigma-name held and gave nothing here (CGCG 4.65-4.66)
-  - {form: οῖς, after: {class: contracted, feats: {Gender: 'Masc,Neut'}}}  # REVIEW: rule:grc-contracted|dat-pl-mn (CGCG 5.5-5.6)
-  - {form: αῖς, after: {class: contracted, feats: {Gender: Fem}}}  # REVIEW: rule:grc-contracted|dat-pl-f (CGCG 5.5-5.6)
-  - {form: οις, after: {class: two-ending, feats: {Gender: 'Fem,Masc,Neut'}}}  # REVIEW: rule:grc-two-ending|dat-pl (CGCG 5.7-5.8)
   - {form: οις, after: {own: {Gender: 'Fem,Masc,Neut'}}, base: {endsIn: '{OS}*ς'}}  # REVIEW: rule:grc-second|dat-pl (CGCG 4.19-4.22)
-  - {form: οις, after: {feats: {Gender: 'Masc,Neut'}}, base: {endsIn: '{OS}*ς'}}  # REVIEW: rule:grc-adjective|dat-pl-mn (CGCG 5.1-5.3)
-  - {form: αις, after: {feats: {Gender: Fem}}, base: {endsIn: '{OS}*ς'}}  # REVIEW: rule:grc-adjective|dat-pl-f (CGCG 5.1-5.3)
   - {form: αις, base: {endsIn: '{FA}*'}}  # REVIEW: rule:grc-first|dat-pl (CGCG 4.3-4.6)
   - {form: αις, base: {ends: ᾰ}}  # REVIEW: rule:grc-first-short|dat-pl (CGCG 4.3-4.5)
   - {form: αις, base: {endsIn: '{FA}*ς'}}  # REVIEW: rule:grc-first-masculine|dat-pl (CGCG 4.8-4.12)
   - {form: οις, base: {endsIn: '{OS}*ν'}}  # REVIEW: rule:grc-second-neuter|dat-pl (CGCG 4.24)
 - id: lexeme:dat.sg
   realises: {Case: Dat, Number: Sing}
-  'on': {at: after, pos: [NOUN, PROPN], outside: [Gender, Degree], or: [{pos: [VERB], has: {VerbForm: Part}, needs: [Gender]}, {pos: [ADJ, DET, PRON], needs: [Gender]}]}
+  'on': {at: after, pos: [NOUN, PROPN], outside: [Gender]}
   gloss: {en: 'to, for, one: its ending (-ῳ, -ῃ, -ι)'}
   allomorphs:
-  - {form: οντῐ, after: {pos: VERB, feats: {VerbForm: Part, Gender: 'Masc,Neut'}}, base: {ends: ω}}  # REVIEW: the present active participle (CGCG 11.15, 5.17-5.18: παιδεύων, -οντος; παιδεύουσα)
-  - {form: ουσῃ, after: {pos: VERB, feats: {VerbForm: Part, Gender: 'Fem'}}, base: {ends: ω}}  # REVIEW: the present active participle (CGCG 11.15, 5.17-5.18: παιδεύων, -οντος; παιδεύουσα)
   - {form: ῐ, after: {class: third}}  # REVIEW: rule:grc-third|dat-sg (CGCG 4.31-4.35)
   - {form: ῐ, after: {class: third-neuter}}  # REVIEW: rule:grc-third-neuter|dat-sg (CGCG 4.40 (πρᾶγμα), 4.65 (γένος))
-  - {form: ῳ, after: {class: comparable, feats: {Degree: Cmp, Gender: 'Masc,Neut'}}}  # REVIEW: rule:grc-comparative|dat-sg-mn (CGCG 5.36, 5.38)
-  - {form: ῃ, after: {class: comparable, feats: {Degree: Cmp, Gender: Fem}}}  # REVIEW: rule:grc-comparative|dat-sg-f (CGCG 5.36, 5.38)
-  - {form: ῳ, after: {class: pronominal, feats: {Gender: 'Masc,Neut'}}}  # REVIEW: rule:grc-pronominal|dat-sg-mn (CGCG 7.10 (αὐτός, αὐτή, αὐτό; ἄλλος, ἄλλο as it), 3.1 (the article on its stem τ-))
-  - {form: ῃ, after: {class: pronominal, feats: {Gender: Fem}}}  # REVIEW: rule:grc-pronominal|dat-sg-f (CGCG 7.10 (αὐτός, αὐτή, αὐτό; ἄλλος, ἄλλο as it), 3.1 (the article on its stem τ-))
-  - {form: εῖ, after: {class: sigma-stem, feats: {Gender: 'Fem,Masc,Neut'}}}  # REVIEW: rule:grc-sigma-adjective|dat-sg (CGCG 5.28-5.29)
   - {form: ει, after: {class: sigma-name}}  # REVIEW: rule:grc-sigma-name|dat-sg (CGCG 4.65-4.66)
-  - {form: ῷ, after: {class: contracted, feats: {Gender: 'Masc,Neut'}}}  # REVIEW: rule:grc-contracted|dat-sg-mn (CGCG 5.5-5.6)
-  - {form: ῇ, after: {class: contracted, feats: {Gender: Fem}}}  # REVIEW: rule:grc-contracted|dat-sg-f (CGCG 5.5-5.6)
-  - {form: ῳ, after: {class: two-ending, feats: {Gender: 'Fem,Masc,Neut'}}}  # REVIEW: rule:grc-two-ending|dat-sg (CGCG 5.7-5.8)
   - {form: ῳ, after: {own: {Gender: 'Fem,Masc,Neut'}}, base: {endsIn: '{OS}*ς'}}  # REVIEW: rule:grc-second|dat-sg (CGCG 4.19-4.22)
-  - {form: ῳ, after: {feats: {Gender: 'Masc,Neut'}}, base: {endsIn: '{OS}*ς'}}  # REVIEW: rule:grc-adjective|dat-sg-mn (CGCG 5.1-5.3)
-  - {form: ῃ, after: {feats: {Gender: Fem}}, base: {endsIn: '{OS}*ς'}}  # REVIEW: rule:grc-adjective|dat-sg-f (CGCG 5.1-5.3)
   - {form: ῃ, base: {endsIn: '{FA}*'}}  # REVIEW: rule:grc-first|dat-sg (CGCG 4.3-4.6)
   - {form: ῃ, base: {ends: ᾰ}}  # REVIEW: rule:grc-first-short|dat-sg (CGCG 4.3-4.5)
   - {form: ῃ, base: {endsIn: '{FA}*ς'}}  # REVIEW: rule:grc-first-masculine|dat-sg (CGCG 4.8-4.12)
@@ -611,42 +555,28 @@ lexemes:
   form: δῐπλοῦς
 - id: lexeme:dir.pl
   realises: {Case: 'Acc,Nom', Number: Plur}
-  'on': {at: after, pos: [NOUN, PROPN, ADJ, DET, PRON], has: {Gender: Neut}, outside: [Gender, Degree], or: [{pos: [VERB], has: {VerbForm: Part, Gender: Neut}}]}
+  'on': {at: after, pos: [NOUN, PROPN], has: {Gender: Neut}, outside: [Gender]}
   gloss: {en: 'a neuter''s one form as subject and object, several (τέκνα, ταῦτα)'}
   notes: {en: 'REVIEW: the course tags it Acc,Nom (no vocative), where the singular''s is Acc,Nom,Voc.'}
   allomorphs:
-  - {form: οντᾰ, after: {pos: VERB, feats: {VerbForm: Part, Gender: 'Neut'}}, base: {ends: ω}}  # REVIEW: the present active participle (CGCG 11.15, 5.17-5.18: παιδεύων, -οντος; παιδεύουσα)
   - {none: true, after: {class: third}}  # REVIEW: rule:grc-third held and gave nothing here (CGCG 4.31-4.35)
   - {form: ᾰ, after: {class: third-neuter}}  # REVIEW: rule:grc-third-neuter|pl (CGCG 4.40 (πρᾶγμα), 4.65 (γένος))
-  - {form: ᾰ, after: {class: comparable, feats: {Degree: Cmp, Gender: Neut}}}  # REVIEW: rule:grc-comparative|pl-n (CGCG 5.36, 5.38)
-  - {form: ᾰ, after: {class: pronominal, feats: {Gender: Neut}}}  # REVIEW: rule:grc-pronominal|pl-n (CGCG 7.10 (αὐτός, αὐτή, αὐτό; ἄλλος, ἄλλο as it), 3.1 (the article on its stem τ-))
-  - {form: ῆ, after: {class: sigma-stem, feats: {Gender: Neut}}}  # REVIEW: rule:grc-sigma-adjective|pl-n (CGCG 5.28-5.29)
   - {none: true, after: {class: sigma-name}}  # REVIEW: rule:grc-sigma-name held and gave nothing here (CGCG 4.65-4.66)
-  - {form: ᾶ, after: {class: contracted, feats: {Gender: Neut}}}  # REVIEW: rule:grc-contracted|pl-n (CGCG 5.5-5.6)
-  - {form: ᾰ, after: {class: two-ending, feats: {Gender: Neut}}}  # REVIEW: rule:grc-two-ending|pl-n (CGCG 5.7-5.8)
   - {none: true, after: {own: {Gender: 'Fem,Masc,Neut'}}, base: {endsIn: '{OS}*ς'}}  # REVIEW: rule:grc-second held and gave nothing here (CGCG 4.19-4.22)
-  - {form: ᾰ, after: {feats: {Gender: Neut}}, base: {endsIn: '{OS}*ς'}}  # REVIEW: rule:grc-adjective|pl-n (CGCG 5.1-5.3)
   - {none: true, base: {endsIn: '{FA}*'}}  # REVIEW: rule:grc-first held and gave nothing here (CGCG 4.3-4.6)
   - {none: true, base: {ends: ᾰ}}  # REVIEW: rule:grc-first-short held and gave nothing here (CGCG 4.3-4.5)
   - {none: true, base: {endsIn: '{FA}*ς'}}  # REVIEW: rule:grc-first-masculine held and gave nothing here (CGCG 4.8-4.12)
   - {form: ᾰ, base: {endsIn: '{OS}*ν'}}  # REVIEW: rule:grc-second-neuter|pl (CGCG 4.24)
 - id: lexeme:dir.sg
   realises: {Case: 'Acc,Nom,Voc', Number: Sing}
-  'on': {at: after, pos: [NOUN, PROPN, ADJ, DET, PRON], has: {Gender: Neut}, outside: [Gender, Degree], or: [{pos: [VERB], has: {VerbForm: Part, Gender: Neut}}]}
+  'on': {at: after, pos: [NOUN, PROPN], has: {Gender: Neut}, outside: [Gender]}
   gloss: {en: 'a neuter''s one form as subject, object and when called, one (τέκνον, ὄνομα, τό)'}
   notes: {en: 'REVIEW: the course tags a neuter''s subject, object and vocative as one case, Acc,Nom,Voc; so it is one lexeme, for neuters alone.'}
   allomorphs:
-  - {form: ον, after: {pos: VERB, feats: {VerbForm: Part, Gender: 'Neut'}}, base: {ends: ω}}  # REVIEW: the present active participle (CGCG 11.15, 5.17-5.18: παιδεύων, -οντος; παιδεύουσα)
   - {none: true, after: {class: third}}  # REVIEW: rule:grc-third held and gave nothing here (CGCG 4.31-4.35)
   - {form: '', after: {class: third-neuter}}  # REVIEW: rule:grc-third-neuter|sg (CGCG 4.40 (πρᾶγμα), 4.65 (γένος))
-  - {form: ον, after: {class: comparable, feats: {Degree: Cmp, Gender: Neut}}}  # REVIEW: rule:grc-comparative|sg-n (CGCG 5.36, 5.38)
-  - {form: ο, after: {class: pronominal, feats: {Gender: Neut}}}  # REVIEW: rule:grc-pronominal|sg-n (CGCG 7.10 (αὐτός, αὐτή, αὐτό; ἄλλος, ἄλλο as it), 3.1 (the article on its stem τ-))
-  - {form: ές, after: {class: sigma-stem, feats: {Gender: Neut}}}  # REVIEW: rule:grc-sigma-adjective|sg-n (CGCG 5.28-5.29)
   - {none: true, after: {class: sigma-name}}  # REVIEW: rule:grc-sigma-name held and gave nothing here (CGCG 4.65-4.66)
-  - {form: οῦν, after: {class: contracted, feats: {Gender: Neut}}}  # REVIEW: rule:grc-contracted|sg-n (CGCG 5.5-5.6)
-  - {form: ον, after: {class: two-ending, feats: {Gender: Neut}}}  # REVIEW: rule:grc-two-ending|sg-n (CGCG 5.7-5.8)
   - {none: true, after: {own: {Gender: 'Fem,Masc,Neut'}}, base: {endsIn: '{OS}*ς'}}  # REVIEW: rule:grc-second held and gave nothing here (CGCG 4.19-4.22)
-  - {form: ον, after: {feats: {Gender: Neut}}, base: {endsIn: '{OS}*ς'}}  # REVIEW: rule:grc-adjective|sg-n (CGCG 5.1-5.3)
   - {none: true, base: {endsIn: '{FA}*'}}  # REVIEW: rule:grc-first held and gave nothing here (CGCG 4.3-4.6)
   - {none: true, base: {ends: ᾰ}}  # REVIEW: rule:grc-first-short held and gave nothing here (CGCG 4.3-4.5)
   - {none: true, base: {endsIn: '{FA}*ς'}}  # REVIEW: rule:grc-first-masculine held and gave nothing here (CGCG 4.8-4.12)
@@ -803,10 +733,128 @@ lexemes:
   form: ἔξω
 - id: lexeme:fem
   realises: {Gender: Fem}
-  'on': {at: after, pos: [ADJ, DET, PRON, NOUN], outside: [Degree], or: [{pos: [VERB], has: {VerbForm: Part}}]}
-  gloss: {en: 'feminine: no ending of its own (σοφὴ γυνή, ἡ)'}
+  'on': {at: after, pos: [NOUN]}
+  gloss: {en: 'feminine, of a noun that is either (ἡ παῖς, the girl)'}
   allomorphs:
   - {form: ''}  # REVIEW: a zero; the ending after it reads it
+- id: lexeme:fp.acc
+  realises: {Case: Acc, Gender: Fem, Number: Plur}
+  'on': {at: after, pos: [ADJ, DET, PRON], outside: [Degree], or: [{pos: [VERB], has: {VerbForm: Part}}]}
+  gloss: {en: 'the object, several, feminine: -ᾱς (τὰς σοφὰς γυναῖκας)'}
+  allomorphs:
+  - {form: ουσᾱς, after: {pos: VERB}, base: {ends: ω}}  # REVIEW: the present active participle (CGCG 11.15, 5.17-5.18: παιδεύων, -οντος; παιδεύουσα)
+  - {form: ᾰς, after: {class: third}}  # REVIEW: rule:grc-third|acc-pl (CGCG 4.31-4.35)
+  - {form: ᾱς, after: {endsIn: τερ}}  # REVIEW: rule:grc-comparative|acc-pl-f (CGCG 5.36, 5.38)
+  - {form: ᾱς, after: {class: pronominal}}  # REVIEW: rule:grc-pronominal|acc-pl-f (CGCG 7.10 (αὐτός, αὐτή, αὐτό; ἄλλος, ἄλλο as it), 3.1 (the article on its stem τ-))
+  - {form: εῖς, after: {class: sigma-stem}}  # REVIEW: rule:grc-sigma-adjective|acc-pl-mf (CGCG 5.28-5.29)
+  - {form: ᾶς, after: {class: contracted}}  # REVIEW: rule:grc-contracted|acc-pl-f (CGCG 5.5-5.6)
+  - {form: ους, after: {class: two-ending}}  # REVIEW: rule:grc-two-ending|acc-pl-mf (CGCG 5.7-5.8)
+  - {form: ᾱς, base: {endsIn: '{OS}*ς'}}  # REVIEW: rule:grc-adjective|acc-pl-f (CGCG 5.1-5.3)
+- id: lexeme:fp.dat
+  realises: {Case: Dat, Gender: Fem, Number: Plur}
+  'on': {at: after, pos: [ADJ, DET, PRON], outside: [Degree], or: [{pos: [VERB], has: {VerbForm: Part}}]}
+  gloss: {en: 'to, for, in (dative), several, feminine: -αις (ταῖς σοφαῖς γυναιξί)'}
+  allomorphs:
+  - {form: ουσαις, after: {pos: VERB}, base: {ends: ω}}  # REVIEW: the present active participle (CGCG 11.15, 5.17-5.18: παιδεύων, -οντος; παιδεύουσα)
+  - {form: σῐ(ν), after: {class: third}}  # REVIEW: rule:grc-third|dat-pl (CGCG 4.31-4.35)
+  - {form: αις, after: {endsIn: τερ}}  # REVIEW: rule:grc-comparative|dat-pl-f (CGCG 5.36, 5.38)
+  - {form: αις, after: {class: pronominal}}  # REVIEW: rule:grc-pronominal|dat-pl-f (CGCG 7.10 (αὐτός, αὐτή, αὐτό; ἄλλος, ἄλλο as it), 3.1 (the article on its stem τ-))
+  - {form: έσῐ(ν), after: {class: sigma-stem}}  # REVIEW: rule:grc-sigma-adjective|dat-pl (CGCG 5.28-5.29)
+  - {form: αῖς, after: {class: contracted}}  # REVIEW: rule:grc-contracted|dat-pl-f (CGCG 5.5-5.6)
+  - {form: οις, after: {class: two-ending}}  # REVIEW: rule:grc-two-ending|dat-pl (CGCG 5.7-5.8)
+  - {form: αις, base: {endsIn: '{OS}*ς'}}  # REVIEW: rule:grc-adjective|dat-pl-f (CGCG 5.1-5.3)
+- id: lexeme:fp.gen
+  realises: {Case: Gen, Gender: Fem, Number: Plur}
+  'on': {at: after, pos: [ADJ, DET, PRON], outside: [Degree], or: [{pos: [VERB], has: {VerbForm: Part}}]}
+  gloss: {en: 'of (genitive), several, feminine: -ων (τῶν σοφῶν γυναικῶν)'}
+  allomorphs:
+  - {form: ουσων, after: {pos: VERB}, base: {ends: ω}}  # REVIEW: the present active participle (CGCG 11.15, 5.17-5.18: παιδεύων, -οντος; παιδεύουσα)
+  - {form: ων, after: {class: third}}  # REVIEW: rule:grc-third|gen-pl (CGCG 4.31-4.35)
+  - {form: ων, after: {endsIn: τερ}}  # REVIEW: rule:grc-comparative|gen-pl (CGCG 5.36, 5.38)
+  - {form: ων, after: {class: pronominal}}  # REVIEW: rule:grc-pronominal|gen-pl (CGCG 7.10 (αὐτός, αὐτή, αὐτό; ἄλλος, ἄλλο as it), 3.1 (the article on its stem τ-))
+  - {form: ῶν, after: {class: sigma-stem}}  # REVIEW: rule:grc-sigma-adjective|gen-pl (CGCG 5.28-5.29)
+  - {form: ῶν, after: {class: contracted}}  # REVIEW: rule:grc-contracted|gen-pl (CGCG 5.5-5.6)
+  - {form: ων, after: {class: two-ending}}  # REVIEW: rule:grc-two-ending|gen-pl (CGCG 5.7-5.8)
+  - {form: ων, base: {endsIn: '{OS}*ς'}}  # REVIEW: rule:grc-adjective|gen-pl (CGCG 5.1-5.3)
+- id: lexeme:fp.nom
+  realises: {Case: 'Nom,Voc', Gender: Fem, Number: Plur}
+  'on': {at: after, pos: [ADJ, DET, PRON], outside: [Degree], or: [{pos: [VERB], has: {VerbForm: Part}}]}
+  gloss: {en: 'the subject, several, feminine: -αι (αἱ σοφαὶ γυναῖκες)'}
+  allomorphs:
+  - {form: ουσαι, after: {pos: VERB}, base: {ends: ω}}  # REVIEW: the present active participle (CGCG 11.15, 5.17-5.18: παιδεύων, -οντος; παιδεύουσα)
+  - {form: ες, after: {class: third}}  # REVIEW: rule:grc-third|nom-pl (CGCG 4.31-4.35)
+  - {form: αι, after: {endsIn: τερ}}  # REVIEW: rule:grc-comparative|nom-pl-f (CGCG 5.36, 5.38)
+  - {form: αι, after: {class: pronominal}}  # REVIEW: rule:grc-pronominal|nom-pl-f (CGCG 7.10 (αὐτός, αὐτή, αὐτό; ἄλλος, ἄλλο as it), 3.1 (the article on its stem τ-))
+  - {form: εῖς, after: {class: sigma-stem}}  # REVIEW: rule:grc-sigma-adjective|nom-pl-mf (CGCG 5.28-5.29)
+  - {form: αῖ, after: {class: contracted}}  # REVIEW: rule:grc-contracted|nom-pl-f (CGCG 5.5-5.6)
+  - {form: οι, after: {class: two-ending}}  # REVIEW: rule:grc-two-ending|nom-pl-mf (CGCG 5.7-5.8)
+  - {form: αι, base: {endsIn: '{OS}*ς'}}  # REVIEW: rule:grc-adjective|nom-pl-f (CGCG 5.1-5.3)
+- id: lexeme:fs.acc
+  realises: {Case: Acc, Gender: Fem, Number: Sing}
+  'on': {at: after, pos: [ADJ, DET, PRON], outside: [Degree], or: [{pos: [VERB], has: {VerbForm: Part}}]}
+  gloss: {en: 'the object, one, feminine: -ην, -ᾱν (τὴν σοφὴν γυναῖκα)'}
+  allomorphs:
+  - {form: ουσᾰν, after: {pos: VERB}, base: {ends: ω}}  # REVIEW: the present active participle (CGCG 11.15, 5.17-5.18: παιδεύων, -οντος; παιδεύουσα)
+  - {form: ᾰ, after: {class: third}}  # REVIEW: rule:grc-third|acc-sg (CGCG 4.31-4.35)
+  - {form: ην, after: {endsIn: τερ}}  # REVIEW: rule:grc-comparative|acc-sg-f (CGCG 5.36, 5.38)
+  - {form: ην, after: {class: pronominal}}  # REVIEW: rule:grc-pronominal|acc-sg-f (CGCG 7.10 (αὐτός, αὐτή, αὐτό; ἄλλος, ἄλλο as it), 3.1 (the article on its stem τ-))
+  - {form: ῆ, after: {class: sigma-stem}}  # REVIEW: rule:grc-sigma-adjective|acc-sg-mf (CGCG 5.28-5.29)
+  - {form: ῆν, after: {class: contracted}}  # REVIEW: rule:grc-contracted|acc-sg-f (CGCG 5.5-5.6)
+  - {form: ον, after: {class: two-ending}}  # REVIEW: rule:grc-two-ending|acc-sg-mf,sg-n (CGCG 5.7-5.8)
+  - {form: ην, base: {endsIn: '{OS}*ς'}}  # REVIEW: rule:grc-adjective|acc-sg-f (CGCG 5.1-5.3)
+- id: lexeme:fs.dat
+  realises: {Case: Dat, Gender: Fem, Number: Sing}
+  'on': {at: after, pos: [ADJ, DET, PRON], outside: [Degree], or: [{pos: [VERB], has: {VerbForm: Part}}]}
+  gloss: {en: 'to, for, in (dative), one, feminine: -ῃ, -ᾳ (τῇ σοφῇ γυναικί)'}
+  allomorphs:
+  - {form: ουσῃ, after: {pos: VERB}, base: {ends: ω}}  # REVIEW: the present active participle (CGCG 11.15, 5.17-5.18: παιδεύων, -οντος; παιδεύουσα)
+  - {form: ῐ, after: {class: third}}  # REVIEW: rule:grc-third|dat-sg (CGCG 4.31-4.35)
+  - {form: ῃ, after: {endsIn: τερ}}  # REVIEW: rule:grc-comparative|dat-sg-f (CGCG 5.36, 5.38)
+  - {form: ῃ, after: {class: pronominal}}  # REVIEW: rule:grc-pronominal|dat-sg-f (CGCG 7.10 (αὐτός, αὐτή, αὐτό; ἄλλος, ἄλλο as it), 3.1 (the article on its stem τ-))
+  - {form: εῖ, after: {class: sigma-stem}}  # REVIEW: rule:grc-sigma-adjective|dat-sg (CGCG 5.28-5.29)
+  - {form: ῇ, after: {class: contracted}}  # REVIEW: rule:grc-contracted|dat-sg-f (CGCG 5.5-5.6)
+  - {form: ῳ, after: {class: two-ending}}  # REVIEW: rule:grc-two-ending|dat-sg (CGCG 5.7-5.8)
+  - {form: ῃ, base: {endsIn: '{OS}*ς'}}  # REVIEW: rule:grc-adjective|dat-sg-f (CGCG 5.1-5.3)
+- id: lexeme:fs.gen
+  realises: {Case: Gen, Gender: Fem, Number: Sing}
+  'on': {at: after, pos: [ADJ, DET, PRON], outside: [Degree], or: [{pos: [VERB], has: {VerbForm: Part}}]}
+  gloss: {en: 'of (genitive), one, feminine: -ης, -ᾱς (τῆς σοφῆς γυναικός)'}
+  allomorphs:
+  - {form: ουσης, after: {pos: VERB}, base: {ends: ω}}  # REVIEW: the present active participle (CGCG 11.15, 5.17-5.18: παιδεύων, -οντος; παιδεύουσα)
+  - {form: ος, after: {class: third}}  # REVIEW: rule:grc-third|gen-sg (CGCG 4.31-4.35)
+  - {form: ης, after: {endsIn: τερ}}  # REVIEW: rule:grc-comparative|gen-sg-f (CGCG 5.36, 5.38)
+  - {form: ης, after: {class: pronominal}}  # REVIEW: rule:grc-pronominal|gen-sg-f (CGCG 7.10 (αὐτός, αὐτή, αὐτό; ἄλλος, ἄλλο as it), 3.1 (the article on its stem τ-))
+  - {form: οῦς, after: {class: sigma-stem}}  # REVIEW: rule:grc-sigma-adjective|gen-sg (CGCG 5.28-5.29)
+  - {form: ῆς, after: {class: contracted}}  # REVIEW: rule:grc-contracted|gen-sg-f (CGCG 5.5-5.6)
+  - {form: ου, after: {class: two-ending}}  # REVIEW: rule:grc-two-ending|gen-sg (CGCG 5.7-5.8)
+  - {form: ης, base: {endsIn: '{OS}*ς'}}  # REVIEW: rule:grc-adjective|gen-sg-f (CGCG 5.1-5.3)
+- id: lexeme:fs.nom
+  realises: {Case: Nom, Gender: Fem, Number: Sing}
+  'on': {at: after, pos: [ADJ, DET, PRON], outside: [Degree], or: [{pos: [VERB], has: {VerbForm: Part}}]}
+  gloss: {en: 'the subject, one, feminine: -η, -ᾱ (ἡ σοφὴ γυνή)'}
+  allomorphs:
+  - {form: ουσᾰ, after: {pos: VERB}, base: {ends: ω}}  # REVIEW: the present active participle (CGCG 11.15, 5.17-5.18: παιδεύων, -οντος; παιδεύουσα)
+  - {form: '', after: {class: third}}  # REVIEW: rule:grc-third|nom-sg (CGCG 4.31-4.35)
+  - {form: η, after: {endsIn: τερ}}  # REVIEW: rule:grc-comparative|nom-sg-f (CGCG 5.36, 5.38)
+  - {form: η, after: {class: pronominal}}  # REVIEW: rule:grc-pronominal|nom-sg-f (CGCG 7.10 (αὐτός, αὐτή, αὐτό; ἄλλος, ἄλλο as it), 3.1 (the article on its stem τ-))
+  - {form: ής, after: {class: sigma-stem}}  # REVIEW: rule:grc-sigma-adjective|nom-sg-mf (CGCG 5.28-5.29)
+  - {form: ῆ, after: {class: contracted}}  # REVIEW: rule:grc-contracted|nom-sg-f (CGCG 5.5-5.6)
+  - {form: ος, after: {class: two-ending}}  # REVIEW: rule:grc-two-ending|nom-sg-mf (CGCG 5.7-5.8)
+  - {form: η, base: {endsIn: '{OS}*ς'}}  # REVIEW: rule:grc-adjective|nom-sg-f (CGCG 5.1-5.3)
+  - {none: true}  # REVIEW: the lemma where no declension takes the word (its citation form, as before)
+- id: lexeme:fs.voc
+  realises: {Case: Voc, Gender: Fem, Number: Sing}
+  'on': {at: after, pos: [ADJ, DET, PRON], outside: [Degree], or: [{pos: [VERB], has: {VerbForm: Part}}]}
+  gloss: {en: 'called, one, feminine: -η, -ᾱ (ὦ φίλη)'}
+  allomorphs:
+  - {form: ουσᾰ, after: {pos: VERB}, base: {ends: ω}}  # REVIEW: the present active participle (CGCG 11.15, 5.17-5.18: παιδεύων, -οντος; παιδεύουσα)
+  - {form: '', after: {class: third}}  # REVIEW: rule:grc-third|voc-sg (CGCG 4.31-4.35)
+  - {form: η, after: {endsIn: τερ}}  # REVIEW: rule:grc-comparative|nom-sg-f (CGCG 5.36, 5.38)
+  - {form: η, after: {class: pronominal}}  # REVIEW: rule:grc-pronominal|nom-sg-f (CGCG 7.10 (αὐτός, αὐτή, αὐτό; ἄλλος, ἄλλο as it), 3.1 (the article on its stem τ-))
+  - {form: ές, after: {class: sigma-stem}}  # REVIEW: rule:grc-sigma-adjective|voc-sg-mf,sg-n (CGCG 5.28-5.29)
+  - {form: ῆ, after: {class: contracted}}  # REVIEW: rule:grc-contracted|nom-sg-f (CGCG 5.5-5.6)
+  - {form: ε, after: {class: two-ending}}  # REVIEW: rule:grc-two-ending|voc-sg-mf (CGCG 5.7-5.8)
+  - {form: η, base: {endsIn: '{OS}*ς'}}  # REVIEW: rule:grc-adjective|nom-sg-f (CGCG 5.1-5.3)
 - id: lexeme:fut
   realises: {Mood: Ind, Tense: Fut, VerbForm: Fin}
   'on': {at: after, pos: [VERB, AUX]}
@@ -843,46 +891,26 @@ lexemes:
   - {form: ''}  # REVIEW: the pronoun's listed forms hold the case (the owner, 2026-12-08: pronouns merge their case)
 - id: lexeme:gen.pl
   realises: {Case: Gen, Number: Plur}
-  'on': {at: after, pos: [NOUN, PROPN], outside: [Gender, Degree], or: [{pos: [VERB], has: {VerbForm: Part}, needs: [Gender]}, {pos: [ADJ, DET, PRON], needs: [Gender]}]}
+  'on': {at: after, pos: [NOUN, PROPN], outside: [Gender]}
   gloss: {en: 'of, several: its ending (-ων)'}
   allomorphs:
-  - {form: οντων, after: {pos: VERB, feats: {VerbForm: Part, Gender: 'Masc,Neut'}}, base: {ends: ω}}  # REVIEW: the present active participle (CGCG 11.15, 5.17-5.18: παιδεύων, -οντος; παιδεύουσα)
-  - {form: ουσων, after: {pos: VERB, feats: {VerbForm: Part, Gender: 'Fem'}}, base: {ends: ω}}  # REVIEW: the present active participle (CGCG 11.15, 5.17-5.18: παιδεύων, -οντος; παιδεύουσα)
   - {form: ων, after: {class: third}}  # REVIEW: rule:grc-third|gen-pl (CGCG 4.31-4.35)
   - {form: ων, after: {class: third-neuter}}  # REVIEW: rule:grc-third-neuter|gen-pl (CGCG 4.40 (πρᾶγμα), 4.65 (γένος))
-  - {form: ων, after: {class: comparable, feats: {Degree: Cmp}}}  # REVIEW: rule:grc-comparative|gen-pl (CGCG 5.36, 5.38)
-  - {form: ων, after: {class: pronominal}}  # REVIEW: rule:grc-pronominal|gen-pl (CGCG 7.10 (αὐτός, αὐτή, αὐτό; ἄλλος, ἄλλο as it), 3.1 (the article on its stem τ-))
-  - {form: ῶν, after: {class: sigma-stem, feats: {Gender: 'Fem,Masc,Neut'}}}  # REVIEW: rule:grc-sigma-adjective|gen-pl (CGCG 5.28-5.29)
   - {none: true, after: {class: sigma-name}}  # REVIEW: rule:grc-sigma-name held and gave nothing here (CGCG 4.65-4.66)
-  - {form: ῶν, after: {class: contracted, feats: {Gender: 'Fem,Masc,Neut'}}}  # REVIEW: rule:grc-contracted|gen-pl (CGCG 5.5-5.6)
-  - {form: ων, after: {class: two-ending, feats: {Gender: 'Fem,Masc,Neut'}}}  # REVIEW: rule:grc-two-ending|gen-pl (CGCG 5.7-5.8)
   - {form: ων, after: {own: {Gender: 'Fem,Masc,Neut'}}, base: {endsIn: '{OS}*ς'}}  # REVIEW: rule:grc-second|gen-pl (CGCG 4.19-4.22)
-  - {form: ων, after: {feats: {Gender: 'Fem,Masc,Neut'}}, base: {endsIn: '{OS}*ς'}}  # REVIEW: rule:grc-adjective|gen-pl (CGCG 5.1-5.3)
   - {form: ῶν, base: {endsIn: '{FA}*'}}  # REVIEW: rule:grc-first|gen-pl (CGCG 4.3-4.6)
   - {form: ῶν, base: {ends: ᾰ}}  # REVIEW: rule:grc-first-short|gen-pl (CGCG 4.3-4.5)
   - {form: ῶν, base: {endsIn: '{FA}*ς'}}  # REVIEW: rule:grc-first-masculine|gen-pl (CGCG 4.8-4.12)
   - {form: ων, base: {endsIn: '{OS}*ν'}}  # REVIEW: rule:grc-second-neuter|gen-pl (CGCG 4.24)
 - id: lexeme:gen.sg
   realises: {Case: Gen, Number: Sing}
-  'on': {at: after, pos: [NOUN, PROPN], outside: [Gender, Degree], or: [{pos: [VERB], has: {VerbForm: Part}, needs: [Gender]}, {pos: [ADJ, DET, PRON], needs: [Gender]}]}
+  'on': {at: after, pos: [NOUN, PROPN], outside: [Gender]}
   gloss: {en: 'of, one: its ending (-ου, -ης, -ος)'}
   allomorphs:
-  - {form: οντος, after: {pos: VERB, feats: {VerbForm: Part, Gender: 'Masc,Neut'}}, base: {ends: ω}}  # REVIEW: the present active participle (CGCG 11.15, 5.17-5.18: παιδεύων, -οντος; παιδεύουσα)
-  - {form: ουσης, after: {pos: VERB, feats: {VerbForm: Part, Gender: 'Fem'}}, base: {ends: ω}}  # REVIEW: the present active participle (CGCG 11.15, 5.17-5.18: παιδεύων, -οντος; παιδεύουσα)
   - {form: ος, after: {class: third}}  # REVIEW: rule:grc-third|gen-sg (CGCG 4.31-4.35)
   - {form: ος, after: {class: third-neuter}}  # REVIEW: rule:grc-third-neuter|gen-sg (CGCG 4.40 (πρᾶγμα), 4.65 (γένος))
-  - {form: ου, after: {class: comparable, feats: {Degree: Cmp, Gender: 'Masc,Neut'}}}  # REVIEW: rule:grc-comparative|gen-sg-mn (CGCG 5.36, 5.38)
-  - {form: ης, after: {class: comparable, feats: {Degree: Cmp, Gender: Fem}}}  # REVIEW: rule:grc-comparative|gen-sg-f (CGCG 5.36, 5.38)
-  - {form: ου, after: {class: pronominal, feats: {Gender: 'Masc,Neut'}}}  # REVIEW: rule:grc-pronominal|gen-sg-mn (CGCG 7.10 (αὐτός, αὐτή, αὐτό; ἄλλος, ἄλλο as it), 3.1 (the article on its stem τ-))
-  - {form: ης, after: {class: pronominal, feats: {Gender: Fem}}}  # REVIEW: rule:grc-pronominal|gen-sg-f (CGCG 7.10 (αὐτός, αὐτή, αὐτό; ἄλλος, ἄλλο as it), 3.1 (the article on its stem τ-))
-  - {form: οῦς, after: {class: sigma-stem, feats: {Gender: 'Fem,Masc,Neut'}}}  # REVIEW: rule:grc-sigma-adjective|gen-sg (CGCG 5.28-5.29)
   - {form: ους, after: {class: sigma-name}}  # REVIEW: rule:grc-sigma-name|gen-sg (CGCG 4.65-4.66)
-  - {form: οῦ, after: {class: contracted, feats: {Gender: 'Masc,Neut'}}}  # REVIEW: rule:grc-contracted|gen-sg-mn (CGCG 5.5-5.6)
-  - {form: ῆς, after: {class: contracted, feats: {Gender: Fem}}}  # REVIEW: rule:grc-contracted|gen-sg-f (CGCG 5.5-5.6)
-  - {form: ου, after: {class: two-ending, feats: {Gender: 'Fem,Masc,Neut'}}}  # REVIEW: rule:grc-two-ending|gen-sg (CGCG 5.7-5.8)
   - {form: ου, after: {own: {Gender: 'Fem,Masc,Neut'}}, base: {endsIn: '{OS}*ς'}}  # REVIEW: rule:grc-second|gen-sg (CGCG 4.19-4.22)
-  - {form: ου, after: {feats: {Gender: 'Masc,Neut'}}, base: {endsIn: '{OS}*ς'}}  # REVIEW: rule:grc-adjective|gen-sg-mn (CGCG 5.1-5.3)
-  - {form: ης, after: {feats: {Gender: Fem}}, base: {endsIn: '{OS}*ς'}}  # REVIEW: rule:grc-adjective|gen-sg-f (CGCG 5.1-5.3)
   - {form: ης, base: {endsIn: '{FA}*'}}  # REVIEW: rule:grc-first|gen-sg (CGCG 4.3-4.6)
   - {form: ης, base: {ends: ᾰ}}  # REVIEW: rule:grc-first-short|gen-sg (CGCG 4.3-4.5)
   - {form: ου, base: {endsIn: '{FA}*ς'}}  # REVIEW: rule:grc-first-masculine|gen-sg (CGCG 4.8-4.12)
@@ -1219,10 +1247,9 @@ lexemes:
   - {feats: {Tense: Fut}, stem: -μᾰθη, status: listed, statement: {author: 'llm:claude@grc-rules-v1', status: draft}}
 - id: lexeme:masc
   realises: {Gender: Masc}
-  'on': {at: after, pos: [ADJ, DET, PRON, NOUN], outside: [Degree], or: [{pos: [VERB], has: {VerbForm: Part}}]}
-  gloss: {en: 'masculine: no ending of its own (σοφὸς ἀνήρ, ὁ)'}
-  notes: {en: 'REVIEW: a word that agrees takes the gender of its noun, and the case ending after it says it: σοφός, σοφή, σοφόν. A noun has its gender of itself; παῖς, a boy or a girl, takes this one (ADR
-      0158, the owner''s answer A).'}
+  'on': {at: after, pos: [NOUN]}
+  gloss: {en: 'masculine, of a noun that is either (ὁ παῖς, the boy)'}
+  notes: {en: 'REVIEW: παῖς, a boy or a girl, takes this one or `fem`; every other noun has its gender of itself, and an agreeing word''s is in its ending (`ms.nom` …).'}
   allomorphs:
   - {form: ''}  # REVIEW: a zero; the ending after it reads it
 - id: lexeme:me
@@ -1274,6 +1301,124 @@ lexemes:
   notes: {en: 'REVIEW: the course tags Voice=Mid only where an active verb takes the middle endings; a verb cited in -ομαι takes them of itself (CGCG 12.4).'}
   allomorphs:
   - {form: ''}  # REVIEW: rule:grc-present-mp: the person's middle ending says it (CGCG 12.4)
+- id: lexeme:mn.dat
+  realises: {Case: Dat, Gender: 'Masc,Neut', Number: Sing}
+  'on': {at: after, pos: [ADJ, DET, PRON], outside: [Degree], or: [{pos: [VERB], has: {VerbForm: Part}}]}
+  gloss: {en: 'to, for, in (dative), one, masculine and neuter: -ῳ (τῷ σοφῷ ἀνδρί)'}
+  allomorphs:
+  - {form: οντῐ, after: {pos: VERB}, base: {ends: ω}}  # REVIEW: the present active participle (CGCG 11.15, 5.17-5.18: παιδεύων, -οντος; παιδεύουσα)
+  - {form: ῐ, after: {class: third}}  # REVIEW: rule:grc-third|dat-sg (CGCG 4.31-4.35)
+  - {form: ῳ, after: {endsIn: τερ}}  # REVIEW: rule:grc-comparative|dat-sg-mn (CGCG 5.36, 5.38)
+  - {form: ῳ, after: {class: pronominal}}  # REVIEW: rule:grc-pronominal|dat-sg-mn (CGCG 7.10 (αὐτός, αὐτή, αὐτό; ἄλλος, ἄλλο as it), 3.1 (the article on its stem τ-))
+  - {form: εῖ, after: {class: sigma-stem}}  # REVIEW: rule:grc-sigma-adjective|dat-sg (CGCG 5.28-5.29)
+  - {form: ῷ, after: {class: contracted}}  # REVIEW: rule:grc-contracted|dat-sg-mn (CGCG 5.5-5.6)
+  - {form: ῳ, after: {class: two-ending}}  # REVIEW: rule:grc-two-ending|dat-sg (CGCG 5.7-5.8)
+  - {form: ῳ, base: {endsIn: '{OS}*ς'}}  # REVIEW: rule:grc-adjective|dat-sg-mn (CGCG 5.1-5.3)
+- id: lexeme:mn.gen
+  realises: {Case: Gen, Gender: 'Masc,Neut', Number: Sing}
+  'on': {at: after, pos: [ADJ, DET, PRON], outside: [Degree], or: [{pos: [VERB], has: {VerbForm: Part}}]}
+  gloss: {en: 'of (genitive), one, masculine and neuter: -ου (τοῦ σοφοῦ ἀνδρός)'}
+  allomorphs:
+  - {form: οντος, after: {pos: VERB}, base: {ends: ω}}  # REVIEW: the present active participle (CGCG 11.15, 5.17-5.18: παιδεύων, -οντος; παιδεύουσα)
+  - {form: ος, after: {class: third}}  # REVIEW: rule:grc-third|gen-sg (CGCG 4.31-4.35)
+  - {form: ου, after: {endsIn: τερ}}  # REVIEW: rule:grc-comparative|gen-sg-mn (CGCG 5.36, 5.38)
+  - {form: ου, after: {class: pronominal}}  # REVIEW: rule:grc-pronominal|gen-sg-mn (CGCG 7.10 (αὐτός, αὐτή, αὐτό; ἄλλος, ἄλλο as it), 3.1 (the article on its stem τ-))
+  - {form: οῦς, after: {class: sigma-stem}}  # REVIEW: rule:grc-sigma-adjective|gen-sg (CGCG 5.28-5.29)
+  - {form: οῦ, after: {class: contracted}}  # REVIEW: rule:grc-contracted|gen-sg-mn (CGCG 5.5-5.6)
+  - {form: ου, after: {class: two-ending}}  # REVIEW: rule:grc-two-ending|gen-sg (CGCG 5.7-5.8)
+  - {form: ου, base: {endsIn: '{OS}*ς'}}  # REVIEW: rule:grc-adjective|gen-sg-mn (CGCG 5.1-5.3)
+- id: lexeme:mnp.dat
+  realises: {Case: Dat, Gender: 'Masc,Neut', Number: Plur}
+  'on': {at: after, pos: [ADJ, DET, PRON], outside: [Degree], or: [{pos: [VERB], has: {VerbForm: Part}}]}
+  gloss: {en: 'to, for, in (dative), several, masculine and neuter: -οις (τοῖς σοφοῖς ἀνδράσι)'}
+  allomorphs:
+  - {form: ουσῐ(ν), after: {pos: VERB}, base: {ends: ω}}  # REVIEW: the present active participle (CGCG 11.15, 5.17-5.18: παιδεύων, -οντος; παιδεύουσα)
+  - {form: σῐ(ν), after: {class: third}}  # REVIEW: rule:grc-third|dat-pl (CGCG 4.31-4.35)
+  - {form: οις, after: {endsIn: τερ}}  # REVIEW: rule:grc-comparative|dat-pl-mn (CGCG 5.36, 5.38)
+  - {form: οις, after: {class: pronominal}}  # REVIEW: rule:grc-pronominal|dat-pl-mn (CGCG 7.10 (αὐτός, αὐτή, αὐτό; ἄλλος, ἄλλο as it), 3.1 (the article on its stem τ-))
+  - {form: έσῐ(ν), after: {class: sigma-stem}}  # REVIEW: rule:grc-sigma-adjective|dat-pl (CGCG 5.28-5.29)
+  - {form: οῖς, after: {class: contracted}}  # REVIEW: rule:grc-contracted|dat-pl-mn (CGCG 5.5-5.6)
+  - {form: οις, after: {class: two-ending}}  # REVIEW: rule:grc-two-ending|dat-pl (CGCG 5.7-5.8)
+  - {form: οις, base: {endsIn: '{OS}*ς'}}  # REVIEW: rule:grc-adjective|dat-pl-mn (CGCG 5.1-5.3)
+- id: lexeme:mnp.gen
+  realises: {Case: Gen, Gender: 'Masc,Neut', Number: Plur}
+  'on': {at: after, pos: [ADJ, DET, PRON], outside: [Degree], or: [{pos: [VERB], has: {VerbForm: Part}}]}
+  gloss: {en: 'of (genitive), several, masculine and neuter: -ων (τῶν σοφῶν ἀνδρῶν)'}
+  allomorphs:
+  - {form: οντων, after: {pos: VERB}, base: {ends: ω}}  # REVIEW: the present active participle (CGCG 11.15, 5.17-5.18: παιδεύων, -οντος; παιδεύουσα)
+  - {form: ων, after: {class: third}}  # REVIEW: rule:grc-third|gen-pl (CGCG 4.31-4.35)
+  - {form: ων, after: {endsIn: τερ}}  # REVIEW: rule:grc-comparative|gen-pl (CGCG 5.36, 5.38)
+  - {form: ων, after: {class: pronominal}}  # REVIEW: rule:grc-pronominal|gen-pl (CGCG 7.10 (αὐτός, αὐτή, αὐτό; ἄλλος, ἄλλο as it), 3.1 (the article on its stem τ-))
+  - {form: ῶν, after: {class: sigma-stem}}  # REVIEW: rule:grc-sigma-adjective|gen-pl (CGCG 5.28-5.29)
+  - {form: ῶν, after: {class: contracted}}  # REVIEW: rule:grc-contracted|gen-pl (CGCG 5.5-5.6)
+  - {form: ων, after: {class: two-ending}}  # REVIEW: rule:grc-two-ending|gen-pl (CGCG 5.7-5.8)
+  - {form: ων, base: {endsIn: '{OS}*ς'}}  # REVIEW: rule:grc-adjective|gen-pl (CGCG 5.1-5.3)
+- id: lexeme:mp.acc
+  realises: {Case: Acc, Gender: Masc, Number: Plur}
+  'on': {at: after, pos: [ADJ, DET, PRON], outside: [Degree], or: [{pos: [VERB], has: {VerbForm: Part}}]}
+  gloss: {en: 'the object, several, masculine: -ους (τοὺς σοφοὺς ἄνδρας)'}
+  allomorphs:
+  - {form: οντᾰς, after: {pos: VERB}, base: {ends: ω}}  # REVIEW: the present active participle (CGCG 11.15, 5.17-5.18: παιδεύων, -οντος; παιδεύουσα)
+  - {form: ᾰς, after: {class: third}}  # REVIEW: rule:grc-third|acc-pl (CGCG 4.31-4.35)
+  - {form: ους, after: {endsIn: τερ}}  # REVIEW: rule:grc-comparative|acc-pl-m (CGCG 5.36, 5.38)
+  - {form: ους, after: {class: pronominal}}  # REVIEW: rule:grc-pronominal|acc-pl-m (CGCG 7.10 (αὐτός, αὐτή, αὐτό; ἄλλος, ἄλλο as it), 3.1 (the article on its stem τ-))
+  - {form: εῖς, after: {class: sigma-stem}}  # REVIEW: rule:grc-sigma-adjective|acc-pl-mf (CGCG 5.28-5.29)
+  - {form: οῦς, after: {class: contracted}}  # REVIEW: rule:grc-contracted|acc-pl-m (CGCG 5.5-5.6)
+  - {form: ους, after: {class: two-ending}}  # REVIEW: rule:grc-two-ending|acc-pl-mf (CGCG 5.7-5.8)
+  - {form: ους, base: {endsIn: '{OS}*ς'}}  # REVIEW: rule:grc-adjective|acc-pl-m (CGCG 5.1-5.3)
+- id: lexeme:mp.nom
+  realises: {Case: 'Nom,Voc', Gender: Masc, Number: Plur}
+  'on': {at: after, pos: [ADJ, DET, PRON], outside: [Degree], or: [{pos: [VERB], has: {VerbForm: Part}}]}
+  gloss: {en: 'the subject, several, masculine (or men and women): -οι (οἱ σοφοὶ ἄνδρες)'}
+  allomorphs:
+  - {form: οντες, after: {pos: VERB}, base: {ends: ω}}  # REVIEW: the present active participle (CGCG 11.15, 5.17-5.18: παιδεύων, -οντος; παιδεύουσα)
+  - {form: ες, after: {class: third}}  # REVIEW: rule:grc-third|nom-pl (CGCG 4.31-4.35)
+  - {form: οι, after: {endsIn: τερ}}  # REVIEW: rule:grc-comparative|nom-pl-m (CGCG 5.36, 5.38)
+  - {form: οι, after: {class: pronominal}}  # REVIEW: rule:grc-pronominal|nom-pl-m (CGCG 7.10 (αὐτός, αὐτή, αὐτό; ἄλλος, ἄλλο as it), 3.1 (the article on its stem τ-))
+  - {form: εῖς, after: {class: sigma-stem}}  # REVIEW: rule:grc-sigma-adjective|nom-pl-mf (CGCG 5.28-5.29)
+  - {form: οῖ, after: {class: contracted}}  # REVIEW: rule:grc-contracted|nom-pl-m (CGCG 5.5-5.6)
+  - {form: οι, after: {class: two-ending}}  # REVIEW: rule:grc-two-ending|nom-pl-mf (CGCG 5.7-5.8)
+  - {form: οι, base: {endsIn: '{OS}*ς'}}  # REVIEW: rule:grc-adjective|nom-pl-m (CGCG 5.1-5.3)
+- id: lexeme:ms.acc
+  realises: {Case: Acc, Gender: Masc, Number: Sing}
+  'on': {at: after, pos: [ADJ, DET, PRON], outside: [Degree], or: [{pos: [VERB], has: {VerbForm: Part}}]}
+  gloss: {en: 'the object, one, masculine: -ον (τὸν σοφὸν ἄνδρα)'}
+  allomorphs:
+  - {form: οντᾰ, after: {pos: VERB}, base: {ends: ω}}  # REVIEW: the present active participle (CGCG 11.15, 5.17-5.18: παιδεύων, -οντος; παιδεύουσα)
+  - {form: ᾰ, after: {class: third}}  # REVIEW: rule:grc-third|acc-sg (CGCG 4.31-4.35)
+  - {form: ον, after: {endsIn: τερ}}  # REVIEW: rule:grc-comparative|acc-sg-m,sg-n (CGCG 5.36, 5.38)
+  - {form: ον, after: {class: pronominal}}  # REVIEW: rule:grc-pronominal|acc-sg-m (CGCG 7.10 (αὐτός, αὐτή, αὐτό; ἄλλος, ἄλλο as it), 3.1 (the article on its stem τ-))
+  - {form: ῆ, after: {class: sigma-stem}}  # REVIEW: rule:grc-sigma-adjective|acc-sg-mf (CGCG 5.28-5.29)
+  - {form: οῦν, after: {class: contracted}}  # REVIEW: rule:grc-contracted|acc-sg-m,sg-n (CGCG 5.5-5.6)
+  - {form: ον, after: {class: two-ending}}  # REVIEW: rule:grc-two-ending|acc-sg-mf,sg-n (CGCG 5.7-5.8)
+  - {form: ον, base: {endsIn: '{OS}*ς'}}  # REVIEW: rule:grc-adjective|acc-sg-m,sg-n (CGCG 5.1-5.3)
+- id: lexeme:ms.nom
+  realises: {Case: Nom, Gender: Masc, Number: Sing}
+  'on': {at: after, pos: [ADJ, DET, PRON], outside: [Degree], or: [{pos: [VERB], has: {VerbForm: Part}}]}
+  gloss: {en: 'the subject, one, masculine: -ος (ὁ σοφὸς ἀνήρ)'}
+  allomorphs:
+  - {form: ων, after: {pos: VERB}, base: {ends: ω}}  # REVIEW: the present active participle (CGCG 11.15, 5.17-5.18: παιδεύων, -οντος; παιδεύουσα)
+  - {form: '', after: {class: third}}  # REVIEW: rule:grc-third|nom-sg (CGCG 4.31-4.35)
+  - {form: ος, after: {endsIn: τερ}}  # REVIEW: rule:grc-comparative|nom-sg-m (CGCG 5.36, 5.38)
+  - {form: ος, after: {class: pronominal}}  # REVIEW: rule:grc-pronominal|nom-sg-m (CGCG 7.10 (αὐτός, αὐτή, αὐτό; ἄλλος, ἄλλο as it), 3.1 (the article on its stem τ-))
+  - {form: ής, after: {class: sigma-stem}}  # REVIEW: rule:grc-sigma-adjective|nom-sg-mf (CGCG 5.28-5.29)
+  - {form: οῦς, after: {class: contracted}}  # REVIEW: rule:grc-contracted|nom-sg-m (CGCG 5.5-5.6)
+  - {form: ος, after: {class: two-ending}}  # REVIEW: rule:grc-two-ending|nom-sg-mf (CGCG 5.7-5.8)
+  - {form: ος, base: {endsIn: '{OS}*ς'}}  # REVIEW: rule:grc-adjective|nom-sg-m (CGCG 5.1-5.3)
+  - {form: ''}  # REVIEW: the lemma where no declension takes the word (its citation form, as before)
+- id: lexeme:ms.voc
+  realises: {Case: Voc, Gender: Masc, Number: Sing}
+  'on': {at: after, pos: [ADJ, DET, PRON], outside: [Degree], or: [{pos: [VERB], has: {VerbForm: Part}}]}
+  gloss: {en: 'called, one, masculine: -ε (ὦ φίλε)'}
+  allomorphs:
+  - {form: ων, after: {pos: VERB}, base: {ends: ω}}  # REVIEW: the present active participle (CGCG 11.15, 5.17-5.18: παιδεύων, -οντος; παιδεύουσα)
+  - {form: '', after: {class: third}}  # REVIEW: rule:grc-third|voc-sg (CGCG 4.31-4.35)
+  - {form: ε, after: {endsIn: τερ}}  # REVIEW: rule:grc-comparative|voc-sg-m (CGCG 5.36, 5.38)
+  - {form: ε, after: {class: pronominal}}  # REVIEW: rule:grc-pronominal|voc-sg-m (CGCG 7.10 (αὐτός, αὐτή, αὐτό; ἄλλος, ἄλλο as it), 3.1 (the article on its stem τ-))
+  - {form: ές, after: {class: sigma-stem}}  # REVIEW: rule:grc-sigma-adjective|voc-sg-mf,sg-n (CGCG 5.28-5.29)
+  - {form: οῦς, after: {class: contracted}}  # REVIEW: rule:grc-contracted|nom-sg-m (CGCG 5.5-5.6)
+  - {form: ε, after: {class: two-ending}}  # REVIEW: rule:grc-two-ending|voc-sg-mf (CGCG 5.7-5.8)
+  - {form: ε, base: {endsIn: '{OS}*ς'}}  # REVIEW: rule:grc-adjective|voc-sg-m (CGCG 5.1-5.3)
 - id: lexeme:nai
   pos: INTJ
   gloss: {en: 'yes'}
@@ -1284,12 +1429,6 @@ lexemes:
   form: νεώτερος
   allomorphs:
   - {spelled: {grc-Grek/polytonic: [νεώτερός]}}
-- id: lexeme:neut
-  realises: {Gender: Neut}
-  'on': {at: after, pos: [ADJ, DET, PRON], outside: [Degree], or: [{pos: [VERB], has: {VerbForm: Part}}]}
-  gloss: {en: 'neuter: no ending of its own (σοφὸν τέκνον, τό)'}
-  allomorphs:
-  - {form: ''}  # REVIEW: a zero; the ending after it reads it
 - id: lexeme:nom
   realises: {Case: Nom}
   'on': {at: after, pos: [PRON], lacks: [Gender]}
@@ -1299,70 +1438,58 @@ lexemes:
   - {form: ''}  # REVIEW: the pronoun's listed forms hold the case (the owner, 2026-12-08: pronouns merge their case)
 - id: lexeme:nom.pl
   realises: {Case: 'Nom,Voc', Number: Plur}
-  'on': {at: after, pos: [NOUN, PROPN], outside: [Gender, Degree], or: [{pos: [VERB], has: {VerbForm: Part}, needs: [Gender]}, {pos: [ADJ, DET, PRON], needs: [Gender]}]}
+  'on': {at: after, pos: [NOUN, PROPN], outside: [Gender]}
   gloss: {en: 'the subject, or calling, several: its ending (-οι, -αι, -ες)'}
   notes: {en: 'REVIEW: the course tags the plural''s subject and vocative as one, Nom,Voc.'}
   allomorphs:
-  - {form: οντες, after: {pos: VERB, feats: {VerbForm: Part, Gender: 'Masc'}}, base: {ends: ω}}  # REVIEW: the present active participle (CGCG 11.15, 5.17-5.18: παιδεύων, -οντος; παιδεύουσα)
-  - {form: ουσαι, after: {pos: VERB, feats: {VerbForm: Part, Gender: 'Fem'}}, base: {ends: ω}}  # REVIEW: the present active participle (CGCG 11.15, 5.17-5.18: παιδεύων, -οντος; παιδεύουσα)
   - {form: ες, after: {class: third}}  # REVIEW: rule:grc-third|nom-pl (CGCG 4.31-4.35)
   - {form: ᾰ, after: {class: third-neuter}}  # REVIEW: rule:grc-third-neuter|pl (CGCG 4.40 (πρᾶγμα), 4.65 (γένος))
-  - {form: οι, after: {class: comparable, feats: {Degree: Cmp, Gender: Masc}}}  # REVIEW: rule:grc-comparative|nom-pl-m (CGCG 5.36, 5.38)
-  - {form: αι, after: {class: comparable, feats: {Degree: Cmp, Gender: Fem}}}  # REVIEW: rule:grc-comparative|nom-pl-f (CGCG 5.36, 5.38)
-  - {form: ᾰ, after: {class: comparable, feats: {Degree: Cmp, Gender: Neut}}}  # REVIEW: rule:grc-comparative|pl-n (CGCG 5.36, 5.38)
-  - {form: οι, after: {class: pronominal, feats: {Gender: Masc}}}  # REVIEW: rule:grc-pronominal|nom-pl-m (CGCG 7.10 (αὐτός, αὐτή, αὐτό; ἄλλος, ἄλλο as it), 3.1 (the article on its stem τ-))
-  - {form: αι, after: {class: pronominal, feats: {Gender: Fem}}}  # REVIEW: rule:grc-pronominal|nom-pl-f (CGCG 7.10 (αὐτός, αὐτή, αὐτό; ἄλλος, ἄλλο as it), 3.1 (the article on its stem τ-))
-  - {form: ᾰ, after: {class: pronominal, feats: {Gender: Neut}}}  # REVIEW: rule:grc-pronominal|pl-n (CGCG 7.10 (αὐτός, αὐτή, αὐτό; ἄλλος, ἄλλο as it), 3.1 (the article on its stem τ-))
-  - {form: εῖς, after: {class: sigma-stem, feats: {Gender: 'Fem,Masc'}}}  # REVIEW: rule:grc-sigma-adjective|nom-pl-mf (CGCG 5.28-5.29)
-  - {form: ῆ, after: {class: sigma-stem, feats: {Gender: Neut}}}  # REVIEW: rule:grc-sigma-adjective|pl-n (CGCG 5.28-5.29)
   - {none: true, after: {class: sigma-name}}  # REVIEW: rule:grc-sigma-name held and gave nothing here (CGCG 4.65-4.66)
-  - {form: οῖ, after: {class: contracted, feats: {Gender: Masc}}}  # REVIEW: rule:grc-contracted|nom-pl-m (CGCG 5.5-5.6)
-  - {form: αῖ, after: {class: contracted, feats: {Gender: Fem}}}  # REVIEW: rule:grc-contracted|nom-pl-f (CGCG 5.5-5.6)
-  - {form: ᾶ, after: {class: contracted, feats: {Gender: Neut}}}  # REVIEW: rule:grc-contracted|pl-n (CGCG 5.5-5.6)
-  - {form: οι, after: {class: two-ending, feats: {Gender: 'Fem,Masc'}}}  # REVIEW: rule:grc-two-ending|nom-pl-mf (CGCG 5.7-5.8)
-  - {form: ᾰ, after: {class: two-ending, feats: {Gender: Neut}}}  # REVIEW: rule:grc-two-ending|pl-n (CGCG 5.7-5.8)
   - {form: οι, after: {own: {Gender: 'Fem,Masc,Neut'}}, base: {endsIn: '{OS}*ς'}}  # REVIEW: rule:grc-second|nom-pl (CGCG 4.19-4.22)
-  - {form: οι, after: {feats: {Gender: Masc}}, base: {endsIn: '{OS}*ς'}}  # REVIEW: rule:grc-adjective|nom-pl-m (CGCG 5.1-5.3)
-  - {form: αι, after: {feats: {Gender: Fem}}, base: {endsIn: '{OS}*ς'}}  # REVIEW: rule:grc-adjective|nom-pl-f (CGCG 5.1-5.3)
-  - {form: ᾰ, after: {feats: {Gender: Neut}}, base: {endsIn: '{OS}*ς'}}  # REVIEW: rule:grc-adjective|pl-n (CGCG 5.1-5.3)
   - {form: αι, base: {endsIn: '{FA}*'}}  # REVIEW: rule:grc-first|nom-pl (CGCG 4.3-4.6)
   - {form: αι, base: {ends: ᾰ}}  # REVIEW: rule:grc-first-short|nom-pl (CGCG 4.3-4.5)
   - {form: αι, base: {endsIn: '{FA}*ς'}}  # REVIEW: rule:grc-first-masculine|nom-pl (CGCG 4.8-4.12)
   - {form: ᾰ, base: {endsIn: '{OS}*ν'}}  # REVIEW: rule:grc-second-neuter|pl (CGCG 4.24)
 - id: lexeme:nom.sg
   realises: {Case: Nom, Number: Sing}
-  'on': {at: after, pos: [NOUN, PROPN], outside: [Gender, Degree], or: [{pos: [VERB], has: {VerbForm: Part}, needs: [Gender]}, {pos: [ADJ, DET, PRON], needs: [Gender]}]}
+  'on': {at: after, pos: [NOUN, PROPN], outside: [Gender]}
   gloss: {en: 'the subject, one: its ending (λόγος, τύχη, ἀνήρ)'}
   allomorphs:
-  - {form: ων, after: {pos: VERB, feats: {VerbForm: Part, Gender: 'Masc'}}, base: {ends: ω}}  # REVIEW: the present active participle (CGCG 11.15, 5.17-5.18: παιδεύων, -οντος; παιδεύουσα)
-  - {form: ουσᾰ, after: {pos: VERB, feats: {VerbForm: Part, Gender: 'Fem'}}, base: {ends: ω}}  # REVIEW: the present active participle (CGCG 11.15, 5.17-5.18: παιδεύων, -οντος; παιδεύουσα)
   - {form: '', after: {class: third}}  # REVIEW: rule:grc-third|nom-sg (CGCG 4.31-4.35)
   - {form: '', after: {class: third-neuter}}  # REVIEW: rule:grc-third-neuter|sg (CGCG 4.40 (πρᾶγμα), 4.65 (γένος))
-  - {form: ος, after: {class: comparable, feats: {Degree: Cmp, Gender: Masc}}}  # REVIEW: rule:grc-comparative|nom-sg-m (CGCG 5.36, 5.38)
-  - {form: η, after: {class: comparable, feats: {Degree: Cmp, Gender: Fem}}}  # REVIEW: rule:grc-comparative|nom-sg-f (CGCG 5.36, 5.38)
-  - {form: ον, after: {class: comparable, feats: {Degree: Cmp, Gender: Neut}}}  # REVIEW: rule:grc-comparative|sg-n (CGCG 5.36, 5.38)
-  - {form: ος, after: {class: pronominal, feats: {Gender: Masc}}}  # REVIEW: rule:grc-pronominal|nom-sg-m (CGCG 7.10 (αὐτός, αὐτή, αὐτό; ἄλλος, ἄλλο as it), 3.1 (the article on its stem τ-))
-  - {form: η, after: {class: pronominal, feats: {Gender: Fem}}}  # REVIEW: rule:grc-pronominal|nom-sg-f (CGCG 7.10 (αὐτός, αὐτή, αὐτό; ἄλλος, ἄλλο as it), 3.1 (the article on its stem τ-))
-  - {form: ο, after: {class: pronominal, feats: {Gender: Neut}}}  # REVIEW: rule:grc-pronominal|sg-n (CGCG 7.10 (αὐτός, αὐτή, αὐτό; ἄλλος, ἄλλο as it), 3.1 (the article on its stem τ-))
-  - {form: ής, after: {class: sigma-stem, feats: {Gender: 'Fem,Masc'}}}  # REVIEW: rule:grc-sigma-adjective|nom-sg-mf (CGCG 5.28-5.29)
-  - {form: ές, after: {class: sigma-stem, feats: {Gender: Neut}}}  # REVIEW: rule:grc-sigma-adjective|sg-n (CGCG 5.28-5.29)
   - {form: ης, after: {class: sigma-name}}  # REVIEW: rule:grc-sigma-name|nom-sg (CGCG 4.65-4.66)
-  - {form: οῦς, after: {class: contracted, feats: {Gender: Masc}}}  # REVIEW: rule:grc-contracted|nom-sg-m (CGCG 5.5-5.6)
-  - {form: ῆ, after: {class: contracted, feats: {Gender: Fem}}}  # REVIEW: rule:grc-contracted|nom-sg-f (CGCG 5.5-5.6)
-  - {form: οῦν, after: {class: contracted, feats: {Gender: Neut}}}  # REVIEW: rule:grc-contracted|sg-n (CGCG 5.5-5.6)
-  - {form: ος, after: {class: two-ending, feats: {Gender: 'Fem,Masc'}}}  # REVIEW: rule:grc-two-ending|nom-sg-mf (CGCG 5.7-5.8)
-  - {form: ον, after: {class: two-ending, feats: {Gender: Neut}}}  # REVIEW: rule:grc-two-ending|sg-n (CGCG 5.7-5.8)
   - {form: ος, after: {own: {Gender: 'Fem,Masc,Neut'}}, base: {endsIn: '{OS}*ς'}}  # REVIEW: rule:grc-second|nom-sg (CGCG 4.19-4.22)
-  - {form: ος, after: {feats: {Gender: Masc}}, base: {endsIn: '{OS}*ς'}}  # REVIEW: rule:grc-adjective|nom-sg-m (CGCG 5.1-5.3)
-  - {form: η, after: {feats: {Gender: Fem}}, base: {endsIn: '{OS}*ς'}}  # REVIEW: rule:grc-adjective|nom-sg-f (CGCG 5.1-5.3)
-  - {form: ον, after: {feats: {Gender: Neut}}, base: {endsIn: '{OS}*ς'}}  # REVIEW: rule:grc-adjective|sg-n (CGCG 5.1-5.3)
   - {form: η, base: {endsIn: '{FA}*'}}  # REVIEW: rule:grc-first|nom-sg (CGCG 4.3-4.6)
   - {form: ᾰ, base: {ends: ᾰ}}  # REVIEW: rule:grc-first-short|nom-sg (CGCG 4.3-4.5)
   - {form: ης, base: {endsIn: '{FA}*ς'}}  # REVIEW: rule:grc-first-masculine|nom-sg (CGCG 4.8-4.12)
   - {form: ον, base: {endsIn: '{OS}*ν'}}  # REVIEW: rule:grc-second-neuter|sg (CGCG 4.24)
   - {form: '', after: {own: {Gender: 'Fem,Masc'}}}  # REVIEW: the lemma where no declension takes the word (its citation form, as before)
-  - {form: '', after: {feats: {Gender: Masc}}}  # REVIEW: the lemma where no declension takes the word (its citation form, as before)
-  - {none: true, after: {feats: {Gender: 'Fem,Neut'}}}  # REVIEW: the lemma where no declension takes the word (its citation form, as before)
+- id: lexeme:np.dir
+  realises: {Case: 'Acc,Nom,Voc', Gender: Neut, Number: Plur}
+  'on': {at: after, pos: [ADJ, DET, PRON], outside: [Degree], or: [{pos: [VERB], has: {VerbForm: Part}}]}
+  gloss: {en: 'several, neuter, as subject, as object and when called: -ᾰ (τὰ σοφὰ τέκνα)'}
+  allomorphs:
+  - {form: οντᾰ, after: {pos: VERB}, base: {ends: ω}}  # REVIEW: the present active participle (CGCG 11.15, 5.17-5.18: παιδεύων, -οντος; παιδεύουσα)
+  - {none: true, after: {class: third}}  # REVIEW: rule:grc-third held and gave nothing here (CGCG 4.31-4.35)
+  - {form: ᾰ, after: {endsIn: τερ}}  # REVIEW: rule:grc-comparative|pl-n (CGCG 5.36, 5.38)
+  - {form: ᾰ, after: {class: pronominal}}  # REVIEW: rule:grc-pronominal|pl-n (CGCG 7.10 (αὐτός, αὐτή, αὐτό; ἄλλος, ἄλλο as it), 3.1 (the article on its stem τ-))
+  - {form: ῆ, after: {class: sigma-stem}}  # REVIEW: rule:grc-sigma-adjective|pl-n (CGCG 5.28-5.29)
+  - {form: ᾶ, after: {class: contracted}}  # REVIEW: rule:grc-contracted|pl-n (CGCG 5.5-5.6)
+  - {form: ᾰ, after: {class: two-ending}}  # REVIEW: rule:grc-two-ending|pl-n (CGCG 5.7-5.8)
+  - {form: ᾰ, base: {endsIn: '{OS}*ς'}}  # REVIEW: rule:grc-adjective|pl-n (CGCG 5.1-5.3)
+- id: lexeme:ns.dir
+  realises: {Case: 'Acc,Nom,Voc', Gender: Neut, Number: Sing}
+  'on': {at: after, pos: [ADJ, DET, PRON], outside: [Degree], or: [{pos: [VERB], has: {VerbForm: Part}}]}
+  gloss: {en: 'one, neuter, as subject, as object and when called: -ον, -ο (τὸ σοφὸν τέκνον)'}
+  allomorphs:
+  - {form: ον, after: {pos: VERB}, base: {ends: ω}}  # REVIEW: the present active participle (CGCG 11.15, 5.17-5.18: παιδεύων, -οντος; παιδεύουσα)
+  - {none: true, after: {class: third}}  # REVIEW: rule:grc-third held and gave nothing here (CGCG 4.31-4.35)
+  - {form: ον, after: {endsIn: τερ}}  # REVIEW: rule:grc-comparative|sg-n (CGCG 5.36, 5.38)
+  - {form: ο, after: {class: pronominal}}  # REVIEW: rule:grc-pronominal|sg-n (CGCG 7.10 (αὐτός, αὐτή, αὐτό; ἄλλος, ἄλλο as it), 3.1 (the article on its stem τ-))
+  - {form: ές, after: {class: sigma-stem}}  # REVIEW: rule:grc-sigma-adjective|sg-n (CGCG 5.28-5.29)
+  - {form: οῦν, after: {class: contracted}}  # REVIEW: rule:grc-contracted|sg-n (CGCG 5.5-5.6)
+  - {form: ον, after: {class: two-ending}}  # REVIEW: rule:grc-two-ending|sg-n (CGCG 5.7-5.8)
+  - {form: ον, base: {endsIn: '{OS}*ς'}}  # REVIEW: rule:grc-adjective|sg-n (CGCG 5.1-5.3)
 - id: lexeme:nyn
   pos: ADV
   gloss: {en: now}
@@ -1867,7 +1994,7 @@ lexemes:
   forms:
   - {feats: {Case: 'Acc,Dat,Gen', Number: Sing}, stem: τῐ́ν, status: listed, statement: {author: 'llm:claude@grc-tis-687', status: draft}}  # REVIEW: CGCG 7.24, τίνος
   - {feats: {Number: Plur}, stem: τῐ́ν, status: listed, statement: {author: 'llm:claude@grc-tis-687', status: draft}}  # REVIEW: CGCG 7.24, τίνες
-  - {feats: {Case: 'Acc,Nom', Gender: Neut, Number: Plur}, form: τῐ́νᾰ, status: listed, statement: {author: 'llm:claude@grc-tis-687', status: draft}}  # REVIEW: CGCG 7.24, the neuter plural τίνα
+  - {feats: {Case: 'Acc,Nom,Voc', Gender: Neut, Number: Plur}, form: τῐ́νᾰ, status: listed, statement: {author: 'llm:claude@grc-tis-687', status: draft}}  # REVIEW: CGCG 7.24, the neuter plural τίνα
   - {feats: {Case: 'Acc,Nom,Voc', Gender: Neut, Number: Sing}, form: τῐ́, status: listed, statement: {author: 'llm:claude@grc-rules-v1', status: draft}}  # CGCG 7.24: the neuter nominative and accusative, as the indefinite's τι
 - id: lexeme:tis.indef
   pos: PRON
@@ -1880,7 +2007,7 @@ lexemes:
   forms:
   - {feats: {Case: 'Acc,Dat,Gen', Number: Sing}, stem: τῐ̀ν, status: listed, statement: {author: 'llm:claude@grc-tis-339', status: draft}}  # REVIEW: CGCG 7.24, τινός (#339)
   - {feats: {Number: Plur}, stem: τῐ̀ν, status: listed, statement: {author: 'llm:claude@grc-tis-339', status: draft}}  # REVIEW: CGCG 7.24, τινές
-  - {feats: {Case: 'Acc,Nom', Gender: Neut, Number: Plur}, form: τῐνᾰ̀, status: listed, statement: {author: 'llm:claude@grc-tis-339', status: draft}}  # REVIEW: CGCG 7.24, the neuter plural τινά
+  - {feats: {Case: 'Acc,Nom,Voc', Gender: Neut, Number: Plur}, form: τῐνᾰ̀, status: listed, statement: {author: 'llm:claude@grc-tis-339', status: draft}}  # REVIEW: CGCG 7.24, the neuter plural τινά
   - {feats: {Case: 'Acc,Nom,Voc', Gender: Neut, Number: Sing}, form: τῐ̀, status: listed, statement: {author: 'llm:claude@grc-rules-v1', status: draft}}
 - id: lexeme:trapeza
   pos: NOUN
@@ -1907,30 +2034,13 @@ lexemes:
   - {form: ''}  # REVIEW: the pronoun's listed forms hold the case (the owner, 2026-12-08: pronouns merge their case)
 - id: lexeme:voc.sg
   realises: {Case: Voc, Number: Sing}
-  'on': {at: after, pos: [NOUN, PROPN], outside: [Gender, Degree], or: [{pos: [VERB], has: {VerbForm: Part}, needs: [Gender]}, {pos: [ADJ, DET, PRON], needs: [Gender]}]}
+  'on': {at: after, pos: [NOUN, PROPN], outside: [Gender]}
   gloss: {en: 'calling one: its ending (ὦ ἄδελφε, Σώκρατες)'}
   allomorphs:
-  - {form: ων, after: {pos: VERB, feats: {VerbForm: Part, Gender: 'Masc'}}, base: {ends: ω}}  # REVIEW: the present active participle (CGCG 11.15, 5.17-5.18: παιδεύων, -οντος; παιδεύουσα)
-  - {form: ουσᾰ, after: {pos: VERB, feats: {VerbForm: Part, Gender: 'Fem'}}, base: {ends: ω}}  # REVIEW: the present active participle (CGCG 11.15, 5.17-5.18: παιδεύων, -οντος; παιδεύουσα)
   - {form: '', after: {class: third}}  # REVIEW: rule:grc-third|voc-sg (CGCG 4.31-4.35)
   - {form: '', after: {class: third-neuter}}  # REVIEW: rule:grc-third-neuter|sg (CGCG 4.40 (πρᾶγμα), 4.65 (γένος))
-  - {form: ε, after: {class: comparable, feats: {Degree: Cmp, Gender: Masc}}}  # REVIEW: rule:grc-comparative|voc-sg-m (CGCG 5.36, 5.38)
-  - {form: η, after: {class: comparable, feats: {Degree: Cmp, Gender: Fem}}}  # REVIEW: rule:grc-comparative|nom-sg-f (CGCG 5.36, 5.38)
-  - {form: ον, after: {class: comparable, feats: {Degree: Cmp, Gender: Neut}}}  # REVIEW: rule:grc-comparative|sg-n (CGCG 5.36, 5.38)
-  - {form: ε, after: {class: pronominal, feats: {Gender: Masc}}}  # REVIEW: rule:grc-pronominal|voc-sg-m (CGCG 7.10 (αὐτός, αὐτή, αὐτό; ἄλλος, ἄλλο as it), 3.1 (the article on its stem τ-))
-  - {form: η, after: {class: pronominal, feats: {Gender: Fem}}}  # REVIEW: rule:grc-pronominal|nom-sg-f (CGCG 7.10 (αὐτός, αὐτή, αὐτό; ἄλλος, ἄλλο as it), 3.1 (the article on its stem τ-))
-  - {form: ο, after: {class: pronominal, feats: {Gender: Neut}}}  # REVIEW: rule:grc-pronominal|sg-n (CGCG 7.10 (αὐτός, αὐτή, αὐτό; ἄλλος, ἄλλο as it), 3.1 (the article on its stem τ-))
-  - {form: ές, after: {class: sigma-stem, feats: {Gender: 'Fem,Masc,Neut'}}}  # REVIEW: rule:grc-sigma-adjective|voc-sg-mf,sg-n (CGCG 5.28-5.29)
   - {form: ες, after: {class: sigma-name}}  # REVIEW: rule:grc-sigma-name|voc-sg (CGCG 4.65-4.66)
-  - {form: οῦς, after: {class: contracted, feats: {Gender: Masc}}}  # REVIEW: rule:grc-contracted|nom-sg-m (CGCG 5.5-5.6)
-  - {form: ῆ, after: {class: contracted, feats: {Gender: Fem}}}  # REVIEW: rule:grc-contracted|nom-sg-f (CGCG 5.5-5.6)
-  - {form: οῦν, after: {class: contracted, feats: {Gender: Neut}}}  # REVIEW: rule:grc-contracted|sg-n (CGCG 5.5-5.6)
-  - {form: ε, after: {class: two-ending, feats: {Gender: 'Fem,Masc'}}}  # REVIEW: rule:grc-two-ending|voc-sg-mf (CGCG 5.7-5.8)
-  - {form: ον, after: {class: two-ending, feats: {Gender: Neut}}}  # REVIEW: rule:grc-two-ending|sg-n (CGCG 5.7-5.8)
   - {form: ε, after: {own: {Gender: 'Fem,Masc,Neut'}}, base: {endsIn: '{OS}*ς'}}  # REVIEW: rule:grc-second|voc-sg (CGCG 4.19-4.22)
-  - {form: ε, after: {feats: {Gender: Masc}}, base: {endsIn: '{OS}*ς'}}  # REVIEW: rule:grc-adjective|voc-sg-m (CGCG 5.1-5.3)
-  - {form: η, after: {feats: {Gender: Fem}}, base: {endsIn: '{OS}*ς'}}  # REVIEW: rule:grc-adjective|nom-sg-f (CGCG 5.1-5.3)
-  - {form: ον, after: {feats: {Gender: Neut}}, base: {endsIn: '{OS}*ς'}}  # REVIEW: rule:grc-adjective|sg-n (CGCG 5.1-5.3)
   - {form: η, base: {endsIn: '{FA}*'}}  # REVIEW: rule:grc-first|nom-sg (CGCG 4.3-4.6)
   - {form: ᾰ, base: {ends: ᾰ}}  # REVIEW: rule:grc-first-short|nom-sg (CGCG 4.3-4.5)
   - {form: η, base: {endsIn: '{FA}*ς'}}  # REVIEW: rule:grc-first-masculine|voc-sg (CGCG 4.8-4.12)

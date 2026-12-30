@@ -12331,10 +12331,7 @@
       "lexeme": "lexeme:cmp"
      },
      {
-      "lexeme": "lexeme:masc"
-     },
-     {
-      "lexeme": "lexeme:nom.sg"
+      "lexeme": "lexeme:ms.nom"
      }
     ]
    },
@@ -12379,10 +12376,7 @@
       "lexeme": "lexeme:cmp"
      },
      {
-      "lexeme": "lexeme:masc"
-     },
-     {
-      "lexeme": "lexeme:nom.sg"
+      "lexeme": "lexeme:ms.nom"
      }
     ]
    },
@@ -12427,10 +12421,7 @@
       "lexeme": "lexeme:cmp"
      },
      {
-      "lexeme": "lexeme:masc"
-     },
-     {
-      "lexeme": "lexeme:voc.sg"
+      "lexeme": "lexeme:ms.voc"
      }
     ]
    },
@@ -12475,10 +12466,7 @@
       "lexeme": "lexeme:cmp"
      },
      {
-      "lexeme": "lexeme:masc"
-     },
-     {
-      "lexeme": "lexeme:acc.sg"
+      "lexeme": "lexeme:ms.acc"
      }
     ]
    },
@@ -12523,10 +12511,7 @@
       "lexeme": "lexeme:cmp"
      },
      {
-      "lexeme": "lexeme:masc"
-     },
-     {
-      "lexeme": "lexeme:gen.sg"
+      "lexeme": "lexeme:mn.gen"
      }
     ]
    },
@@ -12547,7 +12532,7 @@
      ],
      "feats": {
       "Degree": "Cmp",
-      "Gender": "Masc",
+      "Gender": "Masc,Neut",
       "Case": "Gen",
       "Number": "Sing"
      },
@@ -12571,10 +12556,7 @@
       "lexeme": "lexeme:cmp"
      },
      {
-      "lexeme": "lexeme:masc"
-     },
-     {
-      "lexeme": "lexeme:dat.sg"
+      "lexeme": "lexeme:mn.dat"
      }
     ]
    },
@@ -12595,7 +12577,7 @@
      ],
      "feats": {
       "Degree": "Cmp",
-      "Gender": "Masc",
+      "Gender": "Masc,Neut",
       "Case": "Dat",
       "Number": "Sing"
      },
@@ -12619,10 +12601,7 @@
       "lexeme": "lexeme:cmp"
      },
      {
-      "lexeme": "lexeme:masc"
-     },
-     {
-      "lexeme": "lexeme:nom.pl"
+      "lexeme": "lexeme:mp.nom"
      }
     ]
    },
@@ -12667,10 +12646,7 @@
       "lexeme": "lexeme:cmp"
      },
      {
-      "lexeme": "lexeme:masc"
-     },
-     {
-      "lexeme": "lexeme:acc.pl"
+      "lexeme": "lexeme:mp.acc"
      }
     ]
    },
@@ -12715,10 +12691,7 @@
       "lexeme": "lexeme:cmp"
      },
      {
-      "lexeme": "lexeme:masc"
-     },
-     {
-      "lexeme": "lexeme:dat.pl"
+      "lexeme": "lexeme:mnp.dat"
      }
     ]
    },
@@ -12739,7 +12712,7 @@
      ],
      "feats": {
       "Degree": "Cmp",
-      "Gender": "Masc",
+      "Gender": "Masc,Neut",
       "Case": "Dat",
       "Number": "Plur"
      },
@@ -12763,10 +12736,7 @@
       "lexeme": "lexeme:cmp"
      },
      {
-      "lexeme": "lexeme:masc"
-     },
-     {
-      "lexeme": "lexeme:gen.pl"
+      "lexeme": "lexeme:mnp.gen"
      }
     ]
    },
@@ -12787,7 +12757,7 @@
      ],
      "feats": {
       "Degree": "Cmp",
-      "Gender": "Masc",
+      "Gender": "Masc,Neut",
       "Case": "Gen",
       "Number": "Plur"
      },
@@ -12811,10 +12781,7 @@
       "lexeme": "lexeme:cmp"
      },
      {
-      "lexeme": "lexeme:fem"
-     },
-     {
-      "lexeme": "lexeme:nom.sg"
+      "lexeme": "lexeme:fs.nom"
      }
     ]
    },
@@ -12863,10 +12830,7 @@
       "lexeme": "lexeme:cmp"
      },
      {
-      "lexeme": "lexeme:fem"
-     },
-     {
-      "lexeme": "lexeme:gen.sg"
+      "lexeme": "lexeme:fs.gen"
      }
     ]
    },
@@ -12915,10 +12879,7 @@
       "lexeme": "lexeme:cmp"
      },
      {
-      "lexeme": "lexeme:fem"
-     },
-     {
-      "lexeme": "lexeme:dat.sg"
+      "lexeme": "lexeme:fs.dat"
      }
     ]
    },
@@ -12967,10 +12928,7 @@
       "lexeme": "lexeme:cmp"
      },
      {
-      "lexeme": "lexeme:fem"
-     },
-     {
-      "lexeme": "lexeme:acc.sg"
+      "lexeme": "lexeme:fs.acc"
      }
     ]
    },
@@ -13019,10 +12977,7 @@
       "lexeme": "lexeme:cmp"
      },
      {
-      "lexeme": "lexeme:fem"
-     },
-     {
-      "lexeme": "lexeme:nom.pl"
+      "lexeme": "lexeme:fp.nom"
      }
     ]
    },
@@ -13067,10 +13022,7 @@
       "lexeme": "lexeme:cmp"
      },
      {
-      "lexeme": "lexeme:fem"
-     },
-     {
-      "lexeme": "lexeme:dat.pl"
+      "lexeme": "lexeme:fp.dat"
      }
     ]
    },
@@ -13115,10 +13067,7 @@
       "lexeme": "lexeme:cmp"
      },
      {
-      "lexeme": "lexeme:fem"
-     },
-     {
-      "lexeme": "lexeme:acc.pl"
+      "lexeme": "lexeme:fp.acc"
      }
     ]
    },
@@ -13163,10 +13112,7 @@
       "lexeme": "lexeme:cmp"
      },
      {
-      "lexeme": "lexeme:neut"
-     },
-     {
-      "lexeme": "lexeme:acc.sg"
+      "lexeme": "lexeme:ns.dir"
      }
     ]
    },
@@ -13188,7 +13134,7 @@
      "feats": {
       "Degree": "Cmp",
       "Gender": "Neut",
-      "Case": "Acc",
+      "Case": "Acc,Nom,Voc",
       "Number": "Sing"
      },
      "inflected": true
@@ -13211,10 +13157,7 @@
       "lexeme": "lexeme:cmp"
      },
      {
-      "lexeme": "lexeme:neut"
-     },
-     {
-      "lexeme": "lexeme:acc.pl"
+      "lexeme": "lexeme:np.dir"
      }
     ]
    },
@@ -13236,7 +13179,7 @@
      "feats": {
       "Degree": "Cmp",
       "Gender": "Neut",
-      "Case": "Acc",
+      "Case": "Acc,Nom,Voc",
       "Number": "Plur"
      },
      "inflected": true
@@ -13256,10 +13199,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:masc"
-     },
-     {
-      "lexeme": "lexeme:nom.sg"
+      "lexeme": "lexeme:ms.nom"
      }
     ]
    },
@@ -13292,10 +13232,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:masc"
-     },
-     {
-      "lexeme": "lexeme:voc.sg"
+      "lexeme": "lexeme:ms.voc"
      }
     ]
    },
@@ -13327,10 +13264,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:masc"
-     },
-     {
-      "lexeme": "lexeme:acc.sg"
+      "lexeme": "lexeme:ms.acc"
      }
     ]
    },
@@ -13368,10 +13302,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:masc"
-     },
-     {
-      "lexeme": "lexeme:gen.sg"
+      "lexeme": "lexeme:mn.gen"
      }
     ]
    },
@@ -13388,7 +13319,7 @@
      ],
      "listed": "lexeme:ho|stem:τ",
      "feats": {
-      "Gender": "Masc",
+      "Gender": "Masc,Neut",
       "Case": "Gen",
       "Number": "Sing"
      },
@@ -13409,10 +13340,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:neut"
-     },
-     {
-      "lexeme": "lexeme:dat.sg"
+      "lexeme": "lexeme:mn.dat"
      }
     ]
    },
@@ -13429,7 +13357,7 @@
      ],
      "listed": "lexeme:ho|stem:τ",
      "feats": {
-      "Gender": "Neut",
+      "Gender": "Masc,Neut",
       "Case": "Dat",
       "Number": "Sing"
      },
@@ -13450,10 +13378,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:masc"
-     },
-     {
-      "lexeme": "lexeme:nom.pl"
+      "lexeme": "lexeme:mp.nom"
      }
     ]
    },
@@ -13485,10 +13410,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:masc"
-     },
-     {
-      "lexeme": "lexeme:acc.pl"
+      "lexeme": "lexeme:mp.acc"
      }
     ]
    },
@@ -13520,10 +13442,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:neut"
-     },
-     {
-      "lexeme": "lexeme:dat.pl"
+      "lexeme": "lexeme:mnp.dat"
      }
     ]
    },
@@ -13540,7 +13459,7 @@
      ],
      "listed": "lexeme:ho|stem:τ",
      "feats": {
-      "Gender": "Neut",
+      "Gender": "Masc,Neut",
       "Case": "Dat",
       "Number": "Plur"
      },
@@ -13561,10 +13480,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:masc"
-     },
-     {
-      "lexeme": "lexeme:gen.pl"
+      "lexeme": "lexeme:mnp.gen"
      }
     ]
    },
@@ -13581,7 +13497,7 @@
      ],
      "listed": "lexeme:ho|stem:τ",
      "feats": {
-      "Gender": "Masc",
+      "Gender": "Masc,Neut",
       "Case": "Gen",
       "Number": "Plur"
      },
@@ -13602,10 +13518,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:fem"
-     },
-     {
-      "lexeme": "lexeme:nom.sg"
+      "lexeme": "lexeme:fs.nom"
      }
     ]
    },
@@ -13637,10 +13550,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:fem"
-     },
-     {
-      "lexeme": "lexeme:gen.sg"
+      "lexeme": "lexeme:fs.gen"
      }
     ]
    },
@@ -13678,10 +13588,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:fem"
-     },
-     {
-      "lexeme": "lexeme:dat.sg"
+      "lexeme": "lexeme:fs.dat"
      }
     ]
    },
@@ -13719,10 +13626,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:fem"
-     },
-     {
-      "lexeme": "lexeme:acc.sg"
+      "lexeme": "lexeme:fs.acc"
      }
     ]
    },
@@ -13760,10 +13664,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:fem"
-     },
-     {
-      "lexeme": "lexeme:nom.pl"
+      "lexeme": "lexeme:fp.nom"
      }
     ]
    },
@@ -13795,10 +13696,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:fem"
-     },
-     {
-      "lexeme": "lexeme:dat.pl"
+      "lexeme": "lexeme:fp.dat"
      }
     ]
    },
@@ -13830,10 +13728,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:fem"
-     },
-     {
-      "lexeme": "lexeme:acc.pl"
+      "lexeme": "lexeme:fp.acc"
      }
     ]
    },
@@ -13865,10 +13760,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:neut"
-     },
-     {
-      "lexeme": "lexeme:dir.sg"
+      "lexeme": "lexeme:ns.dir"
      }
     ]
    },
@@ -13906,10 +13798,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:neut"
-     },
-     {
-      "lexeme": "lexeme:dir.pl"
+      "lexeme": "lexeme:np.dir"
      }
     ]
    },
@@ -13927,7 +13816,7 @@
      "listed": "lexeme:ho|stem:τ",
      "feats": {
       "Gender": "Neut",
-      "Case": "Acc,Nom",
+      "Case": "Acc,Nom,Voc",
       "Number": "Plur"
      },
      "inflected": true
@@ -13947,10 +13836,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:masc"
-     },
-     {
-      "lexeme": "lexeme:nom.sg"
+      "lexeme": "lexeme:ms.nom"
      }
     ]
    },
@@ -13982,10 +13868,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:fem"
-     },
-     {
-      "lexeme": "lexeme:voc.sg"
+      "lexeme": "lexeme:fs.voc"
      }
     ]
    },
@@ -14017,10 +13900,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:fem"
-     },
-     {
-      "lexeme": "lexeme:acc.sg"
+      "lexeme": "lexeme:fs.acc"
      }
     ]
    },
@@ -14052,10 +13932,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:fem"
-     },
-     {
-      "lexeme": "lexeme:gen.sg"
+      "lexeme": "lexeme:fs.gen"
      }
     ]
    },
@@ -14087,10 +13964,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:fem"
-     },
-     {
-      "lexeme": "lexeme:dat.sg"
+      "lexeme": "lexeme:fs.dat"
      }
     ]
    },
@@ -14122,10 +13996,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:fem"
-     },
-     {
-      "lexeme": "lexeme:nom.pl"
+      "lexeme": "lexeme:fp.nom"
      }
     ]
    },
@@ -14157,10 +14028,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:fem"
-     },
-     {
-      "lexeme": "lexeme:acc.pl"
+      "lexeme": "lexeme:fp.acc"
      }
     ]
    },
@@ -14192,10 +14060,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:fem"
-     },
-     {
-      "lexeme": "lexeme:gen.pl"
+      "lexeme": "lexeme:fp.gen"
      }
     ]
    },
@@ -14227,10 +14092,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:fem"
-     },
-     {
-      "lexeme": "lexeme:dat.pl"
+      "lexeme": "lexeme:fp.dat"
      }
     ]
    },
@@ -14262,10 +14124,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:neut"
-     },
-     {
-      "lexeme": "lexeme:acc.sg"
+      "lexeme": "lexeme:ns.dir"
      }
     ]
    },
@@ -14277,7 +14136,7 @@
      "steps": [],
      "feats": {
       "Gender": "Neut",
-      "Case": "Acc",
+      "Case": "Acc,Nom,Voc",
       "Number": "Sing"
      },
      "inflected": true
@@ -14297,10 +14156,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:neut"
-     },
-     {
-      "lexeme": "lexeme:acc.pl"
+      "lexeme": "lexeme:np.dir"
      }
     ]
    },
@@ -14312,7 +14168,7 @@
      "steps": [],
      "feats": {
       "Gender": "Neut",
-      "Case": "Acc",
+      "Case": "Acc,Nom,Voc",
       "Number": "Plur"
      },
      "inflected": true
@@ -14497,10 +14353,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:masc"
-     },
-     {
-      "lexeme": "lexeme:nom.sg"
+      "lexeme": "lexeme:ms.nom"
      }
     ]
    },
@@ -14532,10 +14385,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:masc"
-     },
-     {
-      "lexeme": "lexeme:acc.sg"
+      "lexeme": "lexeme:ms.acc"
      }
     ]
    },
@@ -14567,10 +14417,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:masc"
-     },
-     {
-      "lexeme": "lexeme:gen.sg"
+      "lexeme": "lexeme:mn.gen"
      }
     ]
    },
@@ -14581,7 +14428,7 @@
      "status": "given",
      "steps": [],
      "feats": {
-      "Gender": "Masc",
+      "Gender": "Masc,Neut",
       "Case": "Gen",
       "Number": "Sing"
      },
@@ -14602,10 +14449,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:masc"
-     },
-     {
-      "lexeme": "lexeme:dat.sg"
+      "lexeme": "lexeme:mn.dat"
      }
     ]
    },
@@ -14616,7 +14460,7 @@
      "status": "given",
      "steps": [],
      "feats": {
-      "Gender": "Masc",
+      "Gender": "Masc,Neut",
       "Case": "Dat",
       "Number": "Sing"
      },
@@ -14637,10 +14481,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:masc"
-     },
-     {
-      "lexeme": "lexeme:nom.pl"
+      "lexeme": "lexeme:mp.nom"
      }
     ]
    },
@@ -14672,10 +14513,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:masc"
-     },
-     {
-      "lexeme": "lexeme:acc.pl"
+      "lexeme": "lexeme:mp.acc"
      }
     ]
    },
@@ -14707,10 +14545,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:masc"
-     },
-     {
-      "lexeme": "lexeme:dat.pl"
+      "lexeme": "lexeme:mnp.dat"
      }
     ]
    },
@@ -14721,7 +14556,7 @@
      "status": "given",
      "steps": [],
      "feats": {
-      "Gender": "Masc",
+      "Gender": "Masc,Neut",
       "Case": "Dat",
       "Number": "Plur"
      },
@@ -14742,10 +14577,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:fem"
-     },
-     {
-      "lexeme": "lexeme:gen.pl"
+      "lexeme": "lexeme:fp.gen"
      }
     ]
    },
@@ -14777,10 +14609,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:fem"
-     },
-     {
-      "lexeme": "lexeme:nom.sg"
+      "lexeme": "lexeme:fs.nom"
      }
     ]
    },
@@ -14812,10 +14641,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:fem"
-     },
-     {
-      "lexeme": "lexeme:gen.sg"
+      "lexeme": "lexeme:fs.gen"
      }
     ]
    },
@@ -14847,10 +14673,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:fem"
-     },
-     {
-      "lexeme": "lexeme:dat.sg"
+      "lexeme": "lexeme:fs.dat"
      }
     ]
    },
@@ -14882,10 +14705,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:fem"
-     },
-     {
-      "lexeme": "lexeme:acc.sg"
+      "lexeme": "lexeme:fs.acc"
      }
     ]
    },
@@ -14917,10 +14737,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:fem"
-     },
-     {
-      "lexeme": "lexeme:nom.pl"
+      "lexeme": "lexeme:fp.nom"
      }
     ]
    },
@@ -14952,10 +14769,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:fem"
-     },
-     {
-      "lexeme": "lexeme:dat.pl"
+      "lexeme": "lexeme:fp.dat"
      }
     ]
    },
@@ -14987,10 +14801,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:fem"
-     },
-     {
-      "lexeme": "lexeme:acc.pl"
+      "lexeme": "lexeme:fp.acc"
      }
     ]
    },
@@ -15022,10 +14833,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:neut"
-     },
-     {
-      "lexeme": "lexeme:dir.sg"
+      "lexeme": "lexeme:ns.dir"
      }
     ]
    },
@@ -15057,10 +14865,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:neut"
-     },
-     {
-      "lexeme": "lexeme:acc.pl"
+      "lexeme": "lexeme:np.dir"
      }
     ]
    },
@@ -15072,7 +14877,7 @@
      "steps": [],
      "feats": {
       "Gender": "Neut",
-      "Case": "Acc",
+      "Case": "Acc,Nom,Voc",
       "Number": "Plur"
      },
      "inflected": true
@@ -15092,10 +14897,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:masc"
-     },
-     {
-      "lexeme": "lexeme:nom.sg"
+      "lexeme": "lexeme:ms.nom"
      }
     ]
    },
@@ -15127,10 +14929,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:fem"
-     },
-     {
-      "lexeme": "lexeme:voc.sg"
+      "lexeme": "lexeme:fs.voc"
      }
     ]
    },
@@ -15162,10 +14961,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:fem"
-     },
-     {
-      "lexeme": "lexeme:acc.sg"
+      "lexeme": "lexeme:fs.acc"
      }
     ]
    },
@@ -15197,10 +14993,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:fem"
-     },
-     {
-      "lexeme": "lexeme:gen.sg"
+      "lexeme": "lexeme:fs.gen"
      }
     ]
    },
@@ -15237,10 +15030,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:fem"
-     },
-     {
-      "lexeme": "lexeme:dat.sg"
+      "lexeme": "lexeme:fs.dat"
      }
     ]
    },
@@ -15277,10 +15067,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:fem"
-     },
-     {
-      "lexeme": "lexeme:nom.pl"
+      "lexeme": "lexeme:fp.nom"
      }
     ]
    },
@@ -15312,10 +15099,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:fem"
-     },
-     {
-      "lexeme": "lexeme:acc.pl"
+      "lexeme": "lexeme:fp.acc"
      }
     ]
    },
@@ -15352,10 +15136,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:fem"
-     },
-     {
-      "lexeme": "lexeme:dat.pl"
+      "lexeme": "lexeme:fp.dat"
      }
     ]
    },
@@ -15392,10 +15173,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:fem"
-     },
-     {
-      "lexeme": "lexeme:gen.pl"
+      "lexeme": "lexeme:fp.gen"
      }
     ]
    },
@@ -15432,10 +15210,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:neut"
-     },
-     {
-      "lexeme": "lexeme:acc.sg"
+      "lexeme": "lexeme:ns.dir"
      }
     ]
    },
@@ -15447,7 +15222,7 @@
      "steps": [],
      "feats": {
       "Gender": "Neut",
-      "Case": "Acc",
+      "Case": "Acc,Nom,Voc",
       "Number": "Sing"
      },
      "inflected": true
@@ -15467,10 +15242,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:neut"
-     },
-     {
-      "lexeme": "lexeme:acc.pl"
+      "lexeme": "lexeme:np.dir"
      }
     ]
    },
@@ -15482,7 +15254,7 @@
      "steps": [],
      "feats": {
       "Gender": "Neut",
-      "Case": "Acc",
+      "Case": "Acc,Nom,Voc",
       "Number": "Plur"
      },
      "inflected": true
@@ -15502,10 +15274,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:masc"
-     },
-     {
-      "lexeme": "lexeme:nom.sg"
+      "lexeme": "lexeme:ms.nom"
      }
     ]
    },
@@ -15537,10 +15306,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:masc"
-     },
-     {
-      "lexeme": "lexeme:voc.sg"
+      "lexeme": "lexeme:ms.voc"
      }
     ]
    },
@@ -15572,10 +15338,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:masc"
-     },
-     {
-      "lexeme": "lexeme:acc.sg"
+      "lexeme": "lexeme:ms.acc"
      }
     ]
    },
@@ -15607,10 +15370,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:masc"
-     },
-     {
-      "lexeme": "lexeme:gen.sg"
+      "lexeme": "lexeme:mn.gen"
      }
     ]
    },
@@ -15626,7 +15386,7 @@
       }
      ],
      "feats": {
-      "Gender": "Masc",
+      "Gender": "Masc,Neut",
       "Case": "Gen",
       "Number": "Sing"
      },
@@ -15647,10 +15407,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:masc"
-     },
-     {
-      "lexeme": "lexeme:dat.sg"
+      "lexeme": "lexeme:mn.dat"
      }
     ]
    },
@@ -15666,7 +15423,7 @@
       }
      ],
      "feats": {
-      "Gender": "Masc",
+      "Gender": "Masc,Neut",
       "Case": "Dat",
       "Number": "Sing"
      },
@@ -15687,10 +15444,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:masc"
-     },
-     {
-      "lexeme": "lexeme:nom.pl"
+      "lexeme": "lexeme:mp.nom"
      }
     ]
    },
@@ -15722,10 +15476,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:masc"
-     },
-     {
-      "lexeme": "lexeme:acc.pl"
+      "lexeme": "lexeme:mp.acc"
      }
     ]
    },
@@ -15762,10 +15513,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:masc"
-     },
-     {
-      "lexeme": "lexeme:dat.pl"
+      "lexeme": "lexeme:mnp.dat"
      }
     ]
    },
@@ -15781,7 +15529,7 @@
       }
      ],
      "feats": {
-      "Gender": "Masc",
+      "Gender": "Masc,Neut",
       "Case": "Dat",
       "Number": "Plur"
      },
@@ -15802,10 +15550,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:fem"
-     },
-     {
-      "lexeme": "lexeme:gen.pl"
+      "lexeme": "lexeme:fp.gen"
      }
     ]
    },
@@ -15842,10 +15587,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:fem"
-     },
-     {
-      "lexeme": "lexeme:nom.sg"
+      "lexeme": "lexeme:fs.nom"
      }
     ]
    },
@@ -15886,10 +15628,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:fem"
-     },
-     {
-      "lexeme": "lexeme:gen.sg"
+      "lexeme": "lexeme:fs.gen"
      }
     ]
    },
@@ -15928,10 +15667,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:fem"
-     },
-     {
-      "lexeme": "lexeme:dat.sg"
+      "lexeme": "lexeme:fs.dat"
      }
     ]
    },
@@ -15964,10 +15700,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:fem"
-     },
-     {
-      "lexeme": "lexeme:acc.sg"
+      "lexeme": "lexeme:fs.acc"
      }
     ]
    },
@@ -16008,10 +15741,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:fem"
-     },
-     {
-      "lexeme": "lexeme:nom.pl"
+      "lexeme": "lexeme:fp.nom"
      }
     ]
    },
@@ -16043,10 +15773,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:fem"
-     },
-     {
-      "lexeme": "lexeme:dat.pl"
+      "lexeme": "lexeme:fp.dat"
      }
     ]
    },
@@ -16083,10 +15810,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:fem"
-     },
-     {
-      "lexeme": "lexeme:acc.pl"
+      "lexeme": "lexeme:fp.acc"
      }
     ]
    },
@@ -16123,10 +15847,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:neut"
-     },
-     {
-      "lexeme": "lexeme:acc.sg"
+      "lexeme": "lexeme:ns.dir"
      }
     ]
    },
@@ -16138,7 +15859,7 @@
      "steps": [],
      "feats": {
       "Gender": "Neut",
-      "Case": "Acc",
+      "Case": "Acc,Nom,Voc",
       "Number": "Sing"
      },
      "inflected": true
@@ -16158,10 +15879,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:neut"
-     },
-     {
-      "lexeme": "lexeme:dir.pl"
+      "lexeme": "lexeme:np.dir"
      }
     ]
    },
@@ -16173,7 +15891,7 @@
      "steps": [],
      "feats": {
       "Gender": "Neut",
-      "Case": "Acc,Nom",
+      "Case": "Acc,Nom,Voc",
       "Number": "Plur"
      },
      "inflected": true
@@ -18067,10 +17785,7 @@
       "lexeme": "lexeme:cmp"
      },
      {
-      "lexeme": "lexeme:masc"
-     },
-     {
-      "lexeme": "lexeme:nom.sg"
+      "lexeme": "lexeme:ms.nom"
      }
     ]
    },
@@ -18153,10 +17868,7 @@
       "lexeme": "lexeme:cmp"
      },
      {
-      "lexeme": "lexeme:masc"
-     },
-     {
-      "lexeme": "lexeme:nom.sg"
+      "lexeme": "lexeme:ms.nom"
      }
     ]
    },
@@ -18324,10 +18036,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:masc"
-     },
-     {
-      "lexeme": "lexeme:gen.sg"
+      "lexeme": "lexeme:mn.gen"
      }
     ]
    },
@@ -18344,7 +18053,7 @@
      ],
      "listed": "lexeme:ho|stem:τ",
      "feats": {
-      "Gender": "Masc",
+      "Gender": "Masc,Neut",
       "Case": "Gen",
       "Number": "Sing"
      },
@@ -19561,10 +19270,7 @@
       "lexeme": "lexeme:ptcp"
      },
      {
-      "lexeme": "lexeme:masc"
-     },
-     {
-      "lexeme": "lexeme:gen.pl"
+      "lexeme": "lexeme:mnp.gen"
      }
     ]
    },
@@ -19585,7 +19291,7 @@
      ],
      "feats": {
       "VerbForm": "Part",
-      "Gender": "Masc",
+      "Gender": "Masc,Neut",
       "Case": "Gen",
       "Number": "Plur"
      },
@@ -19609,10 +19315,7 @@
       "lexeme": "lexeme:ptcp"
      },
      {
-      "lexeme": "lexeme:neut"
-     },
-     {
-      "lexeme": "lexeme:dir.sg"
+      "lexeme": "lexeme:ns.dir"
      }
     ]
    },
@@ -19648,10 +19351,7 @@
       "lexeme": "lexeme:ptcp"
      },
      {
-      "lexeme": "lexeme:masc"
-     },
-     {
-      "lexeme": "lexeme:nom.sg"
+      "lexeme": "lexeme:ms.nom"
      }
     ]
    },
@@ -19687,10 +19387,7 @@
       "lexeme": "lexeme:ptcp"
      },
      {
-      "lexeme": "lexeme:fem"
-     },
-     {
-      "lexeme": "lexeme:gen.sg"
+      "lexeme": "lexeme:fs.gen"
      }
     ]
    },
@@ -19731,10 +19428,7 @@
       "lexeme": "lexeme:ptcp"
      },
      {
-      "lexeme": "lexeme:fem"
-     },
-     {
-      "lexeme": "lexeme:gen.pl"
+      "lexeme": "lexeme:fp.gen"
      }
     ]
    },
@@ -19779,10 +19473,7 @@
       "lexeme": "lexeme:ptcp"
      },
      {
-      "lexeme": "lexeme:fem"
-     },
-     {
-      "lexeme": "lexeme:nom.sg"
+      "lexeme": "lexeme:fs.nom"
      }
     ]
    },
@@ -19823,10 +19514,7 @@
       "lexeme": "lexeme:ptcp"
      },
      {
-      "lexeme": "lexeme:masc"
-     },
-     {
-      "lexeme": "lexeme:nom.sg"
+      "lexeme": "lexeme:ms.nom"
      }
     ]
    },
@@ -20590,10 +20278,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:masc"
-     },
-     {
-      "lexeme": "lexeme:gen.sg"
+      "lexeme": "lexeme:mn.gen"
      }
     ]
    },
@@ -20610,11 +20295,11 @@
      ],
      "listed": "lexeme:tis.indef|stem:τῐ̀ν",
      "allomorphs": [
-      "lexeme:gen.sg|form=ος"
+      "lexeme:mn.gen|after.class=third"
      ],
      "patterns": [
       {
-       "atom": "lexeme:gen.sg|form=ος",
+       "atom": "lexeme:mn.gen|after.class=third",
        "pattern": "after.class=third"
       }
      ],
@@ -20624,18 +20309,14 @@
        "written": true
       },
       {
-       "lexeme": "lexeme:masc",
-       "written": false
-      },
-      {
-       "lexeme": "lexeme:gen.sg",
+       "lexeme": "lexeme:mn.gen",
        "written": true
       }
      ],
      "feats": {
       "Person": "3",
       "PronType": "Ind",
-      "Gender": "Masc",
+      "Gender": "Masc,Neut",
       "Case": "Gen",
       "Number": "Sing"
      },
@@ -20656,10 +20337,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:masc"
-     },
-     {
-      "lexeme": "lexeme:dat.pl"
+      "lexeme": "lexeme:mnp.dat"
      }
     ]
    },
@@ -20680,11 +20358,11 @@
      ],
      "listed": "lexeme:tis.indef|stem:τῐ̀ν",
      "allomorphs": [
-      "lexeme:dat.pl|form=σῐ(ν)"
+      "lexeme:mnp.dat|after.class=third"
      ],
      "patterns": [
       {
-       "atom": "lexeme:dat.pl|form=σῐ(ν)",
+       "atom": "lexeme:mnp.dat|after.class=third",
        "pattern": "after.class=third"
       }
      ],
@@ -20694,18 +20372,14 @@
        "written": true
       },
       {
-       "lexeme": "lexeme:masc",
-       "written": false
-      },
-      {
-       "lexeme": "lexeme:dat.pl",
+       "lexeme": "lexeme:mnp.dat",
        "written": true
       }
      ],
      "feats": {
       "Person": "3",
       "PronType": "Ind",
-      "Gender": "Masc",
+      "Gender": "Masc,Neut",
       "Case": "Dat",
       "Number": "Plur"
      },
@@ -20726,10 +20400,7 @@
       "base": true
      },
      {
-      "lexeme": "lexeme:masc"
-     },
-     {
-      "lexeme": "lexeme:nom.sg"
+      "lexeme": "lexeme:ms.nom"
      }
     ]
    },
@@ -20745,11 +20416,11 @@
       }
      ],
      "allomorphs": [
-      "lexeme:nom.sg|form="
+      "lexeme:ms.nom|form="
      ],
      "patterns": [
       {
-       "atom": "lexeme:nom.sg|form=",
+       "atom": "lexeme:ms.nom|form=",
        "pattern": "after.class=third"
       }
      ],
@@ -20759,11 +20430,7 @@
        "written": true
       },
       {
-       "lexeme": "lexeme:masc",
-       "written": false
-      },
-      {
-       "lexeme": "lexeme:nom.sg",
+       "lexeme": "lexeme:ms.nom",
        "written": false
       }
      ],

@@ -2373,10 +2373,7 @@
          "base": true
         },
         {
-         "lexeme": "lexeme:masc"
-        },
-        {
-         "lexeme": "lexeme:nom.pl"
+         "lexeme": "lexeme:mp.nom"
         }
        ],
        "head": 3,
@@ -2413,10 +2410,7 @@
          "base": true
         },
         {
-         "lexeme": "lexeme:masc"
-        },
-        {
-         "lexeme": "lexeme:nom.sg"
+         "lexeme": "lexeme:ms.nom"
         }
        ],
        "head": 2,
@@ -2510,7 +2504,7 @@
          }
         ],
         "added": [
-         "lexeme:nom.sg",
+         "lexeme:ms.nom",
          "lexeme:1sg"
         ],
         "variants": [
@@ -2591,7 +2585,7 @@
          }
         ],
         "added": [
-         "lexeme:nom.sg",
+         "lexeme:ms.nom",
          "lexeme:2sg"
         ],
         "variants": [
@@ -2680,7 +2674,7 @@
          }
         ],
         "added": [
-         "lexeme:nom.pl",
+         "lexeme:mp.nom",
          "lexeme:1pl"
         ],
         "variants": [
@@ -2729,7 +2723,7 @@
          }
         ],
         "added": [
-         "lexeme:nom.pl",
+         "lexeme:mp.nom",
          "lexeme:2pl"
         ],
         "variants": [

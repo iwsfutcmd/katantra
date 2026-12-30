@@ -95,23 +95,23 @@ Each article is given bare: the merge finds its gender, number and case.
 
 | noun | case | the phrase | the article |
 |---|---|---|---|
-| πατήρ, father (masculine) | nom.sg | <bdi lang="grc">ὁ πατήρ</bdi> | **ho** + masc + nom.sg |
-| πατήρ, father (masculine) | gen.sg | <bdi lang="grc">τοῦ πατρός</bdi> | **ho** + masc + gen.sg |
-| πατήρ, father (masculine) | dat.sg | <bdi lang="grc">τῷ πατρί</bdi> | **ho** + masc + dat.sg |
-| πατήρ, father (masculine) | acc.sg | <bdi lang="grc">τόν πατέρα</bdi> | **ho** + masc + acc.sg |
-| πατήρ, father (masculine) | nom.pl | <bdi lang="grc">οἱ πατέρες</bdi> | **ho** + masc + nom.pl |
-| μήτηρ, mother (feminine) | nom.sg | <bdi lang="grc">ἡ μήτηρ</bdi> | **ho** + fem + nom.sg |
-| μήτηρ, mother (feminine) | gen.sg | <bdi lang="grc">τῆς μητρός</bdi> | **ho** + fem + gen.sg |
-| μήτηρ, mother (feminine) | acc.sg | <bdi lang="grc">τήν μητέρα</bdi> | **ho** + fem + acc.sg |
-| ὁδός, road (feminine in -ος) | nom.sg | <bdi lang="grc">ἡ ὁδός</bdi> | **ho** + fem + nom.sg |
-| ὁδός, road (feminine in -ος) | acc.sg | <bdi lang="grc">τήν ὁδόν</bdi> | **ho** + fem + acc.sg |
-| τέκνον, child (neuter) | dir.sg | <bdi lang="grc">τό τέκνον</bdi> | **ho** + neut + dir.sg |
-| τέκνον, child (neuter) | gen.sg | <bdi lang="grc">τοῦ τέκνου</bdi> | **ho** + neut + gen.sg |
-| τέκνον, child (neuter) | dat.sg | <bdi lang="grc">τῷ τέκνῳ</bdi> | **ho** + neut + dat.sg |
-| τέκνον, child (neuter) | dir.pl | <bdi lang="grc">τά τέκνα</bdi> | **ho** + neut + dir.pl |
-| θάλαττα, sea (feminine) | nom.sg | <bdi lang="grc">ἡ θάλαττα</bdi> | **ho** + fem + nom.sg |
-| θάλαττα, sea (feminine) | gen.sg | <bdi lang="grc">τῆς θαλάττης</bdi> | **ho** + fem + gen.sg |
-| θάλαττα, sea (feminine) | acc.sg | <bdi lang="grc">τήν θάλατταν</bdi> | **ho** + fem + acc.sg |
+| πατήρ, father (masculine) | nom.sg | <bdi lang="grc">ὁ πατήρ</bdi> | **ho** + ms.nom |
+| πατήρ, father (masculine) | gen.sg | <bdi lang="grc">τοῦ πατρός</bdi> | **ho** + mn.gen |
+| πατήρ, father (masculine) | dat.sg | <bdi lang="grc">τῷ πατρί</bdi> | **ho** + mn.dat |
+| πατήρ, father (masculine) | acc.sg | <bdi lang="grc">τόν πατέρα</bdi> | **ho** + ms.acc |
+| πατήρ, father (masculine) | nom.pl | <bdi lang="grc">οἱ πατέρες</bdi> | **ho** + mp.nom |
+| μήτηρ, mother (feminine) | nom.sg | <bdi lang="grc">ἡ μήτηρ</bdi> | **ho** + fs.nom |
+| μήτηρ, mother (feminine) | gen.sg | <bdi lang="grc">τῆς μητρός</bdi> | **ho** + fs.gen |
+| μήτηρ, mother (feminine) | acc.sg | <bdi lang="grc">τήν μητέρα</bdi> | **ho** + fs.acc |
+| ὁδός, road (feminine in -ος) | nom.sg | <bdi lang="grc">ἡ ὁδός</bdi> | **ho** + fs.nom |
+| ὁδός, road (feminine in -ος) | acc.sg | <bdi lang="grc">τήν ὁδόν</bdi> | **ho** + fs.acc |
+| τέκνον, child (neuter) | dir.sg | <bdi lang="grc">τό τέκνον</bdi> | **ho** + ns.dir |
+| τέκνον, child (neuter) | gen.sg | <bdi lang="grc">τοῦ τέκνου</bdi> | **ho** + mn.gen |
+| τέκνον, child (neuter) | dat.sg | <bdi lang="grc">τῷ τέκνῳ</bdi> | **ho** + mn.dat |
+| τέκνον, child (neuter) | dir.pl | <bdi lang="grc">τά τέκνα</bdi> | **ho** + np.dir |
+| θάλαττα, sea (feminine) | nom.sg | <bdi lang="grc">ἡ θάλαττα</bdi> | **ho** + fs.nom |
+| θάλαττα, sea (feminine) | gen.sg | <bdi lang="grc">τῆς θαλάττης</bdi> | **ho** + fs.gen |
+| θάλαττα, sea (feminine) | acc.sg | <bdi lang="grc">τήν θάλατταν</bdi> | **ho** + fs.acc |
 
 ## The adjective and the possessive
 
@@ -152,9 +152,9 @@ Given bare, as the article.
 |---|---|
 | ✗ twice Case (en, oikia) | ἐν with an accusative: ἐν governs the dative. |
 | ✗ twice Case (eis, oikia) | εἰς with a genitive: εἰς governs the accusative. |
-| ✗ twice Gender (fem, pater) | A feminine article before a masculine noun: the article takes its noun's gender. |
-| ✗ twice Number (nom.sg, pater) | A singular article before a plural noun. |
-| ✗ twice Case (acc.sg, pater) | An accusative article before a nominative noun. |
+| ✗ twice Gender (fs.nom, pater) | A feminine article before a masculine noun: the article takes its noun's gender. |
+| ✗ twice Number (ms.nom, pater) | A singular article before a plural noun. |
+| ✗ twice Case (ms.acc, pater) | An accusative article before a nominative noun. |
 | ✗ twice Case (acc.sg, lego) | A subject in the accusative: a subject is nominative. |
 | ✗ twice Case (acc.sg, meter) | An owner in the accusative: an owner is genitive. |
 | ✗ twice Person (1, 2) | Two subjects marking two persons on one verb. |
@@ -176,15 +176,15 @@ sentence's tokens.
 
 | sentence | the words | found | unsettled |
 |---|---|---|---|
-| s.01.16: the verb's ending marks its subject | `tis,masc,nom.sg *eimi,pres,2sg *sy,nom` | 3 → 2 nsubj |  |
+| s.01.16: the verb's ending marks its subject | `tis,ms.nom *eimi,pres,2sg *sy,nom` | 3 → 2 nsubj |  |
 | s.01.22: a pronoun subject before its verb | <bdi lang="grc">ἐγώ εἰμί</bdi> | 1 → 2 nsubj |  |
 | s.10.27: a subject two verbs would take: unsettled | <bdi lang="grc">ἐγώ δέ ὥσπερ οὖν οὐ οἶδα οὐδέ οἴομαι</bdi> | none | 1: 6 nsubj or 8 nsubj |
-| s.02.20: a noun subject, its case and number in one lexeme | `ho,masc,nom.sg *pater,nom.sg *hyios,acc.sg *echo,pres,3sg` | 2 → 4 nsubj, 3 → 4 obj |  |
-| s.08.28: two nominatives beside εἰμί: the one with the article is described | `ho,masc,nom.sg *asklepios,nom.sg *theos,nom.sg *eimi,pres,3sg` | 2 → 4 nsubj, 3 → 4 xcomp |  |
+| s.02.20: a noun subject, its case and number in one lexeme | `ho,ms.nom *pater,nom.sg *hyios,acc.sg *echo,pres,3sg` | 2 → 4 nsubj, 3 → 4 obj |  |
+| s.08.28: two nominatives beside εἰμί: the one with the article is described | `ho,ms.nom *asklepios,nom.sg *theos,nom.sg *eimi,pres,3sg` | 2 → 4 nsubj, 3 → 4 xcomp |  |
 | s.02.11: two nominatives with no article: the name is described | <bdi lang="grc">Ξανθίππη μήτηρ ἐστίν</bdi> | 1 → 3 nsubj, 2 → 3 xcomp |  |
 | s.01.44: two joined by a conjunction: unsettled | <bdi lang="grc">ἡμέρα ἐστίν ἤ νύξ</bdi> | none | 1: 2 nsubj; 4: 2 nsubj |
-| s.10.285: a neuter plural fits both slots of εἰμί and agrees in neither: no predicate | `ho,neut,dir.pl *oikidion,dir.pl entautha *eimi,pres,3sg` | none |  |
-| s.10.43: a nominative beside a neuter's Acc,Nom,Voc: the nominative alone is the subject | `ho,fem,nom.sg *meter,nom.sg ho,neut,dir.sg *paidion,dir.sg *thelazo,aor,3sg` | 2 → 5 nsubj |  |
+| s.10.285: a neuter plural fits both slots of εἰμί and agrees in neither: no predicate | `ho,np.dir *oikidion,dir.pl entautha *eimi,pres,3sg` | none |  |
+| s.10.43: a nominative beside a neuter's Acc,Nom,Voc: the nominative alone is the subject | `ho,fs.nom *meter,nom.sg ho,ns.dir *paidion,dir.sg *thelazo,aor,3sg` | 2 → 5 nsubj |  |
 | frame-obj: the object by its case | <bdi lang="grc">ὁρῶ τήν οἰκίαν</bdi> | 3 → 1 obj |  |
 | frame-dative: whom one tells stands in the dative | <bdi lang="grc">λέγω τῷ πολίτῃ</bdi> | 3 → 1 iobj |  |
 | frame-where: where to, by its preposition | <bdi lang="grc">εἰς Πειραιᾶ κατέβην</bdi> | 2 → 3 obl |  |
@@ -223,6 +223,6 @@ The second column puts each other pronoun in the first word's place (core `swaps
 | <bdi lang="grc">ὑμεῖς Ἕλληνες ἐστέ</bdi>: a noun | <bdi lang="grc">ἐγώ Ἕλλην εἰμί</bdi><br><bdi lang="grc">ἡμεῖς Ἕλληνες ἐσμέν</bdi><br><bdi lang="grc">σύ Ἕλλην εἶ</bdi> |
 | <bdi lang="grc">σύ τίς εἶ</bdi>: a question word | <bdi lang="grc">ἐγώ τίς εἰμί</bdi><br><bdi lang="grc">ἡμεῖς τίνες ἐσμέν</bdi><br><bdi lang="grc">ὑμεῖς τίνες ἐστέ</bdi> |
 | <bdi lang="grc">σύ Κρίτων εἶ</bdi>: a name: never ἡμεῖς or ὑμεῖς | <bdi lang="grc">ἐγώ Κρίτων εἰμί</bdi> |
-| refused: one said of several | ✗ twice Number (nom.sg, eimi) |
-| refused: one asked of several | ✗ twice Number (nom.sg, eimi) |
+| refused: one said of several | ✗ twice Number (ms.nom, eimi) |
+| refused: one asked of several | ✗ twice Number (ms.nom, eimi) |
 | refused: one name said of several | ✗ attach kriton |

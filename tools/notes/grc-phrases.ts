@@ -134,11 +134,11 @@ const how = (w: PhraseRealisedWord | undefined): string => {
 const SUBJECTS = [
   ["*ego,nom", "ἐγώ", "I"],
   ["*sy,nom", "σύ", "you (one)"],
-  ["*autos,masc,nom.sg", "αὐτός", "he (himself)"],
-  ["*houtos,masc,nom.sg", "οὗτος", "this man, he"],
+  ["*autos,ms.nom", "αὐτός", "he (himself)"],
+  ["*houtos,ms.nom", "οὗτος", "this man, he"],
   ["*hemeis,nom", "ἡμεῖς", "we"],
   ["*hymeis,nom", "ὑμεῖς", "you (several)"],
-  ["*houtos,masc,nom.pl", "οὗτοι", "these men, they"],
+  ["*houtos,mp.nom", "οὗτοι", "these men, they"],
   ["*pater,nom.sg", "πατήρ", "father"],
   ["*pais,masc,nom.pl", "παῖδες", "children"],
   ["*paidion,dir.sg", "παιδίον", "baby (neuter)"],
@@ -283,17 +283,17 @@ const refused = [
   ],
   [
     "gender",
-    "*ho,fem,nom.sg>2:det *pater,nom.sg",
+    "*ho,fs.nom>2:det *pater,nom.sg",
     "A feminine article before a masculine noun: the article takes its noun's gender.",
   ],
   [
     "number",
-    "*ho,masc,nom.sg>2:det *pater,nom.pl",
+    "*ho,ms.nom>2:det *pater,nom.pl",
     "A singular article before a plural noun.",
   ],
   [
     "case",
-    "*ho,masc,acc.sg>2:det *pater,nom.sg",
+    "*ho,ms.acc>2:det *pater,nom.sg",
     "An accusative article before a nominative noun.",
   ],
   [
@@ -337,7 +337,7 @@ sentence's tokens.
 const FOUND = [
   [
     "s.01.16",
-    "tis,masc,nom.sg *eimi,pres,2sg *sy,nom",
+    "tis,ms.nom *eimi,pres,2sg *sy,nom",
     "the verb's ending marks its subject",
   ],
   ["s.01.22", "*ego,nom *eimi,pres,1sg", "a pronoun subject before its verb"],
@@ -348,12 +348,12 @@ const FOUND = [
   ],
   [
     "s.02.20",
-    "ho,masc,nom.sg *pater,nom.sg *hyios,acc.sg *echo,pres,3sg",
+    "ho,ms.nom *pater,nom.sg *hyios,acc.sg *echo,pres,3sg",
     "a noun subject, its case and number in one lexeme",
   ],
   [
     "s.08.28",
-    "ho,masc,nom.sg *asklepios,nom.sg *theos,nom.sg *eimi,pres,3sg",
+    "ho,ms.nom *asklepios,nom.sg *theos,nom.sg *eimi,pres,3sg",
     "two nominatives beside εἰμί: the one with the article is described",
   ],
   [
@@ -368,16 +368,16 @@ const FOUND = [
   ],
   [
     "s.10.285",
-    "ho,neut,dir.pl *oikidion,dir.pl entautha *eimi,pres,3sg",
+    "ho,np.dir *oikidion,dir.pl entautha *eimi,pres,3sg",
     "a neuter plural fits both slots of εἰμί and agrees in neither: no predicate",
   ],
   [
     "s.10.43",
-    "ho,fem,nom.sg *meter,nom.sg ho,neut,dir.sg *paidion,dir.sg *thelazo,aor,3sg",
+    "ho,fs.nom *meter,nom.sg ho,ns.dir *paidion,dir.sg *thelazo,aor,3sg",
     "a nominative beside a neuter's Acc,Nom,Voc: the nominative alone is the subject",
   ],
-  ["frame-obj", "*horao,pres,1sg *ho,fem,acc.sg *oikia,acc.sg", "the object by its case"],
-  ["frame-dative", "*lego,pres,1sg *ho,masc,dat.sg *polites,dat.sg", "whom one tells stands in the dative"],
+  ["frame-obj", "*horao,pres,1sg *ho,fs.acc *oikia,acc.sg", "the object by its case"],
+  ["frame-dative", "*lego,pres,1sg *ho,mn.dat *polites,dat.sg", "whom one tells stands in the dative"],
   ["frame-where", "eis *peiraieus,acc.sg *katabaino,aor,1sg", "where to, by its preposition"],
 ] as const;
 for (const [id, spec, why] of FOUND) {
@@ -429,7 +429,7 @@ const VARIANTS = [
   ["ego", "*ego,nom>2:nsubj *lego,pres,1sg", "ἐγώ: left out"],
   ["sy", "*sy,nom>2:nsubj *eimi,pres,2sg", "σύ: left out"],
   ["hemeis", "*hemeis,nom>2:nsubj *horao,pres,1pl", "ἡμεῖς: left out"],
-  ["houtos", "*houtos,masc,nom.sg>2:nsubj *lego,pres,3sg", "οὗτος: stays"],
+  ["houtos", "*houtos,ms.nom>2:nsubj *lego,pres,3sg", "οὗτος: stays"],
   [
     "ego-men",
     "*ego,nom>4:nsubj men ano *eimi,pres,1sg",
@@ -438,16 +438,16 @@ const VARIANTS = [
   ["pater", "*pater,nom.sg>2:nsubj *lego,pres,3sg", "a noun: stays"],
   [
     "neuter-plural",
-    "*ho,neut,dir.pl>2:det *oros,dir.pl>3:nsubj *eimi,pres,3pl",
+    "*ho,np.dir>2:det *oros,dir.pl>3:nsubj *eimi,pres,3pl",
     "a neuter plural: the singular verb too",
   ],
   [
     "masculine-plural",
-    "*ho,masc,nom.pl>2:det *pais,masc,nom.pl>3:nsubj *lego,pres,3pl",
+    "*ho,mp.nom>2:det *pais,masc,nom.pl>3:nsubj *lego,pres,3pl",
     "a masculine plural: plural only",
   ],
   // What the sentence was asked by, last: a demonstrative of another distance it does not rule out.
-  ["this", "*houtos,masc,nom.sg>2:nsubj *lego,pres,3sg", "asked by this: ὅδε too", "This one says it."],
+  ["this", "*houtos,ms.nom>2:nsubj *lego,pres,3sg", "asked by this: ὅδε too", "This one says it."],
 ] as const;
 for (const [id, spec, why, asked] of VARIANTS as readonly (readonly [string, string, string, string?])[]) {
   const said = asked === undefined ? {} : { said: { lang: "en", text: asked } };
@@ -493,11 +493,11 @@ The second column puts each other pronoun in the first word's place (core \`swap
 |---|---|
 `;
 const SAID = [
-  ["ego-sophos", "*ego,nom>3:nsubj *sophos,masc,nom.sg>3:xcomp *eimi,pres,1sg", "an adjective"],
-  ["ego-sophotera", "*ego,nom>3:nsubj *sophos,cmp,fem,nom.sg>3:xcomp *eimi,pres,1sg", "a woman speaking"],
-  ["hemeis-sophoi", "*hemeis,nom>3:nsubj *sophos,masc,nom.pl>3:xcomp *eimi,pres,1pl", "from several to one: the plural's ending says Nom,Voc, the singular's Nom alone"],
+  ["ego-sophos", "*ego,nom>3:nsubj *sophos,ms.nom>3:xcomp *eimi,pres,1sg", "an adjective"],
+  ["ego-sophotera", "*ego,nom>3:nsubj *sophos,cmp,fs.nom>3:xcomp *eimi,pres,1sg", "a woman speaking"],
+  ["hemeis-sophoi", "*hemeis,nom>3:nsubj *sophos,mp.nom>3:xcomp *eimi,pres,1pl", "from several to one: the plural's ending says Nom,Voc, the singular's Nom alone"],
   ["hymeis-hellenes", "*hymeis,nom>3:nsubj *hellen,nom.pl>3:xcomp *eimi,pres,2pl", "a noun"],
-  ["sy-tis", "*sy,nom>3:nsubj *tis,masc,nom.sg>3:xcomp *eimi,pres,2sg", "a question word"],
+  ["sy-tis", "*sy,nom>3:nsubj *tis,ms.nom>3:xcomp *eimi,pres,2sg", "a question word"],
   ["sy-kriton", "*sy,nom>3:nsubj *kriton,nom.sg>3:xcomp *eimi,pres,2sg", "a name: never ἡμεῖς or ὑμεῖς"],
 ] as const;
 for (const [id, spec, why] of SAID) {
@@ -516,8 +516,8 @@ for (const [id, spec, why] of SAID) {
   out += `| ${phrase(`said/${id}`, spec).text}: ${why} | ${text} |\n`;
 }
 for (const [id, spec, why] of [
-  ["hemeis-sophos", "*hemeis,nom>3:nsubj *sophos,masc,nom.sg>3:xcomp *eimi,pres,1pl", "one said of several"],
-  ["hemeis-tis", "*hemeis,nom>3:nsubj *tis,masc,nom.sg>3:xcomp *eimi,pres,1pl", "one asked of several"],
+  ["hemeis-sophos", "*hemeis,nom>3:nsubj *sophos,ms.nom>3:xcomp *eimi,pres,1pl", "one said of several"],
+  ["hemeis-tis", "*hemeis,nom>3:nsubj *tis,ms.nom>3:xcomp *eimi,pres,1pl", "one asked of several"],
   ["hemeis-kriton", "*hemeis,nom>3:nsubj *kriton,nom.sg>3:xcomp *eimi,pres,1pl", "one name said of several"],
 ] as const)
   out += `| refused: ${why} | ${phrase(`refused/${id}`, spec).text} |\n`;

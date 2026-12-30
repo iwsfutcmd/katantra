@@ -126,7 +126,7 @@
    "note": "*sy,nom>2:nsubj *eimi,pres,1sg."
   },
   {
-   "id": "realise/grc/phrase/eimi/autos-masc-nom.sg",
+   "id": "realise/grc/phrase/eimi/autos-ms.nom",
    "op": "realise-phrase",
    "args": {
     "lang": "grc",
@@ -139,10 +139,7 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:masc"
-       },
-       {
-        "lexeme": "lexeme:nom.sg"
+        "lexeme": "lexeme:ms.nom"
        }
       ],
       "head": 2,
@@ -190,10 +187,10 @@
      }
     ]
    },
-   "note": "*autos,masc,nom.sg>2:nsubj *eimi,pres,1sg."
+   "note": "*autos,ms.nom>2:nsubj *eimi,pres,1sg."
   },
   {
-   "id": "realise/grc/phrase/eimi/houtos-masc-nom.sg",
+   "id": "realise/grc/phrase/eimi/houtos-ms.nom",
    "op": "realise-phrase",
    "args": {
     "lang": "grc",
@@ -206,10 +203,7 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:masc"
-       },
-       {
-        "lexeme": "lexeme:nom.sg"
+        "lexeme": "lexeme:ms.nom"
        }
       ],
       "head": 2,
@@ -257,7 +251,7 @@
      }
     ]
    },
-   "note": "*houtos,masc,nom.sg>2:nsubj *eimi,pres,1sg."
+   "note": "*houtos,ms.nom>2:nsubj *eimi,pres,1sg."
   },
   {
    "id": "realise/grc/phrase/eimi/hemeis-nom",
@@ -388,7 +382,7 @@
    "note": "*hymeis,nom>2:nsubj *eimi,pres,1sg."
   },
   {
-   "id": "realise/grc/phrase/eimi/houtos-masc-nom.pl",
+   "id": "realise/grc/phrase/eimi/houtos-mp.nom",
    "op": "realise-phrase",
    "args": {
     "lang": "grc",
@@ -401,10 +395,7 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:masc"
-       },
-       {
-        "lexeme": "lexeme:nom.pl"
+        "lexeme": "lexeme:mp.nom"
        }
       ],
       "head": 2,
@@ -452,7 +443,7 @@
      }
     ]
    },
-   "note": "*houtos,masc,nom.pl>2:nsubj *eimi,pres,1sg."
+   "note": "*houtos,mp.nom>2:nsubj *eimi,pres,1sg."
   },
   {
    "id": "realise/grc/phrase/eimi/pater-nom.sg",
@@ -774,7 +765,7 @@
    "note": "*sy,nom>2:nsubj *lego,pres,1sg."
   },
   {
-   "id": "realise/grc/phrase/lego/autos-masc-nom.sg",
+   "id": "realise/grc/phrase/lego/autos-ms.nom",
    "op": "realise-phrase",
    "args": {
     "lang": "grc",
@@ -787,10 +778,7 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:masc"
-       },
-       {
-        "lexeme": "lexeme:nom.sg"
+        "lexeme": "lexeme:ms.nom"
        }
       ],
       "head": 2,
@@ -838,10 +826,10 @@
      }
     ]
    },
-   "note": "*autos,masc,nom.sg>2:nsubj *lego,pres,1sg."
+   "note": "*autos,ms.nom>2:nsubj *lego,pres,1sg."
   },
   {
-   "id": "realise/grc/phrase/lego/houtos-masc-nom.sg",
+   "id": "realise/grc/phrase/lego/houtos-ms.nom",
    "op": "realise-phrase",
    "args": {
     "lang": "grc",
@@ -854,10 +842,7 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:masc"
-       },
-       {
-        "lexeme": "lexeme:nom.sg"
+        "lexeme": "lexeme:ms.nom"
        }
       ],
       "head": 2,
@@ -905,7 +890,7 @@
      }
     ]
    },
-   "note": "*houtos,masc,nom.sg>2:nsubj *lego,pres,1sg."
+   "note": "*houtos,ms.nom>2:nsubj *lego,pres,1sg."
   },
   {
    "id": "realise/grc/phrase/lego/hemeis-nom",
@@ -1036,7 +1021,7 @@
    "note": "*hymeis,nom>2:nsubj *lego,pres,1sg."
   },
   {
-   "id": "realise/grc/phrase/lego/houtos-masc-nom.pl",
+   "id": "realise/grc/phrase/lego/houtos-mp.nom",
    "op": "realise-phrase",
    "args": {
     "lang": "grc",
@@ -1049,10 +1034,7 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:masc"
-       },
-       {
-        "lexeme": "lexeme:nom.pl"
+        "lexeme": "lexeme:mp.nom"
        }
       ],
       "head": 2,
@@ -1100,7 +1082,7 @@
      }
     ]
    },
-   "note": "*houtos,masc,nom.pl>2:nsubj *lego,pres,1sg."
+   "note": "*houtos,mp.nom>2:nsubj *lego,pres,1sg."
   },
   {
    "id": "realise/grc/phrase/lego/pater-nom.sg",
@@ -1422,7 +1404,7 @@
    "note": "*sy,nom>2:nsubj *horao,pres,1sg."
   },
   {
-   "id": "realise/grc/phrase/horao/autos-masc-nom.sg",
+   "id": "realise/grc/phrase/horao/autos-ms.nom",
    "op": "realise-phrase",
    "args": {
     "lang": "grc",
@@ -1435,10 +1417,7 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:masc"
-       },
-       {
-        "lexeme": "lexeme:nom.sg"
+        "lexeme": "lexeme:ms.nom"
        }
       ],
       "head": 2,
@@ -1486,10 +1465,10 @@
      }
     ]
    },
-   "note": "*autos,masc,nom.sg>2:nsubj *horao,pres,1sg."
+   "note": "*autos,ms.nom>2:nsubj *horao,pres,1sg."
   },
   {
-   "id": "realise/grc/phrase/horao/houtos-masc-nom.sg",
+   "id": "realise/grc/phrase/horao/houtos-ms.nom",
    "op": "realise-phrase",
    "args": {
     "lang": "grc",
@@ -1502,10 +1481,7 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:masc"
-       },
-       {
-        "lexeme": "lexeme:nom.sg"
+        "lexeme": "lexeme:ms.nom"
        }
       ],
       "head": 2,
@@ -1553,7 +1529,7 @@
      }
     ]
    },
-   "note": "*houtos,masc,nom.sg>2:nsubj *horao,pres,1sg."
+   "note": "*houtos,ms.nom>2:nsubj *horao,pres,1sg."
   },
   {
    "id": "realise/grc/phrase/horao/hemeis-nom",
@@ -1684,7 +1660,7 @@
    "note": "*hymeis,nom>2:nsubj *horao,pres,1sg."
   },
   {
-   "id": "realise/grc/phrase/horao/houtos-masc-nom.pl",
+   "id": "realise/grc/phrase/horao/houtos-mp.nom",
    "op": "realise-phrase",
    "args": {
     "lang": "grc",
@@ -1697,10 +1673,7 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:masc"
-       },
-       {
-        "lexeme": "lexeme:nom.pl"
+        "lexeme": "lexeme:mp.nom"
        }
       ],
       "head": 2,
@@ -1748,7 +1721,7 @@
      }
     ]
    },
-   "note": "*houtos,masc,nom.pl>2:nsubj *horao,pres,1sg."
+   "note": "*houtos,mp.nom>2:nsubj *horao,pres,1sg."
   },
   {
    "id": "realise/grc/phrase/horao/pater-nom.sg",
@@ -2070,7 +2043,7 @@
    "note": "*sy,nom>2:nsubj *lego,impf,1sg."
   },
   {
-   "id": "realise/grc/phrase/impf/autos-masc-nom.sg",
+   "id": "realise/grc/phrase/impf/autos-ms.nom",
    "op": "realise-phrase",
    "args": {
     "lang": "grc",
@@ -2083,10 +2056,7 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:masc"
-       },
-       {
-        "lexeme": "lexeme:nom.sg"
+        "lexeme": "lexeme:ms.nom"
        }
       ],
       "head": 2,
@@ -2134,10 +2104,10 @@
      }
     ]
    },
-   "note": "*autos,masc,nom.sg>2:nsubj *lego,impf,1sg."
+   "note": "*autos,ms.nom>2:nsubj *lego,impf,1sg."
   },
   {
-   "id": "realise/grc/phrase/impf/houtos-masc-nom.sg",
+   "id": "realise/grc/phrase/impf/houtos-ms.nom",
    "op": "realise-phrase",
    "args": {
     "lang": "grc",
@@ -2150,10 +2120,7 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:masc"
-       },
-       {
-        "lexeme": "lexeme:nom.sg"
+        "lexeme": "lexeme:ms.nom"
        }
       ],
       "head": 2,
@@ -2201,7 +2168,7 @@
      }
     ]
    },
-   "note": "*houtos,masc,nom.sg>2:nsubj *lego,impf,1sg."
+   "note": "*houtos,ms.nom>2:nsubj *lego,impf,1sg."
   },
   {
    "id": "realise/grc/phrase/impf/hemeis-nom",
@@ -2332,7 +2299,7 @@
    "note": "*hymeis,nom>2:nsubj *lego,impf,1sg."
   },
   {
-   "id": "realise/grc/phrase/impf/houtos-masc-nom.pl",
+   "id": "realise/grc/phrase/impf/houtos-mp.nom",
    "op": "realise-phrase",
    "args": {
     "lang": "grc",
@@ -2345,10 +2312,7 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:masc"
-       },
-       {
-        "lexeme": "lexeme:nom.pl"
+        "lexeme": "lexeme:mp.nom"
        }
       ],
       "head": 2,
@@ -2396,7 +2360,7 @@
      }
     ]
    },
-   "note": "*houtos,masc,nom.pl>2:nsubj *lego,impf,1sg."
+   "note": "*houtos,mp.nom>2:nsubj *lego,impf,1sg."
   },
   {
    "id": "realise/grc/phrase/impf/pater-nom.sg",
@@ -2629,8 +2593,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:masc",
-       "lexeme:nom.sg"
+       "lexeme:ms.nom"
       ],
       "removed": [],
       "realisation": {
@@ -2685,8 +2648,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:masc",
-       "lexeme:gen.sg"
+       "lexeme:mn.gen"
       ],
       "removed": [],
       "realisation": {
@@ -2741,8 +2703,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:masc",
-       "lexeme:dat.sg"
+       "lexeme:mn.dat"
       ],
       "removed": [],
       "realisation": {
@@ -2797,8 +2758,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:masc",
-       "lexeme:acc.sg"
+       "lexeme:ms.acc"
       ],
       "removed": [],
       "realisation": {
@@ -2853,8 +2813,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:masc",
-       "lexeme:nom.pl"
+       "lexeme:mp.nom"
       ],
       "removed": [],
       "realisation": {
@@ -2909,8 +2868,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:fem",
-       "lexeme:nom.sg"
+       "lexeme:fs.nom"
       ],
       "removed": [],
       "realisation": {
@@ -2965,8 +2923,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:fem",
-       "lexeme:gen.sg"
+       "lexeme:fs.gen"
       ],
       "removed": [],
       "realisation": {
@@ -3021,8 +2978,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:fem",
-       "lexeme:acc.sg"
+       "lexeme:fs.acc"
       ],
       "removed": [],
       "realisation": {
@@ -3077,8 +3033,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:fem",
-       "lexeme:nom.sg"
+       "lexeme:fs.nom"
       ],
       "removed": [],
       "realisation": {
@@ -3133,8 +3088,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:fem",
-       "lexeme:acc.sg"
+       "lexeme:fs.acc"
       ],
       "removed": [],
       "realisation": {
@@ -3189,8 +3143,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:neut",
-       "lexeme:dir.sg"
+       "lexeme:ns.dir"
       ],
       "removed": [],
       "realisation": {
@@ -3245,8 +3198,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:neut",
-       "lexeme:gen.sg"
+       "lexeme:mn.gen"
       ],
       "removed": [],
       "realisation": {
@@ -3301,8 +3253,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:neut",
-       "lexeme:dat.sg"
+       "lexeme:mn.dat"
       ],
       "removed": [],
       "realisation": {
@@ -3357,8 +3308,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:neut",
-       "lexeme:dir.pl"
+       "lexeme:np.dir"
       ],
       "removed": [],
       "realisation": {
@@ -3413,8 +3363,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:fem",
-       "lexeme:nom.sg"
+       "lexeme:fs.nom"
       ],
       "removed": [],
       "realisation": {
@@ -3469,8 +3418,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:fem",
-       "lexeme:gen.sg"
+       "lexeme:fs.gen"
       ],
       "removed": [],
       "realisation": {
@@ -3525,8 +3473,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:fem",
-       "lexeme:acc.sg"
+       "lexeme:fs.acc"
       ],
       "removed": [],
       "realisation": {
@@ -3591,8 +3538,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:masc",
-       "lexeme:nom.sg"
+       "lexeme:ms.nom"
       ],
       "removed": [],
       "realisation": {
@@ -3602,8 +3548,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:masc",
-       "lexeme:nom.sg"
+       "lexeme:ms.nom"
       ],
       "removed": [],
       "realisation": {
@@ -3668,8 +3613,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:fem",
-       "lexeme:acc.sg"
+       "lexeme:fs.acc"
       ],
       "removed": [],
       "realisation": {
@@ -3679,8 +3623,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:fem",
-       "lexeme:acc.sg"
+       "lexeme:fs.acc"
       ],
       "removed": [],
       "realisation": {
@@ -3745,8 +3688,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:masc",
-       "lexeme:nom.sg"
+       "lexeme:ms.nom"
       ],
       "removed": [],
       "realisation": {
@@ -3756,8 +3698,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:masc",
-       "lexeme:nom.sg"
+       "lexeme:ms.nom"
       ],
       "removed": [],
       "realisation": {
@@ -3822,8 +3763,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:fem",
-       "lexeme:gen.sg"
+       "lexeme:fs.gen"
       ],
       "removed": [],
       "realisation": {
@@ -3833,8 +3773,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:fem",
-       "lexeme:gen.sg"
+       "lexeme:fs.gen"
       ],
       "removed": [],
       "realisation": {
@@ -3899,8 +3838,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:masc",
-       "lexeme:nom.sg"
+       "lexeme:ms.nom"
       ],
       "removed": [],
       "realisation": {
@@ -3910,8 +3848,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:masc",
-       "lexeme:nom.sg"
+       "lexeme:ms.nom"
       ],
       "removed": [],
       "realisation": {
@@ -3984,8 +3921,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:fem",
-       "lexeme:acc.sg"
+       "lexeme:fs.acc"
       ],
       "removed": [],
       "realisation": {
@@ -4058,8 +3994,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:fem",
-       "lexeme:acc.sg"
+       "lexeme:fs.acc"
       ],
       "removed": [],
       "realisation": {
@@ -4132,8 +4067,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:fem",
-       "lexeme:gen.sg"
+       "lexeme:fs.gen"
       ],
       "removed": [],
       "realisation": {
@@ -4206,8 +4140,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:fem",
-       "lexeme:gen.sg"
+       "lexeme:fs.gen"
       ],
       "removed": [],
       "realisation": {
@@ -4280,8 +4213,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:fem",
-       "lexeme:dat.sg"
+       "lexeme:fs.dat"
       ],
       "removed": [],
       "realisation": {
@@ -4354,8 +4286,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:fem",
-       "lexeme:acc.sg"
+       "lexeme:fs.acc"
       ],
       "removed": [],
       "realisation": {
@@ -4428,8 +4359,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:fem",
-       "lexeme:gen.sg"
+       "lexeme:fs.gen"
       ],
       "removed": [],
       "realisation": {
@@ -4502,8 +4432,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:masc",
-       "lexeme:gen.sg"
+       "lexeme:mn.gen"
       ],
       "removed": [],
       "realisation": {
@@ -4576,8 +4505,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:masc",
-       "lexeme:acc.sg"
+       "lexeme:ms.acc"
       ],
       "removed": [],
       "realisation": {
@@ -4646,8 +4574,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:fem",
-       "lexeme:nom.sg"
+       "lexeme:fs.nom"
       ],
       "removed": [],
       "realisation": {
@@ -4737,8 +4664,7 @@
      {
       "n": 1,
       "added": [
-       "lexeme:masc",
-       "lexeme:nom.sg"
+       "lexeme:ms.nom"
       ],
       "removed": [],
       "realisation": {
@@ -4748,8 +4674,7 @@
      {
       "n": 2,
       "added": [
-       "lexeme:masc",
-       "lexeme:gen.sg"
+       "lexeme:mn.gen"
       ],
       "removed": [],
       "realisation": {
@@ -4904,10 +4829,7 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:fem"
-       },
-       {
-        "lexeme": "lexeme:nom.sg"
+        "lexeme": "lexeme:fs.nom"
        }
       ],
       "head": 2,
@@ -4936,13 +4858,13 @@
       "kind": "twice",
       "feature": "Gender",
       "lexemes": [
-       "lexeme:fem",
+       "lexeme:fs.nom",
        "lexeme:pater"
       ]
      }
     }
    },
-   "note": "*ho,fem,nom.sg>2:det *pater,nom.sg: word."
+   "note": "*ho,fs.nom>2:det *pater,nom.sg: word."
   },
   {
    "id": "realise/grc/phrase/refused/number",
@@ -4958,10 +4880,7 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:masc"
-       },
-       {
-        "lexeme": "lexeme:nom.sg"
+        "lexeme": "lexeme:ms.nom"
        }
       ],
       "head": 2,
@@ -4990,13 +4909,13 @@
       "kind": "twice",
       "feature": "Number",
       "lexemes": [
-       "lexeme:nom.sg",
+       "lexeme:ms.nom",
        "lexeme:pater"
       ]
      }
     }
    },
-   "note": "*ho,masc,nom.sg>2:det *pater,nom.pl: word."
+   "note": "*ho,ms.nom>2:det *pater,nom.pl: word."
   },
   {
    "id": "realise/grc/phrase/refused/case",
@@ -5012,10 +4931,7 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:masc"
-       },
-       {
-        "lexeme": "lexeme:acc.sg"
+        "lexeme": "lexeme:ms.acc"
        }
       ],
       "head": 2,
@@ -5044,13 +4960,13 @@
       "kind": "twice",
       "feature": "Case",
       "lexemes": [
-       "lexeme:acc.sg",
+       "lexeme:ms.acc",
        "lexeme:pater"
       ]
      }
     }
    },
-   "note": "*ho,masc,acc.sg>2:det *pater,nom.sg: word."
+   "note": "*ho,ms.acc>2:det *pater,nom.sg: word."
   },
   {
    "id": "realise/grc/phrase/refused/subject-case",
@@ -5238,10 +5154,7 @@
         "lexeme": "lexeme:tis"
        },
        {
-        "lexeme": "lexeme:masc"
-       },
-       {
-        "lexeme": "lexeme:nom.sg"
+        "lexeme": "lexeme:ms.nom"
        }
       ]
      },
@@ -5468,10 +5381,7 @@
         "lexeme": "lexeme:ho"
        },
        {
-        "lexeme": "lexeme:masc"
-       },
-       {
-        "lexeme": "lexeme:nom.sg"
+        "lexeme": "lexeme:ms.nom"
        }
       ]
      },
@@ -5550,10 +5460,7 @@
         "lexeme": "lexeme:ho"
        },
        {
-        "lexeme": "lexeme:masc"
-       },
-       {
-        "lexeme": "lexeme:nom.sg"
+        "lexeme": "lexeme:ms.nom"
        }
       ]
      },
@@ -5786,10 +5693,7 @@
         "lexeme": "lexeme:ho"
        },
        {
-        "lexeme": "lexeme:neut"
-       },
-       {
-        "lexeme": "lexeme:dir.pl"
+        "lexeme": "lexeme:np.dir"
        }
       ]
      },
@@ -5853,10 +5757,7 @@
         "lexeme": "lexeme:ho"
        },
        {
-        "lexeme": "lexeme:fem"
-       },
-       {
-        "lexeme": "lexeme:nom.sg"
+        "lexeme": "lexeme:fs.nom"
        }
       ]
      },
@@ -5879,10 +5780,7 @@
         "lexeme": "lexeme:ho"
        },
        {
-        "lexeme": "lexeme:neut"
-       },
-       {
-        "lexeme": "lexeme:dir.sg"
+        "lexeme": "lexeme:ns.dir"
        }
       ]
      },
@@ -5960,10 +5858,7 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:fem"
-       },
-       {
-        "lexeme": "lexeme:acc.sg"
+        "lexeme": "lexeme:fs.acc"
        }
       ]
      },
@@ -6026,10 +5921,7 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:masc"
-       },
-       {
-        "lexeme": "lexeme:dat.sg"
+        "lexeme": "lexeme:mn.dat"
        }
       ]
      },
@@ -6316,10 +6208,7 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:masc"
-       },
-       {
-        "lexeme": "lexeme:nom.sg"
+        "lexeme": "lexeme:ms.nom"
        }
       ],
       "head": 2,
@@ -6347,7 +6236,7 @@
     "ok": true,
     "value": []
    },
-   "note": "*houtos,masc,nom.sg>2:nsubj *lego,pres,3sg: οὗτος: stays."
+   "note": "*houtos,ms.nom>2:nsubj *lego,pres,3sg: οὗτος: stays."
   },
   {
    "id": "phrase-variants/grc/ego-men",
@@ -6467,10 +6356,7 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:neut"
-       },
-       {
-        "lexeme": "lexeme:dir.pl"
+        "lexeme": "lexeme:np.dir"
        }
       ],
       "head": 2,
@@ -6545,7 +6431,7 @@
      }
     ]
    },
-   "note": "*ho,neut,dir.pl>2:det *oros,dir.pl>3:nsubj *eimi,pres,3pl: a neuter plural: the singular verb too."
+   "note": "*ho,np.dir>2:det *oros,dir.pl>3:nsubj *eimi,pres,3pl: a neuter plural: the singular verb too."
   },
   {
    "id": "phrase-variants/grc/masculine-plural",
@@ -6561,10 +6447,7 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:masc"
-       },
-       {
-        "lexeme": "lexeme:nom.pl"
+        "lexeme": "lexeme:mp.nom"
        }
       ],
       "head": 2,
@@ -6609,7 +6492,7 @@
     "ok": true,
     "value": []
    },
-   "note": "*ho,masc,nom.pl>2:det *pais,masc,nom.pl>3:nsubj *lego,pres,3pl: a masculine plural: plural only."
+   "note": "*ho,mp.nom>2:det *pais,masc,nom.pl>3:nsubj *lego,pres,3pl: a masculine plural: plural only."
   },
   {
    "id": "phrase-variants/grc/this",
@@ -6625,10 +6508,7 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:masc"
-       },
-       {
-        "lexeme": "lexeme:nom.sg"
+        "lexeme": "lexeme:ms.nom"
        }
       ],
       "head": 2,
@@ -6685,7 +6565,7 @@
      }
     ]
    },
-   "note": "*houtos,masc,nom.sg>2:nsubj *lego,pres,3sg: asked by this: ὅδε too."
+   "note": "*houtos,ms.nom>2:nsubj *lego,pres,3sg: asked by this: ὅδε too."
   },
   {
    "id": "phrase-swaps/grc/ego-sophos",
@@ -6715,10 +6595,7 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:masc"
-       },
-       {
-        "lexeme": "lexeme:nom.sg"
+        "lexeme": "lexeme:ms.nom"
        }
       ],
       "head": 3,
@@ -6760,10 +6637,10 @@
        {
         "n": 2,
         "added": [
-         "lexeme:nom.pl"
+         "lexeme:mp.nom"
         ],
         "removed": [
-         "lexeme:nom.sg"
+         "lexeme:ms.nom"
         ],
         "realisation": {
          "form": "σοφ+οί"
@@ -6797,10 +6674,10 @@
        {
         "n": 2,
         "added": [
-         "lexeme:nom.pl"
+         "lexeme:mp.nom"
         ],
         "removed": [
-         "lexeme:nom.sg"
+         "lexeme:ms.nom"
         ],
         "realisation": {
          "form": "σοφ+οί"
@@ -6855,7 +6732,7 @@
      }
     ]
    },
-   "note": "*ego,nom>3:nsubj *sophos,masc,nom.sg>3:xcomp *eimi,pres,1sg: an adjective."
+   "note": "*ego,nom>3:nsubj *sophos,ms.nom>3:xcomp *eimi,pres,1sg: an adjective."
   },
   {
    "id": "realise/grc/phrase/said/ego-sophos",
@@ -6885,10 +6762,7 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:masc"
-       },
-       {
-        "lexeme": "lexeme:nom.sg"
+        "lexeme": "lexeme:ms.nom"
        }
       ],
       "head": 3,
@@ -6940,7 +6814,7 @@
      }
     ]
    },
-   "note": "*ego,nom>3:nsubj *sophos,masc,nom.sg>3:xcomp *eimi,pres,1sg."
+   "note": "*ego,nom>3:nsubj *sophos,ms.nom>3:xcomp *eimi,pres,1sg."
   },
   {
    "id": "phrase-swaps/grc/ego-sophotera",
@@ -6973,10 +6847,7 @@
         "lexeme": "lexeme:cmp"
        },
        {
-        "lexeme": "lexeme:fem"
-       },
-       {
-        "lexeme": "lexeme:nom.sg"
+        "lexeme": "lexeme:fs.nom"
        }
       ],
       "head": 3,
@@ -7018,10 +6889,10 @@
        {
         "n": 2,
         "added": [
-         "lexeme:nom.pl"
+         "lexeme:fp.nom"
         ],
         "removed": [
-         "lexeme:nom.sg"
+         "lexeme:fs.nom"
         ],
         "realisation": {
          "form": "σοφ+ώτερ+αι"
@@ -7055,10 +6926,10 @@
        {
         "n": 2,
         "added": [
-         "lexeme:nom.pl"
+         "lexeme:fp.nom"
         ],
         "removed": [
-         "lexeme:nom.sg"
+         "lexeme:fs.nom"
         ],
         "realisation": {
          "form": "σοφ+ώτερ+αι"
@@ -7113,7 +6984,7 @@
      }
     ]
    },
-   "note": "*ego,nom>3:nsubj *sophos,cmp,fem,nom.sg>3:xcomp *eimi,pres,1sg: a woman speaking."
+   "note": "*ego,nom>3:nsubj *sophos,cmp,fs.nom>3:xcomp *eimi,pres,1sg: a woman speaking."
   },
   {
    "id": "realise/grc/phrase/said/ego-sophotera",
@@ -7146,10 +7017,7 @@
         "lexeme": "lexeme:cmp"
        },
        {
-        "lexeme": "lexeme:fem"
-       },
-       {
-        "lexeme": "lexeme:nom.sg"
+        "lexeme": "lexeme:fs.nom"
        }
       ],
       "head": 3,
@@ -7201,7 +7069,7 @@
      }
     ]
    },
-   "note": "*ego,nom>3:nsubj *sophos,cmp,fem,nom.sg>3:xcomp *eimi,pres,1sg."
+   "note": "*ego,nom>3:nsubj *sophos,cmp,fs.nom>3:xcomp *eimi,pres,1sg."
   },
   {
    "id": "phrase-swaps/grc/hemeis-sophoi",
@@ -7231,10 +7099,7 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:masc"
-       },
-       {
-        "lexeme": "lexeme:nom.pl"
+        "lexeme": "lexeme:mp.nom"
        }
       ],
       "head": 3,
@@ -7276,10 +7141,10 @@
        {
         "n": 2,
         "added": [
-         "lexeme:nom.sg"
+         "lexeme:ms.nom"
         ],
         "removed": [
-         "lexeme:nom.pl"
+         "lexeme:mp.nom"
         ],
         "realisation": {
          "form": "σοφ+ός"
@@ -7346,10 +7211,10 @@
        {
         "n": 2,
         "added": [
-         "lexeme:nom.sg"
+         "lexeme:ms.nom"
         ],
         "removed": [
-         "lexeme:nom.pl"
+         "lexeme:mp.nom"
         ],
         "realisation": {
          "form": "σοφ+ός"
@@ -7371,7 +7236,7 @@
      }
     ]
    },
-   "note": "*hemeis,nom>3:nsubj *sophos,masc,nom.pl>3:xcomp *eimi,pres,1pl: from several to one: the plural's ending says Nom,Voc, the singular's Nom alone."
+   "note": "*hemeis,nom>3:nsubj *sophos,mp.nom>3:xcomp *eimi,pres,1pl: from several to one: the plural's ending says Nom,Voc, the singular's Nom alone."
   },
   {
    "id": "realise/grc/phrase/said/hemeis-sophoi",
@@ -7401,10 +7266,7 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:masc"
-       },
-       {
-        "lexeme": "lexeme:nom.pl"
+        "lexeme": "lexeme:mp.nom"
        }
       ],
       "head": 3,
@@ -7456,7 +7318,7 @@
      }
     ]
    },
-   "note": "*hemeis,nom>3:nsubj *sophos,masc,nom.pl>3:xcomp *eimi,pres,1pl."
+   "note": "*hemeis,nom>3:nsubj *sophos,mp.nom>3:xcomp *eimi,pres,1pl."
   },
   {
    "id": "phrase-swaps/grc/hymeis-hellenes",
@@ -7735,10 +7597,7 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:masc"
-       },
-       {
-        "lexeme": "lexeme:nom.sg"
+        "lexeme": "lexeme:ms.nom"
        }
       ],
       "head": 3,
@@ -7813,10 +7672,10 @@
        {
         "n": 2,
         "added": [
-         "lexeme:nom.pl"
+         "lexeme:mp.nom"
         ],
         "removed": [
-         "lexeme:nom.sg"
+         "lexeme:ms.nom"
         ],
         "realisation": {
          "form": "τῐ́ν+ες"
@@ -7850,10 +7709,10 @@
        {
         "n": 2,
         "added": [
-         "lexeme:nom.pl"
+         "lexeme:mp.nom"
         ],
         "removed": [
-         "lexeme:nom.sg"
+         "lexeme:ms.nom"
         ],
         "realisation": {
          "form": "τῐ́ν+ες"
@@ -7875,7 +7734,7 @@
      }
     ]
    },
-   "note": "*sy,nom>3:nsubj *tis,masc,nom.sg>3:xcomp *eimi,pres,2sg: a question word."
+   "note": "*sy,nom>3:nsubj *tis,ms.nom>3:xcomp *eimi,pres,2sg: a question word."
   },
   {
    "id": "realise/grc/phrase/said/sy-tis",
@@ -7905,10 +7764,7 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:masc"
-       },
-       {
-        "lexeme": "lexeme:nom.sg"
+        "lexeme": "lexeme:ms.nom"
        }
       ],
       "head": 3,
@@ -7960,7 +7816,7 @@
      }
     ]
    },
-   "note": "*sy,nom>3:nsubj *tis,masc,nom.sg>3:xcomp *eimi,pres,2sg."
+   "note": "*sy,nom>3:nsubj *tis,ms.nom>3:xcomp *eimi,pres,2sg."
   },
   {
    "id": "phrase-swaps/grc/sy-kriton",
@@ -8165,10 +8021,7 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:masc"
-       },
-       {
-        "lexeme": "lexeme:nom.sg"
+        "lexeme": "lexeme:ms.nom"
        }
       ],
       "head": 3,
@@ -8200,13 +8053,13 @@
       "kind": "twice",
       "feature": "Number",
       "lexemes": [
-       "lexeme:nom.sg",
+       "lexeme:ms.nom",
        "lexeme:eimi"
       ]
      }
     }
    },
-   "note": "*hemeis,nom>3:nsubj *sophos,masc,nom.sg>3:xcomp *eimi,pres,1pl: word."
+   "note": "*hemeis,nom>3:nsubj *sophos,ms.nom>3:xcomp *eimi,pres,1pl: word."
   },
   {
    "id": "realise/grc/phrase/refused/hemeis-tis",
@@ -8236,10 +8089,7 @@
         "base": true
        },
        {
-        "lexeme": "lexeme:masc"
-       },
-       {
-        "lexeme": "lexeme:nom.sg"
+        "lexeme": "lexeme:ms.nom"
        }
       ],
       "head": 3,
@@ -8271,13 +8121,13 @@
       "kind": "twice",
       "feature": "Number",
       "lexemes": [
-       "lexeme:nom.sg",
+       "lexeme:ms.nom",
        "lexeme:eimi"
       ]
      }
     }
    },
-   "note": "*hemeis,nom>3:nsubj *tis,masc,nom.sg>3:xcomp *eimi,pres,1pl: word."
+   "note": "*hemeis,nom>3:nsubj *tis,ms.nom>3:xcomp *eimi,pres,1pl: word."
   },
   {
    "id": "realise/grc/phrase/refused/hemeis-kriton",
