@@ -35,6 +35,20 @@ export interface Spelled {
    * no other would take (a letter written one way everywhere) is the alphabet's (ADR 0149), not an atom.
    */
   readonly atoms?: readonly string[];
+  /** Asked for (`rivals`): what it would be written as by one who leaves a rule out. */
+  readonly rivals?: readonly SpelledRival[];
+}
+
+/**
+ * A form spelled with one of the statement's rules left out in one place, the later rules run as ever (Hebrew's final
+ * letter written as elsewhere, uz-Cyrl's e as after a consonant). Only of a rule that states where it applies (`after`,
+ * `before`, `at`): what is written one way everywhere is the alphabet. It may hold what the orthography has no letter
+ * for, which is for who asks to say.
+ */
+export interface SpelledRival {
+  /** The rule left out, named as an atom is (`Spelled.atoms`). */
+  readonly rule: string;
+  readonly spelling: string;
 }
 
 /** One piece of a replacement: text as itself, or what a {name} of the find matched. */
@@ -50,6 +64,8 @@ export interface CompiledRule {
   readonly regex: RegExp;
   readonly choices: readonly Choice[];
   readonly map?: ReadonlyMap<string, string>;
+  /** Whether it says where it applies: its `after`, `before` or `at`. */
+  readonly placed: boolean;
   /** Its find alone, whole: what text the rule would take, wherever it stood. */
   readonly bare: RegExp;
   /** Its name as an atom, from what it states (`find=G;after={VL}\\+`; `#n` after one stated alike). */
@@ -260,8 +276,9 @@ export const compileRule = (rule: SpellRule, index: number, sets: ReadonlyMap<st
   }
   const bare = new RegExp(`^(?:${find.value.source})$`, "u");
   const name = [`find=${rule.find}`, ...(rule.after !== undefined ? [`after=${rule.after}`] : []), ...(rule.before !== undefined ? [`before=${rule.before}`] : []), ...(rule.at !== undefined ? [`at=${rule.at}`] : [])].join(";");
+  const placed = rule.after !== undefined || rule.before !== undefined || rule.at !== undefined;
   if (rule.map !== undefined) {
-    return { regex, choices: [], map: new Map(Object.entries(rule.map).map(([k, v]) => [k.normalize("NFC"), v])), bare, name };
+    return { regex, placed, choices: [], map: new Map(Object.entries(rule.map).map(([k, v]) => [k.normalize("NFC"), v])), bare, name };
   }
   const choices: Choice[] = [];
   const own = compileReplacement(rule.to as string, find.value.groups);
@@ -272,7 +289,7 @@ export const compileRule = (rule: SpellRule, index: number, sets: ReadonlyMap<st
     if (!pieces.ok) errors.push(`${where}.alternatives[${k}]: ${pieces.error}`);
     else choices.push({ pieces: pieces.value, id: alt.id });
   }
-  return choices.length === 1 + (rule.alternatives?.length ?? 0) ? { regex, choices, bare, name } : undefined;
+  return choices.length === 1 + (rule.alternatives?.length ?? 0) ? { regex, placed, choices, bare, name } : undefined;
 };
 
 export const setsOf = (named: Readonly<Record<string, string>> | undefined, into: Map<string, readonly string[]>, what: string, errors: string[]): void => {
@@ -389,7 +406,7 @@ const plainer = (a: ReadonlySet<string>, b: ReadonlySet<string>): boolean =>
  * with `boundaries` keeps them for its rules to name (where a suffix joins: a half-space) and drops
  * them after.
  */
-export const spell = (speller: Speller, form: string, options: { readonly atoms?: boolean } = {}): Spelled => {
+export const spell = (speller: Speller, form: string, options: { readonly atoms?: boolean; readonly rivals?: boolean } = {}): Spelled => {
   const kept = speller.boundaries === true ? form : form.replace(/[+=]/gu, "");
   let branches: Branch[] = [{ text: inOrder(kept.normalize(speller.decompose === true ? "NFD" : "NFC"), speller.order), by: new Set() }];
   for (const rule of speller.rules) {
@@ -412,11 +429,35 @@ export const spell = (speller: Speller, form: string, options: { readonly atoms?
     if (had === undefined || plainer(b.by, had)) alternatives.set(text, b.by);
   }
   const atoms = options.atoms === false ? [] : atomsOf(speller, kept);
-  return { spelling, alternatives: [...alternatives].map(([s, by]) => ({ spelling: s, by: [...by].sort() })), ...(atoms.length > 0 && { atoms }) };
+  const rivals = options.rivals !== true ? [] : rivalsOf(speller, kept, (text) => unbounded(text)).filter((r) => r.spelling !== spelling && !alternatives.has(r.spelling));
+  return {
+    spelling,
+    alternatives: [...alternatives].map(([s, by]) => ({ spelling: s, by: [...by].sort() })),
+    ...(atoms.length > 0 && { atoms }),
+    ...(rivals.length > 0 && { rivals }),
+  };
 };
 
 /** Whether a rule would take this text wherever it stood: its find matches it whole, and a map has it. */
 const wouldTake = (rule: CompiledRule, text: string): boolean => rule.bare.test(text) && (rule.map === undefined || rule.map.has(text));
+
+/** A rule's name where it took `took`: a rule with a `map` names the text too. */
+const takenName = (speller: Speller, rule: CompiledRule, took: string): string => `spell:${speller.id}|${rule.name}${rule.map !== undefined ? `:${took}` : ""}`;
+
+/** One rule over a text, each place written with the rule's own `to`, but for the place numbered `except`. */
+const takeRule = (rule: CompiledRule, text: string, sites: readonly RegExpExecArray[], except?: number): string => {
+  let out = "";
+  let at = 0;
+  for (const [k, m] of sites.entries()) {
+    out += text.slice(at, m.index) + (k === except ? m[0] : rule.map !== undefined ? (rule.map.get(m[0].normalize("NFC")) ?? m[0]) : written(rule.choices[0] as Choice, m));
+    at = m.index + m[0].length;
+  }
+  return out + text.slice(at);
+};
+
+const started = (speller: Speller, kept: string): string => inOrder(kept.normalize(speller.decompose === true ? "NFD" : "NFC"), speller.order);
+
+const sitesOf = (rule: CompiledRule, text: string): readonly RegExpExecArray[] => Array.from(text.matchAll(rule.regex));
 
 /**
  * The atoms a spelling took (`Spelled.atoms`): the statement's rules over the form in order, each with its own `to`
@@ -424,25 +465,39 @@ const wouldTake = (rule: CompiledRule, text: string): boolean => rule.bare.test(
  * statement would take the same text.
  */
 const atomsOf = (speller: Speller, kept: string): readonly string[] => {
-  let text = inOrder(kept.normalize(speller.decompose === true ? "NFD" : "NFC"), speller.order);
+  let text = started(speller, kept);
   const atoms: string[] = [];
   for (const rule of speller.rules) {
-    const sites = Array.from(text.matchAll(rule.regex));
-    if (sites.length === 0) continue;
-    let out = "";
-    let at = 0;
+    const sites = sitesOf(rule, text);
     for (const m of sites) {
       const took = m[0].normalize("NFC");
-      const mapped = rule.map?.get(took);
-      if (rule.map === undefined || mapped !== undefined) {
-        if (speller.rules.some((other) => other !== rule && wouldTake(other, took))) atoms.push(`spell:${speller.id}|${rule.name}${rule.map !== undefined ? `:${took}` : ""}`);
-      }
-      out += text.slice(at, m.index) + (rule.map !== undefined ? (mapped ?? m[0]) : written(rule.choices[0] as Choice, m));
-      at = m.index + m[0].length;
+      if (rule.map !== undefined && !rule.map.has(took)) continue;
+      if (speller.rules.some((other) => other !== rule && wouldTake(other, took))) atoms.push(takenName(speller, rule, took));
     }
-    text = out + text.slice(at);
+    text = takeRule(rule, text, sites);
   }
   return atoms;
+};
+
+/** The spelling with each rule that states where it applies left out in each place it took (`Spelled.rivals`), each spelling once a rule. */
+const rivalsOf = (speller: Speller, kept: string, clean: (text: string) => string): readonly SpelledRival[] => {
+  let text = started(speller, kept);
+  const rivals: SpelledRival[] = [];
+  for (const [i, rule] of speller.rules.entries()) {
+    const sites = sitesOf(rule, text);
+    const taken = takeRule(rule, text, sites);
+    if (rule.placed) {
+      for (const [k, m] of sites.entries()) {
+        const without = takeRule(rule, text, sites, k);
+        if (without === taken) continue;
+        const spelling = clean(speller.rules.slice(i + 1).reduce((t, later) => takeRule(later, t, sitesOf(later, t)), without));
+        const name = takenName(speller, rule, m[0].normalize("NFC"));
+        if (!rivals.some((r) => r.rule === name && r.spelling === spelling)) rivals.push({ rule: name, spelling });
+      }
+    }
+    text = taken;
+  }
+  return rivals;
 };
 
 /**
