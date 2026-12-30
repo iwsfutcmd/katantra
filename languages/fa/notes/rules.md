@@ -258,12 +258,23 @@ the file's `uncertain`, 2026-12-30, #22):
    (mi-ā'i, with ئ) and the ezafe as ZWNJ + ی after a silent -e (Yousef: both common) as free spellings.
 8. khordan's present stem is given by class `dan` (2026-12-08): Yousef calls the verb regular (p. 159) but states
    no rule that gives khor and not kardan's kon, so the verb opts in by its class.
-9. شما (2026-12-30, #10): two lexemes, to several and to one politely, as Slovak's *vy* now is? The grammar does differ. (a) To one
-   person, colloquial speech allows a singular verb and a singular possessive after it, for a relation halfway between
-   intimate and formal; to several, never (Yousef 2018, p. 62). (b) A noun said of one person is singular beside the plural
-   verb (Yousef p. 185: a good student, said to one). An adjective never changes (Yousef p. 89), so most sentences are alike.
-   Proposed: yes, `shoma` to several and `shoma.formal` to one, the plural keeping the id; -etān (`poss-2pl`, `obj-2pl`) the same,
-   or left as it is, since the noun it stands on does not change. Nothing is changed until the owner says.
+
+## Two lexemes شما (2026-12-30, #10)
+
+شما to several people and شما to one person politely are two lexemes said and written alike, `shoma` and `shoma.formal`
+(`Polite: Form`), as Slovak's *vy* is (the owner, 2026-12-30: "Split شما"). They differ in meaning, and in grammar:
+
+- To one person, colloquial speech allows a singular verb and a singular possessive after it, for a relation halfway between
+  intimate and formal; to several, never (Yousef 2018, p. 62).
+- A noun said of one person is singular beside the plural verb (Yousef p. 185: a good student, said to one).
+
+What the rules do with it: both take the plural verb (شما هستید), the one written Persian has. The colloquial singular is not
+stated, as `fa-Arab/standard` is no colloquial orthography. Nor is the noun's number: nothing here says what number a noun
+said of a subject has, whichever subject (ما مرد هستیم). An adjective never changes (Yousef p. 89). So a sentence with one
+is written as it would be with the other, and only its `lexeme` says which was meant.
+
+-etān (`poss-2pl`, `obj-2pl`) and the ending -id (`2pl`) stay one lexeme each, to several or politely, as Slovak's *váš* and
+*-te* do: nothing they stand on differs. REVIEW.
 
 ## How far a demonstrative points (2026-12-27, Nabu #601)
 

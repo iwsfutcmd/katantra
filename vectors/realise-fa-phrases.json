@@ -298,6 +298,66 @@
    "note": "shoma>2:nsubj *raftan,past,1sg."
   },
   {
+   "id": "realise/fa/phrase/past/shoma.formal",
+   "op": "realise-phrase",
+   "args": {
+    "lang": "fa",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:shoma.formal"
+       }
+      ],
+      "head": 2,
+      "rel": "nsubj"
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:raftan",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:past"
+       },
+       {
+        "lexeme": "lexeme:1sg"
+       }
+      ]
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": [
+     {
+      "n": 1,
+      "added": [],
+      "removed": [],
+      "realisation": {
+       "form": "شُما"
+      }
+     },
+     {
+      "n": 2,
+      "added": [
+       "lexeme:2pl"
+      ],
+      "removed": [
+       "lexeme:1sg"
+      ],
+      "realisation": {
+       "form": "رَفتْ+ید"
+      }
+     }
+    ]
+   },
+   "note": "shoma.formal>2:nsubj *raftan,past,1sg."
+  },
+  {
    "id": "realise/fa/phrase/past/ishan",
    "op": "realise-phrase",
    "args": {
@@ -857,6 +917,69 @@
    "note": "shoma>2:nsubj mi,*raftan,pres,1sg."
   },
   {
+   "id": "realise/fa/phrase/present/shoma.formal",
+   "op": "realise-phrase",
+   "args": {
+    "lang": "fa",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:shoma.formal"
+       }
+      ],
+      "head": 2,
+      "rel": "nsubj"
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:mi"
+       },
+       {
+        "lexeme": "lexeme:raftan",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:pres"
+       },
+       {
+        "lexeme": "lexeme:1sg"
+       }
+      ]
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": [
+     {
+      "n": 1,
+      "added": [],
+      "removed": [],
+      "realisation": {
+       "form": "شُما"
+      }
+     },
+     {
+      "n": 2,
+      "added": [
+       "lexeme:2pl"
+      ],
+      "removed": [
+       "lexeme:1sg"
+      ],
+      "realisation": {
+       "form": "می\u200c+رَوْ+ید"
+      }
+     }
+    ]
+   },
+   "note": "shoma.formal>2:nsubj mi,*raftan,pres,1sg."
+  },
+  {
    "id": "realise/fa/phrase/present/ishan",
    "op": "realise-phrase",
    "args": {
@@ -1411,6 +1534,66 @@
     ]
    },
    "note": "shoma>2:nsubj *budan,pres,1sg."
+  },
+  {
+   "id": "realise/fa/phrase/copula/shoma.formal",
+   "op": "realise-phrase",
+   "args": {
+    "lang": "fa",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:shoma.formal"
+       }
+      ],
+      "head": 2,
+      "rel": "nsubj"
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:budan",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:pres"
+       },
+       {
+        "lexeme": "lexeme:1sg"
+       }
+      ]
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": [
+     {
+      "n": 1,
+      "added": [],
+      "removed": [],
+      "realisation": {
+       "form": "شُما"
+      }
+     },
+     {
+      "n": 2,
+      "added": [
+       "lexeme:2pl"
+      ],
+      "removed": [
+       "lexeme:1sg"
+      ],
+      "realisation": {
+       "form": "هَستْ+ید"
+      }
+     }
+    ]
+   },
+   "note": "shoma.formal>2:nsubj *budan,pres,1sg."
   },
   {
    "id": "realise/fa/phrase/copula/ishan",

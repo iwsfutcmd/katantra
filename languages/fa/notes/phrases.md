@@ -22,7 +22,8 @@ its lexemes apart by commas, the base marked *, then `>head:rel`).
 | to | you (one, familiar) | <bdi lang="fa-Arab" dir="rtl">تو رفتی</bdi> | **raftan** + past + 2sg (in place of 1sg) |
 | u | he, she | <bdi lang="fa-Arab" dir="rtl">او رفت</bdi> | **raftan** + past + 3sg.zero (in place of 1sg) |
 | ma | we | <bdi lang="fa-Arab" dir="rtl">ما رفتیم</bdi> | **raftan** + past + 1pl (in place of 1sg) |
-| shoma | you (polite, or several) | <bdi lang="fa-Arab" dir="rtl">شما رفتید</bdi> | **raftan** + past + 2pl (in place of 1sg) |
+| shoma | you (several people) | <bdi lang="fa-Arab" dir="rtl">شما رفتید</bdi> | **raftan** + past + 2pl (in place of 1sg) |
+| shoma.formal | you (one person, politely) | <bdi lang="fa-Arab" dir="rtl">شما رفتید</bdi> | **raftan** + past + 2pl (in place of 1sg) |
 | ishan | they (polite: he, she) | <bdi lang="fa-Arab" dir="rtl">ایشان رفتند</bdi> | **raftan** + past + 3pl (in place of 1sg) |
 | bachche | the child | <bdi lang="fa-Arab" dir="rtl">بچه رفت</bdi> | **raftan** + past + 3sg.zero (in place of 1sg) |
 | bachche-hā | the children | <bdi lang="fa-Arab" dir="rtl">بچه&#x200C;ها رفتند</bdi> | **raftan** + past + 3pl (in place of 1sg) |
@@ -36,7 +37,8 @@ its lexemes apart by commas, the base marked *, then `>head:rel`).
 | to | you (one, familiar) | <bdi lang="fa-Arab" dir="rtl">تو می&#x200C;روی</bdi> | mi + **raftan** + pres + 2sg (in place of 1sg) |
 | u | he, she | <bdi lang="fa-Arab" dir="rtl">او می&#x200C;رود</bdi> | mi + **raftan** + pres + 3sg (in place of 1sg) |
 | ma | we | <bdi lang="fa-Arab" dir="rtl">ما می&#x200C;رویم</bdi> | mi + **raftan** + pres + 1pl (in place of 1sg) |
-| shoma | you (polite, or several) | <bdi lang="fa-Arab" dir="rtl">شما می&#x200C;روید</bdi> | mi + **raftan** + pres + 2pl (in place of 1sg) |
+| shoma | you (several people) | <bdi lang="fa-Arab" dir="rtl">شما می&#x200C;روید</bdi> | mi + **raftan** + pres + 2pl (in place of 1sg) |
+| shoma.formal | you (one person, politely) | <bdi lang="fa-Arab" dir="rtl">شما می&#x200C;روید</bdi> | mi + **raftan** + pres + 2pl (in place of 1sg) |
 | ishan | they (polite: he, she) | <bdi lang="fa-Arab" dir="rtl">ایشان می&#x200C;روند</bdi> | mi + **raftan** + pres + 3pl (in place of 1sg) |
 | bachche | the child | <bdi lang="fa-Arab" dir="rtl">بچه می&#x200C;رود</bdi> | mi + **raftan** + pres + 3sg (in place of 1sg) |
 | bachche-hā | the children | <bdi lang="fa-Arab" dir="rtl">بچه&#x200C;ها می&#x200C;روند</bdi> | mi + **raftan** + pres + 3pl (in place of 1sg) |
@@ -50,7 +52,8 @@ its lexemes apart by commas, the base marked *, then `>head:rel`).
 | to | you (one, familiar) | <bdi lang="fa-Arab" dir="rtl">تو هستی</bdi> | **budan** + pres + 2sg (in place of 1sg) |
 | u | he, she | <bdi lang="fa-Arab" dir="rtl">او است</bdi> | **budan** + pres + 3sg.zero (in place of 1sg) |
 | ma | we | <bdi lang="fa-Arab" dir="rtl">ما هستیم</bdi> | **budan** + pres + 1pl (in place of 1sg) |
-| shoma | you (polite, or several) | <bdi lang="fa-Arab" dir="rtl">شما هستید</bdi> | **budan** + pres + 2pl (in place of 1sg) |
+| shoma | you (several people) | <bdi lang="fa-Arab" dir="rtl">شما هستید</bdi> | **budan** + pres + 2pl (in place of 1sg) |
+| shoma.formal | you (one person, politely) | <bdi lang="fa-Arab" dir="rtl">شما هستید</bdi> | **budan** + pres + 2pl (in place of 1sg) |
 | ishan | they (polite: he, she) | <bdi lang="fa-Arab" dir="rtl">ایشان هستند</bdi> | **budan** + pres + 3pl (in place of 1sg) |
 | bachche | the child | <bdi lang="fa-Arab" dir="rtl">بچه است</bdi> | **budan** + pres + 3sg.zero (in place of 1sg) |
 | bachche-hā | the children | <bdi lang="fa-Arab" dir="rtl">بچه&#x200C;ها هستند</bdi> | **budan** + pres + 3pl (in place of 1sg) |
