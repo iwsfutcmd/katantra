@@ -54,18 +54,6 @@
         "furigana"
       ]
     },
-    "KcId": {
-      "title": "KcId",
-      "description": "A knowledge-component id: its kind (§7.1), a colon, and an authored slug.",
-      "type": "string",
-      "pattern": "^(sense|form|construction|grapheme|reading|phone|tone):\\S+$",
-      "tsType": "string & { readonly __brand: \"KcId\" }",
-      "examples": [
-        "sense:早晨",
-        "construction:sfp-aa3",
-        "form:acc"
-      ]
-    },
     "PartOfSpeech": {
       "title": "PartOfSpeech",
       "description": "A word's part of speech: a Universal Dependencies UPOS tag (ADR 0132). A word question offers only words of the answer's part of speech.",

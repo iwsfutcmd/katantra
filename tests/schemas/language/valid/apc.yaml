@@ -19,4 +19,4 @@ principalParts:
   VERB: [{Aspect: Imp, Person: "3", Gender: Masc, Number: Sing}]
 # A rule the language names and has not written: its name, and what a learner is shown for it.
 rules:
-  - {id: 'rule:used-to', gloss: {en: 'kent + a verb without b-: used to; would'}, was: 'construction:used-to'}
+  - {id: 'rule:used-to', gloss: {en: 'kent + a verb without b-: used to; would'}}
