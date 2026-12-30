@@ -252,18 +252,18 @@ lexemes:
 - id: lexeme:byť
   pos: AUX
   feats: {Aspect: Imp}
-  classes: [e-present, future, listed-present]
+  classes: [e-present, future]
   frame: {nsubj: {pos: [PRON, NOUN, PROPN], as: {Case: Nom}}, xcomp: {of: nsubj, pos: [NOUN, PROPN], as: {Case: Nom}}}  # REVIEW (ADR 0190): who or what is described, and what is said of it
   gloss: {en: to be}
   notes: {en: 'Som, si, je, sme, ste, sú. Not: nie som, nie si, nie je … The past: bol som (a man), bola som (a woman).'}
   form: by+ť
   forms:
-  - {feats: {Mood: Ind, Number: Sing, Person: '1', Tense: Pres}, form: som, status: listed, statement: {author: 'llm:claude@sk-rules-v1', status: draft}}
-  - {feats: {Mood: Ind, Number: Sing, Person: '2', Tense: Pres}, form: si, status: listed, statement: {author: 'llm:claude@sk-rules-v1', status: draft}}
-  - {feats: {Mood: Ind, Number: Sing, Person: '3', Tense: Pres}, form: je, status: listed, statement: {author: 'llm:claude@sk-rules-v1', status: draft}}
-  - {feats: {Mood: Ind, Number: Plur, Person: '1', Tense: Pres}, form: sme, status: listed, statement: {author: 'llm:claude@sk-rules-v1', status: draft}}
-  - {feats: {Mood: Ind, Number: Plur, Person: '2', Tense: Pres}, form: ste, status: listed, statement: {author: 'llm:claude@sk-rules-v1', status: draft}}
-  - {feats: {Mood: Ind, Number: Plur, Person: '3', Tense: Pres}, form: sú, status: listed, statement: {author: 'llm:claude@sk-rules-v1', status: draft}}
+  - {feats: {Mood: Ind, Number: Sing, Person: '1', Tense: Pres, VerbForm: Fin}, form: som, status: listed, statement: {author: 'llm:claude@sk-rules-v1', status: draft}}
+  - {feats: {Mood: Ind, Number: Sing, Person: '2', Tense: Pres, VerbForm: Fin}, form: si, status: listed, statement: {author: 'llm:claude@sk-rules-v1', status: draft}}
+  - {feats: {Mood: Ind, Number: Sing, Person: '3', Tense: Pres, VerbForm: Fin}, form: je, status: listed, statement: {author: 'llm:claude@sk-rules-v1', status: draft}}
+  - {feats: {Mood: Ind, Number: Plur, Person: '1', Tense: Pres, VerbForm: Fin}, form: sme, status: listed, statement: {author: 'llm:claude@sk-rules-v1', status: draft}}
+  - {feats: {Mood: Ind, Number: Plur, Person: '2', Tense: Pres, VerbForm: Fin}, form: ste, status: listed, statement: {author: 'llm:claude@sk-rules-v1', status: draft}}
+  - {feats: {Mood: Ind, Number: Plur, Person: '3', Tense: Pres, VerbForm: Fin}, form: sú, status: listed, statement: {author: 'llm:claude@sk-rules-v1', status: draft}}
   - {feats: {Tense: Fut}, stem: bud+e, status: listed, statement: {author: 'llm:claude@sk-rules-v1', status: draft}}
   - {feats: {Tense: Past}, stem: bo, status: listed, statement: {author: 'llm:claude@sk-rules-v1', status: draft}}
   - {feats: {Mood: Imp}, stem: buď, status: listed, statement: {author: 'llm:claude@sk-rules-v1', status: draft}}
@@ -2535,7 +2535,6 @@ lexemes:
   gloss: {en: 'the present: the vowel before the person''s ending (robím, nesiem, chytám)'}
   notes: {en: 'Each kind of verb has its own vowel: robím, nesiem, píšem, chytám. It drops before they''s -ú and -ia: nesú, robia. With a perfective verb (urobiť, kúpiť) the present says the future: urobím, I will do.'}
   allomorphs:
-  - {form: '', after: {class: listed-present}}  # REVIEW: byť: som, si, je … are listed whole (Mistrík p. 88)
   - {form: '', after: {class: athematic}}  # REVIEW: the present's vowel, by paradigm: jesť, vedieť: Mistrík p. 85-86
   - {form: e, after: {class: e-present}}  # REVIEW: the present's vowel, by paradigm: idem, chcem: p. 85-86, 88
   - {form: e, after: {class: cesat}}  # REVIEW: the present's vowel, by paradigm: píšem: p. 78, 81
