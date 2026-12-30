@@ -489,3 +489,12 @@ UD's `Deixis` says it: este and aquí are near, ese and ahí in between, allá f
 (*somos hermanas*); of one person it needs an owner or an article (*soy tu hermana, soy una amiga*). So a swap of the subject that
 would leave one bare in the singular is not made (`bare.never`). *Hijo, padre* or *abuela* are not in it: *es padre* says what he
 is. An owner said with *de* (*es hermano de Yunior*) is not seen, and such a line gets no singular subject either. REVIEW.
+
+## What an adjective makes sense of (2026-12-30, #8)
+
+An adjective's frame names the classes of noun it is said of, beside its noun or after *ser* or *estar*
+(notes/adjectives.md). A noun of none of them makes a sentence marked absurd. No head is found by it: which noun it is said
+of is worked out for sense alone, so nothing is refused, and no accept set or gate moves. *Alto* takes food, for blood sugar
+(*el azúcar está alta*). The classes are the ones uz, jv, apc, mnc and chg have for the same meanings, and each was held to
+every line of Nabu's course: none is marked absurd but one, by what stands beside it (*Sí, mi vida. Está muy rica*).
+Adjectives said of nearly anything (good, new, big) have no frame. REVIEW.

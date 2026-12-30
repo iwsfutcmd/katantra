@@ -375,3 +375,11 @@ this the composer wrote *i trink Haus* and *heint isch Tisch*. The classes are i
 (one class for both would give *i trink Brot*), what falls from the sky, hunger and thirst, days, and relatives spoken to. They are read off the nouns Nabu's course writes
 bare. *Dialekt*, *Marende*, *Mittog*, *Herbscht* and *Uhr* stand bare too, but with nothing else of their kind in the lexicon,
 so they have no class and are never swapped. Every class is REVIEW.
+
+## What an adjective makes sense of (2026-12-30, #8)
+
+An adjective's frame names the classes of noun it is said of, beside its noun or after *sein* (notes/adjectives.md). A noun
+of none of them makes a sentence marked absurd. No head is found by it: which noun it is said of is worked out for sense
+alone, so nothing is refused, and no accept set or gate moves. *Fein* has none: tasty of food, but fine of anything. The
+classes are the ones uz, jv, apc, mnc and chg have for the same meanings, and each was held to every line of Nabu's course:
+none is marked absurd. Adjectives said of nearly anything (good, new, big) have no frame. REVIEW.

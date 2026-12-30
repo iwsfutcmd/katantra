@@ -50,7 +50,7 @@ Each answer has:
 | `text` | the sentence |
 | `words` | the words not written as before: `n`, `text`, `uncapitalised` (its text without the capital its place gave it, where it gave one), `lexemes`, `form`, and `readings` in each of the schemes asked for |
 | `added` | lexemes the merge brought to other words |
-| `absurd` | true where a verb's frame says that it makes little sense: grammatical all the same |
+| `absurd` | true where the frame of a verb, or of an adjective the word is described by or said to be, says that it makes little sense: grammatical all the same |
 | `differs` | words the body writes as `spell` does not |
 | `variants` | the other ways to say it: `text`, `uncapitalised` (the text without the capitals given, where any was), and `words` written otherwise (`n`, `text`, `uncapitalised`), `null` for one left out |
 

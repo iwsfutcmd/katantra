@@ -118,6 +118,7 @@ lexemes:
   spelled: {tok-Qaap/sitelen-pona: [󱤑]}
 - id: lexeme:jelo
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person, animal, body, food, drink, place, nature, vehicle, clothing, artefact, text]}}  # REVIEW (katantra#8)
   gloss: {en: yellow; yellowish}
   form: "jelo"
   spelled: {tok-Qaap/sitelen-pona: [󱤒]}
@@ -239,6 +240,7 @@ lexemes:
   spelled: {tok-Qaap/sitelen-pona: [󱤢]}
 - id: lexeme:laso
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person, animal, body, food, drink, place, nature, vehicle, clothing, artefact, text]}}  # REVIEW (katantra#8)
   gloss: {en: 'blue, green'}
   notes: {en: 'One word covers blue and green: sewi li laso, the sky is blue; kasi li laso, the plants are green.'}
   form: "laso"
@@ -258,6 +260,7 @@ lexemes:
   spelled: {tok-Qaap/sitelen-pona: [󱤥]}
 - id: lexeme:lete
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person, animal, body, food, drink, place, nature, time, vehicle, clothing, artefact]}}  # REVIEW (katantra#8)
   gloss: {en: 'cold, cool; raw'}
   form: "lete"
   spelled: {tok-Qaap/sitelen-pona: [󱤦]}
@@ -294,6 +297,7 @@ lexemes:
   spelled: {tok-Qaap/sitelen-pona: [󱤪]}
 - id: lexeme:loje
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person, animal, body, food, drink, place, nature, vehicle, clothing, artefact, text]}}  # REVIEW (katantra#8)
   gloss: {en: red; reddish}
   form: "loje"
   spelled: {tok-Qaap/sitelen-pona: [󱤫]}
@@ -536,6 +540,7 @@ lexemes:
   spelled: {tok-Qaap/sitelen-pona: [󱥎]}
 - id: lexeme:pimeja
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person, animal, body, food, drink, place, nature, time, vehicle, clothing, artefact, text]}}  # REVIEW (katantra#8)
   gloss: {en: 'black, dark; shadow'}
   notes: {en: tenpo pimeja is night.}
   form: "pimeja"
@@ -593,6 +598,7 @@ lexemes:
   spelled: {tok-Qaap/sitelen-pona: [󱥖]}
 - id: lexeme:seli
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person, animal, body, food, drink, place, nature, time, vehicle, clothing, artefact]}}  # REVIEW (katantra#8)
   gloss: {en: 'hot, warm; fire, heat'}
   form: "seli"
   spelled: {tok-Qaap/sitelen-pona: [󱥗]}
@@ -698,6 +704,7 @@ lexemes:
   spelled: {tok-Qaap/sitelen-pona: [󱥥]}
 - id: lexeme:suwi
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person, animal, body, food, drink, nature]}}  # REVIEW (katantra#8)
   gloss: {en: sweet; cute}
   notes: {en: 'moku suwi is sweets, candy.'}
   form: "suwi"
@@ -774,6 +781,7 @@ lexemes:
   spelled: {tok-Qaap/sitelen-pona: [󱥱]}
 - id: lexeme:walo
   pos: ADJ
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person, animal, body, food, drink, place, nature, vehicle, clothing, artefact, text]}}  # REVIEW (katantra#8)
   gloss: {en: 'white; pale, light-coloured'}
   form: "walo"
   spelled: {tok-Qaap/sitelen-pona: [󱥲]}

@@ -268,3 +268,11 @@ the file's `uncertain`, 2026-12-30, #22):
 ## How far a demonstrative points (2026-12-27, Nabu #601)
 
 UD's `Deixis` says it: این and اینجا are near, آن and آنجا far (two distances: Yousef 2018, p. 69). REVIEW.
+
+## What an adjective makes sense of (2026-12-30, #8)
+
+An adjective's frame names the classes of noun it is said of, beside its noun or before the copula (notes/adjectives.md). A
+noun of none of them makes a sentence marked absurd. No head is found by it: which noun it is said of is worked out for sense
+alone, so nothing is refused, and no accept set or gate moves. The classes are the ones uz, jv, apc, mnc and chg have for the
+same meanings, and each was held to every line of Nabu's course: none is marked absurd. Adjectives said of nearly anything
+(good, new, big) have no frame. REVIEW.

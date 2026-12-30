@@ -134,6 +134,7 @@ lexemes:
   form: Bier
 - id: lexeme:billig
   pos: ADJ
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [animal, dish, food, drink, place, nature, vehicle, clothing, artefact, text, money, event]}}  # REVIEW (katantra#8)
   gloss: {en: cheap}
   form: billig
 - id: lexeme:bissl
@@ -495,6 +496,7 @@ lexemes:
   form: Friah
 - id: lexeme:frisch
   pos: ADJ
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [dish, food, drink, place, nature, weather]}}  # REVIEW (katantra#8)
   gloss: {en: fresh}
   form: frisch
 - id: lexeme:frogn
@@ -707,6 +709,7 @@ lexemes:
   form: Hittn
 - id: lexeme:hoach
   pos: ADJ
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [place, nature, artefact, money]}}  # REVIEW (katantra#8)
   gloss: {en: high}
   form: hoach
 - id: lexeme:hoam
@@ -715,6 +718,7 @@ lexemes:
   form: hoam
 - id: lexeme:hoaß
   pos: ADJ
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [person, animal, body, dish, food, drink, place, nature, weather, time, vehicle, clothing, artefact]}}  # REVIEW (katantra#8)
   gloss: {en: hot}
   form: hoaß
 - id: lexeme:hoaßn
@@ -849,6 +853,7 @@ lexemes:
   form: Johr
 - id: lexeme:jung
   pos: ADJ
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: young}
   form: jung
 - id: lexeme:kaffee
@@ -927,6 +932,7 @@ lexemes:
   - {feats: {Case: 'Acc,Nom', Gender: Fem, Number: Sing}, form: koane, status: listed, statement: {author: 'llm:claude@rules-bar', status: draft}}  # the course; Moser: koa Folge [Folge]: for the owner
 - id: lexeme:kolt
   pos: ADJ
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [person, animal, body, dish, food, drink, place, nature, weather, time, vehicle, clothing, artefact]}}  # REVIEW (katantra#8)
   gloss: {en: cold}
   form: kolt
 - id: lexeme:kondominium
@@ -957,6 +963,7 @@ lexemes:
   form: Krapfn
 - id: lexeme:kronk
   pos: ADJ
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [person, animal, body]}}  # REVIEW (katantra#8)
   gloss: {en: 'ill, sick'}
   form: kronk
 - id: lexeme:kuchl
@@ -992,6 +999,7 @@ lexemes:
   form: lern
 - id: lexeme:liab
   pos: ADJ
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: 'kind, sweet, nice'}
   notes: {en: 'Liab is lieb: of a person, kind; of a child, good or sweet.'}
   form: liab
@@ -1078,6 +1086,7 @@ lexemes:
   - {feats: {Case: Dat}, form: mir, status: listed, statement: {author: 'llm:claude@reflexives-bar', status: draft}}  # as the plain pronoun's
 - id: lexeme:miad
   pos: ADJ
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [person, animal, body]}}  # REVIEW (katantra#8)
   gloss: {en: tired}
   notes: {en: Miad is müde.}
   form: miad
@@ -1233,6 +1242,7 @@ lexemes:
   form: Nocht
 - id: lexeme:nohent
   pos: ADJ
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [person, animal, place, nature, time, vehicle, event]}}  # REVIEW (katantra#8)
   gloss: {en: 'near, close by'}
   notes: {en: Nohent is nahe.}
   form: nohent
@@ -1671,6 +1681,7 @@ lexemes:
   form: Sproch
 - id: lexeme:steil
   pos: ADJ
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [place, nature]}}  # REVIEW (katantra#8)
   gloss: {en: steep}
   form: steil
 - id: lexeme:sterbm
@@ -1746,6 +1757,7 @@ lexemes:
   form: Tatte
 - id: lexeme:teier
   pos: ADJ
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [animal, dish, food, drink, place, nature, vehicle, clothing, artefact, text, money, event]}}  # REVIEW (katantra#8)
   gloss: {en: expensive}
   notes: {en: Teier is teuer.}
   form: teier
@@ -1841,6 +1853,7 @@ lexemes:
   - {feats: {Mood: Ind, Number: Sing, Tense: Pres}, stem: vergiss, status: listed, statement: {author: 'llm:claude@rules-bar', status: draft}}  # the e-i rule reads a stem's first vowel: vergess would be virgess
 - id: lexeme:verheiratet
   pos: ADJ
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [person]}}  # REVIEW (katantra#8)
   gloss: {en: married}
   form: verheiratet
 - id: lexeme:versteahn
@@ -1962,6 +1975,7 @@ lexemes:
   form: wonder
 - id: lexeme:worm
   pos: ADJ
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [person, animal, body, dish, food, drink, place, nature, weather, time, vehicle, clothing, artefact]}}  # REVIEW (katantra#8)
   gloss: {en: warm}
   form: worm
 - id: lexeme:wos
@@ -1996,6 +2010,7 @@ lexemes:
   form: zehn
 - id: lexeme:zfriedn
   pos: ADJ
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: 'happy, content'}
   form: zfriedn
 - id: lexeme:zimmer

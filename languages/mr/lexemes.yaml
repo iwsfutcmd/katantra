@@ -118,6 +118,7 @@ lexemes:
 - id: lexeme:ajari
   pos: ADJ
   requires: []
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: 'ill, sick'}
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
   form: ājārī
@@ -179,6 +180,7 @@ lexemes:
 - id: lexeme:anandi
   pos: ADJ
   requires: []
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [person, animal, time, event]}}  # REVIEW (katantra#8)
   gloss: {en: happy}
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
   form: ānaṁdī
@@ -667,6 +669,7 @@ lexemes:
 - id: lexeme:garam
   pos: ADJ
   requires: []
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [person, animal, body, food, drink, place, nature, weather, time, vehicle, clothing, artefact]}}  # REVIEW (katantra#8)
   gloss: {en: 'hot, warm'}
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
   form: garam
@@ -707,6 +710,7 @@ lexemes:
 - id: lexeme:god
   pos: ADJ
   requires: []
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [person, food, drink, saying]}}  # REVIEW (katantra#8)
   gloss: {en: sweet}
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
   form: goḍ
@@ -738,6 +742,7 @@ lexemes:
   form: havā
 - id: lexeme:hirva
   pos: ADJ
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [animal, body, food, drink, place, nature, vehicle, clothing, artefact, text]}}  # REVIEW (katantra#8)
   gloss: {en: green}
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
   form: hirvā
@@ -759,6 +764,7 @@ lexemes:
 - id: lexeme:hushar
   pos: ADJ
   requires: []
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: clever}
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
   form: huśār
@@ -831,6 +837,7 @@ lexemes:
   spelled: {mr-Deva/standard: []}  # never written alone
 - id: lexeme:javalcha
   pos: ADJ
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [person, animal, place, nature, time, vehicle, event]}}  # REVIEW (katantra#8)
   gloss: {en: 'near, nearby'}
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
   form: javaḷcā
@@ -915,6 +922,7 @@ lexemes:
   form: kāl
 - id: lexeme:kala
   pos: ADJ
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [person, animal, body, food, drink, place, nature, weather, vehicle, clothing, artefact, text]}}  # REVIEW (katantra#8)
   gloss: {en: black}
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
   form: kāḷā
@@ -1106,12 +1114,14 @@ lexemes:
 - id: lexeme:lal
   pos: ADJ
   requires: []
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [animal, body, food, drink, place, nature, vehicle, clothing, artefact, text]}}  # REVIEW (katantra#8)
   gloss: {en: red}
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
   form: lāl
 - id: lexeme:lamb
   pos: ADJ
   requires: []
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [place, nature, time, vehicle, clothing, artefact, text, event]}}  # REVIEW (katantra#8)
   gloss: {en: far; long}
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
   form: lāṁb
@@ -1190,6 +1200,7 @@ lexemes:
 - id: lexeme:mahag
   pos: ADJ
   requires: []
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [animal, food, drink, place, nature, vehicle, clothing, artefact, text, money, event]}}  # REVIEW (katantra#8)
   gloss: {en: expensive}
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
   form: mahāg
@@ -1549,6 +1560,7 @@ lexemes:
   form: paṇ
 - id: lexeme:pandhra
   pos: ADJ
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [person, animal, body, food, drink, place, nature, weather, vehicle, clothing, artefact, text]}}  # REVIEW (katantra#8)
   gloss: {en: white}
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
   form: pāṁḍhrā
@@ -1646,6 +1658,7 @@ lexemes:
   form: pīṭh
 - id: lexeme:pivla
   pos: ADJ
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [animal, body, food, drink, place, nature, vehicle, clothing, artefact, text]}}  # REVIEW (katantra#8)
   gloss: {en: yellow}
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
   form: pivḷā
@@ -1750,6 +1763,7 @@ lexemes:
   form: rāt_rī
 - id: lexeme:rikama
   pos: ADJ
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [person, place, time, vehicle, artefact]}}  # REVIEW (katantra#8)
   gloss: {en: free (not busy); empty}
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
   form: rikāmā
@@ -1928,6 +1942,7 @@ lexemes:
 - id: lexeme:svasta
   pos: ADJ
   requires: []
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [animal, food, drink, place, nature, vehicle, clothing, artefact, text, money, event]}}  # REVIEW (katantra#8)
   gloss: {en: cheap}
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
   form: s_vas_ta
@@ -1959,6 +1974,7 @@ lexemes:
 - id: lexeme:tayar
   pos: ADJ
   requires: []
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [person, animal, body, food, drink, place, vehicle, clothing, artefact, text, money, saying, event]}}  # REVIEW (katantra#8)
   gloss: {en: ready}
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
   form: tayār
@@ -1978,6 +1994,7 @@ lexemes:
 - id: lexeme:thand
   pos: ADJ
   requires: []
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [person, animal, body, food, drink, place, nature, weather, time, vehicle, clothing, artefact]}}  # REVIEW (katantra#8)
   gloss: {en: cold}
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
   form: thaṁḍ

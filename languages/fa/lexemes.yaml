@@ -188,10 +188,12 @@ lexemes:
   form: آپارتِمان
 - id: lexeme:arzan
   pos: ADJ
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [animal, food, drink, place, nature, vehicle, clothing, artefact, text, money, event]}}  # REVIEW (katantra#8)
   gloss: {en: cheap; inexpensive}
   form: اَرزان
 - id: lexeme:asan
   pos: ADJ
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [time, text, saying, event]}}  # REVIEW (katantra#8)
   gloss:
     en: easy
   form: آسان
@@ -336,6 +338,7 @@ lexemes:
   form: بایَد
 - id: lexeme:baz
   pos: ADJ
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [body, place, artefact, text]}}  # REVIEW (katantra#8)
   gloss:
     en: 'open (باز کردن: to open)'
   form: باز
@@ -760,6 +763,7 @@ lexemes:
   form: دُوُّمین
 - id: lexeme:dur
   pos: ADJ
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [person, animal, place, nature, time, vehicle, event]}}  # REVIEW (katantra#8)
   gloss: {en: far}
   form: دور
 - id: lexeme:em
@@ -843,10 +847,12 @@ lexemes:
   spelled: {fa-Arab/standard: []}  # never written alone
 - id: lexeme:garm
   pos: ADJ
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [person, animal, body, food, drink, place, nature, weather, time, vehicle, clothing, artefact]}}  # REVIEW (katantra#8)
   gloss: {en: warm; hot}
   form: گَرم
 - id: lexeme:geran
   pos: ADJ
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [animal, food, drink, place, nature, vehicle, clothing, artefact, text, money, event]}}  # REVIEW (katantra#8)
   gloss: {en: expensive}
   form: گِران
 - id: lexeme:gereftan
@@ -900,6 +906,7 @@ lexemes:
   form: غَذا
 - id: lexeme:ghermez
   pos: ADJ
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [animal, body, food, drink, place, nature, vehicle, clothing, artefact, text]}}  # REVIEW (katantra#8)
   gloss: {en: red}
   form: قِرمِز
 - id: lexeme:gheymat
@@ -946,6 +953,7 @@ lexemes:
   form: گُذَشت
 - id: lexeme:gozashte
   pos: ADJ
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [time, event]}}  # REVIEW (katantra#8)
   gloss: {en: 'last; past (هفتهٔ گذشته: last week)'}
   form: "گُذَشتِه\u06df"
 - id: lexeme:gush
@@ -1357,6 +1365,7 @@ lexemes:
   - {spelled: {fa-Arab/standard: [خواه]}}
 - id: lexeme:khaste
   pos: ADJ
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [person, animal, body]}}  # REVIEW (katantra#8)
   gloss:
     en: tired
   form: "خَستِه\u06df"
@@ -1405,6 +1414,7 @@ lexemes:
   form: خُوش
 - id: lexeme:khoshmaze
   pos: ADJ
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [food, drink]}}  # REVIEW (katantra#8)
   gloss: {en: delicious; tasty}
   lexemes: [lexeme:khosh, lexeme:maze]  # REVIEW: word formation drafted
   form: "خُوشمَزِه\u06df"
@@ -1544,6 +1554,7 @@ lexemes:
   readings: {persian-transcription: maze}
 - id: lexeme:mehraban
   pos: ADJ
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: kind}
   form: مِهرَبان
 - id: lexeme:mesl
@@ -1602,6 +1613,7 @@ lexemes:
   form: مُعَلِّم
 - id: lexeme:mobarak
   pos: ADJ
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [time, event]}}  # REVIEW (katantra#8)
   gloss: {en: blessed; congratulations}
   notes: {en: تولدت مبارک! Happy birthday! عید مبارک! Happy holiday!}
   form: مُبارَک
@@ -1658,6 +1670,7 @@ lexemes:
   form: نَوَد
 - id: lexeme:nazdik
   pos: ADJ
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [person, animal, place, nature, time, vehicle, event]}}  # REVIEW (katantra#8)
   gloss: {en: near; close}
   notes: {en: 'With a place it takes the ezafe: نزدیکِ بانک, near the bank.'}
   form: نَزدیک
@@ -2282,6 +2295,7 @@ lexemes:
   form: ساعَت
 - id: lexeme:sabz
   pos: ADJ
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [animal, body, food, drink, place, nature, vehicle, clothing, artefact, text]}}  # REVIEW (katantra#8)
   gloss: {en: green}
   form: سَبز
 - id: lexeme:sad
@@ -2301,6 +2315,7 @@ lexemes:
   lexemes: [lexeme:safar, lexeme:kardan]  # a phrase (ADR 0170): a light verb, its forms kardan's (Yousef §11.5, pp. 178-179; REVIEW)
 - id: lexeme:sakht
   pos: ADJ
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [body, nature, time, artefact, text, saying, event]}}  # REVIEW (katantra#8)
   gloss:
     en: hard; difficult
   form: سَخت
@@ -2330,6 +2345,7 @@ lexemes:
   form: سارا
 - id: lexeme:sard
   pos: ADJ
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [person, animal, body, food, drink, place, nature, weather, time, vehicle, clothing, artefact]}}  # REVIEW (katantra#8)
   gloss: {en: cold}
   form: سَرد
 - id: lexeme:se
@@ -2345,6 +2361,7 @@ lexemes:
   form: صِدا
 - id: lexeme:sefid
   pos: ADJ
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [person, animal, body, food, drink, place, nature, weather, vehicle, clothing, artefact, text]}}  # REVIEW (katantra#8)
   gloss: {en: white}
   form: سِفید
 - id: lexeme:sefr
@@ -2376,6 +2393,7 @@ lexemes:
   form: شَب
 - id: lexeme:shad
   pos: ADJ
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [person, animal, time, saying, event]}}  # REVIEW (katantra#8)
   gloss:
     en: happy; glad
   form: شاد
@@ -2512,6 +2530,7 @@ lexemes:
   form: سیصَد
 - id: lexeme:siyah
   pos: ADJ
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [person, animal, body, food, drink, place, nature, weather, vehicle, clothing, artefact, text]}}  # REVIEW (katantra#8)
   gloss: {en: black}
   form: سیاه
 - id: lexeme:sizdah
@@ -2603,6 +2622,7 @@ lexemes:
   form: تاکسی
 - id: lexeme:tatil
   pos: ADJ
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [place, time, event]}}  # REVIEW (katantra#8)
   gloss: {en: closed; off (a holiday)}
   form: تَعطیل
 - id: lexeme:tavallod
@@ -2752,6 +2772,7 @@ lexemes:
   form: زِمِستان
 - id: lexeme:zende
   pos: ADJ
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [person, animal, nature]}}  # REVIEW (katantra#8)
   gloss: {en: alive; living}
   form: "زِندِه\u06df"
   readings: {persian-transcription: zende}

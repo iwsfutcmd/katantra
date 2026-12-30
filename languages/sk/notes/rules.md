@@ -439,3 +439,11 @@ Before one word (*ani ja nechcem*) UD has it a particle; a lexeme takes one tag,
   present and the person alike, and neither has an ending there to learn or to test. `by` has no present of its own.
 - 4,956 forms of the lexicon's verbs were compared before and after, affirmative and negative: every spelling is the same.
 - What was left in sk (144) was the agreeing word's gender, since given to its endings (below).
+
+## What an adjective makes sense of (2026-12-30, #8)
+
+An adjective's frame names the classes of noun it is said of, beside its noun or after *byť* (notes/adjectives.md). A noun of
+none of them makes a sentence marked absurd. No head is found by it: which noun it is said of is worked out for sense alone,
+so nothing is refused, and no accept set or gate moves. *Drahý* takes a person: dear. The classes are the ones uz, jv, apc,
+mnc and chg have for the same meanings, and each was held to every line of Nabu's course: none is marked absurd. Adjectives
+said of nearly anything (good, new, big) have no frame. REVIEW.
