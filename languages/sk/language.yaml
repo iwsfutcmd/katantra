@@ -256,7 +256,6 @@ classes:
 - {id: athematic, pos: VERB, gloss: {en: 'jesť, vedieť: -m, -š, -, -me, -te, 3rd plural -ia'}, notes: {en: 'REVIEW: Mistrík p. 85-86 (jesť, vedieť); povedať as vedieť.'}}
 - {id: e-present, pos: VERB, gloss: {en: 'an irregular verb with the present in -em, -eš … -ú (idem, môžem, chcem)'}, notes: {en: 'REVIEW: Mistrík p. 85-86, 88 (chcieť, ísť, budem); its stems are listed.'}}
 - {id: cesat, pos: VERB, gloss: {en: 'písať: píšem, píšu (s becomes š)'}, notes: {en: 'REVIEW: Mistrík p. 78, 81 (česať, češem).'}}
-- {id: listed-present, pos: AUX, gloss: {en: 'byť, whose present is listed form by form: som, si, je, sme, ste, sú'}, notes: {en: 'REVIEW: Mistrík p. 88.'}}
 - {id: zut, pos: VERB, gloss: {en: 'piť, žiť: pijem, žijem'}, notes: {en: 'REVIEW: Mistrík p. 78, 82 (žuť, žujem; biť, piť, šiť, žiť).'}}
 - {id: niest, pos: VERB, gloss: {en: 'niesť: nesiem, nesú (ie becomes e)'}, notes: {en: 'REVIEW: Mistrík p. 78, 80.'}}
 - {id: triet, pos: VERB, gloss: {en: 'pozrieť: pozriem, pozrú'}, notes: {en: 'REVIEW: Mistrík p. 78, 81.'}}
