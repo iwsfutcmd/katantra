@@ -184,7 +184,7 @@ export const createHost = (): Host => {
       return frameRoles(l.declared, lexeme, a["written"] as UdFeatures | undefined);
     },
     // Spelling, sound, readings
-    spell: (a) => spell(speller(a), text(a, "form"), { rivals: a["rivals"] === true }),
+    spell: (a) => spell(speller(a), text(a, "form"), a["rivals"] === true || typeof a["rivals"] === "string" ? { rivals: a["rivals"] } : {}),
     "token-morphs": (a) => piecesOf(language(a), speller(a), lexemes(a), text(a, "surface"), options(a)) ?? null,
     "sound-read": (a) => sound(a).read(text(a)),
     "sound-compare": (a) => sound(a).compare(text(a, "expected"), text(a, "typed"), forms(a)),

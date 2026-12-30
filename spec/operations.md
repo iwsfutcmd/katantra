@@ -61,7 +61,7 @@ state a spelling only), `word` (one word of a phrase, from 0), `next` and `nextT
 
 | `op` | Arguments | Answer |
 | --- | --- | --- |
-| `spell` | `orthography`, `form`, `layer`?, `notation`? (in place of the language's), `rivals`? | `{spelling, alternatives: [{spelling, by}], atoms?, rivals?}`. With `scheme` for `orthography`, the reading. With `rivals: true`, what it would be by one who leaves a rule out: `{rule, spelling}` for each place a rule that says where it applies (`after`, `before`, `at`) took. A rival may hold a sign the orthography does not write. |
+| `spell` | `orthography`, `form`, `layer`?, `notation`? (in place of the language's), `rivals`? | `{spelling, alternatives: [{spelling, by}], atoms?, rivals?}`. With `scheme` for `orthography`, the reading. With `rivals: true`, what it would be by one who leaves a rule out: `{rule, spelling}` for each place a rule that says where it applies (`after`, `before`, `at`) took; with one of its alternatives there in place of `true`, of that spelling. A rival may hold a sign the orthography does not write. |
 | `token-morphs` | `lang`, `orthography`, `lexemes`, `surface` | The letters each lexeme writes in a written word, or null |
 | `sound-read` | `orthography`, `text` | `{sites, syllables, stressed}`: the places where the text's spelling leaves something open, and its stress |
 | `sound-compare` | `orthography`, `expected`, `typed`, `forms`? (the forms the word stands in, for `freeIn`) | `{same, free, differs, sounds}`: said alike, spelled freely, where they differ, and what each says |
