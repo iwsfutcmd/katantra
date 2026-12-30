@@ -84,6 +84,8 @@ As in Nabu (the owner, 2026-12-29).
 - `npm run neighbours [lang]`: where a lexeme's form is chosen by another lexeme of its word (Nabu's ADR 0167: none should be; #9).
   `tools/neighbours.json` has each language's count, which may only fall; after a conversion, `npm run neighbours -- --write`.
 - `npm run codegen`: engine/src/generated from schemas/, after a change there. CI checks it; `npm test` does not.
+- `node --test engine/test/*.test.ts`: the engine alone, on small grammars made up in the tests (seconds). What a real language does is a
+  vector or a text; what no language here shows is a test there.
 - `node tools/vectors.ts spell/uz`: the vectors whose id has that in it.
 - `npm run transforms -- <commit>`: transforms/ from cldr-rbt, where they are written (network).
 - `npm run characters`: the tables of Chinese characters from Unihan, OpenCC and CLDR, each pinned (network).
