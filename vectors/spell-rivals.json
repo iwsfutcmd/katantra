@@ -1,0 +1,122 @@
+{
+ "$comment": "What `spell` gives for `rivals: true` (`Spelled.rivals`): the spelling with one rule left out in one place, of the rules that say where they apply (`after`, `before`, `at`); a letter written one way everywhere has none. What a learner writes who does not know the rule (Nabu's #780).",
+ "vectors": [
+  {
+   "id": "spell/rivals/hbo-final",
+   "op": "spell",
+   "args": {
+    "orthography": "hbo-Hebr/tiberian",
+    "form": "אָדָמ",
+    "rivals": true
+   },
+   "expected": {
+    "spelling": "אדם",
+    "rivals": [
+     {
+      "rule": "spell:hbo-Hebr/tiberian|find=[כמנפצ];after=[א-ת][ְ-ׂ]*;before=[ְ-ׂ]*$:מ",
+      "spelling": "אדמ"
+     }
+    ]
+   },
+   "note": "A final letter is a rule's: one who leaves it out writes the ordinary letter."
+  },
+  {
+   "id": "spell/rivals/hbo-pointed",
+   "op": "spell",
+   "args": {
+    "orthography": "hbo-Hebr/tiberian",
+    "form": "דֶּרֶכ",
+    "layer": "vocalized",
+    "rivals": true
+   },
+   "expected": {
+    "spelling": "דֶּרֶךְ",
+    "rivals": [
+     {
+      "rule": "spell:hbo-Hebr/tiberian#vocalized|find=[כמנפצ];after=[א-ת][ְ-ׂ]*;before=[ְ-ׂ]*$:כ",
+      "spelling": "דֶּרֶכ"
+     },
+     {
+      "rule": "spell:hbo-Hebr/tiberian#vocalized|find=ך;before=ּ?$",
+      "spelling": "דֶּרֶך"
+     }
+    ]
+   },
+   "note": "The later rules run over what is left: with no final kaf, no shewa under it; with the kaf and no shewa, the other."
+  },
+  {
+   "id": "spell/rivals/uz-cyrl-e",
+   "op": "spell",
+   "args": {
+    "orthography": "uz-Cyrl/standard",
+    "form": "erta+ga",
+    "rivals": true
+   },
+   "expected": {
+    "spelling": "эртага",
+    "rivals": [
+     {
+      "rule": "spell:uz-Cyrl/standard|find=[eE];at=start:e",
+      "spelling": "ертага"
+     }
+    ]
+   },
+   "note": "The rule for e at a word's start left out, e's rule elsewhere takes it."
+  },
+  {
+   "id": "spell/rivals/sk-each-place",
+   "op": "spell",
+   "args": {
+    "orthography": "sk-Latn/standard",
+    "form": "ďeťi",
+    "rivals": true
+   },
+   "expected": {
+    "spelling": "deti",
+    "rivals": [
+     {
+      "rule": "spell:sk-Latn/standard|find=[ďťňľ];before=[eií]:ď",
+      "spelling": "ďeti"
+     },
+     {
+      "rule": "spell:sk-Latn/standard|find=[ďťňľ];before=[eií]:ť",
+      "spelling": "deťi"
+     }
+    ]
+   },
+   "note": "One place at a time, never both: each is one slip."
+  },
+  {
+   "id": "spell/rivals/none",
+   "op": "spell",
+   "args": {
+    "orthography": "es-Latn/standard",
+    "form": "casa",
+    "rivals": true
+   },
+   "expected": {
+    "spelling": "casa",
+    "rivals": null
+   },
+   "note": "No rule that says where it applies took anything."
+  },
+  {
+   "id": "spell/rivals/hbo-alternative",
+   "op": "spell",
+   "args": {
+    "orthography": "hbo-Hebr/tiberian",
+    "form": "יַאֲרִיכ+וּ+נ",
+    "rivals": "יארכון"
+   },
+   "expected": {
+    "rivals": [
+     {
+      "rule": "spell:hbo-Hebr/tiberian|find=[כמנפצ];after=[א-ת][ְ-ׂ]*;before=[ְ-ׂ]*$:נ",
+      "spelling": "יארכונ"
+     }
+    ]
+   },
+   "note": "Asked of one of the form's alternatives (the vowel letter not written), the rivals are that spelling's."
+  }
+ ]
+}
