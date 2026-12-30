@@ -1221,6 +1221,18 @@ const searchHeads = (lang: CompiledLanguage, words: readonly PhraseWord[], optio
     });
   });
   for (const [n] of contested) takes.delete(n);
+  // Whether word j is an adjective that describes a noun, by what its part of speech states (tok kili loje li suwi; past
+  // another that does: waso lili jelo), or that may, its clause having a verb (jv gadhah montor lami).
+  const attributive = (j: number): boolean => {
+    const h = words[j];
+    if (h === undefined || posOf(h) !== "ADJ") return false;
+    if (words.some((x) => posOf(x) === "VERB" && clauses.get(x.n) === clauses.get(h.n))) return true;
+    return [1, -1].some((step) => {
+      let k = j + step;
+      while (posOf(words[k] ?? h) === "ADJ" && words[k] !== undefined) k += step;
+      return ownOnto(j, k, (rel) => rel === "amod");
+    });
+  };
   const argued: { readonly n: number; readonly heads: readonly { readonly head: number; readonly rel: string }[] }[] = [];
   for (const [i, w] of words.entries()) {
     if (w.head !== undefined || w.rel !== undefined || headsClause(w) || takes.has(w.n)) continue;
@@ -1251,8 +1263,8 @@ const searchHeads = (lang: CompiledLanguage, words: readonly PhraseWord[], optio
       const describes = ownOnto(j, j + 1, () => true) || ownOnto(j, j - 1, (rel) => rel === "amod");
       for (const [rel, slot] of Object.entries(frame)) {
         // A slot of a relation its own part of speech states is evidence only where the slot says so (`alone`); so is an
-        // adjective's subject, which may as well be what it describes (`saidOf`).
-        if ((slot.alone !== true && (ownRels.has(rel) || (rel === "nsubj" && posOf(h) === "ADJ"))) || filled.has(`${h.n} ${rel}`) || objects.has(`${h.n} ${rel}`) || (slot.alone === true && (taken(h.n, rel) || describes)) || !fitsSlot(slot, entry, side, () => writtenOf(w)) || !cased(slot, adpositions, w) || !near(slot, adpositions, i, j)) continue;
+        // adjective's subject where the adjective describes a noun, or may (`attributive`).
+        if ((slot.alone !== true && (ownRels.has(rel) || (rel === "nsubj" && attributive(j)))) || filled.has(`${h.n} ${rel}`) || objects.has(`${h.n} ${rel}`) || (slot.alone === true && (taken(h.n, rel) || describes)) || !fitsSlot(slot, entry, side, () => writtenOf(w)) || !cased(slot, adpositions, w) || !near(slot, adpositions, i, j)) continue;
         // A word that fits two slots alike (a copula's subject and what is said of it, both nominative) is placed by neither
         // alone: grc τὰ γράμματα, a neuter plural beside a singular ἐστιν, is no predicate for failing to agree. An
         // argument's slot another word has, or in which the two do not merge, is no rival (uz Otam olma oldi; Olma oldim).

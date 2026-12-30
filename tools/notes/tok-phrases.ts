@@ -27,6 +27,10 @@ const FOUND = [
   ["scene", "tenpo ni la jan li kama", "what la follows is no subject"],
   ["goal", "jan li kama tan ma", "where from, by its preposition"],
   ["to", "mi pana e mani tawa jan", "who gets it, by tawa"],
+  ["predicate", "suno li seli", "an adjective after li: what it is said of"],
+  ["described", "kili loje li suwi", "one that describes the noun beside it is not said of it: the one after li is"],
+  ["described-twice", "waso lili jelo li lon sewi", "nor is one past another"],
+  ["described-object", "mama meli mi li pali e moku suwi", "nor one beside a verb: the subject is the verb's"],
 ] as const;
 
 const vectors: unknown[] = [];
