@@ -119,6 +119,7 @@ lexemes:
   form: agradecer
 - id: lexeme:agrio
   pos: ADJ
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [food, drink]}}  # REVIEW (katantra#8)
   gloss: {en: sour}
   form: agrio
 - id: lexeme:agromercado
@@ -230,11 +231,13 @@ lexemes:
   form: almendrón
 - id: lexeme:alto
   pos: ADJ
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [person, animal, food, place, nature, vehicle, artefact, money, saying]}}  # REVIEW (katantra#8)
   gloss: {en: high; tall; loud}
   notes: {en: 'Alta with feminine nouns: la presión alta. Daniel es alto: Daniel is tall. Hablar alto: to talk loudly.'}
   form: alto
 - id: lexeme:amable
   pos: ADJ
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [person]}}  # REVIEW (katantra#8)
   gloss: {en: kind; nice}
   notes: {en: 'Muy amable, or es usted muy amable: how kind of you. One form for men and women.'}
   form: amable
@@ -333,6 +336,7 @@ lexemes:
   form: arroz
 - id: lexeme:asado
   pos: ADJ
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [animal, food]}}  # REVIEW (katantra#8)
   gloss: {en: roast; roasted}
   notes: {en: 'Lechón asado, pollo asado. Un asado is also a barbecue, above all in Argentina.'}
   form: asado
@@ -416,6 +420,7 @@ lexemes:
   form: azotea
 - id: lexeme:azul
   pos: ADJ
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [animal, body, food, drink, place, nature, vehicle, clothing, artefact, text]}}  # REVIEW (katantra#8)
   gloss: {en: blue}
   notes: {en: 'The same for both genders: un pulóver azul, una jaba azul; plural azules. The Cuban flag is azul, blanca y roja.'}
   form: azul
@@ -470,6 +475,7 @@ lexemes:
   form: banco
 - id: lexeme:barato
   pos: ADJ
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [animal, food, drink, place, nature, vehicle, clothing, artefact, text, money, event]}}  # REVIEW (katantra#8)
   gloss: {en: cheap; inexpensive}
   form: barato
 - id: lexeme:barrio
@@ -556,6 +562,7 @@ lexemes:
   form: bien
 - id: lexeme:bilingüe
   pos: ADJ
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [person, place, text, saying, event]}}  # REVIEW (katantra#8)
   gloss: {en: bilingual}
   notes: {en: 'With ü: the two dots (la diéresis) tell you to say the u, bi-lin-güe, as in pingüino and vergüenza. Without them, gue sounds as in guerra. In Miami, un puesto bilingüe often pays more.'}
   form: bilingüe
@@ -567,6 +574,7 @@ lexemes:
   form: bisabuelo
 - id: lexeme:blanco
   pos: ADJ
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [person, animal, body, food, drink, place, nature, weather, vehicle, clothing, artefact, text]}}  # REVIEW (katantra#8)
   gloss: {en: white}
   form: blanco
 - id: lexeme:bodega
@@ -835,6 +843,7 @@ lexemes:
   form: carne
 - id: lexeme:caro
   pos: ADJ
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [animal, food, drink, place, nature, vehicle, clothing, artefact, text, money, event]}}  # REVIEW (katantra#8)
   gloss: {en: expensive; dear}
   notes: {en: ¡Qué caro! is what every Cuban grandmother says at the register.}
   form: caro
@@ -1243,6 +1252,7 @@ lexemes:
   form: criar
 - id: lexeme:cruel
   pos: ADJ
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [person, animal, weather, time, saying, event]}}  # REVIEW (katantra#8)
   gloss: {en: cruel}
   notes: {en: 'The same for a man or a woman; plural crueles. El cruel: the cruel one. In the second half of the rose poem, Martí grows the white rose for the cruel one too: neither thistles nor nettles.'}
   form: cruel
@@ -1519,6 +1529,7 @@ lexemes:
   form: diez
 - id: lexeme:difícil
   pos: ADJ
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [person, time, artefact, text, saying, event]}}  # REVIEW (katantra#8)
   gloss: {en: difficult; hard}
   notes: {en: 'With an accent on the first í: di-fí-cil, like fácil (easy); the plurals difíciles and fáciles keep it.'}
   form: difícil
@@ -1615,6 +1626,7 @@ lexemes:
   form: donde
 - id: lexeme:dormido
   pos: ADJ
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [person, animal, body, food]}}  # REVIEW (katantra#8)
   gloss: {en: 'asleep; frijoles dormidos: beans left overnight'}
   notes: {en: 'Frijoles negros dormidos: black beans cooked the day before and left to sleep overnight, so they come out thicker and tastier. Every Cuban cook swears by it.'}
   form: dormido
@@ -1749,6 +1761,7 @@ lexemes:
   form: enamorar+se
 - id: lexeme:encantado
   pos: ADJ
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [person]}}  # REVIEW (katantra#8)
   gloss: {en: nice to meet you; delighted}
   notes: {en: 'A man says encantado, a woman encantada.'}
   form: encantado
@@ -1963,6 +1976,7 @@ lexemes:
   form: felicidades
 - id: lexeme:feliz
   pos: ADJ
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [person, animal, place, time, saying, event]}}  # REVIEW (katantra#8)
   gloss: {en: happy}
   notes: {en: 'Plural felices: z becomes c before e. Besides Happy Birthday, Cubans sing Felicidades at a birthday.'}
   form: feliz
@@ -2022,6 +2036,7 @@ lexemes:
   form: foto
 - id: lexeme:franco
   pos: ADJ
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [person, body, saying]}}  # REVIEW (katantra#8)
   gloss: {en: frank; open; candid}
   notes: {en: 'Franca for a woman. Una mano franca is a hand held out openly, in friendship. Para serte franco: to be frank with you.'}
   form: franco
@@ -2526,6 +2541,7 @@ lexemes:
   form: José
 - id: lexeme:joven
   pos: ADJ
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: young; young person}
   notes: {en: 'The same for men and women: un joven, una joven. The plural takes an accent: jóvenes.'}
   form: joven
@@ -2629,6 +2645,7 @@ lexemes:
   form: libertad
 - id: lexeme:libre
   pos: ADJ
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [person, animal, place, time, vehicle]}}  # REVIEW (katantra#8)
   gloss: {en: free}
   notes: {en: 'Free as in freedom: un país libre, un día libre. Free of charge is gratis. The same for a man or a woman. A Cuba libre is also rum and cola, a drink named for Cuba''s independence around 1900. After quería que the verb goes into the past subjunctive: Martí quería que Cuba fuera libre.'}
   form: libre
@@ -2775,6 +2792,7 @@ lexemes:
   form: madrugar
 - id: lexeme:maduro
   pos: ADJ
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [person, food, nature]}}  # REVIEW (katantra#8)
   gloss: {en: ripe; mature}
   notes: {en: 'Plátanos maduros: ripe plantains, fried until sweet and dark at the edges; just maduros, the dish (maduro.noun). Of people, maduro means mature. REVIEW (#293): split from the noun, the owner 2026-12-20.'}
   form: maduro
@@ -3263,6 +3281,7 @@ lexemes:
   form: negocio
 - id: lexeme:negro
   pos: ADJ
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [person, animal, body, food, drink, place, nature, weather, vehicle, clothing, artefact, text]}}  # REVIEW (katantra#8)
   gloss: {en: black}
   notes: {en: 'Frijoles negros: black beans, the Cuban default. In Cuban families mi negro, mi negra is also a term of endearment.'}
   form: negro
@@ -3444,6 +3463,7 @@ lexemes:
   form: olvidar
 - id: lexeme:orgulloso
   pos: ADJ
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [person]}}  # REVIEW (katantra#8)
   gloss: {en: proud}
   notes: {en: 'Orgullosa for a woman. Orgulloso de: proud of (estoy orgullosa de ti). El orgullo: pride. With one r and ll: or-gu-llo-so.'}
   form: orgulloso
@@ -3641,6 +3661,7 @@ lexemes:
   form: pelotero
 - id: lexeme:penoso
   pos: ADJ
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [person, event]}}  # REVIEW (katantra#8)
   gloss: {en: shy; easily embarrassed (Cuban)}
   notes: {en: 'In Cuba and the Caribbean, ser penoso is to be shy, and me da pena is I''m embarrassed. In Spain and Mexico penoso means painful or pitiful, and shy is tímido.'}
   form: penoso
@@ -3780,6 +3801,7 @@ lexemes:
   form: plátano
 - id: lexeme:pobre
   pos: ADJ
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [person, animal, place]}}  # REVIEW (katantra#8)
   gloss: {en: poor}
   notes: {en: 'Before a noun it means unfortunate: ¡pobre Yunior!, poor Yunior.'}
   form: pobre
@@ -4222,6 +4244,7 @@ lexemes:
   form: reír+se
 - id: lexeme:rico
   pos: ADJ
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [person, food, drink, place]}}  # REVIEW (katantra#8)
   gloss: {en: delicious; tasty; rich}
   notes: {en: '¡Qué rico!: how delicious! Cubans say it about food, a breeze, a nap, anything good. Está rico: it tastes good; es rico: he is rich.'}
   form: rico
@@ -4233,6 +4256,7 @@ lexemes:
   form: rodilla
 - id: lexeme:rojo
   pos: ADJ
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [animal, body, food, drink, place, nature, vehicle, clothing, artefact, text]}}  # REVIEW (katantra#8)
   gloss: {en: red}
   notes: {en: 'Colours agree like other adjectives: un pulóver rojo, una jaba roja.'}
   form: rojo
@@ -4449,6 +4473,7 @@ lexemes:
   - {feats: {Mood: Sub, Tense: Pres}, stem: se, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
 - id: lexeme:serio
   pos: ADJ
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [person, text, saying, event]}}  # REVIEW (katantra#8)
   gloss: {en: 'serious; reliable, responsible'}
   notes: {en: 'Un muchacho serio, una muchacha seria: high praise from a Cuban abuela. Seria (serious) has no accent; sería, with one, is would be (ser).'}
   form: serio
@@ -4538,6 +4563,7 @@ lexemes:
   spelled: {es-Latn/standard: [sin embargo]}
 - id: lexeme:sincero
   pos: ADJ
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [person, text, saying]}}  # REVIEW (katantra#8)
   gloss: {en: sincere; honest}
   notes: {en: 'Sincera for a woman. Written with c, though Cubans say it with an s: sin-ce-ro. Para serte sincero: to be honest with you.'}
   form: sincero
@@ -4833,6 +4859,7 @@ lexemes:
   form: tostón
 - id: lexeme:trabajador
   pos: ADJ
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: hard-working; worker}
   notes: {en: 'Es muy trabajador: he works hard, another of Abuela''s highest compliments. A woman is trabajadora. With j: trabajar, trabajo, trabajador.'}
   form: trabajador
@@ -4949,6 +4976,7 @@ lexemes:
   form: un
 - id: lexeme:unido
   pos: ADJ
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [person, place]}}  # REVIEW (katantra#8)
   gloss: {en: close (of a family); united}
   notes: {en: 'Una familia muy unida: a very close family. Los Estados Unidos: the United States.'}
   form: unido

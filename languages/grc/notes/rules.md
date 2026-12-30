@@ -456,3 +456,11 @@ distance, and neither does δεῦρο, to here: they differ in motion, and a di
 
 The only noun here that chooses its gender is παῖς (ὁ παῖς, ἡ παῖς). Its two choices are `masc` and `fem`, which no other word takes
 (2026-12-30). REVIEW if another noun with a choice of gender is added.
+
+## What an adjective makes sense of (2026-12-30, #8)
+
+An adjective's frame names the classes of noun it is said of, beside its noun or with εἰμί (notes/adjectives.md). A noun of
+none of them makes a sentence marked absurd. No head is found by it: which noun it is said of is worked out for sense alone,
+so nothing is refused, and no accept set or gate moves. *Χρυσοῦς* takes gods, people and animals: a statue of one is golden.
+The classes are the ones uz, jv, apc, mnc and chg have for the same meanings, and each was held to every line of Nabu's
+course: none is marked absurd. Adjectives said of nearly anything (good, new, big) have no frame. REVIEW.

@@ -1531,11 +1531,82 @@ export interface PhraseSwap {
 }
 
 /**
+ * The noun each adjective with an `nsubj` slot is said of, by word, where it has no dependent by that relation (es *la casa
+ * es barata*, whose noun is the copula's subject; *una casa barata*, whose noun is the adjective's head):
+ *
+ * 1. where its relation is given, its head as `amod`, else the word its condition's `controller` reads (`controlOf`);
+ * 2. with no relation given, the noun beside it that it merges onto unchanged as `amod` (sk *pekný mesiac*), where only one is;
+ * 3. else, in a clause with one AUX, that AUX's subject, given or the only word of the clause that could be (mr आंबा गोड आहे).
+ *
+ * An adjective none of these places is not in it. This settles no head: it is for sense alone, and never refuses.
+ */
+const saidOf = (lang: CompiledLanguage, words: readonly PhraseWord[], options: Pick<RealiseOptions, "blocking" | "pinned" | "spellings"> = {}): ReadonlyMap<number, number> => {
+  const out = new Map<number, number>();
+  const posOf = (w: PhraseWord | undefined): string | undefined => lang.lexemes.get(lexemeId((w === undefined ? undefined : baseOf(w))?.lexeme ?? ""))?.pos;
+  const isNoun = (w: PhraseWord | undefined): boolean => ["NOUN", "PROPN"].includes(posOf(w) ?? "");
+  const adjectives = words.filter((w) => posOf(w) === "ADJ" && frameAs(lang, w)?.["nsubj"] !== undefined && !words.some((d) => d.head === w.n && d.rel === "nsubj"));
+  if (adjectives.length === 0) return out;
+  const conditionsOf = (w: PhraseWord): readonly MergeOn[] => {
+    const on = lang.declared.phrase?.[posOf(w) ?? ""]?.on;
+    return on === undefined ? [] : [on, ...(on.or ?? []).map((c) => ({ ...c, at: c.at ?? on.at }) as MergeOn)];
+  };
+  // Whether word i could stand under word j by a relation its part of speech states, neither losing a lexeme for it. One
+  // gained is a value the head does not write (mr आहे, its subject's gender): it speaks against a word beside, not a subject.
+  const could = (i: number, j: number, rel: string): boolean => {
+    const w = words[i];
+    const h = words[j];
+    if (w === undefined || h === undefined || !conditionsOf(w).some((c) => c.rel === rel && (c.at === undefined || c.at === (i < j ? "before" : "after")))) return false;
+    const pair: readonly PhraseWord[] = [{ n: w.n, lexemes: w.lexemes, head: h.n, rel }, { n: h.n, lexemes: h.lexemes }];
+    const made = realisePhrase(lang, i < j ? pair : [...pair].reverse(), options);
+    return made.ok && made.value.every((x) => x.removed.length === 0 && (rel === "nsubj" || x.added.length === 0));
+  };
+  // Whether a noun says more of the noun beside it: whose it is (fa لباس‌های بچه‌ها).
+  const saysMore = (i: number): boolean =>
+    [i - 1, i + 1].some((j) => isNoun(words[j]) && [...new Set(conditionsOf(words[i] as PhraseWord).map((c) => c.rel))].some((rel) => rel !== undefined && rel !== "nsubj" && could(i, j, rel)));
+  const clauses = clausesOf(lang, words);
+  // What stands before a noun and says more of it is passed over to find its adposition (es de la casa).
+  const afterAdposition = (i: number): boolean => {
+    let j = i - 1;
+    while (["DET", "NUM", "ADJ"].includes(posOf(words[j]) ?? "")) j -= 1;
+    return posOf(words[j]) === "ADP" || words.some((d) => d.rel === "case" && d.head === words[i]?.n);
+  };
+  for (const w of adjectives) {
+    const i = words.indexOf(w);
+    if (w.rel === "amod" && w.head !== undefined) {
+      out.set(w.n, w.head);
+      continue;
+    }
+    if (w.head !== undefined && w.rel !== undefined) {
+      const controller = conditionsOf(w).find((c) => c.rel === w.rel && c.controller !== undefined)?.controller;
+      if (controller === undefined) continue;
+      const { subject } = controlOf(lang, words, w, controller, (x) => writtenFeats(lang, x, options));
+      if (subject !== undefined) {
+        out.set(w.n, subject.n);
+        continue;
+      }
+    } else {
+      const beside = [i - 1, i + 1].filter((j) => isNoun(words[j]) && could(i, j, "amod"));
+      if (beside.length === 1) out.set(w.n, (words[beside[0] as number] as PhraseWord).n);
+      if (beside.length > 0) continue;
+    }
+    const clause = [...words.keys()].filter((j) => clauses.get((words[j] as PhraseWord).n) === clauses.get(w.n));
+    const copulas = clause.filter((j) => posOf(words[j]) === "AUX");
+    const copula = copulas.length === 1 ? words[copulas[0] as number] : undefined;
+    if (copula === undefined) continue;
+    const given = words.filter((d) => d.head === copula.n && d.rel === "nsubj");
+    const subjects = given.length > 0 ? given : clause.filter((j) => (isNoun(words[j]) || posOf(words[j]) === "PRON") && words[j]?.head === undefined && !afterAdposition(j) && !saysMore(j) && could(j, copulas[0] as number, "nsubj")).map((j) => words[j] as PhraseWord);
+    if (subjects.length === 1) out.set(w.n, (subjects[0] as PhraseWord).n);
+  }
+  return out;
+};
+
+/**
  * What a phrase's frames say of it (ADR 0186), for each head whose base has a `frame`: a slot it `required` that no
  * word fills (`missing`), a word in a slot whose `has` or `lacks` its own values break (`has`, `lacks`): each
  * ungrammatical; and a word with semantic classes, none of which its slot `expects` (`absurd`): grammatical, but
  * known to make little sense. A slot with no `expects`, or a word with no classes, says nothing of sense. Read off the
- * words' relations as given (stated, or found by `findHeads`): a relation no one states says nothing.
+ * words' relations as given (stated, or found by `findHeads`): a relation no one states says nothing, but for the noun
+ * an adjective is said of, which its `nsubj` slot judges for sense alone wherever it stands (`said`: `saidOf`).
  */
 export interface FrameFinding {
   readonly kind: "missing" | "has" | "lacks" | "absurd";
@@ -1545,7 +1616,7 @@ export interface FrameFinding {
   readonly n?: number;
 }
 
-export const frameFindings = (lang: CompiledLanguage, words: readonly PhraseWord[]): readonly FrameFinding[] => {
+export const frameFindings = (lang: CompiledLanguage, words: readonly PhraseWord[], said: ReadonlyMap<number, number> = saidOf(lang, words)): readonly FrameFinding[] => {
   const entryOf = (w: PhraseWord): Lexeme | undefined => {
     const b = baseOf(w);
     return b === undefined ? undefined : lang.lexemes.get(lexemeId(b.lexeme));
@@ -1563,7 +1634,11 @@ export const frameFindings = (lang: CompiledLanguage, words: readonly PhraseWord
         const own = lang.own.get(e.id) ?? e.feats ?? {};
         if (Object.entries(slot.has ?? {}).some(([f, v]) => !(own[f] ?? "").split(",").includes(v))) out.push({ kind: "has", head: h.n, rel, n: d.n });
         if ((slot.lacks ?? []).some((f) => own[f] !== undefined)) out.push({ kind: "lacks", head: h.n, rel, n: d.n });
-        if (slot.expects !== undefined && e.semantic !== undefined && !e.semantic.some((c) => slot.expects?.includes(c) === true)) out.push({ kind: "absurd", head: h.n, rel, n: d.n });
+      }
+      const of = rel === "nsubj" && in_.length === 0 ? words.find((d) => d.n === said.get(h.n)) : undefined;
+      for (const d of of === undefined ? in_ : [of]) {
+        const classes = entryOf(d)?.semantic;
+        if (slot.expects !== undefined && classes !== undefined && !classes.some((c) => slot.expects?.includes(c) === true)) out.push({ kind: "absurd", head: h.n, rel, n: d.n });
       }
     }
   }
@@ -1573,12 +1648,13 @@ export const frameFindings = (lang: CompiledLanguage, words: readonly PhraseWord
 /**
  * What a swap adds to a phrase's frame findings (`frameFindings`, ADR 0186): `ungrammatical` where it adds a missing,
  * `has` or `lacks` finding (the swap is not made), `absurd` where it adds an absurd one (it is made, and marked). A
- * finding the phrase had before is its author's and counts for nothing.
+ * finding the phrase had before is its author's and counts for nothing. What an adjective is said of (`said`) is the
+ * phrase's before: a swap puts another word there, never another relation.
  */
-const swapFindings = (lang: CompiledLanguage, before: readonly PhraseWord[], after: readonly PhraseWord[]): { readonly ungrammatical: boolean; readonly absurd: boolean } => {
+const swapFindings = (lang: CompiledLanguage, before: readonly PhraseWord[], after: readonly PhraseWord[], said: ReadonlyMap<number, number>): { readonly ungrammatical: boolean; readonly absurd: boolean } => {
   const key = (f: FrameFinding): string => `${f.kind}|${f.head}|${f.rel}|${f.n ?? ""}`;
-  const had = new Set(frameFindings(lang, before).map(key));
-  const added = frameFindings(lang, after).filter((f) => !had.has(key(f)));
+  const had = new Set(frameFindings(lang, before, said).map(key));
+  const added = frameFindings(lang, after, said).filter((f) => !had.has(key(f)));
   return { ungrammatical: added.some((f) => f.kind !== "absurd"), absurd: added.some((f) => f.kind === "absurd") };
 };
 
@@ -1764,6 +1840,7 @@ export const swapsAt = (lang: CompiledLanguage, words: readonly PhraseWord[], n:
       return e !== undefined && never !== undefined && (e.semantic ?? []).some((c) => never.includes(c)) && bareAt(lang, ws, w, e, options) !== undefined;
     }).map((w) => w.n);
   const bereftBefore = bereft(words);
+  const describes = saidOf(lang, words, options);
   const out: PhraseSwap[] = [];
   for (const [id, other] of [...lang.lexemes].sort(([a], [b]) => (a < b ? -1 : a > b ? 1 : 0))) {
     if (id === lexemeId(base.lexeme) || other.pos !== entry.pos || own(other.feats, false) !== rest) continue;
@@ -1808,7 +1885,7 @@ export const swapsAt = (lang: CompiledLanguage, words: readonly PhraseWord[], n:
       const head = r.value.find((x) => x.n === word.head);
       if (crosses.some((h) => !(head?.agrees ?? []).some((d) => d.by === "marks" && d.from === n && d.feature === h.to))) continue;
       // Grammatical valency (ADR 0186): a swap that breaks a frame is not made; one that only makes little sense is marked.
-      const found = swapFindings(lang, words, swapped);
+      const found = swapFindings(lang, words, swapped, describes);
       if (found.ungrammatical) continue;
       const forms = (ws: readonly PhraseRealisedWord[]): string => JSON.stringify(ws.map((x) => x.realisation.form));
       const besides = (ws: readonly PhraseRealisedWord[]): string => forms(ws.filter((x) => x.n !== n));
@@ -1972,6 +2049,8 @@ export const putsAt = (lang: CompiledLanguage, words: readonly PhraseWord[], n: 
   // asked for the brother): the sentence would say the same thing of itself twice.
   const elsewhere = new Set(words.filter((w) => w.n !== n).flatMap((w) => w.lexemes.map((l) => lexemeId(l.lexeme))));
   const alone = aloneOf(lang, words, n, options);
+  const said = saidOf(lang, words, options);
+  const saidAlone = alone === undefined ? said : saidOf(lang, alone, options);
   const out: PhraseSwap[] = [];
   let tried = 0;
   for (const id of [...new Set(lexemes.map(lexemeId))]) {
@@ -1986,10 +2065,10 @@ export const putsAt = (lang: CompiledLanguage, words: readonly PhraseWord[], n: 
     if (lexemesOf === undefined) continue;
     const swapped = words.map((w) => (w.n === n ? { ...w, lexemes: lexemesOf } : w));
     // Grammatical valency (ADR 0186): a swap that breaks a frame is not made; one that only makes little sense is marked.
-    const found = swapFindings(lang, words, swapped);
+    const found = swapFindings(lang, words, swapped, said);
     if (found.ungrammatical) continue;
     const single = alone?.map((w) => (w.n === n ? { ...w, lexemes: lexemesOf } : w));
-    const there = alone === undefined || single === undefined ? undefined : swapFindings(lang, alone, single);
+    const there = alone === undefined || single === undefined ? undefined : swapFindings(lang, alone, single, saidAlone);
     if (there?.ungrammatical === true || (single !== undefined && !realisePhrase(lang, single, options, new Map(), true).ok)) continue;
     const absurd = found.absurd || there?.absurd === true ? { absurd: true as const } : {};
     const r = realisePhrase(lang, swapped, options, new Map(), true);

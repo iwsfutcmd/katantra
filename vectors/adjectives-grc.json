@@ -1,0 +1,455 @@
+{
+ "$comment": "What an adjective's frame says of a noun put beside it, or under its copula (grc): absurd, never refused. REVIEW.",
+ "vectors": [
+  {
+   "id": "phrase-puts/grc/adjective-predicate",
+   "op": "phrase-puts",
+   "args": {
+    "lang": "grc",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ho",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:ms.nom"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:adelphos",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:nom.sg"
+       }
+      ],
+      "head": 4,
+      "rel": "nsubj"
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:sophos",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:ms.nom"
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:eimi",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:pres"
+       },
+       {
+        "lexeme": "lexeme:3sg"
+       }
+      ]
+     }
+    ],
+    "n": 2,
+    "lexemes": [
+     "lexeme:philos",
+     "lexeme:peripatos"
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": [
+     {
+      "lexeme": "lexeme:philos",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "ὁ"
+        }
+       },
+       {
+        "n": 2,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "φῐ́λ+ος"
+        }
+       },
+       {
+        "n": 3,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "σοφ+ός"
+        }
+       },
+       {
+        "n": 4,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "ἐστῐ́(ν)"
+        }
+       }
+      ],
+      "absurd": null
+     },
+     {
+      "lexeme": "lexeme:peripatos",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "ὁ"
+        }
+       },
+       {
+        "n": 2,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "περῐ́πᾰτ+ος"
+        }
+       },
+       {
+        "n": 3,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "σοφ+ός"
+        }
+       },
+       {
+        "n": 4,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "ἐστῐ́(ν)"
+        }
+       }
+      ],
+      "absurd": true
+     }
+    ]
+   },
+   "note": "*ho,ms.nom *adelphos,nom.sg *sophos,ms.nom *eimi,pres,3sg: with εἰμί: wise, a person."
+  },
+  {
+   "id": "phrase-puts/grc/adjective-attribute",
+   "op": "phrase-puts",
+   "args": {
+    "lang": "grc",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:lego",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:pres"
+       },
+       {
+        "lexeme": "lexeme:1sg"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ho",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:fs.dat"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:sophos",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:fs.dat"
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:gyne",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:dat.sg"
+       }
+      ],
+      "head": 1,
+      "rel": "iobj"
+     }
+    ],
+    "n": 4,
+    "lexemes": [
+     "lexeme:adelphe",
+     "lexeme:trapeza"
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": [
+     {
+      "lexeme": "lexeme:adelphe",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "-λέγ++ω"
+        }
+       },
+       {
+        "n": 2,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "τ+ῇ"
+        }
+       },
+       {
+        "n": 3,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "σοφ+ῇ"
+        }
+       },
+       {
+        "n": 4,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "ᾰ̓δελφ+ῇ"
+        }
+       }
+      ],
+      "absurd": null
+     },
+     {
+      "lexeme": "lexeme:trapeza",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "-λέγ++ω"
+        }
+       },
+       {
+        "n": 2,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "τ+ῇ"
+        }
+       },
+       {
+        "n": 3,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "σοφ+ῇ"
+        }
+       },
+       {
+        "n": 4,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "τρᾰπέζ+ῃ"
+        }
+       }
+      ],
+      "absurd": true
+     }
+    ]
+   },
+   "note": "*lego,pres,1sg *ho,fs.dat *sophos,fs.dat *gyne,dat.sg: between article and noun, whatever its case."
+  },
+  {
+   "id": "phrase-puts/grc/adjective-golden",
+   "op": "phrase-puts",
+   "args": {
+    "lang": "grc",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ho",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:fs.nom"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:trapeza",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:nom.sg"
+       }
+      ],
+      "head": 4,
+      "rel": "nsubj"
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:chrysous",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:fs.nom"
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:eimi",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:pres"
+       },
+       {
+        "lexeme": "lexeme:3sg"
+       }
+      ]
+     }
+    ],
+    "n": 2,
+    "lexemes": [
+     "lexeme:oikia",
+     "lexeme:nyx"
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": [
+     {
+      "lexeme": "lexeme:oikia",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "ἣ"
+        }
+       },
+       {
+        "n": 2,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "οἰκῐ́+ᾱ"
+        }
+       },
+       {
+        "n": 3,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "χρῡσ+ῆ"
+        }
+       },
+       {
+        "n": 4,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "ἐστῐ́(ν)"
+        }
+       }
+      ],
+      "absurd": null
+     },
+     {
+      "lexeme": "lexeme:nyx",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "ἣ"
+        }
+       },
+       {
+        "n": 2,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "νῠ́ξ"
+        }
+       },
+       {
+        "n": 3,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "χρῡσ+ῆ"
+        }
+       },
+       {
+        "n": 4,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "ἐστῐ́(ν)"
+        }
+       }
+      ],
+      "absurd": true
+     }
+    ]
+   },
+   "note": "*ho,fs.nom *trapeza,nom.sg *chrysous,fs.nom *eimi,pres,3sg: golden: no night."
+  }
+ ]
+}

@@ -37,3 +37,11 @@ feature value. So tok gets stage 1 of Nabu's docs/rules-design.md and the token 
 *wile*'s frame has `obj` after e (mi wile e kon), as *open*'s has. Nouns get no `phrase` role: tried, a role made the frames
 find fewer heads (263 forms to 254 or fewer), so someone addressed, a noun after pi and a time before la are stated on tokens
 alone, and nothing is composed from those lines. REVIEW.
+
+## What an adjective makes sense of (2026-12-30, #8)
+
+An adjective's frame names the classes of noun it is said of, beside its noun or after *li* (notes/adjectives.md). A noun of
+none of them makes a sentence marked absurd. A noun before *li* is now found to be its subject, as a verb's is; no other head
+is found or lost. *Pimeja* takes time: *tenpo pimeja*, the night. The classes are the ones uz, jv, apc, mnc and chg have for
+the same meanings, and each was held to every line of Nabu's course: none is marked absurd. Adjectives said of nearly
+anything (good, new, big) have no frame. REVIEW.

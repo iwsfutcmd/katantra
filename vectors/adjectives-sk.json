@@ -1,0 +1,493 @@
+{
+ "$comment": "What an adjective's frame says of a noun put beside it, or under its copula (sk): absurd, never refused. REVIEW.",
+ "vectors": [
+  {
+   "id": "phrase-puts/sk/adjective-predicate",
+   "op": "phrase-puts",
+   "args": {
+    "lang": "sk",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:cibuľa",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:nom.sg"
+       }
+      ],
+      "head": 2,
+      "rel": "nsubj"
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:byť",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:pres"
+       },
+       {
+        "lexeme": "lexeme:3sg"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:lacný",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:fs.nom"
+       }
+      ]
+     }
+    ],
+    "n": 1,
+    "lexemes": [
+     "lexeme:káva",
+     "lexeme:sestra"
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": [
+     {
+      "lexeme": "lexeme:káva",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "káv+a"
+        }
+       },
+       {
+        "n": 2,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "je"
+        }
+       },
+       {
+        "n": 3,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "lacn+á"
+        }
+       }
+      ],
+      "absurd": null
+     },
+     {
+      "lexeme": "lexeme:sestra",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "sestr+a"
+        }
+       },
+       {
+        "n": 2,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "je"
+        }
+       },
+       {
+        "n": 3,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "lacn+á"
+        }
+       }
+      ],
+      "absurd": true
+     }
+    ]
+   },
+   "note": "*cibuľa,nom.sg *byť,pres,3sg *lacný,fs.nom: after byť, which has the subject: what has a price, no person."
+  },
+  {
+   "id": "phrase-puts/sk/adjective-attribute",
+   "op": "phrase-puts",
+   "args": {
+    "lang": "sk",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:chcieť",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:pres"
+       },
+       {
+        "lexeme": "lexeme:1sg"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:modrý",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:ns.dir"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:auto",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:acc.sg"
+       }
+      ],
+      "head": 1,
+      "rel": "obj"
+     }
+    ],
+    "n": 3,
+    "lexemes": [
+     "lexeme:kreslo",
+     "lexeme:leto"
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": [
+     {
+      "lexeme": "lexeme:kreslo",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "chc+e+m"
+        }
+       },
+       {
+        "n": 2,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "modr+é"
+        }
+       },
+       {
+        "n": 3,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "kresl+o"
+        }
+       }
+      ],
+      "absurd": null
+     },
+     {
+      "lexeme": "lexeme:leto",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "chc+e+m"
+        }
+       },
+       {
+        "n": 2,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "modr+é"
+        }
+       },
+       {
+        "n": 3,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "let+o"
+        }
+       }
+      ],
+      "absurd": true
+     }
+    ]
+   },
+   "note": "*chcieť,pres,1sg *modrý,ns.dir *auto,acc.sg: before its noun: a colour, no season."
+  },
+  {
+   "id": "phrase-puts/sk/adjective-light",
+   "op": "phrase-puts",
+   "args": {
+    "lang": "sk",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:jablko",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:nom.sg"
+       }
+      ],
+      "head": 2,
+      "rel": "nsubj"
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:byť",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:pres"
+       },
+       {
+        "lexeme": "lexeme:3sg"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ľahký",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:ns.dir"
+       }
+      ]
+     }
+    ],
+    "n": 1,
+    "lexemes": [
+     "lexeme:pivo",
+     "lexeme:mesto"
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": [
+     {
+      "lexeme": "lexeme:pivo",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "piv+o"
+        }
+       },
+       {
+        "n": 2,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "je"
+        }
+       },
+       {
+        "n": 3,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "ľahk+é"
+        }
+       }
+      ],
+      "absurd": null
+     },
+     {
+      "lexeme": "lexeme:mesto",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "mest+o"
+        }
+       },
+       {
+        "n": 2,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "je"
+        }
+       },
+       {
+        "n": 3,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "ľahk+é"
+        }
+       }
+      ],
+      "absurd": true
+     }
+    ]
+   },
+   "note": "*jablko,nom.sg *byť,pres,3sg *ľahký,ns.dir: light, easy: no town."
+  },
+  {
+   "id": "phrase-puts/sk/adjective-unframed",
+   "op": "phrase-puts",
+   "args": {
+    "lang": "sk",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:cibuľa",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:nom.sg"
+       }
+      ],
+      "head": 2,
+      "rel": "nsubj"
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:byť",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:pres"
+       },
+       {
+        "lexeme": "lexeme:3sg"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:dobrý",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:fs.nom"
+       }
+      ]
+     }
+    ],
+    "n": 1,
+    "lexemes": [
+     "lexeme:káva",
+     "lexeme:sestra"
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": [
+     {
+      "lexeme": "lexeme:káva",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "káv+a"
+        }
+       },
+       {
+        "n": 2,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "je"
+        }
+       },
+       {
+        "n": 3,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "dobr+á"
+        }
+       }
+      ],
+      "absurd": null
+     },
+     {
+      "lexeme": "lexeme:sestra",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "sestr+a"
+        }
+       },
+       {
+        "n": 2,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "je"
+        }
+       },
+       {
+        "n": 3,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "dobr+á"
+        }
+       }
+      ],
+      "absurd": null
+     }
+    ]
+   },
+   "note": "*cibuľa,nom.sg *byť,pres,3sg *dobrý,fs.nom: good has no frame."
+  }
+ ]
+}

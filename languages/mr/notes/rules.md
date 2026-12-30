@@ -245,3 +245,11 @@ The owner's test (2026-12-22): one form with two meanings that also differ in gr
   48-49). Where the two are written alike in the sentence, nothing tells them apart but who is spoken to.
 - Not made: आपला as *your*, politely (Dhongade & Wali, p. 270). No role yet says what a noun or an adjective after आहे agrees in, so
   the plural above is written on its tokens, not checked. REVIEW.
+
+## What an adjective makes sense of (2026-12-30, #8)
+
+An adjective's frame names the classes of noun it is said of, beside its noun or before आहे (notes/adjectives.md). A noun of
+none of them makes a sentence marked absurd. No head is found by it: which noun it is said of is worked out for sense alone,
+so nothing is refused, and no accept set or gate moves. *जुना* has none, though glossed "of things": an old friend is जुना
+too. The classes are the ones uz, jv, apc, mnc and chg have for the same meanings, and each was held to every line of Nabu's
+course: none is marked absurd. Adjectives said of nearly anything (good, new, big) have no frame. REVIEW.
