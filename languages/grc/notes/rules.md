@@ -38,10 +38,10 @@ form for each tense beside it (-ω, -ον, -σα, -ομαι, -όμην …), 150
 - **The infinitive and the commands** are the same: active and middle apart (`inf`, `inf.mid`, `imp.2sg.mid`, `imp.2pl.mid`), each form by what
   stands before it (-ειν, -ναι after a long vowel, -αι after the aorist's α). After -θη- the command is -τι (πορεύθητι).
 - **The middle is a value the ending brings** (Voice=Mid), on every verb: `mid` is gone. A verb cited in -ομαι has only those endings, said by its
-  `cells`, and is cited by them. πορεύομαι and οἴομαι keep the active endings of their aorists in -θην (14.2); ἐξέρχομαι and προσέρχομαι are
+  `cells`, and is cited by its form (ἀφικνέομαι, as ἀμελέω). πορεύομαι and οἴομαι keep the active endings of their aorists in -θην (14.2); ἐξέρχομαι and προσέρχομαι are
   middle in the present alone, the rest being ἦλθον's and εἶμι's (22.9). A verb whose future is middle (ἀκούσομαι: 15.40) says so in its
   `cells` too, so the classes `future-middle`, `attic-future-middle` and `second-aorist-middle` are gone. An active form has no Voice.
-- 2,524 words were compared before and after. Every one the course writes is the same. Four more came right: πορευθῆναι and πορεύθητι
+- 2,524 words were compared before and after. Every one the lessons of Nabu's course write is the same. Four that only its gates wrote came right: πορευθῆναι and πορεύθητι
   (were πορεύθηναι, πορεύθηθι), and οἴομαι's two. Fifteen went, of ἐξέρχομαι and προσέρχομαι alone (ἐξέρξομαι's persons,
   ἐξηρχόμεθα, προσέρχου): εἶμι serves there (ἔξειμι, ἐξῇα: 22.9). The middles of an active verb's other tenses are new (ἐμενόμην).
 
