@@ -38,6 +38,7 @@ lexemes:
   pos: NOUN
   semantic: [person]  # REVIEW
   classes: [construct-i]
+  quirks: ['lexeme:sg.cons|after.class=construct-i']  # of av and ah alone (the owner, 2026-12-31, nabu#738)
   gloss: {en: brother}
   notes: {en: 'With suffixes it is אָחִי- ʾāḥî-: אָחִי ''my brother'', אָחִיךָ ''your brother'', אָחִיו ''his brother''. Plural אַחִים ʾaḥîm.'}
   form: אָח
@@ -208,6 +209,7 @@ lexemes:
   pos: NOUN
   semantic: [person]  # REVIEW
   classes: [construct-i]
+  quirks: ['lexeme:sg.cons|after.class=construct-i']  # of av and ah alone (the owner, 2026-12-31, nabu#738)
   gloss: {en: father}
   notes: {en: 'With suffixes אָבִי- ʾāḇî-: אָבִי ''my father'', אָבִיךָ ''your father''.'}
   form: אָב
@@ -294,6 +296,7 @@ lexemes:
   gloss: {en: to bless (piel)}
   lexemes: [lexeme:√ברכ, lexeme:פיעל, lexeme:פיעל.perf-a]
   classes: [resh-hataf]
+  quirks: ['rule:hbo-hataf|resh']  # no other verb's resh regularly (the owner, 2026-12-31, nabu#723)
 - id: lexeme:barukh
   gloss: {en: blessed (a qal passive participle; the verb is piel בֵּרַךְ)}
   lexemes: [lexeme:√ברכ, lexeme:קל]
