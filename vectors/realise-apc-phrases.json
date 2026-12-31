@@ -5965,6 +5965,58 @@
    "note": "*de22,perf-3fs hiyye>1:nsubj w>5:cc 3am sub,impf-3fs,*natar: a pronoun before the w of a circumstance stays."
   },
   {
+   "id": "phrase-variants/apc/circumstance-joined",
+   "op": "phrase-variants",
+   "args": {
+    "lang": "apc",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:wesel",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:perf-3fs"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:hiyye"
+       }
+      ],
+      "head": 1,
+      "rel": "nsubj"
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:w"
+       },
+       {
+        "lexeme": "lexeme:ta3ban",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:fs"
+       }
+      ]
+     }
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": []
+   },
+   "note": "*wesel,perf-3fs hiyye>1:nsubj w,*ta3ban,fs: the same where the w is written with the next word (وتعبانة)."
+  },
+  {
    "id": "phrase-variants/apc/circumstance-apart",
    "op": "phrase-variants",
    "args": {

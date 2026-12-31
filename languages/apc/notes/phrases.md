@@ -199,6 +199,7 @@ subject never is. A plural that names no person has its verb, predicate or adjec
 | <bdi lang="apc-Arab" dir="rtl">هي لبنانية</bdi>: a predicate says no person: the pronoun stays | none |
 | <bdi lang="apc-Arab" dir="rtl">بنت راحت</bdi>: a noun subject stays | none |
 | <bdi lang="apc-Arab" dir="rtl">دقت هي و عم تنطر</bdi>: a pronoun before the w of a circumstance stays | none |
+| <bdi lang="apc-Arab" dir="rtl">وصلت هي وتعبانة</bdi>: the same where the w is written with the next word (وتعبانة) | none |
 | <bdi lang="apc-Arab" dir="rtl">دقت هي</bdi>: without it, the past's ending says she | <bdi lang="apc-Arab" dir="rtl">دقت</bdi> |
 | <bdi lang="apc-Arab" dir="rtl">سيارات راحوا</bdi>: a plural that names no person: its verb plural or feminine singular | <bdi lang="apc-Arab" dir="rtl">سيارات راحت</bdi> |
 | <bdi lang="apc-Arab" dir="rtl">سيارات راحت</bdi>: the same, written in the feminine singular | <bdi lang="apc-Arab" dir="rtl">سيارات راحوا</bdi> |

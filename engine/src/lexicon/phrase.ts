@@ -2301,6 +2301,18 @@ const isFeatureList = (where: UdFeatures | readonly UdFeatures[]): where is read
 const isRelation = (b: DropBefore): b is { readonly rel: string } => typeof (b as { readonly rel?: unknown }).rel === "string" && Object.keys(b).length === 1;
 
 /**
+ * Whether a word written as one opens with a lexeme that joins it by a relation, as its part of speech does (apc وتعبانة,
+ * w before ta3bane: `cc`). The relation is between two lexemes of the one word, so no word states it.
+ */
+const opensAs = (lang: CompiledLanguage, word: PhraseWord, rel: string): boolean => {
+  const first = word.lexemes[0];
+  if (first === undefined || first === baseOf(word)) return false;
+  const pos = lang.lexemes.get(lexemeId(first.lexeme))?.pos;
+  const on = pos === undefined ? undefined : lang.declared.phrase?.[pos]?.on;
+  return on !== undefined && [on, ...(on.or ?? [])].some((c) => (c.rel ?? on.rel) === rel);
+};
+
+/**
  * Every other way the phrase may be said by its words' hosts (ADR 0085: what the prompt does not decide, the learner may
  * choose), each made by the one merge: for each word whose host marks something for it (head-marking), the word left out
  * where its host's conditions say `drop` and the host still marks one of its values (chg's pro-drop: bardim; never beside a
@@ -2499,7 +2511,7 @@ const variantsWith = (lang: CompiledLanguage, words: readonly PhraseWord[], give
     // si, the conditional's by and the past auxiliary som, `aux`, stand second; left first, they would open the clause).
     const afterValues: Readonly<Record<string, string>> = (after === undefined ? undefined : made.value.find((w) => w.n === after.n)?.realisation.feats) ?? {};
     const notBefore = c.drop === undefined || c.drop === true ? undefined : c.drop.notBefore;
-    const before = (b: DropBefore): boolean => (isRelation(b) ? after?.rel === b.rel : Object.entries(b).every(([f, v]) => afterValues[f] === v));
+    const before = (b: DropBefore): boolean => (isRelation(b) ? after !== undefined && (after.rel === b.rel || opensAs(lang, after, b.rel)) : Object.entries(b).every(([f, v]) => afterValues[f] === v));
     const blocked = after !== undefined && notBefore !== undefined && notBefore.some(before);
     // Never where an earlier word that stands under another head by the same relation would be taken for its own (#472): es
     // él sabe que ella está aquí is not él sabe que está aquí, where he is the one who is here. The same word said twice

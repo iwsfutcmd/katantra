@@ -254,6 +254,7 @@ const VARIANTS = [
   ["noun", "*bent,sg>2:nsubj *ra7,perf-3fs", "a noun subject stays"],
   // The circumstance, "while" (Kline 2022, p. 177): the w of ana w 3am ekol follows its subject, which stays.
   ["circumstance", "*de22,perf-3fs hiyye>1:nsubj w>5:cc 3am sub,impf-3fs,*natar", "a pronoun before the w of a circumstance stays"],
+  ["circumstance-joined", "*wesel,perf-3fs hiyye>1:nsubj w,*ta3ban,fs", "the same where the w is written with the next word (وتعبانة)"],
   ["circumstance-apart", "*de22,perf-3fs hiyye>1:nsubj", "without it, the past's ending says she"],
   // Deflected agreement (#474): both ways, whichever the phrase was written in.
   ["things-past", "*siyyara,pl.sound>2:nsubj *ra7,perf-3pl", "a plural that names no person: its verb plural or feminine singular"],
