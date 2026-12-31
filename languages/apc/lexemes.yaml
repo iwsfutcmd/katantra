@@ -1910,6 +1910,12 @@ lexemes:
   feats: {Gender: Fem}
   gloss: {en: music}
   form: "مُوسِيقَى"
+- id: lexeme:na22a
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], expects: [food, clothing, place, artefact, person]}}  # REVIEW (katantra#8)
+  gloss: {en: choose; pick}
+  notes: {en: 'na22ayt: I chose; na22a: he chose.'}
+  lexemes: [lexeme:√نقي, lexeme:فعّل]
+  spelled: {apc-Arab/standard: [نقّى]}
 - id: lexeme:na3san
   pos: ADJ
   frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person, animal]}}  # REVIEW (katantra#8)
@@ -1926,6 +1932,11 @@ lexemes:
   semantic: [nature, artefact]  # REVIEW
   gloss: {en: fire; the stove (cooking heat)}
   form: نَار
+- id: lexeme:natar
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], expects: [person, animal, time, vehicle, text, event]}}  # REVIEW (katantra#8)
+  gloss: {en: wait; wait for}
+  notes: {en: 'byentor: he waits; ntor!: wait! (to a man). What you wait for follows with no word for "for": natart el bus.'}
+  lexemes: [lexeme:√نطر, lexeme:فعل, lexeme:فعل.present-u]
 - id: lexeme:nehna
   pos: PRON
   feats: {Number: Plur, Person: '1', PronType: Prs}
@@ -2690,7 +2701,7 @@ lexemes:
   pos: VERB
   frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], expects: [person, animal, time, vehicle, text, event]}}  # REVIEW (katantra#8)
   gloss: {en: wait (to a man)}
-  notes: {en: 'To a woman: استنّي, stanne.'}
+  notes: {en: 'To a woman: استنّي, stanne. South Levantine; Lebanese says natar (Kline 2022, p. 135).'}
   form: "ا\u06dfسْتَنَّى"
   spelled: {apc-Arab/standard: [استنّى]}
   forms:
@@ -3364,6 +3375,12 @@ lexemes:
 - id: lexeme:√نسي
   gloss: {en: 'forgetting'}
   form: {radicals: [ن, س, ي], source: kline 163}
+- id: lexeme:√نطر
+  gloss: {en: 'waiting'}
+  form: {radicals: [ن, ط, ر], source: kline 135}
+- id: lexeme:√نقي
+  gloss: {en: 'choosing'}
+  form: {radicals: [ن, ق, ي], source: kline 83}
 - id: lexeme:√نوم
   gloss: {en: 'sleep'}
   form: {radicals: [ن, و, م], source: kline 77}

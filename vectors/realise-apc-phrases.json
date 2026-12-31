@@ -5468,6 +5468,129 @@
    "note": "*bent,sg>2:nsubj *ra7,perf-3fs: a noun subject stays."
   },
   {
+   "id": "phrase-variants/apc/circumstance",
+   "op": "phrase-variants",
+   "args": {
+    "lang": "apc",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:de22",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:perf-3fs"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:hiyye"
+       }
+      ],
+      "head": 1,
+      "rel": "nsubj"
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:w"
+       }
+      ],
+      "head": 5,
+      "rel": "cc"
+     },
+     {
+      "n": 4,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:3am"
+       }
+      ]
+     },
+     {
+      "n": 5,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:sub"
+       },
+       {
+        "lexeme": "lexeme:impf-3fs"
+       },
+       {
+        "lexeme": "lexeme:natar",
+        "base": true
+       }
+      ]
+     }
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": []
+   },
+   "note": "*de22,perf-3fs hiyye>1:nsubj w>5:cc 3am sub,impf-3fs,*natar: a pronoun before the w of a circumstance stays."
+  },
+  {
+   "id": "phrase-variants/apc/circumstance-apart",
+   "op": "phrase-variants",
+   "args": {
+    "lang": "apc",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:de22",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:perf-3fs"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:hiyye"
+       }
+      ],
+      "head": 1,
+      "rel": "nsubj"
+     }
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": [
+     {
+      "dropped": [
+       2
+      ],
+      "left": [],
+      "alike": [],
+      "words": [
+       {
+        "n": 1,
+        "realisation": {
+         "form": "دَقِّ+ت"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "note": "*de22,perf-3fs hiyye>1:nsubj: without it, the past's ending says she."
+  },
+  {
    "id": "phrase-variants/apc/things-past",
    "op": "phrase-variants",
    "args": {
