@@ -41,6 +41,9 @@ semanticClasses:
   saying: {gloss: {en: 'what is said, sung or told: a word, a name, a language'}}
   event: {gloss: {en: 'what is done or happens: work, a journey, a meal'}}
 phrase:
+  PRON:
+    'on': {rel: nmod, at: after, pos: [NOUN]}
+    notes: {en: 'mi, sina or ona right after a noun says whose it is (tomo mi).'}
   # What stands with a noun, which tells its place in the clause (katantra#8). Nothing here agrees or marks. REVIEW.
   ADJ:
     'on': {rel: amod, at: after, pos: [NOUN, PROPN]}

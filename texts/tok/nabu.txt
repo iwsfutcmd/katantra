@@ -489,7 +489,7 @@ tok-Qaap/sitelen-pona: {󱤀}{󱥴}{󱤧}{󱥬}
 # tok.story.milas-animals#7
 tok-Latn/standard: {waso} {mi} {li} {toki} {pona}.
 tok-Qaap/sitelen-pona: {󱥴}{󱤴}{󱤧}{󱥬}{󱥔}
-= waso mi~4:nsubj li toki pona
+= waso mi li toki pona
 
 # tok.story.milas-animals#8
 tok-Latn/standard: {a} {a} {a}! {waso} {sina} {li} {jan}!
@@ -1634,7 +1634,7 @@ tok-Qaap/sitelen-pona: {󱤗}{󱥣}{󱤧}{󱤬}{󱥟}{󱥭}{󱥞}
 # tok.story.lina-shows-the-town#7
 tok-Latn/standard: {lon}. {soweli} {mi} {li} {lape} {lon} {anpa} {kasi}.
 tok-Qaap/sitelen-pona: {󱤬}　{󱥢}{󱤴}{󱤧}{󱤢}{󱤬}{󱤅}{󱤗}
-= lon soweli mi~5:nsubj li lape lon anpa kasi
+= lon soweli mi li lape lon anpa kasi
 
 # tok.story.lina-shows-the-town#8
 tok-Latn/standard: {seme} {li} {lon} {monsi} {tomo}?
@@ -2034,7 +2034,7 @@ tok-Qaap/sitelen-pona: {󱤝}{󱤧}{󱥩}
 # s.u08.26
 tok-Latn/standard: {o} {open} {e} {lupa}! {mi} {wile} {e} {kon}.
 tok-Qaap/sitelen-pona: {󱥄}{󱥇}{󱤉}{󱤯}　{󱤴}{󱥷}{󱤉}{󱤝}
-= o open e lupa>2:obj mi~6:nsubj wile e kon>6:obj
+= o open e lupa>2:obj mi wile e kon>6:obj
 
 # s.u08.27
 tok-Latn/standard: {ko} {jaki} {li} {lon} {len} {mi}.
@@ -2054,7 +2054,7 @@ tok-Qaap/sitelen-pona: {󱤴}{󱤮}{󱥉}{󱤉}{󱥋}{󱤙}{󱤜}
 # s.u08.30
 tok-Latn/standard: {kon} {li} {seli}. {soweli} {mi} {li} {awen} {lape}.
 tok-Qaap/sitelen-pona: {󱤝}{󱤧}{󱥗}　{󱥢}{󱤴}{󱤧}{󱤈}{󱤢}
-= kon>3:nsubj li seli soweli>7:nsubj mi~8:nsubj li awen lape
+= kon>3:nsubj li seli soweli>7:nsubj mi li awen lape
 
 # s.u08.31
 tok-Latn/standard: {kasi} {mi} {li} {moli}.
@@ -2189,7 +2189,7 @@ tok-Qaap/sitelen-pona: {󱥢}{󱥁}{󱤧}{󱤓}{󱤉}{󱤤}{󱥣}{󱤉}{󱥰}{�
 # s.u09.6
 tok-Latn/standard: {uta} {mi} {li} {seli} {tan} {moku} {ni}.
 tok-Qaap/sitelen-pona: {󱥰}{󱤴}{󱤧}{󱥗}{󱥧}{󱤶}{󱥁}
-= uta mi~6:nsubj li seli tan moku ni
+= uta mi li seli tan moku ni
 
 # s.u09.7
 tok-Latn/standard: {jan} {lawa} {pi} {kulupu} {ni} {li} {jo} {e} {sijelo} {wawa}.
@@ -2549,7 +2549,7 @@ tok-Qaap/sitelen-pona: {󱤑}{󱤨}{󱤧}{󱥠}{󱤉}{󱥢}{󱤬}{󱤰}{󱤙}{�
 # s.u10.23
 tok-Latn/standard: {linja} {lawa} {sina} {li} {pona} {lukin}.
 tok-Qaap/sitelen-pona: {󱤩}{󱤤}{󱥞}{󱤧}{󱥔}{󱤮}
-= linja lawa sina~6:nsubj li pona lukin
+= linja lawa sina li pona lukin
 
 # s.u10.24
 tok-Latn/standard: {linja} {lawa} {ona} {li} {walo}.
