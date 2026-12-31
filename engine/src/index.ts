@@ -4,6 +4,7 @@ export { createHost, type Host, type Request } from "./host.ts";
 export * from "./lexicon/accent.ts";
 export * from "./lexicon/gloss-label.ts";
 export * from "./lexicon/phrase.ts";
+export * from "./lexicon/place.ts";
 export * from "./lexicon/realise.ts";
 export * from "./lexicon/rewrite.ts";
 export * from "./lexicon/roles.ts";

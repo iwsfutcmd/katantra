@@ -27,6 +27,8 @@ export interface PhraseWord {
   readonly head?: number;
   /** Its Universal Dependencies relation to `head`. */
   readonly rel?: string;
+  /** A mark parts it from the word before (*Encantado, señora*): no place says they go together (`placeHeads`). */
+  readonly apart?: boolean;
 }
 
 /**
@@ -474,9 +476,11 @@ export const realisePhrase = (lang: CompiledLanguage, words: readonly PhraseWord
       const control = controlling(word, c);
       const controller = control.subject?.n;
       const over = control.over?.n ?? word.head;
-      if (c.unmarked !== undefined && c.agrees !== undefined) instead = insteadFor(word, controller ?? over, c, (f) => f);
+      // One that never inflects (its entry's `requires: []`: mr लहान, sk ich) shares nothing with what it goes with.
+      const shares = baseEntry.requires?.length === 0 ? [] : (c.agrees ?? []);
+      if (c.unmarked !== undefined && shares.length > 0) instead = insteadFor(word, controller ?? over, c, (f) => f);
       for (const [f, v] of Object.entries(instead)) agrees.push({ feature: f, value: v, by: "as", from: controller ?? over });
-      for (const f of c.agrees ?? []) {
+      for (const f of shares) {
         if (instead[f] !== undefined) continue;
         if (c.as?.[f] !== undefined) return err({ kind: "word", n, error: { kind: "twice", feature: f, lexemes: ["agrees", "as"] } });
         const theirs = controller === undefined ? undefined : phraseValue(controller, f);

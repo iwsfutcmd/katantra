@@ -200,6 +200,7 @@ const TABLES = [
       ["school", "*motha,f,dir.sg>2:amod *shala,dir.sg", "a big school"],
       ["boy", "*motha,m,dir.sg>2:amod *mulga,dir.sg", "a big boy"],
       ["houses", "*motha,n,dir.pl>2:amod *ghar,dir.pl", "big houses"],
+      ["sister", "lahan>2:amod *bahin,dir.sg", "a little sister: an adjective that never changes takes nothing"],
       ["in-the-house", "*motha,n,obl.sg>2:amod *ghar,obl.sg,ta", "in the big house (मोठ्या घरात)"],
       ["my-sister", "*maza,f,dir.sg>2:det *bahin,dir.sg", "my sister"],
     ],
