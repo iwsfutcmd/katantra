@@ -117,7 +117,7 @@ export type Drop =
       readonly notBefore?: readonly DropBefore[];
     };
 /**
- * Of a `drop`'s `notBefore`, what the word after it has: its values (UD features, all of them), or its Universal Dependencies relation to its own head (`rel`, as its token states it). sk: {Reflex: 'Yes'} for sa and si, {rel: aux} for the past auxiliary som, si, sme, ste, whose values are the copula's (#251).
+ * Of a `drop`'s `notBefore`, what the word after it has: its values (UD features, all of them), or its Universal Dependencies relation to its own head (`rel`, as its token states it), or that of a lexeme it opens with, written as one with it (apc وتعبانة). sk: {Reflex: 'Yes'} for sa and si, {rel: aux} for the past auxiliary som, si, sme, ste, whose values are the copula's (#251).
  *
  * This interface was referenced by `SchemaIndex`'s JSON-Schema
  * via the `definition` "DropBefore".
