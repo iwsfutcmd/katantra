@@ -58,6 +58,8 @@ present's prefixes bring their aspect themselves; the command is the null beside
   one fixed lexeme for now (the owner, 2026-12-04), its form to a woman listed. kell sene w enta salem is its
   words (kell, sene + `sg`, w, the pronoun of the one spoken to, salem + `ms`/`fs`/`pl`) and `rule:kell-sene`,
   which its sentences use (the owner, 2026-12-04: a phrase rule).
+- Your (-ak, -ek) is -k, -ki after a long vowel or a diphthong (fik, 3alayk), a bare ا, ى or ي after a short vowel. A final y after a
+  consonant or a long a is a consonant: ra2yak (Al-Masri 2015, *raʔyak*), and so shayak, which no book here has. REVIEW.
 - **Broken plurals as classes** (2026-12-04, the owner's answer): 3elbe, dafter and mefte7 are radicals of a
   pattern (`fe3le` CiCCe/CiCaC, `fa3lal` CaCCaC/CaCeCiC, `mef3al` miCCeC/mCeCiC), each a class whose stems are its
   Form's own: the plural's by Number=Plur, the singular's (and the dual's) unnamed. Kline gives no list (p. 19: they go

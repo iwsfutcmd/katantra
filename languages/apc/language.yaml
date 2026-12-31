@@ -333,6 +333,7 @@ notation:
     # moon letters, a slip: REVIEW), a short a with a shadda or not, a glide.
     SUN: "[تثدذرزسشصضطظلنج]"
     A: "[\u064E {\u064E\u0651}]"
+    B: "[\u064E \u064F \u0650 \u065C \u065D {\u064E\u0651} {\u064F\u0651} {\u0650\u0651} {\u0651\u065C} {\u0651\u065D}]"  # a short vowel, its letter doubled or not: before a bare ا, ى or ي the vowel is long (ra2y and shay end in a consonant)
     GL: "[وي]"
     FEMI: "[رص]"
 # Rules in a lexicon, stage 2 (Nabu's docs/rules-design.md): apc's root classes, stem
