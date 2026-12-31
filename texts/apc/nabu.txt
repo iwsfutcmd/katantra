@@ -3393,20 +3393,20 @@ apc-Latn/arabizi: {kam} {da2i2a}?
 # s.time.107
 apc-Arab/standard: {أنا} {فاضي} {نهار} {الأحد}.
 apc-Arab/standard~vocalized: {أَنا} {فاضي} {نْهار} {الأَحَد}.
-= ana *fadi,ms *nhar,sg~2:nsubj el,*a7ad,sg~3:nmod:poss
+= ana>2:nsubj *fadi,ms *nhar,sg>2:obl el,*a7ad,sg
 
 # s.time.107
 apc-Latn/arabizi: {ana} {fadi} {nhar} {el} {a7ad}.
-= ana *fadi,ms *nhar,sg el *a7ad,sg~2:nsubj
+= ana>2:nsubj *fadi,ms *nhar,sg>2:obl el *a7ad,sg
 
 # s.time.108
 apc-Arab/standard: {أنا} {فاضي} {نهار} {الخميس}.
 apc-Arab/standard~vocalized: {أَنا} {فاضي} {نْهار} {الخَميس}.
-= ana *fadi,ms *nhar,sg~2:nsubj el,*khamis,sg~3:nmod:poss
+= ana>2:nsubj *fadi,ms *nhar,sg>2:obl el,*khamis,sg
 
 # s.time.108
 apc-Latn/arabizi: {ana} {fadi} {nhar} {el} {khamis}.
-= ana *fadi,ms *nhar,sg el *khamis,sg~2:nsubj
+= ana>2:nsubj *fadi,ms *nhar,sg>2:obl el *khamis,sg
 
 # apc.story.free-on-saturday#0
 apc-Arab/standard: {مايا}، {إِنْتي} {فاضْيِة} {نْهار} {السَّبِت}؟
