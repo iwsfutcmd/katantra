@@ -5325,6 +5325,59 @@
    "note": "*motha,n,dir.pl>2:amod *ghar,dir.pl."
   },
   {
+   "id": "realise/mr/phrase/amod/sister",
+   "op": "realise-phrase",
+   "args": {
+    "lang": "mr",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:lahan"
+       }
+      ],
+      "head": 2,
+      "rel": "amod"
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:bahin",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:dir.sg"
+       }
+      ]
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": [
+     {
+      "n": 1,
+      "added": [],
+      "removed": [],
+      "realisation": {
+       "form": "lahān"
+      }
+     },
+     {
+      "n": 2,
+      "added": [],
+      "removed": [],
+      "realisation": {
+       "form": "bahīṇ"
+      }
+     }
+    ]
+   },
+   "note": "lahan>2:amod *bahin,dir.sg."
+  },
+  {
    "id": "realise/mr/phrase/amod/in-the-house",
    "op": "realise-phrase",
    "args": {

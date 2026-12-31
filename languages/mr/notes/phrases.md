@@ -151,6 +151,7 @@ each its lexemes apart by commas, the base marked *, then `>head:rel`).
 | a big school | <bdi lang="mr-Deva">मोठी शाळा</bdi> | **motha** + f + dir.sg · **shala** + dir.sg |
 | a big boy | <bdi lang="mr-Deva">मोठा मुलगा</bdi> | **motha** + m + dir.sg · **mulga** + dir.sg |
 | big houses | <bdi lang="mr-Deva">मोठी घरे</bdi> | **motha** + n + dir.pl · **ghar** + dir.pl |
+| a little sister: an adjective that never changes takes nothing | <bdi lang="mr-Deva">लहान बहीण</bdi> | lahan · **bahin** + dir.sg |
 | in the big house (मोठ्या घरात) | <bdi lang="mr-Deva">मोठ्या घरात</bdi> | **motha** + n + obl.sg · **ghar** + obl.sg + ta |
 | my sister | <bdi lang="mr-Deva">माझी बहीण</bdi> | **maza** + f + dir.sg · **bahin** + dir.sg |
 
