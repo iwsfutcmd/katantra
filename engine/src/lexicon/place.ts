@@ -26,7 +26,7 @@ export interface PlacedHeads {
 }
 
 /** What an article or an adjective may stand before without being its: another noun's own noun. */
-const NOUNS = ["NOUN", "PROPN"];
+export const NOUNS = ["NOUN", "PROPN"];
 /** The relations of the words that open a noun's phrase: one after a noun opens another (es *Daniel este es un disco*). */
 const OPENERS = ["det", "case"];
 

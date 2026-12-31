@@ -7,6 +7,7 @@ import { FORMAT, openGrammar, piecesOf, schemeAsOrthography, soundOf, spellerOf,
 import type { LanguageDeclaration, Lexicon, Notation, Orthography, ReadingScheme, UdFeatures } from "./generated/schema.ts";
 import type { WordForm } from "./form.ts";
 import { disagreements, findHeads, phraseVariants, putsAt, realisePhrase, swapsAt, type PhraseWord, type Said } from "./lexicon/phrase.ts";
+import { phraseAtoms } from "./lexicon/phrase-atoms.ts";
 import { placeHeads } from "./lexicon/place.ts";
 import { atomInventory, compileLanguage, paradigm, realise, realiseToken, registersOf, type CompiledLanguage, type RealiseOptions, type WrittenLexeme } from "./lexicon/realise.ts";
 import { frameRoles } from "./lexicon/roles.ts";
@@ -174,6 +175,7 @@ export const createHost = (): Host => {
     // Phrases
     "realise-phrase": (a) => realisePhrase(language(a), words(a), a["blocking"] === false ? { blocking: false } : {}),
     "find-heads": (a) => findHeads(language(a), words(a), options(a)),
+    "phrase-atoms": (a) => phraseAtoms(language(a), words(a), options(a)),
     "place-heads": (a) => placeHeads(language(a), words(a), options(a)),
     disagreements: (a) => disagreements(language(a), words(a), options(a)),
     "phrase-swaps": (a) => swapsAt(language(a), words(a), a["n"] as number, options(a)),
