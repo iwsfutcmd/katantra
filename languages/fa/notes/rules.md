@@ -278,6 +278,19 @@ puts in either where another subject stood (من دانشجو هستم), and nev
 -etān (`poss-2pl`, `obj-2pl`) and the ending -id (`2pl`) stay one lexeme each, to several or politely, as Slovak's *váš* and
 *-te* do: nothing they stand on differs. REVIEW.
 
+## Two lexemes ایشان (2026-12-31, #61)
+
+ایشان of several people and ایشان of one person politely are two lexemes said and written alike, `ishan` and `ishan.formal`
+(`Polite: Form`), as the two شما are (the owner, 2026-12-31: "Probably yes, especially yes if it triggers a different verb
+conjugation"). It does, in speech: of one person ایشان may take a singular verb, for a relation halfway between intimate and
+distant (Yousef 2018, pp. 63, 65); of several, never. In writing both take the plural, which is what the rules state, as with
+شما. A noun said of the polite one is singular by the same rule.
+
+A name said of a subject (`xcomp`) names one: singular of a polite subject, whatever its verb (ایشان کاوه هستند), and refused
+of a plural one. So a line with a name says which ایشان it has.
+
+-eshān (`poss-3pl`, `obj-3pl`) and the ending -and (`3pl`) stay one lexeme each, as -etān and -id do. REVIEW.
+
 ## How far a demonstrative points (2026-12-27, Nabu #601)
 
 UD's `Deixis` says it: این and اینجا are near, آن and آنجا far (two distances: Yousef 2018, p. 69). REVIEW.

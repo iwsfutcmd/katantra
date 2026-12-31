@@ -5837,6 +5837,12 @@ fa-Arab/standard~vocalized: {ما} {مَرد} {هَستیم}، {شُما} {زَ�
 fa-Latn/transcription: {mā} {mard} {hástim} {šomā} {zan} {hástid}
 = ma~3:nsubj mard *budan,pres,1pl shoma~6:nsubj zan *budan,pres,2pl
 
+# s.cf01.32
+fa-Arab/standard: {ایشان} {کاوه} {هستند}.
+fa-Arab/standard~vocalized: {ایشان} {کاوِه} {هَستَند}.
+fa-Latn/transcription: {išān} {kāve} {hástand}
+= ishan.formal>3:nsubj kaveh>3:xcomp *budan,pres,3pl
+
 # s.cf01.24
 fa-Arab/standard: {او} {خسته} {نیست}.
 fa-Arab/standard~vocalized: {او} {خَستِه} {نیست}.
@@ -5878,6 +5884,12 @@ fa-Arab/standard: {این} {زن} {نسرین} {نیست}.
 fa-Arab/standard~vocalized: {این} {زَن} {نَسرین} {نیست}.
 fa-Latn/transcription: {in} {zan} {nasrin} {nist}
 = in zan nasrin neg,*budan,pres,3sg.zero
+
+# s.cf01.33
+fa-Arab/standard: {ایشان} {نسرین} {نیستند}.
+fa-Arab/standard~vocalized: {ایشان} {نَسرین} {نیستَند}.
+fa-Latn/transcription: {išān} {nasrin} {nístand}
+= ishan.formal>3:nsubj nasrin>3:xcomp neg,*budan,pres,3pl
 
 # s.cf01.31
 fa-Arab/standard: {شما} {شاد} {نیستید}.
@@ -6061,6 +6073,18 @@ fa-Arab/standard: {شما} {چرا} {اینجا} {هستید}؟
 fa-Arab/standard~vocalized: {شُما} {چِرا} {اینجا} {هَستید}؟
 fa-Latn/transcription: {šomā} {čerā} {injā} {hástid}
 = shoma~4:nsubj chera inja *budan,pres,2pl
+
+# s.cf02.33
+fa-Arab/standard: {آیا} {ایشان} {کاوه} {هستند}؟
+fa-Arab/standard~vocalized: {آیا} {ایشان} {کاوِه} {هَستَند}؟
+fa-Latn/transcription: {āyā} {išān} {kāve} {hástand}
+= aya ishan.formal>4:nsubj kaveh>4:xcomp *budan,pres,3pl
+
+# s.cf02.34
+fa-Arab/standard: {ایشان} {نسرین} {هستند}.
+fa-Arab/standard~vocalized: {ایشان} {نَسرین} {هَستَند}.
+fa-Latn/transcription: {išān} {nasrin} {hástand}
+= ishan.formal>3:nsubj nasrin>3:xcomp *budan,pres,3pl
 
 # s.cf03.1
 fa-Arab/standard: {کلیدِ} {من}
@@ -11707,6 +11731,12 @@ fa-Arab/standard: {این} {آسان\u200cترین} {درس} {است}.
 fa-Arab/standard~vocalized: {این} {آسان\u200cتَرین} {دَرس} {اَست}.
 fa-Latn/transcription: {in} {āsān-tarin} {dars} {ast}
 = in *asan,sup dars *budan,pres,3sg.zero
+
+# s.cv06.178
+fa-Arab/standard: {ایشان} {معلمِ} {من} {هستند}.
+fa-Arab/standard~vocalized: {ایشان} {مُعَلِّمِ} {مَن} {هَستَند}.
+fa-Latn/transcription: {išān} {moʿallem-e} {man} {hástand}
+= ishan.formal>4:nsubj *moallem,ezafe>4:xcomp man *budan,pres,3pl
 
 # fa.story.cv06#0
 fa-Arab/standard: {کاوه}، {کارِ} {جدیدت} {چطور} {است}؟

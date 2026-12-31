@@ -1154,10 +1154,14 @@ lexemes:
 - id: lexeme:ishan
   pos: PRON
   feats: {Number: Plur, Person: '3', PronType: Prs}
-  gloss:
-    en: they (of people); he, she (polite)
-  notes:
-    en: 'Yousef 2018 p. 64-65: the polite third person, singular or plural; its verb is plural (ایشان آمدند, he came / they came).'
+  gloss: {en: 'they (of people, politely)'}
+  notes: {en: "Of several people, never of things; politer than آن\u200cها. Its verb is plural (Yousef 2018 pp. 64-65). Said and written as the polite ایشان of one person is. REVIEW."}
+  form: ایشان
+- id: lexeme:ishan.formal
+  pos: PRON
+  feats: {Number: Plur, Person: '3', Polite: Form, PronType: Prs}
+  gloss: {en: 'he, she (politely)'}
+  notes: {en: 'Of one person you speak of with respect: ایشان کاوه هستند, he is Kaveh. Its verb is plural in writing; colloquial speech may give it a singular one, which ایشان of several never has (Yousef 2018 pp. 63, 65). REVIEW.'}
   form: ایشان
 - id: lexeme:istadan
   pos: VERB
