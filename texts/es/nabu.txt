@@ -8526,12 +8526,12 @@ es-Latn/standard: {Abuela} {compró} {una} {mesa} {nueva}.
 = *abuela,sg~2:nsubj *comprar,pret.3sg *un,fem,sg *mesa,sg~2:obj *nuevo,fem,sg
 
 # s.u30.53
-es-Latn/standard: {Yo} {cocino} {y} {mami} {mira} {la} {novela}.
-= yo~2:nsubj *cocinar,pres.1sg y>4:cc *mami,sg~5:nsubj *mirar,pres,3sg *el,fem,sg *novela,sg~5:obj
+es-Latn/standard: {Yo} {cocino}, {y} {él} {mira} {la} {novela}.
+= yo~2:nsubj *cocinar,pres.1sg y>4:cc él~5:nsubj *mirar,pres,3sg *el,fem,sg *novela,sg~5:obj
 
 # s.u30.54
-es-Latn/standard: {Yo} {trabajo} {y} {papi} {cocina}.
-= yo~2:nsubj *trabajar,pres.1sg y>4:cc *papi,sg~5:nsubj *cocinar,pres,3sg
+es-Latn/standard: {Yo} {trabajo}, {y} {usted} {come}.
+= yo~2:nsubj *trabajar,pres.1sg y>4:cc usted~5:nsubj *comer,pres,3sg
 
 # es.story.u30#0
 es-Latn/standard: {Es} {la} {noche} {del} {cumpleaños} {de} {abuela}, {y} {toda} {la} {familia} {está} {en} {el} {patio}.
