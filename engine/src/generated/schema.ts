@@ -1050,6 +1050,30 @@ export interface LanguageDeclaration {
     };
   };
   /**
+   * What chooses between the two values some words of the language govern alike, each choice a rule by itself (Nabu's ADR 0172: sk na, nad and pod take the accusative of where to, and another case of where): `between`, its meanings; `not`, the semantic classes of a noun it says nothing of (a time is no place). A lexeme's `governs` says which value each meaning takes there. A word whose two values differ otherwise (sk o, about, at an hour) names no choice: it is learned with the word. REVIEW.
+   */
+  readonly choices?: {
+    readonly [k: string]: {
+      /**
+       * @minItems 2
+       */
+      readonly between: readonly Slug[];
+      /**
+       * @minItems 1
+       */
+      readonly not?: readonly Slug[];
+      /**
+       * What a learner is told it is, by support language.
+       */
+      readonly name: {
+        readonly [k: string]: string;
+      };
+      readonly notes?: {
+        readonly [k: string]: string;
+      };
+    };
+  };
+  /**
    * The semantic classes its lexemes' `semantic` and its heads' frames' `expects` name (ADR 0186): person, animal, food, drink, place, time, weather..., each with what it holds. Data, never code; REVIEW.
    */
   readonly semanticClasses?: {
@@ -1889,6 +1913,14 @@ export interface Lexeme {
    * It has no accent of its own: it leans on the word before it, whose accent it may change, and takes one only where the sentence calls for it (grc τις, γε: CGCG 24.33-24.39). A form of it may be enclitic alone (`LexemeForm.enclitic`). Read only by the pipeline: a profile's `writing.beside` writes a word, and the words beside it, by it (`nabu gates build`). REVIEW.
    */
   readonly enclitic?: true;
+  /**
+   * Of a word that governs one of two values (its own `feats`: Case=Acc,Loc), the choice that decides between them (language.yaml `choices`) and the value each meaning takes (sk na: motion, goal Case=Acc, location Case=Loc). REVIEW.
+   */
+  readonly governs?: {
+    readonly [k: string]: {
+      readonly [k: string]: UdFeatures;
+    };
+  };
   /**
    * The semantic classes it belongs to (ADR 0186: person, animal, food, drink, place, time, weather...), from its language's `semanticClasses`; REVIEW. A head's frame says which classes make sense in each of its slots (`expects`); a composed sentence that puts a noun outside them is marked absurd, never refused. A part of speech's `bare` (language.yaml `phrase`) says which classes stand with nothing that determines them.
    *

@@ -383,3 +383,9 @@ of none of them makes a sentence marked absurd. No head is found by it: which no
 alone, so nothing is refused, and no accept set or gate moves. *Fein* has none: tasty of food, but fine of anything. The
 classes are the ones uz, jv, apc, mnc and chg have for the same meanings, and each was held to every line of Nabu's course:
 none is marked absurd. Adjectives said of nearly anything (good, new, big) have no frame. REVIEW.
+
+## Where to, or where (2026-12-31, Nabu #756)
+
+*In* and *af* take the accusative for where to and the dative for where, one choice (language.yaml `choices`, `motion`). REVIEW. No sentence
+is said to show it yet: a noun's cases are one form here, so only its article does (*in di Kuchl*, *in der Kuchl*), and that is
+the article's agreement (`phrase:det|Case`).

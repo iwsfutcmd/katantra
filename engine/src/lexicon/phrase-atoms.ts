@@ -1,7 +1,8 @@
 /**
  * The rules of phrases a sentence uses, one atom a relation and a feature (Nabu's ADR 0172, amendment of 2026-12-30):
  * that an adjective takes its noun's gender (`phrase:amod|Gender`), a verb its subject's person (`phrase:nsubj|Person`),
- * that a subject stands in the nominative (`phrase:nsubj|as`), an adjective before its noun (`phrase:amod|at`). Derived from
+ * that a subject stands in the nominative (`phrase:nsubj|as`), an adjective before its noun (`phrase:amod|at`), that a
+ * preposition of two cases takes the one its meaning asks (`phrase:case|motion`, language.yaml `choices`). The rest is derived from
  * each language's `phrase`, never stated; its clauses are one atom, as an ending's allomorphs are.
  */
 import type { Lexeme, MergeOn, UdFeatures } from "../generated/schema.ts";
@@ -9,8 +10,8 @@ import { realisePhrase, type PhraseRealisedWord, type PhraseWord } from "./phras
 import { NOUNS } from "./place.ts";
 import { mergeFor, realiseToken, type CompiledLanguage, type RealiseOptions } from "./realise.ts";
 
-/** How a rule of a phrase shows: a value shared (`agrees`), one marked on a head (`marks`), one it must have (`as`), a side (`at`). */
-export type PhraseRule = "agrees" | "marks" | "as" | "at";
+/** How a rule of a phrase shows: a value shared (`agrees`), one marked on a head (`marks`), one it must have (`as`), one chosen of two by meaning (`chooses`), a side (`at`). */
+export type PhraseRule = "agrees" | "marks" | "as" | "chooses" | "at";
 
 /** One place a sentence uses a rule of a phrase. */
 export interface PhraseAtom {
@@ -23,6 +24,8 @@ export interface PhraseAtom {
   /** The feature on the word that shows it, and its value there; none for a side. */
   readonly feature?: string;
   readonly value?: string;
+  /** Of a choice between two values the deciding word governs alike, what this one means there (`goal`). */
+  readonly meaning?: string;
   /** The lexemes of the word that bring the value: its ending. */
   readonly endings?: readonly string[];
   /**
@@ -188,6 +191,23 @@ export const phraseAtoms = (lang: CompiledLanguage, words: readonly PhraseWord[]
     const brought = endings(n, feature);
     out.push({ atom: `phrase:${rel}|${by === "as" ? "as" : named}`, by, n, with: from, feature, value, ...(brought.length > 0 && { endings: brought }), ...(noun !== undefined && { noun }) });
   };
+  /** What a word that governs either of two values gives the one beside it: a rule where others choose alike, else the word's own. */
+  const chosen = (rel: string, choice: string, values: Readonly<Record<string, UdFeatures>>, n: number, by: number): void => {
+    const alike = [...lang.lexemes.values()].filter((l) => l.governs?.[choice] !== undefined).length;
+    const noun = entryOf(n);
+    if (alike < 2 || noun?.semantic?.some((c) => lang.declared.choices?.[choice]?.not?.includes(c)) === true) return;
+    const said = madeOf.get(n)?.realisation.feats ?? {};
+    const fits = Object.entries(values).filter(([, v]) => Object.entries(v).every(([f, value]) => said[f]?.split(",").includes(value) === true));
+    const [meaning, value] = fits[0] ?? [];
+    if (meaning === undefined || value === undefined || fits.length > 1) return;
+    for (const [feature, own] of Object.entries(value)) {
+      const forms = written(n, feature, by);
+      const others = Object.values(values).flatMap((v) => (v[feature] === undefined ? [] : [forms.get(v[feature])]));
+      if (others.some((f) => f === undefined) || new Set(others).size < 2) continue;
+      const brought = endings(n, feature);
+      out.push({ atom: `phrase:${rel}|${choice}`, by: "chooses", n, with: by, feature, value: own, meaning, ...(brought.length > 0 && { endings: brought }) });
+    }
+  };
   for (const r of made.value) {
     const word = byN.get(r.n);
     const clause = clauseOf(r);
@@ -199,6 +219,7 @@ export const phraseAtoms = (lang: CompiledLanguage, words: readonly PhraseWord[]
       valued(rel, feature, "as", r.n, head, feature, asked.split(",").filter((v) => said.includes(v)).join(",") || undefined);
     }
     for (const [feature, on] of Object.entries(clause.marks ?? {})) valued(rel, feature, "marks", head, r.n, on);
+    for (const [choice, values] of Object.entries(entryOf(r.n)?.governs ?? {})) chosen(rel, choice, values, head, r.n);
     if (clause.at !== undefined) out.push({ atom: `phrase:${rel}|at`, by: "at", n: r.n, with: head });
   }
   return out;

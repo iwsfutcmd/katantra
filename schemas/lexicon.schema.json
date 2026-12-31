@@ -273,6 +273,19 @@
           "description": "It has no accent of its own: it leans on the word before it, whose accent it may change, and takes one only where the sentence calls for it (grc τις, γε: CGCG 24.33-24.39). A form of it may be enclitic alone (`LexemeForm.enclitic`). Read only by the pipeline: a profile's `writing.beside` writes a word, and the words beside it, by it (`nabu gates build`). REVIEW.",
           "const": true
         },
+        "governs": {
+          "description": "Of a word that governs one of two values (its own `feats`: Case=Acc,Loc), the choice that decides between them (language.yaml `choices`) and the value each meaning takes (sk na: motion, goal Case=Acc, location Case=Loc). REVIEW.",
+          "type": "object",
+          "minProperties": 1,
+          "maxProperties": 1,
+          "propertyNames": { "$ref": "common.schema.json#/$defs/Slug" },
+          "additionalProperties": {
+            "type": "object",
+            "minProperties": 2,
+            "propertyNames": { "$ref": "common.schema.json#/$defs/Slug" },
+            "additionalProperties": { "$ref": "common.schema.json#/$defs/UdFeatures" }
+          }
+        },
         "semantic": {
           "description": "The semantic classes it belongs to (ADR 0186: person, animal, food, drink, place, time, weather...), from its language's `semanticClasses`; REVIEW. A head's frame says which classes make sense in each of its slots (`expects`); a composed sentence that puts a noun outside them is marked absurd, never refused. A part of speech's `bare` (language.yaml `phrase`) says which classes stand with nothing that determines them.",
           "type": "array",

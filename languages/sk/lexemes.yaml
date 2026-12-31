@@ -1525,6 +1525,7 @@ lexemes:
 - id: lexeme:medzi
   pos: ADP
   feats: {Case: 'Acc,Ins'}
+  governs: {motion: {goal: {Case: Acc}, location: {Case: Ins}}}  # REVIEW
   gloss: {en: 'between, among (where: with the instrumental)'}
   notes: {en: 'Mistrík pp. 99-105. REVIEW (closed-first track).'}
   form: medzi
@@ -1799,12 +1800,14 @@ lexemes:
 - id: lexeme:na
   pos: ADP
   feats: {Case: 'Acc,Loc'}
+  governs: {motion: {goal: {Case: Acc}, location: {Case: Loc}}}  # REVIEW
   gloss: {en: on; to; at; for}
   notes: {en: 'Where to, with the accusative: idem na námestie. Where, with the locative: som na námestí.'}
   form: na
 - id: lexeme:nad
   pos: ADP
   feats: {Case: 'Acc,Ins'}
+  governs: {motion: {goal: {Case: Acc}, location: {Case: Ins}}}  # REVIEW
   gloss: {en: 'above, over'}
   form: nad
 - id: lexeme:napísať
@@ -2344,6 +2347,7 @@ lexemes:
 - id: lexeme:pod
   pos: ADP
   feats: {Case: 'Acc,Ins'}
+  governs: {motion: {goal: {Case: Acc}, location: {Case: Ins}}}  # REVIEW
   gloss: {en: 'under, below'}
   form: pod
 - id: lexeme:polievka
@@ -2504,6 +2508,7 @@ lexemes:
 - id: lexeme:pred
   pos: ADP
   feats: {Case: 'Acc,Ins'}
+  governs: {motion: {goal: {Case: Acc}, location: {Case: Ins}}}  # REVIEW
   gloss: {en: in front of; before; ago}
   notes: {en: 'Where, with the instrumental: pred domom. Pred rokom: a year ago.'}
   form: pred
@@ -3694,6 +3699,7 @@ lexemes:
 - id: lexeme:za
   pos: ADP
   feats: {Case: 'Acc,Ins'}
+  governs: {motion: {goal: {Case: Acc}, location: {Case: Ins}}}  # REVIEW
   gloss: {en: behind; for; in (a time)}
   notes: {en: 'Where, with the instrumental: za domom, behind the house. Ďakujem za darček (accusative): thanks for the present.'}
   form: za

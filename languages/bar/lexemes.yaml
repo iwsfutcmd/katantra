@@ -83,6 +83,7 @@ lexemes:
 - id: lexeme:af
   pos: ADP
   feats: {Case: 'Acc,Dat'}
+  governs: {motion: {goal: {Case: Acc}, location: {Case: Dat}}}  # REVIEW
   gloss: {en: on; onto; to (a place up high)}
   notes: {en: 'Af is auf. Af der Olm: on the mountain pasture.'}
   form: af
@@ -807,6 +808,7 @@ lexemes:
 - id: lexeme:in
   pos: ADP
   feats: {Case: 'Acc,Dat'}
+  governs: {motion: {goal: {Case: Acc}, location: {Case: Dat}}}  # REVIEW
   gloss: {en: in; into}
   form: in
 - id: lexeme:inf

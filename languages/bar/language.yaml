@@ -148,6 +148,10 @@ semanticClasses:
   money: {gloss: {en: 'money and prices'}}
   saying: {gloss: {en: 'what is said, sung or told: a word, a name, a language'}}
   event: {gloss: {en: 'what is done or happens: work, a journey, a meal'}}
+# What chooses between a preposition's two cases (nabu#756; as notes on `phrase`'s ADP): the accusative says where to, the
+# dative where. The article shows it, never the noun, whose cases are one form. REVIEW.
+choices:
+  motion: {between: [goal, location], not: [time], name: {en: 'where to, or where: the case of the noun after a preposition that takes either'}}
 # Merging across words (ADR 0158 carried to phrases; notes/phrases.md). Drafted 2026-12-17, every ruling REVIEW.
 phrase:
   PRON:

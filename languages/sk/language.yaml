@@ -307,6 +307,11 @@ predication: {across: true, subject: [{pos: [PROPN]}, {before: true}]}
 # (Simona musí piť: Simona is who must).
 alternations:
 - {has: {VerbForm: Inf}, drops: [nsubj]}
+# What chooses between a preposition's two cases (nabu#756; Mistrík p. 99-105): of na, nad, pod, pred, za and medzi, the
+# accusative says where to, the locative or the instrumental where. Not v (in the accusative it says when; where to is do),
+# nor o and po, whose two senses are their own. A time, a food or a drink is no place (na jar, pred rokom, na kávu). REVIEW.
+choices:
+  motion: {between: [goal, location], not: [time, food, drink], name: {en: 'where to, or where: the case of the noun after a preposition that takes either'}}
 # Merging across words (ADR 0158 carried to phrases; notes/phrases.md): what a word of each part of speech
 # does in its phrase. Every ruling REVIEW (drafted 2026-12-18, #85), from Mistrík (1988).
 phrase:
