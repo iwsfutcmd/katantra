@@ -36,7 +36,7 @@ const lexemeId = (id: string): string => (id.startsWith("lexeme:") ? id : `lexem
 
 /**
  * Each word that states no head, and whose part of speech agrees with a host of its own (`agrees` with no
- * `controller`), is given the noun its place says, where the two merged are what the sentence writes:
+ * `controller`) or marks a noun at a stated side (`case`, `at`: a preposition), is given the noun its place says, where the two merged are what the sentence writes:
  *
  * - **before its noun**: the word next to it, or, where that is itself such a word of a noun further on, that noun (bar *a
  *   groaßer Hund*: both *Hund*'s; sk *s mojím bratom*). An adverb before an adjective is passed over (*a gonz kloans Haus*);
@@ -62,10 +62,20 @@ export const placeHeads = (lang: CompiledLanguage, words: readonly PhraseWord[],
     return [first, ...(or ?? []).map((c): MergeOn => ({ ...c, ...(c.at === undefined && on.at !== undefined && { at: on.at }), ...(c.rel === undefined && on.rel !== undefined && { rel: on.rel }) }))];
   };
   const takesPos = (c: MergeOn, pos: string | undefined): boolean => c.pos === undefined || (pos !== undefined && c.pos.some((p) => p === pos));
-  /** The relations of a word that agrees with its host itself, or brings a value onto it (apc's article), by the host's part of speech and side. */
+  /** Whether a word already holds its own pronoun or noun (apc *3andi*, at me: *3andi bent*, I have a daughter, is no phrase of *bent*'s). */
+  const holdsOwn = (w: PhraseWord): boolean => {
+    const base = w.lexemes.length === 1 ? w.lexemes[0] : w.lexemes.find((l) => l.base === true);
+    return w.lexemes.some((l) => l !== base && [...NOUNS, "PRON"].includes(lang.lexemes.get(lexemeId(l.lexeme))?.pos ?? ""));
+  };
+  /**
+   * The relations of a word that agrees with its host itself, or opens its phrase: brings a value onto it (apc's
+   * article) or, a preposition or postposition, only stands at a side of it (es *en*, uz *uchun*: their nouns show
+   * no case). A determiner that only stands before a noun may be a subject instead (mnc *ere boo*, this is a house), so
+   * its place says nothing. By the host's part of speech and side.
+   */
   const agreeing = (w: PhraseWord, host?: PhraseWord, side?: "before" | "after"): readonly string[] => {
     const rels = clausesOf(posOf(w))
-      .filter((c) => (c.agrees !== undefined || OPENERS.includes(c.rel ?? "") && c.brings !== undefined) && c.controller === undefined && (side === undefined || c.at === undefined || c.at === side) && (host === undefined || takesPos(c, posOf(host))))
+      .filter((c) => (c.agrees !== undefined || (OPENERS.includes(c.rel ?? "") && (c.brings !== undefined || (c.rel === "case" && c.at !== undefined)) && !holdsOwn(w))) && c.controller === undefined && (side === undefined || c.at === undefined || c.at === side) && (host === undefined || takesPos(c, posOf(host))))
       .flatMap((c) => (c.rel === undefined ? [] : [c.rel]));
     return [...new Set(rels)];
   };
@@ -173,6 +183,8 @@ export const placeHeads = (lang: CompiledLanguage, words: readonly PhraseWord[],
     clausesOf(posOf(words[i])).some((c) => c.controller !== undefined && c.rel === "xcomp" && words.some((h, j) => j !== i && takesPos(c, posOf(h)) && !words.some((d) => d.head === h.n && d.rel === c.rel)));
   /** Whether a word says something of its noun (`brings`): an article, which is never what a noun is said of. */
   const says = (w: PhraseWord): boolean => clausesOf(posOf(w)).some((c) => OPENERS.includes(c.rel ?? "") && c.brings !== undefined);
+  /** Whether a word's rules put it after its noun (uz *uchun*, mnc *de*): there it opens no other's phrase. */
+  const standsAfter = (w: PhraseWord, rel: string): boolean => clausesOf(posOf(w)).some((c) => c.rel === rel && c.at === "after");
   const open: OpenHead[] = [];
   const placed: PlacedHead[] = [];
   const place = (i: number): void => {
@@ -189,7 +201,7 @@ export const placeHeads = (lang: CompiledLanguage, words: readonly PhraseWord[],
     const [only] = sides;
     // A word that opens the noun's phrase (its article, its preposition) stands before this one.
     const opened = only?.step === 1 && i > 0 && w.apart !== true && agreeing(words[i - 1] as PhraseWord, words[only.j] as PhraseWord, "before").some((r) => r !== only.rel && joined(i - 1, only.j, r));
-    if (sides.length === 1 && only !== undefined && (opened || (!(only.step === -1 && OPENERS.includes(only.rel)) && (says(w) || !hasSubject(i, only.j)) && !isPredicate(i)))) {
+    if (sides.length === 1 && only !== undefined && (opened || (!(only.step === -1 && OPENERS.includes(only.rel) && !standsAfter(w, only.rel)) && (says(w) || only.rel === "case" || !hasSubject(i, only.j)) && !isPredicate(i)))) {
       const [claim] = claims as [PlacedHead];
       heads.set(w.n, claim);
       placed.push(claim);
