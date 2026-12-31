@@ -503,7 +503,7 @@ lexemes:
   form: deri
 - id: lexeme:deribumbi
   pos: VERB
-  frame: {obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:be.acc'], bare: true, beside: true, alone: true}}  # REVIEW (katantra#8)
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], expects: [person, event]}, obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:be.acc'], bare: true, beside: true, alone: true}}  # REVIEW (katantra#8)
   classes: [e]
   gloss: {en: to begin}
   form: deribu
@@ -1877,7 +1877,7 @@ lexemes:
   form: uyun
 - id: lexeme:wajimbi
   pos: VERB
-  frame: {obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:be.acc'], bare: true, beside: true, alone: true}}  # REVIEW (katantra#8)
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], expects: [person, event]}, obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:be.acc'], bare: true, beside: true, alone: true}}  # REVIEW (katantra#8)
   gloss: {en: 'to finish, to end'}
   form: waji
 - id: lexeme:waka

@@ -2875,7 +2875,7 @@ es-Latn/standard: {Vivían} {en} {un} {bohío} {cerca} {de} {un} {pueblo}.
 
 # s.u12.16
 es-Latn/standard: {En} {el} {bohío} {de} {Abuela} {no} {había} {luz}.
-= en>3:case *el,masc,sg>3:det *bohío,sg de>5:case *abuela,sg no *hay,impf,sg.verb *luz,sg~7:nsubj
+= en>3:case *el,masc,sg>3:det *bohío,sg de>5:case *abuela,sg no *hay,impf,sg.verb *luz,sg~7:obj
 
 # s.u12.17
 es-Latn/standard: {Sus} {padres} {tenían} {gallinas} {y} {un} {caballo}.
@@ -2911,7 +2911,7 @@ es-Latn/standard: {Abuelo} {Pepe} {nos} {hacía} {papalotes} {en} {el} {patio}.
 
 # s.u12.25
 es-Latn/standard: {Antes} {no} {había} {teléfono} {en} {el} {pueblo} {de} {Abuela}.
-= antes no *hay,impf,sg.verb *teléfono,sg~3:nsubj en>7:case *el,masc,sg>7:det *pueblo,sg de>9:case *abuela,sg
+= antes no *hay,impf,sg.verb *teléfono,sg~3:obj en>7:case *el,masc,sg>7:det *pueblo,sg de>9:case *abuela,sg
 
 # s.u12.26
 es-Latn/standard: {Antes} {Abuela} {no} {tenía} {teléfono}; {ahora} {tiene} {WhatsApp}.
@@ -2935,7 +2935,7 @@ es-Latn/standard: {Ahora} {yo} {hablo} {más} {español} {que} {antes}.
 
 # s.u12.30
 es-Latn/standard: ¿{Qué} {hacían} {ustedes} {cuando} {no} {había} {luz}?
-= qué *hacer,impf,3pl ustedes@Number=Plur~2:nsubj cuando no *hay,impf,sg.verb *luz,sg~6:nsubj
+= qué *hacer,impf,3pl ustedes@Number=Plur~2:nsubj cuando no *hay,impf,sg.verb *luz,sg~6:obj
 
 # s.u12.31
 es-Latn/standard: {Nos} {acostábamos} {con} {las} {gallinas}, {muy} {temprano}.
@@ -2991,11 +2991,11 @@ es-Latn/standard: {Yo} {vivía} {en} {el} {campo}, {en} {Matanzas}, {en} {un} {b
 
 # es.story.u12#2
 es-Latn/standard: ¿{En} {un} {bohío}? ¿{Y} {había} {luz}?
-= en>3:case *un,masc,sg>3:det *bohío,sg y *hay,impf,sg.verb *luz,sg~5:nsubj
+= en>3:case *un,masc,sg>3:det *bohío,sg y *hay,impf,sg.verb *luz,sg~5:obj
 
 # es.story.u12#3
 es-Latn/standard: {No}, {mi} {vida}. {No} {había} {luz} {y} {no} {había} {teléfono}.
-= no *mi,fem,sg>3:det *vida,sg no *hay,impf,sg.verb *luz,sg y no *hay,impf,sg.verb *teléfono,sg
+= no *mi,fem,sg>3:det *vida,sg no *hay,impf,sg.verb *luz,sg~5:obj y no *hay,impf,sg.verb *teléfono,sg~9:obj
 
 # es.story.u12#4
 es-Latn/standard: ¿{Y} {qué} {hacían} {ustedes} {por} {la} {noche}?
@@ -3075,7 +3075,7 @@ es-Latn/standard: {Yo} {tenía} {diecinueve} {años} {y} {tu} {abuelo}, {veintic
 
 # s.u13.6
 es-Latn/standard: {Todos} {los} {sábados} {había} {un} {guateque} {en} {el} {campo}.
-= *todo,masc,pl>3:det *el,masc,pl>3:det *sábado,pl *hay,impf,sg.verb *un,masc,sg>6:det *guateque,sg~4:nsubj en>9:case *el,masc,sg>9:det *campo,sg
+= *todo,masc,pl>3:det *el,masc,pl>3:det *sábado,pl *hay,impf,sg.verb *un,masc,sg>6:det *guateque,sg~4:obj en>9:case *el,masc,sg>9:det *campo,sg
 
 # s.u13.7
 es-Latn/standard: {Mis} {hermanos} {y} {yo} {siempre} {íbamos} {a} {los} {guateques}.
@@ -3083,7 +3083,7 @@ es-Latn/standard: {Mis} {hermanos} {y} {yo} {siempre} {íbamos} {a} {los} {guate
 
 # s.u13.8
 es-Latn/standard: {En} {el} {guateque} {había} {música} {toda} {la} {noche}.
-= en>3:case *el,masc,sg>3:det *guateque,sg *hay,impf,sg.verb *música,sg *todo,fem,sg>8:det *el,fem,sg>8:det *noche,sg
+= en>3:case *el,masc,sg>3:det *guateque,sg *hay,impf,sg.verb *música,sg~4:obj *todo,fem,sg>8:det *el,fem,sg>8:det *noche,sg
 
 # s.u13.9
 es-Latn/standard: {La} {gente} {bailaba} {y} {comía} {en} {el} {patio}.
@@ -3303,7 +3303,7 @@ es-Latn/standard: {Yo} {tenía} {diecinueve} {años} {y} {vivía} {en} {el} {cam
 
 # es.story.u13#2
 es-Latn/standard: {Todos} {los} {sábados} {había} {un} {guateque}, {con} {música} {toda} {la} {noche}.
-= *todo,masc,pl>3:det *el,masc,pl>3:det *sábado,pl *hay,impf,sg.verb *un,masc,sg>6:det *guateque,sg con>8:case *música,sg *todo,fem,sg>11:det *el,fem,sg>11:det *noche,sg
+= *todo,masc,pl>3:det *el,masc,pl>3:det *sábado,pl *hay,impf,sg.verb *un,masc,sg>6:det *guateque,sg~4:obj con>8:case *música,sg *todo,fem,sg>11:det *el,fem,sg>11:det *noche,sg
 
 # es.story.u13#3
 es-Latn/standard: ¿{Y} {tú} {bailabas} {mucho}, {abuela}?
@@ -6639,7 +6639,7 @@ es-Latn/standard: {Yo} {nunca} {había} {salido} {de} {Matanzas}, {y} {ahora} {t
 
 # es.story.u24#4
 es-Latn/standard: {Pasamos} {una} {semana} {en} {el} {puerto}. {Había} {miles} {de} {cubanos}.
-= *pasar,pret.1pl *un,fem,sg>3:det *semana,sg~7:nsubj en>6:case *el,masc,sg>6:det *puerto,sg *hay,impf,sg.verb *mil,pl de *cubano,masc,pl
+= *pasar,pret.1pl *un,fem,sg>3:det *semana,sg en>6:case *el,masc,sg>6:det *puerto,sg *hay,impf,sg.verb *mil,pl de *cubano,masc,pl
 
 # es.story.u24#5
 es-Latn/standard: ¿{Y} {tía} {Marisol}? ¿{Por} {qué} {no} {salió} {con} {ustedes}?
@@ -7087,7 +7087,7 @@ es-Latn/standard: {El} {guajiro}, {que} {tenía} {setenta} {años}, {trabajaba} 
 
 # s.u26.31
 es-Latn/standard: {Cerca} {del} {bohío} {había} {un} {arroyo} {donde} {los} {niños} {se} {bañaban}.
-= cerca del>3:case *bohío,sg *hay,impf,sg.verb *un,masc,sg>6:det *arroyo,sg~4:nsubj donde *el,masc,pl>9:det *niño,masc,pl se~11:expl:pv *bañarse,impf,3pl
+= cerca del>3:case *bohío,sg *hay,impf,sg.verb *un,masc,sg>6:det *arroyo,sg~4:obj donde *el,masc,pl>9:det *niño,masc,pl~11:nsubj se~11:expl:pv *bañarse,impf,3pl
 
 # s.u26.32
 es-Latn/standard: {Estos} {sombreros} {fueron} {hechos} {por} {un} {guajiro} {de} {Viñales}.

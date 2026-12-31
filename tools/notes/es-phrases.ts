@@ -237,6 +237,7 @@ const FOUND = [
   ["s.u23.4", "camarón que se *dormirse,pres,3sg se lo *llevarse,pres,3sg", "each its own (#13)"],
   ["me-duele", "me *doler,pres,3sg", "no reflexive verb: none (#13)"],
   ["frame-obj", "*lili *ver,pres,3sg *el,fem,sg *foto,sg", "the subject before, the object after: Lili ve la foto"],
+  ["no-subject", "no *hay,impf,sg.verb *luz,sg", "hay's frame has no subject, so what there was is its object, though había says no person"],
   ["frame-person", "*yo *ver,pres.1sg a *lili", "a person's name is an object with a"],
   ["frame-title", "*yo *ir,pres.1sg con *don,fem,sg *ofelia", "a name after a noun stands under its preposition too"],
   ["frame-list", "*yo *hacer,pres.1sg *sofrito,sg con *ajo,sg y *cebolla,sg", "so does a list"],

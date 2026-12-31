@@ -585,7 +585,7 @@ lexemes:
   form: "بَحْر"
 - id: lexeme:badd
   pos: VERB
-  frame: {obj: {at: after, pos: [NOUN, PROPN]}}  # REVIEW (katantra#8)
+  frame: {obj: {at: after, pos: [NOUN, PROPN]}}  # REVIEW (katantra#8). No subject is stated: its ending says who wants, and a name before it is as often called to (teta, baddi…)
   requires: []
   gloss: {en: 'want (with an ending: baddo, badda, badna)'}
   notes: {en: 'badd + the possessive ending says who wants: baddo (he), badda (she), badna (we), badkon (you, to several people): before -na and -kon the dd is said single, and is written بدنا, بدكن. Compare baddi, baddak.'}
