@@ -4,7 +4,7 @@ import { readdirSync, readFileSync, statSync } from "node:fs";
 import { basename, dirname, join } from "node:path";
 import { Ajv2020 } from "ajv/dist/2020.js";
 import { isScalar, parse, parseDocument, visit } from "yaml";
-import type { Orthography, ReadingScheme, WordLists } from "../engine/src/generated/schema.ts";
+import type { LanguageDeclaration, Lexicon, Orthography, ReadingScheme, WordLists } from "../engine/src/generated/schema.ts";
 import { createHost } from "../engine/src/host.ts";
 import { compileSchemeRewrite, type RewriteTo } from "../engine/src/lexicon/rewrite.ts";
 import { besideIds, compileWriting } from "../engine/src/lexicon/write.ts";
@@ -36,6 +36,18 @@ for (const { path, schema, data } of docs) {
   ids.forEach((id, i) => {
     if (i > 0 && !((ids[i - 1] as string) < id)) problems.push(`${path}: ${id} stands after ${String(ids[i - 1])}`);
   });
+}
+
+// A word that governs either of two values names a choice of its language, a value for each of the choice's meanings, each one it governs.
+for (const { path, schema, data } of docs) {
+  if (schema !== "lexicon") continue;
+  const language = docs.find((d) => d.schema === "language" && dirname(d.path) === dirname(path))?.data as LanguageDeclaration | undefined;
+  for (const [id, choice] of Object.entries(language?.choices ?? {})) for (const c of choice.not ?? []) if (language?.semanticClasses?.[c] === undefined) problems.push(`${path}: the choice ${id} names no semantic class ${c}`);
+  for (const l of (data as Lexicon).lexemes) for (const [id, values] of Object.entries(l.governs ?? {})) {
+    const between = language?.choices?.[id]?.between ?? [];
+    if ([...between].sort().join() !== Object.keys(values).sort().join()) problems.push(`${path}: ${l.id} governs by ${id}, whose meanings are ${between.join(", ") || "not stated"}`);
+    for (const [feature, value] of Object.values(values).flatMap((v) => Object.entries(v))) if (l.feats?.[feature]?.split(",").includes(value) !== true) problems.push(`${path}: ${l.id} governs no ${feature}=${value}`);
+  }
 }
 
 // Number words: every string in NFC, the tag the language's own; the asterisk on a reconstructed language's words, and on no other's.

@@ -175,6 +175,23 @@
         }
       }
     },
+    "choices": {
+      "description": "What chooses between the two values some words of the language govern alike, each choice a rule by itself (Nabu's ADR 0172: sk na, nad and pod take the accusative of where to, and another case of where): `between`, its meanings; `not`, the semantic classes of a noun it says nothing of (a time is no place). A lexeme's `governs` says which value each meaning takes there. A word whose two values differ otherwise (sk o, about, at an hour) names no choice: it is learned with the word. REVIEW.",
+      "type": "object",
+      "minProperties": 1,
+      "propertyNames": { "$ref": "common.schema.json#/$defs/Slug" },
+      "additionalProperties": {
+        "type": "object",
+        "required": ["between", "name"],
+        "additionalProperties": false,
+        "properties": {
+          "between": { "type": "array", "minItems": 2, "uniqueItems": true, "items": { "$ref": "common.schema.json#/$defs/Slug" } },
+          "not": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "$ref": "common.schema.json#/$defs/Slug" } },
+          "name": { "description": "What a learner is told it is, by support language.", "type": "object", "minProperties": 1, "additionalProperties": { "type": "string", "minLength": 1 } },
+          "notes": { "type": "object", "minProperties": 1, "additionalProperties": { "type": "string", "minLength": 1 } }
+        }
+      }
+    },
     "semanticClasses": {
       "description": "The semantic classes its lexemes' `semantic` and its heads' frames' `expects` name (ADR 0186): person, animal, food, drink, place, time, weather..., each with what it holds. Data, never code; REVIEW.",
       "type": "object",

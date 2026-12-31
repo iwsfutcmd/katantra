@@ -447,3 +447,14 @@ none of them makes a sentence marked absurd. No head is found by it: which noun 
 so nothing is refused, and no accept set or gate moves. *Drahý* takes a person: dear. The classes are the ones uz, jv, apc,
 mnc and chg have for the same meanings, and each was held to every line of Nabu's course: none is marked absurd. Adjectives
 said of nearly anything (good, new, big) have no frame. REVIEW.
+
+## Where to, or where (2026-12-31, Nabu #756)
+
+*Na*, *nad*, *pod*, *pred*, *za* and *medzi* take either of two cases, and what decides is one choice for all six: the accusative
+says where to (*idem na námestie*), the locative after *na* and the instrumental after the others where (*som na námestí*, *pod
+stolom*; Mistrík p. 99-105). language.yaml `choices` states it (`motion`) and each preposition's `governs` its two cases. REVIEW.
+
+- *V* is not one of them: in the accusative it says when (*v pondelok*), and where to is *do*. *O* and *po* choose between senses of their own.
+- Nothing is said of a noun that is a time, a food or a drink: *na jar*, *pred rokom* and *na kávu* are not places.
+- A verb or a set phrase that asks one of the two cases by itself (*ďakovať za* + the accusative, *čakať na*) is not told apart yet. Nabu's
+  sentences have none; one that does must state it on the verb first.
