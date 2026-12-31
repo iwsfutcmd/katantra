@@ -4119,6 +4119,21 @@ apc-Arab/standard~vocalized: {أَكيد}، {مْنْروح} {سَوا}.
 apc-Latn/arabizi: {akid}, {mnru7} {sawa}.
 = akid ind,impf-1pl,*ra7 sawa
 
+# s.plans.67
+apc-Arab/standard: {شو} {رأيك}؟
+apc-Arab/standard~vocalized: {شو} {رَأْيَك}؟
+apc-Latn/arabizi: {shu} {ra2yak}?
+= shu *ra2y,sg,poss-2ms
+
+# s.plans.68
+apc-Arab/standard: {شو} {رأيك} {بالفيلم}؟
+apc-Arab/standard~vocalized: {شو} {رَأْيِك} {}؟
+= shu *ra2y,sg,poss-2fs b,el,*film,sg
+
+# s.plans.68
+apc-Latn/arabizi: {shu} {ra2yek} {bel} {film}?
+= shu *ra2y,sg,poss-2fs *b,el *film,sg
+
 # s.plans.22
 apc-Arab/standard: {يعني}، {مش} {كتير}.
 apc-Arab/standard~vocalized: {يَعْني}، {مِش} {كْتير}.
@@ -18514,8 +18529,8 @@ apc-Latn/arabizi: {2ahwta} {sokhne}.
 
 # s.cv07.134
 apc-Arab/standard: {شايك} {سخن}.
-apc-Arab/standard~vocalized: {شايْك} {سُخُن}.
-apc-Latn/arabizi: {shayk} {sokhn}.
+apc-Arab/standard~vocalized: {شايَك} {سُخُن}.
+apc-Latn/arabizi: {shayak} {sokhn}.
 = *shay,sg,poss-2ms *sokhn,ms
 
 # s.cv07.135

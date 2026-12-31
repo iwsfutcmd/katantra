@@ -2179,7 +2179,7 @@ lexemes:
   notes: {en: 'Arabic script: the same ك as -ak, so كيفك reads kifak to a man and kifik to a woman.'}
   allomorphs:
   - {form: "ـِك", spelled: {apc-Arab/standard: [ك], apc-Latn/arabizi: [ik]}}
-  - {form: "كِي", after: {endsIn: ".*+?[اىي]"}, spelled: {apc-Arab/standard: [كي], apc-Latn/arabizi: [ki]}}  # after a vowel -ki (Kline p. 117: fike); fiki is fi + ki, whatever its tokens' parts say
+  - {form: "كِي", after: {endsIn: ".{B}+?[اىي]"}, spelled: {apc-Arab/standard: [كي], apc-Latn/arabizi: [ki]}}  # after a vowel -ki (Kline p. 117: fike); fiki is fi + ki, whatever its tokens' parts say
   - {form: "ـِكِي", after: {with: ['lexeme:b']}, spelled: {apc-Arab/standard: [كي], apc-Latn/arabizi: [iki]}}  # REVIEW: after b- too (shu biki, the course), as after fi's long i (Kline p. 108-109: the kaf and its vowel change places)
 - id: lexeme:poss-2ms
   pos: PRON
@@ -2190,7 +2190,7 @@ lexemes:
   notes: {en: 'Arabic script: ك joined to the noun (بيّك). To a woman: -ik, written with the same ك.'}
   allomorphs:
   - {form: "ـَك", spelled: {apc-Arab/standard: [ك], apc-Latn/arabizi: [ak]}}
-  - {form: "ك", after: {endsIn: ".*+?[اىي]"}, spelled: {apc-Arab/standard: [ك], apc-Latn/arabizi: [k]}}
+  - {form: "ك", after: {endsIn: ".{B}+?[اىي]"}, spelled: {apc-Arab/standard: [ك], apc-Latn/arabizi: [k]}}
 - id: lexeme:poss-2pl
   pos: PRON
   realises: {'Number[psor]': Plur, 'Person[psor]': '2'}
@@ -2245,6 +2245,13 @@ lexemes:
   semantic: [saying]  # REVIEW
   gloss: {en: number (phone number)}
   form: "رَقْم"
+- id: lexeme:ra2y
+  pos: NOUN
+  semantic: [saying]  # REVIEW
+  gloss: {en: opinion}
+  notes: {en: 'shu ra2yak?: what do you think? (to a man); shu ra2yek? to a woman.'}
+  basis: 'Al-Masri (2015): shuu raʔyak, "what do you think?". Kline (2022) does not list it.'
+  form: "رَءْي"
 - id: lexeme:ra7
   frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person, animal, time, vehicle]}, obl: {at: after, pos: [NOUN, PROPN], case: ['lexeme:3a'], alone: true, expects: [place, nature, event]}}  # REVIEW (katantra#8)
   gloss: {en: go}

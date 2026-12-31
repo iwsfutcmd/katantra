@@ -9349,6 +9349,10 @@ sk-Latn/standard: {Stolička} {je} {stará}.
 sk-Latn/standard: {Moja} {izba} {je} {svetlá}.
 = *môj,fs.nom *izba,nom.sg~3:nsubj *byť,pres,3sg *svetlý,fs.nom
 
+# s.cv02.69
+sk-Latn/standard: {Lucka} {je} {v} {posteli}.
+= *lucka,nom.sg~2:nsubj *byť,pres,3sg v *posteľ,loc.sg
+
 # s.cv02.11
 sk-Latn/standard: {Tvoj} {byt} {je} {veľmi} {útulný}.
 = *tvoj,ms.nom *byt,nom.sg~3:nsubj *byť,pres,3sg veľmi *útulný,ms.nom
@@ -10957,6 +10961,14 @@ sk-Latn/standard: {Neboj} {sa}, {Samko}!
 sk-Latn/standard: {Lucka} {a} {Simona} {sú} {rady}.
 = *lucka,nom.sg a *simona,nom.sg *byť,pres,3pl *rád,fn.dir.pl
 
+# s.cv05.190
+sk-Latn/standard: {Lucka} {chodí} {do} {práce}.
+= *lucka,nom.sg~2:nsubj *chodiť,pres,3sg do *práca,gen.sg~2:obl
+
+# s.cv05.191
+sk-Latn/standard: {Každý} {deň} {chodím} {do} {nemocnice}.
+= *každý,ms.acc.inan *deň,acc.sg *chodiť,pres,1sg do *nemocnica,gen.sg~3:obl
+
 # s.cv05.32
 sk-Latn/standard: {Ponáhľame} {sa}.
 = *ponáhľať-sa,pres,1pl *sa,acc
@@ -11644,6 +11656,14 @@ sk-Latn/standard: {Cibuľa} {je} {lacná}.
 # s.cv06.12
 sk-Latn/standard: {Zemiaky} {sú} {drahé}.
 = *zemiak,nom.pl~2:nsubj *byť,pres,3pl *drahý,mp.dir.inan
+
+# s.cv06.153
+sk-Latn/standard: {Jablko} {chutí} {dobre}.
+= *jablko,nom.sg~2:nsubj *chutiť,pres,3sg dobre
+
+# s.cv06.154
+sk-Latn/standard: {Hrušky} {chutia} {dobre}.
+= *hruška,nom.pl~2:nsubj *chutiť,pres,3pl dobre
 
 # s.cv06.13
 sk-Latn/standard: {Kilo} {stojí} {dve} {eurá}.
