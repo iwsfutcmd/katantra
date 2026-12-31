@@ -418,6 +418,66 @@
    "note": "ishan>2:nsubj *raftan,past,1sg."
   },
   {
+   "id": "realise/fa/phrase/past/ishan.formal",
+   "op": "realise-phrase",
+   "args": {
+    "lang": "fa",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ishan.formal"
+       }
+      ],
+      "head": 2,
+      "rel": "nsubj"
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:raftan",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:past"
+       },
+       {
+        "lexeme": "lexeme:1sg"
+       }
+      ]
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": [
+     {
+      "n": 1,
+      "added": [],
+      "removed": [],
+      "realisation": {
+       "form": "ایشان"
+      }
+     },
+     {
+      "n": 2,
+      "added": [
+       "lexeme:3pl"
+      ],
+      "removed": [
+       "lexeme:1sg"
+      ],
+      "realisation": {
+       "form": "رَفتَ+ند"
+      }
+     }
+    ]
+   },
+   "note": "ishan.formal>2:nsubj *raftan,past,1sg."
+  },
+  {
    "id": "realise/fa/phrase/past/bachche",
    "op": "realise-phrase",
    "args": {
@@ -1043,6 +1103,69 @@
    "note": "ishan>2:nsubj mi,*raftan,pres,1sg."
   },
   {
+   "id": "realise/fa/phrase/present/ishan.formal",
+   "op": "realise-phrase",
+   "args": {
+    "lang": "fa",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ishan.formal"
+       }
+      ],
+      "head": 2,
+      "rel": "nsubj"
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:mi"
+       },
+       {
+        "lexeme": "lexeme:raftan",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:pres"
+       },
+       {
+        "lexeme": "lexeme:1sg"
+       }
+      ]
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": [
+     {
+      "n": 1,
+      "added": [],
+      "removed": [],
+      "realisation": {
+       "form": "ایشان"
+      }
+     },
+     {
+      "n": 2,
+      "added": [
+       "lexeme:3pl"
+      ],
+      "removed": [
+       "lexeme:1sg"
+      ],
+      "realisation": {
+       "form": "می\u200c+رَوَ+ند"
+      }
+     }
+    ]
+   },
+   "note": "ishan.formal>2:nsubj mi,*raftan,pres,1sg."
+  },
+  {
    "id": "realise/fa/phrase/present/bachche",
    "op": "realise-phrase",
    "args": {
@@ -1656,6 +1779,66 @@
    "note": "ishan>2:nsubj *budan,pres,1sg."
   },
   {
+   "id": "realise/fa/phrase/copula/ishan.formal",
+   "op": "realise-phrase",
+   "args": {
+    "lang": "fa",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ishan.formal"
+       }
+      ],
+      "head": 2,
+      "rel": "nsubj"
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:budan",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:pres"
+       },
+       {
+        "lexeme": "lexeme:1sg"
+       }
+      ]
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": [
+     {
+      "n": 1,
+      "added": [],
+      "removed": [],
+      "realisation": {
+       "form": "ایشان"
+      }
+     },
+     {
+      "n": 2,
+      "added": [
+       "lexeme:3pl"
+      ],
+      "removed": [
+       "lexeme:1sg"
+      ],
+      "realisation": {
+       "form": "هَستَ+ند"
+      }
+     }
+    ]
+   },
+   "note": "ishan.formal>2:nsubj *budan,pres,1sg."
+  },
+  {
    "id": "realise/fa/phrase/copula/bachche",
    "op": "realise-phrase",
    "args": {
@@ -2132,6 +2315,351 @@
     ]
    },
    "note": "shoma>3:nsubj *daneshju,pl>3:xcomp *budan,pres,2pl."
+  },
+  {
+   "id": "realise/fa/phrase/predicate/polite-3",
+   "op": "realise-phrase",
+   "args": {
+    "lang": "fa",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ishan.formal"
+       }
+      ],
+      "head": 3,
+      "rel": "nsubj"
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:daneshju"
+       }
+      ],
+      "head": 3,
+      "rel": "xcomp"
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:budan",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:pres"
+       },
+       {
+        "lexeme": "lexeme:3pl"
+       }
+      ]
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": [
+     {
+      "n": 1,
+      "added": [],
+      "removed": [],
+      "realisation": {
+       "form": "ایشان"
+      }
+     },
+     {
+      "n": 2,
+      "added": [],
+      "removed": [],
+      "realisation": {
+       "form": "دانِشجو"
+      }
+     },
+     {
+      "n": 3,
+      "added": [],
+      "removed": [],
+      "realisation": {
+       "form": "هَستَ+ند"
+      }
+     }
+    ]
+   },
+   "note": "ishan.formal>3:nsubj *daneshju>3:xcomp *budan,pres,3pl."
+  },
+  {
+   "id": "realise/fa/phrase/predicate/refused/polite-3-plural",
+   "op": "realise-phrase",
+   "args": {
+    "lang": "fa",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ishan.formal"
+       }
+      ],
+      "head": 3,
+      "rel": "nsubj"
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:daneshju",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:pl"
+       }
+      ],
+      "head": 3,
+      "rel": "xcomp"
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:budan",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:pres"
+       },
+       {
+        "lexeme": "lexeme:3pl"
+       }
+      ]
+     }
+    ]
+   },
+   "expected": {
+    "ok": false,
+    "error": {
+     "kind": "word",
+     "n": 2,
+     "error": {
+      "kind": "twice",
+      "feature": "Number",
+      "lexemes": [
+       "lexeme:pl",
+       "lexeme:budan"
+      ]
+     }
+    }
+   },
+   "note": "ishan.formal>3:nsubj *daneshju,pl>3:xcomp *budan,pres,3pl: word."
+  },
+  {
+   "id": "realise/fa/phrase/predicate/several-3-plural",
+   "op": "realise-phrase",
+   "args": {
+    "lang": "fa",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ishan"
+       }
+      ],
+      "head": 3,
+      "rel": "nsubj"
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:daneshju",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:pl"
+       }
+      ],
+      "head": 3,
+      "rel": "xcomp"
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:budan",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:pres"
+       },
+       {
+        "lexeme": "lexeme:3pl"
+       }
+      ]
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": [
+     {
+      "n": 1,
+      "added": [],
+      "removed": [],
+      "realisation": {
+       "form": "ایشان"
+      }
+     },
+     {
+      "n": 2,
+      "added": [],
+      "removed": [],
+      "realisation": {
+       "form": "دانِشجوْ+\u200cها"
+      }
+     },
+     {
+      "n": 3,
+      "added": [],
+      "removed": [],
+      "realisation": {
+       "form": "هَستَ+ند"
+      }
+     }
+    ]
+   },
+   "note": "ishan>3:nsubj *daneshju,pl>3:xcomp *budan,pres,3pl."
+  },
+  {
+   "id": "realise/fa/phrase/predicate/name",
+   "op": "realise-phrase",
+   "args": {
+    "lang": "fa",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ishan.formal"
+       }
+      ],
+      "head": 3,
+      "rel": "nsubj"
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:kaveh"
+       }
+      ],
+      "head": 3,
+      "rel": "xcomp"
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:budan",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:pres"
+       },
+       {
+        "lexeme": "lexeme:3pl"
+       }
+      ]
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": [
+     {
+      "n": 1,
+      "added": [],
+      "removed": [],
+      "realisation": {
+       "form": "ایشان"
+      }
+     },
+     {
+      "n": 2,
+      "added": [],
+      "removed": [],
+      "realisation": {
+       "form": "کاوِه۟"
+      }
+     },
+     {
+      "n": 3,
+      "added": [],
+      "removed": [],
+      "realisation": {
+       "form": "هَستَ+ند"
+      }
+     }
+    ]
+   },
+   "note": "ishan.formal>3:nsubj *kaveh>3:xcomp *budan,pres,3pl."
+  },
+  {
+   "id": "realise/fa/phrase/predicate/refused/name",
+   "op": "realise-phrase",
+   "args": {
+    "lang": "fa",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ishan"
+       }
+      ],
+      "head": 3,
+      "rel": "nsubj"
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:kaveh"
+       }
+      ],
+      "head": 3,
+      "rel": "xcomp"
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:budan",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:pres"
+       },
+       {
+        "lexeme": "lexeme:3pl"
+       }
+      ]
+     }
+    ]
+   },
+   "expected": {
+    "ok": false,
+    "error": {
+     "kind": "incomplete",
+     "n": 3,
+     "missing": [
+      "Polite"
+     ]
+    }
+   },
+   "note": "ishan>3:nsubj *kaveh>3:xcomp *budan,pres,3pl: incomplete."
   },
   {
    "id": "realise/fa/phrase/refused/after",
@@ -3044,6 +3572,39 @@
       ]
      },
      {
+      "lexeme": "lexeme:ishan.formal",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "ایشان"
+        }
+       },
+       {
+        "n": 2,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "دانِشجو"
+        }
+       },
+       {
+        "n": 3,
+        "added": [
+         "lexeme:3pl"
+        ],
+        "removed": [
+         "lexeme:1sg"
+        ],
+        "realisation": {
+         "form": "هَستَ+ند"
+        }
+       }
+      ]
+     },
+     {
       "lexeme": "lexeme:ma",
       "words": [
        {
@@ -3276,6 +3837,31 @@
       ]
      },
      {
+      "lexeme": "lexeme:ishan.formal",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "ایشان"
+        }
+       },
+       {
+        "n": 2,
+        "added": [
+         "lexeme:3pl"
+        ],
+        "removed": [
+         "lexeme:2pl"
+        ],
+        "realisation": {
+         "form": "رَفتَ+ند"
+        }
+       }
+      ]
+     },
+     {
       "lexeme": "lexeme:ma",
       "words": [
        {
@@ -3380,6 +3966,190 @@
    "note": "shoma.formal>2:nsubj *raftan,past,2pl: you (politely) went: never the plain شما, which would write the same line."
   },
   {
+   "id": "phrase-swaps/fa/name",
+   "op": "phrase-swaps",
+   "args": {
+    "lang": "fa",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ishan.formal"
+       }
+      ],
+      "head": 3,
+      "rel": "nsubj"
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:kaveh"
+       }
+      ],
+      "head": 3,
+      "rel": "xcomp"
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:budan",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:pres"
+       },
+       {
+        "lexeme": "lexeme:3pl"
+       }
+      ]
+     }
+    ],
+    "n": 1,
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": [
+     {
+      "lexeme": "lexeme:man",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "مَن"
+        }
+       },
+       {
+        "n": 2,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "کاوِه۟"
+        }
+       },
+       {
+        "n": 3,
+        "added": [
+         "lexeme:1sg"
+        ],
+        "removed": [
+         "lexeme:3pl"
+        ],
+        "realisation": {
+         "form": "هَستَ+م"
+        }
+       }
+      ]
+     },
+     {
+      "lexeme": "lexeme:shoma.formal",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "شُما"
+        }
+       },
+       {
+        "n": 2,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "کاوِه۟"
+        }
+       },
+       {
+        "n": 3,
+        "added": [
+         "lexeme:2pl"
+        ],
+        "removed": [
+         "lexeme:3pl"
+        ],
+        "realisation": {
+         "form": "هَستْ+ید"
+        }
+       }
+      ]
+     },
+     {
+      "lexeme": "lexeme:to",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "تُو"
+        }
+       },
+       {
+        "n": 2,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "کاوِه۟"
+        }
+       },
+       {
+        "n": 3,
+        "added": [
+         "lexeme:2sg"
+        ],
+        "removed": [
+         "lexeme:3pl"
+        ],
+        "realisation": {
+         "form": "هَستْ+ی"
+        }
+       }
+      ]
+     },
+     {
+      "lexeme": "lexeme:u",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "او"
+        }
+       },
+       {
+        "n": 2,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "کاوِه۟"
+        }
+       },
+       {
+        "n": 3,
+        "added": [
+         "lexeme:3sg.zero"
+        ],
+        "removed": [
+         "lexeme:3pl"
+        ],
+        "realisation": {
+         "form": "اَست"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "note": "ishan.formal>3:nsubj kaveh>3:xcomp *budan,pres,3pl: he (politely) is Kaveh: anyone who is one person, never we or they."
+  },
+  {
    "id": "phrase-swaps/fa/contrast",
    "op": "phrase-swaps",
    "args": {
@@ -3460,6 +4230,63 @@
     "value": [
      {
       "lexeme": "lexeme:ishan",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "ایشان"
+        }
+       },
+       {
+        "n": 2,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "مَرد"
+        }
+       },
+       {
+        "n": 3,
+        "added": [
+         "lexeme:3pl"
+        ],
+        "removed": [
+         "lexeme:1pl"
+        ],
+        "realisation": {
+         "form": "هَستَ+ند"
+        }
+       },
+       {
+        "n": 4,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "شُما"
+        }
+       },
+       {
+        "n": 5,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "زَن"
+        }
+       },
+       {
+        "n": 6,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "هَستْ+ید"
+        }
+       }
+      ]
+     },
+     {
+      "lexeme": "lexeme:ishan.formal",
       "words": [
        {
         "n": 1,
@@ -3746,6 +4573,47 @@
     "value": [
      {
       "lexeme": "lexeme:ishan",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "ایشان"
+        }
+       },
+       {
+        "n": 2,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "با"
+        }
+       },
+       {
+        "n": 3,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "تُو"
+        }
+       },
+       {
+        "n": 4,
+        "added": [
+         "lexeme:3pl"
+        ],
+        "removed": [
+         "lexeme:1sg"
+        ],
+        "realisation": {
+         "form": "رَفتَ+ند"
+        }
+       }
+      ]
+     },
+     {
+      "lexeme": "lexeme:ishan.formal",
       "words": [
        {
         "n": 1,
