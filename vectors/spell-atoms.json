@@ -1,5 +1,5 @@
 {
- "$comment": "ADR 0172 §5: the atoms of an orthography's `spell` statement, as core's `spell` names them (`Spelled.atoms`): each place a rule takes where another rule of the statement would take the same text, named by what the rule states (its find, after, before, at) and, for a rule with a map, the text it took. A rule no other would take (a letter written one way everywhere) names nothing: it is the alphabet's (ADR 0149).",
+ "$comment": "ADR 0172 §5: the atoms of an orthography's `spell` statement, as core's `spell` names them (`Spelled.atoms`): each place a rule takes where another rule of the statement would take the same text, or where the rule says where it applies and the word would be written otherwise without it, named by what the rule states (its find, after, before, at) and, for a rule with a map, the text it took. A letter written one way everywhere names nothing: it is the alphabet's (ADR 0149).",
  "vectors": [
   {
    "id": "spell/atoms/uz-cyrl-e-start",
@@ -61,6 +61,51 @@
     "alternatives": []
    },
    "note": "Қишлоққа: every letter written one way everywhere, so no atom (the alphabet's)."
+  },
+  {
+   "id": "spell/atoms/hbo-final",
+   "op": "spell",
+   "args": {
+    "orthography": "hbo-Hebr/tiberian",
+    "form": "מלכ"
+   },
+   "expected": {
+    "spelling": "מלך",
+    "alternatives": [],
+    "atoms": [
+     "spell:hbo-Hebr/tiberian|find=[כמנפצ];after=[א-ת][ְ-ׂ]*;before=[ְ-ׂ]*$:כ"
+    ]
+   },
+   "note": "A final letter is written by a rule that competes only with being left out: מלכ."
+  },
+  {
+   "id": "spell/atoms/hbo-not-final",
+   "op": "spell",
+   "args": {
+    "orthography": "hbo-Hebr/tiberian",
+    "form": "מלכי"
+   },
+   "expected": {
+    "spelling": "מלכי",
+    "alternatives": []
+   },
+   "note": "No final letter, so no atom: a rule names nothing where it does not apply."
+  },
+  {
+   "id": "spell/atoms/sk-soft-before-front",
+   "op": "spell",
+   "args": {
+    "orthography": "sk-Latn/standard",
+    "form": "ďeť"
+   },
+   "expected": {
+    "spelling": "deť",
+    "alternatives": [],
+    "atoms": [
+     "spell:sk-Latn/standard|find=[ďťňľ];before=[eií]:ď"
+    ]
+   },
+   "note": "A soft consonant before e is written plain, against being left as it is (ďeť); the last one is the alphabet's."
   }
  ]
 }

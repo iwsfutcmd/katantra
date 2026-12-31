@@ -47,6 +47,7 @@
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):m",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):ng",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):n",
+     "spell:jv-Java/simplified|find={K};before=({K}|{S}|ꦉ|ꦊ|$)",
      "spell:jv-Java/simplified|find={V}:a",
      "spell:jv-Java/simplified|find={V}:a"
     ]
@@ -80,6 +81,7 @@
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):n",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):l",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):s",
+     "spell:jv-Java/simplified|find={K};before=({K}|{S}|ꦉ|ꦊ|$)",
      "spell:jv-Java/simplified|find={V}:u",
      "spell:jv-Java/simplified|find={V}:i"
     ]
@@ -144,6 +146,7 @@
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):ng",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):r",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):m",
+     "spell:jv-Java/simplified|find={K};before=({K}|{S}|ꦉ|ꦊ|$)",
      "spell:jv-Java/simplified|find={V}:i",
      "spell:jv-Java/simplified|find={V}:i"
     ]
@@ -214,6 +217,7 @@
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):ng",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):m",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):b",
+     "spell:jv-Java/simplified|find={K};before=({K}|{S}|ꦉ|ꦊ|$)",
      "spell:jv-Java/simplified|find={V}:o",
      "spell:jv-Java/simplified|find={V}:é"
     ]
@@ -280,6 +284,7 @@
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):h",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):d",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):l",
+     "spell:jv-Java/simplified|find={K};before=({K}|{S}|ꦉ|ꦊ|$)",
      "spell:jv-Java/simplified|find={V}:a",
      "spell:jv-Java/simplified|find={V}:o"
     ]
@@ -315,6 +320,7 @@
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):y",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):m",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):b",
+     "spell:jv-Java/simplified|find={K};before=({K}|{S}|ꦉ|ꦊ|$)",
      "spell:jv-Java/simplified|find={V}:i",
      "spell:jv-Java/simplified|find={V}:o",
      "spell:jv-Java/simplified|find={V}:é"
@@ -417,6 +423,7 @@
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):d",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):d",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):l",
+     "spell:jv-Java/simplified|find={K};before=({K}|{S}|ꦉ|ꦊ|$)",
      "spell:jv-Java/simplified|find={V}:i",
      "spell:jv-Java/simplified|find={V}:o"
     ]
@@ -454,6 +461,8 @@
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):w",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):h",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):s",
+     "spell:jv-Java/simplified|find={K};before=({K}|{S}|ꦉ|ꦊ|$)",
+     "spell:jv-Java/simplified|find={K};before=({K}|{S}|ꦉ|ꦊ|$)",
      "spell:jv-Java/simplified|find={V}:i",
      "spell:jv-Java/simplified|find={V}:u",
      "spell:jv-Java/simplified|find={V}:a",
@@ -493,6 +502,7 @@
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):d",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):ng",
      "spell:jv-Java/simplified|find=ꦔ;after=({V}|{S}|ꦉ|ꦊ|ꦽ|ꦼ);before=({K}|{S}|ꦉ|ꦊ|$)",
+     "spell:jv-Java/simplified|find={K};before=({K}|{S}|ꦉ|ꦊ|$)",
      "spell:jv-Java/simplified|find={V}:i",
      "spell:jv-Java/simplified|find={V}:u",
      "spell:jv-Java/simplified|find={V}:u",
@@ -529,6 +539,7 @@
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):k",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):w",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):c",
+     "spell:jv-Java/simplified|find={K};before=({K}|{S}|ꦉ|ꦊ|$)",
      "spell:jv-Java/simplified|find={V}:a",
      "spell:jv-Java/simplified|find={V}:a",
      "spell:jv-Java/simplified|find={V}:a"
@@ -564,6 +575,7 @@
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):k",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):m",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):b",
+     "spell:jv-Java/simplified|find={K};before=({K}|{S}|ꦉ|ꦊ|$)",
      "spell:jv-Java/simplified|find={V}:a",
      "spell:jv-Java/simplified|find={V}:o",
      "spell:jv-Java/simplified|find={V}:é"
@@ -599,6 +611,7 @@
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):k",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):t",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):k",
+     "spell:jv-Java/simplified|find={K};before=({K}|{S}|ꦉ|ꦊ|$)",
      "spell:jv-Java/simplified|find={V}:o",
      "spell:jv-Java/simplified|find={V}:u",
      "spell:jv-Java/simplified|find={V}:u"
@@ -634,6 +647,7 @@
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):w",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):h",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):s",
+     "spell:jv-Java/simplified|find={K};before=({K}|{S}|ꦉ|ꦊ|$)",
      "spell:jv-Java/simplified|find={V}:a",
      "spell:jv-Java/simplified|find={V}:o"
     ]
@@ -703,6 +717,7 @@
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):h",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):m",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):b",
+     "spell:jv-Java/simplified|find={K};before=({K}|{S}|ꦉ|ꦊ|$)",
      "spell:jv-Java/simplified|find={V}:e",
      "spell:jv-Java/simplified|find={V}:o",
      "spell:jv-Java/simplified|find={V}:é"
@@ -738,6 +753,7 @@
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):s",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):r",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):t",
+     "spell:jv-Java/simplified|find={K};before=({K}|{S}|ꦉ|ꦊ|$)",
      "spell:jv-Java/simplified|find={V}:a",
      "spell:jv-Java/simplified|find={V}:e",
      "spell:jv-Java/simplified|find={V}:a"
@@ -776,6 +792,7 @@
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):d",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):ng",
      "spell:jv-Java/simplified|find=ꦔ;after=({V}|{S}|ꦉ|ꦊ|ꦽ|ꦼ);before=({K}|{S}|ꦉ|ꦊ|$)",
+     "spell:jv-Java/simplified|find={K};before=({K}|{S}|ꦉ|ꦊ|$)",
      "spell:jv-Java/simplified|find={V}:a",
      "spell:jv-Java/simplified|find={V}:u",
      "spell:jv-Java/simplified|find={V}:a"
@@ -811,6 +828,7 @@
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):n",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):l",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):s",
+     "spell:jv-Java/simplified|find={K};before=({K}|{S}|ꦉ|ꦊ|$)",
      "spell:jv-Java/simplified|find={V}:i",
      "spell:jv-Java/simplified|find={V}:u",
      "spell:jv-Java/simplified|find={V}:i"
@@ -916,6 +934,7 @@
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):ng",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):n",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):n",
+     "spell:jv-Java/simplified|find={K};before=({K}|{S}|ꦉ|ꦊ|$)",
      "spell:jv-Java/simplified|find={V}:a",
      "spell:jv-Java/simplified|find={V}:a",
      "spell:jv-Java/simplified|find={V}:a"
@@ -988,6 +1007,8 @@
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):m",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):l",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):k",
+     "spell:jv-Java/simplified|find={K};before=({K}|{S}|ꦉ|ꦊ|$)",
+     "spell:jv-Java/simplified|find={K};before=({K}|{S}|ꦉ|ꦊ|$)",
      "spell:jv-Java/simplified|find={V}:o",
      "spell:jv-Java/simplified|find={V}:a",
      "spell:jv-Java/simplified|find={V}:a",
@@ -1066,6 +1087,8 @@
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):l",
      "spell:jv-Java/simplified|find=ꦔ;after=({V}|{S}|ꦉ|ꦊ|ꦽ|ꦼ);before=({K}|{S}|ꦉ|ꦊ|$)",
      "spell:jv-Java/simplified|find=ꦔ;after=({V}|{S}|ꦉ|ꦊ|ꦽ|ꦼ);before=({K}|{S}|ꦉ|ꦊ|$)",
+     "spell:jv-Java/simplified|find={K};before=({K}|{S}|ꦉ|ꦊ|$)",
+     "spell:jv-Java/simplified|find={K};before=({K}|{S}|ꦉ|ꦊ|$)",
      "spell:jv-Java/simplified|find={V}:o",
      "spell:jv-Java/simplified|find={V}:a",
      "spell:jv-Java/simplified|find={V}:a",
@@ -1104,6 +1127,8 @@
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):t",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):k",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):n",
+     "spell:jv-Java/simplified|find={K};before=({K}|{S}|ꦉ|ꦊ|$)",
+     "spell:jv-Java/simplified|find={K};before=({K}|{S}|ꦉ|ꦊ|$)",
      "spell:jv-Java/simplified|find={V}:o",
      "spell:jv-Java/simplified|find={V}:a",
      "spell:jv-Java/simplified|find={V}:a",
@@ -1256,6 +1281,7 @@
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):s",
      "spell:jv-Java/simplified|find=ꦔ;after=({V}|{S}|ꦉ|ꦊ|ꦽ|ꦼ);before=({K}|{S}|ꦉ|ꦊ|$)",
      "spell:jv-Java/simplified|find=ꦫ;after={K};before={V}",
+     "spell:jv-Java/simplified|find={K};before=({K}|{S}|ꦉ|ꦊ|$)",
      "spell:jv-Java/simplified|find={V}:i"
     ]
    },
@@ -1291,6 +1317,7 @@
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):n",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):s",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):y",
+     "spell:jv-Java/simplified|find={K};before=({K}|{S}|ꦉ|ꦊ|$)",
      "spell:jv-Java/simplified|find={V}:o",
      "spell:jv-Java/simplified|find={V}:é",
      "spell:jv-Java/simplified|find={V}:i",
@@ -1394,6 +1421,7 @@
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):b",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):r",
      "spell:jv-Java/simplified|find=ꦫ;before=({K}|{S}|ꦉ|ꦊ|$)",
+     "spell:jv-Java/simplified|find={K};before=({K}|{S}|ꦉ|ꦊ|$)",
      "spell:jv-Java/simplified|find={V}:o",
      "spell:jv-Java/simplified|find={V}:e"
     ]
@@ -1462,6 +1490,7 @@
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):t",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):s",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):s",
+     "spell:jv-Java/simplified|find={K};before=({K}|{S}|ꦉ|ꦊ|$)",
      "spell:jv-Java/simplified|find={V}:a",
      "spell:jv-Java/simplified|find={V}:é"
     ]
@@ -1493,6 +1522,7 @@
     "alternatives": [],
     "atoms": [
      "spell:jv-Java/simplified|find={C};before=\\+(an|ané|é|è|e|i|a|aké|aken|ipun|ana|en)(\\+|=|$)",
+     "spell:jv-Java/simplified|find=ngg;before=\\+(an|ané|é|è|e|i|a|aké|aken|ipun|ana|en)(\\+|=|$)",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):k",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):c",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):ng",
@@ -1569,6 +1599,7 @@
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):n",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):p",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):n",
+     "spell:jv-Java/simplified|find={K};before=({K}|{S}|ꦉ|ꦊ|$)",
      "spell:jv-Java/simplified|find={V}:u",
      "spell:jv-Java/simplified|find={V}:u",
      "spell:jv-Java/simplified|find={V}:i",
@@ -1607,6 +1638,8 @@
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):s",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):p",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):n",
+     "spell:jv-Java/simplified|find={K};before=({K}|{S}|ꦉ|ꦊ|$)",
+     "spell:jv-Java/simplified|find={K};before=({K}|{S}|ꦉ|ꦊ|$)",
      "spell:jv-Java/simplified|find={V}:a",
      "spell:jv-Java/simplified|find={V}:i",
      "spell:jv-Java/simplified|find={V}:u"
@@ -1646,6 +1679,8 @@
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):m",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):p",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):n",
+     "spell:jv-Java/simplified|find={K};before=({K}|{S}|ꦉ|ꦊ|$)",
+     "spell:jv-Java/simplified|find={K};before=({K}|{S}|ꦉ|ꦊ|$)",
      "spell:jv-Java/simplified|find={V}:u",
      "spell:jv-Java/simplified|find={V}:a",
      "spell:jv-Java/simplified|find={V}:i",
@@ -1717,6 +1752,7 @@
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):n",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):p",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):n",
+     "spell:jv-Java/simplified|find={K};before=({K}|{S}|ꦉ|ꦊ|$)",
      "spell:jv-Java/simplified|find={V}:o",
      "spell:jv-Java/simplified|find={V}:a",
      "spell:jv-Java/simplified|find={V}:i",
@@ -1753,6 +1789,7 @@
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):p",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):k",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):k",
+     "spell:jv-Java/simplified|find={K};before=({K}|{S}|ꦉ|ꦊ|$)",
      "spell:jv-Java/simplified|find={V}:a",
      "spell:jv-Java/simplified|find={V}:a",
      "spell:jv-Java/simplified|find={V}:u"
@@ -1824,6 +1861,8 @@
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):b",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):t",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):n",
+     "spell:jv-Java/simplified|find={K};before=({K}|{S}|ꦉ|ꦊ|$)",
+     "spell:jv-Java/simplified|find={K};before=({K}|{S}|ꦉ|ꦊ|$)",
      "spell:jv-Java/simplified|find={V}:a",
      "spell:jv-Java/simplified|find={V}:o",
      "spell:jv-Java/simplified|find={V}:e"
@@ -1927,6 +1966,7 @@
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):l",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):m",
      "spell:jv-Java/simplified|find=ꦭe",
+     "spell:jv-Java/simplified|find={K};before=({K}|{S}|ꦉ|ꦊ|$)",
      "spell:jv-Java/simplified|find={V}:i"
     ]
    },
@@ -2000,6 +2040,9 @@
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):k",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):p",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):n",
+     "spell:jv-Java/simplified|find={K};before=({K}|{S}|ꦉ|ꦊ|$)",
+     "spell:jv-Java/simplified|find={K};before=({K}|{S}|ꦉ|ꦊ|$)",
+     "spell:jv-Java/simplified|find={K};before=({K}|{S}|ꦉ|ꦊ|$)",
      "spell:jv-Java/simplified|find={V}:i",
      "spell:jv-Java/simplified|find={V}:a",
      "spell:jv-Java/simplified|find={V}:a",
@@ -2033,11 +2076,13 @@
     "spelling": "ꦤꦸꦏꦺꦴꦏ꧀ꦏꦏꦺ",
     "alternatives": [],
     "atoms": [
+     "spell:jv-Java/simplified|find=\\+k;after={V};before=ak(é|en)(\\+|=|$)",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):n",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):k",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):k",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):k",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):k",
+     "spell:jv-Java/simplified|find={K};before=({K}|{S}|ꦉ|ꦊ|$)",
      "spell:jv-Java/simplified|find={V}:u",
      "spell:jv-Java/simplified|find={V}:o",
      "spell:jv-Java/simplified|find={V}:a",
@@ -2070,12 +2115,14 @@
     "spelling": "ꦢꦶꦠꦸꦏꦺꦴꦏ꧀ꦏꦏꦺ",
     "alternatives": [],
     "atoms": [
+     "spell:jv-Java/simplified|find=\\+k;after={V};before=ak(é|en)(\\+|=|$)",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):d",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):t",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):k",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):k",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):k",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):k",
+     "spell:jv-Java/simplified|find={K};before=({K}|{S}|ꦉ|ꦊ|$)",
      "spell:jv-Java/simplified|find={V}:i",
      "spell:jv-Java/simplified|find={V}:u",
      "spell:jv-Java/simplified|find={V}:o",
@@ -2109,6 +2156,7 @@
     "spelling": "ꦲꦁꦒꦮꦺꦏ꧀ꦏꦏꦺ",
     "alternatives": [],
     "atoms": [
+     "spell:jv-Java/simplified|find=\\+k;after={V};before=ak(é|en)(\\+|=|$)",
      "spell:jv-Java/simplified|find=ng;before=[bcdgjkpt];at=start",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):h",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):ng",
@@ -2118,6 +2166,7 @@
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):k",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):k",
      "spell:jv-Java/simplified|find=ꦔ;after=({V}|{S}|ꦉ|ꦊ|ꦽ|ꦼ);before=({K}|{S}|ꦉ|ꦊ|$)",
+     "spell:jv-Java/simplified|find={K};before=({K}|{S}|ꦉ|ꦊ|$)",
      "spell:jv-Java/simplified|find={V}:a",
      "spell:jv-Java/simplified|find={V}:a",
      "spell:jv-Java/simplified|find={V}:è",
@@ -2159,6 +2208,9 @@
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):s",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):k",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):n",
+     "spell:jv-Java/simplified|find={K};before=({K}|{S}|ꦉ|ꦊ|$)",
+     "spell:jv-Java/simplified|find={K};before=({K}|{S}|ꦉ|ꦊ|$)",
+     "spell:jv-Java/simplified|find={K};before=({K}|{S}|ꦉ|ꦊ|$)",
      "spell:jv-Java/simplified|find={V}:u",
      "spell:jv-Java/simplified|find={V}:a",
      "spell:jv-Java/simplified|find={V}:a",
@@ -2202,6 +2254,10 @@
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):s",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):k",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):n",
+     "spell:jv-Java/simplified|find={K};before=({K}|{S}|ꦉ|ꦊ|$)",
+     "spell:jv-Java/simplified|find={K};before=({K}|{S}|ꦉ|ꦊ|$)",
+     "spell:jv-Java/simplified|find={K};before=({K}|{S}|ꦉ|ꦊ|$)",
+     "spell:jv-Java/simplified|find={K};before=({K}|{S}|ꦉ|ꦊ|$)",
      "spell:jv-Java/simplified|find={V}:i",
      "spell:jv-Java/simplified|find={V}:u",
      "spell:jv-Java/simplified|find={V}:u",
@@ -2242,6 +2298,7 @@
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):n",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):n",
      "spell:jv-Java/simplified|find=ꦔ;after=({V}|{S}|ꦉ|ꦊ|ꦽ|ꦼ);before=({K}|{S}|ꦉ|ꦊ|$)",
+     "spell:jv-Java/simplified|find={K};before=({K}|{S}|ꦉ|ꦊ|$)",
      "spell:jv-Java/simplified|find={V}:u",
      "spell:jv-Java/simplified|find={V}:o",
      "spell:jv-Java/simplified|find={V}:i"
@@ -2278,6 +2335,7 @@
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):r",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):m",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):m",
+     "spell:jv-Java/simplified|find={K};before=({K}|{S}|ꦉ|ꦊ|$)",
      "spell:jv-Java/simplified|find={V}:i",
      "spell:jv-Java/simplified|find={V}:i",
      "spell:jv-Java/simplified|find={V}:i"
@@ -2309,11 +2367,13 @@
     "spelling": "ꦤꦸꦫꦺꦴꦏ꧀ꦏꦏꦺ",
     "alternatives": [],
     "atoms": [
+     "spell:jv-Java/simplified|find=\\+k;after={V};before=ak(é|en)(\\+|=|$)",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):n",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):r",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):k",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):k",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):k",
+     "spell:jv-Java/simplified|find={K};before=({K}|{S}|ꦉ|ꦊ|$)",
      "spell:jv-Java/simplified|find={V}:u",
      "spell:jv-Java/simplified|find={V}:o",
      "spell:jv-Java/simplified|find={V}:a",
@@ -2346,12 +2406,14 @@
     "spelling": "ꦢꦶꦠꦸꦫꦺꦴꦏ꧀ꦏꦏꦺ",
     "alternatives": [],
     "atoms": [
+     "spell:jv-Java/simplified|find=\\+k;after={V};before=ak(é|en)(\\+|=|$)",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):d",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):t",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):r",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):k",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):k",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):k",
+     "spell:jv-Java/simplified|find={K};before=({K}|{S}|ꦉ|ꦊ|$)",
      "spell:jv-Java/simplified|find={V}:i",
      "spell:jv-Java/simplified|find={V}:u",
      "spell:jv-Java/simplified|find={V}:o",
@@ -2390,6 +2452,7 @@
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):k",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):n",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):n",
+     "spell:jv-Java/simplified|find={K};before=({K}|{S}|ꦉ|ꦊ|$)",
      "spell:jv-Java/simplified|find={V}:a",
      "spell:jv-Java/simplified|find={V}:o",
      "spell:jv-Java/simplified|find={V}:i"
@@ -2427,6 +2490,9 @@
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):n",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):n",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):n",
+     "spell:jv-Java/simplified|find={K};before=({K}|{S}|ꦉ|ꦊ|$)",
+     "spell:jv-Java/simplified|find={K};before=({K}|{S}|ꦉ|ꦊ|$)",
+     "spell:jv-Java/simplified|find={K};before=({K}|{S}|ꦉ|ꦊ|$)",
      "spell:jv-Java/simplified|find={V}:a",
      "spell:jv-Java/simplified|find={V}:a",
      "spell:jv-Java/simplified|find={V}:a",
@@ -2459,6 +2525,7 @@
     "spelling": "ꦏꦺꦴꦏ꧀ꦒꦮꦺꦏ꧀ꦏꦏꦺ",
     "alternatives": [],
     "atoms": [
+     "spell:jv-Java/simplified|find=\\+k;after={V};before=ak(é|en)(\\+|=|$)",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):k",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):k",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):g",
@@ -2466,6 +2533,8 @@
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):k",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):k",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):k",
+     "spell:jv-Java/simplified|find={K};before=({K}|{S}|ꦉ|ꦊ|$)",
+     "spell:jv-Java/simplified|find={K};before=({K}|{S}|ꦉ|ꦊ|$)",
      "spell:jv-Java/simplified|find={V}:o",
      "spell:jv-Java/simplified|find={V}:a",
      "spell:jv-Java/simplified|find={V}:è",
@@ -2499,6 +2568,7 @@
     "spelling": "ꦲꦩ꧀ꦧꦭꦺꦏ꧀ꦏꦏꦺ",
     "alternatives": [],
     "atoms": [
+     "spell:jv-Java/simplified|find=\\+k;after={V};before=ak(é|en)(\\+|=|$)",
      "spell:jv-Java/simplified|find=m;before=[bcdgjkpt];at=start",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):h",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):m",
@@ -2507,6 +2577,8 @@
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):k",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):k",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):k",
+     "spell:jv-Java/simplified|find={K};before=({K}|{S}|ꦉ|ꦊ|$)",
+     "spell:jv-Java/simplified|find={K};before=({K}|{S}|ꦉ|ꦊ|$)",
      "spell:jv-Java/simplified|find={V}:a",
      "spell:jv-Java/simplified|find={V}:a",
      "spell:jv-Java/simplified|find={V}:è",
@@ -2540,12 +2612,15 @@
     "spelling": "ꦩ꧀ꦭꦏꦺꦴꦏ꧀ꦏꦏꦺ",
     "alternatives": [],
     "atoms": [
+     "spell:jv-Java/simplified|find=\\+k;after={V};before=ak(é|en)(\\+|=|$)",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):m",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):l",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):k",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):k",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):k",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):k",
+     "spell:jv-Java/simplified|find={K};before=({K}|{S}|ꦉ|ꦊ|$)",
+     "spell:jv-Java/simplified|find={K};before=({K}|{S}|ꦉ|ꦊ|$)",
      "spell:jv-Java/simplified|find={V}:a",
      "spell:jv-Java/simplified|find={V}:o",
      "spell:jv-Java/simplified|find={V}:a",
@@ -2579,6 +2654,7 @@
     "alternatives": [],
     "atoms": [
      "spell:jv-Java/simplified|find={C};before=\\+(an|ané|é|è|e|i|a|aké|aken|ipun|ana|en)(\\+|=|$)",
+     "spell:jv-Java/simplified|find=ngg;before=\\+(an|ané|é|è|e|i|a|aké|aken|ipun|ana|en)(\\+|=|$)",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):m",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):r",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):ng",
@@ -2587,6 +2663,7 @@
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):n",
      "spell:jv-Java/simplified|find=ꦫe",
      "spell:jv-Java/simplified|find=ꦔ;after=({V}|{S}|ꦉ|ꦊ|ꦽ|ꦼ);before=({K}|{S}|ꦉ|ꦊ|$)",
+     "spell:jv-Java/simplified|find={K};before=({K}|{S}|ꦉ|ꦊ|$)",
      "spell:jv-Java/simplified|find={V}:i",
      "spell:jv-Java/simplified|find={V}:a",
      "spell:jv-Java/simplified|find={V}:e"
@@ -2618,6 +2695,7 @@
     "spelling": "ꦧꦼꦏ꧀ꦠꦏ꧀ꦏꦏꦼꦤ꧀",
     "alternatives": [],
     "atoms": [
+     "spell:jv-Java/simplified|find=\\+k;after={V};before=ak(é|en)(\\+|=|$)",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):b",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):k",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):t",
@@ -2625,6 +2703,9 @@
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):k",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):k",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):n",
+     "spell:jv-Java/simplified|find={K};before=({K}|{S}|ꦉ|ꦊ|$)",
+     "spell:jv-Java/simplified|find={K};before=({K}|{S}|ꦉ|ꦊ|$)",
+     "spell:jv-Java/simplified|find={K};before=({K}|{S}|ꦉ|ꦊ|$)",
      "spell:jv-Java/simplified|find={V}:e",
      "spell:jv-Java/simplified|find={V}:a",
      "spell:jv-Java/simplified|find={V}:a",
@@ -2704,6 +2785,7 @@
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):n",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):n",
      "spell:jv-Java/simplified|find=ꦫ;before=({K}|{S}|ꦉ|ꦊ|$)",
+     "spell:jv-Java/simplified|find={K};before=({K}|{S}|ꦉ|ꦊ|$)",
      "spell:jv-Java/simplified|find={V}:i",
      "spell:jv-Java/simplified|find={V}:a",
      "spell:jv-Java/simplified|find={V}:i"
@@ -2742,6 +2824,7 @@
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):n",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):n",
      "spell:jv-Java/simplified|find=ꦫ;before=({K}|{S}|ꦉ|ꦊ|$)",
+     "spell:jv-Java/simplified|find={K};before=({K}|{S}|ꦉ|ꦊ|$)",
      "spell:jv-Java/simplified|find={V}:i",
      "spell:jv-Java/simplified|find={V}:i",
      "spell:jv-Java/simplified|find={V}:a",
@@ -2778,6 +2861,8 @@
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):n",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):n",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):n",
+     "spell:jv-Java/simplified|find={K};before=({K}|{S}|ꦉ|ꦊ|$)",
+     "spell:jv-Java/simplified|find={K};before=({K}|{S}|ꦉ|ꦊ|$)",
      "spell:jv-Java/simplified|find={V}:a",
      "spell:jv-Java/simplified|find={V}:a",
      "spell:jv-Java/simplified|find={V}:i"
@@ -2814,6 +2899,7 @@
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):k",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):n",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):n",
+     "spell:jv-Java/simplified|find={K};before=({K}|{S}|ꦉ|ꦊ|$)",
      "spell:jv-Java/simplified|find={V}:i",
      "spell:jv-Java/simplified|find={V}:e",
      "spell:jv-Java/simplified|find={V}:a",
@@ -2888,6 +2974,8 @@
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):s",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):s",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):n",
+     "spell:jv-Java/simplified|find={K};before=({K}|{S}|ꦉ|ꦊ|$)",
+     "spell:jv-Java/simplified|find={K};before=({K}|{S}|ꦉ|ꦊ|$)",
      "spell:jv-Java/simplified|find={V}:u",
      "spell:jv-Java/simplified|find={V}:i",
      "spell:jv-Java/simplified|find={V}:a"
@@ -2922,6 +3010,7 @@
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):w",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):c",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):n",
+     "spell:jv-Java/simplified|find={K};before=({K}|{S}|ꦉ|ꦊ|$)",
      "spell:jv-Java/simplified|find={V}:a",
      "spell:jv-Java/simplified|find={V}:a"
     ]
@@ -2957,6 +3046,7 @@
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):ng",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):n",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):n",
+     "spell:jv-Java/simplified|find={K};before=({K}|{S}|ꦉ|ꦊ|$)",
      "spell:jv-Java/simplified|find={V}:a",
      "spell:jv-Java/simplified|find={V}:a",
      "spell:jv-Java/simplified|find={V}:a"
@@ -3029,6 +3119,8 @@
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):n",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):n",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):n",
+     "spell:jv-Java/simplified|find={K};before=({K}|{S}|ꦉ|ꦊ|$)",
+     "spell:jv-Java/simplified|find={K};before=({K}|{S}|ꦉ|ꦊ|$)",
      "spell:jv-Java/simplified|find={V}:a",
      "spell:jv-Java/simplified|find={V}:a",
      "spell:jv-Java/simplified|find={V}:e"
@@ -3064,6 +3156,7 @@
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):c",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):n",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):n",
+     "spell:jv-Java/simplified|find={K};before=({K}|{S}|ꦉ|ꦊ|$)",
      "spell:jv-Java/simplified|find={V}:a",
      "spell:jv-Java/simplified|find={V}:a",
      "spell:jv-Java/simplified|find={V}:e"
@@ -3099,6 +3192,7 @@
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):k",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):k",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):n",
+     "spell:jv-Java/simplified|find={K};before=({K}|{S}|ꦉ|ꦊ|$)",
      "spell:jv-Java/simplified|find={V}:u",
      "spell:jv-Java/simplified|find={V}:o",
      "spell:jv-Java/simplified|find={V}:a"
@@ -3134,6 +3228,7 @@
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):w",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):k",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):n",
+     "spell:jv-Java/simplified|find={K};before=({K}|{S}|ꦉ|ꦊ|$)",
      "spell:jv-Java/simplified|find={V}:a",
      "spell:jv-Java/simplified|find={V}:è",
      "spell:jv-Java/simplified|find={V}:a"
@@ -3172,6 +3267,7 @@
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):n",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):n",
      "spell:jv-Java/simplified|find=ꦔ;after=({V}|{S}|ꦉ|ꦊ|ꦽ|ꦼ);before=({K}|{S}|ꦉ|ꦊ|$)",
+     "spell:jv-Java/simplified|find={K};before=({K}|{S}|ꦉ|ꦊ|$)",
      "spell:jv-Java/simplified|find={V}:u",
      "spell:jv-Java/simplified|find={V}:o",
      "spell:jv-Java/simplified|find={V}:a",
@@ -3209,6 +3305,7 @@
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):n",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):n",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):n",
+     "spell:jv-Java/simplified|find={K};before=({K}|{S}|ꦉ|ꦊ|$)",
      "spell:jv-Java/simplified|find={V}:e",
      "spell:jv-Java/simplified|find={V}:a",
      "spell:jv-Java/simplified|find={V}:a",
@@ -3247,6 +3344,7 @@
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):n",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):n",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):n",
+     "spell:jv-Java/simplified|find={K};before=({K}|{S}|ꦉ|ꦊ|$)",
      "spell:jv-Java/simplified|find={V}:a",
      "spell:jv-Java/simplified|find={V}:o",
      "spell:jv-Java/simplified|find={V}:a",
@@ -3285,6 +3383,7 @@
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):k",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):n",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):n",
+     "spell:jv-Java/simplified|find={K};before=({K}|{S}|ꦉ|ꦊ|$)",
      "spell:jv-Java/simplified|find={V}:a",
      "spell:jv-Java/simplified|find={V}:e",
      "spell:jv-Java/simplified|find={V}:a",
@@ -3324,6 +3423,7 @@
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):m",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):m",
      "spell:jv-Java/simplified|find=(dh|th|ny|ng|[hncrkdtswlpjymgbfvz]):n",
+     "spell:jv-Java/simplified|find={K};before=({K}|{S}|ꦉ|ꦊ|$)",
      "spell:jv-Java/simplified|find={V}:i",
      "spell:jv-Java/simplified|find={V}:i",
      "spell:jv-Java/simplified|find={V}:a",

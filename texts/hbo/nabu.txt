@@ -5581,6 +5581,14 @@ hbo-Hebr/tiberian: {רָאִיתִי} {בְּהֵמוֹת}׃
 hbo-Hebr/tiberian: {נָתַתִּי} {לֶחֶם} {לִבְהֵמָה}׃
 = *natan,qatal,perf-1cs *lechem,sg~1:obj le,*behemah,sg~1:iobj
 
+# s.19.42
+hbo-Hebr/tiberian: {הִרְבִּיץ} {אֶת}־{הַצֹּאן}׃
+= *hirbits,qatal,perf-3ms et!bound ha,*tson,sg~1:obj
+
+# s.19.43
+hbo-Hebr/tiberian: {הוּא} {הִרְבִּיץ} {אֶת}־{הַצֹּאן}׃
+= hu~2:nsubj *hirbits,qatal,perf-3ms et!bound ha,*tson,sg~2:obj
+
 # hbo.story.my-shepherd#2
 hbo-Hebr/tiberian: {בִּנְאוֹת} {דֶּשֶׁא} {יַרְבִּיצֵנִי} {עַל}־{מֵי} {מְנֻחוֹת} {יְנַהֲלֵנִי}׃
 = be,*naah,pl.cons *deshe,sg impf-3,*hirbits,yiqtol,ms.verb,sfx-1cs al!bound *mayim,pl.cons *menuchah,pl impf-3,*nihel,yiqtol,ms.verb,sfx-1cs
@@ -5884,6 +5892,18 @@ hbo-Hebr/tiberian: {וַיִּשְׂאוּ} {אֶת}־{הָעֵץ}׃
 # s.20.73
 hbo-Hebr/tiberian: {לֹא} {יִשְׂאוּ} {אֶת}־{הָאַיִל}׃
 = lo impf-3,*nasa,yiqtol,mp.verb et!bound!bound ha,*ayil,sg~2:obj
+
+# s.20.74
+hbo-Hebr/tiberian: {הִנֵּה} {כַּף} {הָאִישׁ}׃
+= hinneh *kaf,sg.cons ha,*ish,sg
+
+# s.20.75
+hbo-Hebr/tiberian: {הִנֵּה} {כַּף} {הָאִשָּׁה}׃
+= hinneh *kaf,sg.cons ha,*ishah,sg
+
+# s.20.76
+hbo-Hebr/tiberian: {הִנֵּה} {עֵין} {הָאִשָּׁה}׃
+= hinneh *ayin.eye,sg.cons ha,*ishah,sg
 
 # hbo.story.a-time-for-everything#0
 hbo-Hebr/tiberian: {לַכֹּל} {זְמָן} {וְעֵת} {לְכָל}־{חֵפֶץ} {תַּחַת} {הַשָּׁמָיִם}׃
@@ -7916,6 +7936,10 @@ hbo-Hebr/tiberian: {אֵין} {אִישׁ} {כָּמוֹנִי}׃
 # s.cf11.69
 hbo-Hebr/tiberian: {הָאִישׁ} {שֶׁשָּׁמַר}׃
 = ha,*ish,sg~2:nsubj she,*shamar,qatal,perf-3ms
+
+# s.cf11.72
+hbo-Hebr/tiberian: {הִנֵּה} {עֵין} {הַיֶּלֶד}׃
+= hinneh *ayin.eye,sg.cons ha,*yeled,sg
 
 # s.cv01.1
 hbo-Hebr/tiberian: {זֶה} {אָבִי}׃
@@ -10160,6 +10184,14 @@ hbo-Hebr/tiberian: {זֹאת} {צִדְקַת} {הָאִישׁ}׃
 # s.cv08.216
 hbo-Hebr/tiberian: {זֹאת} {צִדְקַת} {יְהוָה}׃
 = zot *tsedaqah,sg.cons yhwh
+
+# s.cv08.217
+hbo-Hebr/tiberian: {הִנֵּה} {כַּף} {הַיֶּלֶד}׃
+= hinneh *kaf,sg.cons ha,*yeled,sg
+
+# s.cv08.218
+hbo-Hebr/tiberian: {הִנֵּה} {כַּף} {הַמֶּלֶךְ}׃
+= hinneh *kaf,sg.cons ha,*melekh,sg
 
 # hbo.story.cv08#0
 hbo-Hebr/tiberian: {אָבִי} {אֵלֵךְ} {אֶל}־{הָעִיר}׃

@@ -5360,6 +5360,12 @@ apc-Arab/standard~vocalized: {ما} {رَح} {آكُل} {شي}.
 apc-Latn/arabizi: {ma} {ra7} {ekol} {shi}.
 = ma ra7.fut sub,impf-1sg,*akal shi
 
+# s.trip.401
+apc-Arab/standard: {بدّي} {انزل}.
+apc-Arab/standard~vocalized: {بَدّي} {اِنْزَل}.
+apc-Latn/arabizi: {baddi} {enzal}.
+= *badd,poss-1sg sub,impf-1sg,*nezel
+
 # apc.story.village#0
 apc-Arab/standard: {سامي}، {شو} {رَح} {تَعْمِل} {الجِمْعَة} {الجّايِة}؟
 = sami shu ra7.fut sub,impf-2,*3emel,ms.verb el,*jem3a,sg el,*jeye,fs>5:amod
@@ -10666,6 +10672,33 @@ apc-Arab/standard: {منعتني}.
 apc-Arab/standard~vocalized: {مَنْعِتْني}.
 apc-Latn/arabizi: {man3etni}.
 = *mana3,perf-3fs,obj-1sg
+
+# s.closed.33
+apc-Arab/standard: {بدّي} {افتح} {الباب}.
+apc-Arab/standard~vocalized: {بَدّي} {اِفْتَح} {الباب}.
+= *badd,poss-1sg sub,impf-1sg,*fata7 el,*beb,sg~2:obj
+
+# s.closed.33
+apc-Latn/arabizi: {baddi} {efta7} {elbeb}.
+= *badd,poss-1sg sub,impf-1sg,*fata7 *el,beb,sg
+
+# s.closed.34 absurd
+apc-Arab/standard: {الخبز} {مش} {مأكول}.
+apc-Arab/standard~vocalized: {الخِبِز} {مِش} {مَأْكول}.
+= el,*khebz,sg~3:nsubj mish *akal,ptcp,ms,pass
+
+# s.closed.34
+apc-Latn/arabizi: {elkhebz} {mish} {ma2kul}.
+= *el,khebz,sg mish *akal,ptcp,ms,pass
+
+# s.closed.35 absurd
+apc-Arab/standard: {الجبنة} {مش} {مأكولة}.
+apc-Arab/standard~vocalized: {الجِّبْنِة} {مِش} {مَأْكولِة}.
+= el,*jebne,sg~3:nsubj mish *akal,ptcp,fs,pass
+
+# s.closed.35
+apc-Latn/arabizi: {eljebne} {mish} {ma2kule}.
+= *el,jebne,sg mish *akal,fs,ptcp,pass
 
 # apc.story.closed#0
 apc-Arab/standard: {يَلّا}، {ناكُل} {بِالمَطْعَم}!
@@ -16722,6 +16755,21 @@ apc-Arab/standard~vocalized: {بَيِضْتها} {هون}.
 apc-Latn/arabizi: {bayedta} {hon}.
 = *bayda,poss-3fs,sg hon
 
+# s.cv02.178
+apc-Arab/standard: {بدّي} {اشرب} {قهوة}.
+apc-Arab/standard~vocalized: {بَدّي} {اِشْرَب} {قَهْوِة}.
+apc-Latn/arabizi: {baddi} {eshrab} {ahwe}.
+= *badd,poss-1sg sub,impf-1sg,*shereb *ahwe,sg~2:obj
+
+# s.cv02.179 absurd
+apc-Arab/standard: {المنقوشة} {مش} {مأكولة}.
+apc-Arab/standard~vocalized: {المَنْقوشِة} {مِش} {مَأْكولِة}.
+= el,*man2oushe,sg~3:nsubj mish *akal,ptcp,fs,pass
+
+# s.cv02.179
+apc-Latn/arabizi: {elman2ushe} {mish} {ma2kule}.
+= *el,man2oushe,sg mish *akal,fs,ptcp,pass
+
 # apc.story.cv02#0
 apc-Arab/standard: {رامي}، {إنت} {جوعان}؟
 apc-Arab/standard~vocalized: {رامي}، {إِنْتَ} {جوعان}؟
@@ -17117,6 +17165,15 @@ apc-Arab/standard~vocalized: {فَتْحِت} {الباب}.
 # s.cv03.355
 apc-Latn/arabizi: {fat7et} {el} {beb}.
 = *fata7,perf-3fs el *beb,sg~1:obj
+
+# s.cv03.356
+apc-Arab/standard: {بدّي} {افتح} {الشباك}.
+apc-Arab/standard~vocalized: {بَدّي} {اِفْتَح} {الشِّبّاك}.
+= *badd,poss-1sg sub,impf-1sg,*fata7 el,*shebbek,sg~2:obj
+
+# s.cv03.356
+apc-Latn/arabizi: {baddi} {efta7} {elshebbek}.
+= *badd,poss-1sg sub,impf-1sg,*fata7 *el,shebbek,sg
 
 # apc.story.cv03#0
 apc-Arab/standard: {رامي}، {في} {دكّانة} {قريبة}؟
@@ -19026,6 +19083,21 @@ apc-Arab/standard~vocalized: {وين} {المْعَلِّم}؟
 # s.cv08.624
 apc-Latn/arabizi: {wen} {el} {m3allem}?
 = wen el *m3allem,sg
+
+# s.cv08.625
+apc-Arab/standard: {بدّي} {اعرف}.
+apc-Arab/standard~vocalized: {بَدّي} {اَعْرِف}.
+apc-Latn/arabizi: {baddi} {a3ref}.
+= *badd,poss-1sg sub,impf-1sg,*3eref
+
+# s.cv08.626 absurd
+apc-Arab/standard: {الأكل} {مش} {مأكول}.
+apc-Arab/standard~vocalized: {الأَكِل} {مِش} {مَأْكول}.
+= el,*akl,sg~3:nsubj mish *akal,ptcp,ms,pass
+
+# s.cv08.626
+apc-Latn/arabizi: {elakl} {mish} {ma2kul}.
+= *el,akl,sg mish *akal,ptcp,ms,pass
 
 # apc.story.cv08#0
 apc-Arab/standard: {ألو}، {رامي}؟ {كيفك}؟

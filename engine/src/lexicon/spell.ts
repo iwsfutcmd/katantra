@@ -31,8 +31,9 @@ export interface Spelled {
   /**
    * The rules the spelling took where another rule of the statement would also take the same text (ADR 0172 §5: an
    * orthography's atoms, uz-Cyrl's e at a word's start, after a vowel and elsewhere), in order, each named by
-   * `ruleName` and, for a rule with a `map`, the text it took (`spell:uz-Cyrl/standard|find=[eE];at=start:e`). A rule
-   * no other would take (a letter written one way everywhere) is the alphabet's (ADR 0149), not an atom.
+   * `ruleName` and, for a rule with a `map`, the text it took (`spell:uz-Cyrl/standard|find=[eE];at=start:e`). So is a
+   * rule that states where it applies and competes only with being left out (Hebrew's final letters). A letter written
+   * one way everywhere is the alphabet's (ADR 0149), not an atom.
    */
   readonly atoms?: readonly string[];
   /** Asked for (`rivals`): what it would be written as by one who leaves a rule out; with an alternative named, of that spelling. */
@@ -467,22 +468,57 @@ const started = (speller: Speller, kept: string): string => inOrder(kept.normali
 
 const sitesOf = (rule: CompiledRule, text: string): readonly RegExpExecArray[] => Array.from(text.matchAll(rule.regex));
 
+/** One rule of a path at work: the text it is given, the places it takes and its pick in each. */
+interface Step {
+  readonly rule: CompiledRule;
+  readonly text: string;
+  readonly sites: readonly RegExpExecArray[];
+  readonly picks: readonly Pick[];
+}
+
+const stepsOf = (speller: Speller, kept: string, path: Path): { readonly steps: readonly Step[]; readonly text: string } => {
+  const steps: Step[] = [];
+  let text = started(speller, kept);
+  for (const [i, rule] of speller.rules.entries()) {
+    const sites = sitesOf(rule, text);
+    const picks = path[i] ?? [];
+    steps.push({ rule, text, sites, picks });
+    text = takeRule(rule, text, sites, picks);
+  }
+  return { steps, text };
+};
+
+/** What a path writes with its rule `i` left out in the rule's place `k`, where it did anything there. */
+const leavingOut = (steps: readonly Step[], text: string, i: number, k: number): string | undefined => {
+  const { rule, text: given, sites, picks } = steps[i] as Step;
+  const without = takeRule(rule, given, sites, sites.map((_, n) => (n === k ? "out" : (picks[n] ?? 0))));
+  if (without === (steps[i + 1]?.text ?? text)) return undefined;
+  return steps.slice(i + 1).reduce((t, later) => {
+    const at = sitesOf(later.rule, t);
+    return takeRule(later.rule, t, at, at.length === later.sites.length ? later.picks : []);
+  }, without);
+};
+
+/** A letter or a mark: what one who leaves a rule out may write, as they would no hyphen or space of the form. */
+const WRITTEN = /[\p{L}\p{M}]/u;
+
 /**
  * The atoms a spelling took (`Spelled.atoms`): the statement's rules over the form in order, each with its own `to`
  * (the spelling's own path, as `spell`'s first branch), each place a rule takes named where another rule of the
- * statement would take the same text.
+ * statement would take the same text, or where the rule says where it applies and the word would be written otherwise
+ * without it.
  */
 const atomsOf = (speller: Speller, kept: string): readonly string[] => {
-  let text = started(speller, kept);
+  const { steps, text } = stepsOf(speller, kept, []);
   const atoms: string[] = [];
-  for (const rule of speller.rules) {
-    const sites = sitesOf(rule, text);
-    for (const m of sites) {
+  for (const [i, { rule, sites }] of steps.entries()) {
+    for (const [k, m] of sites.entries()) {
       const took = m[0].normalize("NFC");
       if (rule.map !== undefined && !rule.map.has(took)) continue;
-      if (speller.rules.some((other) => other !== rule && wouldTake(other, took))) atoms.push(takenName(speller, rule, took));
+      if (speller.rules.some((other) => other !== rule && wouldTake(other, took)) || (rule.placed && WRITTEN.test(took) && (leavingOut(steps, text, i, k) ?? text) !== text)) {
+        atoms.push(takenName(speller, rule, took));
+      }
     }
-    text = takeRule(rule, text, sites);
   }
   return atoms;
 };
@@ -513,27 +549,14 @@ const pathTo = (speller: Speller, kept: string, spelling: string, by: ReadonlySe
  * (`Spelled.rivals`), each spelling once a rule. A later rule that then applies at other places takes its own `to`.
  */
 const rivalsOf = (speller: Speller, kept: string, path: Path, clean: (text: string) => string): readonly SpelledRival[] => {
-  const steps: { readonly rule: CompiledRule; readonly text: string; readonly sites: readonly RegExpExecArray[]; readonly picks: readonly Pick[] }[] = [];
-  let text = started(speller, kept);
-  for (const [i, rule] of speller.rules.entries()) {
-    const sites = sitesOf(rule, text);
-    const picks = path[i] ?? [];
-    steps.push({ rule, text, sites, picks });
-    text = takeRule(rule, text, sites, picks);
-  }
+  const { steps, text } = stepsOf(speller, kept, path);
   const rivals: SpelledRival[] = [];
   for (const [i, step] of steps.entries()) {
     if (!step.rule.placed) continue;
-    const taken = steps[i + 1]?.text ?? text;
     for (const [k, m] of step.sites.entries()) {
-      const without = takeRule(step.rule, step.text, step.sites, step.sites.map((_, n) => (n === k ? "out" : (step.picks[n] ?? 0))));
-      if (without === taken) continue;
-      const spelling = clean(
-        steps.slice(i + 1).reduce((t, later) => {
-          const sites = sitesOf(later.rule, t);
-          return takeRule(later.rule, t, sites, sites.length === later.sites.length ? later.picks : []);
-        }, without),
-      );
+      const without = leavingOut(steps, text, i, k);
+      if (without === undefined) continue;
+      const spelling = clean(without);
       const name = takenName(speller, step.rule, m[0].normalize("NFC"));
       if (!rivals.some((r) => r.rule === name && r.spelling === spelling)) rivals.push({ rule: name, spelling });
     }
