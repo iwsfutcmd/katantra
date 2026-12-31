@@ -2034,7 +2034,7 @@ tok-Qaap/sitelen-pona: {󱤝}{󱤧}{󱥩}
 # s.u08.26
 tok-Latn/standard: {o} {open} {e} {lupa}! {mi} {wile} {e} {kon}.
 tok-Qaap/sitelen-pona: {󱥄}{󱥇}{󱤉}{󱤯}　{󱤴}{󱥷}{󱤉}{󱤝}
-= o open e lupa>2:obj mi wile e kon>6:obj
+= o open e lupa>2:obj mi>6:nsubj wile e kon>6:obj
 
 # s.u08.27
 tok-Latn/standard: {ko} {jaki} {li} {lon} {len} {mi}.

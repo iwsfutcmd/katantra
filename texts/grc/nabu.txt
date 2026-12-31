@@ -399,15 +399,15 @@ grc-Grek/polytonic: {νεώτερος}.
 
 # s.02.39
 grc-Grek/polytonic: {Ἀρταξέρξης} {πρεσβύτερός} {ἐστιν}.
-= *artaxerxes,nom.sg~3:nsubj *presbyteros,ms.nom>1:amod *eimi,pres,3sg
+= *artaxerxes,nom.sg~3:nsubj *presbyteros,ms.nom>3:xcomp *eimi,pres,3sg
 
 # s.02.40
 grc-Grek/polytonic: {Κῦρος} {νεώτερός} {ἐστιν}.
-= *kyros,nom.sg~3:nsubj *neoteros,ms.nom>1:amod *eimi,pres,3sg
+= *kyros,nom.sg~3:nsubj *neoteros,ms.nom>3:xcomp *eimi,pres,3sg
 
 # s.02.41
 grc-Grek/polytonic: {πρεσβύτερος} {μὲν} {Ἀρταξέρξης}, {νεώτερος} {δὲ} {Κῦρος}.
-= *presbyteros,ms.nom>3:amod men *artaxerxes,nom.sg *neoteros,ms.nom>6:amod de *kyros,nom.sg
+= *presbyteros,ms.nom men *artaxerxes,nom.sg *neoteros,ms.nom de *kyros,nom.sg
 
 # s.02.42
 grc-Grek/polytonic: {ἐγὼ} {μὲν} {πρεσβύτερός} {εἰμι}, {σὺ} {δὲ} {νεώτερος}.
@@ -419,7 +419,7 @@ grc-Grek/polytonic: {ἐγὼ} {μὲν} {πρεσβυτέρα} {εἰμί}, {σ
 
 # s.02.44
 grc-Grek/polytonic: {ἡ} {ἀδελφὴ} {νεωτέρα} {ἐστίν}.
-= *ho,fs.nom>2:det *adelphe,nom.sg~4:nsubj *neoteros,fs.nom>2:amod *eimi,pres,3sg
+= *ho,fs.nom>2:det *adelphe,nom.sg~4:nsubj *neoteros,fs.nom>4:xcomp *eimi,pres,3sg
 
 # s.02.45
 grc-Grek/polytonic: {ὁ} {μὲν} {πρεσβύτερος}, {ὁ} {δὲ} {νεώτερος}.
@@ -464,6 +464,10 @@ grc-Grek/polytonic: {ἀδελφὸς} {καὶ} {ἀδελφή}.
 # grc.story.two-sons#0
 grc-Grek/polytonic: {Δαρείου} {καὶ} {Παρυσάτιδος} {γίγνονται} {παῖδες} {δύο},
 = *dareios,gen.sg kai *parysatis,gen.sg *gignomai,pres,3pl.mid *pais,masc,nom.pl~4:nsubj dyo
+
+# grc.story.two-sons#1
+grc-Grek/polytonic: {πρεσβύτερος} {μὲν} {Ἀρταξέρξης}, {νεώτερος} {δὲ} {Κῦρος}.
+= *presbyteros,ms.nom>3:amod men *artaxerxes,nom.sg *neoteros,ms.nom>6:amod de *kyros,nom.sg
 
 # s.03.1
 grc-Grek/polytonic: {ὦ} {φίλε}.
@@ -815,7 +819,7 @@ grc-Grek/polytonic: {ἆρα} {Ἀθηναία} {εἶ};
 
 # s.04.19
 grc-Grek/polytonic: {Κρίτων} {Ἀθηναῖός} {ἐστιν}.
-= *kriton,nom.sg~3:nsubj *athenaios,ms.nom>1:amod *eimi,pres,3sg
+= *kriton,nom.sg~3:nsubj *athenaios,ms.nom>3:xcomp *eimi,pres,3sg
 
 # s.04.20
 grc-Grek/polytonic: {ἡμεῖς} {ἑλληνίζομεν}.
@@ -1455,7 +1459,7 @@ grc-Grek/polytonic: {ἕτοιμαί} {ἐσμεν}.
 
 # s.06.37
 grc-Grek/polytonic: {αἱ} {γυναῖκες} {ἕτοιμαί} {εἰσιν}.
-= *ho,fp.nom>2:det *gyne,nom.pl~4:nsubj *hetoimos,fp.nom>2:amod *eimi,pres,3pl
+= *ho,fp.nom>2:det *gyne,nom.pl~4:nsubj *hetoimos,fp.nom>4:xcomp *eimi,pres,3pl
 
 # s.06.38
 grc-Grek/polytonic: {ἕτοιμοί} {ἐστε};
@@ -2295,7 +2299,7 @@ grc-Grek/polytonic: {ὁ} {Ἀσκληπιὸς} {θεός} {ἐστιν}.
 
 # s.08.29
 grc-Grek/polytonic: {ἔστιν} {ἄλλο} {τι};
-= *eimi,pres,3sg!existential *allos,ns.dir *tis.indef,ns.dir~1:nsubj
+= *eimi,pres,3sg!existential *allos,ns.dir>3:amod *tis.indef,ns.dir~1:nsubj
 
 # s.08.30
 grc-Grek/polytonic: {ἀμελοῦμεν}.
@@ -2583,7 +2587,7 @@ grc-Grek/polytonic: {οἰκίδιον} {διπλοῦν}.
 
 # s.09.7
 grc-Grek/polytonic: {ἡ} {οἰκία} {διπλῆ} {ἐστιν}.
-= *ho,fs.nom>2:det *oikia,nom.sg~4:nsubj *diplous,fs.nom>2:amod *eimi,pres,3sg
+= *ho,fs.nom>2:det *oikia,nom.sg~4:nsubj *diplous,fs.nom>4:xcomp *eimi,pres,3sg
 
 # s.09.8
 grc-Grek/polytonic: {ἄνω}.
@@ -2847,7 +2851,7 @@ grc-Grek/polytonic: {ὁ} {ἴσος} {περίπατος} {οὐκ} {ἐντα�
 
 # s.09.74
 grc-Grek/polytonic: {ὁ} {περίπατος} {ἴσος} {ἐστίν}.
-= *ho,ms.nom *peripatos,nom.sg~4:nsubj *isos,ms.nom *eimi,pres,3sg
+= *ho,ms.nom *peripatos,nom.sg~4:nsubj *isos,ms.nom>4:xcomp *eimi,pres,3sg
 
 # s.09.75
 grc-Grek/polytonic: {ὦ} {παιδίον}, {περίμενε}!
@@ -2979,7 +2983,7 @@ grc-Grek/polytonic: {σοφός}.
 
 # s.10.4
 grc-Grek/polytonic: {ὁ} {Σωκράτης} {σοφός} {ἐστιν}.
-= *ho,ms.nom>2:det *sokrates,nom.sg~4:nsubj *sophos,ms.nom>2:amod *eimi,pres,3sg
+= *ho,ms.nom>2:det *sokrates,nom.sg~4:nsubj *sophos,ms.nom>4:xcomp *eimi,pres,3sg
 
 # s.10.5
 grc-Grek/polytonic: {σοφώτερος}.
@@ -3007,7 +3011,7 @@ grc-Grek/polytonic: {ὦ} {ἄνδρες} {Ἀθηναῖοι}.
 
 # s.10.11
 grc-Grek/polytonic: {ὁ} {παῖς} {σοφώτερός} {ἐστι} {τοῦ} {πατρός}.
-= *ho,ms.nom>2:det *pais,masc,nom.sg~4:nsubj *sophos,cmp,ms.nom>2:amod *eimi,pres,3sg *ho,mn.gen>6:det *pater,gen.sg
+= *ho,ms.nom>2:det *pais,masc,nom.sg~4:nsubj *sophos,cmp,ms.nom>4:xcomp *eimi,pres,3sg *ho,mn.gen>6:det *pater,gen.sg
 
 # s.10.12
 grc-Grek/polytonic: {οἶδα}.
@@ -3127,7 +3131,7 @@ grc-Grek/polytonic: {ἠκούσαμεν} {τοῦ} {παιδός}.
 
 # s.10.41
 grc-Grek/polytonic: {ὁ} {ἀδελφὸς} {ἑτοιμότερός} {ἐστι} {τοῦ} {φίλου}.
-= *ho,ms.nom *adelphos,nom.sg~4:nsubj *hetoimos,cmp,ms.nom *eimi,pres,3sg *ho,mn.gen *philos,gen.sg
+= *ho,ms.nom *adelphos,nom.sg~4:nsubj *hetoimos,cmp,ms.nom>4:xcomp *eimi,pres,3sg *ho,mn.gen *philos,gen.sg
 
 # s.10.42
 grc-Grek/polytonic: {ἐβάδισα} {οἴκαδε}.
@@ -3203,7 +3207,7 @@ grc-Grek/polytonic: {Ἀρταξέρξης} {βασιλεύς} {ἐστιν}.
 
 # s.10.64
 grc-Grek/polytonic: {ὁ} {βασιλεὺς} {σοφός} {ἐστιν}.
-= *ho,ms.nom *basileus,nom.sg~4:nsubj *sophos,ms.nom *eimi,pres,3sg
+= *ho,ms.nom *basileus,nom.sg~4:nsubj *sophos,ms.nom>4:xcomp *eimi,pres,3sg
 
 # s.10.65
 grc-Grek/polytonic: {ὁρᾷς} {τὸ} {πῦρ};
@@ -3215,11 +3219,11 @@ grc-Grek/polytonic: {τὸ} {πῦρ} {ἐν} {τῇ} {οἰκίᾳ} {ἐστί�
 
 # s.10.67
 grc-Grek/polytonic: {ὁ} {ἀλεκτρυὼν} {χρυσοῦς} {ἐστιν}.
-= *ho,ms.nom *alektryon,nom.sg~4:nsubj *chrysous,ms.nom *eimi,pres,3sg
+= *ho,ms.nom *alektryon,nom.sg~4:nsubj *chrysous,ms.nom>4:xcomp *eimi,pres,3sg
 
 # s.10.68
 grc-Grek/polytonic: {τὰ} {γράμματα} {χρυσᾶ} {ἐστιν}.
-= *ho,np.dir *gramma,dir.pl *chrysous,np.dir *eimi,pres,3sg
+= *ho,np.dir *gramma,dir.pl *chrysous,np.dir>4:xcomp *eimi,pres,3sg
 
 # s.10.69
 grc-Grek/polytonic: {ὁ} {βασιλεὺς} {ἐν} {τῇ} {χρυσῇ} {οἰκίᾳ} {ἐστίν}.
@@ -3227,23 +3231,23 @@ grc-Grek/polytonic: {ὁ} {βασιλεὺς} {ἐν} {τῇ} {χρυσῇ} {ο�
 
 # s.10.70
 grc-Grek/polytonic: {οἱ} {θεοὶ} {χρυσοῖ} {εἰσιν}.
-= *ho,mp.nom *theos,nom.pl~4:nsubj *chrysous,mp.nom *eimi,pres,3pl
+= *ho,mp.nom *theos,nom.pl~4:nsubj *chrysous,mp.nom>4:xcomp *eimi,pres,3pl
 
 # s.10.71
 grc-Grek/polytonic: {αἱ} {οἰκίαι} {διπλαῖ} {εἰσιν}.
-= *ho,fp.nom *oikia,nom.pl~4:nsubj *diplous,fp.nom *eimi,pres,3pl
+= *ho,fp.nom *oikia,nom.pl~4:nsubj *diplous,fp.nom>4:xcomp *eimi,pres,3pl
 
 # s.10.72
 grc-Grek/polytonic: {ταῦτα} {ἀληθῆ} {ἐστιν}.
-= *houtos,np.dir *alethes,np.dir *eimi,pres,3sg
+= *houtos,np.dir *alethes,np.dir>3:xcomp *eimi,pres,3sg
 
 # s.10.73
 grc-Grek/polytonic: {τοῦτο} {ἀληθές} {ἐστιν}.
-= *houtos,ns.dir~3:nsubj *alethes,ns.dir *eimi,pres,3sg
+= *houtos,ns.dir~3:nsubj *alethes,ns.dir>3:xcomp *eimi,pres,3sg
 
 # s.10.74
 grc-Grek/polytonic: {οἱ} {πολῖται} {ἀληθεῖς} {εἰσιν}.
-= *ho,mp.nom *polites,nom.pl~4:nsubj *alethes,mp.nom *eimi,pres,3pl
+= *ho,mp.nom *polites,nom.pl~4:nsubj *alethes,mp.nom>4:xcomp *eimi,pres,3pl
 
 # s.10.75
 grc-Grek/polytonic: {λέγω} {τῷ} {οἰκογενεῖ}.
@@ -3255,7 +3259,7 @@ grc-Grek/polytonic: {οὐκ} {ἄδικοί} {ἐσμεν}.
 
 # s.10.78
 grc-Grek/polytonic: {ὁ} {ἀνὴρ} {ἀδικώτερός} {ἐστι} {τοῦ} {φίλου}.
-= *ho,ms.nom *aner,nom.sg~4:nsubj *adikos,cmp,ms.nom *eimi,pres,3sg *ho,mn.gen *philos,gen.sg
+= *ho,ms.nom *aner,nom.sg~4:nsubj *adikos,cmp,ms.nom>4:xcomp *eimi,pres,3sg *ho,mn.gen *philos,gen.sg
 
 # s.10.79
 grc-Grek/polytonic: {ἐδεξάμην} {τὸ} {γράμμα}.
@@ -3419,7 +3423,7 @@ grc-Grek/polytonic: {ὁρῶ} {τοὺς} {ἀδελφούς}.
 
 # s.10.121
 grc-Grek/polytonic: {τὸ} {οἰκίδιον} {ἕτοιμόν} {ἐστιν}.
-= *ho,ns.dir *oikidion,dir.sg~4:nsubj *hetoimos,ns.dir *eimi,pres,3sg
+= *ho,ns.dir *oikidion,dir.sg~4:nsubj *hetoimos,ns.dir>4:xcomp *eimi,pres,3sg
 
 # s.10.122
 grc-Grek/polytonic: {χαῖρε}, {ὦ} {θάλαττα}.
@@ -3899,15 +3903,15 @@ grc-Grek/polytonic: {ἔσχες}.
 
 # s.10.247
 grc-Grek/polytonic: {ἡ} {γλῶττα} {βαρβαρωτέρα} {ἐστίν}.
-= *ho,fs.nom *glotta,nom.sg~4:nsubj *barbaros,cmp,fs.nom *eimi,pres,3sg
+= *ho,fs.nom *glotta,nom.sg~4:nsubj *barbaros,cmp,fs.nom>4:xcomp *eimi,pres,3sg
 
 # s.10.248
 grc-Grek/polytonic: {ἡ} {γλῶττα} {βαρβαρωτέρα} {ἐστὶ} {τοῦ} {φίλου}.
-= *ho,fs.nom *glotta,nom.sg~4:nsubj *barbaros,cmp,fs.nom *eimi,pres,3sg *ho,mn.gen *philos,gen.sg
+= *ho,fs.nom *glotta,nom.sg~4:nsubj *barbaros,cmp,fs.nom>4:xcomp *eimi,pres,3sg *ho,mn.gen *philos,gen.sg
 
 # s.10.249
 grc-Grek/polytonic: {ἡ} {γλῶττα} {βαρβαρωτέρα} {ἐστὶ} {τοῦ} {ἀδελφοῦ}.
-= *ho,fs.nom *glotta,nom.sg~4:nsubj *barbaros,cmp,fs.nom *eimi,pres,3sg *ho,mn.gen *adelphos,gen.sg
+= *ho,fs.nom *glotta,nom.sg~4:nsubj *barbaros,cmp,fs.nom>4:xcomp *eimi,pres,3sg *ho,mn.gen *adelphos,gen.sg
 
 # s.10.250
 grc-Grek/polytonic: {ἐν} {τοῖς} {οἰκιδίοις} {ἐσμέν}.
@@ -4027,7 +4031,7 @@ grc-Grek/polytonic: {τὰ} {διπλᾶ} {οἰκίδια} {ἐνταῦθά} {
 
 # s.10.280
 grc-Grek/polytonic: {τὰ} {οἰκίδια} {διπλᾶ} {ἐστιν}.
-= *ho,np.dir *oikidion,dir.pl *diplous,np.dir *eimi,pres,3sg
+= *ho,np.dir *oikidion,dir.pl *diplous,np.dir>4:xcomp *eimi,pres,3sg
 
 # s.10.281
 grc-Grek/polytonic: {ὁρῶ} {τὰ} {διπλᾶ} {οἰκίδια}.
@@ -4039,7 +4043,7 @@ grc-Grek/polytonic: {τὰ} {οἰκογενῆ} {παιδία} {ἐνταῦθ�
 
 # s.10.283
 grc-Grek/polytonic: {τὰ} {παιδία} {οἰκογενῆ} {ἐστιν}.
-= *ho,np.dir *paidion,dir.pl *oikogenes,np.dir *eimi,pres,3sg
+= *ho,np.dir *paidion,dir.pl *oikogenes,np.dir>4:xcomp *eimi,pres,3sg
 
 # s.10.284
 grc-Grek/polytonic: {ὁρῶ} {τὰ} {οἰκογενῆ} {παιδία}.
@@ -4075,7 +4079,7 @@ grc-Grek/polytonic: {τὸ} {χρυσοῦν} {γράμμα} {ἐνταῦθά} 
 
 # s.10.292
 grc-Grek/polytonic: {τὸ} {γράμμα} {χρυσοῦν} {ἐστιν}.
-= *ho,ns.dir *gramma,dir.sg~4:nsubj *chrysous,ns.dir *eimi,pres,3sg
+= *ho,ns.dir *gramma,dir.sg~4:nsubj *chrysous,ns.dir>4:xcomp *eimi,pres,3sg
 
 # s.10.293
 grc-Grek/polytonic: {ὁρῶ} {τὸ} {χρυσοῦν} {γράμμα}.
@@ -4087,7 +4091,7 @@ grc-Grek/polytonic: {τὸ} {οἰκογενὲς} {παιδίον} {ἐντα�
 
 # s.10.295
 grc-Grek/polytonic: {τὸ} {παιδίον} {οἰκογενές} {ἐστιν}.
-= *ho,ns.dir *paidion,dir.sg~4:nsubj *oikogenes,ns.dir *eimi,pres,3sg
+= *ho,ns.dir *paidion,dir.sg~4:nsubj *oikogenes,ns.dir>4:xcomp *eimi,pres,3sg
 
 # s.10.296
 grc-Grek/polytonic: {ὁρῶ} {τὸ} {οἰκογενὲς} {παιδίον}.
@@ -4307,7 +4311,7 @@ grc-Grek/polytonic: {αἱ} {χρυσαῖ} {οἰκίαι} {ἐνταῦθά} {
 
 # s.10.354
 grc-Grek/polytonic: {αἱ} {οἰκίαι} {χρυσαῖ} {εἰσιν}.
-= *ho,fp.nom *oikia,nom.pl~4:nsubj *chrysous,fp.nom *eimi,pres,3pl
+= *ho,fp.nom *oikia,nom.pl~4:nsubj *chrysous,fp.nom>4:xcomp *eimi,pres,3pl
 
 # s.10.355
 grc-Grek/polytonic: {οἱ} {διπλοῖ} {περίπατοι} {ἐνταῦθά} {εἰσιν}.
@@ -4315,7 +4319,7 @@ grc-Grek/polytonic: {οἱ} {διπλοῖ} {περίπατοι} {ἐνταῦθ
 
 # s.10.356
 grc-Grek/polytonic: {οἱ} {περίπατοι} {διπλοῖ} {εἰσιν}.
-= *ho,mp.nom *peripatos,nom.pl~4:nsubj *diplous,mp.nom *eimi,pres,3pl
+= *ho,mp.nom *peripatos,nom.pl~4:nsubj *diplous,mp.nom>4:xcomp *eimi,pres,3pl
 
 # s.10.357
 grc-Grek/polytonic: {αἱ} {οἰκογενεῖς} {γυναῖκες} {ἐνταῦθά} {εἰσιν}.
@@ -4327,7 +4331,7 @@ grc-Grek/polytonic: {αἱ} {οἰκογενεῖς} {γυναῖκες} {οὐ�
 
 # s.10.359
 grc-Grek/polytonic: {αἱ} {γυναῖκες} {οἰκογενεῖς} {εἰσιν}.
-= *ho,fp.nom *gyne,nom.pl~4:nsubj *oikogenes,fp.nom *eimi,pres,3pl
+= *ho,fp.nom *gyne,nom.pl~4:nsubj *oikogenes,fp.nom>4:xcomp *eimi,pres,3pl
 
 # s.10.360
 grc-Grek/polytonic: {αἱ} {βάρβαροι} {γλῶτται} {ἐνταῦθά} {εἰσιν}.
@@ -4339,7 +4343,7 @@ grc-Grek/polytonic: {αἱ} {βάρβαροι} {γλῶτται} {οὐκ} {ἐ�
 
 # s.10.362
 grc-Grek/polytonic: {αἱ} {γλῶτται} {βάρβαροί} {εἰσιν}.
-= *ho,fp.nom *glotta,nom.pl~4:nsubj *barbaros,fp.nom *eimi,pres,3pl
+= *ho,fp.nom *glotta,nom.pl~4:nsubj *barbaros,fp.nom>4:xcomp *eimi,pres,3pl
 
 # s.10.363
 grc-Grek/polytonic: {οἱ} {ἄνθρωποι} {πάρεισιν}.
@@ -4359,7 +4363,7 @@ grc-Grek/polytonic: {ἡ} {χρυσῆ} {οἰκία} {ἐνταῦθά} {ἐσ�
 
 # s.10.367
 grc-Grek/polytonic: {ἡ} {οἰκία} {χρυσῆ} {ἐστιν}.
-= *ho,fs.nom *oikia,nom.sg~4:nsubj *chrysous,fs.nom *eimi,pres,3sg
+= *ho,fs.nom *oikia,nom.sg~4:nsubj *chrysous,fs.nom>4:xcomp *eimi,pres,3sg
 
 # s.10.368
 grc-Grek/polytonic: {ὁ} {διπλοῦς} {περίπατος} {ἐνταῦθά} {ἐστιν}.
@@ -4367,7 +4371,7 @@ grc-Grek/polytonic: {ὁ} {διπλοῦς} {περίπατος} {ἐνταῦθ
 
 # s.10.369
 grc-Grek/polytonic: {ὁ} {περίπατος} {διπλοῦς} {ἐστιν}.
-= *ho,ms.nom *peripatos,nom.sg~4:nsubj *diplous,ms.nom *eimi,pres,3sg
+= *ho,ms.nom *peripatos,nom.sg~4:nsubj *diplous,ms.nom>4:xcomp *eimi,pres,3sg
 
 # s.10.370
 grc-Grek/polytonic: {ἡ} {ἀληθὴς} {γλῶττα} {ἐνταῦθά} {ἐστιν}.
@@ -4379,11 +4383,11 @@ grc-Grek/polytonic: {ἡ} {ἀληθὴς} {γλῶττα} {οὐκ} {ἐντα�
 
 # s.10.372
 grc-Grek/polytonic: {ἡ} {γλῶττα} {ἀληθής} {ἐστιν}.
-= *ho,fs.nom *glotta,nom.sg~4:nsubj *alethes,fs.nom *eimi,pres,3sg
+= *ho,fs.nom *glotta,nom.sg~4:nsubj *alethes,fs.nom>4:xcomp *eimi,pres,3sg
 
 # s.10.373
 grc-Grek/polytonic: {ὅδε} {σοφός} {ἐστιν}.
-= *hode,ms.nom~3:nsubj *sophos,ms.nom *eimi,pres,3sg
+= *hode,ms.nom~3:nsubj *sophos,ms.nom>3:xcomp *eimi,pres,3sg
 
 # s.10.374
 grc-Grek/polytonic: {Πειραιεὺς} {ἐνταῦθά} {ἐστιν}.
@@ -4395,11 +4399,11 @@ grc-Grek/polytonic: {Πειραιεὺς} {νῦν} {ἐνταῦθά} {ἐστ�
 
 # s.10.376
 grc-Grek/polytonic: {ἡ} {γυνὴ} {ἀδικωτέρα} {ἐστίν}.
-= *ho,fs.nom *gyne,nom.sg~4:nsubj *adikos,cmp,fs.nom *eimi,pres,3sg
+= *ho,fs.nom *gyne,nom.sg~4:nsubj *adikos,cmp,fs.nom>4:xcomp *eimi,pres,3sg
 
 # s.10.377
 grc-Grek/polytonic: {ἡ} {γυνὴ} {ἀδικωτέρα} {ἐστὶ} {τοῦ} {φίλου}.
-= *ho,fs.nom *gyne,nom.sg~4:nsubj *adikos,cmp,fs.nom *eimi,pres,3sg *ho,mn.gen *philos,gen.sg
+= *ho,fs.nom *gyne,nom.sg~4:nsubj *adikos,cmp,fs.nom>4:xcomp *eimi,pres,3sg *ho,mn.gen *philos,gen.sg
 
 # s.10.378
 grc-Grek/polytonic: {χαῖρε}, {ὦ} {ἄνθρωπε}!
@@ -4427,15 +4431,15 @@ grc-Grek/polytonic: {κελεύω} {σε} {βοῆσαι}.
 
 # s.10.384
 grc-Grek/polytonic: {ἡ} {γλῶττα} {βαρβαρωτέρα} {ἦν}.
-= *ho,fs.nom *glotta,nom.sg~4:nsubj *barbaros,cmp,fs.nom *eimi,impf,3sg.past
+= *ho,fs.nom *glotta,nom.sg~4:nsubj *barbaros,cmp,fs.nom>4:xcomp *eimi,impf,3sg.past
 
 # s.10.385
 grc-Grek/polytonic: {ἡ} {γυνὴ} {βαρβαρωτέρα} {ἐστίν}.
-= *ho,fs.nom *gyne,nom.sg~4:nsubj *barbaros,cmp,fs.nom *eimi,pres,3sg
+= *ho,fs.nom *gyne,nom.sg~4:nsubj *barbaros,cmp,fs.nom>4:xcomp *eimi,pres,3sg
 
 # s.10.386
 grc-Grek/polytonic: {ἡ} {γυνὴ} {βαρβαρωτέρα} {ἐστὶ} {τοῦ} {φίλου}.
-= *ho,fs.nom *gyne,nom.sg~4:nsubj *barbaros,cmp,fs.nom *eimi,pres,3sg *ho,mn.gen *philos,gen.sg
+= *ho,fs.nom *gyne,nom.sg~4:nsubj *barbaros,cmp,fs.nom>4:xcomp *eimi,pres,3sg *ho,mn.gen *philos,gen.sg
 
 # s.10.387
 grc-Grek/polytonic: {λέγω} {τῷ} {σοφῷ} {ἀνδρί}.
@@ -4479,15 +4483,15 @@ grc-Grek/polytonic: {εἶπον} {τῇ} {θυγατρί}.
 
 # s.10.397
 grc-Grek/polytonic: {ἡ} {γυνὴ} {ἑτοιμοτέρα} {ἐστίν}.
-= *ho,fs.nom *gyne,nom.sg~4:nsubj *hetoimos,cmp,fs.nom *eimi,pres,3sg
+= *ho,fs.nom *gyne,nom.sg~4:nsubj *hetoimos,cmp,fs.nom>4:xcomp *eimi,pres,3sg
 
 # s.10.398
 grc-Grek/polytonic: {ἡ} {γυνὴ} {ἀδικωτέρα} {ἐστὶ} {τοῦ} {ἀδελφοῦ}.
-= *ho,fs.nom *gyne,nom.sg~4:nsubj *adikos,cmp,fs.nom *eimi,pres,3sg *ho,mn.gen *adelphos,gen.sg
+= *ho,fs.nom *gyne,nom.sg~4:nsubj *adikos,cmp,fs.nom>4:xcomp *eimi,pres,3sg *ho,mn.gen *adelphos,gen.sg
 
 # s.10.399
 grc-Grek/polytonic: {ἡ} {γυνὴ} {ἀδικωτέρα} {ἦν}.
-= *ho,fs.nom *gyne,nom.sg~4:nsubj *adikos,cmp,fs.nom *eimi,impf,3sg.past
+= *ho,fs.nom *gyne,nom.sg~4:nsubj *adikos,cmp,fs.nom>4:xcomp *eimi,impf,3sg.past
 
 # s.10.400
 grc-Grek/polytonic: {ἔγραφες}.
@@ -4499,15 +4503,15 @@ grc-Grek/polytonic: {ἡλλήνιζες}.
 
 # s.10.402
 grc-Grek/polytonic: {ἡ} {γυνὴ} {βαρβαρωτέρα} {ἐστὶ} {τοῦ} {ἀδελφοῦ}.
-= *ho,fs.nom *gyne,nom.sg~4:nsubj *barbaros,cmp,fs.nom *eimi,pres,3sg *ho,mn.gen *adelphos,gen.sg
+= *ho,fs.nom *gyne,nom.sg~4:nsubj *barbaros,cmp,fs.nom>4:xcomp *eimi,pres,3sg *ho,mn.gen *adelphos,gen.sg
 
 # s.10.403
 grc-Grek/polytonic: {ἡ} {γυνὴ} {βαρβαρωτέρα} {ἦν}.
-= *ho,fs.nom *gyne,nom.sg~4:nsubj *barbaros,cmp,fs.nom *eimi,impf,3sg.past
+= *ho,fs.nom *gyne,nom.sg~4:nsubj *barbaros,cmp,fs.nom>4:xcomp *eimi,impf,3sg.past
 
 # s.10.404
 grc-Grek/polytonic: {ὁ} {ἄνθρωπος} {βαρβαρώτερός} {ἐστιν}.
-= *ho,ms.nom *anthropos,nom.sg~4:nsubj *barbaros,cmp,ms.nom *eimi,pres,3sg
+= *ho,ms.nom *anthropos,nom.sg~4:nsubj *barbaros,cmp,ms.nom>4:xcomp *eimi,pres,3sg
 
 # s.10.405
 grc-Grek/polytonic: {κελεύω} {σε} {διαιτᾶσθαι}.
@@ -5259,7 +5263,7 @@ grc-Grek/polytonic: {ἐκέλευεν} {ἡμᾶς} {ὀφειλῆσαι}.
 
 # s.10.596
 grc-Grek/polytonic: {ὁ} {ἄνθρωπος} {βαρβαρώτερός} {ἐστι} {τοῦ} {ἀδελφοῦ}.
-= *ho,ms.nom *anthropos,nom.sg~4:nsubj *barbaros,cmp,ms.nom *eimi,pres,3sg *ho,mn.gen *adelphos,gen.sg
+= *ho,ms.nom *anthropos,nom.sg~4:nsubj *barbaros,cmp,ms.nom>4:xcomp *eimi,pres,3sg *ho,mn.gen *adelphos,gen.sg
 
 # s.10.597
 grc-Grek/polytonic: {εἴπομεν} {τῇ} {σοφῇ} {γυναικί}.
@@ -5323,11 +5327,11 @@ grc-Grek/polytonic: {ἐκέλευσεν} {ὑμᾶς} {ἰδεῖν}.
 
 # s.10.612
 grc-Grek/polytonic: {ἡ} {οἰκία} {ἑτοιμοτέρα} {ἐστίν}.
-= *ho,fs.nom *oikia,nom.sg~4:nsubj *hetoimos,cmp,fs.nom *eimi,pres,3sg
+= *ho,fs.nom *oikia,nom.sg~4:nsubj *hetoimos,cmp,fs.nom>4:xcomp *eimi,pres,3sg
 
 # s.10.613
 grc-Grek/polytonic: {ἡ} {οἰκία} {ἑτοιμοτέρα} {ἐστὶ} {τοῦ} {ἀδελφοῦ}.
-= *ho,fs.nom *oikia,nom.sg~4:nsubj *hetoimos,cmp,fs.nom *eimi,pres,3sg *ho,mn.gen *adelphos,gen.sg
+= *ho,fs.nom *oikia,nom.sg~4:nsubj *hetoimos,cmp,fs.nom>4:xcomp *eimi,pres,3sg *ho,mn.gen *adelphos,gen.sg
 
 # s.10.614
 grc-Grek/polytonic: {ἐμάνθανον}.
@@ -5707,7 +5711,7 @@ grc-Grek/polytonic: {ἐν} {τῇ} {διπλῇ} {οἰκίᾳ} {ἐστίν}.
 
 # s.10.710
 grc-Grek/polytonic: {πᾶς} {σοφὸς} {οὐκ} {ἔστιν}.
-= *pas,ms.nom *sophos,ms.nom ou *eimi,pres,3sg
+= *pas,ms.nom *sophos,ms.nom>4:xcomp ou *eimi,pres,3sg
 
 # s.10.711
 grc-Grek/polytonic: {ὅδε} {μένει}.
@@ -5847,11 +5851,11 @@ grc-Grek/polytonic: {ἀκούω} {τῶν} {γειτόνων} {λεγόντων
 
 # s.10.745
 grc-Grek/polytonic: {ὁ} {ἀνὴρ} {ἄδικός} {ἐστιν}.
-= *ho,ms.nom *aner,nom.sg~4:nsubj *adikos,ms.nom *eimi,pres,3sg
+= *ho,ms.nom *aner,nom.sg~4:nsubj *adikos,ms.nom>4:xcomp *eimi,pres,3sg
 
 # s.10.746
 grc-Grek/polytonic: {ὁ} {βασιλεὺς} {ἄδικός} {ἐστιν}.
-= *ho,ms.nom *basileus,nom.sg~4:nsubj *adikos,ms.nom *eimi,pres,3sg
+= *ho,ms.nom *basileus,nom.sg~4:nsubj *adikos,ms.nom>4:xcomp *eimi,pres,3sg
 
 # s.10.747
 grc-Grek/polytonic: {ὁ} {πολίτης} {ἀκούει}.
@@ -5991,7 +5995,7 @@ grc-Grek/polytonic: {εἴπομεν} {τοῖς} {γείτοσιν}.
 
 # s.10.781
 grc-Grek/polytonic: {οἱ} {υἱοὶ} {οἰκογενεῖς} {εἰσιν}.
-= *ho,mp.nom *hyios,nom.pl~4:nsubj *oikogenes,mp.nom *eimi,pres,3pl
+= *ho,mp.nom *hyios,nom.pl~4:nsubj *oikogenes,mp.nom>4:xcomp *eimi,pres,3pl
 
 # s.10.782
 grc-Grek/polytonic: {οἰκογενεῖς} {ἐσμεν}.
@@ -5999,11 +6003,11 @@ grc-Grek/polytonic: {οἰκογενεῖς} {ἐσμεν}.
 
 # s.10.783
 grc-Grek/polytonic: {ὁ} {θεὸς} {ἀληθής} {ἐστιν}.
-= *ho,ms.nom *theos,nom.sg~4:nsubj *alethes,ms.nom *eimi,pres,3sg
+= *ho,ms.nom *theos,nom.sg~4:nsubj *alethes,ms.nom>4:xcomp *eimi,pres,3sg
 
 # s.10.784
 grc-Grek/polytonic: {ὁ} {στρατιώτης} {ἀληθής} {ἐστιν}.
-= *ho,ms.nom *stratiotes,nom.sg~4:nsubj *alethes,ms.nom *eimi,pres,3sg
+= *ho,ms.nom *stratiotes,nom.sg~4:nsubj *alethes,ms.nom>4:xcomp *eimi,pres,3sg
 
 # s.10.792
 grc-Grek/polytonic: {ἡ} {μήτηρ} {κατέμεινεν}.
@@ -6020,6 +6024,14 @@ grc-Grek/polytonic: {ὁ} {πατὴρ} {κατέμενεν}.
 # s.10.795
 grc-Grek/polytonic: {ὁ} {ἀδελφὸς} {κατέμενεν}.
 = *ho,ms.nom *adelphos,nom.sg~3:nsubj *katameno,impf,3sg.past
+
+# s.10.796
+grc-Grek/polytonic: {οἴεταί} {τι} {ὁρᾶν}.
+= *oiomai,pres,3sg.mid *tis.indef,ns.dir>3:obj *horao,inf
+
+# s.10.797
+grc-Grek/polytonic: {οἴεταί} {τι} {ἀκούειν}.
+= *oiomai,pres,3sg.mid *tis.indef,ns.dir>3:obj *akouo,inf
 
 # grc.story.wiser#0
 grc-Grek/polytonic: {τούτου} {μὲν} {τοῦ} {ἀνθρώπου} {ἐγὼ} {σοφώτερός} {εἰμι}·
@@ -6059,7 +6071,7 @@ grc-Grek/polytonic: {ἆρα} {σὺ} {Κρίτων} {εἶ};
 
 # s.cf01.20
 grc-Grek/polytonic: {Σωκράτης} {σοφός} {ἐστιν}.
-= *sokrates,nom.sg~3:nsubj *sophos,ms.nom *eimi,pres,3sg
+= *sokrates,nom.sg~3:nsubj *sophos,ms.nom>3:xcomp *eimi,pres,3sg
 
 # s.cf01.21
 grc-Grek/polytonic: {σοφοί} {ἐσμεν}.
@@ -6087,7 +6099,7 @@ grc-Grek/polytonic: {ὦ} {σοφὲ} {Κρίτων}.
 
 # s.cf01.26
 grc-Grek/polytonic: {Ξανθίππη} {σοφή} {ἐστιν}.
-= *xanthippe,nom.sg~3:nsubj *sophos,fs.nom *eimi,pres,3sg
+= *xanthippe,nom.sg~3:nsubj *sophos,fs.nom>3:xcomp *eimi,pres,3sg
 
 # s.cf01.28
 grc-Grek/polytonic: {ὦ} {σοφὴ} {Ξανθίππη}.
@@ -6103,7 +6115,7 @@ grc-Grek/polytonic: {ἡ} {ἀδελφή}.
 
 # s.cf02.3
 grc-Grek/polytonic: {ὁ} {ἀδελφὸς} {σοφός} {ἐστιν}.
-= *ho,ms.nom *adelphos,nom.sg~4:nsubj *sophos,ms.nom *eimi,pres,3sg
+= *ho,ms.nom *adelphos,nom.sg~4:nsubj *sophos,ms.nom>4:xcomp *eimi,pres,3sg
 
 # s.cf02.4
 grc-Grek/polytonic: {ἡ} {ἀδελφὴ} {καὶ} {ὁ} {ἀδελφός}.
@@ -6123,7 +6135,7 @@ grc-Grek/polytonic: {τὸ} {τέκνον}.
 
 # s.cf02.7
 grc-Grek/polytonic: {τὸ} {τέκνον} {σοφόν} {ἐστιν}.
-= *ho,ns.dir *teknon,dir.sg~4:nsubj *sophos,ns.dir *eimi,pres,3sg
+= *ho,ns.dir *teknon,dir.sg~4:nsubj *sophos,ns.dir>4:xcomp *eimi,pres,3sg
 
 # s.cf02.8
 grc-Grek/polytonic: {τὰ} {τέκνα}.
@@ -6135,15 +6147,15 @@ grc-Grek/polytonic: {οἱ} {ἀδελφοί}.
 
 # s.cf02.10
 grc-Grek/polytonic: {Κρίτων} {σοφός} {ἐστιν}, {Σωκράτης} {δὲ} {οὔ}.
-= *kriton,nom.sg>3:nsubj *sophos,ms.nom *eimi,pres,3sg *sokrates,nom.sg de ou
+= *kriton,nom.sg>3:nsubj *sophos,ms.nom>3:xcomp *eimi,pres,3sg *sokrates,nom.sg de ou
 
 # s.cf02.11
 grc-Grek/polytonic: {ὁ} {μὲν} {ἀδελφὸς} {σοφός} {ἐστιν}, {ἡ} {δὲ} {ἀδελφὴ} {οὔ}.
-= *ho,ms.nom men *adelphos,nom.sg>5:nsubj *sophos,ms.nom *eimi,pres,3sg *ho,fs.nom de *adelphe,nom.sg ou
+= *ho,ms.nom men *adelphos,nom.sg>5:nsubj *sophos,ms.nom>5:xcomp *eimi,pres,3sg *ho,fs.nom de *adelphe,nom.sg ou
 
 # s.cf02.12
 grc-Grek/polytonic: {οὐ} {σοφός} {εἰμι}, {ἀλλὰ} {Κρίτων} {σοφός} {ἐστιν}.
-= ou *sophos,ms.nom>3:xcomp *eimi,pres,1sg alla *kriton,nom.sg~7:nsubj *sophos,ms.nom *eimi,pres,3sg
+= ou *sophos,ms.nom>3:xcomp *eimi,pres,1sg alla *kriton,nom.sg~7:nsubj *sophos,ms.nom>7:xcomp *eimi,pres,3sg
 
 # s.cf02.13
 grc-Grek/polytonic: {Κρίτων} {ἢ} {Σωκράτης};
@@ -6159,7 +6171,7 @@ grc-Grek/polytonic: {ὁ} {ἐμὸς} {ἀδελφός}.
 
 # s.cf02.16
 grc-Grek/polytonic: {ἡ} {ἐμὴ} {μήτηρ} {σοφή} {ἐστιν}.
-= *ho,fs.nom *emos,fs.nom *meter,nom.sg~5:nsubj *sophos,fs.nom *eimi,pres,3sg
+= *ho,fs.nom *emos,fs.nom *meter,nom.sg~5:nsubj *sophos,fs.nom>5:xcomp *eimi,pres,3sg
 
 # s.cf02.17
 grc-Grek/polytonic: {τὸ} {ἐμὸν} {τέκνον}.
@@ -6187,7 +6199,7 @@ grc-Grek/polytonic: {αὐτός} {ἐστι} {Σωκράτης}.
 
 # s.cf02.23
 grc-Grek/polytonic: {ὁ} {ἄλλος} {ἀδελφὸς} {σοφός} {ἐστιν}.
-= *ho,ms.nom *allos,ms.nom *adelphos,nom.sg~5:nsubj *sophos,ms.nom *eimi,pres,3sg
+= *ho,ms.nom *allos,ms.nom *adelphos,nom.sg~5:nsubj *sophos,ms.nom>5:xcomp *eimi,pres,3sg
 
 # s.cf02.24
 grc-Grek/polytonic: {τὸ} {ἄλλο} {τέκνον}.
@@ -6763,7 +6775,7 @@ grc-Grek/polytonic: {οὐδεὶς} {ἐνταῦθά} {ἐστιν}.
 
 # s.cf05.18
 grc-Grek/polytonic: {πάντες} {σοφοί} {εἰσιν};
-= *pas,mp.nom *sophos,mp.nom *eimi,pres,3pl
+= *pas,mp.nom *sophos,mp.nom>3:xcomp *eimi,pres,3pl
 
 # s.cf05.19
 grc-Grek/polytonic: {λέγει} {τι}.
@@ -7207,7 +7219,7 @@ grc-Grek/polytonic: {ναί}, {ἦ} {δ’} {ὅς}.
 
 # s.cf07.16
 grc-Grek/polytonic: {Κρίτων} {σοφώτερός} {ἐστι} {τοῦ} {φίλου}.
-= *kriton,nom.sg~3:nsubj *sophos,cmp,ms.nom *eimi,pres,3sg *ho,mn.gen *philos,gen.sg
+= *kriton,nom.sg~3:nsubj *sophos,cmp,ms.nom>3:xcomp *eimi,pres,3sg *ho,mn.gen *philos,gen.sg
 
 # s.cf07.17
 grc-Grek/polytonic: {λέγων} {πορεύεται}.
@@ -8043,15 +8055,15 @@ grc-Grek/polytonic: {ἐκέλευεν} {ἡμᾶς} {ἐξελθεῖν}.
 
 # s.cv06.64
 grc-Grek/polytonic: {ἡ} {γυνὴ} {ἑτοιμοτέρα} {ἐστὶ} {τοῦ} {φίλου}.
-= *ho,fs.nom *gyne,nom.sg~4:nsubj *hetoimos,cmp,fs.nom *eimi,pres,3sg *ho,mn.gen *philos,gen.sg
+= *ho,fs.nom *gyne,nom.sg~4:nsubj *hetoimos,cmp,fs.nom>4:xcomp *eimi,pres,3sg *ho,mn.gen *philos,gen.sg
 
 # s.cv06.65
 grc-Grek/polytonic: {ἡ} {γυνὴ} {ἑτοιμοτέρα} {ἐστὶ} {τοῦ} {ἀδελφοῦ}.
-= *ho,fs.nom *gyne,nom.sg~4:nsubj *hetoimos,cmp,fs.nom *eimi,pres,3sg *ho,mn.gen *adelphos,gen.sg
+= *ho,fs.nom *gyne,nom.sg~4:nsubj *hetoimos,cmp,fs.nom>4:xcomp *eimi,pres,3sg *ho,mn.gen *adelphos,gen.sg
 
 # s.cv06.66
 grc-Grek/polytonic: {ἡ} {γυνὴ} {ἑτοιμοτέρα} {ἦν}.
-= *ho,fs.nom *gyne,nom.sg~4:nsubj *hetoimos,cmp,fs.nom *eimi,impf,3sg.past
+= *ho,fs.nom *gyne,nom.sg~4:nsubj *hetoimos,cmp,fs.nom>4:xcomp *eimi,impf,3sg.past
 
 # s.cv06.67
 grc-Grek/polytonic: {ἐκ} {τῶν} {τειχῶν} {ἐξέρχεται}.
@@ -8111,11 +8123,11 @@ grc-Grek/polytonic: {ἐκέλευσεν} {ὑμᾶς} {ἐξελθεῖν}.
 
 # s.cv06.81
 grc-Grek/polytonic: {ἡ} {οἰκία} {ἑτοιμοτέρα} {ἐστὶ} {τοῦ} {φίλου}.
-= *ho,fs.nom *oikia,nom.sg~4:nsubj *hetoimos,cmp,fs.nom *eimi,pres,3sg *ho,mn.gen *philos,gen.sg
+= *ho,fs.nom *oikia,nom.sg~4:nsubj *hetoimos,cmp,fs.nom>4:xcomp *eimi,pres,3sg *ho,mn.gen *philos,gen.sg
 
 # s.cv06.82
 grc-Grek/polytonic: {ἡ} {οἰκία} {ἑτοιμοτέρα} {ἦν}.
-= *ho,fs.nom *oikia,nom.sg~4:nsubj *hetoimos,cmp,fs.nom *eimi,impf,3sg.past
+= *ho,fs.nom *oikia,nom.sg~4:nsubj *hetoimos,cmp,fs.nom>4:xcomp *eimi,impf,3sg.past
 
 # s.cv06.83
 grc-Grek/polytonic: {ἐσκυθρώπαζον}.
@@ -8211,15 +8223,15 @@ grc-Grek/polytonic: {ἔσχον}.
 
 # s.cv07.45
 grc-Grek/polytonic: {ὁ} {στρατιώτης} {βαρβαρώτερός} {ἐστιν}.
-= *ho,ms.nom *stratiotes,nom.sg~4:nsubj *barbaros,cmp,ms.nom *eimi,pres,3sg
+= *ho,ms.nom *stratiotes,nom.sg~4:nsubj *barbaros,cmp,ms.nom>4:xcomp *eimi,pres,3sg
 
 # s.cv07.46
 grc-Grek/polytonic: {ὁ} {στρατιώτης} {βαρβαρώτερός} {ἐστι} {τοῦ} {φίλου}.
-= *ho,ms.nom *stratiotes,nom.sg~4:nsubj *barbaros,cmp,ms.nom *eimi,pres,3sg *ho,mn.gen *philos,gen.sg
+= *ho,ms.nom *stratiotes,nom.sg~4:nsubj *barbaros,cmp,ms.nom>4:xcomp *eimi,pres,3sg *ho,mn.gen *philos,gen.sg
 
 # s.cv07.47
 grc-Grek/polytonic: {ὁ} {στρατιώτης} {βαρβαρώτερός} {ἐστι} {τοῦ} {ἀδελφοῦ}.
-= *ho,ms.nom *stratiotes,nom.sg~4:nsubj *barbaros,cmp,ms.nom *eimi,pres,3sg *ho,mn.gen *adelphos,gen.sg
+= *ho,ms.nom *stratiotes,nom.sg~4:nsubj *barbaros,cmp,ms.nom>4:xcomp *eimi,pres,3sg *ho,mn.gen *adelphos,gen.sg
 
 # s.cv07.48
 grc-Grek/polytonic: {ἐν} {τῇ} {δευτέρᾳ} {ἡμέρᾳ} {ἐσμέν}.
@@ -8291,7 +8303,7 @@ grc-Grek/polytonic: {ὁ} {δεύτερος} {υἱὸς} {οὐκ} {ἐντα�
 
 # s.cv07.65
 grc-Grek/polytonic: {ὁ} {στρατιώτης} {βαρβαρώτερος} {ἦν}.
-= *ho,ms.nom *stratiotes,nom.sg~4:nsubj *barbaros,cmp,ms.nom *eimi,impf,3sg.past
+= *ho,ms.nom *stratiotes,nom.sg~4:nsubj *barbaros,cmp,ms.nom>4:xcomp *eimi,impf,3sg.past
 
 # s.cv07.66
 grc-Grek/polytonic: {ἐκ} {τῶν} {ὀρῶν} {ἐξέρχεται}.
@@ -8899,7 +8911,7 @@ grc-Grek/polytonic: {τὸ} {παιδίον} {μένει}.
 
 # s.cv09.93
 grc-Grek/polytonic: {ἡ} {ἡμέρα} {ἴση} {ἐστίν}.
-= *ho,fs.nom *hemera,nom.sg~4:nsubj *isos,fs.nom *eimi,pres,3sg
+= *ho,fs.nom *hemera,nom.sg~4:nsubj *isos,fs.nom>4:xcomp *eimi,pres,3sg
 
 # s.cv09.94
 grc-Grek/polytonic: {μένε}, {ὦ} {παιδίον}!
@@ -9571,7 +9583,7 @@ grc-Grek/polytonic: {οἱ} {οἰκογενεῖς} {παῖδες} {οὐκ} {
 
 # s.cv10.286
 grc-Grek/polytonic: {οἱ} {παῖδες} {οἰκογενεῖς} {εἰσιν}.
-= *ho,mp.nom *pais,masc,nom.pl~4:nsubj *oikogenes,mp.nom *eimi,pres,3pl
+= *ho,mp.nom *pais,masc,nom.pl~4:nsubj *oikogenes,mp.nom>4:xcomp *eimi,pres,3pl
 
 # s.cv10.287
 grc-Grek/polytonic: {οἱ} {βάρβαροι} {στρατιῶται} {ἐνταῦθά} {εἰσιν}.
@@ -9583,7 +9595,7 @@ grc-Grek/polytonic: {οἱ} {βάρβαροι} {στρατιῶται} {οὐκ}
 
 # s.cv10.289
 grc-Grek/polytonic: {οἱ} {στρατιῶται} {βάρβαροί} {εἰσιν}.
-= *ho,mp.nom *stratiotes,nom.pl~4:nsubj *barbaros,mp.nom *eimi,pres,3pl
+= *ho,mp.nom *stratiotes,nom.pl~4:nsubj *barbaros,mp.nom>4:xcomp *eimi,pres,3pl
 
 # s.cv10.290
 grc-Grek/polytonic: {τὰ} {ὄρη} {ἐνταῦθά} {εἰσιν}.
@@ -9619,7 +9631,7 @@ grc-Grek/polytonic: {ὁ} {ἀληθὴς} {φίλος} {οὐκ} {ἐνταῦ�
 
 # s.cv10.298
 grc-Grek/polytonic: {ὁ} {φίλος} {ἀληθής} {ἐστιν}.
-= *ho,ms.nom *philos,nom.sg~4:nsubj *alethes,ms.nom *eimi,pres,3sg
+= *ho,ms.nom *philos,nom.sg~4:nsubj *alethes,ms.nom>4:xcomp *eimi,pres,3sg
 
 # s.cv10.299
 grc-Grek/polytonic: {Πειραιεὺς} {οὐκ} {ἐνταῦθά} {ἐστιν}.
@@ -9659,11 +9671,11 @@ grc-Grek/polytonic: {κελεύω} {σε} {ἑλληνίσαι}.
 
 # s.cv10.308
 grc-Grek/polytonic: {ὁ} {ἀνὴρ} {βαρβαρώτερός} {ἐστιν}.
-= *ho,ms.nom *aner,nom.sg~4:nsubj *barbaros,cmp,ms.nom *eimi,pres,3sg
+= *ho,ms.nom *aner,nom.sg~4:nsubj *barbaros,cmp,ms.nom>4:xcomp *eimi,pres,3sg
 
 # s.cv10.309
 grc-Grek/polytonic: {ὁ} {ἀνὴρ} {βαρβαρώτερός} {ἐστι} {τοῦ} {φίλου}.
-= *ho,ms.nom *aner,nom.sg~4:nsubj *barbaros,cmp,ms.nom *eimi,pres,3sg *ho,mn.gen *philos,gen.sg
+= *ho,ms.nom *aner,nom.sg~4:nsubj *barbaros,cmp,ms.nom>4:xcomp *eimi,pres,3sg *ho,mn.gen *philos,gen.sg
 
 # s.cv10.310
 grc-Grek/polytonic: {λέγω} {τῇ} {σοφῇ} {γυναικί}.
@@ -9691,15 +9703,15 @@ grc-Grek/polytonic: {ἐν} {τῷ} {βαρβάρῳ} {ὀνόματί} {ἐσμ
 
 # s.cv10.316
 grc-Grek/polytonic: {ὁ} {ἀνὴρ} {βαρβαρώτερός} {ἐστι} {τοῦ} {ἀδελφοῦ}.
-= *ho,ms.nom *aner,nom.sg~4:nsubj *barbaros,cmp,ms.nom *eimi,pres,3sg *ho,mn.gen *adelphos,gen.sg
+= *ho,ms.nom *aner,nom.sg~4:nsubj *barbaros,cmp,ms.nom>4:xcomp *eimi,pres,3sg *ho,mn.gen *adelphos,gen.sg
 
 # s.cv10.317
 grc-Grek/polytonic: {ὁ} {ἀνὴρ} {βαρβαρώτερος} {ἦν}.
-= *ho,ms.nom *aner,nom.sg~4:nsubj *barbaros,cmp,ms.nom *eimi,impf,3sg.past
+= *ho,ms.nom *aner,nom.sg~4:nsubj *barbaros,cmp,ms.nom>4:xcomp *eimi,impf,3sg.past
 
 # s.cv10.318
 grc-Grek/polytonic: {ὁ} {ἄνθρωπος} {βαρβαρώτερός} {ἐστι} {τοῦ} {φίλου}.
-= *ho,ms.nom *anthropos,nom.sg~4:nsubj *barbaros,cmp,ms.nom *eimi,pres,3sg *ho,mn.gen *philos,gen.sg
+= *ho,ms.nom *anthropos,nom.sg~4:nsubj *barbaros,cmp,ms.nom>4:xcomp *eimi,pres,3sg *ho,mn.gen *philos,gen.sg
 
 # s.cv10.319
 grc-Grek/polytonic: {διαιτᾶσθε} {νῦν}!
@@ -10067,7 +10079,7 @@ grc-Grek/polytonic: {τὸ} {χρυσοῦν} {οἰκίδιον} {ἐνταῦ�
 
 # s.cv10.413
 grc-Grek/polytonic: {τὸ} {οἰκίδιον} {χρυσοῦν} {ἐστιν}.
-= *ho,ns.dir *oikidion,dir.sg~4:nsubj *chrysous,ns.dir *eimi,pres,3sg
+= *ho,ns.dir *oikidion,dir.sg~4:nsubj *chrysous,ns.dir>4:xcomp *eimi,pres,3sg
 
 # s.cv10.414
 grc-Grek/polytonic: {ὁρῶ} {τὸ} {χρυσοῦν} {οἰκίδιον}.
@@ -10183,7 +10195,7 @@ grc-Grek/polytonic: {ἐκέλευεν} {ἡμᾶς} {σκυθρωπάσαι}.
 
 # s.cv10.442
 grc-Grek/polytonic: {ὁ} {ἄνθρωπος} {βαρβαρώτερος} {ἦν}.
-= *ho,ms.nom *anthropos,nom.sg~4:nsubj *barbaros,cmp,ms.nom *eimi,impf,3sg.past
+= *ho,ms.nom *anthropos,nom.sg~4:nsubj *barbaros,cmp,ms.nom>4:xcomp *eimi,impf,3sg.past
 
 # s.cv10.443
 grc-Grek/polytonic: {εἴπομεν} {τῷ} {σοφῷ} {ἀνδρί}.
@@ -10403,7 +10415,7 @@ grc-Grek/polytonic: {ἡ} {τράπεζα} {ἐν} {τῷ} {οἰκιδίῳ} {�
 
 # s.cv10.508
 grc-Grek/polytonic: {ἡ} {τράπεζα} {χρυσῆ} {ἐστιν}.
-= *ho,fs.nom *trapeza,nom.sg~4:nsubj *chrysous,fs.nom *eimi,pres,3sg
+= *ho,fs.nom *trapeza,nom.sg~4:nsubj *chrysous,fs.nom>4:xcomp *eimi,pres,3sg
 
 # s.cv10.509
 grc-Grek/polytonic: {ὁρᾷς} {τὴν} {τράπεζαν};
@@ -10479,11 +10491,11 @@ grc-Grek/polytonic: {ἀκούει} {τῶν} {γειτόνων} {λεγόντω
 
 # s.cv10.527
 grc-Grek/polytonic: {ὁ} {φύλαξ} {ἄδικός} {ἐστιν}.
-= *ho,ms.nom *phylax,nom.sg~4:nsubj *adikos,ms.nom *eimi,pres,3sg
+= *ho,ms.nom *phylax,nom.sg~4:nsubj *adikos,ms.nom>4:xcomp *eimi,pres,3sg
 
 # s.cv10.528
 grc-Grek/polytonic: {ὁ} {γείτων} {ἄδικός} {ἐστιν}.
-= *ho,ms.nom *geiton,nom.sg~4:nsubj *adikos,ms.nom *eimi,pres,3sg
+= *ho,ms.nom *geiton,nom.sg~4:nsubj *adikos,ms.nom>4:xcomp *eimi,pres,3sg
 
 # s.cv10.529
 grc-Grek/polytonic: {ὁ} {πολίτης} {βοᾷ}.
@@ -10572,3 +10584,11 @@ grc-Grek/polytonic: {ἡ} {μήτηρ} {κατέμενεν}.
 # s.cv10.562
 grc-Grek/polytonic: {οἱ} {στρατιῶται} {κατέμενον}.
 = *ho,mp.nom *stratiotes,nom.pl~3:nsubj *katameno,impf,3pl.past
+
+# s.cv10.563
+grc-Grek/polytonic: {οἴεταί} {τι} {λέγειν}.
+= *oiomai,pres,3sg.mid *tis.indef,ns.dir>3:obj *lego,inf
+
+# s.cv10.564
+grc-Grek/polytonic: {οἴεταί} {τι} {μανθάνειν}.
+= *oiomai,pres,3sg.mid *tis.indef,ns.dir>3:obj *manthano,inf

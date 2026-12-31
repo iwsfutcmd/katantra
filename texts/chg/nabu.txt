@@ -266,6 +266,16 @@ chg-Arab/standard: {بو} {نان} {بسیار} {شیرین}.
 chg-Latn/schluessel: {bu} {nan} {besyār} {širin}
 = bu *nan,nom~4:nsubj besyar shirin
 
+# s.01.54
+chg-Arab/standard: {میوه\u200cسی} {فراوان}، {و} {هواسی} {یخشی\u200cدور}.
+chg-Latn/schluessel: {mewä·si} {farāwān} {wä} {hawāsi} {yaḫši·dur}
+= *mewa,poss3,nom farawan wa>5:cc *hawa,poss3,nom *yakhshi,dur
+
+# s.01.55
+chg-Arab/standard: {میوه\u200cسی} {فراوان}، {و} {هواسی} {لطیف\u200cدور}.
+chg-Latn/schluessel: {mewä·si} {farāwān} {wä} {hawāsi} {laṭīf·dur}
+= *mewa,poss3,nom farawan wa>5:cc *hawa,poss3,nom *latif,dur
+
 # chg.story.a-small-country#0
 chg-Arab/standard: {مختصر} {ولایتتور}.
 chg-Latn/schluessel: {muḫtaṣar} {wilāyattur}

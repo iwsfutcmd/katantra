@@ -336,6 +336,11 @@ uz-Latn/standard: {Onangizchi}?
 uz-Cyrl/standard: {Онангизчи}?
 = *ona,poss-2,nom,chi
 
+# s.family.39
+uz-Latn/standard: {Bizning} {otamiz} {oʻqituvchi}.
+uz-Cyrl/standard: {Бизнинг} {отамиз} {ўқитувчи}.
+= *biz,gen~2:nmod:poss *ota,poss-1pl,nom *oqituvchi,nom
+
 # uz.story.family#0
 uz-Latn/standard: {Salom}, {Malika}! {Bu} {kim}?
 uz-Cyrl/standard: {Салом}, {Малика}! {Бу} {ким}?
@@ -610,6 +615,11 @@ uz-Cyrl/standard: {Эшигимиз} {янги}.
 uz-Latn/standard: {Eshigi} {eski}.
 uz-Cyrl/standard: {Эшиги} {эски}.
 = *eshik,poss-3,nom~2:nsubj eski
+
+# s.home.48
+uz-Latn/standard: {Mening} {telefonim} {yangi}.
+uz-Cyrl/standard: {Менинг} {телефоним} {янги}.
+= *men,gen~2:nmod:poss *telefon,poss-1sg,nom yangi
 
 # uz.story.home#0
 uz-Latn/standard: {Malika}, {telefonim} {qayerda}?
@@ -1488,6 +1498,16 @@ uz-Cyrl/standard: {Мен} {яна} {келаман}.
 uz-Latn/standard: {Mening} {mashinam} {eski}.
 uz-Cyrl/standard: {Менинг} {машинам} {эски}.
 = *men,gen~2:nmod:poss *mashina,poss-1sg,nom~3:nsubj eski
+
+# s.city.60
+uz-Latn/standard: {Bizning} {mashinamiz} {katta}.
+uz-Cyrl/standard: {Бизнинг} {машинамиз} {катта}.
+= *biz,gen~2:nmod:poss *mashina,poss-1pl,nom~3:nsubj katta
+
+# s.city.61
+uz-Latn/standard: {Bizning} {maktabimiz} {katta}.
+uz-Cyrl/standard: {Бизнинг} {мактабимиз} {катта}.
+= *biz,gen~2:nmod:poss *maktab,poss-1pl,nom~3:nsubj katta
 
 # uz.story.city#0
 uz-Latn/standard: {Kechirasiz}! {Bozor} {qayerda}?
@@ -4972,6 +4992,16 @@ uz-Cyrl/standard: {Китобни} {ўқинг}.
 uz-Latn/standard: {Biz} {unga} {kitob} {berdik}.
 uz-Cyrl/standard: {Биз} {унга} {китоб} {бердик}.
 = *biz,nom~4:nsubj *u,dat *kitob,nom~4:obj *bermoq,past,past-1pl
+
+# s.cf10.18
+uz-Latn/standard: {Bizning} {kitobimiz} {katta}.
+uz-Cyrl/standard: {Бизнинг} {китобимиз} {катта}.
+= *biz,gen~2:nmod:poss *kitob,poss-1pl,nom~3:nsubj katta
+
+# s.cf10.19
+uz-Latn/standard: {Mening} {kitobim} {katta}.
+uz-Cyrl/standard: {Менинг} {китобим} {катта}.
+= *men,gen~2:nmod:poss *kitob,poss-1sg,nom~3:nsubj katta
 
 # s.cf11.1
 uz-Latn/standard: {Bir} {qalam}.

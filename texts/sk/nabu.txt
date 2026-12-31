@@ -841,6 +841,18 @@ sk-Latn/standard: {Kde} {je} {naša} {škola}?
 sk-Latn/standard: {Tri} {domy} {sú} {nové}.
 = *tri,mp.dir.inan *dom,nom.pl~3:nsubj *byť,pres,3pl *nový,mp.dir.inan
 
+# s.u04.53
+sk-Latn/standard: {Moja} {sestra} {je} {lekárka}.
+= *môj,fs.nom *sestra,nom.sg~3:nsubj *byť,pres,3sg *lekárka,nom.sg>3:xcomp
+
+# s.u04.54
+sk-Latn/standard: {Vy} {ste} {pani} {Tóthová}?
+= *vy.formal,nom~2:nsubj *byť,pres,2pl *pani,nom.sg>2:xcomp *tóthová,nom.sg
+
+# s.u04.55
+sk-Latn/standard: {Vy} {ste} {učiteľ}?
+= *vy.formal,nom~2:nsubj *byť,pres,2pl *učiteľ,nom.sg>2:xcomp
+
 # sk.story.u04#0
 sk-Latn/standard: {Žilina} {je} {pekné} {mesto}!
 = *žilina,nom.sg~2:nsubj *byť,pres,3sg *pekný,ns.dir *mesto,nom.sg~2:xcomp
@@ -1264,6 +1276,22 @@ sk-Latn/standard: {Kde} {sú} {tvoji} {bratia}?
 # s.u05.98
 sk-Latn/standard: {Lucka} {má} {môj} {stôl}.
 = *lucka,nom.sg~2:nsubj *mať,pres,3sg *môj,ms.acc.inan *stôl,acc.sg~2:obj
+
+# s.u05.99
+sk-Latn/standard: {Idem} {na} {univerzitu}.
+= *ísť,pres,1sg na *univerzita,acc.sg~1:obl
+
+# s.u05.100
+sk-Latn/standard: {Otec} {je} {elektrikár}.
+= *otec,nom.sg~2:nsubj *byť,pres,3sg *elektrikár,nom.sg>2:xcomp
+
+# s.u05.101
+sk-Latn/standard: {Máme} {dve} {stoličky}.
+= *mať,pres,1pl *dva,fn.dir.pl *stolička,acc.pl~1:obj
+
+# s.u05.102
+sk-Latn/standard: {Máme} {dve} {postele}.
+= *mať,pres,1pl *dva,fn.dir.pl *posteľ,acc.pl~1:obj
 
 # sk.story.u05#1
 sk-Latn/standard: {Čo} {chce} {Samko}?
@@ -1869,6 +1897,14 @@ sk-Latn/standard: {Mačka} {je} {pod} {tvojím} {stolom}.
 sk-Latn/standard: {Auto} {je} {pred} {starým} {domom}.
 = *auto,nom.sg~2:nsubj *byť,pres,3sg pred *starý,mn.ins *dom,ins.sg
 
+# s.u06.145
+sk-Latn/standard: {Mačka} {ide} {pod} {gauč}.
+= *mačka,nom.sg~2:nsubj *ísť,pres,3sg pod *gauč,acc.sg
+
+# s.u06.146
+sk-Latn/standard: {Mám} {jeden} {lístok}.
+= *mať,pres,1sg *jeden,ms.acc.inan *lístok,acc.sg~1:obj
+
 # sk.story.u06#0
 sk-Latn/standard: {Dobrý} {deň}! {Tu} {je} {jedálny} {lístok}.
 = dobrý-deň dobrý-deň tu *byť,pres,3sg *jedálny,ms.nom *lístok,nom.sg~4:nsubj
@@ -2233,6 +2269,10 @@ sk-Latn/standard: {Vidíš} {moju} {izbu}?
 sk-Latn/standard: {Vidím} {tvoj} {dom}.
 = *vidieť,pres,1sg *tvoj,ms.acc.inan *dom,acc.sg~1:obj
 
+# s.u07.85
+sk-Latn/standard: {Mačka} {spí} {pod} {lampou}.
+= *mačka,nom.sg~2:nsubj *spať,pres,3sg pod *lampa,ins.sg
+
 # sk.story.u07#0
 sk-Latn/standard: {Ráno} {vstávam} {o} {šiestej}.
 = ráno *vstávať,pres,1sg o *šiesty,fs.obl
@@ -2576,6 +2616,10 @@ sk-Latn/standard: {Samko} {zmúdrel}.
 # s.u08.77
 sk-Latn/standard: {Lucka} {a} {Samko} {zmúdrejú}.
 = *lucka,nom.sg a *samko,nom.sg *zmúdrieť,pres,3pl
+
+# s.u08.78
+sk-Latn/standard: {Ideme} {na} {film}.
+= *ísť,pres,1pl na *film,acc.sg~1:obl
 
 # sk.story.u08#0
 sk-Latn/standard: {Ahoj}, {Lucka}! {Kde} {si} {bola} {cez} {víkend}?
@@ -3413,6 +3457,22 @@ sk-Latn/standard: {Darček} {je} {od} {našich} {bratov}.
 sk-Latn/standard: {Lucka} {hovorí} {o} {mojich} {sestrách}.
 = *lucka,nom.sg~2:nsubj *hovoriť,pres,3sg o *môj,pl.obl *sestra,loc.pl
 
+# s.u10.87
+sk-Latn/standard: {Ideme} {za} {hotel}.
+= *ísť,pres,1pl za *hotel,acc.sg
+
+# s.u10.88
+sk-Latn/standard: {Babka} {bola} {učiteľka}.
+= *babka,nom.sg~2:nsubj *byť,pst.f *učiteľka,nom.sg>2:xcomp
+
+# s.u10.89
+sk-Latn/standard: {Ja} {hľadám} {hotel}.
+= *ja,nom~2:nsubj *hľadať,pres,1sg *hotel,acc.sg~2:obj
+
+# s.u10.90
+sk-Latn/standard: {Ty} {hľadáš} {hotel}?
+= *ty,nom~2:nsubj *hľadať,pres,2sg *hotel,acc.sg~2:obj
+
 # sk.story.u10#0
 sk-Latn/standard: {Ideme} {do} {Tatier}!
 = *ísť,pres,1pl do *tatry,gen.pl~1:obl
@@ -3753,6 +3813,10 @@ sk-Latn/standard: {Lucka} {telefonovala}.
 sk-Latn/standard: {Lucka} {telefonuje}.
 = *lucka,nom.sg~2:nsubj *telefonovať,pres,3sg
 
+# s.u11.81
+sk-Latn/standard: {Ideme} {na} {večeru}.
+= *ísť,pres,1pl na *večera,acc.sg~1:obl
+
 # sk.story.u11#0
 sk-Latn/standard: {Ahoj}, {Lucka}! {Čo} {budeš} {robiť} {zajtra}?
 = ahoj *lucka,nom.sg *čo,acc *byť,fut,2sg *robiť,inf zajtra
@@ -4088,6 +4152,22 @@ sk-Latn/standard: {Samko} {pomáha} {dobrému} {učiteľovi}.
 # s.u12.78
 sk-Latn/standard: {Vidím} {tri} {domy}.
 = *vidieť,pres,1sg *tri,mp.dir.inan *dom,acc.pl~1:obj
+
+# s.u12.79
+sk-Latn/standard: {My} {sme} {študenti}.
+= *my,nom~2:nsubj *byť,pres,1pl *študent,nom.pl>2:xcomp
+
+# s.u12.80
+sk-Latn/standard: {My} {sme} {žiaci}.
+= *my,nom~2:nsubj *byť,pres,1pl *žiak,nom.pl>2:xcomp
+
+# s.u12.81
+sk-Latn/standard: {My} {hľadáme} {byt}.
+= *my,nom~2:nsubj *hľadať,pres,1pl *byt,acc.sg~2:obj
+
+# s.u12.82 absurd
+sk-Latn/standard: {Byt} {má} {dva} {balkóny}.
+= *byt,nom.sg~2:nsubj *mať,pres,3sg *dva,mp.dir.inan *balkón,acc.pl~2:obj
 
 # sk.story.u12#0
 sk-Latn/standard: {Ahoj}, {Lucka}! {Ahoj}, {Tereza}!
@@ -5333,6 +5413,10 @@ sk-Latn/standard: {Všetok} {chlieb} {je} {starý}.
 sk-Latn/standard: {Kde} {je} {všetok} {cukor}?
 = kde *byť,pres,3sg *všetok,ms.nom *cukor,nom.sg~2:nsubj
 
+# s.u14.206
+sk-Latn/standard: {Ja} {kupujem} {jablká}.
+= *ja,nom~2:nsubj *kupovať,pres,1sg *jablko,acc.pl~2:obj
+
 # sk.story.u14#0
 sk-Latn/standard: {Dobrý} {deň}! {Čo} {si} {prosíte}?
 = dobrý-deň dobrý-deň *čo,acc *si.refl,dat *prosiť-si,pres,2pl
@@ -6057,6 +6141,10 @@ sk-Latn/standard: {Vidíš} {môjho} {kamaráta}?
 sk-Latn/standard: {Simona} {hovorí} {o} {vás}.
 = *simona,nom.sg~2:nsubj *hovoriť,pres,3sg o *vy.formal,loc
 
+# s.u16.77
+sk-Latn/standard: {Dominik} {ide} {na} {zápas}.
+= *dominik,nom.sg~2:nsubj *ísť,pres,3sg na *zápas,acc.sg~2:obl
+
 # sk.story.u16#0
 sk-Latn/standard: {Dominik}, {ideš} {na} {zápas}?
 = *dominik,nom.sg *ísť,pres,2sg na *zápas,acc.sg~2:obl
@@ -6464,6 +6552,18 @@ sk-Latn/standard: {A} {Samko} {že} {kam}?
 # s.u17.95
 sk-Latn/standard: {A} {Samko} {že} {kde}?
 = a *samko,nom.sg že.part kde
+
+# s.u17.96
+sk-Latn/standard: {Pôjde} {i} {Lucka}.
+= *ísť,fut,3sg i>3:advmod *lucka,nom.sg~1:nsubj
+
+# s.u17.97
+sk-Latn/standard: {Ani} {Samko} {nechce} {spať}.
+= ani>2:advmod *samko,nom.sg~3:nsubj neg,*chcieť,pres,3sg *spať,inf
+
+# s.u17.98
+sk-Latn/standard: {Ani} {Rudo} {nechce} {spať}.
+= ani>2:advmod *rudo,nom.sg~3:nsubj neg,*chcieť,pres,3sg *spať,inf
 
 # sk.story.u17#0 absurd
 sk-Latn/standard: {Za} {starých} {časov} {išlo} {teda} {vajce} {na} {vandrovku} {a} {stretlo} {tam} {raka}.
@@ -8721,6 +8821,10 @@ sk-Latn/standard: {Tu} {je} {jeden} {stôl}.
 sk-Latn/standard: {Mesto} {má} {rado} {knihy}.
 = *mesto,nom.sg~2:nsubj *mať,pres,3sg *rád,ns.dir *kniha,acc.pl~2:obj
 
+# s.cf11.62
+sk-Latn/standard: {My} {sme} {bratia}.
+= *my,nom~2:nsubj *byť,pres,1pl *brat,nom.pl>2:xcomp
+
 # s.cf12.1
 sk-Latn/standard: {Dnes} {som} {doma}.
 = dnes *byť,pres,1sg doma
@@ -9580,6 +9684,10 @@ sk-Latn/standard: {Vidím} {vaše} {okno}.
 # s.cv02.68
 sk-Latn/standard: {Vidíš} {moje} {okno}?
 = *vidieť,pres,2sg *môj,ns.dir *okno,acc.sg~1:obj
+
+# s.cv02.70
+sk-Latn/standard: {My} {sme} {sestry}.
+= *my,nom~2:nsubj *byť,pres,1pl *sestra,nom.pl>2:xcomp
 
 # sk.story.cv02#0
 sk-Latn/standard: {Ahoj}, {Dominik}! {Mám} {nový} {byt}.
@@ -12741,6 +12849,10 @@ sk-Latn/standard: {Babka} {hovorí} {o} {televíziách}.
 sk-Latn/standard: {Vidíš} {moju} {ulicu}?
 = *vidieť,pres,2sg *môj,fs.acc *ulica,acc.sg~1:obj
 
+# s.cv07.150
+sk-Latn/standard: {Idem} {na} {stanicu}.
+= *ísť,pres,1sg na *stanica,acc.sg~1:obl
+
 # sk.story.cv07#1
 sk-Latn/standard: {Choďte} {rovno}, {potom} {doľava}.
 = *ísť,imp.2pl rovno potom doľava
@@ -13256,6 +13368,10 @@ sk-Latn/standard: {Babka} {a} {dedko} {sa} {boja} {mrazu}.
 # s.cv08.135
 sk-Latn/standard: {Čo} {vieš} {o} {počasí}?
 = *čo,acc *vedieť,pres,2sg o *počasie,loc.sg
+
+# s.cv08.140
+sk-Latn/standard: {Ideme} {na} {chatu}.
+= *ísť,pres,1pl na *chata,acc.sg~1:obl
 
 # sk.story.cv08#0
 sk-Latn/standard: {V} {sobotu} {ideme} {do} {Tatier}?
