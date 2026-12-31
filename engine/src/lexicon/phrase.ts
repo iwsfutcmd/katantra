@@ -86,6 +86,16 @@ const subsetsOf = <T>(items: readonly T[]): readonly (readonly T[])[] => {
 
 const baseOf = (word: PhraseWord): WrittenLexeme | undefined => (word.lexemes.length === 1 ? word.lexemes[0] : word.lexemes.find((w) => w.base === true));
 
+/** The conditions by which a word of one part of speech stands before one of another and brings it a value (apc's article, el bet). */
+const openings = (lang: CompiledLanguage, word: PhraseWord, host: string | undefined): readonly MergeOn[] => {
+  const pos = lang.lexemes.get(lexemeId(baseOf(word)?.lexeme ?? ""))?.pos;
+  const on = pos === undefined ? undefined : lang.declared.phrase?.[pos]?.on;
+  // A preposition with a pronoun of its own has its noun already (apc 3andak 3ayle, you have a family).
+  if (on === undefined || word.lexemes.some((l) => l.base !== true && lang.lexemes.get(lexemeId(l.lexeme))?.pos === "PRON")) return [];
+  const { or, ...first } = on;
+  return [first, ...(or ?? []).map((c): MergeOn => ({ ...c, at: c.at ?? on.at, rel: c.rel ?? on.rel }) as MergeOn)].filter((c) => c.brings !== undefined && c.rel !== undefined && c.at === "before" && (c.pos === undefined || c.pos.some((p) => p === host)));
+};
+
 /** The features a host's conditions read off its phrase. */
 const mentioned = (c: MergeConditions): readonly string[] => [...new Set([...Object.keys(c.has ?? {}), ...(c.needs ?? []), ...(c.lacks ?? []).filter((f) => !f.startsWith("lexeme:"))])];
 
@@ -317,6 +327,35 @@ export const realisePhrase = (lang: CompiledLanguage, words: readonly PhraseWord
     }
   };
 
+  // A word's own phrase's value, read off the words as written (`own`): asked while its host is still being found, before
+  // the word is made. What is brought onto it, else what its part of speech realises, else its own, else the default.
+  const ownValue = (word: PhraseWord, base: Lexeme, feature: string, seen: ReadonlySet<number> = new Set()): string | undefined => {
+    if (seen.has(word.n)) return undefined;
+    const role = base.pos === undefined ? undefined : roles[base.pos];
+    return broughtValue(word, base, feature, seen) ?? role?.realises?.[feature] ?? written(word)[feature] ?? base.realises?.[feature] ?? role?.default?.[feature];
+  };
+  const broughtValue = (word: PhraseWord, base: Lexeme, feature: string, seen: ReadonlySet<number> = new Set()): string | undefined => {
+    // One right before it that has no head yet counts where it would bring the value (apc's article in Arabizi: el bet
+    // kbir), since its head is found by its place, after those the merge finds.
+    const before = words[words.indexOf(word) - 1];
+    for (const d of words) {
+      const free = d === before && word.apart !== true && d.head === undefined && d.rel === undefined;
+      if (d.head !== word.n && !free) continue;
+      const theirs = baseLexemeOf(d);
+      if (!theirs.ok) continue;
+      const conditions = free ? openings(lang, d, base.pos) : candidates(d, theirs.value).map((h) => h.conditions);
+      if (!conditions.some((c) => c.brings?.includes(feature) === true)) continue;
+      const value = ownValue(d, theirs.value, feature, new Set([...seen, word.n]));
+      if (value !== undefined) return value;
+    }
+    for (const w of word.lexemes) {
+      const lexeme = w.base === true ? undefined : lang.lexemes.get(lexemeId(w.lexeme));
+      const value = lexeme?.on?.brings?.includes(feature) === true ? (lang.own.get(lexeme.id) ?? lexeme.feats ?? {})[feature] : undefined;
+      if (value !== undefined) return value;
+    }
+    return undefined;
+  };
+
   // The words a host's conditions and agreement are read off where it names a `controller` (`controlOf`), else the head.
   const controlling = (word: PhraseWord, c: MergeOn): { readonly subject?: PhraseWord; readonly over?: PhraseWord } => {
     if (c.controller !== undefined) return controlOf(lang, words, word, c.controller, written);
@@ -381,14 +420,22 @@ export const realisePhrase = (lang: CompiledLanguage, words: readonly PhraseWord
           judged.push({ host, kind: "refuses", error: { kind: "attach", lexeme: base.value.id, ...(semantic !== undefined && { semantic }), ...(notSemantic !== undefined && { notSemantic }) } });
           continue;
         }
+        // A word that cannot be made says why itself.
+        const made = host.conditions.own === undefined || realiseToken(lang, word.lexemes, optionsOf(word)).ok;
+        const short = !made ? undefined : Object.entries(host.conditions.own ?? {}).find(([f, v]) => !v.split(",").includes(ownValue(word, base.value, f) ?? ""));
+        if (short !== undefined) {
+          judged.push({ host, kind: "refuses", error: { kind: "attach", lexeme: base.value.id, own: { [short[0]]: short[1] } } });
+          continue;
+        }
         const others: Record<string, string> = {};
         // Read off the head's dependent by `controller` (ADR 0187: sk's predicate noun, its head's subject), else the head.
         const { subject, over = head } = controlling(word, host.conditions);
         const from = subject ?? over;
         for (const f of mentioned(host.conditions)) {
-          // A host the word marks is read as written: what it marks would change what its conditions read.
+          // A host the word marks is read as written, with what its own words bring it (apc el bet el kbir, whose article
+          // is a word apart): what this one marks would change what its conditions read.
           if (marksAny) {
-            const v = written(from)[f] ?? written(over)[f];
+            const v = written(from)[f] ?? written(over)[f] ?? (from === head ? broughtValue(head, headBase.value, f, new Set([word.n])) : undefined);
             if (v !== undefined) others[f] = v;
             continue;
           }
@@ -1017,6 +1064,32 @@ const searchHeads = (lang: CompiledLanguage, words: readonly PhraseWord[], optio
       }),
     );
   };
+  // What stands right before a word and says something of it (`brings`: apc's article in Arabizi, el bet) is merged with it
+  // wherever it is, since it decides what the word may be. Its own head is found by its place (`placeHeads`).
+  const openers = new Map<number, PhraseWord>();
+  for (const [i, w] of words.entries()) {
+    const d = words[i - 1];
+    if (d === undefined || w.apart === true || (d.head !== undefined && d.head !== w.n)) continue;
+    for (const { rel } of openings(lang, d, posOf(w))) {
+      if (rel === undefined || (d.rel !== undefined && d.rel !== rel)) continue;
+      const opener: PhraseWord = { n: d.n, lexemes: d.lexemes, head: w.n, rel };
+      const both = realisePhrase(lang, [opener, { n: w.n, lexemes: w.lexemes }], options);
+      if (!both.ok || both.value.some((r) => r.added.length > 0 || r.removed.length > 0)) continue;
+      openers.set(w.n, opener);
+      break;
+    }
+  }
+  const owners = new Map<number, PhraseWord>();
+  /** Two words merged, each with its article and its owners, in the order they stand. */
+  const pair = (one: PhraseWord, other: PhraseWord, first: boolean): readonly PhraseWord[] => {
+    const both = first ? [one, other] : [other, one];
+    return both.flatMap((x) => {
+      const opener = openers.get(x.n);
+      const owned: PhraseWord[] = [];
+      for (let o = owners.get(x.n); o !== undefined && !both.some((y) => y.n === o?.n); o = owners.get(o.n)) owned.push(...[openers.get(o.n) ?? []].flat(), o);
+      return [...(opener === undefined || both.some((y) => y.n === opener.n) ? [] : [opener]), x, ...owned];
+    });
+  };
   // Whether word j could as well stand under word i, the two merged unchanged by a relation of j's part of speech: then
   // the merge cannot tell which heads which (apc bet kbir, a big house, never "a house is big"; el bet el kbir), and
   // proves neither. A head of no part of speech that merges (a verb) never joins back.
@@ -1033,98 +1106,10 @@ const searchHeads = (lang: CompiledLanguage, words: readonly PhraseWord[], optio
     return rels.some((rel) => {
       const dependent: PhraseWord = { n: h.n, lexemes: h.lexemes, head: w.n, rel };
       const host: PhraseWord = { n: w.n, lexemes: w.lexemes };
-      const back = realisePhrase(lang, j < i ? [dependent, host] : [host, dependent], options);
+      const back = realisePhrase(lang, pair(dependent, host, j < i), options);
       return back.ok && back.value.every((r) => r.added.length === 0 && r.removed.length === 0);
     });
   };
-  const takes = new Map<number, { head: number; rel: string; evidence: ReadonlySet<string>; given: ReadonlySet<string> }[]>();
-  // Relations proven by a head's list alone (government by lexeme), which a stated word under that head contests.
-  const byList = new Set<string>();
-  const isClitic = (w: PhraseWord): boolean => {
-    const base = baseOf(w);
-    const entry = base === undefined ? undefined : lang.lexemes.get(lexemeId(base.lexeme));
-    return entry?.pos === "PRON" && entry.on !== undefined;
-  };
-  // A word with a preposition of its own is no head's subject (es Daniel va a ir con él: él is con's, not va's).
-  // A relation a head is marked for, or its frame's slot, is one word's: where the source states that word, no other takes it
-  // (hbo הָאָדָם מִתְהַלֵּךְ בַּגָּן, its subject stated: the garden is none; #30).
-  const filled = new Set(words.flatMap((d) => (d.head !== undefined && d.rel !== undefined ? [`${d.head} ${d.rel}`] : [])));
-  const hasCase = new Set(words.flatMap((d) => (d.rel === "case" && d.head !== undefined ? [d.head] : [])));
-  // One of the lexemes that are a verb's own pronoun (`among`: es me levanto) stands under the nearest word of
-  // a part of speech that takes one, where its frame has that slot and the two merge unchanged; the frame is the
-  // evidence. One whose slot is filled is passed over (es se duerme se lo lleva), one with no such slot is not: its
-  // pronoun is an object (te congelaste. No te veo).
-  const byFrame = (i: number): { head: number; rel: string; evidence: ReadonlySet<string>; given: ReadonlySet<string> } | undefined => {
-    const w = words[i] as PhraseWord;
-    const id = lexemeId(baseOf(w)?.lexeme ?? "");
-    const role = roles[posOf(w) ?? ""]?.on;
-    const own = (role === undefined ? [] : [role, ...(role.or ?? [])]).filter((c) => c.rel !== undefined && c.among?.some((l) => lexemeId(l) === id) === true);
-    const rels = new Set(own.map((c) => c.rel as string));
-    if (rels.size === 0) return undefined;
-    const near = [...words.keys()].filter((j) => j !== i).sort((a, b) => Math.abs(a - i) - Math.abs(b - i) || b - a);
-    for (const j of near) {
-      const h = words[j] as PhraseWord;
-      if (!own.some((c) => c.pos === undefined || c.pos.some((p) => p === posOf(h)))) continue;
-      const frame = frameAs(lang, h) ?? {};
-      const rel = Object.keys(frame).find((r) => rels.has(r));
-      if (rel === undefined) return undefined;
-      if (filled.has(`${h.n} ${rel}`) || [...takes.values()].some((ts) => ts.some((t) => t.head === h.n && t.rel === rel))) continue;
-      const dependent: PhraseWord = { n: w.n, lexemes: w.lexemes, head: h.n, rel };
-      const host: PhraseWord = { n: h.n, lexemes: h.lexemes };
-      const made = realisePhrase(lang, i < j ? [dependent, host] : [host, dependent], options);
-      return made.ok && made.value.every((r) => r.added.length === 0 && r.removed.length === 0) ? { head: h.n, rel, evidence: new Set(), given: new Set() } : undefined;
-    }
-    return undefined;
-  };
-  for (const [i, w] of words.entries()) {
-    if (w.head !== undefined || w.rel !== undefined || hasCase.has(w.n) || marksItself(w)) continue;
-    // Nor is a pronoun that is a clitic (a lexeme with `on`) its verb's subject by agreement: es me baño, nos bañamos.
-    if (isClitic(w)) {
-      const found = byFrame(i);
-      if (found !== undefined) takes.set(w.n, [found]);
-      continue;
-    }
-    const pos = posOf(w);
-    const on = pos === undefined ? undefined : roles[pos]?.on;
-    if (on === undefined) continue;
-    const { or, ...first } = on;
-    const conditions: readonly MergeOn[] = [first, ...(or ?? []).map((c) => ({ ...c, at: c.at ?? on.at }) as MergeOn)];
-    for (const [j, h] of words.entries()) {
-      if (h === w) continue;
-      const side = i < j ? "before" : "after";
-      const hostPos = posOf(h);
-      const rels = [...new Set(conditions.filter((c) => c.rel !== undefined && (c.at === undefined || c.at === side) && (c.pos === undefined || (hostPos !== undefined && c.pos.some((p) => p === hostPos)))).map((c) => c.rel as string))];
-      for (const rel of rels) {
-        const dependent: PhraseWord = { n: w.n, lexemes: w.lexemes, head: h.n, rel };
-        const host: PhraseWord = { n: h.n, lexemes: h.lexemes };
-        const made = realisePhrase(lang, i < j ? [dependent, host] : [host, dependent], options);
-        if (!made.ok) continue;
-        const unchanged = made.value.every((r) => r.added.length === 0 && r.removed.length === 0);
-        // The evidence: a value the head marks for it that it could have had otherwise. A value its part of speech gives
-        // every word of it (a noun's third person) is no evidence: a pro-drop verb says it of a bare object too.
-        const mine = made.value.find((r) => r.n === w.n);
-        const chosen = mine?.host === undefined ? undefined : conditions[mine.host];
-        const given = new Set((mine?.phrase ?? []).filter((d) => d.by === "realises").map((d) => d.feature));
-        const evidence = new Set(Object.entries(chosen?.marks ?? {}).filter(([from]) => !given.has(from)).map(([, to]) => to));
-        // What the word brings itself for the relation (its case, `as`: grc's and bar's nominative) proves it beside a head
-        // that could leave such a word out; agreement alone does not, unless the word is one that may be left out itself.
-        const own = writtenOf(w);
-        const governed = Object.entries(chosen?.as ?? {});
-        const proven = (governed.length > 0 && governed.every(([f, v]) => fitsValue(own[f], v))) || chosen?.drop !== undefined || !dropsOnto(h, rel);
-        const marked = proven && !joinsBack(i, j) && made.value.some((r) => r.n === h.n && r.agrees.some((d) => d.by === "marks" && d.from === w.n && evidence.has(d.feature)));
-        // Government by lexeme proves it too: the head lists the word's base (`listed`, #97: yue 書 lists 本).
-        const listed = chosen?.listed !== undefined;
-        // A governed value the word has alone (grc μήτηρ's nominative) proves more than one it shares with others (the
-        // neuter παιδίον's Acc,Nom,Voc): it is counted with the evidence, to rank rivals.
-        const exact = governed.filter(([f, v]) => own[f] === v).map(([f]) => `as:${f}`);
-        if (unchanged && (listed || (marked && !filled.has(`${h.n} ${rel}`)))) takes.set(w.n, [...(takes.get(w.n) ?? []), { head: h.n, rel, evidence: marked ? new Set([...evidence, ...exact]) : new Set<string>(), given: new Set(Object.entries(chosen?.marks ?? {}).filter(([from]) => given.has(from)).map(([, to]) => to)) }]);
-        if (unchanged && listed && !marked) byList.add(`${w.n}>${h.n}:${rel}`);
-      }
-    }
-  }
-  // Arguments (ADR 0186): a word nothing above attaches stands in a slot of a head's frame it fits (its part of speech,
-  // its side) where the two merge unchanged: yue 雞 as 飲's object, uz olma as qimmat's subject. The frame is the evidence,
-  // as a head's list is; two heads, or two such words for one slot, settle nothing.
   // Whether word `i` merges onto word `j`, beside it, by a relation of its own part of speech that `test` takes.
   const ownOnto = (i: number, j: number, test: (rel: string) => boolean): boolean => {
     const w = words[i];
@@ -1138,20 +1123,9 @@ const searchHeads = (lang: CompiledLanguage, words: readonly PhraseWord[], optio
       if (c.rel === undefined || (c.pos === undefined && c.has === undefined && c.listed === undefined) || !test(c.rel) || (w.rel !== undefined && w.rel !== c.rel)) return false;
       const dependent: PhraseWord = { n: w.n, lexemes: w.lexemes, head: h.n, rel: c.rel };
       const host: PhraseWord = { n: h.n, lexemes: h.lexemes };
-      const made = realisePhrase(lang, i < j ? [dependent, host] : [host, dependent], options);
+      const made = realisePhrase(lang, pair(dependent, host, i < j), options);
       return made.ok && made.value.every((r) => r.added.length === 0 && r.removed.length === 0);
     });
-  };
-  // A pronoun merged onto a verb is its object (hbo וַיִּמְצָאֵהוּ, apc shefto), and no other word is: one that says it
-  // is no possessor (apc baddi) and no other case than the accusative (apc -li, to me).
-  const objects = new Set(words.flatMap((h) => (h.lexemes.some((l) => { const e = l.base === true ? undefined : lang.lexemes.get(lexemeId(l.lexeme)); return e?.pos === "PRON" && (e.realises?.["Person[obj]"] !== undefined || (posOf(h) === "VERB" && e.feats?.["Poss"] === undefined && (e.feats?.["Case"] ?? "Acc") === "Acc")); }) ? [`${h.n} obj`] : [])));
-  const taken = (head: number, rel: string): boolean => filled.has(`${head} ${rel}`) || [...takes.values()].some((ts) => ts.some((x) => x.head === head && x.rel === rel));
-  // Whether a word is marked as a clause's head, so no argument: it brings a value its part of speech gives a subject of
-  // its own accord (uz talabaman, a person), never a possessor's or a plural (akam, bolalar). Where the part of speech
-  // gives none, as above.
-  const headsClause = (w: PhraseWord): boolean => {
-    const gives = roles[posOf(w) ?? ""]?.realises;
-    return gives === undefined ? marksItself(w) : w.lexemes.some((l) => l.base !== true && Object.keys(lang.lexemes.get(lexemeId(l.lexeme))?.realises ?? {}).some((f) => gives[f] !== undefined));
   };
   const nominal = (w: PhraseWord): boolean => ["NOUN", "PROPN", "PRON"].includes(posOf(w) ?? "");
   // The adpositions word `i` stands with: those merged onto it (hbo בַּבֹּקֶר, apc عالبيت), and the one apart that takes it
@@ -1184,6 +1158,142 @@ const searchHeads = (lang: CompiledLanguage, words: readonly PhraseWord[], optio
       }
     }
     return out;
+  };
+  // A noun's owner right after it, by what the noun is written as (hbo the construct: שֵׁם יְהוָה), says whether it is
+  // definite: it is merged with it as its article is.
+  for (const [i, w] of words.entries()) {
+    const h = words[i - 1];
+    const on = roles[posOf(w) ?? ""]?.on;
+    if (h === undefined || on === undefined || w.apart === true || (w.head !== undefined && w.head !== h.n)) continue;
+    // One with a conjunction or a preposition of its own is another noun (apc khebz w jebne, bet bel jabal).
+    if (w.lexemes.some((l) => l.base !== true && ["CCONJ", "ADP"].includes(lang.lexemes.get(lexemeId(l.lexeme))?.pos ?? ""))) continue;
+    const { or, ...first } = on;
+    const written = { ...roles[posOf(h) ?? ""]?.default, ...writtenOf(h) };
+    const c = [first, ...(or ?? [])].find((x) => x.rel !== undefined && x.rel !== "nsubj" && x.brings !== undefined && x.has !== undefined && (x.at ?? on.at) === "after" && hasValues(written, x.has) && ownOnto(i, i - 1, (rel) => rel === x.rel));
+    if (c?.rel !== undefined) owners.set(h.n, { n: w.n, lexemes: w.lexemes, head: h.n, rel: c.rel });
+  }
+  // Whether what word i belongs to stands under word j as well: the two together are, and it alone is not (שֵׁם יְהוָה גָּדוֹל).
+  const belongs = (i: number, j: number, rel: string): boolean => {
+    const h = words[i - 1];
+    if (h === undefined || i - 1 === j || owners.get(h.n)?.n !== (words[i] as PhraseWord).n) return false;
+    if (belongs(i - 1, j, rel)) return true;
+    const made = realisePhrase(lang, pair({ n: h.n, lexemes: h.lexemes, head: (words[j] as PhraseWord).n, rel }, { n: (words[j] as PhraseWord).n, lexemes: (words[j] as PhraseWord).lexemes }, i - 1 < j), options);
+    return made.ok && made.value.every((r) => r.added.length === 0 && r.removed.length === 0);
+  };
+  // Whether word j is an adjective beside another noun than word i that it describes (hbo אָבִיו אִישׁ טוֹב, his father is a
+  // good man; apc hayde tene marra): it is said of that noun, and of no subject.
+  const describesOther = (i: number, j: number): boolean =>
+    posOf(words[j] as PhraseWord) === "ADJ" && [j - 1, j + 1].some((k) => k !== i && words[k] !== undefined && nominal(words[k] as PhraseWord) && (words[Math.max(j, k)] as PhraseWord).apart !== true && ownOnto(j, k, (rel) => rel === DESCRIBES));
+  const takes = new Map<number, { head: number; rel: string; evidence: ReadonlySet<string>; given: ReadonlySet<string> }[]>();
+  // Relations proven by a head's list alone (government by lexeme), which a stated word under that head contests.
+  const byList = new Set<string>();
+  const isClitic = (w: PhraseWord): boolean => {
+    const base = baseOf(w);
+    const entry = base === undefined ? undefined : lang.lexemes.get(lexemeId(base.lexeme));
+    return entry?.pos === "PRON" && entry.on !== undefined;
+  };
+  // A word with a preposition of its own is no head's subject (es Daniel va a ir con él: él is con's, not va's).
+  // A relation a head is marked for, or its frame's slot, is one word's: where the source states that word, no other takes it
+  // (hbo הָאָדָם מִתְהַלֵּךְ בַּגָּן, its subject stated: the garden is none; #30).
+  const filled = new Set(words.flatMap((d) => (d.head !== undefined && d.rel !== undefined ? [`${d.head} ${d.rel}`] : [])));
+  const hasCase = new Set(words.flatMap((d) => (d.rel === "case" && d.head !== undefined ? [d.head] : [])));
+  // So is one its preposition is written onto (hbo בַּבַּיִת), or opens with its article (apc Arabizi bel bet).
+  const prepositional = (w: PhraseWord): boolean => {
+    // One right before it, past what merges onto the word between them (es para la abuela).
+    const i = words.indexOf(w);
+    let k = i - 1;
+    while (words[k] !== undefined && posOf(words[k] as PhraseWord) !== "ADP" && !nominal(words[k] as PhraseWord) && (words[k + 1] as PhraseWord).apart !== true && ownOnto(k, i, (rel) => !["nsubj", "case"].includes(rel))) k -= 1;
+    const has = (d: PhraseWord): boolean => d.lexemes.some((l) => l.base !== true && lang.lexemes.get(lexemeId(l.lexeme))?.pos === "PRON");
+    if (words[k] !== undefined && posOf(words[k] as PhraseWord) === "ADP" && !has(words[k] as PhraseWord) && (words[k + 1] as PhraseWord).apart !== true && ownOnto(k, i, (rel) => rel === "case")) return true;
+    const opener = openers.get(w.n);
+    return (opener !== undefined && posOf(opener) === "ADP") || w.lexemes.some((l) => l.base !== true && lang.lexemes.get(lexemeId(l.lexeme))?.pos === "ADP");
+  };
+  // One of the lexemes that are a verb's own pronoun (`among`: es me levanto) stands under the nearest word of
+  // a part of speech that takes one, where its frame has that slot and the two merge unchanged; the frame is the
+  // evidence. One whose slot is filled is passed over (es se duerme se lo lleva), one with no such slot is not: its
+  // pronoun is an object (te congelaste. No te veo).
+  const byFrame = (i: number): { head: number; rel: string; evidence: ReadonlySet<string>; given: ReadonlySet<string> } | undefined => {
+    const w = words[i] as PhraseWord;
+    const id = lexemeId(baseOf(w)?.lexeme ?? "");
+    const role = roles[posOf(w) ?? ""]?.on;
+    const own = (role === undefined ? [] : [role, ...(role.or ?? [])]).filter((c) => c.rel !== undefined && c.among?.some((l) => lexemeId(l) === id) === true);
+    const rels = new Set(own.map((c) => c.rel as string));
+    if (rels.size === 0) return undefined;
+    const near = [...words.keys()].filter((j) => j !== i).sort((a, b) => Math.abs(a - i) - Math.abs(b - i) || b - a);
+    for (const j of near) {
+      const h = words[j] as PhraseWord;
+      if (!own.some((c) => c.pos === undefined || c.pos.some((p) => p === posOf(h)))) continue;
+      const frame = frameAs(lang, h) ?? {};
+      const rel = Object.keys(frame).find((r) => rels.has(r));
+      if (rel === undefined) return undefined;
+      if (filled.has(`${h.n} ${rel}`) || [...takes.values()].some((ts) => ts.some((t) => t.head === h.n && t.rel === rel))) continue;
+      const dependent: PhraseWord = { n: w.n, lexemes: w.lexemes, head: h.n, rel };
+      const host: PhraseWord = { n: h.n, lexemes: h.lexemes };
+      const made = realisePhrase(lang, pair(dependent, host, i < j), options);
+      return made.ok && made.value.every((r) => r.added.length === 0 && r.removed.length === 0) ? { head: h.n, rel, evidence: new Set(), given: new Set() } : undefined;
+    }
+    return undefined;
+  };
+  for (const [i, w] of words.entries()) {
+    if (w.head !== undefined || w.rel !== undefined || hasCase.has(w.n) || prepositional(w) || marksItself(w)) continue;
+    // Nor is a pronoun that is a clitic (a lexeme with `on`) its verb's subject by agreement: es me baño, nos bañamos.
+    if (isClitic(w)) {
+      const found = byFrame(i);
+      if (found !== undefined) takes.set(w.n, [found]);
+      continue;
+    }
+    const pos = posOf(w);
+    const on = pos === undefined ? undefined : roles[pos]?.on;
+    if (on === undefined) continue;
+    const { or, ...first } = on;
+    const conditions: readonly MergeOn[] = [first, ...(or ?? []).map((c) => ({ ...c, at: c.at ?? on.at }) as MergeOn)];
+    for (const [j, h] of words.entries()) {
+      if (h === w) continue;
+      const side = i < j ? "before" : "after";
+      const hostPos = posOf(h);
+      const rels = [...new Set(conditions.filter((c) => c.rel !== undefined && (c.at === undefined || c.at === side) && (c.pos === undefined || (hostPos !== undefined && c.pos.some((p) => p === hostPos)))).map((c) => c.rel as string))];
+      for (const rel of rels) {
+        if (rel === "nsubj" && (belongs(i, j, rel) || describesOther(i, j))) continue;
+        const dependent: PhraseWord = { n: w.n, lexemes: w.lexemes, head: h.n, rel };
+        const host: PhraseWord = { n: h.n, lexemes: h.lexemes };
+        const made = realisePhrase(lang, pair(dependent, host, i < j), options);
+        if (!made.ok) continue;
+        const unchanged = made.value.every((r) => r.added.length === 0 && r.removed.length === 0);
+        // The evidence: a value the head marks for it that it could have had otherwise. A value its part of speech gives
+        // every word of it (a noun's third person) is no evidence: a pro-drop verb says it of a bare object too.
+        const mine = made.value.find((r) => r.n === w.n);
+        const chosen = mine?.host === undefined ? undefined : conditions[mine.host];
+        const given = new Set((mine?.phrase ?? []).filter((d) => d.by === "realises").map((d) => d.feature));
+        const evidence = new Set(Object.entries(chosen?.marks ?? {}).filter(([from]) => !given.has(from)).map(([, to]) => to));
+        // What the word brings itself for the relation (its case, `as`: grc's and bar's nominative) proves it beside a head
+        // that could leave such a word out; agreement alone does not, unless the word is one that may be left out itself.
+        const own = writtenOf(w);
+        const governed = Object.entries(chosen?.as ?? {});
+        const proven = (governed.length > 0 && governed.every(([f, v]) => fitsValue(own[f], v))) || chosen?.drop !== undefined || !dropsOnto(h, rel);
+        const marked = proven && !joinsBack(i, j) && made.value.some((r) => r.n === h.n && r.agrees.some((d) => d.by === "marks" && d.from === w.n && evidence.has(d.feature)));
+        // Government by lexeme proves it too: the head lists the word's base (`listed`, #97: yue 書 lists 本).
+        const listed = chosen?.listed !== undefined;
+        // A governed value the word has alone (grc μήτηρ's nominative) proves more than one it shares with others (the
+        // neuter παιδίον's Acc,Nom,Voc): it is counted with the evidence, to rank rivals.
+        const exact = governed.filter(([f, v]) => own[f] === v).map(([f]) => `as:${f}`);
+        if (unchanged && (listed || (marked && !filled.has(`${h.n} ${rel}`)))) takes.set(w.n, [...(takes.get(w.n) ?? []), { head: h.n, rel, evidence: marked ? new Set([...evidence, ...exact]) : new Set<string>(), given: new Set(Object.entries(chosen?.marks ?? {}).filter(([from]) => given.has(from)).map(([, to]) => to)) }]);
+        if (unchanged && listed && !marked) byList.add(`${w.n}>${h.n}:${rel}`);
+      }
+    }
+  }
+  // Arguments (ADR 0186): a word nothing above attaches stands in a slot of a head's frame it fits (its part of speech,
+  // its side) where the two merge unchanged: yue 雞 as 飲's object, uz olma as qimmat's subject. The frame is the evidence,
+  // as a head's list is; two heads, or two such words for one slot, settle nothing.
+  // A pronoun merged onto a verb is its object (hbo וַיִּמְצָאֵהוּ, apc shefto), and no other word is: one that says it
+  // is no possessor (apc baddi) and no other case than the accusative (apc -li, to me).
+  const objects = new Set(words.flatMap((h) => (h.lexemes.some((l) => { const e = l.base === true ? undefined : lang.lexemes.get(lexemeId(l.lexeme)); return e?.pos === "PRON" && (e.realises?.["Person[obj]"] !== undefined || (posOf(h) === "VERB" && e.feats?.["Poss"] === undefined && (e.feats?.["Case"] ?? "Acc") === "Acc")); }) ? [`${h.n} obj`] : [])));
+  const taken = (head: number, rel: string): boolean => filled.has(`${head} ${rel}`) || [...takes.values()].some((ts) => ts.some((x) => x.head === head && x.rel === rel));
+  // Whether a word is marked as a clause's head, so no argument: it brings a value its part of speech gives a subject of
+  // its own accord (uz talabaman, a person), never a possessor's or a plural (akam, bolalar). Where the part of speech
+  // gives none, as above.
+  const headsClause = (w: PhraseWord): boolean => {
+    const gives = roles[posOf(w) ?? ""]?.realises;
+    return gives === undefined ? marksItself(w) : w.lexemes.some((l) => l.base !== true && Object.keys(lang.lexemes.get(lexemeId(l.lexeme))?.realises ?? {}).some((f) => gives[f] !== undefined));
   };
   // A slot says which adpositions its word may stand with (`case`), and what one standing without may be (`bare`: hbo an
   // object with no אֵת is indefinite, and a name is not, by its role); one that says neither takes a word that has none.
@@ -1263,7 +1373,7 @@ const searchHeads = (lang: CompiledLanguage, words: readonly PhraseWord[], optio
       const merges = (rel: string): boolean => {
         const dependent: PhraseWord = { n: w.n, lexemes: w.lexemes, head: h.n, rel };
         const host: PhraseWord = { n: h.n, lexemes: h.lexemes };
-        const made = realisePhrase(lang, i < j ? [dependent, host] : [host, dependent], options);
+        const made = realisePhrase(lang, pair(dependent, host, i < j), options);
         return made.ok && made.value.every((r) => r.added.length === 0 && r.removed.length === 0);
       };
       // A head that itself merges onto the word beside it is no predicate of it or of what stands past it (uz Bobur yaxshi
@@ -1442,7 +1552,13 @@ const searchHeads = (lang: CompiledLanguage, words: readonly PhraseWord[], optio
   }
   // The found relations together, over the words they join (a word no relation joins is no concern of theirs).
   const joined = new Set(found.flatMap((f) => [f.n, f.head]));
-  const whole = words.filter((w) => joined.has(w.n)).map((w) => {
+  const besides = new Map<number, PhraseWord>();
+  for (const f of joined) {
+    for (let n: number | undefined = f; n !== undefined; n = owners.get(n)?.n) for (const x of [openers.get(n), owners.get(n)]) if (x !== undefined && !joined.has(x.n)) besides.set(x.n, x);
+  }
+  const whole = words.filter((w) => joined.has(w.n) || besides.has(w.n)).map((w) => {
+    const beside = besides.get(w.n);
+    if (beside !== undefined) return beside;
     const f = found.find((x) => x.n === w.n);
     return f === undefined ? { n: w.n, lexemes: w.lexemes } : { ...w, head: f.head, rel: f.rel };
   });
@@ -1453,6 +1569,13 @@ const searchHeads = (lang: CompiledLanguage, words: readonly PhraseWord[], optio
     const others = across.get(f.n);
     return others === undefined ? f : { ...f, across: others };
   });
+  // The owner that makes a noun what its head asks for is found with it (apc bet Rami kbir: Rami the house's, or the house
+  // is not definite): one with no head of its own yet, where the others do not merge without it.
+  for (const x of besides.values()) {
+    const w = words.find((y) => y.n === x.n);
+    if (![...owners.values()].includes(x) || w?.head !== undefined || x.head === undefined || x.rel === undefined) continue;
+    if (!realisePhrase(lang, whole.map((y) => (y.n === x.n ? { n: y.n, lexemes: y.lexemes } : y)), options).ok) told.push({ n: x.n, head: x.head, rel: x.rel });
+  }
   return ok({ found: told.sort(byN), unsettled: markJoined(lang, words, unsettled.sort(byN)) });
 };
 

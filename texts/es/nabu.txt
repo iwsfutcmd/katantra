@@ -8879,7 +8879,7 @@ es-Latn/standard: {Ella} {está} {con} {su} {hermano}.
 
 # s.cf03.24
 es-Latn/standard: {El} {café} {es} {para} {ella}.
-= *el,masc,sg *café,sg *ser,pres,3sg para ella~3:nsubj
+= *el,masc,sg *café,sg *ser,pres,3sg para ella
 
 # s.cf03.25
 es-Latn/standard: {Nosotros} {tenemos} {una} {casa}.
@@ -11131,7 +11131,7 @@ es-Latn/standard: {El} {arroz} {está} {rico}.
 
 # s.cv03.66
 es-Latn/standard: {A} {él} {le} {gusta} {cocinar}.
-= a él~4:nsubj le *gustar,pres,3sg *cocinar,inf
+= a él le *gustar,pres,3sg *cocinar,inf
 
 # s.cv03.67
 es-Latn/standard: {Hoy} {nosotros} {comemos} {pollo}.

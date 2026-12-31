@@ -2745,6 +2745,9 @@
       "n": 1,
       "lexemes": [
        {
+        "lexeme": "lexeme:ha"
+       },
+       {
         "lexeme": "lexeme:ish",
         "base": true
        },
@@ -2777,7 +2780,7 @@
       "added": [],
       "removed": [],
       "realisation": {
-       "form": "אִ֫ישׁ"
+       "form": "הָ+אִ֫ישׁ"
       }
      },
      {
@@ -2790,7 +2793,7 @@
      }
     ]
    },
-   "note": "*ish,sg>2:nsubj *tov,ms."
+   "note": "ha,*ish,sg>2:nsubj *tov,ms."
   },
   {
    "id": "realise/hbo/phrase/adj-pred/ishah-sg",
@@ -2801,6 +2804,9 @@
      {
       "n": 1,
       "lexemes": [
+       {
+        "lexeme": "lexeme:ha"
+       },
        {
         "lexeme": "lexeme:ishah",
         "base": true
@@ -2834,7 +2840,7 @@
       "added": [],
       "removed": [],
       "realisation": {
-       "form": "אִשָּׁ֫ה"
+       "form": "הָ+אִשָּׁ֫ה"
       }
      },
      {
@@ -2851,7 +2857,7 @@
      }
     ]
    },
-   "note": "*ishah,sg>2:nsubj *tov,ms."
+   "note": "ha,*ishah,sg>2:nsubj *tov,ms."
   },
   {
    "id": "realise/hbo/phrase/adj-pred/ish-pl",
@@ -2862,6 +2868,9 @@
      {
       "n": 1,
       "lexemes": [
+       {
+        "lexeme": "lexeme:ha"
+       },
        {
         "lexeme": "lexeme:ish",
         "base": true
@@ -2895,7 +2904,7 @@
       "added": [],
       "removed": [],
       "realisation": {
-       "form": "אֲנָשִׁימ"
+       "form": "הָ+אֲנָשִׁ֫ימ"
       }
      },
      {
@@ -2912,7 +2921,7 @@
      }
     ]
    },
-   "note": "*ish,pl>2:nsubj *tov,ms."
+   "note": "ha,*ish,pl>2:nsubj *tov,ms."
   },
   {
    "id": "realise/hbo/phrase/amod/ish-sg",
@@ -4194,6 +4203,265 @@
     }
    },
    "note": "s.03.20: a participle whose subject is stated takes no other (#30)."
+  },
+  {
+   "id": "find-heads/hbo/ish-tov",
+   "op": "find-heads",
+   "args": {
+    "lang": "hbo",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ha"
+       },
+       {
+        "lexeme": "lexeme:ish",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:sg"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:tov",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:ms"
+       }
+      ]
+     }
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "found": [
+      {
+       "n": 1,
+       "head": 2,
+       "rel": "nsubj"
+      }
+     ],
+     "unsettled": []
+    }
+   },
+   "note": "ish-tov: a definite noun beside an adjective with no article: the subject (JM § 137, 138)."
+  },
+  {
+   "id": "find-heads/hbo/ish-tov-ind",
+   "op": "find-heads",
+   "args": {
+    "lang": "hbo",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ish",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:sg"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:tov",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:ms"
+       }
+      ]
+     }
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "found": [],
+     "unsettled": []
+    }
+   },
+   "note": "ish-tov-ind: a good man: an attribute, read off its place (`placeHeads`)."
+  },
+  {
+   "id": "find-heads/hbo/ish-ha-tov",
+   "op": "find-heads",
+   "args": {
+    "lang": "hbo",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ha"
+       },
+       {
+        "lexeme": "lexeme:ish",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:sg"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ha"
+       },
+       {
+        "lexeme": "lexeme:tov",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:ms"
+       }
+      ]
+     }
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "found": [],
+     "unsettled": []
+    }
+   },
+   "note": "ish-ha-tov: the article on both: an attribute."
+  },
+  {
+   "id": "find-heads/hbo/koach-gadol",
+   "op": "find-heads",
+   "args": {
+    "lang": "hbo",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:koach",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:sg.cons"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:yhwh"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:gadol",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:ms"
+       }
+      ]
+     }
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "found": [
+      {
+       "n": 1,
+       "head": 3,
+       "rel": "nsubj"
+      },
+      {
+       "n": 2,
+       "head": 1,
+       "rel": "nmod:poss"
+      }
+     ],
+     "unsettled": []
+    }
+   },
+   "note": "koach-gadol: a noun a name owns is definite: the subject, never its owner."
+  },
+  {
+   "id": "find-heads/hbo/av-ish-tov",
+   "op": "find-heads",
+   "args": {
+    "lang": "hbo",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:av",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:sg"
+       },
+       {
+        "lexeme": "lexeme:sfx-3ms"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ish",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:sg"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:tov",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:ms"
+       }
+      ]
+     }
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "found": [],
+     "unsettled": []
+    }
+   },
+   "note": "av-ish-tov: an adjective beside a noun it describes is said of no other."
   },
   {
    "id": "phrase-variants/hbo/atta-qatal",

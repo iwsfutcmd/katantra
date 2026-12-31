@@ -463,6 +463,9 @@
       "n": 1,
       "lexemes": [
        {
+        "lexeme": "lexeme:el"
+       },
+       {
         "lexeme": "lexeme:ebn",
         "base": true
        },
@@ -495,7 +498,7 @@
       "added": [],
       "removed": [],
       "realisation": {
-       "form": "إِبْن"
+       "form": "ا۟ل+إِبْن"
       }
      },
      {
@@ -508,7 +511,7 @@
      }
     ]
    },
-   "note": "*ebn,sg>2:nsubj *ra7,perf-3ms."
+   "note": "el,*ebn,sg>2:nsubj *ra7,perf-3ms."
   },
   {
    "id": "realise/apc/phrase/past/bent",
@@ -519,6 +522,9 @@
      {
       "n": 1,
       "lexemes": [
+       {
+        "lexeme": "lexeme:el"
+       },
        {
         "lexeme": "lexeme:bent",
         "base": true
@@ -552,7 +558,7 @@
       "added": [],
       "removed": [],
       "realisation": {
-       "form": "بِنْت"
+       "form": "ا۟ل+بِنْت"
       }
      },
      {
@@ -569,7 +575,7 @@
      }
     ]
    },
-   "note": "*bent,sg>2:nsubj *ra7,perf-3ms."
+   "note": "el,*bent,sg>2:nsubj *ra7,perf-3ms."
   },
   {
    "id": "realise/apc/phrase/past/wlad",
@@ -580,6 +586,9 @@
      {
       "n": 1,
       "lexemes": [
+       {
+        "lexeme": "lexeme:el"
+       },
        {
         "lexeme": "lexeme:wlad",
         "base": true
@@ -613,7 +622,7 @@
       "added": [],
       "removed": [],
       "realisation": {
-       "form": "وْلَاد"
+       "form": "ا۟ل+وْلَاد"
       }
      },
      {
@@ -630,7 +639,7 @@
      }
     ]
    },
-   "note": "*wlad,pl.noun>2:nsubj *ra7,perf-3ms."
+   "note": "el,*wlad,pl.noun>2:nsubj *ra7,perf-3ms."
   },
   {
    "id": "realise/apc/phrase/past/siyyara",
@@ -641,6 +650,9 @@
      {
       "n": 1,
       "lexemes": [
+       {
+        "lexeme": "lexeme:el"
+       },
        {
         "lexeme": "lexeme:siyyara",
         "base": true
@@ -674,7 +686,7 @@
       "added": [],
       "removed": [],
       "realisation": {
-       "form": "سِيَّارَ+ات"
+       "form": "ا۟ل۟+سِّيَّارَ+ات"
       }
      },
      {
@@ -691,7 +703,7 @@
      }
     ]
    },
-   "note": "*siyyara,pl.sound>2:nsubj *ra7,perf-3ms."
+   "note": "el,*siyyara,pl.sound>2:nsubj *ra7,perf-3ms."
   },
   {
    "id": "realise/apc/phrase/past/rami",
@@ -1263,6 +1275,9 @@
       "n": 1,
       "lexemes": [
        {
+        "lexeme": "lexeme:el"
+       },
+       {
         "lexeme": "lexeme:ebn",
         "base": true
        },
@@ -1301,7 +1316,7 @@
       "added": [],
       "removed": [],
       "realisation": {
-       "form": "إِبْن"
+       "form": "ا۟ل+إِبْن"
       }
      },
      {
@@ -1314,7 +1329,7 @@
      }
     ]
    },
-   "note": "*ebn,sg>2:nsubj ind,impf-3,*ra7,ms.verb."
+   "note": "el,*ebn,sg>2:nsubj ind,impf-3,*ra7,ms.verb."
   },
   {
    "id": "realise/apc/phrase/present/bent",
@@ -1325,6 +1340,9 @@
      {
       "n": 1,
       "lexemes": [
+       {
+        "lexeme": "lexeme:el"
+       },
        {
         "lexeme": "lexeme:bent",
         "base": true
@@ -1364,7 +1382,7 @@
       "added": [],
       "removed": [],
       "realisation": {
-       "form": "بِنْت"
+       "form": "ا۟ل+بِنْت"
       }
      },
      {
@@ -1382,7 +1400,7 @@
      }
     ]
    },
-   "note": "*bent,sg>2:nsubj ind,impf-3,*ra7,ms.verb."
+   "note": "el,*bent,sg>2:nsubj ind,impf-3,*ra7,ms.verb."
   },
   {
    "id": "realise/apc/phrase/present/wlad",
@@ -1393,6 +1411,9 @@
      {
       "n": 1,
       "lexemes": [
+       {
+        "lexeme": "lexeme:el"
+       },
        {
         "lexeme": "lexeme:wlad",
         "base": true
@@ -1432,7 +1453,7 @@
       "added": [],
       "removed": [],
       "realisation": {
-       "form": "وْلَاد"
+       "form": "ا۟ل+وْلَاد"
       }
      },
      {
@@ -1449,7 +1470,7 @@
      }
     ]
    },
-   "note": "*wlad,pl.noun>2:nsubj ind,impf-3,*ra7,ms.verb."
+   "note": "el,*wlad,pl.noun>2:nsubj ind,impf-3,*ra7,ms.verb."
   },
   {
    "id": "realise/apc/phrase/present/siyyara",
@@ -1460,6 +1481,9 @@
      {
       "n": 1,
       "lexemes": [
+       {
+        "lexeme": "lexeme:el"
+       },
        {
         "lexeme": "lexeme:siyyara",
         "base": true
@@ -1499,7 +1523,7 @@
       "added": [],
       "removed": [],
       "realisation": {
-       "form": "سِيَّارَ+ات"
+       "form": "ا۟ل۟+سِّيَّارَ+ات"
       }
      },
      {
@@ -1516,7 +1540,7 @@
      }
     ]
    },
-   "note": "*siyyara,pl.sound>2:nsubj ind,impf-3,*ra7,ms.verb."
+   "note": "el,*siyyara,pl.sound>2:nsubj ind,impf-3,*ra7,ms.verb."
   },
   {
    "id": "realise/apc/phrase/present/rami",
@@ -2059,6 +2083,9 @@
       "n": 1,
       "lexemes": [
        {
+        "lexeme": "lexeme:el"
+       },
+       {
         "lexeme": "lexeme:ebn",
         "base": true
        },
@@ -2094,7 +2121,7 @@
       "added": [],
       "removed": [],
       "realisation": {
-       "form": "إِبْن"
+       "form": "ا۟ل+إِبْن"
       }
      },
      {
@@ -2107,7 +2134,7 @@
      }
     ]
    },
-   "note": "*ebn,sg>2:nsubj *ra7,ptcp,ms."
+   "note": "el,*ebn,sg>2:nsubj *ra7,ptcp,ms."
   },
   {
    "id": "realise/apc/phrase/participle/bent",
@@ -2118,6 +2145,9 @@
      {
       "n": 1,
       "lexemes": [
+       {
+        "lexeme": "lexeme:el"
+       },
        {
         "lexeme": "lexeme:bent",
         "base": true
@@ -2154,7 +2184,7 @@
       "added": [],
       "removed": [],
       "realisation": {
-       "form": "بِنْت"
+       "form": "ا۟ل+بِنْت"
       }
      },
      {
@@ -2171,7 +2201,7 @@
      }
     ]
    },
-   "note": "*bent,sg>2:nsubj *ra7,ptcp,ms."
+   "note": "el,*bent,sg>2:nsubj *ra7,ptcp,ms."
   },
   {
    "id": "realise/apc/phrase/participle/wlad",
@@ -2182,6 +2212,9 @@
      {
       "n": 1,
       "lexemes": [
+       {
+        "lexeme": "lexeme:el"
+       },
        {
         "lexeme": "lexeme:wlad",
         "base": true
@@ -2218,7 +2251,7 @@
       "added": [],
       "removed": [],
       "realisation": {
-       "form": "وْلَاد"
+       "form": "ا۟ل+وْلَاد"
       }
      },
      {
@@ -2235,7 +2268,7 @@
      }
     ]
    },
-   "note": "*wlad,pl.noun>2:nsubj *ra7,ptcp,ms."
+   "note": "el,*wlad,pl.noun>2:nsubj *ra7,ptcp,ms."
   },
   {
    "id": "realise/apc/phrase/participle/siyyara",
@@ -2246,6 +2279,9 @@
      {
       "n": 1,
       "lexemes": [
+       {
+        "lexeme": "lexeme:el"
+       },
        {
         "lexeme": "lexeme:siyyara",
         "base": true
@@ -2282,7 +2318,7 @@
       "added": [],
       "removed": [],
       "realisation": {
-       "form": "سِيَّارَ+ات"
+       "form": "ا۟ل۟+سِّيَّارَ+ات"
       }
      },
      {
@@ -2299,7 +2335,7 @@
      }
     ]
    },
-   "note": "*siyyara,pl.sound>2:nsubj *ra7,ptcp,ms."
+   "note": "el,*siyyara,pl.sound>2:nsubj *ra7,ptcp,ms."
   },
   {
    "id": "realise/apc/phrase/participle/rami",
@@ -2815,6 +2851,9 @@
       "n": 1,
       "lexemes": [
        {
+        "lexeme": "lexeme:el"
+       },
+       {
         "lexeme": "lexeme:ebn",
         "base": true
        },
@@ -2847,7 +2886,7 @@
       "added": [],
       "removed": [],
       "realisation": {
-       "form": "إِبْن"
+       "form": "ا۟ل+إِبْن"
       }
      },
      {
@@ -2860,7 +2899,7 @@
      }
     ]
    },
-   "note": "*ebn,sg>2:nsubj *mni7,ms."
+   "note": "el,*ebn,sg>2:nsubj *mni7,ms."
   },
   {
    "id": "realise/apc/phrase/predicate/bent",
@@ -2871,6 +2910,9 @@
      {
       "n": 1,
       "lexemes": [
+       {
+        "lexeme": "lexeme:el"
+       },
        {
         "lexeme": "lexeme:bent",
         "base": true
@@ -2904,7 +2946,7 @@
       "added": [],
       "removed": [],
       "realisation": {
-       "form": "بِنْت"
+       "form": "ا۟ل+بِنْت"
       }
      },
      {
@@ -2921,7 +2963,7 @@
      }
     ]
    },
-   "note": "*bent,sg>2:nsubj *mni7,ms."
+   "note": "el,*bent,sg>2:nsubj *mni7,ms."
   },
   {
    "id": "realise/apc/phrase/predicate/wlad",
@@ -2932,6 +2974,9 @@
      {
       "n": 1,
       "lexemes": [
+       {
+        "lexeme": "lexeme:el"
+       },
        {
         "lexeme": "lexeme:wlad",
         "base": true
@@ -2965,7 +3010,7 @@
       "added": [],
       "removed": [],
       "realisation": {
-       "form": "وْلَاد"
+       "form": "ا۟ل+وْلَاد"
       }
      },
      {
@@ -2982,7 +3027,7 @@
      }
     ]
    },
-   "note": "*wlad,pl.noun>2:nsubj *mni7,ms."
+   "note": "el,*wlad,pl.noun>2:nsubj *mni7,ms."
   },
   {
    "id": "realise/apc/phrase/predicate/siyyara",
@@ -2993,6 +3038,9 @@
      {
       "n": 1,
       "lexemes": [
+       {
+        "lexeme": "lexeme:el"
+       },
        {
         "lexeme": "lexeme:siyyara",
         "base": true
@@ -3026,7 +3074,7 @@
       "added": [],
       "removed": [],
       "realisation": {
-       "form": "سِيَّارَ+ات"
+       "form": "ا۟ل۟+سِّيَّارَ+ات"
       }
      },
      {
@@ -3043,7 +3091,7 @@
      }
     ]
    },
-   "note": "*siyyara,pl.sound>2:nsubj *mni7,ms."
+   "note": "el,*siyyara,pl.sound>2:nsubj *mni7,ms."
   },
   {
    "id": "realise/apc/phrase/predicate/rami",
@@ -4995,7 +5043,7 @@
      "unsettled": []
     }
    },
-   "note": "bet-kbir: a noun and an adjective that could head each other: neither is found."
+   "note": "bet-kbir: a big house: a noun nothing makes definite is no subject of an adjective, and an attribute is read off its place (`placeHeads`)."
   },
   {
    "id": "find-heads/apc/ebn-ra7",
@@ -5239,6 +5287,385 @@
     }
    },
    "note": "el-bet-el-kbir: the article on both: an attribute, or a definite predicate (the house is the big one): neither is found."
+  },
+  {
+   "id": "find-heads/apc/el-apart",
+   "op": "find-heads",
+   "args": {
+    "lang": "apc",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:el"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:bet",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:sg"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:kbir",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:ms"
+       }
+      ]
+     }
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "found": [
+      {
+       "n": 2,
+       "head": 3,
+       "rel": "nsubj"
+      }
+     ],
+     "unsettled": []
+    }
+   },
+   "note": "el-apart: the article a word apart (Arabizi): the noun it stands before is as definite."
+  },
+  {
+   "id": "find-heads/apc/el-apart-both",
+   "op": "find-heads",
+   "args": {
+    "lang": "apc",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:el"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:bet",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:sg"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:el"
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:kbir",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:ms"
+       }
+      ]
+     }
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "found": [],
+     "unsettled": []
+    }
+   },
+   "note": "el-apart-both: the same on both: an attribute."
+  },
+  {
+   "id": "find-heads/apc/poss-kbir",
+   "op": "find-heads",
+   "args": {
+    "lang": "apc",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:bet",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:sg"
+       },
+       {
+        "lexeme": "lexeme:poss-1pl"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:2arib",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:ms"
+       }
+      ]
+     }
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "found": [
+      {
+       "n": 1,
+       "head": 2,
+       "rel": "nsubj"
+      }
+     ],
+     "unsettled": []
+    }
+   },
+   "note": "poss-kbir: a noun with its owner's suffix is definite: the subject."
+  },
+  {
+   "id": "find-heads/apc/name-owner",
+   "op": "find-heads",
+   "args": {
+    "lang": "apc",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:bet",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:sg"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:rami"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:kbir",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:ms"
+       }
+      ]
+     }
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "found": [
+      {
+       "n": 1,
+       "head": 3,
+       "rel": "nsubj"
+      },
+      {
+       "n": 2,
+       "head": 1,
+       "rel": "nmod:poss"
+      }
+     ],
+     "unsettled": []
+    }
+   },
+   "note": "name-owner: a noun a name owns is definite: the subject, never the name."
+  },
+  {
+   "id": "find-heads/apc/ordinal",
+   "op": "find-heads",
+   "args": {
+    "lang": "apc",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:tene",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:ms"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:marra",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:sg"
+       }
+      ]
+     }
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "found": [],
+     "unsettled": []
+    }
+   },
+   "note": "ordinal: an ordinal before its noun: no predicate."
+  },
+  {
+   "id": "find-heads/apc/two-nouns",
+   "op": "find-heads",
+   "args": {
+    "lang": "apc",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:hayda"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:zalame",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:sg"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:7elo",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:ms"
+       }
+      ]
+     }
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "found": [],
+     "unsettled": []
+    }
+   },
+   "note": "two-nouns: an adjective right after a noun nothing makes definite describes it, and is said of no other word."
+  },
+  {
+   "id": "find-heads/apc/preposition",
+   "op": "find-heads",
+   "args": {
+    "lang": "apc",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ana"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:fadi",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:ms"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:ba3d"
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:el"
+       },
+       {
+        "lexeme": "lexeme:dohr",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:sg"
+       }
+      ]
+     }
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "found": [],
+     "unsettled": []
+    }
+   },
+   "note": "preposition: a noun after a preposition is no subject."
   },
   {
    "id": "phrase-variants/apc/drop-past",

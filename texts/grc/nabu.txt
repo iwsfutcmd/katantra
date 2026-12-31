@@ -3303,7 +3303,7 @@ grc-Grek/polytonic: {ἐπὶ} {τὸ} {ὄρος} {ἀνέβης};
 
 # s.10.90
 grc-Grek/polytonic: {ὁ} {Ἱπποκράτης} {ἐπὶ} {τὸ} {ὄρος} {ἀνέβη}.
-= *ho,ms.nom *hippokrates,nom.sg~6:nsubj epi *ho,ns.dir *oros,dir.sg *anabaino,aor,3sg.past
+= *ho,ms.nom *hippokrates,nom.sg~6:nsubj epi *ho,ns.dir *oros,dir.sg~6:obl *anabaino,aor,3sg.past
 
 # s.10.91
 grc-Grek/polytonic: {οἱ} {στρατιῶται} {ἐπὶ} {τὸ} {ὄρος} {ἀνέβησαν}.

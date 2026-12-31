@@ -163,6 +163,10 @@ export type Unmarked = readonly {
  */
 export type UdFeatures1 = Readonly<Record<string, string>>;
 /**
+ * A word's lexical features as Universal Dependencies spells them, feature name to value (ADR 0132): NounType Clf for a classifier, PronType Dem, PartType Mod. Inflection is not here: it is the token's form signature. A word question offers only words with the answer's features, exactly.
+ */
+export type UdFeatures2 = Readonly<Record<string, string>>;
+/**
  * In a phrase, with `agrees`: the lexemes that are, between them, the one word that stands here, each written for some values of what it agrees in (es me, te, nos and se, a reflexive verb's pronoun). Only one of them merges here. A value one of them has must be the one it agrees with; a feature it has no value of says nothing (es se: the third person, one or several). Where a swap changes what it agrees with (`swapsAt`, `putsAt`), the first of them that fits takes its place: tú te levantas, él se levanta. `findHeads` finds one under the nearest word of these parts of speech, where its `frame` has a slot of this relation.
  *
  * @minItems 1
@@ -174,7 +178,7 @@ export type Among = readonly LexemeId[];
 /**
  * A word's lexical features as Universal Dependencies spells them, feature name to value (ADR 0132): NounType Clf for a classifier, PronType Dem, PartType Mod. Inflection is not here: it is the token's form signature. A word question offers only words with the answer's features, exactly.
  */
-export type UdFeatures2 = Readonly<Record<string, string>>;
+export type UdFeatures3 = Readonly<Record<string, string>>;
 /**
  * In a phrase, only a word whose own base is of this semantic class (its lexicon `semantic`, language.yaml `semanticClasses`, ADR 0186): read off the word that merges, never its host (the owner on #453, 2026-12-20: es familia and sk rodina, nouns of the semantic class `group`, keep their own number as a predicate). Another word is refused this host.
  */
@@ -186,7 +190,7 @@ export type Slug2 = string;
 /**
  * A word's lexical features as Universal Dependencies spells them, feature name to value (ADR 0132): NounType Clf for a classifier, PronType Dem, PartType Mod. Inflection is not here: it is the token's form signature. A word question offers only words with the answer's features, exactly.
  */
-export type UdFeatures3 = Readonly<Record<string, string>>;
+export type UdFeatures4 = Readonly<Record<string, string>>;
 /**
  * The part an argument plays in what its head says (ADR 0190): UD has no roles, so these are named as VerbNet names them, a small set. agent: who does it; patient: what it is done to or changes; theme: what moves, is somewhere, or is described; experiencer: who feels, perceives or knows; stimulus: what is felt or perceived; recipient: who is given or told; beneficiary: for whom; instrument: with what; location: where; source: from where; goal: to where. A predicate noun plays none: it is what is said, not an argument.
  *
@@ -229,15 +233,15 @@ export type Label = string;
 /**
  * A word's lexical features as Universal Dependencies spells them, feature name to value (ADR 0132): NounType Clf for a classifier, PronType Dem, PartType Mod. Inflection is not here: it is the token's form signature. A word question offers only words with the answer's features, exactly.
  */
-export type UdFeatures4 = Readonly<Record<string, string>>;
-/**
- * A word's lexical features as Universal Dependencies spells them, feature name to value (ADR 0132): NounType Clf for a classifier, PronType Dem, PartType Mod. Inflection is not here: it is the token's form signature. A word question offers only words with the answer's features, exactly.
- */
 export type UdFeatures5 = Readonly<Record<string, string>>;
 /**
  * A word's lexical features as Universal Dependencies spells them, feature name to value (ADR 0132): NounType Clf for a classifier, PronType Dem, PartType Mod. Inflection is not here: it is the token's form signature. A word question offers only words with the answer's features, exactly.
  */
 export type UdFeatures6 = Readonly<Record<string, string>>;
+/**
+ * A word's lexical features as Universal Dependencies spells them, feature name to value (ADR 0132): NounType Clf for a classifier, PronType Dem, PartType Mod. Inflection is not here: it is the token's form signature. A word question offers only words with the answer's features, exactly.
+ */
+export type UdFeatures7 = Readonly<Record<string, string>>;
 /**
  * It belongs to this class of its language.
  */
@@ -249,11 +253,11 @@ export type Slug4 = string;
 /**
  * A word's lexical features as Universal Dependencies spells them, feature name to value (ADR 0132): NounType Clf for a classifier, PronType Dem, PartType Mod. Inflection is not here: it is the token's form signature. A word question offers only words with the answer's features, exactly.
  */
-export type UdFeatures7 = Readonly<Record<string, string>>;
+export type UdFeatures8 = Readonly<Record<string, string>>;
 /**
  * A word's lexical features as Universal Dependencies spells them, feature name to value (ADR 0132): NounType Clf for a classifier, PronType Dem, PartType Mod. Inflection is not here: it is the token's form signature. A word question offers only words with the answer's features, exactly.
  */
-export type UdFeatures8 = Readonly<Record<string, string>>;
+export type UdFeatures9 = Readonly<Record<string, string>>;
 /**
  * Of a token: it stands in this context, which changes how it is said or written and is no feature value (hbo: `pause` and `nesiga`, as its `context` says; `bound`, joined to the next word by a maqaf). Read by a rewrite's `when`.
  */
@@ -261,7 +265,7 @@ export type Slug5 = string;
 /**
  * A word's lexical features as Universal Dependencies spells them, feature name to value (ADR 0132): NounType Clf for a classifier, PronType Dem, PartType Mod. Inflection is not here: it is the token's form signature. A word question offers only words with the answer's features, exactly.
  */
-export type UdFeatures9 = Readonly<Record<string, string>>;
+export type UdFeatures10 = Readonly<Record<string, string>>;
 /**
  * The token's context it holds in, as a rewrite's `when` reads it (hbo's pausal stems: the vowel before a vowel ending kept, JM § 32d); more specific than a template without one.
  */
@@ -318,7 +322,7 @@ export type Context = string | readonly string[];
 /**
  * A word's lexical features as Universal Dependencies spells them, feature name to value (ADR 0132): NounType Clf for a classifier, PronType Dem, PartType Mod. Inflection is not here: it is the token's form signature. A word question offers only words with the answer's features, exactly.
  */
-export type UdFeatures10 = Readonly<Record<string, string>>;
+export type UdFeatures11 = Readonly<Record<string, string>>;
 /**
  * A word's part of speech: a Universal Dependencies UPOS tag (ADR 0132). A word question offers only words of the answer's part of speech.
  */
@@ -343,7 +347,7 @@ export type PartOfSpeech1 =
 /**
  * A word's lexical features as Universal Dependencies spells them, feature name to value (ADR 0132): NounType Clf for a classifier, PronType Dem, PartType Mod. Inflection is not here: it is the token's form signature. A word question offers only words with the answer's features, exactly.
  */
-export type UdFeatures11 = Readonly<Record<string, string>>;
+export type UdFeatures12 = Readonly<Record<string, string>>;
 /**
  * A word's part of speech: a Universal Dependencies UPOS tag (ADR 0132). A word question offers only words of the answer's part of speech.
  */
@@ -368,7 +372,7 @@ export type PartOfSpeech2 =
 /**
  * A word's lexical features as Universal Dependencies spells them, feature name to value (ADR 0132): NounType Clf for a classifier, PronType Dem, PartType Mod. Inflection is not here: it is the token's form signature. A word question offers only words with the answer's features, exactly.
  */
-export type UdFeatures12 = Readonly<Record<string, string>>;
+export type UdFeatures13 = Readonly<Record<string, string>>;
 /**
  * A lexeme's one lexical form (ADR 0145): in its own script, fully specified, every spelling and the phonemes projected from it. Its shape depends on the kind of lexeme: a string in the language's notation (Nabu's docs/lexical-forms/<lang>.md); a base's radicals, Form and vowels; a pattern's templates; a listed item's parts; a logograph with what picks its reading.
  *
@@ -379,7 +383,7 @@ export type LexicalForm = string | RadicalForm | VowelForm | PatternForm | Logog
 /**
  * A word's lexical features as Universal Dependencies spells them, feature name to value (ADR 0132): NounType Clf for a classifier, PronType Dem, PartType Mod. Inflection is not here: it is the token's form signature. A word question offers only words with the answer's features, exactly.
  */
-export type UdFeatures13 = Readonly<Record<string, string>>;
+export type UdFeatures14 = Readonly<Record<string, string>>;
 /**
  * It holds only of a token that stands in this context (its `context`: hbo pause), as a stem template's `context` does; listed before the allomorph used elsewhere, it is chosen there first. hbo הִנֵּ- before -nî in pause, הִנְ- elsewhere (JM § 102k).
  */
@@ -387,11 +391,11 @@ export type Slug7 = string;
 /**
  * A word's lexical features as Universal Dependencies spells them, feature name to value (ADR 0132): NounType Clf for a classifier, PronType Dem, PartType Mod. Inflection is not here: it is the token's form signature. A word question offers only words with the answer's features, exactly.
  */
-export type UdFeatures14 = Readonly<Record<string, string>>;
+export type UdFeatures15 = Readonly<Record<string, string>>;
 /**
  * A word's lexical features as Universal Dependencies spells them, feature name to value (ADR 0132): NounType Clf for a classifier, PronType Dem, PartType Mod. Inflection is not here: it is the token's form signature. A word question offers only words with the answer's features, exactly.
  */
-export type UdFeatures15 = Readonly<Record<string, string>>;
+export type UdFeatures16 = Readonly<Record<string, string>>;
 /**
  * The part an argument plays in what its head says (ADR 0190): UD has no roles, so these are named as VerbNet names them, a small set. agent: who does it; patient: what it is done to or changes; theme: what moves, is somewhere, or is described; experiencer: who feels, perceives or knows; stimulus: what is felt or perceived; recipient: who is given or told; beneficiary: for whom; instrument: with what; location: where; source: from where; goal: to where. A predicate noun plays none: it is what is said, not an argument.
  */
@@ -722,6 +726,7 @@ export interface MergeOn {
   readonly pos?: readonly PartOfSpeech[];
   readonly before?: BeforeWord;
   readonly has?: UdFeatures1;
+  readonly own?: UdFeatures2;
   /**
    * Features the word ends up with some value for, from its base or its other lexemes, whatever the value (arb's mood with a number ending: needs Number). None yet, the word still needs it.
    *
@@ -763,6 +768,7 @@ export interface MergeOn {
      */
     readonly pos?: readonly PartOfSpeech[];
     readonly before?: BeforeWord;
+    readonly own?: UdFeatures;
     readonly has?: UdFeatures;
     /**
      * @minItems 1
@@ -808,7 +814,7 @@ export interface MergeOn {
    * A Universal Dependencies relation, with its subtype where it has one: det, case, nsubj, obl, nmod:poss.
    */
   readonly controller?: string;
-  readonly opens?: UdFeatures2;
+  readonly opens?: UdFeatures3;
   readonly among?: Among;
   /**
    * In a phrase, with `rel` and `controller`: a head these conditions hold of, read with its dependent by `controller`, must have a word by this relation (ADR 0188: sk's -l form with a first or second person subject takes its auxiliary, ja som bola, never ja bola; a third person none). As a verb frame's `required` slot, but asked by what the head and its subject are, not by the head's lexeme. Says nothing where the head has no dependent by `controller` (a subject left out).
@@ -826,7 +832,7 @@ export interface MergeOn {
    * In a phrase, the host's base lists this word's base under this key of its lexicon entry (government by lexeme, the owner on #97: a yue classifier merges onto a noun that lists it under `classifiers`). Another word is refused.
    */
   readonly listed?: "classifiers";
-  readonly as?: UdFeatures3;
+  readonly as?: UdFeatures4;
   /**
    * In a phrase, features of which the word's own value, where it has one, must be its host's: it is given none (es al and del, written with a masculine singular article: al parque, never al casa; a and en, which have no gender, say nothing of it).
    *
@@ -1159,7 +1165,7 @@ export interface LanguageDeclaration {
  * via the `definition` "Alternation".
  */
 export interface Alternation {
-  readonly has?: UdFeatures4;
+  readonly has?: UdFeatures5;
   /**
    * Lexemes merged onto the head, any one of them (jv -aké, -i: who it is done for is the object).
    *
@@ -1205,8 +1211,8 @@ export interface RoleRule {
    * @minItems 1
    */
   readonly with?: readonly UdRelation[];
-  readonly as?: UdFeatures5;
-  readonly has?: UdFeatures6;
+  readonly as?: UdFeatures6;
+  readonly has?: UdFeatures7;
   readonly role: ThetaRole;
 }
 /**
@@ -1294,7 +1300,7 @@ export interface Condition {
    * For an allomorph's `before`: `startsIn`, `endsIn`, `starts` and `ends` read the next word as written, never the rest of its token, so it holds only at the token's end (hbo מָה, מֶה, מַה by the letter after it: JM § 37c). Without it they read the rest of the token alone.
    */
   readonly nextWord?: true;
-  readonly feats?: UdFeatures7;
+  readonly feats?: UdFeatures8;
   /**
    * Of an allomorph or a rewrite: the token writes each of these lexemes (ADR 0158: a rule where lexemes meet). arb's article loses its alif after li-.
    *
@@ -1307,7 +1313,7 @@ export interface Condition {
    * @minItems 1
    */
   readonly notWith?: readonly LexemeId[];
-  readonly own?: UdFeatures8;
+  readonly own?: UdFeatures9;
   readonly context?: Slug5;
 }
 /**
@@ -1540,7 +1546,7 @@ export interface Stem {
   readonly vowels?: {
     readonly [k: string]: string;
   };
-  readonly feats?: UdFeatures9;
+  readonly feats?: UdFeatures10;
   /**
    * Features the word must have no value for (hbo's imperfect before an object suffix: no tense, so never the weqatal, whose aspect it shares).
    *
@@ -1680,7 +1686,7 @@ export interface Condition1 {
    * For an allomorph's `before`: `startsIn`, `endsIn`, `starts` and `ends` read the next word as written, never the rest of its token, so it holds only at the token's end (hbo מָה, מֶה, מַה by the letter after it: JM § 37c). Without it they read the rest of the token alone.
    */
   readonly nextWord?: true;
-  readonly feats?: UdFeatures7;
+  readonly feats?: UdFeatures8;
   /**
    * Of an allomorph or a rewrite: the token writes each of these lexemes (ADR 0158: a rule where lexemes meet). arb's article loses its alif after li-.
    *
@@ -1693,7 +1699,7 @@ export interface Condition1 {
    * @minItems 1
    */
   readonly notWith?: readonly LexemeId[];
-  readonly own?: UdFeatures8;
+  readonly own?: UdFeatures9;
   readonly context?: Slug5;
 }
 /**
@@ -1746,7 +1752,7 @@ export interface PhraseRole {
  * via the `definition` "Bare".
  */
 export interface Bare {
-  readonly where?: UdFeatures10;
+  readonly where?: UdFeatures11;
   /**
    * What determines it: a word that depends on it by `rel`, with the values of `has` where stated (es al and del, prepositions that hold the article: `case` with a Number of its own; bar afn, which writes the article beside its preposition: a Number one of its lexemes brings), and not of the semantic class `notSemantic` (es mucho says how much, and leaves the noun as bare as it was: mucho café, never mucho sillón). A word before it that states no head counts too where its part of speech merges by `rel` and only words that agree with it stand between. Unstated, nothing does: a name is bare whatever stands beside it.
    *
@@ -1806,7 +1812,7 @@ export interface Provenance1 {
 export interface Lexeme {
   readonly id: LexemeId;
   readonly pos?: PartOfSpeech1;
-  readonly realises?: UdFeatures11;
+  readonly realises?: UdFeatures12;
   readonly head?: FunctionHead;
   readonly on?: MergeOn;
   /**
@@ -1814,7 +1820,7 @@ export interface Lexeme {
    */
   readonly requires?: readonly string[];
   readonly selects?: StemChoice;
-  readonly feats?: UdFeatures12;
+  readonly feats?: UdFeatures13;
   /**
    * Features its language declares lexical for its category that this lexeme's tokens choose instead: hermano, whose tokens are masculine or feminine. By ADR 0145 a noun's feminine is a derivative, and a lexeme of its own where it is listed; until that is decided for a lexeme, the value stays on its tokens, and the entry says so here.
    *
@@ -1846,7 +1852,7 @@ export interface Lexeme {
    * @minItems 1
    */
   readonly cells?: readonly UdFeatures[];
-  readonly citation?: UdFeatures13;
+  readonly citation?: UdFeatures14;
   /**
    * The forms and stems no rule gives yet (ADR 0145): each listed or pinned.
    *
@@ -2173,7 +2179,7 @@ export interface Condition2 {
    * For an allomorph's `before`: `startsIn`, `endsIn`, `starts` and `ends` read the next word as written, never the rest of its token, so it holds only at the token's end (hbo מָה, מֶה, מַה by the letter after it: JM § 37c). Without it they read the rest of the token alone.
    */
   readonly nextWord?: true;
-  readonly feats?: UdFeatures7;
+  readonly feats?: UdFeatures8;
   /**
    * Of an allomorph or a rewrite: the token writes each of these lexemes (ADR 0158: a rule where lexemes meet). arb's article loses its alif after li-.
    *
@@ -2186,7 +2192,7 @@ export interface Condition2 {
    * @minItems 1
    */
   readonly notWith?: readonly LexemeId[];
-  readonly own?: UdFeatures8;
+  readonly own?: UdFeatures9;
   readonly context?: Slug5;
 }
 /**
@@ -2216,7 +2222,7 @@ export interface Condition3 {
    * For an allomorph's `before`: `startsIn`, `endsIn`, `starts` and `ends` read the next word as written, never the rest of its token, so it holds only at the token's end (hbo מָה, מֶה, מַה by the letter after it: JM § 37c). Without it they read the rest of the token alone.
    */
   readonly nextWord?: true;
-  readonly feats?: UdFeatures7;
+  readonly feats?: UdFeatures8;
   /**
    * Of an allomorph or a rewrite: the token writes each of these lexemes (ADR 0158: a rule where lexemes meet). arb's article loses its alif after li-.
    *
@@ -2229,7 +2235,7 @@ export interface Condition3 {
    * @minItems 1
    */
   readonly notWith?: readonly LexemeId[];
-  readonly own?: UdFeatures8;
+  readonly own?: UdFeatures9;
   readonly context?: Slug5;
 }
 /**
@@ -2256,14 +2262,14 @@ export interface FrameSlot {
    * Where it stands, before or after its head; absent, either.
    */
   readonly at?: "before" | "after";
-  readonly has?: UdFeatures14;
+  readonly has?: UdFeatures15;
   /**
    * Features the word in it must have no value of its own for.
    *
    * @minItems 1
    */
   readonly lacks?: readonly string[];
-  readonly as?: UdFeatures15;
+  readonly as?: UdFeatures16;
   /**
    * A Universal Dependencies relation, with its subtype where it has one: det, case, nsubj, obl, nmod:poss.
    */

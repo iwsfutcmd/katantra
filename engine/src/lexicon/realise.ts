@@ -139,6 +139,8 @@ export type RealiseError =
       readonly lexeme: string;
       readonly pos?: readonly string[];
       readonly has?: UdFeatures;
+      /** Values the word lacks of itself (a phrase's `own`). */
+      readonly own?: UdFeatures;
       readonly at?: "before" | "after";
       /** In a phrase: what the word right after it is not (`before`: es del alma, never del casa). */
       readonly before?: { readonly pos?: string | undefined; readonly class?: string | undefined };

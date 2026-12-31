@@ -1266,6 +1266,7 @@ lexemes:
   form: "جِبْن\u065cة"
 - id: lexeme:jeddo
   pos: NOUN
+  feats: {Definite: Def}  # as a name, with no article: jeddo kbir, grandpa is old. REVIEW
   gloss: {en: grandpa}
   semantic: [person]
   form: "جِدُّو"
@@ -2166,8 +2167,8 @@ lexemes:
 - id: lexeme:poss-1pl
   pos: PRON
   realises: {'Number[psor]': Plur, 'Person[psor]': '1'}
-  'on': {at: after, complete: true}
-  feats: {Number: Plur, Person: '1', Poss: 'Yes', PronType: Prs}
+  'on': {brings: [Definite], at: after, complete: true}
+  feats: {Definite: Def, Number: Plur, Person: '1', Poss: 'Yes', PronType: Prs}
   gloss: {en: '-na: our'}
   notes: {en: 'betna: our house. Arabic script: نا joined to the noun (بيتنا).'}
   allomorphs:
@@ -2175,8 +2176,8 @@ lexemes:
 - id: lexeme:poss-1sg
   pos: PRON
   realises: {'Number[psor]': Sing, 'Person[psor]': '1'}
-  'on': {at: after, complete: true}
-  feats: {Number: Sing, Person: '1', Poss: 'Yes', PronType: Prs}
+  'on': {brings: [Definite], at: after, complete: true}
+  feats: {Definite: Def, Number: Sing, Person: '1', Poss: 'Yes', PronType: Prs}
   gloss: {en: '-i: my (ending on a noun)'}
   notes: {en: 'Arabic script: ي joined to the noun (بيّي). Often heard and typed -e: bayye, emme.'}
   allomorphs:
@@ -2184,8 +2185,8 @@ lexemes:
 - id: lexeme:poss-2fs
   pos: PRON
   realises: {'Gender[psor]': Fem, 'Number[psor]': Sing, 'Person[psor]': '2'}
-  'on': {at: after, complete: true}
-  feats: {Gender: Fem, Number: Sing, Person: '2', Poss: 'Yes', PronType: Prs}
+  'on': {brings: [Definite], at: after, complete: true}
+  feats: {Definite: Def, Gender: Fem, Number: Sing, Person: '2', Poss: 'Yes', PronType: Prs}
   gloss: {en: '-ik: your (to a woman)'}
   notes: {en: 'Arabic script: the same ك as -ak, so كيفك reads kifak to a man and kifik to a woman.'}
   allomorphs:
@@ -2195,8 +2196,8 @@ lexemes:
 - id: lexeme:poss-2ms
   pos: PRON
   realises: {'Gender[psor]': Masc, 'Number[psor]': Sing, 'Person[psor]': '2'}
-  'on': {at: after, complete: true}
-  feats: {Gender: Masc, Number: Sing, Person: '2', Poss: 'Yes', PronType: Prs}
+  'on': {brings: [Definite], at: after, complete: true}
+  feats: {Definite: Def, Gender: Masc, Number: Sing, Person: '2', Poss: 'Yes', PronType: Prs}
   gloss: {en: '-ak: your (to a man)'}
   notes: {en: 'Arabic script: ك joined to the noun (بيّك). To a woman: -ik, written with the same ك.'}
   allomorphs:
@@ -2205,8 +2206,8 @@ lexemes:
 - id: lexeme:poss-2pl
   pos: PRON
   realises: {'Number[psor]': Plur, 'Person[psor]': '2'}
-  'on': {at: after, complete: true}
-  feats: {Number: Plur, Person: '2', Poss: 'Yes', PronType: Prs}
+  'on': {brings: [Definite], at: after, complete: true}
+  feats: {Definite: Def, Number: Plur, Person: '2', Poss: 'Yes', PronType: Prs}
   gloss: {en: '-kon: your (to several people)'}
   notes: {en: 'kifkon? how are you (all)?; 3endkon: you have. Arabic script: كن joined to the word (كيفكن).'}
   allomorphs:
@@ -2214,8 +2215,8 @@ lexemes:
 - id: lexeme:poss-3fs
   pos: PRON
   realises: {'Gender[psor]': Fem, 'Number[psor]': Sing, 'Person[psor]': '3'}
-  'on': {at: after, complete: true}
-  feats: {Gender: Fem, Number: Sing, Person: '3', Poss: 'Yes', PronType: Prs}
+  'on': {brings: [Definite], at: after, complete: true}
+  feats: {Definite: Def, Gender: Fem, Number: Sing, Person: '3', Poss: 'Yes', PronType: Prs}
   gloss: {en: '-a: her'}
   notes: {en: 'Arabic script: ها joined to the noun (إمّها), also written ا (إمّا).'}
   allomorphs:
@@ -2224,8 +2225,8 @@ lexemes:
 - id: lexeme:poss-3ms
   pos: PRON
   realises: {'Gender[psor]': Masc, 'Number[psor]': Sing, 'Person[psor]': '3'}
-  'on': {at: after, complete: true}
-  feats: {Gender: Masc, Number: Sing, Person: '3', Poss: 'Yes', PronType: Prs}
+  'on': {brings: [Definite], at: after, complete: true}
+  feats: {Definite: Def, Gender: Masc, Number: Sing, Person: '3', Poss: 'Yes', PronType: Prs}
   gloss: {en: '-o: his'}
   notes: {en: 'Arabic script: ه joined to the noun (بيّه), also written و (بيّو).'}
   allomorphs:
@@ -2233,8 +2234,8 @@ lexemes:
 - id: lexeme:poss-3pl
   pos: PRON
   realises: {'Number[psor]': Plur, 'Person[psor]': '3'}
-  'on': {at: after, complete: true}
-  feats: {Number: Plur, Person: '3', Poss: 'Yes', PronType: Prs}
+  'on': {brings: [Definite], at: after, complete: true}
+  feats: {Definite: Def, Number: Plur, Person: '3', Poss: 'Yes', PronType: Prs}
   gloss: {en: '-on: their (ending on a noun)'}
   notes: {en: 'beton: their house; 3endon: they have. Arabic script: هن joined to the noun (بيتهن), as Kline (2022) writes it; also written ـن (بيتن).'}
   allomorphs:
@@ -2861,7 +2862,7 @@ lexemes:
   form: "ت\u065cاس\u065cع"
 - id: lexeme:teta
   pos: NOUN
-  feats: {Gender: Fem}
+  feats: {Definite: Def, Gender: Fem}  # as a name, with no article: teta jou3ane, grandma is hungry. REVIEW
   gloss: {en: grandma}
   semantic: [person]
   form: "ت\u065cيتَا"
