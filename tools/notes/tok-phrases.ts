@@ -19,6 +19,7 @@ const written = compileSpeller(readOrthography("tok-Latn/standard"), declared.no
 if (!lang.ok || !written.ok) throw new Error(JSON.stringify([lang, written].flatMap((r) => (r.ok ? [] : r.error))));
 
 const FOUND = [
+  ["owner", "mama mi li olin e mi", "a pronoun right after a noun says whose it is, and is no subject"],
   ["svo", "jan li moku e pan", "a subject before its verb, an object after e"],
   ["wanted", "jan li wile e pan", "what is wanted, after e"],
   ["modifier", "mama meli mi li pali e moku", "a noun after a noun says more of it: the first is the subject"],
