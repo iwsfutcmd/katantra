@@ -611,6 +611,16 @@ mr-Deva/standard: {काका} {शिक्षक} {आहेत}.
 mr-Latn/transcription: {kākā} {śikṣak} {āhet}
 = *kaka,dir.sg *shikshak,dir.sg *as,prs,3pl
 
+# s.u02.47
+mr-Deva/standard: {हे} {माझ्या} {बाबाचे} {घर} {आहे}.
+mr-Latn/transcription: {he} {māǰhyā} {bābāce} {ghar} {āhe}
+= *ha@Gender=Neut;Number=Sing,dir~5:nsubj *maza,m,obl.sg *baba,obl.sg,ca,n,dir.sg *ghar,dir.sg *as,prs,3sg
+
+# s.u02.48
+mr-Deva/standard: {हे} {तुझ्या} {मित्राचे} {घर} {आहे}.
+mr-Latn/transcription: {he} {tuǰhyā} {mitrāce} {ghar} {āhe}
+= *ha@Gender=Neut;Number=Sing,dir~5:nsubj *tuza,obl.sg,m *mitra,obl.sg,ca,n,dir.sg *ghar,dir.sg *as,prs,3sg
+
 # mr.story.u02#0
 mr-Deva/standard: {प्रिया}, {हा} {कोण} {आहे}?
 mr-Latn/transcription: {priyā} {hā} {koṇ} {āhe}
@@ -3446,6 +3456,11 @@ mr-Deva/standard: {पायाचा} {रंग} {पांढरा} {आह�
 mr-Latn/transcription: {pāyācā} {raṁg} {pāṁḍhrā} {āhe}
 = *paya,obl.sg,ca,m,dir.sg *rang,dir.sg *pandhra,dir.sg,m *as,prs,3sg
 
+# s.u07.448
+mr-Deva/standard: {हे} {तुझ्या} {भावाचे} {पुस्तक} {आहे}.
+mr-Latn/transcription: {he} {tuǰhyā} {bhāvāce} {pustak} {āhe}
+= *ha@Gender=Neut;Number=Sing,dir~5:nsubj *tuza,obl.sg,m *bhau,obl.sg,ca,n,dir.sg *pustak,dir.sg *as,prs,3sg
+
 # mr.story.u07#0
 mr-Deva/standard: {नेहा}, {तू} {काल} {शाळेत} {आली} {नाहीस}. {काय} {झाले}?
 mr-Latn/transcription: {nehā} {tū} {kāl} {śāḷet} {ālī} {nāhīs} {kāy} {jhāle}
@@ -4336,6 +4351,16 @@ mr-Deva/standard: {सीमा} {मैत्रिणीला} {भेटत�
 mr-Latn/transcription: {sīmā} {maitriṇīlā} {bheṭte}
 = *sima,dir.sg~3:nsubj *maitrin,obl.sg,la *bhet,prs,3sg,f
 
+# s.u09.893
+mr-Deva/standard: {आपण} {मराठी} {बोलता} {का}?
+mr-Latn/transcription: {āpaṇ} {marāṭhī} {boltā} {kā}
+= *apan.formal,dir~3:nsubj *marathi,dir.sg *bol,prs,2pl ka.q
+
+# s.u09.894
+mr-Deva/standard: {आपण} {उद्या} {याल} {का}?
+mr-Latn/transcription: {āpaṇ} {udyā} {yāl} {kā}
+= *apan.formal,dir~3:nsubj udya *ye,fut,2pl ka.q
+
 # s.u09.41
 mr-Deva/standard: {ती} {दही} {खाईल}.
 mr-Latn/transcription: {tī} {dahī} {khāīl}
@@ -4635,6 +4660,21 @@ mr-Latn/transcription: {śikṣak} {vhā}
 mr-Deva/standard: {तुम्ही} {डॉक्टर} {व्हा}.
 mr-Latn/transcription: {tumhī} {ḍôkṭar} {vhā}
 = *tumhi,dir~3:nsubj *daktar,dir.sg *ho,imp.pl
+
+# s.u09.895
+mr-Deva/standard: {आपण} {कुठे} {राहता}?
+mr-Latn/transcription: {āpaṇ} {kuṭhe} {rāhtā}
+= *apan.formal,dir~3:nsubj kuthe *rah,prs,2pl
+
+# s.u09.896
+mr-Deva/standard: {आपण} {पुण्याला} {जाल} {का}?
+mr-Latn/transcription: {āpaṇ} {puṇyālā} {jāl} {kā}
+= *apan.formal,dir~3:nsubj *pune,obl.sg,la~3:obl *ja,fut,2pl ka.q
+
+# s.u09.897
+mr-Deva/standard: {आपण} {कॉफी} {पिता} {का}?
+mr-Latn/transcription: {āpaṇ} {kôphī} {pitā} {kā}
+= *apan.formal,dir~3:nsubj *kophi,dir.sg~3:obj *pi,prs,2pl ka.q
 
 # mr.story.u09#0
 mr-Deva/standard: {प्रिया}, {आपण} {उद्या} {गावाला} {जाऊ} {का}?
@@ -5186,6 +5226,16 @@ mr-Deva/standard: {हे} {मित्र} {आहेत}.
 mr-Latn/transcription: {he} {mitra} {āhet}
 = *ha@Gender=Masc;Number=Plur,dir~3:nsubj *mitra,dir.pl *as,prs,3pl
 
+# s.cf02.37
+mr-Deva/standard: {आपण} {कोण} {आहात}?
+mr-Latn/transcription: {āpaṇ} {koṇ} {āhāt}
+= *apan.formal,dir~3:nsubj *kon,dir *as,prs,2pl
+
+# s.cf02.38
+mr-Deva/standard: {आपण} {शिक्षक} {आहात} {का}?
+mr-Latn/transcription: {āpaṇ} {śikṣak} {āhāt} {kā}
+= *apan.formal,dir~3:nsubj *shikshak,dir.pl *as,prs,2pl ka.q
+
 # s.cf02.15
 mr-Deva/standard: {ते} {कोण} {आहेत}?
 mr-Latn/transcription: {te} {koṇ} {āhet}
@@ -5285,6 +5335,16 @@ mr-Latn/transcription: {hī} {śikṣikā} {āhe}
 mr-Deva/standard: {हे} {पुस्तक} {आहे} {का}?
 mr-Latn/transcription: {he} {pustak} {āhe} {kā}
 = *ha@Gender=Neut;Number=Sing,dir~3:nsubj *pustak,dir.sg *as,prs,3sg ka.q
+
+# s.cf02.39
+mr-Deva/standard: {आपण} {राहुल} {आहात} {का}?
+mr-Latn/transcription: {āpaṇ} {rāhul} {āhāt} {kā}
+= *apan.formal,dir~3:nsubj *rahul,dir.sg *as,prs,2pl ka.q
+
+# s.cf02.40
+mr-Deva/standard: {आपण} {विद्यार्थी} {आहात} {का}?
+mr-Latn/transcription: {āpaṇ} {vidyārthī} {āhāt} {kā}
+= *apan.formal,dir~3:nsubj *vidyarthi,dir.pl *as,prs,2pl ka.q
 
 # s.cf03.4
 mr-Deva/standard: {हे} {माझे} {पुस्तक} {आहे}.
@@ -5790,6 +5850,11 @@ mr-Latn/transcription: {hā} {čahā} {śikṣakāṁsāṭhī} {āhe}
 mr-Deva/standard: {आम्ही} {इथे} {येतो}.
 mr-Latn/transcription: {āmhī} {ithe} {yeto}
 = *amhi,dir~3:nsubj ithe *ye,prs,1pl
+
+# s.cf06.43
+mr-Deva/standard: {आपण} {कुठे} {जाता}?
+mr-Latn/transcription: {āpaṇ} {kuṭhe} {jātā}
+= *apan.formal,dir~3:nsubj kuthe *ja,prs,2pl
 
 # s.cf07.3
 mr-Deva/standard: {त्याला} {तीन} {मित्र} {आहेत}.

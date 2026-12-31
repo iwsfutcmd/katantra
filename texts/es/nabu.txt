@@ -1969,6 +1969,10 @@ es-Latn/standard: {El} {pollo} {cuesta} {veinte} {dólares}.
 es-Latn/standard: {Yo} {pago} {por} {el} {café}.
 = yo~2:nsubj *pagar,pres.1sg por *el,masc,sg *café,sg
 
+# s.u08.55
+es-Latn/standard: {Yo} {necesito} {una} {jaba} {blanca}.
+= yo~2:nsubj *necesitar,pres.1sg *un,fem,sg *jaba,sg~2:obj *blanco,fem,sg
+
 # es.story.u08#0
 es-Latn/standard: {Daniel}, {nosotros} {necesitamos} {mangos}.
 = daniel nosotros@Number=Plur~3:nsubj *necesitar,pres,1pl *mango,pl~3:obj
@@ -2180,6 +2184,10 @@ es-Latn/standard: {Ayer} {ella} {cogió} {la} {guagua}.
 # s.u09.39
 es-Latn/standard: {Ayer} {yo} {trabajé} {mucho}.
 = ayer yo~3:nsubj *trabajar,pret.1sg mucho.adv
+
+# s.u09.40
+es-Latn/standard: {Yo} {compré} {dos} {pomos} {azules}.
+= yo~2:nsubj *comprar,pret.1sg dos *pomo,pl~2:obj *azul,masc,pl
 
 # es.story.u09#0
 es-Latn/standard: ¿{Qué} {bolá}, {Daniel}? ¿{Qué} {tú} {hiciste} {el} {domingo}?
@@ -2440,6 +2448,10 @@ es-Latn/standard: {La} {maleta} {cuesta} {veinticuatro} {dólares}.
 # s.u10.54
 es-Latn/standard: ¿{Tú} {vas} {a} {la} {playa}?
 = tú~2:nsubj *ir,pres,2sg a *el,fem,sg *playa,sg~2:obl
+
+# s.u10.55
+es-Latn/standard: {Mami} {tiene} {una} {maleta} {roja}.
+= *mami,sg~2:nsubj *tener,pres,3sg *un,fem,sg *maleta,sg~2:obj *rojo,fem,sg
 
 # es.story.u10#0
 es-Latn/standard: ¡{Vamos} {a} {viajar} {a} {Cuba}!
@@ -2745,6 +2757,10 @@ es-Latn/standard: ¿{Cuál} {es} {tu} {pasaporte}?
 es-Latn/standard: {A} {mi} {primo} {le} {gusta} {el} {dominó}.
 = a *mi,masc,sg *primo,masc,sg~5:iobj le *gustar,pres,3sg *el,masc,sg *dominó,sg~5:nsubj
 
+# s.u11.64
+es-Latn/standard: {Yo} {quiero} {un} {teléfono} {barato}.
+= yo~2:nsubj *querer,pres.1sg *un,masc,sg *teléfono,sg~2:obj *barato,masc,sg
+
 # es.story.u11#0
 es-Latn/standard: {Daniel} {le} {escribe} {a} {tía} {Marisol} {por} {WhatsApp}.
 = daniel~3:nsubj le *escribir,pres,3sg a>5:case *tío,fem,sg marisol por>8:case whatsapp
@@ -2980,6 +2996,14 @@ es-Latn/standard: {Nos} {gusta} {la} {playa}.
 # s.u12.45
 es-Latn/standard: {Todos} {mis} {tíos} {viven} {en} {Hialeah}.
 = *todo,masc,pl *mi,masc,pl *tío,masc,pl~4:nsubj *vivir,pres,3pl en hialeah
+
+# s.u12.46
+es-Latn/standard: {De} {niño}, {papi} {vivía} {en} {Matanzas}.
+= de *niño,masc,sg>4:advcl *papi,sg~4:nsubj *vivir,impf,sg.verb en matanzas
+
+# s.u12.47
+es-Latn/standard: {De} {niños}, {mis} {tíos} {vivían} {en} {el} {campo}.
+= de *niño,masc,pl>5:advcl *mi,masc,pl *tío,masc,pl~5:nsubj *vivir,impf,3pl en *el,masc,sg *campo,sg
 
 # es.story.u12#0
 es-Latn/standard: {Abuela}, ¿{cómo} {era} {tu} {vida} {cuando} {eras} {niña}?
@@ -3292,6 +3316,14 @@ es-Latn/standard: {Mi} {tía} {es} {muy} {joven}.
 # s.u13.60
 es-Latn/standard: {Toda} {la} {noche} {nosotros} {bailamos}.
 = *todo,fem,sg *el,fem,sg *noche,sg nosotros~5:nsubj *bailar,pret.1pl
+
+# s.u13.61
+es-Latn/standard: {Hay} {casas} {viejas} {en} {mi} {barrio}.
+= *hay,pres,3sg *casa,pl~1:obj *viejo,fem,pl en *mi,masc,sg *barrio,sg
+
+# s.u13.62
+es-Latn/standard: {Nosotros} {caminamos} {por} {la} {playa}.
+= nosotros~2:nsubj *caminar,pret.1pl por *el,fem,sg *playa,sg
 
 # es.story.u13#0
 es-Latn/standard: {Abuela}, ¿{cómo} {tú} {conociste} {a} {Abuelo}?
@@ -3908,6 +3940,10 @@ es-Latn/standard: {Mi} {primo} {ya} {llegó}.
 # s.u15.47
 es-Latn/standard: {Antes} {mi} {abuela} {bebía} {café}.
 = antes *mi,fem,sg *abuela,sg~4:nsubj *beber,impf,sg.verb *café,sg~4:obj
+
+# s.u15.48
+es-Latn/standard: {Yo} {necesito} {zapatos} {negros}.
+= yo~2:nsubj *necesitar,pres.1sg *zapato,pl~2:obj *negro,masc,pl
 
 # es.story.u15#0
 es-Latn/standard: {Daniel}, ¿{tú} {le} {escribes} {a} {tía} {Marisol} {hoy}?
@@ -5333,6 +5369,10 @@ es-Latn/standard: {Ellos} {sabrán} {qué} {hacer}.
 es-Latn/standard: {Tú} {podrás} {venir} {mañana}.
 = tú~2:nsubj *poder,fut,2sg *venir,inf mañana
 
+# s.u20.66
+es-Latn/standard: {La} {jaba} {es} {para} {la} {fiesta}.
+= *el,fem,sg *jaba,sg *ser,pres,3sg para *el,fem,sg *fiesta,sg
+
 # es.story.u20#0
 es-Latn/standard: {Es} {el} {veinticuatro} {de} {diciembre} {en} {Hialeah}.
 = *ser,pres,3sg *el,masc,sg veinticuatro de>5:case diciembre en>7:case hialeah
@@ -6373,6 +6413,10 @@ es-Latn/standard: ¿{Cuál} {es} {tu} {talla}?
 es-Latn/standard: {Nosotros} {aprendíamos} {inglés} {en} {la} {escuela}.
 = nosotros~2:nsubj *aprender,impf,1pl *inglés,sg~2:obj en *el,fem,sg *escuela,sg
 
+# s.u23.76
+es-Latn/standard: {Yo} {como} {arroz} {con} {camarones}.
+= yo~2:nsubj *comer,pres.1sg *arroz,sg~2:obj con *camarón,pl
+
 # es.story.u23#0
 es-Latn/standard: {Es} {sábado} {por} {la} {mañana}. {Lili} {estudia} {en} {la} {cocina} {para} {un} {examen}.
 = *ser,pres,3sg *sábado,sg por *el,fem,sg mañana lili~7:nsubj *estudiar,pres,3sg en>10:case *el,fem,sg>10:det *cocina,sg para>13:case *un,masc,sg>13:det *examen,sg
@@ -6620,6 +6664,10 @@ es-Latn/standard: {El} {sillón} {cuesta} {ochenta} {pesos}.
 # s.u24.46
 es-Latn/standard: {Yo} {tengo} {ochenta} {fotos}.
 = yo~2:nsubj *tener,pres.1sg ochenta *foto,pl~2:obj
+
+# s.u24.47
+es-Latn/standard: {Mi} {novio} {se} {va}.
+= *mi,masc,sg *novio,masc,sg~4:nsubj se~4:expl:pv *irse,pres,3sg
 
 # es.story.u24#0
 es-Latn/standard: {Una} {noche}, {Daniel} {quiere} {saber} {la} {historia} {de} {abuela}.
@@ -6896,6 +6944,18 @@ es-Latn/standard: {Lo} {que} {yo} {quiero} {es} {un} {café}.
 # s.u25.51
 es-Latn/standard: {Lo} {que} {ella} {necesita} {es} {dinero}.
 = lo-que lo-que ella>4:nsubj *necesitar,pres,3sg *ser,pres,3sg *dinero,sg
+
+# s.u25.52
+es-Latn/standard: {Nosotros} {caminamos} {hasta} {el} {parque}.
+= nosotros~2:nsubj *caminar,pret.1pl hasta *el,masc,sg *parque,sg
+
+# s.u25.53
+es-Latn/standard: {Yo} {veo} {el} {mar} {desde} {la} {azotea}.
+= yo~2:nsubj *ver,pres.1sg *el,masc,sg *mar,sg~2:obj desde *el,fem,sg *azotea,sg
+
+# s.u25.54
+es-Latn/standard: {Los} {turistas} {se} {van}.
+= *el,masc,pl *turista,pl~4:nsubj se~4:expl:pv *irse,pres,3pl
 
 # es.story.u25#0
 es-Latn/standard: ¡{Daniel}, {Yunior}! {El} {almendrón} {que} {va} {a} {La} {Habana} {Vieja} {está} {en} {la} {esquina}.
@@ -7449,6 +7509,10 @@ es-Latn/standard: {Mis} {abuelos} {se} {murieron} {en} {Cuba}.
 es-Latn/standard: {El} {vecino} {se} {murió} {anoche}.
 = *el,masc,sg *vecino,masc,sg se~4:expl:pv *morirse,pret.3sg anoche
 
+# s.u27.50
+es-Latn/standard: {Yo} {leí} {un} {libro} {viejo}.
+= yo~2:nsubj *leer,pret.1sg *un,masc,sg *libro,sg~2:obj *viejo,masc,sg
+
 # es.story.u27#0
 es-Latn/standard: {Ven}, {Daniel}. {Te} {voy} {a} {leer} {unos} {versos} {de} {Martí}.
 = *venir,imp.2sg daniel te *ir,pres.1sg a *leer,inf *un,masc,pl>8:det *verso,pl~6:obj de>10:case martí
@@ -7820,6 +7884,10 @@ es-Latn/standard: {Yo} {le} {doy} {dinero} {a} {mi} {nieto}.
 # s.u28.75
 es-Latn/standard: {Yo} {crío} {a} {mis} {nietos}.
 = yo~2:nsubj *criar,pres.1sg a *mi,masc,pl *nieto,pl~2:obj
+
+# s.u28.76
+es-Latn/standard: {Mis} {vecinos} {se} {mudaron}.
+= *mi,masc,pl *vecino,masc,pl~4:nsubj se~4:expl:pv *mudarse,pret.3pl
 
 # es.story.u28#0
 es-Latn/standard: {Es} {domingo}, {y} {toda} {la} {familia} {habla} {con} {Marisol} {y} {Yunior} {por} {videollamada}.
@@ -8453,6 +8521,18 @@ es-Latn/standard: {A} {pesar} {de} {la} {fiesta}, {nosotros} {estudiamos}.
 es-Latn/standard: {Yo} {traduzco} {las} {cartas} {de} {mi} {abuela}.
 = yo~2:nsubj *traducir,pres.1sg *el,fem,pl *carta,pl~2:obj de *mi,fem,sg *abuela,sg
 
+# s.u30.52
+es-Latn/standard: {Abuela} {compró} {una} {mesa} {nueva}.
+= *abuela,sg~2:nsubj *comprar,pret.3sg *un,fem,sg *mesa,sg~2:obj *nuevo,fem,sg
+
+# s.u30.53
+es-Latn/standard: {Yo} {cocino}, {y} {él} {mira} {la} {novela}.
+= yo~2:nsubj *cocinar,pres.1sg y>4:cc él~5:nsubj *mirar,pres,3sg *el,fem,sg *novela,sg~5:obj
+
+# s.u30.54
+es-Latn/standard: {Yo} {trabajo}, {y} {usted} {come}.
+= yo~2:nsubj *trabajar,pres.1sg y>4:cc usted~5:nsubj *comer,pres,3sg
+
 # es.story.u30#0
 es-Latn/standard: {Es} {la} {noche} {del} {cumpleaños} {de} {abuela}, {y} {toda} {la} {familia} {está} {en} {el} {patio}.
 = *ser,pres,3sg *el,fem,sg>3:det *noche,sg del>5:case *cumpleaños,sg de>7:case *abuela,sg y *todo,fem,sg>11:det *el,fem,sg>11:det *familia,sg *estar,pres,3sg en>15:case *el,masc,sg>15:det *patio,sg
@@ -8889,6 +8969,14 @@ es-Latn/standard: {Nosotros} {tenemos} {una} {casa}.
 es-Latn/standard: {Él} {tiene} {un} {libro}.
 = él~2:nsubj *tener,pres,3sg *un,masc,sg *libro,sg~2:obj
 
+# s.cf03.27
+es-Latn/standard: {Yo} {tengo} {una} {casa} {nueva}.
+= yo~2:nsubj *tener,pres.1sg *un,fem,sg *casa,sg~2:obj *nuevo,fem,sg
+
+# s.cf03.28
+es-Latn/standard: {Yo} {tengo} {un} {libro} {nuevo}.
+= yo~2:nsubj *tener,pres.1sg *un,masc,sg *libro,sg~2:obj *nuevo,masc,sg
+
 # s.cf04.1
 es-Latn/standard: {Hablo} {español}.
 = *hablar,pres.1sg *español,sg~1:obj
@@ -9324,6 +9412,10 @@ es-Latn/standard: {Nosotros} {vamos} {a} {el} {parque}.
 # s.cf06.40
 es-Latn/standard: {Ellos} {van} {a} {la} {playa}.
 = ellos~2:nsubj *ir,pres,3pl a *el,fem,sg *playa,sg~2:obl
+
+# s.cf06.41
+es-Latn/standard: {Yo} {quiero} {una} {mesa} {nueva}.
+= yo~2:nsubj *querer,pres.1sg *un,fem,sg *mesa,sg~2:obj *nuevo,fem,sg
 
 # s.cf07.1
 es-Latn/standard: ¿{Me} {ves}?
@@ -10865,6 +10957,14 @@ es-Latn/standard: {Mi} {papi} {está} {en} {la} {sala}.
 es-Latn/standard: {Los} {edificios} {tienen} {balcones}.
 = *el,masc,pl *edificio,pl~3:nsubj *tener,pres,3pl *balcón,pl~3:obj
 
+# s.cv02.42
+es-Latn/standard: {Ella} {tiene} {una} {cocina} {grande}.
+= ella~2:nsubj *tener,pres,3sg *un,fem,sg *cocina,sg~2:obj *grande,fem,sg
+
+# s.cv02.43
+es-Latn/standard: {Hay} {casas} {viejas} {en} {la} {calle}.
+= *hay,pres,3sg *casa,pl~1:obj *viejo,fem,pl en *el,fem,sg *calle,sg
+
 # es.story.cv02#0
 es-Latn/standard: ¡{Hola}, {Daniel}! ¿{Tú} {me} {ves}?
 = hola daniel tú~5:nsubj me *ver,pres,2sg
@@ -11785,6 +11885,14 @@ es-Latn/standard: {Yo} {desayuno} {temprano}.
 es-Latn/standard: {Ella} {lee} {un} {libro}.
 = ella~2:nsubj *leer,pres,3sg *un,masc,sg *libro,sg~2:obj
 
+# s.cv05.49
+es-Latn/standard: {Mis} {hermanos} {se} {levantan} {tarde}.
+= *mi,masc,pl *hermano,masc,pl~4:nsubj se~4:expl:pv *levantarse,pres,3pl tarde
+
+# s.cv05.50
+es-Latn/standard: {Mis} {vecinos} {se} {levantan} {tarde}.
+= *mi,masc,pl *vecino,masc,pl~4:nsubj se~4:expl:pv *levantarse,pres,3pl tarde
+
 # es.story.cv05#0
 es-Latn/standard: ¿{A} {qué} {hora} {tú} {te} {levantas} {el} {lunes}?
 = a qué *hora,sg tú~6:nsubj te~6:expl:pv *levantarse,pres,2sg *el,masc,sg *lunes,sg
@@ -12004,6 +12112,14 @@ es-Latn/standard: {La} {playa} {es} {más} {linda} {que} {el} {parque}.
 # s.cv06.52 absurd
 es-Latn/standard: {El} {regalo} {ya} {está} {comprado}.
 = *el,masc,sg *regalo,sg~5:nsubj ya *estar,pres,3sg *comprar,part,masc,sg
+
+# s.cv06.54
+es-Latn/standard: {Ella} {quiere} {una} {flor} {roja}.
+= ella~2:nsubj *querer,pres,3sg *un,fem,sg *flor,sg~2:obj *rojo,fem,sg
+
+# s.cv06.55
+es-Latn/standard: {Yo} {veo} {una} {flor} {roja}.
+= yo~2:nsubj *ver,pres.1sg *un,fem,sg *flor,sg~2:obj *rojo,fem,sg
 
 # es.story.cv06#0
 es-Latn/standard: {Mañana} {es} {el} {cumpleaños} {de} {abuela}. ¿{Qué} {le} {compramos}?
@@ -12772,6 +12888,10 @@ es-Latn/standard: {Deshaz} {tu} {maleta} {ahora}.
 # s.cv08.147
 es-Latn/standard: {Mi'jo}, {deshaz} {la} {maleta}.
 = *mijo,sg *deshacer,imp.2sg *el,fem,sg *maleta,sg~2:obj
+
+# s.cv08.148
+es-Latn/standard: {Ella} {tiene} {una} {maleta} {azul}.
+= ella~2:nsubj *tener,pres,3sg *un,fem,sg *maleta,sg~2:obj *azul,fem,sg
 
 # es.story.cv08#0
 es-Latn/standard: ¡{Daniel}! ¿{Cómo} {fue} {el} {viaje}?

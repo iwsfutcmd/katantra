@@ -736,6 +736,11 @@ mnc-Mong/standard: {ᠮᠣᡵᡳᠨ} {ᡠᠪᠠᡩᡝ} {ᠪᡳ}᠉
 mnc-Latn/mollendorff: {Morin} {ubade} {bi}.
 = morin~3:nsubj *uba,de bi.ex
 
+# s.u04.49
+mnc-Mong/standard: {ᠰᡳ} {ᠠᡳ} {ᡥᡡᠯᠠᠮᠪᡳ}᠉
+mnc-Latn/mollendorff: {Si} {ai} {hūlambi}?
+= si~3:nsubj ai>3:obj *hūlambi,impf
+
 # mnc.story.u04#2
 mnc-Mong/standard: {ᡝᡵᡝ} {ᡝᡶᡝᠨ} {ᠰᠠᡳᠨ}᠉ {ᡝᡵᡝᠪᡝ} {ᡤᠠᡳᠰᡠ}᠉
 mnc-Latn/mollendorff: {ere} {efen} {sain}. {erebe} {gaisu}!
@@ -1270,6 +1275,11 @@ mnc-Latn/mollendorff: {I} {sefu} {nio}?
 mnc-Mong/standard: {ᡳᠨᡩᠠᡥᡡᠨ} {ᡠᠪᠠᡩᡝ} {ᠵᡳᡥᡝ}᠉
 mnc-Latn/mollendorff: {Indahūn} {ubade} {jihe}.
 = indahūn~3:nsubj *uba,de *jimbi,prf
+
+# s.u05.102
+mnc-Mong/standard: {ᠰᡳ} {ᠠᡳ} {ᠰᠠᠪᡠᡥᠠ}᠉
+mnc-Latn/mollendorff: {Si} {ai} {sabuha}?
+= si~3:nsubj ai>3:obj *sabumbi,prf
 
 # mnc.story.u05#1
 mnc-Mong/standard: {ᠪᡳ} {ᡤᡝᠮᡠᠨ} {ᡥᡝᠴᡝᠨ} {ᡩᡝ} {ᡤᡝᠨᡝᡥᡝ}᠉
@@ -4651,6 +4661,11 @@ mnc-Mong/standard: {ᠪᡳᡨᡥᡝ} {ᠪᡝ} {ᡤᠠᡳᠰᡠ}᠉
 mnc-Latn/mollendorff: {Bithe} {be} {gaisu}!
 = bithe~3:obj be.acc *gaimbi,imp
 
+# s.cf05.21
+mnc-Mong/standard: {ᠰᡳ} {ᠠᡳ} {ᡤᠠᡳᠮᠪᡳ}᠉
+mnc-Latn/mollendorff: {Si} {ai} {gaimbi}?
+= si~3:nsubj ai>3:obj *gaimbi,impf
+
 # s.cf06.1
 mnc-Mong/standard: {ᠪᡳ} {ᠰᡳᡴᠰᡝ} {ᡤᡝᠨᡝᡥᡝ}᠉
 mnc-Latn/mollendorff: {bi} {sikse} {genehe}.
@@ -5010,6 +5025,11 @@ mnc-Latn/mollendorff: {Eme} {imbe} {sabuha}.
 mnc-Mong/standard: {ᡠᠪᠠᡩᡝ} {ᡨᡝ}᠉
 mnc-Latn/mollendorff: {Ubade} {te}!
 = *uba,de *tembi,imp
+
+# s.cf07.53
+mnc-Mong/standard: {ᠰᡳ} {ᠠᡳ} {ᠠᡵᠠᠮᠪᡳ}᠉
+mnc-Latn/mollendorff: {Si} {ai} {arambi}?
+= si~3:nsubj ai>3:obj *arambi,impf
 
 # s.cf08.1
 mnc-Mong/standard: {ᠪᡳ} {ᡤᡝᠨᡝᡴᡳ} {ᠰᡝᠮᠪᡳ}᠉

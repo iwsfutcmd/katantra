@@ -8353,6 +8353,18 @@ fa-Arab/standard~vocalized: {این} {بُزُرگ\u200cتَرین} {خانِه}
 fa-Latn/transcription: {in} {bozorg-tarin} {xāne} {ast}
 = in *bozorg,sup khane *budan,pres,3sg.zero
 
+# s.cv01.88
+fa-Arab/standard: {ایشان} {رضا} {هستند}.
+fa-Arab/standard~vocalized: {ایشان} {رِضا} {هَستَند}.
+fa-Latn/transcription: {išān} {rezā} {hástand}
+= ishan.formal~3:nsubj reza>3:xcomp *budan,pres,3pl
+
+# s.cv01.89
+fa-Arab/standard: {ایشان} {علی} {نیستند}.
+fa-Arab/standard~vocalized: {ایشان} {عَلی} {نیستَند}.
+fa-Latn/transcription: {išān} {ʿali} {nístand}
+= ishan.formal~3:nsubj ali>3:xcomp neg,*budan,pres,3pl
+
 # fa.story.cv01#0
 fa-Arab/standard: {کاوه}، {این} {عکس} {چیست}؟
 fa-Arab/standard~vocalized: {کاوِه}، {این} {عَکس} {چیست}؟

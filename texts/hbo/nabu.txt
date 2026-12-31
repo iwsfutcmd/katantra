@@ -6045,10 +6045,6 @@ hbo-Hebr/tiberian: {הָאִשָּׁה} {טוֹבָה}׃
 hbo-Hebr/tiberian: {הָאִישׁ} {הַטּוֹב}
 = ha,*ish,sg ha,*tov,ms
 
-# s.cf02.4
-hbo-Hebr/tiberian: {הַיּוֹם} {טוֹב}׃
-= ha,*yom,sg~2:nsubj *tov,ms
-
 # s.cf02.5
 hbo-Hebr/tiberian: {הַקּוֹל} {גָּדוֹל}׃
 = ha,*qol,sg~2:nsubj *gadol,ms
@@ -8093,10 +8089,6 @@ hbo-Hebr/tiberian: {הִנְנִי} {אֵלֵךְ}׃
 hbo-Hebr/tiberian: {לֵךְ} {בְּשָׁלוֹם}׃
 = *halakh,impv,ms.verb be,*shalom,sg
 
-# s.cv02.1
-hbo-Hebr/tiberian: {הָאוֹר} {טוֹב}׃
-= ha,*or,sg~2:nsubj *tov,ms
-
 # s.cv02.3
 hbo-Hebr/tiberian: {יוֹם} {וְלַיְלָה}
 = *yom,sg we,*layla,sg
@@ -8116,10 +8108,6 @@ hbo-Hebr/tiberian: {הַשָּׁמַיִם} {גְּדוֹלִים}׃
 # s.cv02.7
 hbo-Hebr/tiberian: {אֱלֹהִים} {בָּרָא} {אֶת}־{הַשָּׁמַיִם}׃
 = *elohim,sg~2:nsubj *bara,qatal,perf-3ms et!bound ha,*shamayim,pl~2:obj
-
-# s.cv02.8
-hbo-Hebr/tiberian: {הָאָרֶץ} {טוֹבָה} {מְאֹד}׃
-= ha,*erets,sg~2:nsubj *tov,fs meod
 
 # s.cv02.9
 hbo-Hebr/tiberian: {הַמַּיִם} {בַּיָּם}׃
@@ -9804,6 +9792,10 @@ hbo-Hebr/tiberian: {אָנֹכִי} {נָבִיא}׃
 # s.cv08.77
 hbo-Hebr/tiberian: {בְּשֶׁלִּי}
 = be,she,*le,sfx-1cs
+
+# s.cv08.79
+hbo-Hebr/tiberian: {הָאָרֶץ} {טוֹבָה}׃
+= ha,*erets,sg~2:nsubj *tov,fs>1:amod
 
 # s.cv08.85
 hbo-Hebr/tiberian: {נְתַתִּיךְ}׃
