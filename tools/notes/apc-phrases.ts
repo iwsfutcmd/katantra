@@ -81,10 +81,10 @@ const SUBJECTS = [
   ["nehna", "we"],
   ["ento", "you (several)"],
   ["henne", "they"],
-  ["*ebn,sg", "the son"],
-  ["*bent,sg", "the daughter"],
-  ["*wlad,pl.noun", "the children"],
-  ["*siyyara,pl.sound", "the cars"],
+  ["el,*ebn,sg", "the son"],
+  ["el,*bent,sg", "the daughter"],
+  ["el,*wlad,pl.noun", "the children"],
+  ["el,*siyyara,pl.sound", "the cars"],
   ["rami", "Rami"],
 ] as const;
 const HEADS = [
@@ -93,7 +93,7 @@ const HEADS = [
   ["participle", "raye7, going: a participle's gender and number", "*ra7,ptcp,ms"],
   ["predicate", "mni7, well: a predicate's gender and number", "*mni7,ms"],
 ] as const;
-const name = (s: string): string => s.replace(/^\*/u, "").replace(/,.*$/u, "");
+const name = (s: string): string => s.replace(/^(el,)?\*/u, "").replace(/,.*$/u, "");
 
 let out = `# apc phrases: agreement across words (generated)
 Written by tools/notes/apc-phrases.ts from languages/apc: never by hand.
@@ -112,7 +112,10 @@ suffixes bring \`Person[obj]\` and the rest likewise.
 Definiteness (#261, Kline 2022, pp. 11-12; REVIEW): the article (el, hal) is a lexeme that brings \`Definite=Def\`; a noun
 or an adjective without it is indefinite (its role's \`default\`). An attributive adjective shares its noun's definiteness
 (\`agrees\`): el bet el kbir, bet kbir. So an adjective without the article after a definite noun is no attribute but its
-predicate (el bet kbir, the house is big), and \`findHeads\` finds the noun its subject.
+predicate (el bet kbir, the house is big), and \`findHeads\` finds the noun its subject. A noun is definite by its article, a
+pronoun suffix (betna 2arib) or a definite owner after it (bet Rami kbir), which bring \`Definite=Def\` onto it; a name is so of
+itself, and jeddo and teta as names of relatives. A noun with none of these is no subject of an adjective (\`own\`): bet kbir
+is a big house.
 
 Deflected agreement (#474; REVIEW): a plural that names no person takes the plural or the feminine singular alike, on its
 verb, its predicate and its adjective (el siyyarat ghalyin, el siyyarat ghalye). Al-Masri (2015), pp. 105 and 140, has a
@@ -198,12 +201,19 @@ const FOUND = [
   ["frame-case", "*sami *ra7,perf-3ms b,el,*siyyara,sg", "a noun with another preposition is neither the subject nor where to"],
   ["frame-clitic", "*nour *shef,perf-3fs,obj-3ms", "the ending is the object"],
   ["frame-owner", "*shereb,perf-3ms *fenjen,sg *teta,sg", "a noun after a bare one is its owner, no argument"],
-  ["bet-kbir", "*bet,sg *kbir,ms", "a noun and an adjective that could head each other: neither is found"],
+  ["bet-kbir", "*bet,sg *kbir,ms", "a big house: a noun nothing makes definite is no subject of an adjective, and an attribute is read off its place (`placeHeads`)"],
   ["ebn-ra7", "*ebn,sg *ra7,perf-3ms", "a noun beside a verb that may leave its subject out, by the verb's frame (ADR 0186)"],
   ["el-bet-kbir", "el,*bet,sg *kbir,ms", "a bare adjective after a definite noun: its predicate, the noun its subject"],
   ["el-siyyarat-mni7a", "el,*siyyara,pl.sound *mni7,fs", "a feminine singular predicate beside a plural that names no person: the plural its subject"],
   ["el-wlad-mni7a", "el,*wlad,pl.noun *mni7,fs", "the same beside a plural that names people: not its subject"],
   ["el-bet-el-kbir", "el,*bet,sg el,*kbir,ms", "the article on both: an attribute, or a definite predicate (the house is the big one): neither is found"],
+  ["el-apart", "el *bet,sg *kbir,ms", "the article a word apart (Arabizi): the noun it stands before is as definite"],
+  ["el-apart-both", "el *bet,sg el *kbir,ms", "the same on both: an attribute"],
+  ["poss-kbir", "*bet,sg,poss-1pl *2arib,ms", "a noun with its owner's suffix is definite: the subject"],
+  ["name-owner", "*bet,sg *rami *kbir,ms", "a noun a name owns is definite: the subject, never the name"],
+  ["ordinal", "*tene,ms *marra,sg", "an ordinal before its noun: no predicate"],
+  ["two-nouns", "hayda *zalame,sg *7elo,ms", "an adjective right after a noun nothing makes definite describes it, and is said of no other word"],
+  ["preposition", "ana *fadi,ms ba3d el,*dohr,sg", "a noun after a preposition is no subject"],
 ] as const;
 for (const [id, spec, why] of FOUND) {
   const words = parsePhrase(spec);

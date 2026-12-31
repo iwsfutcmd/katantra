@@ -171,6 +171,9 @@ merges onto its head's phrase as a lexeme merges onto its word, by its part of s
   have no gender (שָׁמַרְתִּי, שָׁמְרוּ).
 - Onto a participle or an adjective as predicate (a nominal clause, JM § 154) the subject marks gender and number
   alone; onto a noun, a name or an adverb as predicate it marks nothing (הוּא אָחִי).
+- An adjective without the article after a definite noun is its predicate, the noun its subject (הָאִישׁ טוֹב, the man is
+  good); one with the article is an attribute (הָאִישׁ הַטּוֹב; JM § 137, 138). A noun is definite by its article, a
+  suffix, or a definite owner after a construct (כֹּחַ יְהוָה גָּדוֹל). So a noun with none of them is no subject of an adjective.
 - A subject pronoun may be left out before a finite verb (\`drop\`), since the verb says who (JM § 146a); never before a
   participle or an adjective, whose clause would then have no subject. The course's accept sets take both
   (Nabu's courses/hbo/CLAUDE.md and ADR 0085); Nabu's \`nabu variants ../courses/hbo --write\` adds what they lacked.
@@ -201,7 +204,7 @@ for (const [s, word, gloss] of SUBJECTS) {
   out += `| ${word} | ${gloss} | ${r.text} | ${how(r.words?.[1])} |\n`;
 }
 for (const [s, word, gloss] of SUBJECTS.filter(([s]) => s.startsWith("*"))) {
-  const r = phrase(`adj-pred/${sid(s)}`, `${s}>2:nsubj *tov,ms`);
+  const r = phrase(`adj-pred/${sid(s)}`, `ha,${s}>2:nsubj *tov,ms`);
   out += `| ${word} | ${gloss} | ${r.text} | ${how(r.words?.[1])} |\n`;
 }
 
@@ -273,6 +276,11 @@ const FOUND = [
     "ha,*adam,sg>2:nsubj *hithallekh,ptc,ms be,ha,*gan,sg",
     "a participle whose subject is stated takes no other (#30)",
   ],
+  ["ish-tov", "ha,*ish,sg *tov,ms", "a definite noun beside an adjective with no article: the subject (JM § 137, 138)"],
+  ["ish-tov-ind", "*ish,sg *tov,ms", "a good man: an attribute, read off its place (`placeHeads`)"],
+  ["ish-ha-tov", "ha,*ish,sg ha,*tov,ms", "the article on both: an attribute"],
+  ["koach-gadol", "*koach,sg.cons yhwh *gadol,ms", "a noun a name owns is definite: the subject, never its owner"],
+  ["av-ish-tov", "*av,sg,sfx-3ms *ish,sg *tov,ms", "an adjective beside a noun it describes is said of no other"],
 ] as const;
 for (const [id, spec, why] of FOUND) {
   const words = parsePhrase(spec);

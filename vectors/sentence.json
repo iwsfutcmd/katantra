@@ -3294,7 +3294,9 @@
         {
          "lexeme": "lexeme:sg"
         }
-       ]
+       ],
+       "head": 2,
+       "rel": "nsubj"
       },
       {
        "text": " "
@@ -3309,9 +3311,7 @@
         {
          "lexeme": "lexeme:ms"
         }
-       ],
-       "head": 1,
-       "rel": "amod"
+       ]
       },
       {
        "text": "׃"
@@ -3331,7 +3331,9 @@
         {
          "lexeme": "lexeme:sg"
         }
-       ]
+       ],
+       "head": 2,
+       "rel": "nsubj"
       },
       {
        "text": " "
@@ -3346,9 +3348,7 @@
         {
          "lexeme": "lexeme:ms"
         }
-       ],
-       "head": 1,
-       "rel": "amod"
+       ]
       },
       {
        "text": "׃"

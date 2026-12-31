@@ -334,13 +334,13 @@ apc-Latn/arabizi: {jeddo} {kbir}.
 apc-Arab/standard: {خيّي} {زغير}.
 apc-Arab/standard~vocalized: {خَيّي} {زْغير}.
 apc-Latn/arabizi: {khayyi} {zghir}.
-= *khayy,sg,poss-1sg *zghir,ms
+= *khayy,sg,poss-1sg~2:nsubj *zghir,ms
 
 # s.fam.26
 apc-Arab/standard: {إختي} {زغيرة}.
 apc-Arab/standard~vocalized: {إِخْتي} {زْغيرِة}.
 apc-Latn/arabizi: {ekhti} {zghire}.
-= *ekht,sg,poss-1sg *zghir,fs
+= *ekht,sg,poss-1sg~2:nsubj *zghir,fs
 
 # s.fam.27
 apc-Arab/standard: {هيدا} {إبني}.
@@ -361,7 +361,7 @@ apc-Latn/arabizi: {w} {hayde} {benti}.
 apc-Arab/standard: {بنتك} {حلوة}!
 apc-Arab/standard~vocalized: {بِنْتَك} {حِلْوِة}!
 apc-Latn/arabizi: {bentak} {7elwe}!
-= *bent,sg,poss-2ms *7elo,fs
+= *bent,sg,poss-2ms~2:nsubj *7elo,fs
 
 # s.fam.30
 apc-Arab/standard: {عندك} {ولاد}؟
@@ -424,7 +424,7 @@ apc-Latn/arabizi: {shu} {esm} {bentkon}?
 apc-Arab/standard: {بنتكن} {حلوة}!
 apc-Arab/standard~vocalized: {بِنِتْكُن} {حِلْوِة}!
 apc-Latn/arabizi: {bentkon} {7elwe}!
-= *bent,sg,poss-2pl *7elo,fs
+= *bent,sg,poss-2pl~2:nsubj *7elo,fs
 
 # s.fam.40
 apc-Arab/standard: {هيدا} {آدم}.
@@ -508,7 +508,7 @@ apc-Latn/arabizi: {hayda} {jeddo}, {bayy} {emmi}.
 # apc.story.family#10
 apc-Arab/standard: {عَيِلْتِك} {كْبيرِة}!
 apc-Latn/arabizi: {3ayeltik} {kbire}!
-= *3ayle,sg,poss-2fs *kbir,fs
+= *3ayle,sg,poss-2fs~2:nsubj *kbir,fs
 
 # apc.story.family#11
 apc-Arab/standard: {إيه}، {الحَمْدِلله}!
@@ -1020,7 +1020,7 @@ apc-Latn/arabizi: {la2}, {mish} {b3ide}.
 apc-Arab/standard: {بيتنا} {قريب}.
 apc-Arab/standard~vocalized: {بيتْنا} {قَريب}.
 apc-Latn/arabizi: {betna} {2arib}.
-= *bet,sg,poss-1pl *2arib,ms
+= *bet,sg,poss-1pl~2:nsubj *2arib,ms
 
 # s.home.25
 apc-Arab/standard: {في} {غرفة} {فوق}؟
@@ -1560,70 +1560,70 @@ apc-Latn/arabizi: {kifo} {ebnak}?
 apc-Arab/standard: {خيك} {زغير}.
 apc-Arab/standard~vocalized: {خَيَّك} {زْغير}.
 apc-Latn/arabizi: {khayyak} {zghir}.
-= *khayy,sg,poss-2ms *zghir,ms
+= *khayy,sg,poss-2ms~2:nsubj *zghir,ms
 
 # s.num.149
 apc-Arab/standard: {خيه} {زغير}.
 apc-Arab/standard~vocalized: {خَيُّه} {زْغير}.
-= *khayy,sg,poss-3ms *zghir,ms
+= *khayy,sg,poss-3ms~2:nsubj *zghir,ms
 
 # s.num.149
 apc-Latn/arabizi: {khayyo} {zghir}.
-= *khayy,poss-3ms,sg *zghir,ms
+= *khayy,poss-3ms,sg~2:nsubj *zghir,ms
 
 # s.num.150
 apc-Arab/standard: {خيها} {زغير}.
 apc-Arab/standard~vocalized: {خَيّها} {زْغير}.
-= *khayy,sg,poss-3fs *zghir,ms
+= *khayy,sg,poss-3fs~2:nsubj *zghir,ms
 
 # s.num.150
 apc-Latn/arabizi: {khayya} {zghir}.
-= *khayy,poss-3fs,sg *zghir,ms
+= *khayy,poss-3fs,sg~2:nsubj *zghir,ms
 
 # s.num.151
 apc-Arab/standard: {خينا} {زغير}.
 apc-Arab/standard~vocalized: {خَيّنا} {زْغير}.
 apc-Latn/arabizi: {khayyna} {zghir}.
-= *khayy,sg,poss-1pl *zghir,ms
+= *khayy,sg,poss-1pl~2:nsubj *zghir,ms
 
 # s.num.152
 apc-Arab/standard: {خيكن} {زغير}.
 apc-Arab/standard~vocalized: {خَيّكُن} {زْغير}.
 apc-Latn/arabizi: {khayykon} {zghir}.
-= *khayy,sg,poss-2pl *zghir,ms
+= *khayy,sg,poss-2pl~2:nsubj *zghir,ms
 
 # s.num.157
 apc-Arab/standard: {إختك} {زغيرة}.
 apc-Arab/standard~vocalized: {إِخْتَك} {زْغيرِة}.
 apc-Latn/arabizi: {ekhtak} {zghire}.
-= *ekht,sg,poss-2ms *zghir,fs
+= *ekht,sg,poss-2ms~2:nsubj *zghir,fs
 
 # s.num.158
 apc-Arab/standard: {إختك} {زغيرة}.
 apc-Arab/standard~vocalized: {إِخْتِك} {زْغيرِة}.
 apc-Latn/arabizi: {ekhtek} {zghire}.
-= *ekht,sg,poss-2fs *zghir,fs
+= *ekht,sg,poss-2fs~2:nsubj *zghir,fs
 
 # s.num.159
 apc-Arab/standard: {إخته} {زغيرة}.
 apc-Arab/standard~vocalized: {إِخْتُه} {زْغيرِة}.
 apc-Latn/arabizi: {ekhto} {zghire}.
-= *ekht,poss-3ms,sg *zghir,fs
+= *ekht,poss-3ms,sg~2:nsubj *zghir,fs
 
 # s.num.164
 apc-Arab/standard: {تيتاي} {زغيرة}.
 apc-Arab/standard~vocalized: {تيتاي} {زْغيرِة}.
-= *teta,sg,poss-1sg *zghir,fs
+= *teta,sg,poss-1sg~2:nsubj *zghir,fs
 
 # s.num.164
 apc-Latn/arabizi: {tetai} {zghire}.
-= *teta,poss-1sg,sg *zghir,fs
+= *teta,poss-1sg,sg~2:nsubj *zghir,fs
 
 # s.num.184
 apc-Arab/standard: {بنتنا} {حلوة}!
 apc-Arab/standard~vocalized: {بِنِتْنا} {حِلْوِة}!
 apc-Latn/arabizi: {benetna} {7elwe}!
-= *bent,sg,poss-1pl *7elo,fs
+= *bent,sg,poss-1pl~2:nsubj *7elo,fs
 
 # s.num.196
 apc-Arab/standard: {شو} {اسم} {بنتي}؟
@@ -1635,7 +1635,7 @@ apc-Latn/arabizi: {shu} {esm} {benti}?
 apc-Arab/standard: {تيتاكن} {حلوة}!
 apc-Arab/standard~vocalized: {تيتاكُن} {حِلْوِة}!
 apc-Latn/arabizi: {tetakon} {7elwe}!
-= *teta,sg,poss-2pl *7elo,fs
+= *teta,sg,poss-2pl~2:nsubj *7elo,fs
 
 # s.num.226
 apc-Arab/standard: {مي} {مع} {سكّر}؟
@@ -1656,7 +1656,7 @@ apc-Arab/standard~vocalized: {اللَّبَن} {مْنيح}.
 
 # s.num.230
 apc-Latn/arabizi: {el} {laban} {mni7}.
-= el *laban,sg *mni7,ms
+= el *laban,sg~3:nsubj *mni7,ms
 
 # s.num.231
 apc-Arab/standard: {الشاي} {حلو}.
@@ -1665,7 +1665,7 @@ apc-Arab/standard~vocalized: {الشّاي} {حِلو}.
 
 # s.num.231
 apc-Latn/arabizi: {el} {shay} {7elo}.
-= el *shay,sg *7elo,ms
+= el *shay,sg~3:nsubj *7elo,ms
 
 # s.num.232
 apc-Arab/standard: {الأكل} {حلو}.
@@ -1674,7 +1674,7 @@ apc-Arab/standard~vocalized: {الأَكِل} {حِلو}.
 
 # s.num.232
 apc-Latn/arabizi: {el} {akl} {7elo}.
-= el *akl,sg *7elo,ms
+= el *akl,sg~3:nsubj *7elo,ms
 
 # s.num.236
 apc-Arab/standard: {لأ}، {منقوشة} {تبّولة}.
@@ -1724,7 +1724,7 @@ apc-Arab/standard~vocalized: {المَدْرَسِة} {قَريبِة}؟
 
 # s.num.316
 apc-Latn/arabizi: {el} {madrase} {2aribe}?
-= el *madrase,sg *2arib,fs
+= el *madrase,sg~3:nsubj *2arib,fs
 
 # s.num.324
 apc-Arab/standard: {في} {مدرسة} {فوق}؟
@@ -1954,11 +1954,11 @@ apc-Latn/arabizi: {bayya} {bel} {bet}.
 # s.num.547
 apc-Arab/standard: {إمه} {كبيرة}.
 apc-Arab/standard~vocalized: {إِمُّه} {كْبيرِة}.
-= *emm,sg,poss-3ms *kbir,fs
+= *emm,sg,poss-3ms~2:nsubj *kbir,fs
 
 # s.num.547
 apc-Latn/arabizi: {emmo} {kbire}.
-= *emm,poss-3ms,sg *kbir,fs
+= *emm,poss-3ms,sg~2:nsubj *kbir,fs
 
 # s.num.548
 apc-Arab/standard: {وين} {خيك}؟
@@ -3037,7 +3037,7 @@ apc-Arab/standard~vocalized: {أَنا} {فاضي} {نْهار} {السَّبِ�
 
 # s.time.7
 apc-Latn/arabizi: {ana} {fadi} {nhar} {el} {sabt}.
-= ana *fadi,ms *nhar,sg el>5:det *sabt,sg
+= ana *fadi,ms *nhar,sg el>5:det *sabt,sg~2:nsubj
 
 # s.time.8
 apc-Arab/standard: {نهار} {الأحد} {مناكل} {عند} {تيتا}.
@@ -3399,11 +3399,11 @@ apc-Latn/arabizi: {tes3a}?! {bakkir} {ktir}! {el} {sa3a} {3ashra} {w} {nos}.
 
 # apc.story.free-on-saturday#7
 apc-Arab/standard: {مْنيح}، {عَشْرَة} {ونُصّ}.
-= *mni7,ms 3ashra w,*nos,sg~1:nsubj
+= *mni7,ms 3ashra w,*nos,sg
 
 # apc.story.free-on-saturday#7
 apc-Latn/arabizi: {mni7}, {3ashra} {w} {nos}.
-= *mni7,ms 3ashra w *nos,sg~1:nsubj
+= *mni7,ms 3ashra w *nos,sg
 
 # apc.story.free-on-saturday#9
 apc-Arab/standard: {وبَعِد} {الضُّهُر} {مْنْشوف} {فيلِم}؟
@@ -3623,7 +3623,7 @@ apc-Arab/standard~vocalized: {الحَفْلِة} {كانِت} {حِلْوِة}�
 
 # s.past.23
 apc-Latn/arabizi: {el} {7afle} {kenet} {7elwe}?
-= el>2:det *7afle,sg *kan,perf-3fs *7elo,fs
+= el>2:det *7afle,sg~4:nsubj *kan,perf-3fs *7elo,fs
 
 # s.past.24
 apc-Arab/standard: {كنت} {تعبان} {كتير}.
@@ -3924,11 +3924,11 @@ apc-Latn/arabizi: {7elo}! {kent} {mabsout}?
 
 # apc.story.weekend#3
 apc-Arab/standard: {إيه}، {كْتير}! {أَكَلْنا} {تِرْويقَة} {طَيّْبِة} {وشْرِبْنا} {قَهْوِة}.
-= eh ktir *akal,perf-1pl *terwi2a,sg~3:obj *tayyeb,fs>4:amod w,*shereb,perf-1pl *ahwe,sg~5:nsubj
+= eh ktir *akal,perf-1pl *terwi2a,sg~3:obj *tayyeb,fs>4:amod w,*shereb,perf-1pl *ahwe,sg~6:obj
 
 # apc.story.weekend#3
 apc-Latn/arabizi: {eh}, {ktir}! {akalna} {terwi2a} {tayybe} {w} {shrebna} {ahwe}.
-= eh ktir *akal,perf-1pl *terwi2a,sg~3:obj *tayyeb,fs>4:amod w *shereb,perf-1pl *ahwe,sg~5:nsubj
+= eh ktir *akal,perf-1pl *terwi2a,sg~3:obj *tayyeb,fs>4:amod w *shereb,perf-1pl *ahwe,sg~7:obj
 
 # apc.story.weekend#5
 apc-Arab/standard: {وإِنْتي}؟ {وين} {رِحْتي}؟
@@ -3981,14 +3981,14 @@ apc-Arab/standard~vocalized: {وين} {رايِح}؟
 apc-Latn/arabizi: {wen} {raye7}?
 = wen *ra7,ptcp,ms
 
-# s.plans.2 absurd
+# s.plans.2
 apc-Arab/standard: {رايح} {عالبحر}.
 apc-Arab/standard~vocalized: {رايِح} {عَالبَحِر}.
-= *ra7,ptcp,ms 3a,el,*ba7r,sg~1:nsubj
+= *ra7,ptcp,ms 3a,el,*ba7r,sg~1:obl
 
-# s.plans.2 absurd
+# s.plans.2
 apc-Latn/arabizi: {raye7} {3al} {ba7r}.
-= *ra7,ptcp,ms *3a,el>3:det *ba7r,sg~1:nsubj
+= *ra7,ptcp,ms *3a,el>3:det *ba7r,sg~1:obl
 
 # s.plans.3
 apc-Arab/standard: {وين} {رايحة}، {مايا}؟
@@ -4105,7 +4105,7 @@ apc-Arab/standard~vocalized: {السَّهْرَة} {كانِت} {حِلْوِة
 
 # s.plans.17
 apc-Latn/arabizi: {el} {sahra} {kenet} {7elwe} {ktir}.
-= el>2:det *sahra,sg *kan,perf-3fs *7elo,fs ktir
+= el>2:det *sahra,sg~4:nsubj *kan,perf-3fs *7elo,fs ktir
 
 # s.plans.18
 apc-Arab/standard: {بكرا} {منروح}، {إن} {شاء} {الله}.
@@ -4208,7 +4208,7 @@ apc-Arab/standard~vocalized: {اللّيلِة} {أَنا} {فاضْيِة}.
 
 # s.plans.30
 apc-Latn/arabizi: {el} {lele} {ana} {fadye}.
-= el>2:det *lele,sg ana~4:nsubj *fadi,fs
+= el>2:det *lele,sg ana *fadi,fs
 
 # s.plans.31
 apc-Arab/standard: {وين} {رايحين}؟
@@ -4232,7 +4232,7 @@ apc-Arab/standard~vocalized: {إِنْتي} {رايْحَة} {عَالسَّهْ
 
 # s.plans.33
 apc-Latn/arabizi: {enti} {ray7a} {3al} {sahra}?
-= enti *ra7,ptcp,fs *3a,el>4:det *sahra,sg
+= enti~2:nsubj *ra7,ptcp,fs *3a,el>4:det *sahra,sg~2:obl
 
 # s.plans.34
 apc-Arab/standard: {مرحبا} {حبيبتي}!
@@ -4570,7 +4570,7 @@ apc-Latn/arabizi: {wen} {beton}?
 apc-Arab/standard: {بيتهن} {قريب}.
 apc-Arab/standard~vocalized: {بيتْهُن} {قَريب}.
 apc-Latn/arabizi: {beton} {2arib}.
-= *bet,sg,poss-3pl *2arib,ms
+= *bet,sg,poss-3pl~2:nsubj *2arib,ms
 
 # s.ppl.33
 apc-Arab/standard: {هيدا} {إبنهن}.
@@ -4693,13 +4693,13 @@ apc-Latn/arabizi: {esmon} {Sami}.
 apc-Arab/standard: {خيهن} {زغير}.
 apc-Arab/standard~vocalized: {خَيّْهُن} {زْغير}.
 apc-Latn/arabizi: {khayyon} {zghir}.
-= *khayy,sg,poss-3pl *zghir,ms
+= *khayy,sg,poss-3pl~2:nsubj *zghir,ms
 
 # s.ppl.86
 apc-Arab/standard: {عمتكن} {حلوة}!
 apc-Arab/standard~vocalized: {عَمِّتْكُن} {حِلْوِة}!
 apc-Latn/arabizi: {3ammetkon} {7elwe}!
-= *3amme,sg,poss-2pl *7elo,fs
+= *3amme,sg,poss-2pl~2:nsubj *7elo,fs
 
 # s.ppl.132
 apc-Arab/standard: {سافروا} {مبارح}.
@@ -4918,7 +4918,7 @@ apc-Arab/standard: {هُوّ} {لِبْناني}. {بْيِشْتِغْلوا} {
 
 # apc.story.neighbours#6
 apc-Latn/arabizi: {huwwe} {lebnene}. {byishteghlo} {kell} {yom} {b} {Beirut}.
-= huwwe *lebnene,ms ind,impf-3,*eshteghel,pl.verb kell>5:det *yom,sg b>7:case beirut
+= huwwe~2:nsubj *lebnene,ms ind,impf-3,*eshteghel,pl.verb kell>5:det *yom,sg b>7:case beirut
 
 # apc.story.neighbours#7
 apc-Arab/standard: {عِنْدْهُن} {وْلاد}؟
@@ -5069,11 +5069,11 @@ apc-Latn/arabizi: {el} {shahr} {el} {jey} {ra7} {sefer}.
 # s.trip.17
 apc-Arab/standard: {الجمعة} {الجاية} {رح} {نروح} {عالضيعة}.
 apc-Arab/standard~vocalized: {الجِمْعَة} {الجّايِة} {رَح} {نْروح} {عَالضَّيْعَة}.
-= el,*jem3a,sg el,*jeye,fs>1:amod ra7.fut sub,impf-1pl,*ra7 3a,el,*day3a,sg~2:nsubj
+= el,*jem3a,sg el,*jeye,fs>1:amod ra7.fut sub,impf-1pl,*ra7 3a,el,*day3a,sg~4:obl
 
 # s.trip.17
 apc-Latn/arabizi: {el} {jem3a} {el} {jeye} {ra7} {nru7} {3al} {day3a}.
-= el>2:det *jem3a,sg el>4:det *jeye,fs>2:amod ra7.fut sub,impf-1pl,*ra7 *3a,el>8:det *day3a,sg~4:nsubj
+= el>2:det *jem3a,sg el>4:det *jeye,fs>2:amod ra7.fut sub,impf-1pl,*ra7 *3a,el>8:det *day3a,sg~6:obl
 
 # s.trip.18
 apc-Arab/standard: {بعد} {بكرا} {منروح}.
@@ -5256,7 +5256,7 @@ apc-Latn/arabizi: {khod} {seyyarta}!
 apc-Arab/standard: {ضيعتي} {قريبة}.
 apc-Arab/standard~vocalized: {ضَيِعْتي} {قَريبِة}.
 apc-Latn/arabizi: {daye3ti} {2aribe}.
-= *day3a,poss-1sg,sg *2arib,fs
+= *day3a,poss-1sg,sg~2:nsubj *2arib,fs
 
 # s.trip.163
 apc-Arab/standard: {السيارة} {هونيك}.
@@ -5698,17 +5698,17 @@ apc-Latn/arabizi: {wen} {dawaki}?
 # s.health.44
 apc-Arab/standard: {حكيمي} {زغير}.
 apc-Arab/standard~vocalized: {حَكيمي} {زْغير}.
-= *7akim,sg,poss-1sg *zghir,ms
+= *7akim,sg,poss-1sg~2:nsubj *zghir,ms
 
 # s.health.44
 apc-Latn/arabizi: {7akimi} {zghir}.
-= *7akim,poss-1sg,sg *zghir,ms
+= *7akim,poss-1sg,sg~2:nsubj *zghir,ms
 
 # s.health.45
 apc-Arab/standard: {تيتاك} {حلوة}!
 apc-Arab/standard~vocalized: {} {حِلْوِة}!
 apc-Latn/arabizi: {tetak} {7elwe}!
-= *teta,sg,poss-2ms *7elo,fs
+= *teta,sg,poss-2ms~2:nsubj *7elo,fs
 
 # s.health.47
 apc-Arab/standard: {شو} {اسم} {تيتاك}؟
@@ -6267,13 +6267,13 @@ apc-Arab/standard~vocalized: {التِّلِفون} {مْعَطَّل}.
 
 # s.phone.372
 apc-Latn/arabizi: {el} {telefon} {m3attal}.
-= el *telefon,sg *m3attal,ms
+= el *telefon,sg~3:nsubj *m3attal,ms
 
 # s.phone.373
 apc-Arab/standard: {تلفوني} {معطل}.
 apc-Arab/standard~vocalized: {تِلِفوني} {مْعَطَّل}.
 apc-Latn/arabizi: {telefoni} {m3attal}.
-= *telefon,sg,poss-1sg *m3attal,ms
+= *telefon,sg,poss-1sg~2:nsubj *m3attal,ms
 
 # s.phone.374
 apc-Arab/standard: {السيارة} {معطلة}.
@@ -6282,7 +6282,7 @@ apc-Arab/standard~vocalized: {السِّيّارَة} {مْعَطّْلِة}.
 
 # s.phone.374
 apc-Latn/arabizi: {el} {siyyara} {m3attle}.
-= el *siyyara,sg *m3attal,fs
+= el *siyyara,sg~3:nsubj *m3attal,fs
 
 # s.phone.375
 apc-Arab/standard: {تلفونا} {هون}.
@@ -6417,7 +6417,7 @@ apc-Latn/arabizi: {bt7ebbi} {hal} {fostan}?
 apc-Arab/standard: {صبّاطي} {زغير}.
 apc-Arab/standard~vocalized: {صُبّاطي} {زْغير}.
 apc-Latn/arabizi: {sobbati} {zghir}.
-= *sobbat,sg,poss-1sg *zghir,ms
+= *sobbat,sg,poss-1sg~2:nsubj *zghir,ms
 
 # s.shop.400
 apc-Arab/standard: {التياب} {هون} {رخيصة}.
@@ -6432,7 +6432,7 @@ apc-Latn/arabizi: {el} {tyeb} {hon} {rkhise}.
 apc-Arab/standard: {تيابك} {حلوة}.
 apc-Arab/standard~vocalized: {تْيابِك} {حِلْوِة}.
 apc-Latn/arabizi: {tyebik} {7elwe}.
-= *tyeb,pl.noun,poss-2fs *7elo,fs
+= *tyeb,pl.noun,poss-2fs~2:nsubj *7elo,fs
 
 # s.shop.7
 apc-Arab/standard: {شو} {لونه}؟
@@ -6519,7 +6519,7 @@ apc-Latn/arabizi: {el} {ba7r} {azra2}.
 apc-Arab/standard: {شنطتي} {زرقا}.
 apc-Arab/standard~vocalized: {شَنْطْتي} {زَرْقا}.
 apc-Latn/arabizi: {shantti} {zar2a}.
-= *shanta,sg,poss-1sg *azra2,fs
+= *shanta,sg,poss-1sg~2:nsubj *azra2,fs
 
 # s.shop.15
 apc-Arab/standard: {بدّك} {الأزرق}؟
@@ -6570,7 +6570,7 @@ apc-Arab/standard~vocalized: {الفُسْتان} {الأَحْمَر} {أَغْ
 
 # s.shop.20
 apc-Latn/arabizi: {el} {fostan} {el} {a7mar} {aghla}.
-= el>2:det *fostan,sg el>4:det *a7mar,ms>2:amod *aghla,ms
+= el>2:det *fostan,sg~5:nsubj el>4:det *a7mar,ms>2:amod *aghla,ms
 
 # s.shop.21
 apc-Arab/standard: {بيروت} {أكبر} {من} {الضيعة}.
@@ -6585,13 +6585,13 @@ apc-Latn/arabizi: {Beirut} {akbar} {men} {el} {day3a}.
 apc-Arab/standard: {خيّي} {أكبر} {منّي}.
 apc-Arab/standard~vocalized: {خَيّي} {أَكْبَر} {مِنّي}.
 apc-Latn/arabizi: {khayyi} {akbar} {menni}.
-= *khayy,sg,poss-1sg *akbar,ms *men.than,poss-1sg
+= *khayy,sg,poss-1sg~2:nsubj *akbar,ms *men.than,poss-1sg
 
 # s.shop.23
 apc-Arab/standard: {إختي} {أزغر} {منّي}.
 apc-Arab/standard~vocalized: {إِخْتي} {أَزْغَر} {مِنّي}.
 apc-Latn/arabizi: {ekhti} {azghar} {menni}.
-= *ekht,sg,poss-1sg *azghar,fs *men.than,poss-1sg
+= *ekht,sg,poss-1sg~2:nsubj *azghar,fs *men.than,poss-1sg
 
 # s.shop.24
 apc-Arab/standard: {بدّي} {واحد} {أزغر}.
@@ -6687,19 +6687,19 @@ apc-Latn/arabizi: {bt7ebbi} {hal} {2amis}?
 apc-Arab/standard: {شنطتنا} {بيضا}.
 apc-Arab/standard~vocalized: {شَنْطَتْنا} {بَيْضا}.
 apc-Latn/arabizi: {shantatna} {bayda}.
-= *shanta,sg,poss-1pl *abyad,fs
+= *shanta,sg,poss-1pl~2:nsubj *abyad,fs
 
 # s.shop.123
 apc-Arab/standard: {بيّي} {أكبر} {منّي}.
 apc-Arab/standard~vocalized: {بَيّي} {أَكْبَر} {مِنّي}.
 apc-Latn/arabizi: {bayyi} {akbar} {menni}.
-= *bayy,sg,poss-1sg *akbar,ms *men.than,poss-1sg
+= *bayy,sg,poss-1sg~2:nsubj *akbar,ms *men.than,poss-1sg
 
 # s.shop.125
 apc-Arab/standard: {إبني} {أكبر} {منّي}.
 apc-Arab/standard~vocalized: {إِبْني} {أَكْبَر} {مِنّي}.
 apc-Latn/arabizi: {ebni} {akbar} {menni}.
-= *ebn,sg,poss-1sg *akbar,ms *men.than,poss-1sg
+= *ebn,sg,poss-1sg~2:nsubj *akbar,ms *men.than,poss-1sg
 
 # s.shop.133
 apc-Arab/standard: {جرب}!
@@ -6732,7 +6732,7 @@ apc-Arab/standard~vocalized: {السِّيّارَة} {أَحْلى}.
 
 # s.shop.266
 apc-Latn/arabizi: {el} {siyyara} {a7la}.
-= el *siyyara,sg *a7la,fs
+= el *siyyara,sg~3:nsubj *a7la,fs
 
 # s.shop.284
 apc-Arab/standard: {نحنا} {أكبر}.
@@ -6744,7 +6744,7 @@ apc-Latn/arabizi: {ne7na} {akbar}.
 apc-Arab/standard: {فستانا} {أحمر}.
 apc-Arab/standard~vocalized: {فُسْتانّا} {أَحْمَر}.
 apc-Latn/arabizi: {fostanna} {a7mar}.
-= *fostan,sg,poss-1pl *a7mar,ms
+= *fostan,sg,poss-1pl~2:nsubj *a7mar,ms
 
 # s.shop.286
 apc-Arab/standard: {شفلي} {الفستان}!
@@ -6777,7 +6777,7 @@ apc-Arab/standard: {الأَحْمَر} {بْخَمْسين} {دولار}، {و�
 
 # apc.story.dress#2
 apc-Latn/arabizi: {el} {a7mar} {b} {khamsin} {dollar}, {w} {el} {azra2} {b} {3eshrin}.
-= el>2:det *a7mar,ms b>4:case khamsin *dollar,sg~2:nsubj w el>8:det *azra2,ms b>10:case 3eshrin
+= el>2:det *a7mar,ms b>4:case khamsin *dollar,sg w el>8:det *azra2,ms b>10:case 3eshrin
 
 # apc.story.dress#3
 apc-Arab/standard: {الأَزْرَق} {أَرْخَص}. {فِيّي} {جَرّْبُه}؟
@@ -6795,7 +6795,7 @@ apc-Latn/arabizi: {akid}, {tfaddali}.
 # apc.story.dress#6
 apc-Arab/standard: {زْغير} {كْتير}. {بَدّي} {قْياس} {أَكْبَر}.
 apc-Latn/arabizi: {zghir} {ktir}. {baddi} {2yes} {akbar}.
-= *zghir,ms ktir *badd,poss-1sg *2yes,sg~1:nsubj *akbar,ms>4:amod
+= *zghir,ms ktir *badd,poss-1sg *2yes,sg~3:obj *akbar,ms>4:amod
 
 # apc.story.dress#7
 apc-Arab/standard: {مَعْليش}، {ما} {عِنْدي} {أَكْبَر}. {بَسّ} {عِنْدي} {الأَسْوَد}.
@@ -7079,11 +7079,11 @@ apc-Latn/arabizi: {kam} {marra}?
 # s.date.34
 apc-Arab/standard: {أوّل} {مرّة} {بلبنان}.
 apc-Arab/standard~vocalized: {أَوَّل} {مَرَّة} {بْلِبْنان}.
-= *awwal,fs *marra,sg~1:nsubj b,*lebnen
+= *awwal,fs *marra,sg b,*lebnen
 
 # s.date.34
 apc-Latn/arabizi: {awwal} {marra} {b} {Lebnen}.
-= *awwal,fs *marra,sg~1:nsubj b>4:case lebnen
+= *awwal,fs *marra,sg b>4:case lebnen
 
 # s.date.35
 apc-Arab/standard: {هيدي} {تاني} {مرّة}.
@@ -7259,20 +7259,20 @@ apc-Latn/arabizi: {tna3shar} {dollar}? {ghali}!
 # s.date.211
 apc-Arab/standard: {تاني} {مرّة} {بلبنان}.
 apc-Arab/standard~vocalized: {تاني} {مَرَّة} {بْلِبْنان}.
-= *tene,fs *marra,sg~1:nsubj b,*lebnen
+= *tene,fs *marra,sg b,*lebnen
 
 # s.date.211
 apc-Latn/arabizi: {tene} {marra} {b} {Lebnen}.
-= *tene,fs *marra,sg~1:nsubj b lebnen
+= *tene,fs *marra,sg b lebnen
 
 # s.date.212
 apc-Arab/standard: {أوّل} {مرّة} {ببيروت}.
 apc-Arab/standard~vocalized: {أَوَّل} {مَرَّة} {بْبيروت}.
-= *awwal,fs *marra,sg~1:nsubj b,*beirut
+= *awwal,fs *marra,sg b,*beirut
 
 # s.date.212
 apc-Latn/arabizi: {awwal} {marra} {b} {Beirut}.
-= *awwal,fs *marra,sg~1:nsubj b beirut
+= *awwal,fs *marra,sg b beirut
 
 # s.date.213
 apc-Arab/standard: {هيدي} {أوّل} {مرّة}.
@@ -7311,7 +7311,7 @@ apc-Latn/arabizi: {shi} {marra} {akalti} {jebne}?
 apc-Arab/standard: {هيدا} {تاني} {شهر}.
 apc-Arab/standard~vocalized: {هَيدا} {تاني} {شَهِر}.
 apc-Latn/arabizi: {hayda} {tene} {shahr}.
-= hayda *tene,ms *shahr,sg~2:nsubj
+= hayda *tene,ms *shahr,sg
 
 # apc.story.birthday#0
 apc-Arab/standard: {مايا}، {إِمْتى} {عيد} {ميلادِك}؟
@@ -7347,7 +7347,7 @@ apc-Latn/arabizi: {yalla}, {ra7} {na3mel} {7afle}!
 # apc.story.birthday#6
 apc-Arab/standard: {أَوَّل} {مَرَّة}! {شُكْراً} {سامي}!
 apc-Latn/arabizi: {awwal} {marra}! {shukran} {Sami}!
-= *awwal,fs *marra,sg~1:nsubj shukran sami
+= *awwal,fs *marra,sg shukran sami
 
 # apc.story.birthday#7
 apc-Arab/standard: {كِلّ} {سِنِة} {وإِنْتي} {سالْمِة}!
@@ -7375,7 +7375,7 @@ apc-Latn/arabizi: {kenna} {nekol} {3end} {teta} {nhar} {el} {a7ad}.
 apc-Arab/standard: {لمّا} {كنت} {زغير}، {كنت} {العب} {فوتبول}.
 apc-Arab/standard~vocalized: {لَمّا} {كِنِت} {زْغير}، {كِنِت} {اِلْعَب} {فوتْبول}.
 apc-Latn/arabizi: {lamma} {kent} {zghir}, {kent} {el3ab} {football}.
-= lamma *kan,perf-1sg *zghir,ms *kan,perf-1sg sub,impf-1sg,*le3eb *football,sg~3:nsubj
+= lamma *kan,perf-1sg *zghir,ms *kan,perf-1sg sub,impf-1sg,*le3eb *football,sg~5:obj
 
 # s.child.4
 apc-Arab/standard: {لمّا} {كنت} {زغيرة}، {كنت} {غنّي} {كتير}.
@@ -7557,11 +7557,11 @@ apc-Latn/arabizi: {ma} {3ad} {fiyyi} {nem} {bel} {lel}.
 # s.child.29
 apc-Arab/standard: {لمّا} {كنت} {زغيرة}، {كنت} {روح} {عالمدرسة} {لحالي}.
 apc-Arab/standard~vocalized: {لَمّا} {كِنِت} {زْغيرِة}، {كِنِت} {روح} {عَالمَدْرَسِة} {لَحالي}.
-= lamma *kan,perf-1sg *zghir,fs *kan,perf-1sg sub,impf-1sg,*ra7 3a,el,*madrase,sg~3:nsubj *la7al,poss-1sg
+= lamma *kan,perf-1sg *zghir,fs *kan,perf-1sg sub,impf-1sg,*ra7 3a,el,*madrase,sg~5:obl *la7al,poss-1sg
 
 # s.child.29
 apc-Latn/arabizi: {lamma} {kent} {zghire}, {kent} {ru7} {3al} {madrase} {la7ali}.
-= lamma *kan,perf-1sg *zghir,fs *kan,perf-1sg sub,impf-1sg,*ra7 *3a,el>7:det *madrase,sg~3:nsubj *la7al,poss-1sg
+= lamma *kan,perf-1sg *zghir,fs *kan,perf-1sg sub,impf-1sg,*ra7 *3a,el>7:det *madrase,sg~5:obl *la7al,poss-1sg
 
 # s.child.73
 apc-Arab/standard: {هي} {بعدها} {مبسوطة}.
@@ -7770,14 +7770,14 @@ apc-Arab/standard~vocalized: {أَنا} {جايِة}!
 apc-Latn/arabizi: {ana} {jeye}!
 = ana~2:nsubj *jeye,fs
 
-# s.road.14 absurd
+# s.road.14
 apc-Arab/standard: {أنا} {قاعد} {بالبيت}.
 apc-Arab/standard~vocalized: {أَنا} {قاعِد} {بِالبيت}.
-= ana *2a3ed,ptcp,ms b,el,*bet,sg~2:nsubj
+= ana *2a3ed,ptcp,ms b,el,*bet,sg
 
-# s.road.14 absurd
+# s.road.14
 apc-Latn/arabizi: {ana} {2a3ed} {bel} {bet}.
-= ana *2a3ed,ptcp,ms *b,el>4:det *bet,sg~2:nsubj
+= ana *2a3ed,ptcp,ms *b,el>4:det *bet,sg
 
 # s.road.15
 apc-Arab/standard: {وين} {قاعدين}؟
@@ -7792,7 +7792,7 @@ apc-Arab/standard~vocalized: {أَنا} {قاعْدِة} {بِالسِّيّار
 
 # s.road.16
 apc-Latn/arabizi: {ana} {2a3de} {bel} {siyyara}.
-= ana *2a3ed,ptcp,fs *b,el>4:det *siyyara,sg
+= ana~2:nsubj *2a3ed,ptcp,fs *b,el>4:det *siyyara,sg
 
 # s.road.17
 apc-Arab/standard: {التاكسي} {واقف} {هون}.
@@ -7924,7 +7924,7 @@ apc-Latn/arabizi: {alo} {Sami}, {wenak}?
 
 # apc.story.service#1
 apc-Arab/standard: {أَنا} {بِالسِّرْفيس}، {جاي}.
-= ana b,el,*servees,sg~3:nsubj *jeye,ms
+= ana b,el,*servees,sg *jeye,ms
 
 # apc.story.service#1
 apc-Latn/arabizi: {ana} {bel} {servees}, {jey}.
@@ -8044,7 +8044,7 @@ apc-Arab/standard~vocalized: {الامْتِحان} {كان} {مْنيح}؟
 
 # s.work.11
 apc-Latn/arabizi: {el} {emte7an} {ken} {mni7}?
-= el>2:det *emte7an,sg *kan,perf-3ms *mni7,ms
+= el>2:det *emte7an,sg~4:nsubj *kan,perf-3ms *mni7,ms
 
 # s.work.12
 apc-Arab/standard: {أنا} {مهندس}.
@@ -8086,7 +8086,7 @@ apc-Latn/arabizi: {el} {mudir} {mish} {hon}.
 apc-Arab/standard: {مديري} {منيح}.
 apc-Arab/standard~vocalized: {مُديري} {مْنيح}.
 apc-Latn/arabizi: {mudiri} {mni7}.
-= *mudir,sg,poss-1sg *mni7,ms
+= *mudir,sg,poss-1sg~2:nsubj *mni7,ms
 
 # s.work.18
 apc-Arab/standard: {صار} {عمري} {تلاتين}.
@@ -8124,10 +8124,10 @@ apc-Arab/standard~vocalized: {إِذا} {فيكي}، {دِقّيلي}.
 apc-Latn/arabizi: {iza} {fiki}, {de22ili}.
 = iza *fi.can,poss-2fs *de22,imp,fs.verb,la-1sg
 
-# s.work.24 absurd
+# s.work.24
 apc-Arab/standard: {ما} {رحت} {عالشغل} {لأنّه} {كنت} {مريض}.
 apc-Arab/standard~vocalized: {ما} {رِحِت} {عَالشُّغُل} {لَأَنُّه} {كِنِت} {مْريض}.
-= ma *ra7,perf-1sg 3a,el,*shoghl,sg~6:nsubj la2anno *kan,perf-1sg *mrid,ms
+= ma *ra7,perf-1sg 3a,el,*shoghl,sg~2:obl la2anno *kan,perf-1sg *mrid,ms
 
 # s.work.24
 apc-Latn/arabizi: {ma} {re7t} {3al} {shoghl} {la2anno} {kent} {mrid}.
@@ -8314,7 +8314,7 @@ apc-Latn/arabizi: {Sami}, {shu} {btishteghel} {hala2}?
 
 # apc.story.new-job#1
 apc-Arab/standard: {صِرِت} {مْهَنْدِس} {بْشِرْكِة} {كْبيرِة} {بْبيروت}.
-= *sar,perf-1sg *mhandes,ms b,*sherke,sg *kbir,fs>3:amod b,*beirut~4:nsubj
+= *sar,perf-1sg *mhandes,ms b,*sherke,sg *kbir,fs>3:amod b,*beirut
 
 # apc.story.new-job#1
 apc-Latn/arabizi: {sert} {mhandes} {b} {sherke} {kbire} {b} {Beirut}.
@@ -8630,11 +8630,11 @@ apc-Latn/arabizi: {shefetkon} {mbere7}.
 # s.party.91
 apc-Arab/standard: {هديتي} {زرقا}.
 apc-Arab/standard~vocalized: {هْدِيّْتي} {زَرْقا}.
-= *hdiyye,sg,poss-1sg *azra2,fs
+= *hdiyye,sg,poss-1sg~2:nsubj *azra2,fs
 
 # s.party.91
 apc-Latn/arabizi: {hdeyyti} {zar2a}.
-= *hdiyye,poss-1sg,sg *azra2,fs
+= *hdiyye,poss-1sg,sg~2:nsubj *azra2,fs
 
 # s.party.123
 apc-Arab/standard: {عزمكن} {عالعرس}.
@@ -8802,7 +8802,7 @@ apc-Arab/standard~vocalized: {الطَّقِس} {حِلو} {اليوم}.
 
 # s.weather.2
 apc-Latn/arabizi: {el} {ta2s} {7elo} {el} {yom}.
-= el>2:det *ta2s,sg *7elo,ms el>5:det *yom,sg~3:nsubj
+= el>2:det *ta2s,sg *7elo,ms el>5:det *yom,sg
 
 # s.weather.3
 apc-Arab/standard: {في} {شمس} {وفي} {شوب}.
@@ -8832,7 +8832,7 @@ apc-Arab/standard~vocalized: {الطَّقِس} {دافي}.
 
 # s.weather.6
 apc-Latn/arabizi: {el} {ta2s} {dafi}.
-= el>2:det *ta2s,sg *dafi,ms
+= el>2:det *ta2s,sg~3:nsubj *dafi,ms
 
 # s.weather.29
 apc-Arab/standard: {ليش} {الطقس} {هيك} {اليوم}؟
@@ -8913,7 +8913,7 @@ apc-Arab/standard~vocalized: {البَحِر} {بارِد}.
 
 # s.weather.15
 apc-Latn/arabizi: {el} {ba7r} {bared}.
-= el>2:det *ba7r,sg *bared,ms
+= el>2:det *ba7r,sg~3:nsubj *bared,ms
 
 # s.weather.16
 apc-Arab/standard: {أنا} {بحب} {الربيع}.
@@ -8931,7 +8931,7 @@ apc-Arab/standard~vocalized: {بِالشِّتي} {الطَّقِس} {بارِد
 
 # s.weather.17
 apc-Latn/arabizi: {bel} {sheti} {el} {ta2s} {bared}.
-= *b,el>2:det *shiti,sg el>4:det *ta2s,sg *bared,ms
+= *b,el>2:det *shiti,sg el>4:det *ta2s,sg~5:nsubj *bared,ms
 
 # s.weather.18
 apc-Arab/standard: {بالصيفية} {مننزل} {عالبحر}.
@@ -8949,7 +8949,7 @@ apc-Arab/standard~vocalized: {الخَريف} {حِلو} {بْلِبْنان}.
 
 # s.weather.19
 apc-Latn/arabizi: {el} {kharif} {7elo} {b} {Lebnen}.
-= el>2:det *kharif,sg *7elo,ms b>5:case lebnen
+= el>2:det *kharif,sg~3:nsubj *7elo,ms b>5:case lebnen
 
 # s.weather.20
 apc-Arab/standard: {بتحب} {الشتي} {أو} {الصيفية}؟
@@ -9054,7 +9054,7 @@ apc-Arab/standard~vocalized: {البَحِر} {سُخُن}.
 
 # s.weather.76
 apc-Latn/arabizi: {el} {ba7r} {sokhn}.
-= el *ba7r,sg *sokhn,ms
+= el *ba7r,sg~3:nsubj *sokhn,ms
 
 # s.weather.81
 apc-Arab/standard: {بالشتي} {الطقس} {سخن}.
@@ -9063,7 +9063,7 @@ apc-Arab/standard~vocalized: {بِالشِّتي} {الطَّقِس} {سُخُن
 
 # s.weather.81
 apc-Latn/arabizi: {bel} {sheti} {el} {ta2s} {sokhn}.
-= *b,el *shiti,sg el *ta2s,sg *sokhn,ms
+= *b,el *shiti,sg el *ta2s,sg~5:nsubj *sokhn,ms
 
 # s.weather.102
 apc-Arab/standard: {بعض} {الشباب} {نزلوا} {عالمطعم}.
@@ -9180,7 +9180,7 @@ apc-Arab/standard: {صَحّ}؟ {كِلّ} {الجَّبَل} {أَبْيَض}؟
 
 # apc.story.snow#1
 apc-Latn/arabizi: {sa77}? {kell} {el} {jabal} {abyad}?
-= sa77 kell el>4:det *jabal,sg *abyad,ms
+= sa77 kell el>4:det *jabal,sg~5:nsubj *abyad,ms
 
 # apc.story.snow#2
 apc-Arab/standard: {إيه}، {والهَوا} {قَوي} {كْتير}.
@@ -9188,7 +9188,7 @@ apc-Arab/standard: {إيه}، {والهَوا} {قَوي} {كْتير}.
 
 # apc.story.snow#2
 apc-Latn/arabizi: {eh}, {w} {el} {hawa} {2awi} {ktir}.
-= eh w el>4:det *hawa,sg *2awi,ms ktir
+= eh w el>4:det *hawa,sg~5:nsubj *2awi,ms ktir
 
 # apc.story.snow#4
 apc-Arab/standard: {بَعِض} {النّاس} {راحوا} {عَالتَّلِج}.
@@ -9441,7 +9441,7 @@ apc-Arab/standard~vocalized: {غَسِّل} {البَقْدونِس} {مْنيح
 
 # s.cook.30
 apc-Latn/arabizi: {ghassel} {el} {ba2dunes} {mni7}.
-= *ghassal,imp,ms.verb el>3:det *ba2dounes,sg~1:obj *mni7,ms
+= *ghassal,imp,ms.verb el>3:det *ba2dounes,sg~4:nsubj *mni7,ms
 
 # s.cook.28
 apc-Arab/standard: {إمي} {بتطبخ} {كتير} {منيح}.
@@ -9606,7 +9606,7 @@ apc-Arab/standard~vocalized: {الفيلِم} {يَلّي} {شِفْتُه} {م�
 
 # s.who.10
 apc-Latn/arabizi: {el} {film} {yalli} {shefto} {mbere7} {ken} {7elo}.
-= el>2:det *film,sg yalli *shef,perf-1sg,obj-3ms mbere7 *kan,perf-3ms *7elo,ms
+= el>2:det *film,sg~7:nsubj yalli *shef,perf-1sg,obj-3ms mbere7 *kan,perf-3ms *7elo,ms
 
 # s.who.11
 apc-Arab/standard: {الأكل} {يلي} {طبخته} {إمي} {طيّب} {كتير}.
@@ -9759,7 +9759,7 @@ apc-Latn/arabizi: {hayde} {emmna}.
 apc-Arab/standard: {إمكن} {حلوة}!
 apc-Arab/standard~vocalized: {إِمّْكُن} {حِلْوِة}!
 apc-Latn/arabizi: {emmkon} {7elwe}!
-= *emm,sg,poss-2pl *7elo,fs
+= *emm,sg,poss-2pl~2:nsubj *7elo,fs
 
 # s.who.38
 apc-Arab/standard: {الشباب} {يلي} {راحوا} {عالمطعم} {رجعوا}.
@@ -10142,10 +10142,10 @@ apc-Arab/standard~vocalized: {صارْلُه} {شَهِر} {ما} {زار} {تي
 apc-Latn/arabizi: {sarlo} {shahr} {ma} {zar} {teta}.
 = *sar,perf-3ms,la-3ms *shahr,sg ma *zar,perf-3ms *teta,sg~4:obj
 
-# s.long.5 absurd
+# s.long.5
 apc-Arab/standard: {صارلها} {زمان} {ساكنة} {ببيروت}.
 apc-Arab/standard~vocalized: {صارْلها} {زَمان} {ساكْنِة} {بْبيروت}.
-= *sar,perf-3ms,la-3fs zamen *seken,ptcp,fs b,*beirut~3:nsubj
+= *sar,perf-3ms,la-3fs zamen *seken,ptcp,fs b,*beirut~3:obl
 
 # s.long.5
 apc-Latn/arabizi: {sarla} {zamen} {sekne} {b} {Beirut}.
@@ -10265,10 +10265,10 @@ apc-Arab/standard~vocalized: {وَلا} {مَرَّة} {أَكَلِت} {كِب�
 apc-Latn/arabizi: {wala} {marra} {akalt} {kebbe}.
 = wala *marra,sg *akal,perf-1sg *kebbe,sg~3:obj
 
-# s.long.23 absurd
+# s.long.23
 apc-Arab/standard: {صرت} {رايحة} {عبيروت} {مرتين}.
 apc-Arab/standard~vocalized: {صِرِت} {رايْحَة} {عَبيروت} {مَرّْتين}.
-= *sar,perf-1sg *ra7,ptcp,fs 3a,*beirut~2:nsubj *marra@Number=Sing,dual
+= *sar,perf-1sg *ra7,ptcp,fs 3a,*beirut~2:obl *marra@Number=Sing,dual
 
 # s.long.23
 apc-Latn/arabizi: {sert} {ray7a} {3a} {Beirut} {marrten}.
@@ -10424,7 +10424,7 @@ apc-Arab/standard: {أَكَلِت} {هون} {مَرّْتين}. {الأَكِل
 
 # apc.story.waiting#5
 apc-Latn/arabizi: {akalt} {hon} {marrten}. {el} {akl} {ktir} {tayyeb}.
-= *akal,perf-1sg hon *marra@Number=Sing,dual el>5:det *akl,sg ktir *tayyeb,ms
+= *akal,perf-1sg hon *marra@Number=Sing,dual el>5:det *akl,sg~7:nsubj ktir *tayyeb,ms
 
 # apc.story.waiting#7
 apc-Arab/standard: {صارْلَك} {ساعَة} {عَم} {تِنْطُر}؟ {يا} {حَرام}!
@@ -10540,9 +10540,9 @@ apc-Arab/standard: {اسمه} {مكتوب} {عالباب}.
 apc-Arab/standard~vocalized: {اِسْمُه} {مَكْتوب} {عَالباب}.
 = *esm,sg,poss-3ms>2:nsubj *katab,ptcp,ms,pass 3a,el,*beb,sg>2:obl
 
-# s.closed.13
+# s.closed.13 absurd
 apc-Latn/arabizi: {esmo} {maktub} {3al} {beb}.
-= *esm,sg,poss-3ms *katab,ptcp,ms,pass *3a,el>4:det *beb,sg
+= *esm,sg,poss-3ms~2:nsubj *katab,ptcp,ms,pass *3a,el>4:det *beb,sg
 
 # s.closed.14
 apc-Arab/standard: {كتبت} {اسمي} {هون}.
@@ -10599,7 +10599,7 @@ apc-Arab/standard~vocalized: {إِنْتي} {مَعْزومِة} {عَالحَف
 
 # s.closed.20
 apc-Latn/arabizi: {enti} {ma3zume} {3al} {7afle}.
-= enti *3azam,ptcp,fs,pass *3a,el>4:det *7afle,sg
+= enti~2:nsubj *3azam,ptcp,fs,pass *3a,el>4:det *7afle,sg
 
 # s.closed.21
 apc-Arab/standard: {إنت} {معزوم} {عالحفلة}.
@@ -10659,7 +10659,7 @@ apc-Arab/standard~vocalized: {الكَهْرَبا} {مْعَطّْلِة}.
 
 # s.closed.27
 apc-Latn/arabizi: {el} {kahraba} {m3attle}.
-= el *kahraba,sg *m3attal,fs
+= el *kahraba,sg~3:nsubj *m3attal,fs
 
 # s.closed.28 absurd
 apc-Arab/standard: {الطاولة} {مأخودة}؟
@@ -11306,11 +11306,11 @@ apc-Latn/arabizi: {lamma} {kent} {zghir}, {kent} {7ebb} {el} {ba7r}.
 # s.while.8
 apc-Arab/standard: {لمّا} {كنت} {زغيرة}، {كنت} {روح} {عالضيعة} {كلّ} {سبت}.
 apc-Arab/standard~vocalized: {لَمّا} {كِنِت} {زْغيرِة}، {كِنِت} {روح} {عَالضَّيْعَة} {كِلّ} {سَبِت}.
-= lamma *kan,perf-1sg *zghir,fs *kan,perf-1sg sub,impf-1sg,*ra7 3a,el,*day3a,sg~3:nsubj kell *sabt,sg
+= lamma *kan,perf-1sg *zghir,fs *kan,perf-1sg sub,impf-1sg,*ra7 3a,el,*day3a,sg~5:obl kell *sabt,sg
 
 # s.while.8
 apc-Latn/arabizi: {lamma} {kent} {zghire}, {kent} {ru7} {3al} {day3a} {kell} {sabt}.
-= lamma *kan,perf-1sg *zghir,fs *kan,perf-1sg sub,impf-1sg,*ra7 *3a,el>7:det *day3a,sg~3:nsubj kell *sabt,sg
+= lamma *kan,perf-1sg *zghir,fs *kan,perf-1sg sub,impf-1sg,*ra7 *3a,el>7:det *day3a,sg~5:obl kell *sabt,sg
 
 # s.while.9
 apc-Arab/standard: {لمّا} {كنّا} {ببيروت}، {شفنا} {مايا}.
@@ -14689,7 +14689,7 @@ apc-Latn/arabizi: {kam} {3elbe}? {tleten} {aw} {arb3in}?
 apc-Arab/standard: {هيدا} {أوّل} {مفتاح}.
 apc-Arab/standard~vocalized: {هَيدا} {أَوَّل} {مِفْتاح}.
 apc-Latn/arabizi: {hayda} {awwal} {mefte7}.
-= hayda *awwal,ms *mefte7,sg~2:nsubj
+= hayda *awwal,ms *mefte7,sg
 
 # s.cf11.34
 apc-Arab/standard: {هيدي} {تاني} {علبة}.
@@ -14701,13 +14701,13 @@ apc-Latn/arabizi: {hayde} {tene} {3elbe}.
 apc-Arab/standard: {هيداك} {تالت} {دفتر}.
 apc-Arab/standard~vocalized: {هَيداك} {تالِت} {دَفْتَر}.
 apc-Latn/arabizi: {haydek} {telet} {daftar}.
-= haydek *telet,ms *dafter,sg~2:nsubj
+= haydek *telet,ms *dafter,sg
 
 # s.cf11.36
 apc-Arab/standard: {وين} {رابع} {مفتاح}؟
 apc-Arab/standard~vocalized: {وين} {رابِع} {مِفْتاح}؟
 apc-Latn/arabizi: {wen} {rabe3} {mefte7}?
-= wen *rabe3,ms *mefte7,sg~2:nsubj
+= wen *rabe3,ms *mefte7,sg
 
 # s.cf11.37
 apc-Arab/standard: {هيدي} {خامس} {علبة}.
@@ -14719,13 +14719,13 @@ apc-Latn/arabizi: {hayde} {khames} {3elbe}.
 apc-Arab/standard: {هيدا} {سادس} {دفتر}.
 apc-Arab/standard~vocalized: {هَيدا} {سادِس} {دَفْتَر}.
 apc-Latn/arabizi: {hayda} {sedes} {daftar}.
-= hayda *sedes,ms *dafter,sg~2:nsubj
+= hayda *sedes,ms *dafter,sg
 
 # s.cf11.39
 apc-Arab/standard: {وين} {سابع} {مفتاح}؟
 apc-Arab/standard~vocalized: {وين} {سابِع} {مِفْتاح}؟
 apc-Latn/arabizi: {wen} {sebe3} {mefte7}?
-= wen *sebe3,ms *mefte7,sg~2:nsubj
+= wen *sebe3,ms *mefte7,sg
 
 # s.cf11.40
 apc-Arab/standard: {هيديك} {تامن} {علبة}.
@@ -14736,7 +14736,7 @@ apc-Latn/arabizi: {haydik} {temen} {3elbe}.
 # s.cf11.41
 apc-Arab/standard: {تاسع} {دفتر} {بالعلبة}.
 apc-Arab/standard~vocalized: {تاسِع} {دَفْتَر} {بِالعِلْبِة}.
-= *tese3,ms *dafter,sg>3:nsubj b,el,*3elbe,sg~1:nsubj
+= *tese3,ms *dafter,sg>3:nsubj b,el,*3elbe,sg
 
 # s.cf11.41
 apc-Latn/arabizi: {tese3} {daftar} {bel} {3elbe}.
@@ -14749,7 +14749,7 @@ apc-Arab/standard~vocalized: {هَيدا} {عاشِر} {مِفْتاح}، {مِ�
 
 # s.cf11.42
 apc-Latn/arabizi: {hayda} {3asher} {mefte7}, {mish} {tese3} {mefte7}.
-= hayda *3asher,ms *mefte7,sg~2:nsubj mish *tese3,ms *mefte7,sg
+= hayda *3asher,ms *mefte7,sg mish *tese3,ms *mefte7,sg
 
 # s.cf11.43
 apc-Arab/standard: {أربعة}، {أربعة}.
@@ -15118,49 +15118,49 @@ apc-Latn/arabizi: {2addesh} {el} {3elbe}? {tleten}.
 apc-Arab/standard: {هيدا} {تاني} {مفتاح}.
 apc-Arab/standard~vocalized: {هَيدا} {تاني} {مِفْتاح}.
 apc-Latn/arabizi: {hayda} {tene} {mefte7}.
-= hayda *tene,ms *mefte7,sg~2:nsubj
+= hayda *tene,ms *mefte7,sg
 
 # s.cf11.285
 apc-Arab/standard: {هيدا} {تالت} {مفتاح}.
 apc-Arab/standard~vocalized: {هَيدا} {تالِت} {مِفْتاح}.
 apc-Latn/arabizi: {hayda} {telet} {mefte7}.
-= hayda *telet,ms *mefte7,sg~2:nsubj
+= hayda *telet,ms *mefte7,sg
 
 # s.cf11.286
 apc-Arab/standard: {هيدا} {رابع} {مفتاح}.
 apc-Arab/standard~vocalized: {هَيدا} {رابِع} {مِفْتاح}.
 apc-Latn/arabizi: {hayda} {rabe3} {mefte7}.
-= hayda *rabe3,ms *mefte7,sg~2:nsubj
+= hayda *rabe3,ms *mefte7,sg
 
 # s.cf11.287
 apc-Arab/standard: {هيدا} {خامس} {مفتاح}.
 apc-Arab/standard~vocalized: {هَيدا} {خامِس} {مِفْتاح}.
 apc-Latn/arabizi: {hayda} {khames} {mefte7}.
-= hayda *khames,ms *mefte7,sg~2:nsubj
+= hayda *khames,ms *mefte7,sg
 
 # s.cf11.288
 apc-Arab/standard: {هيدا} {سادس} {مفتاح}.
 apc-Arab/standard~vocalized: {هَيدا} {سادِس} {مِفْتاح}.
 apc-Latn/arabizi: {hayda} {sedes} {mefte7}.
-= hayda *sedes,ms *mefte7,sg~2:nsubj
+= hayda *sedes,ms *mefte7,sg
 
 # s.cf11.289
 apc-Arab/standard: {هيدا} {سابع} {مفتاح}.
 apc-Arab/standard~vocalized: {هَيدا} {سابِع} {مِفْتاح}.
 apc-Latn/arabizi: {hayda} {sebe3} {mefte7}.
-= hayda *sebe3,ms *mefte7,sg~2:nsubj
+= hayda *sebe3,ms *mefte7,sg
 
 # s.cf11.290
 apc-Arab/standard: {هيدا} {تامن} {مفتاح}.
 apc-Arab/standard~vocalized: {هَيدا} {تامِن} {مِفْتاح}.
 apc-Latn/arabizi: {hayda} {temen} {mefte7}.
-= hayda *temen,ms *mefte7,sg~2:nsubj
+= hayda *temen,ms *mefte7,sg
 
 # s.cf11.291
 apc-Arab/standard: {هيدا} {تاسع} {مفتاح}.
 apc-Arab/standard~vocalized: {هَيدا} {تاسِع} {مِفْتاح}.
 apc-Latn/arabizi: {hayda} {tese3} {mefte7}.
-= hayda *tese3,ms *mefte7,sg~2:nsubj
+= hayda *tese3,ms *mefte7,sg
 
 # s.cf11.298
 apc-Arab/standard: {هيدي} {تامن} {علبة}.
@@ -15172,55 +15172,55 @@ apc-Latn/arabizi: {hayde} {temen} {3elbe}.
 apc-Arab/standard: {هيداك} {أوّل} {دفتر}.
 apc-Arab/standard~vocalized: {هَيداك} {أَوَّل} {دَفْتَر}.
 apc-Latn/arabizi: {haydek} {awwal} {daftar}.
-= haydek *awwal,ms *dafter,sg~2:nsubj
+= haydek *awwal,ms *dafter,sg
 
 # s.cf11.301
 apc-Arab/standard: {هيداك} {تاني} {دفتر}.
 apc-Arab/standard~vocalized: {هَيداك} {تاني} {دَفْتَر}.
 apc-Latn/arabizi: {haydek} {tene} {daftar}.
-= haydek *tene,ms *dafter,sg~2:nsubj
+= haydek *tene,ms *dafter,sg
 
 # s.cf11.302
 apc-Arab/standard: {هيداك} {رابع} {دفتر}.
 apc-Arab/standard~vocalized: {هَيداك} {رابِع} {دَفْتَر}.
 apc-Latn/arabizi: {haydek} {rabe3} {daftar}.
-= haydek *rabe3,ms *dafter,sg~2:nsubj
+= haydek *rabe3,ms *dafter,sg
 
 # s.cf11.303
 apc-Arab/standard: {هيداك} {خامس} {دفتر}.
 apc-Arab/standard~vocalized: {هَيداك} {خامِس} {دَفْتَر}.
 apc-Latn/arabizi: {haydek} {khames} {daftar}.
-= haydek *khames,ms *dafter,sg~2:nsubj
+= haydek *khames,ms *dafter,sg
 
 # s.cf11.304
 apc-Arab/standard: {هيداك} {سادس} {دفتر}.
 apc-Arab/standard~vocalized: {هَيداك} {سادِس} {دَفْتَر}.
 apc-Latn/arabizi: {haydek} {sedes} {daftar}.
-= haydek *sedes,ms *dafter,sg~2:nsubj
+= haydek *sedes,ms *dafter,sg
 
 # s.cf11.305
 apc-Arab/standard: {هيداك} {سابع} {دفتر}.
 apc-Arab/standard~vocalized: {هَيداك} {سابِع} {دَفْتَر}.
 apc-Latn/arabizi: {haydek} {sebe3} {daftar}.
-= haydek *sebe3,ms *dafter,sg~2:nsubj
+= haydek *sebe3,ms *dafter,sg
 
 # s.cf11.307
 apc-Arab/standard: {هيداك} {تاسع} {دفتر}.
 apc-Arab/standard~vocalized: {هَيداك} {تاسِع} {دَفْتَر}.
 apc-Latn/arabizi: {haydek} {tese3} {daftar}.
-= haydek *tese3,ms *dafter,sg~2:nsubj
+= haydek *tese3,ms *dafter,sg
 
 # s.cf11.308
 apc-Arab/standard: {وين} {أوّل} {مفتاح}؟
 apc-Arab/standard~vocalized: {وين} {أَوَّل} {مِفْتاح}؟
 apc-Latn/arabizi: {wen} {awwal} {mefte7}?
-= wen *awwal,ms *mefte7,sg~2:nsubj
+= wen *awwal,ms *mefte7,sg
 
 # s.cf11.310
 apc-Arab/standard: {وين} {تالت} {مفتاح}؟
 apc-Arab/standard~vocalized: {وين} {تالِت} {مِفْتاح}؟
 apc-Latn/arabizi: {wen} {telet} {mefte7}?
-= wen *telet,ms *mefte7,sg~2:nsubj
+= wen *telet,ms *mefte7,sg
 
 # s.cf11.327
 apc-Arab/standard: {هيديك} {تاني} {علبة}.
@@ -15292,13 +15292,13 @@ apc-Latn/arabizi: {wa7ad} {w} {tnen} {tlete}.
 apc-Arab/standard: {هيدا} {عاشر} {دفتر}.
 apc-Arab/standard~vocalized: {هَيدا} {عاشِر} {دَفْتَر}.
 apc-Latn/arabizi: {hayda} {3asher} {daftar}.
-= hayda *3asher,ms *dafter,sg~2:nsubj
+= hayda *3asher,ms *dafter,sg
 
 # s.cf11.342
 apc-Arab/standard: {هيدي} {عاشر} {علبة}.
 apc-Arab/standard~vocalized: {هَيدي} {عاشِر} {عِلْبِة}.
 apc-Latn/arabizi: {hayde} {3asher} {3elbe}.
-= hayde *3asher,ms *3elbe,sg~2:nsubj
+= hayde *3asher,ms *3elbe,sg
 
 # s.cf11.346
 apc-Arab/standard: {في} {تمانتعشر} {علبة} {هون}.
@@ -15976,7 +15976,7 @@ apc-Latn/arabizi: {w} {hayde} {emmi}.
 apc-Arab/standard: {بيّها} {منيح}؟
 apc-Arab/standard~vocalized: {بَيّها} {مْنيح}؟
 apc-Latn/arabizi: {bayya} {mni7}?
-= *bayy,poss-3fs,sg *mni7,ms
+= *bayy,poss-3fs,sg~2:nsubj *mni7,ms
 
 # s.cv01.9
 apc-Arab/standard: {إمّك} {هون}؟
@@ -16011,17 +16011,17 @@ apc-Latn/arabizi: {eh}, {3endi} {khayy} {w} {ekht}.
 # s.cv01.13
 apc-Arab/standard: {خيّي} {كبير} {وإختي} {زغيرة}.
 apc-Arab/standard~vocalized: {خَيّي} {كْبير} {وإِخْتي} {زْغيرِة}.
-= *khayy,poss-1sg,sg *kbir,ms w,*ekht,poss-1sg,sg *zghir,fs
+= *khayy,poss-1sg,sg~2:nsubj *kbir,ms w,*ekht,poss-1sg,sg~4:nsubj *zghir,fs
 
 # s.cv01.13
 apc-Latn/arabizi: {khayyi} {kbir} {w} {ekhti} {zghire}.
-= *khayy,poss-1sg,sg *kbir,ms w *ekht,poss-1sg,sg *zghir,fs
+= *khayy,poss-1sg,sg~2:nsubj *kbir,ms w *ekht,poss-1sg,sg~5:nsubj *zghir,fs
 
 # s.cv01.14
 apc-Arab/standard: {إخته} {حلوة} {كتير}.
 apc-Arab/standard~vocalized: {إِخْتُه} {حِلْوِة} {كْتير}.
 apc-Latn/arabizi: {ekhto} {7elwe} {ktir}.
-= *ekht,poss-3ms,sg *7elo,fs ktir
+= *ekht,poss-3ms,sg~2:nsubj *7elo,fs ktir
 
 # s.cv01.15
 apc-Arab/standard: {مين} {خيّ} {رامي}؟
@@ -16038,11 +16038,11 @@ apc-Latn/arabizi: {3endon} {tlet} {wlad}.
 # s.cv01.17
 apc-Arab/standard: {إبني} {زغير}، {وبنتي} {كبيرة}.
 apc-Arab/standard~vocalized: {إِبْني} {زْغير}، {وبِنْتي} {كْبيرِة}.
-= *ebn,poss-1sg,sg *zghir,ms w,*bent,poss-1sg,sg *kbir,fs
+= *ebn,poss-1sg,sg~2:nsubj *zghir,ms w,*bent,poss-1sg,sg~4:nsubj *kbir,fs
 
 # s.cv01.17
 apc-Latn/arabizi: {ebni} {zghir}, {w} {benti} {kbire}.
-= *ebn,poss-1sg,sg *zghir,ms w *bent,poss-1sg,sg *kbir,fs
+= *ebn,poss-1sg,sg~2:nsubj *zghir,ms w *bent,poss-1sg,sg~5:nsubj *kbir,fs
 
 # s.cv01.18
 apc-Arab/standard: {ولادكن} {هون}؟
@@ -16130,55 +16130,55 @@ apc-Latn/arabizi: {esmon} {Nour}.
 apc-Arab/standard: {بيّك} {منيح}؟
 apc-Arab/standard~vocalized: {بَيَّك} {مْنيح}؟
 apc-Latn/arabizi: {bayyak} {mni7}?
-= *bayy,sg,poss-2ms *mni7,ms
+= *bayy,sg,poss-2ms~2:nsubj *mni7,ms
 
 # s.cv01.63
 apc-Arab/standard: {بيك} {منيح}؟
 apc-Arab/standard~vocalized: {بَيِّك} {مْنيح}؟
 apc-Latn/arabizi: {bayyek} {mni7}?
-= *bayy,sg,poss-2fs *mni7,ms
+= *bayy,sg,poss-2fs~2:nsubj *mni7,ms
 
 # s.cv01.64
 apc-Arab/standard: {بيّه} {منيح}؟
 apc-Arab/standard~vocalized: {بَيُّه} {مْنيح}؟
 apc-Latn/arabizi: {bayyo} {mni7}?
-= *bayy,sg,poss-3ms *mni7,ms
+= *bayy,sg,poss-3ms~2:nsubj *mni7,ms
 
 # s.cv01.65
 apc-Arab/standard: {بينا} {منيح}؟
 apc-Arab/standard~vocalized: {بَيّنا} {مْنيح}؟
 apc-Latn/arabizi: {bayyna} {mni7}?
-= *bayy,sg,poss-1pl *mni7,ms
+= *bayy,sg,poss-1pl~2:nsubj *mni7,ms
 
 # s.cv01.66
 apc-Arab/standard: {بيكن} {منيح}؟
 apc-Arab/standard~vocalized: {بَيّكُن} {مْنيح}؟
 apc-Latn/arabizi: {bayykon} {mni7}?
-= *bayy,sg,poss-2pl *mni7,ms
+= *bayy,sg,poss-2pl~2:nsubj *mni7,ms
 
 # s.cv01.67
 apc-Arab/standard: {بيهن} {منيح}؟
 apc-Arab/standard~vocalized: {بَيّْهُن} {مْنيح}؟
 apc-Latn/arabizi: {bayyon} {mni7}?
-= *bayy,sg,poss-3pl *mni7,ms
+= *bayy,sg,poss-3pl~2:nsubj *mni7,ms
 
 # s.cv01.68
 apc-Arab/standard: {خيها} {منيح}؟
 apc-Arab/standard~vocalized: {خَيّها} {مْنيح}؟
-= *khayy,sg,poss-3fs *mni7,ms
+= *khayy,sg,poss-3fs~2:nsubj *mni7,ms
 
 # s.cv01.68
 apc-Latn/arabizi: {khayya} {mni7}?
-= *khayy,poss-3fs,sg *mni7,ms
+= *khayy,poss-3fs,sg~2:nsubj *mni7,ms
 
 # s.cv01.69
 apc-Arab/standard: {جدوها} {منيح}؟
 apc-Arab/standard~vocalized: {جِدّْوها} {مْنيح}؟
-= *jeddo,sg,poss-3fs *mni7,ms
+= *jeddo,sg,poss-3fs~2:nsubj *mni7,ms
 
 # s.cv01.69
 apc-Latn/arabizi: {jeddwa} {mni7}?
-= *jeddo,poss-3fs,sg *mni7,ms
+= *jeddo,poss-3fs,sg~2:nsubj *mni7,ms
 
 # s.cv01.75
 apc-Arab/standard: {إمنا} {هون}؟
@@ -16231,20 +16231,20 @@ apc-Latn/arabizi: {eh}, {3endi} {jeddo} {w} {ekht}.
 # s.cv01.95
 apc-Arab/standard: {بيّي} {كبير} {وإختي} {زغيرة}.
 apc-Arab/standard~vocalized: {بَيّي} {كْبير} {وإِخْتي} {زْغيرِة}.
-= *bayy,sg,poss-1sg *kbir,ms w,*ekht,sg,poss-1sg *zghir,fs
+= *bayy,sg,poss-1sg~2:nsubj *kbir,ms w,*ekht,sg,poss-1sg~4:nsubj *zghir,fs
 
 # s.cv01.95
 apc-Latn/arabizi: {bayyi} {kbir} {w} {ekhti} {zghire}.
-= *bayy,sg,poss-1sg *kbir,ms w *ekht,sg,poss-1sg *zghir,fs
+= *bayy,sg,poss-1sg~2:nsubj *kbir,ms w *ekht,sg,poss-1sg~5:nsubj *zghir,fs
 
 # s.cv01.97
 apc-Arab/standard: {إبني} {كبير} {وإختي} {زغيرة}.
 apc-Arab/standard~vocalized: {إِبْني} {كْبير} {وإِخْتي} {زْغيرِة}.
-= *ebn,sg,poss-1sg *kbir,ms w,*ekht,sg,poss-1sg *zghir,fs
+= *ebn,sg,poss-1sg~2:nsubj *kbir,ms w,*ekht,sg,poss-1sg~4:nsubj *zghir,fs
 
 # s.cv01.97
 apc-Latn/arabizi: {ebni} {kbir} {w} {ekhti} {zghire}.
-= *ebn,sg,poss-1sg *kbir,ms w *ekht,sg,poss-1sg *zghir,fs
+= *ebn,sg,poss-1sg~2:nsubj *kbir,ms w *ekht,sg,poss-1sg~5:nsubj *zghir,fs
 
 # s.cv01.111
 apc-Arab/standard: {مين} {بيّ} {رامي}؟
@@ -16286,22 +16286,22 @@ apc-Latn/arabizi: {3ayelti} {kbire}, {bas} {7elwe}.
 apc-Arab/standard: {إختك} {مجوّزة}.
 apc-Arab/standard~vocalized: {إِخْتِك} {مْجَوّْزِة}.
 apc-Latn/arabizi: {ekhtek} {mjawwze}.
-= *ekht,sg,poss-2fs *mjawwaz,fs
+= *ekht,sg,poss-2fs~2:nsubj *mjawwaz,fs
 
 # s.cv01.152
 apc-Arab/standard: {تيتاي} {مجوّزة}.
 apc-Arab/standard~vocalized: {تيتاي} {مْجَوّْزِة}.
-= *teta,sg,poss-1sg *mjawwaz,fs
+= *teta,sg,poss-1sg~2:nsubj *mjawwaz,fs
 
 # s.cv01.152
 apc-Latn/arabizi: {tetai} {mjawwze}.
-= *teta,poss-1sg,sg *mjawwaz,fs
+= *teta,poss-1sg,sg~2:nsubj *mjawwaz,fs
 
 # s.cv01.155
 apc-Arab/standard: {تيتاكي} {حلوة}.
 apc-Arab/standard~vocalized: {} {حِلْوِة}.
 apc-Latn/arabizi: {tetaki} {7elwe}.
-= *teta,sg,poss-2fs *7elo,fs
+= *teta,sg,poss-2fs~2:nsubj *7elo,fs
 
 # s.cv01.156
 apc-Arab/standard: {رامي} {سوري}.
@@ -16393,11 +16393,11 @@ apc-Latn/arabizi: {w} {haydol}?
 # apc.story.cv01#6
 apc-Arab/standard: {هيدول} {خيّي} {وإختي}. {إختي} {زغيرة} {كتير}.
 apc-Arab/standard~vocalized: {هَيدول} {خَيّي} {وإِخْتي}. {إِخْتي} {زْغيرِة} {كْتير}.
-= haydol *khayy,poss-1sg,sg w,*ekht,poss-1sg,sg *ekht,poss-1sg,sg *zghir,fs ktir
+= haydol *khayy,poss-1sg,sg w,*ekht,poss-1sg,sg~5:nsubj *ekht,poss-1sg,sg *zghir,fs ktir
 
 # apc.story.cv01#6
 apc-Latn/arabizi: {haydol} {khayyi} {w} {ekhti}. {ekhti} {zghire} {ktir}.
-= haydol *khayy,poss-1sg,sg w *ekht,poss-1sg,sg *ekht,poss-1sg,sg *zghir,fs ktir
+= haydol *khayy,poss-1sg,sg w *ekht,poss-1sg,sg~6:nsubj *ekht,poss-1sg,sg *zghir,fs ktir
 
 # apc.story.cv01#7
 apc-Arab/standard: {ووين} {تيتا} {وجدّو}؟
@@ -16568,7 +16568,7 @@ apc-Arab/standard~vocalized: {الصَّحِن} {كْبير} {كْتير}!
 
 # s.cv02.24
 apc-Latn/arabizi: {el} {sa7n} {kbir} {ktir}!
-= el *sa7n,sg *kbir,ms ktir
+= el *sa7n,sg~3:nsubj *kbir,ms ktir
 
 # s.cv02.26
 apc-Arab/standard: {هي} {أكلت}.
@@ -16867,7 +16867,7 @@ apc-Arab/standard~vocalized: {البيت} {كْبير}، {في} {غُرْفِة}
 
 # s.cv03.2
 apc-Latn/arabizi: {el} {bet} {kbir}, {fi} {ghorfe} {w} {salon}.
-= el *bet,sg *kbir,ms fi *ghorfe,sg w *salon,sg~3:nsubj
+= el *bet,sg~3:nsubj *kbir,ms fi *ghorfe,sg w *salon,sg
 
 # s.cv03.3
 apc-Arab/standard: {المطبخ} {زغير}.
@@ -16876,7 +16876,7 @@ apc-Arab/standard~vocalized: {المَطْبَخ} {زْغير}.
 
 # s.cv03.3
 apc-Latn/arabizi: {el} {matbakh} {zghir}.
-= el *matbakh,sg *zghir,ms
+= el *matbakh,sg~3:nsubj *zghir,ms
 
 # s.cv03.4
 apc-Latn/arabizi: {wen} {el} {7ammem}?
@@ -16943,7 +16943,7 @@ apc-Arab/standard~vocalized: {الدِّكّانِة} {قَريبِة}؟
 
 # s.cv03.11
 apc-Latn/arabizi: {el} {dekkene} {2aribe}?
-= el *dekkene,sg *2arib,fs
+= el *dekkene,sg~3:nsubj *2arib,fs
 
 # s.cv03.12
 apc-Arab/standard: {لأ}، {هي} {بعيدة} {شوي}.
@@ -16976,7 +16976,7 @@ apc-Arab/standard~vocalized: {الشّارِع} {كْبير} {وبْعيد}.
 
 # s.cv03.15
 apc-Latn/arabizi: {el} {shere3} {kbir} {w} {b3id}.
-= el *shere3,sg~5:nsubj *kbir,ms w *b3id,ms
+= el *shere3,sg *kbir,ms w *b3id,ms
 
 # s.cv03.16
 apc-Arab/standard: {روح} {دغري}!
@@ -17062,7 +17062,7 @@ apc-Latn/arabizi: {sakanna} {hon}.
 apc-Arab/standard: {إخته} {منيحة} {كتير}.
 apc-Arab/standard~vocalized: {إِخْتُه} {مْنيحَة} {كْتير}.
 apc-Latn/arabizi: {ekhto} {mni7a} {ktir}.
-= *ekht,poss-3ms,sg *mni7,fs ktir
+= *ekht,poss-3ms,sg~2:nsubj *mni7,fs ktir
 
 # s.cv03.38
 apc-Arab/standard: {العيلة} {كلّها} {بلبنان}.
@@ -17080,7 +17080,7 @@ apc-Arab/standard~vocalized: {الصّالون} {زْغير}.
 
 # s.cv03.51
 apc-Latn/arabizi: {el} {salon} {zghir}.
-= el *salon,sg *zghir,ms
+= el *salon,sg~3:nsubj *zghir,ms
 
 # s.cv03.64
 apc-Arab/standard: {الدكّانة} {بهالشارع}.
@@ -17376,7 +17376,7 @@ apc-Arab/standard~vocalized: {هَلَّق} {أَنا} {مَشْغول}، {بَ�
 
 # s.cv04.21
 apc-Latn/arabizi: {hala2} {ana} {mashghoul}, {bas} {el} {khamis} {fadi}.
-= hala2 ana *mashghoul,ms bas el *khamis,sg~3:nsubj *fadi,ms
+= hala2 ana *mashghoul,ms bas el *khamis,sg *fadi,ms
 
 # s.cv04.22
 apc-Arab/standard: {إنت} {فاضي} {بكرا}؟ {أكيد}.
@@ -17570,11 +17570,11 @@ apc-Latn/arabizi: {w} {ba3d} {el} {dohr}?
 # apc.story.cv04#3
 apc-Arab/standard: {بعد} {الضهر} {فاضية}، {بعد} {الساعة} {تلاتة}.
 apc-Arab/standard~vocalized: {بَعِد} {الضُّهُر} {فاضْيِة}، {بَعِد} {السّاعَة} {تْلاتِة}.
-= ba3d el,*dohr,sg *fadi,fs ba3d el,*sa3a,sg~3:nsubj tlete
+= ba3d el,*dohr,sg *fadi,fs ba3d el,*sa3a,sg tlete
 
 # apc.story.cv04#3
 apc-Latn/arabizi: {ba3d} {el} {dohr} {fadye}, {ba3d} {el} {sa3a} {tlete}.
-= ba3d el *dohr,sg *fadi,fs ba3d el *sa3a,sg~4:nsubj tlete
+= ba3d el *dohr,sg *fadi,fs ba3d el *sa3a,sg tlete
 
 # apc.story.cv04#5
 apc-Arab/standard: {تا} {نشرب} {قهوة} {سوا}؟
@@ -17671,7 +17671,7 @@ apc-Arab/standard~vocalized: {هَيدا} {الكْتاب} {حِلو} {كْتي�
 
 # s.cv05.10
 apc-Latn/arabizi: {hayda} {el} {ktab} {7elo} {ktir}.
-= hayda el *ktab,sg *7elo,ms ktir
+= hayda el *ktab,sg~4:nsubj *7elo,ms ktir
 
 # s.cv05.11
 apc-Arab/standard: {الولاد} {عم} {يلعبوا} {برّى}.
@@ -17701,7 +17701,7 @@ apc-Arab/standard~vocalized: {الموسيقى} {أَحْلى} {مِن} {الف�
 
 # s.cv05.16
 apc-Latn/arabizi: {el} {musi2a} {a7la} {men} {el} {football}.
-= el *musi2a,sg *a7la,fs men.than el *football,sg
+= el *musi2a,sg~3:nsubj *a7la,fs men.than el *football,sg
 
 # s.cv05.17
 apc-Arab/standard: {يلّا}، {تا} {نروح}!
@@ -17881,7 +17881,7 @@ apc-Arab/standard~vocalized: {ما} {بْحِبّ} {الفوتْبول}، {بَ�
 
 # apc.story.cv05#6
 apc-Latn/arabizi: {ma} {b7ebb} {el} {football}, {bas} {el} {musi2a} {7elwe}. {yalla}!
-= ma ind,impf-1sg,*7abb el *football,sg bas el *musi2a,sg *7elo,fs yalla
+= ma ind,impf-1sg,*7abb el *football,sg~2:obj bas el *musi2a,sg~8:nsubj *7elo,fs yalla
 
 # s.cv06.1
 apc-Arab/standard: {بدّي} {قميص} {جديد}.
@@ -17896,7 +17896,7 @@ apc-Arab/standard~vocalized: {هَيدا} {البَنْطَلون} {حِلو}.
 
 # s.cv06.2
 apc-Latn/arabizi: {hayda} {el} {bantalon} {7elo}.
-= hayda el *bantalon,sg *7elo,ms
+= hayda el *bantalon,sg~4:nsubj *7elo,ms
 
 # s.cv06.3
 apc-Arab/standard: {نور} {بدّها} {فستان}.
@@ -17930,11 +17930,11 @@ apc-Latn/arabizi: {shu} {lono}?
 
 # s.cv06.7
 apc-Latn/arabizi: {el} {2amis} {abyad}.
-= el *2amis,sg *abyad,ms
+= el *2amis,sg~3:nsubj *abyad,ms
 
 # s.cv06.8
 apc-Latn/arabizi: {el} {bantalon} {aswad}.
-= el *bantalon,sg *aswad,ms
+= el *bantalon,sg~3:nsubj *aswad,ms
 
 # s.cv06.9
 apc-Arab/standard: {بدّي} {قميص} {أحمر} {أو} {أزرق}.
@@ -17949,7 +17949,7 @@ apc-Arab/standard~vocalized: {الفُسْتان} {أَخْضَر}؟
 
 # s.cv06.10
 apc-Latn/arabizi: {el} {fostan} {akhdar}?
-= el *fostan,sg *akhdar,ms
+= el *fostan,sg~3:nsubj *akhdar,ms
 
 # s.cv06.11
 apc-Arab/standard: {فيك} {تجرّبه}.
@@ -18065,23 +18065,23 @@ apc-Latn/arabizi: {3mol} {ma3rouf}, {2addesh} {hayda}?
 # s.cv06.63
 apc-Arab/standard: {فستاني} {أخضر}؟
 apc-Arab/standard~vocalized: {فُسْتاني} {أَخْضَر}؟
-= *fostan,sg,poss-1sg *akhdar,ms
+= *fostan,sg,poss-1sg~2:nsubj *akhdar,ms
 
 # s.cv06.63
 apc-Latn/arabizi: {fostani} {akhdar}?
-= *fostan,poss-1sg,sg *akhdar,ms
+= *fostan,poss-1sg,sg~2:nsubj *akhdar,ms
 
 # s.cv06.68
 apc-Arab/standard: {فستانا} {أخضر}؟
 apc-Arab/standard~vocalized: {فُسْتانّا} {أَخْضَر}؟
 apc-Latn/arabizi: {fostanna} {akhdar}?
-= *fostan,sg,poss-1pl *akhdar,ms
+= *fostan,sg,poss-1pl~2:nsubj *akhdar,ms
 
 # s.cv06.69
 apc-Arab/standard: {فستانكن} {أخضر}؟
 apc-Arab/standard~vocalized: {فُسْتانْكُن} {أَخْضَر}؟
 apc-Latn/arabizi: {fostankon} {akhdar}?
-= *fostan,sg,poss-2pl *akhdar,ms
+= *fostan,sg,poss-2pl~2:nsubj *akhdar,ms
 
 # s.cv06.80
 apc-Arab/standard: {أربعين} {دولار}.
@@ -18204,7 +18204,7 @@ apc-Latn/arabizi: {ento} {a7la}.
 apc-Arab/standard: {فستانا} {جديد}.
 apc-Arab/standard~vocalized: {فُسْتانّا} {جْديد}.
 apc-Latn/arabizi: {fostanna} {jdid}.
-= *fostan,sg,poss-1pl *jdid,ms
+= *fostan,sg,poss-1pl~2:nsubj *jdid,ms
 
 # apc.story.cv06#0
 apc-Arab/standard: {نور}، {بدّي} {قميص} {جديد}.
@@ -18276,7 +18276,7 @@ apc-Arab/standard~vocalized: {في} {شَمِس}، {والطَّقِس} {داف�
 
 # s.cv07.2
 apc-Latn/arabizi: {fi} {shams}, {w} {el} {ta2s} {dafi}.
-= fi *shams,sg w el *ta2s,sg *dafi,ms
+= fi *shams,sg w el *ta2s,sg~6:nsubj *dafi,ms
 
 # s.cv07.3
 apc-Arab/standard: {في} {هوا} {قوي} {برّى}.
@@ -18297,7 +18297,7 @@ apc-Arab/standard~vocalized: {البَحِر} {بارِد}، {مِش} {دافي}
 
 # s.cv07.5
 apc-Latn/arabizi: {el} {ba7r} {bared}, {mish} {dafi}.
-= el *ba7r,sg~5:nsubj *bared,ms mish *dafi,ms
+= el *ba7r,sg *bared,ms mish *dafi,ms
 
 # s.cv07.6
 apc-Arab/standard: {رح} {تشتّي} {بكرا}؟
@@ -18335,7 +18335,7 @@ apc-Latn/arabizi: {b7ebb} {el} {rabi3} {aktar}.
 
 # s.cv07.12
 apc-Latn/arabizi: {bel} {sheti} {el} {ta2s} {bared}.
-= *b,el *shiti,sg el *ta2s,sg *bared,ms
+= *b,el *shiti,sg el *ta2s,sg~5:nsubj *bared,ms
 
 # s.cv07.13
 apc-Arab/standard: {بالصيفيّة} {في} {شوب} {كتير}.
@@ -18348,7 +18348,7 @@ apc-Latn/arabizi: {bel} {sayfiyye} {fi} {shob} {ktir}.
 
 # s.cv07.14
 apc-Latn/arabizi: {el} {kharif} {7elo} {b} {Lebnen}.
-= el *kharif,sg *7elo,ms b lebnen~3:nsubj
+= el *kharif,sg~3:nsubj *7elo,ms b lebnen
 
 # s.cv07.15
 apc-Arab/standard: {بدّي} {قهوة} {سخنة}، {أنا} {بردان}.
@@ -18372,7 +18372,7 @@ apc-Arab/standard~vocalized: {الضَّيْعَة} {حِلْوِة} {كْتير
 
 # s.cv07.17
 apc-Latn/arabizi: {el} {day3a} {7elwe} {ktir} {bel} {sayfiyye}.
-= el *day3a,sg *7elo,fs ktir *b,el *sayfiyye,sg~3:nsubj
+= el *day3a,sg~3:nsubj *7elo,fs ktir *b,el *sayfiyye,sg
 
 # s.cv07.18
 apc-Arab/standard: {مننزل} {عبيروت} {بالسيّارة}.
@@ -18450,7 +18450,7 @@ apc-Arab/standard~vocalized: {البَحِر} {سُخُن}، {مِش} {دافي}
 
 # s.cv07.41
 apc-Latn/arabizi: {el} {ba7r} {sokhn}, {mish} {dafi}.
-= el *ba7r,sg~5:nsubj *sokhn,ms mish *dafi,ms
+= el *ba7r,sg *sokhn,ms mish *dafi,ms
 
 # s.cv07.52
 apc-Arab/standard: {خود} {شمسيتنا}!
@@ -18501,7 +18501,7 @@ apc-Latn/arabizi: {bekhod} {el} {mefte7}.
 apc-Arab/standard: {غداك} {بارد}.
 apc-Arab/standard~vocalized: {غَداك} {بارِد}.
 apc-Latn/arabizi: {ghadak} {bared}.
-= *ghada,sg,poss-2ms *bared,ms
+= *ghada,sg,poss-2ms~2:nsubj *bared,ms
 
 # s.cv07.126
 apc-Arab/standard: {عشاكي} {بارد}.
@@ -18539,35 +18539,35 @@ apc-Latn/arabizi: {khallayna} {el} {3elbe} {honik}.
 # s.cv07.132
 apc-Arab/standard: {قهوتي} {سخنة}.
 apc-Arab/standard~vocalized: {قَهْوْتي} {سُخْنِة}.
-= *ahwe,sg,poss-1sg *sokhn,fs
+= *ahwe,sg,poss-1sg~2:nsubj *sokhn,fs
 
 # s.cv07.132
 apc-Latn/arabizi: {2ahwti} {sokhne}.
-= *ahwe,poss-1sg,sg *sokhn,fs
+= *ahwe,poss-1sg,sg~2:nsubj *sokhn,fs
 
 # s.cv07.133
 apc-Arab/standard: {قهوتها} {سخنة}.
 apc-Arab/standard~vocalized: {قَهْوْتها} {سُخْنِة}.
-= *ahwe,sg,poss-3fs *sokhn,fs
+= *ahwe,sg,poss-3fs~2:nsubj *sokhn,fs
 
 # s.cv07.133
 apc-Latn/arabizi: {2ahwta} {sokhne}.
-= *ahwe,poss-3fs,sg *sokhn,fs
+= *ahwe,poss-3fs,sg~2:nsubj *sokhn,fs
 
 # s.cv07.134
 apc-Arab/standard: {شايك} {سخن}.
 apc-Arab/standard~vocalized: {شايَك} {سُخُن}.
 apc-Latn/arabizi: {shayak} {sokhn}.
-= *shay,sg,poss-2ms *sokhn,ms
+= *shay,sg,poss-2ms~2:nsubj *sokhn,ms
 
 # s.cv07.135
 apc-Arab/standard: {شايها} {سخن}.
 apc-Arab/standard~vocalized: {} {سُخُن}.
-= *shay,sg,poss-3fs *sokhn,ms
+= *shay,sg,poss-3fs~2:nsubj *sokhn,ms
 
 # s.cv07.135
 apc-Latn/arabizi: {shaya} {sokhn}.
-= *shay,poss-3fs,sg *sokhn,ms
+= *shay,poss-3fs,sg~2:nsubj *sokhn,ms
 
 # s.cv07.136
 apc-Arab/standard: {القهوة} {سخنة}.
@@ -18576,19 +18576,19 @@ apc-Arab/standard~vocalized: {القَهْوِة} {سُخْنِة}.
 
 # s.cv07.136
 apc-Latn/arabizi: {el} {ahwe} {sokhne}.
-= el *ahwe,sg *sokhn,fs
+= el *ahwe,sg~3:nsubj *sokhn,fs
 
 # s.cv07.137
 apc-Arab/standard: {قهوتنا} {سخنة}.
 apc-Arab/standard~vocalized: {قَهْوِتْنا} {سُخْنِة}.
 apc-Latn/arabizi: {2ahwetna} {sokhne}.
-= *ahwe,sg,poss-1pl *sokhn,fs
+= *ahwe,sg,poss-1pl~2:nsubj *sokhn,fs
 
 # s.cv07.138
 apc-Arab/standard: {شايهن} {سخن}.
 apc-Arab/standard~vocalized: {شايْهُن} {سُخُن}.
 apc-Latn/arabizi: {shayon} {sokhn}.
-= *shay,sg,poss-3pl *sokhn,ms
+= *shay,sg,poss-3pl~2:nsubj *sokhn,ms
 
 # s.cv07.139 absurd
 apc-Arab/standard: {الطاولة} {مأخودة}.
@@ -18675,7 +18675,7 @@ apc-Arab/standard~vocalized: {بِالجَبَل} {الطَّقِس} {بارِد
 
 # apc.story.cv07#2
 apc-Latn/arabizi: {bel} {jabal} {el} {ta2s} {bared}, {w} {fi} {talj}.
-= *b,el *jabal,sg el *ta2s,sg *bared,ms w fi *talj,sg~5:nsubj
+= *b,el *jabal,sg el *ta2s,sg~5:nsubj *bared,ms w fi *talj,sg
 
 # apc.story.cv07#4
 apc-Arab/standard: {تلج}! {لازم} {آخد} {تياب} {دافية}.
@@ -18917,7 +18917,7 @@ apc-Arab/standard~vocalized: {الشِّرْكِة} {قَريبِة}؟
 
 # s.cv08.86
 apc-Latn/arabizi: {el} {sherke} {2aribe}?
-= el *sherke,sg *2arib,fs
+= el *sherke,sg~3:nsubj *2arib,fs
 
 # s.cv08.156
 apc-Arab/standard: {بعتنالها} {رسالة}.
@@ -19033,11 +19033,11 @@ apc-Latn/arabizi: {shu} {bt2ul}?
 # s.cv08.608
 apc-Arab/standard: {تلفونه} {معطل}.
 apc-Arab/standard~vocalized: {تِلِفونُه} {مْعَطَّل}.
-= *telefon,sg,poss-3ms *m3attal,ms
+= *telefon,sg,poss-3ms~2:nsubj *m3attal,ms
 
 # s.cv08.608
 apc-Latn/arabizi: {telefono} {m3attal}.
-= *telefon,poss-3ms,sg *m3attal,ms
+= *telefon,poss-3ms,sg~2:nsubj *m3attal,ms
 
 # s.cv08.609
 apc-Arab/standard: {عندها} {اجتماع} {بكرا}.
@@ -19091,7 +19091,7 @@ apc-Arab/standard~vocalized: {الأَكِل} {سُخُن}.
 
 # s.cv08.618
 apc-Latn/arabizi: {el} {akl} {sokhn}.
-= el *akl,sg *sokhn,ms
+= el *akl,sg~3:nsubj *sokhn,ms
 
 # s.cv08.619 absurd
 apc-Arab/standard: {الأكل} {مأكول}.

@@ -5974,7 +5974,7 @@ jv-Latn/pujl: {Iya}. {Roti} {iki} {kanggo} {sapa}?
 # jv.story.u14#2
 jv-Java/simplified: {ꦏꦁꦒꦺꦴ}\u200b{ꦏꦺꦴꦮꦺ}꧉ {ꦥꦔꦤ꧀ꦤꦼꦤ꧀}꧈
 jv-Latn/pujl: {Kanggo} {kowé}. {Panganen}!
-= kanggo kowe~3:nsubj *mangan,imp.pass
+= kanggo kowe *mangan,imp.pass
 
 # jv.story.u14#4
 jv-Java/simplified: {ꦲꦺꦤꦏ꧀}\u200b{ꦧꦔꦼꦠ꧀}꧈ {ꦠꦸꦏꦺꦴꦏ꧀ꦤ}\u200b{ꦲꦏꦸ}\u200b{ꦫꦺꦴꦠꦶ}\u200b{ꦱꦶꦗꦶ}꧉

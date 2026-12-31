@@ -35,11 +35,11 @@ hbo-Hebr/tiberian: {הַיּוֹם}
 
 # s.01.9
 hbo-Hebr/tiberian: {הָאוֹר} {טוֹב}׃
-= ha,*or,sg *tov,ms>1:amod
+= ha,*or,sg~2:nsubj *tov,ms
 
 # s.01.10
 hbo-Hebr/tiberian: {הַיּוֹם} {טוֹב}׃
-= ha,*yom,sg *tov,ms>1:amod
+= ha,*yom,sg~2:nsubj *tov,ms
 
 # s.01.11
 hbo-Hebr/tiberian: {עֶרֶב} {וָבֹקֶר}
@@ -47,7 +47,7 @@ hbo-Hebr/tiberian: {עֶרֶב} {וָבֹקֶר}
 
 # s.01.12
 hbo-Hebr/tiberian: {הַבֹּקֶר} {טוֹב}׃
-= ha,*boqer,sg *tov,ms>1:amod
+= ha,*boqer,sg~2:nsubj *tov,ms
 
 # s.01.13
 hbo-Hebr/tiberian: {הַלַּיְלָה} {וְהַיּוֹם}
@@ -127,7 +127,7 @@ hbo-Hebr/tiberian: {לַיְלָה} {אֶחָד}׃
 
 # s.01.32
 hbo-Hebr/tiberian: {וַיִּקְרָא} {לַיּוֹם} {טוֹב}׃
-= wayyiqtol,impf-3,*qara,ms.verb le,ha,*yom,sg *tov,ms>2:amod
+= wayyiqtol,impf-3,*qara,ms.verb le,ha,*yom,sg *tov,ms
 
 # s.01.33
 hbo-Hebr/tiberian: {וַיַּבְדֵּל} {אֱלֹהִים} {בֵּין} {הָאוֹר} {וּבֵין} {הַחֹשֶׁךְ}׃
@@ -143,11 +143,11 @@ hbo-Hebr/tiberian: {וַיְהִי}־{עֶרֶב} {וַיְהִי}־{בֹקֶר}
 
 # s.01.36
 hbo-Hebr/tiberian: {הָעֶרֶב} {טוֹב}׃
-= ha,*erev,sg *tov,ms
+= ha,*erev,sg~2:nsubj *tov,ms
 
 # s.01.37
 hbo-Hebr/tiberian: {הַלַּיְלָה} {טוֹב}׃
-= ha,*layla,sg *tov,ms
+= ha,*layla,sg~2:nsubj *tov,ms
 
 # hbo.story.let-there-be-light#0
 hbo-Hebr/tiberian: {וַיֹּאמֶר} {אֱלֹהִים}
@@ -223,15 +223,15 @@ hbo-Hebr/tiberian: {בְּרֵאשִׁית} {בָּרָא} {אֱלֹהִים} {�
 
 # s.02.14
 hbo-Hebr/tiberian: {הָאָרֶץ} {טוֹבָה}׃
-= ha,*erets,sg *tov,fs>1:amod
+= ha,*erets,sg~2:nsubj *tov,fs
 
 # s.02.15
 hbo-Hebr/tiberian: {הָאָרֶץ} {הָיְתָה} {טוֹבָה}׃
-= ha,*erets,sg *hayah,qatal,perf-3fs *tov,fs
+= ha,*erets,sg~3:nsubj *hayah,qatal,perf-3fs *tov,fs
 
 # s.02.16
 hbo-Hebr/tiberian: {הַיּוֹם} {הָיָה} {טוֹב}׃
-= ha,*yom,sg *hayah,qatal,perf-3ms *tov,ms
+= ha,*yom,sg~3:nsubj *hayah,qatal,perf-3ms *tov,ms
 
 # s.02.17
 hbo-Hebr/tiberian: {אֶרֶץ} {טוֹבָה}
@@ -279,7 +279,7 @@ hbo-Hebr/tiberian: {מַיִם}
 
 # s.02.28
 hbo-Hebr/tiberian: {הַמַּיִם} {טוֹבִים}׃
-= ha,*mayim,pl *tov,mp>1:amod
+= ha,*mayim,pl~2:nsubj *tov,mp
 
 # s.02.29
 hbo-Hebr/tiberian: {רוּחַ}
@@ -637,9 +637,9 @@ hbo-Hebr/tiberian: {וַתֹּאמֶר} {הָאִשָּׁה} {אֶל}־{הָאָ
 hbo-Hebr/tiberian: {אָנֹכִי} {מִתְהַלֶּכֶת} {בַּגָּן}׃
 = anokhi~2:nsubj *hithallekh,ptc,fs be,ha,*gan,sg
 
-# s.04.32 absurd
+# s.04.32
 hbo-Hebr/tiberian: {אָנֹכִי} {מִתְהַלֵּךְ} {בַּגָּן}׃
-= anokhi *hithallekh,ptc,ms be,ha,*gan,sg~2:nsubj
+= anokhi *hithallekh,ptc,ms be,ha,*gan,sg
 
 # s.04.33
 hbo-Hebr/tiberian: {הַנָּחָשׁ}
@@ -675,7 +675,7 @@ hbo-Hebr/tiberian: {הִשִּׁיאַנִי}׃
 
 # s.04.41
 hbo-Hebr/tiberian: {אַתְּ} {אִשָּׁה} {טוֹבָה}׃
-= at~3:nsubj *ishah,sg *tov,fs
+= at *ishah,sg *tov,fs
 
 # s.04.42
 hbo-Hebr/tiberian: {יְהוָה} {בֵּינִי} {וּבֵינְךָ}׃
@@ -861,9 +861,9 @@ hbo-Hebr/tiberian: {שֹׁמֵר}
 hbo-Hebr/tiberian: {הֲשֹׁמֵר} {אָחִי} {אָנֹכִי}׃
 = ha.q,*shamar,ptc,ms *ah,sg.cons,sfx-1cs~1:nsubj anokhi
 
-# s.05.28 absurd
+# s.05.28
 hbo-Hebr/tiberian: {אָנֹכִי} {שֹׁמֵר} {אֶת}־{הַגָּן}׃
-= anokhi *shamar,ptc,ms et!bound ha,*gan,sg~2:nsubj
+= anokhi *shamar,ptc,ms et!bound ha,*gan,sg~2:obj
 
 # s.05.29
 hbo-Hebr/tiberian: {דָּם}
@@ -971,7 +971,7 @@ hbo-Hebr/tiberian: {הוּא} {יֹדֵעַ}׃
 
 # s.05.56
 hbo-Hebr/tiberian: {טוֹב} {לִהְיוֹת} {בַּשָּׂדֶה}׃
-= *tov,ms le,*hayah,inf be,ha,*sadeh,sg~1:nsubj
+= *tov,ms le,*hayah,inf be,ha,*sadeh,sg
 
 # hbo.story.my-brothers-keeper#0
 hbo-Hebr/tiberian: {וַיֹּאמֶר} {קַיִן} {אֶל}־{הֶבֶל}׃
@@ -1115,7 +1115,7 @@ hbo-Hebr/tiberian: {מַה}־{שְּׁמֶךָ}׃
 
 # s.06.29
 hbo-Hebr/tiberian: {שְׁמוֹ} {גָּדוֹל}׃
-= *shem,sg.cons,sfx-3ms *gadol,ms
+= *shem,sg.cons,sfx-3ms~2:nsubj *gadol,ms
 
 # s.06.30
 hbo-Hebr/tiberian: {בְּרָכָה}
@@ -1255,7 +1255,7 @@ hbo-Hebr/tiberian: {שְׁמָר}־{לִי} {אֶת}־{הַגָּן}׃
 
 # s.06.64
 hbo-Hebr/tiberian: {לֹא} {טוֹב} {לִהְיוֹת} {בַּבַּיִת}׃
-= lo *tov,ms le,*hayah,inf be,ha,*bayit,sg~2:nsubj
+= lo *tov,ms le,*hayah,inf be,ha,*bayit,sg
 
 # hbo.story.go-forth#0
 hbo-Hebr/tiberian: {וַיֹּאמֶר} {יְהוָה} {אֶל}־{אַבְרָם}
@@ -1303,7 +1303,7 @@ hbo-Hebr/tiberian: {וְהָאֱלֹהִים} {נִסָּה} {אֶת}־{אַבְ
 
 # s.07.7
 hbo-Hebr/tiberian: {הַדָּבָר} {טוֹב}׃
-= ha,*davar,sg *tov,ms>1:amod
+= ha,*davar,sg~2:nsubj *tov,ms
 
 # s.07.8
 hbo-Hebr/tiberian: {הִנֵּנִי}׃
@@ -1551,7 +1551,7 @@ hbo-Hebr/tiberian: {הִנֵּה} {חֲמוֹר}׃
 
 # s.07.72
 hbo-Hebr/tiberian: {הָאַיִל} {גָּדוֹל}׃
-= ha,*ayil,sg *gadol,ms
+= ha,*ayil,sg~2:nsubj *gadol,ms
 
 # s.07.73
 hbo-Hebr/tiberian: {הִנֵּה} {הָאַיִל}׃
@@ -1587,11 +1587,11 @@ hbo-Hebr/tiberian: {יְדַעְתִּיךְ}׃
 
 # s.07.83
 hbo-Hebr/tiberian: {אַדְמָתוֹ} {טוֹבָה}׃
-= *adamah,sg.cons,sfx-3ms *tov,fs
+= *adamah,sg.cons,sfx-3ms~2:nsubj *tov,fs
 
 # s.07.84
 hbo-Hebr/tiberian: {שִׁמְךָ} {גָּדוֹל}׃
-= *shem,sg.cons,sfx-2ms *gadol,ms
+= *shem,sg.cons,sfx-2ms~2:nsubj *gadol,ms
 
 # s.07.85
 hbo-Hebr/tiberian: {וַיִּקְחוּ} {אֶת}־{הָאַיִל}׃
@@ -1607,7 +1607,7 @@ hbo-Hebr/tiberian: {וַיֹּאמֶר} {אֵלָיו}
 
 # hbo.story.here-i-am#6
 hbo-Hebr/tiberian: {קַח}־{נָא} {אֶת}־{בִּנְךָ} {אֶת}־{יְחִידְךָ} {אֲשֶׁר}־{אָהַבְתָּ} {אֶת}־{יִצְחָק}
-= *laqach,impv,ms.verb!bound na et!bound *ben,sg.cons,sfx-2ms~1:obj et!bound *yahid,ms,sfx-2ms asher!bound *ahav,qatal,perf-2ms et!bound yitshaq~6:nsubj
+= *laqach,impv,ms.verb!bound na et!bound *ben,sg.cons,sfx-2ms~1:obj et!bound *yahid,ms,sfx-2ms asher!bound *ahav,qatal,perf-2ms et!bound yitshaq~8:obj
 
 # hbo.story.here-i-am#7
 hbo-Hebr/tiberian: {וְלֶךְ}־{לְךָ} {אֶל}־{אֶרֶץ} {הַמֹּרִיָּה}
@@ -2133,9 +2133,9 @@ hbo-Hebr/tiberian: {וַיִּמְצָאֵהוּ} {אִישׁ}׃
 hbo-Hebr/tiberian: {מָצָאתִי}׃
 = *matsa,qatal,perf-1cs
 
-# s.09.33 absurd
+# s.09.33
 hbo-Hebr/tiberian: {וְהִנֵּה} {תֹעֶה} {בַּשָּׂדֶה}׃
-= we,*hinneh *taah,ptc,ms be,ha,*sadeh,sg~2:nsubj
+= we,*hinneh *taah,ptc,ms be,ha,*sadeh,sg
 
 # s.09.34
 hbo-Hebr/tiberian: {וַיִּשְׁאַל} {אֶת}־{הָאִישׁ}׃
@@ -2199,7 +2199,7 @@ hbo-Hebr/tiberian: {בָּנֶיהָ} {בַּשָּׂדֶה}׃
 
 # s.09.49
 hbo-Hebr/tiberian: {בֵּיתָהּ} {גָּדוֹל}׃
-= *bayit,sg.cons,sfx-3fs *gadol,ms
+= *bayit,sg.cons,sfx-3fs~2:nsubj *gadol,ms
 
 # s.09.50
 hbo-Hebr/tiberian: {וַיִּשְׁמַע} {יְהוָה} {אֶת}־{קוֹלְכֶם}׃
@@ -2391,7 +2391,7 @@ hbo-Hebr/tiberian: {נָתַן} {כָּסֶף}׃
 
 # s.09.99
 hbo-Hebr/tiberian: {הֵם} {אֲנָשִׁים} {טוֹבִים}׃
-= hem~3:nsubj *ish,pl *tov,mp
+= hem *ish,pl *tov,mp
 
 # s.09.100
 hbo-Hebr/tiberian: {אֵלֶּה} {הָאֲנָשִׁים}׃
@@ -2431,7 +2431,7 @@ hbo-Hebr/tiberian: {וַיִּשְׁלָחֵם}׃
 
 # s.09.110
 hbo-Hebr/tiberian: {שְׂדֵכֶם} {טוֹב}׃
-= *sadeh,sg.cons,sfx-2mp *tov,ms
+= *sadeh,sg.cons,sfx-2mp~2:nsubj *tov,ms
 
 # s.09.111
 hbo-Hebr/tiberian: {שְׂדֵה} {הָאִישׁ}׃
@@ -2529,9 +2529,9 @@ hbo-Hebr/tiberian: {לֶךְ}־{נָא} {רְאֵה} {אֶת}־{שְׁלוֹם} 
 hbo-Hebr/tiberian: {וַיִּשְׁלָחֵהוּ} {מֵעֵמֶק} {חֶבְרוֹן} {וַיָּבֹא} {שְׁכֶמָה}׃
 = wayyiqtol,impf-3,*shalach,ms.verb,sfx-3ms min,*emeq,sg.cons hevron wayyiqtol,impf-3,*bo,ms.verb *shekhem,dir
 
-# hbo.story.seeking-my-brothers#8 absurd
+# hbo.story.seeking-my-brothers#8
 hbo-Hebr/tiberian: {וַיִּמְצָאֵהוּ} {אִישׁ} {וְהִנֵּה} {תֹעֶה} {בַּשָּׂדֶה}׃
-= wayyiqtol,impf-3,*matsa,ms.verb,sfx-3ms *ish,sg>1:nsubj we,*hinneh *taah,ptc,ms be,ha,*sadeh,sg~4:nsubj
+= wayyiqtol,impf-3,*matsa,ms.verb,sfx-3ms *ish,sg>1:nsubj we,*hinneh *taah,ptc,ms be,ha,*sadeh,sg
 
 # hbo.story.seeking-my-brothers#9
 hbo-Hebr/tiberian: {וַיִּשְׁאָלֵהוּ} {הָאִישׁ} {לֵאמֹר}
@@ -2819,7 +2819,7 @@ hbo-Hebr/tiberian: {הִנֵּה} {סוּסִים}׃
 
 # s.10.72
 hbo-Hebr/tiberian: {הַסּוּסִים} {גְּדוֹלִים}׃
-= ha,*sus,pl *gadol,mp
+= ha,*sus,pl~2:nsubj *gadol,mp
 
 # s.10.73
 hbo-Hebr/tiberian: {הִנֵּה} {סוּסָיו}׃
@@ -2827,7 +2827,7 @@ hbo-Hebr/tiberian: {הִנֵּה} {סוּסָיו}׃
 
 # s.10.74
 hbo-Hebr/tiberian: {סוּסֵיהֶם} {גְּדוֹלִים}׃
-= *sus,pl.cons,sfx-3mp *gadol,mp
+= *sus,pl.cons,sfx-3mp~2:nsubj *gadol,mp
 
 # s.10.75
 hbo-Hebr/tiberian: {טוֹב} {כֶּסֶף} {מִדְּבַשׁ}׃
@@ -2867,11 +2867,11 @@ hbo-Hebr/tiberian: {וַיַּרְא} {אֶת}־{מִקְנֶהָ}׃
 
 # s.10.84
 hbo-Hebr/tiberian: {מַרְאֵיהֶם} {טוֹב}׃
-= *marah,sg.cons,sfx-3mp *tov,ms
+= *marah,sg.cons,sfx-3mp~2:nsubj *tov,ms
 
 # s.10.85
 hbo-Hebr/tiberian: {שָׂדֶהָ} {טוֹב}׃
-= *sadeh,sg.cons,sfx-3fs *tov,ms
+= *sadeh,sg.cons,sfx-3fs~2:nsubj *tov,ms
 
 # s.10.86
 hbo-Hebr/tiberian: {מִקְנֵכֶם} {בַּשָּׂדֶה}׃
@@ -2891,7 +2891,7 @@ hbo-Hebr/tiberian: {יְהוָה} {שְׁלָחוֹ}׃
 
 # s.10.90
 hbo-Hebr/tiberian: {מַרְאֵכֶם} {טוֹב}׃
-= *marah,sg.cons,sfx-2mp *tov,ms
+= *marah,sg.cons,sfx-2mp~2:nsubj *tov,ms
 
 # s.10.91
 hbo-Hebr/tiberian: {רָאִיתִי} {אֶת}־{מַרְאֵכֶם}׃
@@ -2899,7 +2899,7 @@ hbo-Hebr/tiberian: {רָאִיתִי} {אֶת}־{מַרְאֵכֶם}׃
 
 # s.10.92
 hbo-Hebr/tiberian: {מַרְאֵהוּ} {טוֹב}׃
-= *marah,sg.cons,sfx-3ms *tov,ms
+= *marah,sg.cons,sfx-3ms~2:nsubj *tov,ms
 
 # s.10.93
 hbo-Hebr/tiberian: {רָאִיתִי} {אֶת}־{מַרְאֵהוּ}׃
@@ -2907,7 +2907,7 @@ hbo-Hebr/tiberian: {רָאִיתִי} {אֶת}־{מַרְאֵהוּ}׃
 
 # s.10.94
 hbo-Hebr/tiberian: {מַרְאֵה} {הָאִישׁ} {טוֹב}׃
-= *marah,sg.cons ha,*ish,sg *tov,ms
+= *marah,sg.cons~3:nsubj ha,*ish,sg~1:nmod:poss *tov,ms
 
 # s.10.95
 hbo-Hebr/tiberian: {וָאֹהַב} {אֶת}־{יַעֲקֹב}׃
@@ -2923,7 +2923,7 @@ hbo-Hebr/tiberian: {הִנֵּה} {מִקְנֵיהֶם}׃
 
 # s.10.98
 hbo-Hebr/tiberian: {מִקְנֵיהֶם} {טוֹב}׃
-= *miqneh,sg.cons,sfx-3mp *tov,ms
+= *miqneh,sg.cons,sfx-3mp~2:nsubj *tov,ms
 
 # s.10.99
 hbo-Hebr/tiberian: {מִקְנֵיהֶם} {בַּשָּׂדֶה}׃
@@ -2943,7 +2943,7 @@ hbo-Hebr/tiberian: {וַיֹּאמֶר} {מֹשֶׁה}
 
 # hbo.story.the-burning-bush#3
 hbo-Hebr/tiberian: {אָסֻרָה}־{נָּא} {וְאֶרְאֶה} {אֶת}־{הַמַּרְאֶה} {הַגָּדֹל} {הַזֶּה} {מַדּוּעַ} {לֹא}־{יִבְעַר} {הַסְּנֶה}׃
-= impf-1cs,*sur,coh!bound na we,impf-1cs,*raah,coh et!bound ha,*marah,sg~3:obj ha,*gadol,ms>5:amod ha,*zeh maddua lo!bound impf-3,*baar,yiqtol,ms.verb ha,*seneh,sg~6:nsubj
+= impf-1cs,*sur,coh!bound na we,impf-1cs,*raah,coh et!bound ha,*marah,sg~3:obj ha,*gadol,ms>5:amod ha,*zeh maddua lo!bound impf-3,*baar,yiqtol,ms.verb ha,*seneh,sg~10:nsubj
 
 # hbo.story.the-burning-bush#5
 hbo-Hebr/tiberian: {וַיַּרְא} {יְהוָה} {כִּי} {סָר} {לִרְאוֹת}
@@ -3243,7 +3243,7 @@ hbo-Hebr/tiberian: {הִיא} {אִמִּי}׃
 
 # s.11.71
 hbo-Hebr/tiberian: {הַסְּנֶה} {אֲדַמְדָּם}׃
-= ha,*seneh,sg *adamdam,ms
+= ha,*seneh,sg~2:nsubj *adamdam,ms
 
 # s.11.72
 hbo-Hebr/tiberian: {הִנֵּה} {שֶׂה} {אֲדַמְדָּם}׃
@@ -3251,7 +3251,7 @@ hbo-Hebr/tiberian: {הִנֵּה} {שֶׂה} {אֲדַמְדָּם}׃
 
 # s.11.73
 hbo-Hebr/tiberian: {רוּחֲךָ} {טוֹבָה}׃
-= *ruach,sg.cons,sfx-2ms *tov,fs
+= *ruach,sg.cons,sfx-2ms~2:nsubj *tov,fs
 
 # s.11.74
 hbo-Hebr/tiberian: {אֲכַבֶּדְךָ}׃
@@ -3271,7 +3271,7 @@ hbo-Hebr/tiberian: {אָנֹכִי} {יְהוָה} {אֱלֹהֶיךָ} {אֲש�
 
 # hbo.story.the-ten-words#1
 hbo-Hebr/tiberian: {לֹא} {יִהְיֶה}־{לְךָ} {אֱלֹהִים} {אֲחֵרִים} {עַל}־{פָּנָיַ}׃
-= lo impf-3,*hayah,yiqtol,ms.verb!bound *le,sfx-2ms *elohim,pl *aher,mp al!bound *panim,pl.cons,sfx-1cs!pause~5:nsubj
+= lo impf-3,*hayah,yiqtol,ms.verb!bound *le,sfx-2ms *elohim,pl *aher,mp al!bound *panim,pl.cons,sfx-1cs!pause
 
 # hbo.story.the-ten-words#3
 hbo-Hebr/tiberian: {כַּבֵּד} {אֶת}־{אָבִיךָ} {וְאֶת}־{אִמֶּךָ} {לְמַעַן} {יַאֲרִכוּן} {יָמֶיךָ} {עַל} {הָאֲדָמָה} {אֲשֶׁר}־{יְהוָה} {אֱלֹהֶיךָ} {נֹתֵן} {לָךְ}׃
@@ -3339,7 +3339,7 @@ hbo-Hebr/tiberian: {טוֹב} {מְאֹד}
 
 # s.12.16
 hbo-Hebr/tiberian: {הָאָרֶץ} {טוֹבָה} {מְאֹד}׃
-= ha,*erets,sg *tov,fs>1:amod meod
+= ha,*erets,sg~2:nsubj *tov,fs meod
 
 # s.12.17
 hbo-Hebr/tiberian: {בְּכָל}־{לְבָבְךָ}
@@ -3389,17 +3389,17 @@ hbo-Hebr/tiberian: {בַּדֶּרֶךְ}
 hbo-Hebr/tiberian: {וַיֵּשֶׁב}׃
 = wayyiqtol,impf-3,*yashav,ms.verb
 
-# s.12.29 absurd
+# s.12.29
 hbo-Hebr/tiberian: {יֹשֵׁב} {בַּבַּיִת}
-= *yashav,ptc,ms be,ha,*bayit,sg~1:nsubj
+= *yashav,ptc,ms be,ha,*bayit,sg
 
 # s.12.30
 hbo-Hebr/tiberian: {אָנֹכִי} {יֹשֶׁבֶת} {בַּבַּיִת}׃
 = anokhi~2:nsubj *yashav,ptc,fs be,ha,*bayit,sg
 
-# s.12.31 absurd
+# s.12.31
 hbo-Hebr/tiberian: {אָנֹכִי} {יֹשֵׁב} {בַּבַּיִת}׃
-= anokhi *yashav,ptc,ms be,ha,*bayit,sg~2:nsubj
+= anokhi *yashav,ptc,ms be,ha,*bayit,sg
 
 # s.12.32
 hbo-Hebr/tiberian: {וַיִּשְׁכַּב}׃
@@ -3419,7 +3419,7 @@ hbo-Hebr/tiberian: {וּבְשָׁכְבְּךָ} {וּבְקוּמֶךָ}
 
 # s.12.36
 hbo-Hebr/tiberian: {בֵּיתֵנוּ} {גָּדוֹל}׃
-= *bayit,sg.cons,sfx-1cp *gadol,ms
+= *bayit,sg.cons,sfx-1cp~2:nsubj *gadol,ms
 
 # s.12.37
 hbo-Hebr/tiberian: {וְשָׁמַרְתִּי} {אֶת}־{הַדָּבָר}׃
@@ -3431,7 +3431,7 @@ hbo-Hebr/tiberian: {מַדּוּעַ} {הוֹצֵאתָנוּ} {מִמִּצְר
 
 # s.12.39
 hbo-Hebr/tiberian: {אַרְצְכֶם} {טוֹבָה} {מְאֹד}׃
-= *erets,sg.cons,sfx-2mp *tov,fs meod
+= *erets,sg.cons,sfx-2mp~2:nsubj *tov,fs meod
 
 # s.12.40
 hbo-Hebr/tiberian: {שְׁבִי}׃
@@ -3527,7 +3527,7 @@ hbo-Hebr/tiberian: {הוּא} {טוֹב} {מְאֹד}׃
 
 # s.12.63
 hbo-Hebr/tiberian: {הָהָר} {גָּדוֹל} {מְאֹד}׃
-= ha,*har,sg *gadol,ms meod
+= ha,*har,sg~2:nsubj *gadol,ms meod
 
 # s.12.64
 hbo-Hebr/tiberian: {יָשְׁבוּ} {שָׁם}׃
@@ -3563,23 +3563,23 @@ hbo-Hebr/tiberian: {אֵין} {דָּרֶךְ}׃
 
 # s.12.72
 hbo-Hebr/tiberian: {כֹּחַ} {יְהוָה} {גָּדוֹל}׃
-= *koach,sg.cons yhwh *gadol,ms
+= *koach,sg.cons~3:nsubj yhwh~1:nmod:poss *gadol,ms
 
 # s.12.73
 hbo-Hebr/tiberian: {כֹּחוֹ} {גָּדוֹל} {מְאֹד}׃
-= *koach,sg.cons,sfx-3ms *gadol,ms meod
+= *koach,sg.cons,sfx-3ms~2:nsubj *gadol,ms meod
 
 # s.12.74
 hbo-Hebr/tiberian: {כֹּחֲךָ} {גָּדוֹל}׃
-= *koach,sg.cons,sfx-2ms *gadol,ms
+= *koach,sg.cons,sfx-2ms~2:nsubj *gadol,ms
 
 # s.12.75
 hbo-Hebr/tiberian: {כֹּחֲךָ} {טוֹב}׃
-= *koach,sg.cons,sfx-2ms *tov,ms
+= *koach,sg.cons,sfx-2ms~2:nsubj *tov,ms
 
 # s.12.76
 hbo-Hebr/tiberian: {כֹּחֲךָ} {גָּדוֹל} {מְאֹד}׃
-= *koach,sg.cons,sfx-2ms *gadol,ms meod
+= *koach,sg.cons,sfx-2ms~2:nsubj *gadol,ms meod
 
 # s.12.77
 hbo-Hebr/tiberian: {יְהוָה} {כָּרַת} {בְּרִית}׃
@@ -3883,7 +3883,7 @@ hbo-Hebr/tiberian: {אֶשְׁפְּטֶךָ}׃
 
 # s.13.65
 hbo-Hebr/tiberian: {הֶחָלָב} {טוֹב}׃
-= ha,*chalav,sg *tov,ms
+= ha,*chalav,sg~2:nsubj *tov,ms
 
 # s.13.66
 hbo-Hebr/tiberian: {תֹּאכַל} {לֶחֶם}׃
@@ -3895,11 +3895,11 @@ hbo-Hebr/tiberian: {צְדָקָה} {טוֹבָה}׃
 
 # s.13.68
 hbo-Hebr/tiberian: {צִדְקָתְךָ} {טוֹבָה}׃
-= *tsedaqah,sg.cons,sfx-2ms *tov,fs
+= *tsedaqah,sg.cons,sfx-2ms~2:nsubj *tov,fs
 
 # s.13.69
 hbo-Hebr/tiberian: {צִדְקָתוֹ} {טוֹבָה}׃
-= *tsedaqah,sg.cons,sfx-3ms *tov,fs
+= *tsedaqah,sg.cons,sfx-3ms~2:nsubj *tov,fs
 
 # s.13.70
 hbo-Hebr/tiberian: {עֲזָבוֹ}׃
@@ -4115,7 +4115,7 @@ hbo-Hebr/tiberian: {שְׁמוּאֵל} {נָבִיא}׃
 
 # s.14.35
 hbo-Hebr/tiberian: {עֵלִי} {זָקֵן} {מְאֹד}׃
-= eli *zaqen,ms meod
+= eli~2:nsubj *zaqen,ms meod
 
 # s.14.36
 hbo-Hebr/tiberian: {הִנֵּה} {נְבִיאֵי} {יְהוָה}׃
@@ -4135,7 +4135,7 @@ hbo-Hebr/tiberian: {אֵין} {נָבִיא} {כָּמוֹךָ}׃
 
 # s.14.40
 hbo-Hebr/tiberian: {וַאדֹנִי} {זָקֵן}׃
-= we,*adon,sg.cons,sfx-1cs *zaqen,ms
+= we,*adon,sg.cons,sfx-1cs~2:nsubj *zaqen,ms
 
 # hbo.story.speak-lord#0
 hbo-Hebr/tiberian: {וַיִּקְרָא} {יְהוָה} {אֶל}־{שְׁמוּאֵל}
@@ -4427,7 +4427,7 @@ hbo-Hebr/tiberian: {הַיֶּלֶד}
 
 # s.16.7
 hbo-Hebr/tiberian: {הַיֶּלֶד} {חַי}׃
-= ha,*yeled,sg *chai,ms>1:amod
+= ha,*yeled,sg~2:nsubj *chai,ms
 
 # s.16.8
 hbo-Hebr/tiberian: {בְּנִי} {הַחַי} {וּבְנֵךְ} {הַמֵּת}׃
@@ -4595,7 +4595,7 @@ hbo-Hebr/tiberian: {אַתָּה} {כַּמֶּלֶךְ}׃
 
 # s.16.50
 hbo-Hebr/tiberian: {עוֹד} {אָבִי} {חַי}׃
-= od *av,sg.cons,sfx-1cs *chai,ms
+= od *av,sg.cons,sfx-1cs~3:nsubj *chai,ms
 
 # s.16.51
 hbo-Hebr/tiberian: {הַמֶּלֶךְ} {שָׁם}׃
@@ -4635,7 +4635,7 @@ hbo-Hebr/tiberian: {הִנֵּה} {חֶרֶב} {הַמֶּלֶךְ}׃
 
 # s.16.60
 hbo-Hebr/tiberian: {הַמֶּלֶךְ} {חָכָם}׃
-= ha,*melekh,sg *chakham,ms
+= ha,*melekh,sg~2:nsubj *chakham,ms
 
 # s.16.61
 hbo-Hebr/tiberian: {הִנֵּה} {כֶּרֶם}׃
@@ -4651,7 +4651,7 @@ hbo-Hebr/tiberian: {הִנֵּה} {כְּרָמִים}׃
 
 # s.16.64
 hbo-Hebr/tiberian: {הַכְּרָמִים} {טוֹבִים}׃
-= ha,*kerem,pl *tov,mp
+= ha,*kerem,pl~2:nsubj *tov,mp
 
 # s.16.65
 hbo-Hebr/tiberian: {זֶה} {כַּרְמִי}׃
@@ -4659,7 +4659,7 @@ hbo-Hebr/tiberian: {זֶה} {כַּרְמִי}׃
 
 # s.16.66
 hbo-Hebr/tiberian: {כַּרְמְךָ} {טוֹב}׃
-= *kerem,sg.cons,sfx-2ms *tov,ms
+= *kerem,sg.cons,sfx-2ms~2:nsubj *tov,ms
 
 # s.16.67
 hbo-Hebr/tiberian: {הִנֵּה} {כַּרְמֵי} {הַמֶּלֶךְ}׃
@@ -4675,7 +4675,7 @@ hbo-Hebr/tiberian: {זֹאת} {מִנְחָתוֹ}׃
 
 # s.16.70
 hbo-Hebr/tiberian: {מִנְחָתְךָ} {טוֹבָה}׃
-= *minchah,sg.cons,sfx-2ms *tov,fs
+= *minchah,sg.cons,sfx-2ms~2:nsubj *tov,fs
 
 # s.16.71
 hbo-Hebr/tiberian: {הִנֵּה} {מִנְחָתִי}׃
@@ -4691,15 +4691,15 @@ hbo-Hebr/tiberian: {הִנֵּה} {הַמֶּלֶךְ} {הֶחָכָם}׃
 
 # s.16.74
 hbo-Hebr/tiberian: {הָאִשָּׁה} {חֲכָמָה}׃
-= ha,*ishah,sg *chakham,fs
+= ha,*ishah,sg~2:nsubj *chakham,fs
 
 # s.16.75
 hbo-Hebr/tiberian: {הִיא} {אִשָּׁה} {חֲכָמָה}׃
-= hi~3:nsubj *ishah,sg *chakham,fs
+= hi *ishah,sg *chakham,fs
 
 # s.16.76
 hbo-Hebr/tiberian: {כַּרְמוֹ} {גָּדוֹל}׃
-= *kerem,sg.cons,sfx-3ms *gadol,ms
+= *kerem,sg.cons,sfx-3ms~2:nsubj *gadol,ms
 
 # s.16.77
 hbo-Hebr/tiberian: {שְׁמַע} {וֶהְיֵה} {חָכָם}׃
@@ -4711,7 +4711,7 @@ hbo-Hebr/tiberian: {עַבְדֵי} {הַמֶּלֶךְ} {בָּאוּ}׃
 
 # s.16.79
 hbo-Hebr/tiberian: {כַּרְמֵי} {הָאִישׁ} {טוֹבִים}׃
-= *kerem,pl.cons ha,*ish,sg *tov,mp
+= *kerem,pl.cons~3:nsubj ha,*ish,sg~1:nmod:poss *tov,mp
 
 # s.16.80
 hbo-Hebr/tiberian: {עוֹדֶנִּי} {חַי}׃
@@ -4731,7 +4731,7 @@ hbo-Hebr/tiberian: {יָבוֹאוּ} {אֶל}־{הָאָרֶץ}׃
 
 # s.16.84
 hbo-Hebr/tiberian: {הַנַּעַל} {הָאֲדַמְדֶּמֶת} {טוֹבָה}׃
-= ha,*naal,sg ha,*adamdam,fs *tov,fs
+= ha,*naal,sg~3:nsubj ha,*adamdam,fs *tov,fs
 
 # s.16.85
 hbo-Hebr/tiberian: {רָאִיתִי} {כַּד} {אֲדַמְדֶּמֶת} {בַּבַּיִת}׃
@@ -4755,7 +4755,7 @@ hbo-Hebr/tiberian: {הֵמַתִּי} {אֶת}־{הַמֶּלֶךְ}׃
 
 # s.16.90
 hbo-Hebr/tiberian: {הַמֶּלֶךְ} {טוֹב} {מִמֶּנִּי}׃
-= ha,*melekh,sg *tov,ms *min,energic,sfx-1cs
+= ha,*melekh,sg~2:nsubj *tov,ms *min,energic,sfx-1cs
 
 # s.16.91
 hbo-Hebr/tiberian: {יְכַבֶּדְךָ} {הַמֶּלֶךְ}׃
@@ -5131,7 +5131,7 @@ hbo-Hebr/tiberian: {סַעַר} {גָּדוֹל}
 
 # s.18.5
 hbo-Hebr/tiberian: {וַיְהִי} {סַעַר} {גָּדוֹל} {בַּיָּם}׃
-= wayyiqtol,impf-3,*hayah,ms.verb *saar,sg *gadol,ms>2:amod be,ha,*yam,sg~3:nsubj
+= wayyiqtol,impf-3,*hayah,ms.verb *saar,sg *gadol,ms>2:amod be,ha,*yam,sg
 
 # s.18.6
 hbo-Hebr/tiberian: {וַיהוָה} {הֵטִיל} {רוּחַ}־{גְּדוֹלָה} {אֶל}־{הַיָּם}׃
@@ -5231,7 +5231,7 @@ hbo-Hebr/tiberian: {אֲשֶׁר} {עָשָׂה} {אֶת}־{הַיָּם} {וְ�
 
 # s.18.30
 hbo-Hebr/tiberian: {וְאֶת}־{יְהוָה} {אֲנִי} {יָרֵא}׃
-= we,*et!bound yhwh~4:nsubj ani *yare,ptc,ms
+= we,*et!bound yhwh ani *yare,ptc,ms
 
 # s.18.31
 hbo-Hebr/tiberian: {נַעֲלֶה} {אֶל}־{הָהָר}׃
@@ -5387,7 +5387,7 @@ hbo-Hebr/tiberian: {וַיהוָה} {הֵטִיל} {רוּחַ}־{גְּדוֹל
 
 # hbo.story.i-am-a-hebrew#1
 hbo-Hebr/tiberian: {וַיְהִי} {סַעַר}־{גָּדוֹל} {בַּיָּם}
-= wayyiqtol,impf-3,*hayah,ms.verb *saar,sg!bound *gadol,ms be,ha,*yam,sg~3:nsubj
+= wayyiqtol,impf-3,*hayah,ms.verb *saar,sg!bound *gadol,ms be,ha,*yam,sg
 
 # hbo.story.i-am-a-hebrew#3
 hbo-Hebr/tiberian: {וַיֹּאמְרוּ} {אִישׁ} {אֶל}־{רֵעֵהוּ}
@@ -5531,7 +5531,7 @@ hbo-Hebr/tiberian: {נַחֲמוּ} {נַחֲמוּ} {עַמִּי}׃
 
 # s.19.29
 hbo-Hebr/tiberian: {הַשֵּׁבֶט} {טוֹב} {מְאֹד}׃
-= ha,*shevet,sg *tov,ms meod
+= ha,*shevet,sg~2:nsubj *tov,ms meod
 
 # s.19.30
 hbo-Hebr/tiberian: {זֶה} {פַּר}׃
@@ -5547,7 +5547,7 @@ hbo-Hebr/tiberian: {הִנֵּה} {פָּרִים}׃
 
 # s.19.33
 hbo-Hebr/tiberian: {הַפָּר} {גָּדוֹל}׃
-= ha,*par.bull,sg *gadol,ms
+= ha,*par.bull,sg~2:nsubj *gadol,ms
 
 # s.19.34
 hbo-Hebr/tiberian: {זֶה} {הַפָּר}׃
@@ -5943,7 +5943,7 @@ hbo-Hebr/tiberian: {אָנֹכִי} {אִישׁ}׃
 
 # s.cf01.3
 hbo-Hebr/tiberian: {אַתָּה} {אִישׁ} {טוֹב}׃
-= atta~3:nsubj *ish,sg *tov,ms
+= atta *ish,sg *tov,ms
 
 # s.cf01.4
 hbo-Hebr/tiberian: {אַתְּ} {אִשָּׁה}׃
@@ -6035,11 +6035,11 @@ hbo-Hebr/tiberian: {הֲזֶה} {הָאִישׁ}׃
 
 # s.cf02.1
 hbo-Hebr/tiberian: {הָאִישׁ} {טוֹב}׃
-= ha,*ish,sg *tov,ms
+= ha,*ish,sg~2:nsubj *tov,ms
 
 # s.cf02.2
 hbo-Hebr/tiberian: {הָאִשָּׁה} {טוֹבָה}׃
-= ha,*ishah,sg *tov,fs
+= ha,*ishah,sg~2:nsubj *tov,fs
 
 # s.cf02.3
 hbo-Hebr/tiberian: {הָאִישׁ} {הַטּוֹב}
@@ -6047,11 +6047,11 @@ hbo-Hebr/tiberian: {הָאִישׁ} {הַטּוֹב}
 
 # s.cf02.4
 hbo-Hebr/tiberian: {הַיּוֹם} {טוֹב}׃
-= ha,*yom,sg *tov,ms
+= ha,*yom,sg~2:nsubj *tov,ms
 
 # s.cf02.5
 hbo-Hebr/tiberian: {הַקּוֹל} {גָּדוֹל}׃
-= ha,*qol,sg *gadol,ms
+= ha,*qol,sg~2:nsubj *gadol,ms
 
 # s.cf02.6
 hbo-Hebr/tiberian: {זֶה} {הָאִישׁ}׃
@@ -6063,11 +6063,11 @@ hbo-Hebr/tiberian: {זֹאת} {הָאִשָּׁה}׃
 
 # s.cf02.8
 hbo-Hebr/tiberian: {הָאִישׁ} {הַזֶּה} {טוֹב}׃
-= ha,*ish,sg ha,*zeh *tov,ms
+= ha,*ish,sg~3:nsubj ha,*zeh *tov,ms
 
 # s.cf02.9
 hbo-Hebr/tiberian: {הָאִשָּׁה} {הַזֹּאת} {טוֹבָה}׃
-= ha,*ishah,sg ha,*zot *tov,fs
+= ha,*ishah,sg~3:nsubj ha,*zot *tov,fs
 
 # s.cf02.10
 hbo-Hebr/tiberian: {אֵלֶּה} {הַיָּמִים}׃
@@ -6143,7 +6143,7 @@ hbo-Hebr/tiberian: {מִי} {הָאִשָּׁה}׃
 
 # s.cf02.32
 hbo-Hebr/tiberian: {אַתֶּם} {אֲנָשִׁים} {טוֹבִים}׃
-= attem~3:nsubj *ish,pl *tov,mp
+= attem *ish,pl *tov,mp
 
 # s.cf02.33
 hbo-Hebr/tiberian: {הֵם} {פֹּה}׃
@@ -6267,7 +6267,7 @@ hbo-Hebr/tiberian: {מַה}־{שְׁמֶךָ}׃
 
 # s.cf04.5
 hbo-Hebr/tiberian: {קוֹלֵךְ} {טוֹב}׃
-= *qol,sg.cons,sfx-2fs *tov,ms
+= *qol,sg.cons,sfx-2fs~2:nsubj *tov,ms
 
 # s.cf04.6
 hbo-Hebr/tiberian: {שְׁמוֹ} {יוֹסֵף}׃
@@ -6279,11 +6279,11 @@ hbo-Hebr/tiberian: {אָבִיו} {אִישׁ} {טוֹב}׃
 
 # s.cf04.8
 hbo-Hebr/tiberian: {אִישָׁהּ} {טוֹב}׃
-= *ish,sg.cons,sfx-3fs *tov,ms
+= *ish,sg.cons,sfx-3fs~2:nsubj *tov,ms
 
 # s.cf04.9
 hbo-Hebr/tiberian: {קוֹלָהּ} {גָּדוֹל}׃
-= *qol,sg.cons,sfx-3fs *gadol,ms
+= *qol,sg.cons,sfx-3fs~2:nsubj *gadol,ms
 
 # s.cf04.10
 hbo-Hebr/tiberian: {אָבִי} {וְאִמִּי}
@@ -6295,15 +6295,15 @@ hbo-Hebr/tiberian: {אָבִינוּ} {אִישׁ} {טוֹב}׃
 
 # s.cf04.12
 hbo-Hebr/tiberian: {קוֹלֵנוּ} {גָּדוֹל}׃
-= *qol,sg.cons,sfx-1cp *gadol,ms
+= *qol,sg.cons,sfx-1cp~2:nsubj *gadol,ms
 
 # s.cf04.13
 hbo-Hebr/tiberian: {קוֹלְכֶם} {טוֹב}׃
-= *qol,sg.cons,sfx-2mp *tov,ms
+= *qol,sg.cons,sfx-2mp~2:nsubj *tov,ms
 
 # s.cf04.14
 hbo-Hebr/tiberian: {קוֹלָם} {גָּדוֹל}׃
-= *qol,sg.cons,sfx-3mp *gadol,ms
+= *qol,sg.cons,sfx-3mp~2:nsubj *gadol,ms
 
 # s.cf04.15
 hbo-Hebr/tiberian: {אִמּוֹ} {פֹּה}׃
@@ -6575,7 +6575,7 @@ hbo-Hebr/tiberian: {הָאִישׁ} {אֲשֶׁר} {בָּא}
 
 # s.cf05.22
 hbo-Hebr/tiberian: {הָאִישׁ} {אֲשֶׁר} {בָּא} {טוֹב}׃
-= ha,*ish,sg asher *bo,qatal,perf-3ms *tov,ms
+= ha,*ish,sg~4:nsubj asher *bo,qatal,perf-3ms *tov,ms
 
 # s.cf05.23
 hbo-Hebr/tiberian: {זֶה} {הַבַּיִת} {אֲשֶׁר} {נָתַן} {לִי}׃
@@ -6587,7 +6587,7 @@ hbo-Hebr/tiberian: {הָאִשָּׁה} {אֲשֶׁר} {רָאִיתִי} {פֹ�
 
 # s.cf05.25
 hbo-Hebr/tiberian: {הַקּוֹל} {אֲשֶׁר} {שָׁמַעְתִּי} {גָּדוֹל}׃
-= ha,*qol,sg asher *shama,qatal,perf-1cs *gadol,ms
+= ha,*qol,sg~4:nsubj asher *shama,qatal,perf-1cs *gadol,ms
 
 # s.cf05.26
 hbo-Hebr/tiberian: {הָלַךְ} {מִשָּׁם}׃
@@ -6983,7 +6983,7 @@ hbo-Hebr/tiberian: {וַיְהִי} {אִישׁ} {בָּעִיר}׃
 
 # s.cf07.12
 hbo-Hebr/tiberian: {הָאִישׁ} {הָיָה} {טוֹב}׃
-= ha,*ish,sg *hayah,qatal,perf-3ms *tov,ms
+= ha,*ish,sg~3:nsubj *hayah,qatal,perf-3ms *tov,ms
 
 # s.cf07.13
 hbo-Hebr/tiberian: {הָאִשָּׁה} {הָיְתָה} {בַּגָּן}׃
@@ -7267,7 +7267,7 @@ hbo-Hebr/tiberian: {טוֹב} {מְאֹד}׃
 
 # s.cf09.15
 hbo-Hebr/tiberian: {הָעִיר} {גְּדוֹלָה} {מְאֹד}׃
-= ha,*ir,sg *gadol,fs meod
+= ha,*ir,sg~2:nsubj *gadol,fs meod
 
 # s.cf09.16
 hbo-Hebr/tiberian: {רַק} {אֲנִי}
@@ -7367,15 +7367,15 @@ hbo-Hebr/tiberian: {כֹּה} {שָׁמְרָה}׃
 
 # s.cf09.52
 hbo-Hebr/tiberian: {אַךְ} {הָאָדוֹן} {טוֹב}׃
-= akh ha,*adon,sg *tov,ms
+= akh ha,*adon,sg~3:nsubj *tov,ms
 
 # s.cf09.53
 hbo-Hebr/tiberian: {הָאִישׁ} {טוֹב} {מְאֹד}׃
-= ha,*ish,sg *tov,ms meod
+= ha,*ish,sg~2:nsubj *tov,ms meod
 
 # s.cf09.54
 hbo-Hebr/tiberian: {הַגָּן} {טוֹב} {מְאֹד}׃
-= ha,*gan,sg *tov,ms meod
+= ha,*gan,sg~2:nsubj *tov,ms meod
 
 # s.cf09.55
 hbo-Hebr/tiberian: {הִיא} {יֹשֶׁבֶת}׃
@@ -7707,7 +7707,7 @@ hbo-Hebr/tiberian: {שְׁמָר}־{לִי} {אֶת}־{הָעִיר}׃
 
 # s.cf11.1
 hbo-Hebr/tiberian: {הָאִישׁ} {שֶׁבָּא} {טוֹב}׃
-= ha,*ish,sg~2:nsubj she,*bo,qatal,perf-3ms *tov,ms
+= ha,*ish,sg~3:nsubj she,*bo,qatal,perf-3ms *tov,ms
 
 # s.cf11.2
 hbo-Hebr/tiberian: {אֵין} {אִישׁ} {כָּמוֹךָ}׃
@@ -7751,7 +7751,7 @@ hbo-Hebr/tiberian: {רָאוּ} {עֵינַי} {אֶת}־{הָעִיר}׃
 
 # s.cf11.13
 hbo-Hebr/tiberian: {הַנָּשִׁים} {טוֹבוֹת}׃
-= ha,*ishah,pl *tov,fp
+= ha,*ishah,pl~2:nsubj *tov,fp
 
 # s.cf11.14
 hbo-Hebr/tiberian: {שְׁמֹרְנָה} {אֶת}־{הַגָּן}׃
@@ -7771,7 +7771,7 @@ hbo-Hebr/tiberian: {הַנָּשִׁים} {תֵּשַׁבְנָה} {שָׁם}׃
 
 # s.cf11.16
 hbo-Hebr/tiberian: {בֵּיתוֹ} {גָּדוֹל}׃
-= *bayit,sg.cons,sfx-3ms *gadol,ms
+= *bayit,sg.cons,sfx-3ms~2:nsubj *gadol,ms
 
 # s.cf11.17
 hbo-Hebr/tiberian: {אֲכַבֵּד} {אֶת}־{אָבִי}׃
@@ -8095,7 +8095,7 @@ hbo-Hebr/tiberian: {לֵךְ} {בְּשָׁלוֹם}׃
 
 # s.cv02.1
 hbo-Hebr/tiberian: {הָאוֹר} {טוֹב}׃
-= ha,*or,sg *tov,ms
+= ha,*or,sg~2:nsubj *tov,ms
 
 # s.cv02.3
 hbo-Hebr/tiberian: {יוֹם} {וְלַיְלָה}
@@ -8111,7 +8111,7 @@ hbo-Hebr/tiberian: {בָּעֶרֶב} {בָּא} {הָאִישׁ}׃
 
 # s.cv02.6
 hbo-Hebr/tiberian: {הַשָּׁמַיִם} {גְּדוֹלִים}׃
-= ha,*shamayim,pl *gadol,mp
+= ha,*shamayim,pl~2:nsubj *gadol,mp
 
 # s.cv02.7
 hbo-Hebr/tiberian: {אֱלֹהִים} {בָּרָא} {אֶת}־{הַשָּׁמַיִם}׃
@@ -8119,7 +8119,7 @@ hbo-Hebr/tiberian: {אֱלֹהִים} {בָּרָא} {אֶת}־{הַשָּׁמַ
 
 # s.cv02.8
 hbo-Hebr/tiberian: {הָאָרֶץ} {טוֹבָה} {מְאֹד}׃
-= ha,*erets,sg *tov,fs meod
+= ha,*erets,sg~2:nsubj *tov,fs meod
 
 # s.cv02.9
 hbo-Hebr/tiberian: {הַמַּיִם} {בַּיָּם}׃
@@ -8131,7 +8131,7 @@ hbo-Hebr/tiberian: {הָרוּחַ} {עַל}־{הַמָּיִם}׃
 
 # s.cv02.11
 hbo-Hebr/tiberian: {הָהָר} {גָּדוֹל}׃
-= ha,*har,sg *gadol,ms
+= ha,*har,sg~2:nsubj *gadol,ms
 
 # s.cv02.12
 hbo-Hebr/tiberian: {הָאִישׁ} {עָלָה} {אֶל}־{הָהָר}׃
@@ -8367,11 +8367,11 @@ hbo-Hebr/tiberian: {הִנְנִי} {בַּדֶּרֶךְ}׃
 
 # s.cv02.73
 hbo-Hebr/tiberian: {שָׁמֶיךָ} {גְּדוֹלִים}׃
-= *shamayim,pl.cons,sfx-2ms *gadol,mp
+= *shamayim,pl.cons,sfx-2ms~2:nsubj *gadol,mp
 
 # s.cv02.74
 hbo-Hebr/tiberian: {שָׁמֶיךָ} {טוֹבִים}׃
-= *shamayim,pl.cons,sfx-2ms *tov,mp
+= *shamayim,pl.cons,sfx-2ms~2:nsubj *tov,mp
 
 # s.cv02.75
 hbo-Hebr/tiberian: {הָעִיר} {לֵאלֹהִים}׃
@@ -8411,7 +8411,7 @@ hbo-Hebr/tiberian: {הַמֶּלֶךְ} {יֹשֵׁב} {בָּעִיר}׃
 
 # s.cv03.2
 hbo-Hebr/tiberian: {הַמֶּלֶךְ} {גָּדוֹל}׃
-= ha,*melekh,sg *gadol,ms
+= ha,*melekh,sg~2:nsubj *gadol,ms
 
 # s.cv03.3
 hbo-Hebr/tiberian: {הָעָם} {שָׁמַע} {אֶת}־{קוֹל} {הַמֶּלֶךְ}׃
@@ -8455,7 +8455,7 @@ hbo-Hebr/tiberian: {גּוֹי} {גָּדוֹל}
 
 # s.cv03.13
 hbo-Hebr/tiberian: {הַגּוֹי} {הַזֶּה} {גָּדוֹל}׃
-= ha,*goy,sg ha,*zeh *gadol,ms
+= ha,*goy,sg~3:nsubj ha,*zeh *gadol,ms
 
 # s.cv03.14
 hbo-Hebr/tiberian: {מַלְאָךְ} {בָּא} {מֵהַמֶּלֶךְ}׃
@@ -8559,7 +8559,7 @@ hbo-Hebr/tiberian: {זֶה} {עַבְדּוֹ}׃
 
 # s.cv03.47
 hbo-Hebr/tiberian: {אַךְ} {הַמַּלְאָךְ} {טוֹב}׃
-= akh ha,*malakh,sg *tov,ms
+= akh ha,*malakh,sg~3:nsubj *tov,ms
 
 # s.cv03.48
 hbo-Hebr/tiberian: {אֵין} {עֶבֶד} {שָׁם}׃
@@ -8655,7 +8655,7 @@ hbo-Hebr/tiberian: {הַשֶּׂה} {עִם}־{אִמּוֹ}׃
 
 # s.cv04.4
 hbo-Hebr/tiberian: {הַגָּמָל} {גָּדוֹל}׃
-= ha,*gamal,sg *gadol,ms
+= ha,*gamal,sg~2:nsubj *gadol,ms
 
 # s.cv04.5
 hbo-Hebr/tiberian: {יֵשׁ} {לִי} {צֹאן}׃
@@ -8751,7 +8751,7 @@ hbo-Hebr/tiberian: {כֹּה} {שָׁתוּ}׃
 
 # s.cv04.29
 hbo-Hebr/tiberian: {הַשֶּׂה} {טוֹב} {מְאֹד}׃
-= ha,*seh,sg *tov,ms meod
+= ha,*seh,sg~2:nsubj *tov,ms meod
 
 # s.cv04.30
 hbo-Hebr/tiberian: {הֵם} {רֹעִים}׃
@@ -8815,7 +8815,7 @@ hbo-Hebr/tiberian: {בַּת} {מִי} {אַתְּ}׃
 
 # s.cv05.1
 hbo-Hebr/tiberian: {הַדָּבָר} {הַזֶּה} {טוֹב}׃
-= ha,*davar,sg ha,*zeh *tov,ms
+= ha,*davar,sg~3:nsubj ha,*zeh *tov,ms
 
 # s.cv05.2
 hbo-Hebr/tiberian: {שָׁמַעְתִּי} {אֶת}־{הַדָּבָר}׃
@@ -8831,7 +8831,7 @@ hbo-Hebr/tiberian: {אֵין} {שֶׁקֶר} {בּוֹ}׃
 
 # s.cv05.5
 hbo-Hebr/tiberian: {הַדָּבָר} {אֲשֶׁר} {אָמַרְתָּ} {טוֹב}׃
-= ha,*davar,sg asher *amar,qatal,perf-2ms *tov,ms
+= ha,*davar,sg~4:nsubj asher *amar,qatal,perf-2ms *tov,ms
 
 # s.cv05.6
 hbo-Hebr/tiberian: {קָרָא} {לַנַּעַר}׃
@@ -8879,7 +8879,7 @@ hbo-Hebr/tiberian: {הָעָם} {שָׁמַע} {אֶת}־{דִּבְרֵי} {ה�
 
 # s.cv05.17
 hbo-Hebr/tiberian: {דְּבַר} {הַמֶּלֶךְ} {טוֹב}׃
-= *davar,sg.cons ha,*melekh,sg *tov,ms
+= *davar,sg.cons~3:nsubj ha,*melekh,sg~1:nmod:poss *tov,ms
 
 # s.cv05.18
 hbo-Hebr/tiberian: {אֲדַבֵּר} {אֶל}־{הָעָם}׃
@@ -9011,7 +9011,7 @@ hbo-Hebr/tiberian: {שְׁמַע} {אֶת}־{הַדָּבָר}׃
 
 # s.cv06.1
 hbo-Hebr/tiberian: {הַגָּן} {גָּדוֹל}׃
-= ha,*gan,sg *gadol,ms
+= ha,*gan,sg~2:nsubj *gadol,ms
 
 # s.cv06.2
 hbo-Hebr/tiberian: {הָעֵץ} {בְּתוֹךְ} {הַגָּן}׃
@@ -9023,7 +9023,7 @@ hbo-Hebr/tiberian: {הָאָדָם} {שֹׁמֵר} {אֶת}־{הַגָּן}׃
 
 # s.cv06.4
 hbo-Hebr/tiberian: {הָאֲדָמָה} {טוֹבָה}׃
-= ha,*adamah,sg *tov,fs
+= ha,*adamah,sg~2:nsubj *tov,fs
 
 # s.cv06.5
 hbo-Hebr/tiberian: {יֵשׁ} {עֵצִים} {בַּגָּן}׃
@@ -9067,7 +9067,7 @@ hbo-Hebr/tiberian: {הָאָדָם} {וְהָאִשָּׁה} {בַּגָּן}׃
 
 # s.cv06.16
 hbo-Hebr/tiberian: {אַדְמַת} {הַמֶּלֶךְ} {טוֹבָה}׃
-= *adamah,sg.cons ha,*melekh,sg *tov,fs
+= *adamah,sg.cons~3:nsubj ha,*melekh,sg~1:nmod:poss *tov,fs
 
 # s.cv06.17
 hbo-Hebr/tiberian: {אֹמַר} {אֶל}־{הַמֶּלֶךְ}׃
@@ -9111,11 +9111,11 @@ hbo-Hebr/tiberian: {יֵשׁ} {פָּרִים}׃
 
 # s.cv06.31
 hbo-Hebr/tiberian: {הַפָּרִים} {גְּדוֹלִים}׃
-= ha,*par.bull,pl *gadol,mp
+= ha,*par.bull,pl~2:nsubj *gadol,mp
 
 # s.cv06.32
 hbo-Hebr/tiberian: {הַפָּר} {טוֹב}׃
-= ha,*par.bull,sg *tov,ms
+= ha,*par.bull,sg~2:nsubj *tov,ms
 
 # s.cv06.33
 hbo-Hebr/tiberian: {אֵין} {הַפָּר}׃
@@ -9127,7 +9127,7 @@ hbo-Hebr/tiberian: {הִנֵּה} {אֵיל} {הָאִישׁ}׃
 
 # s.cv06.35
 hbo-Hebr/tiberian: {אֵיל} {הַמֶּלֶךְ} {גָּדוֹל}׃
-= *ayil,sg.cons ha,*melekh,sg *gadol,ms
+= *ayil,sg.cons~3:nsubj ha,*melekh,sg~1:nmod:poss *gadol,ms
 
 # s.cv06.36
 hbo-Hebr/tiberian: {הִנֵּה} {הַפָּרִים}׃
@@ -9155,7 +9155,7 @@ hbo-Hebr/tiberian: {יְדַעְתִּים}׃
 
 # hbo.story.cv06#0
 hbo-Hebr/tiberian: {רְאֵה} {הָעֵץ} {הַזֶּה} {טוֹב}׃
-= *raah,impv,ms.verb ha,*ets,sg ha,*zeh *tov,ms
+= *raah,impv,ms.verb ha,*ets,sg~4:nsubj ha,*zeh *tov,ms
 
 # hbo.story.cv06#1
 hbo-Hebr/tiberian: {לֹא} {נֹאכַל} {מֵהָעֵץ} {הַזֶּה}׃
@@ -9395,7 +9395,7 @@ hbo-Hebr/tiberian: {יֵשׁ} {סוּסִים}׃
 
 # s.cv07.70
 hbo-Hebr/tiberian: {הַסּוּסִים} {טוֹבִים}׃
-= ha,*sus,pl *tov,mp
+= ha,*sus,pl~2:nsubj *tov,mp
 
 # s.cv07.71
 hbo-Hebr/tiberian: {נָתַתִּי} {לֶחֶם} {לַסּוּס}׃
@@ -9403,7 +9403,7 @@ hbo-Hebr/tiberian: {נָתַתִּי} {לֶחֶם} {לַסּוּס}׃
 
 # s.cv07.72
 hbo-Hebr/tiberian: {סוּסָיו} {גְּדוֹלִים}׃
-= *sus,pl.cons,sfx-3ms *gadol,mp
+= *sus,pl.cons,sfx-3ms~2:nsubj *gadol,mp
 
 # s.cv07.73
 hbo-Hebr/tiberian: {אֵין} {סוּסֵיהֶם}׃
@@ -9415,11 +9415,11 @@ hbo-Hebr/tiberian: {יֵשׁ} {כְּרָמִים}׃
 
 # s.cv07.75
 hbo-Hebr/tiberian: {הַכְּרָמִים} {גְּדוֹלִים}׃
-= ha,*kerem,pl *gadol,mp
+= ha,*kerem,pl~2:nsubj *gadol,mp
 
 # s.cv07.76
 hbo-Hebr/tiberian: {כַּרְמִי} {טוֹב}׃
-= *kerem,sg.cons,sfx-1cs *tov,ms
+= *kerem,sg.cons,sfx-1cs~2:nsubj *tov,ms
 
 # s.cv07.77
 hbo-Hebr/tiberian: {הִנֵּה} {כַּרְמוֹ}׃
@@ -9439,11 +9439,11 @@ hbo-Hebr/tiberian: {נָתַתִּי} {לֶחֶם} {לַפָּר}׃
 
 # s.cv07.81
 hbo-Hebr/tiberian: {כַּרְמְךָ} {גָּדוֹל}׃
-= *kerem,sg.cons,sfx-2ms *gadol,ms
+= *kerem,sg.cons,sfx-2ms~2:nsubj *gadol,ms
 
 # s.cv07.82
 hbo-Hebr/tiberian: {כַּרְמוֹ} {טוֹב}׃
-= *kerem,sg.cons,sfx-3ms *tov,ms
+= *kerem,sg.cons,sfx-3ms~2:nsubj *tov,ms
 
 # s.cv07.83
 hbo-Hebr/tiberian: {טוֹב} {לֶחֶם} {מִכֶּסֶף}׃
@@ -9471,7 +9471,7 @@ hbo-Hebr/tiberian: {וַיִּפֹּל} {אַרְצָה}׃
 
 # s.cv07.89
 hbo-Hebr/tiberian: {כַּרְמֵי} {הַמֶּלֶךְ} {גְּדוֹלִים}׃
-= *kerem,pl.cons ha,*melekh,sg *gadol,mp
+= *kerem,pl.cons~3:nsubj ha,*melekh,sg~1:nmod:poss *gadol,mp
 
 # s.cv07.90
 hbo-Hebr/tiberian: {הִנֵּה} {כַּרְמֵי} {אָבִי}׃
@@ -9555,7 +9555,7 @@ hbo-Hebr/tiberian: {אֱלֹהִים} {בַּשָּׁמַיִם}׃
 
 # s.cv08.3
 hbo-Hebr/tiberian: {שֵׁם} {יְהוָה} {גָּדוֹל}׃
-= *shem,sg.cons yhwh *gadol,ms
+= *shem,sg.cons~3:nsubj yhwh~1:nmod:poss *gadol,ms
 
 # s.cv08.4
 hbo-Hebr/tiberian: {אֵין} {אֱלֹהִים} {כָּמוֹךָ}׃
@@ -9647,7 +9647,7 @@ hbo-Hebr/tiberian: {הוּא} {נָבִיא}׃
 
 # s.cv08.29
 hbo-Hebr/tiberian: {הָאִישׁ} {זָקֵן} {מְאֹד}׃
-= ha,*ish,sg *zaqen,ms meod
+= ha,*ish,sg~2:nsubj *zaqen,ms meod
 
 # s.cv08.32
 hbo-Hebr/tiberian: {הִנֵּה} {כַּפָּיו}׃
@@ -9671,7 +9671,7 @@ hbo-Hebr/tiberian: {הוּא} {יָשַׁב} {לִפְנֵי} {הַמֶּלֶך�
 
 # s.cv08.37
 hbo-Hebr/tiberian: {הַקָּהָל} {גָּדוֹל}׃
-= ha,*qahal,sg *gadol,ms
+= ha,*qahal,sg~2:nsubj *gadol,ms
 
 # s.cv08.39
 hbo-Hebr/tiberian: {וִיחֻנֶּךָּ}׃
@@ -9687,7 +9687,7 @@ hbo-Hebr/tiberian: {נְבִיאֵי} {יְהוָה} {בָּאוּ}׃
 
 # s.cv08.42
 hbo-Hebr/tiberian: {מִנְחַת} {הָאִישׁ} {טוֹבָה}׃
-= *minchah,sg.cons ha,*ish,sg *tov,fs
+= *minchah,sg.cons~3:nsubj ha,*ish,sg~1:nmod:poss *tov,fs
 
 # s.cv08.43
 hbo-Hebr/tiberian: {הִנֵּה} {מִנְחַת} {הַמֶּלֶךְ}׃
@@ -9715,7 +9715,7 @@ hbo-Hebr/tiberian: {הִנֵּה} {אִשָּׁה} {חֲכָמָה}׃
 
 # s.cv08.49
 hbo-Hebr/tiberian: {בִּתִּי} {חֲכָמָה}׃
-= *bat,sg.cons,sfx-1cs *chakham,fs
+= *bat,sg.cons,sfx-1cs~2:nsubj *chakham,fs
 
 # s.cv08.50
 hbo-Hebr/tiberian: {הִנֵּה} {נָשִׁים} {זְקֵנוֹת}׃
@@ -9723,7 +9723,7 @@ hbo-Hebr/tiberian: {הִנֵּה} {נָשִׁים} {זְקֵנוֹת}׃
 
 # s.cv08.51
 hbo-Hebr/tiberian: {הַנָּשִׁים} {זְקֵנוֹת}׃
-= ha,*ishah,pl *zaqen,fp
+= ha,*ishah,pl~2:nsubj *zaqen,fp
 
 # s.cv08.52
 hbo-Hebr/tiberian: {נָתַן} {לֶחֶם} {לַנָּבִיא}׃
@@ -9827,7 +9827,7 @@ hbo-Hebr/tiberian: {זֹאת} {אַדְמָתוֹ}׃
 
 # s.cv08.99
 hbo-Hebr/tiberian: {אַדְמָתִי} {טוֹבָה}׃
-= *adamah,sg.cons,sfx-1cs *tov,fs
+= *adamah,sg.cons,sfx-1cs~2:nsubj *tov,fs
 
 # s.cv08.100
 hbo-Hebr/tiberian: {שָׁב} {אֶל}־{אַדְמָתוֹ}׃
@@ -9855,7 +9855,7 @@ hbo-Hebr/tiberian: {יְהוָה} {יֶאֱהַב} {צְדָקָה}׃
 
 # s.cv08.116
 hbo-Hebr/tiberian: {צִדְקָתִי} {טוֹבָה}׃
-= *tsedaqah,sg.cons,sfx-1cs *tov,fs
+= *tsedaqah,sg.cons,sfx-1cs~2:nsubj *tov,fs
 
 # s.cv08.117
 hbo-Hebr/tiberian: {יְהוָה} {יֶאֱהַב} {צִדְקָתוֹ}׃
@@ -9891,7 +9891,7 @@ hbo-Hebr/tiberian: {וַיִּקְרָאֶהָ} {הַמֶּלֶךְ}׃
 
 # s.cv08.134
 hbo-Hebr/tiberian: {מַרְאֵכֶם} {גָּדוֹל}׃
-= *marah,sg.cons,sfx-2mp *gadol,ms
+= *marah,sg.cons,sfx-2mp~2:nsubj *gadol,ms
 
 # s.cv08.135
 hbo-Hebr/tiberian: {מַרְאֵכֶם} {כַּמֶּלֶךְ}׃
@@ -9899,7 +9899,7 @@ hbo-Hebr/tiberian: {מַרְאֵכֶם} {כַּמֶּלֶךְ}׃
 
 # s.cv08.136
 hbo-Hebr/tiberian: {מַרְאֵהוּ} {גָּדוֹל}׃
-= *marah,sg.cons,sfx-3ms *gadol,ms
+= *marah,sg.cons,sfx-3ms~2:nsubj *gadol,ms
 
 # s.cv08.137
 hbo-Hebr/tiberian: {מַרְאֵהוּ} {כַּמֶּלֶךְ}׃
@@ -9915,7 +9915,7 @@ hbo-Hebr/tiberian: {מַרְאֵכֶם} {כָּאִישׁ}׃
 
 # s.cv08.140
 hbo-Hebr/tiberian: {מַרְאֵה} {הַמֶּלֶךְ} {טוֹב}׃
-= *marah,sg.cons ha,*melekh,sg *tov,ms
+= *marah,sg.cons~3:nsubj ha,*melekh,sg~1:nmod:poss *tov,ms
 
 # s.cv08.141
 hbo-Hebr/tiberian: {הִנֵּה} {שֵׂה} {הַמֶּלֶךְ}׃
@@ -9935,7 +9935,7 @@ hbo-Hebr/tiberian: {אֲדַמְדֶּמֶת} {הָאֲדָמָה}׃
 
 # s.cv08.145
 hbo-Hebr/tiberian: {הַכַּד} {הָאֲדַמְדֶּמֶת} {טוֹבָה}׃
-= ha,*kad,sg ha,*adamdam,fs *tov,fs
+= ha,*kad,sg~3:nsubj ha,*adamdam,fs *tov,fs
 
 # s.cv08.146
 hbo-Hebr/tiberian: {הִנֵּה} {אִישׁ} {אַחֵר}׃
@@ -9943,7 +9943,7 @@ hbo-Hebr/tiberian: {הִנֵּה} {אִישׁ} {אַחֵר}׃
 
 # s.cv08.147
 hbo-Hebr/tiberian: {הָאִישׁ} {הָאַחֵר} {בַּשָּׂדֶה}׃
-= ha,*ish,sg ha,*aher,ms be,ha,*sadeh,sg~2:nsubj
+= ha,*ish,sg ha,*aher,ms be,ha,*sadeh,sg
 
 # s.cv08.149
 hbo-Hebr/tiberian: {רֵעֲךָ} {בַּבַּיִת}׃
@@ -9951,7 +9951,7 @@ hbo-Hebr/tiberian: {רֵעֲךָ} {בַּבַּיִת}׃
 
 # s.cv08.151
 hbo-Hebr/tiberian: {כֹּחוֹ} {גָּדוֹל}׃
-= *koach,sg.cons,sfx-3ms *gadol,ms
+= *koach,sg.cons,sfx-3ms~2:nsubj *gadol,ms
 
 # s.cv08.152
 hbo-Hebr/tiberian: {הָאִשָּׁה} {הָאַחֶרֶת} {בַּבַּיִת}׃
@@ -9959,7 +9959,7 @@ hbo-Hebr/tiberian: {הָאִשָּׁה} {הָאַחֶרֶת} {בַּבַּיִת
 
 # s.cv08.153
 hbo-Hebr/tiberian: {הָאִשָּׁה} {הָאַחֶרֶת} {טוֹבָה}׃
-= ha,*ishah,sg ha,*aher,fs *tov,fs
+= ha,*ishah,sg~3:nsubj ha,*aher,fs *tov,fs
 
 # s.cv08.154
 hbo-Hebr/tiberian: {אִשָּׁה} {אַחֶרֶת} {בַּשָּׂדֶה}׃
@@ -9983,11 +9983,11 @@ hbo-Hebr/tiberian: {וַיָּמָת} {הַמֶּלֶךְ}׃
 
 # s.cv08.162
 hbo-Hebr/tiberian: {הֶעָרִים} {גְּדוֹלוֹת}׃
-= ha,*ir,pl *gadol,fp
+= ha,*ir,pl~2:nsubj *gadol,fp
 
 # s.cv08.163
 hbo-Hebr/tiberian: {הֶהָרִים} {גְּדוֹלִים}׃
-= ha,*har,pl *gadol,mp
+= ha,*har,pl~2:nsubj *gadol,mp
 
 # s.cv08.164
 hbo-Hebr/tiberian: {כָּרַתִּי} {אֶת}־{בְּרִיתִי}׃
@@ -10005,13 +10005,13 @@ hbo-Hebr/tiberian: {לֹא} {כָּרַתִּי} {בְּרִית}׃
 hbo-Hebr/tiberian: {הֶחָכָם} {טוֹב}׃
 = ha,*chakham,ms *tov,ms
 
-# s.cv08.168 absurd
+# s.cv08.168
 hbo-Hebr/tiberian: {הֶחָכָם} {בַּבַּיִת}׃
-= ha,*chakham,ms be,ha,*bayit,sg~1:nsubj
+= ha,*chakham,ms be,ha,*bayit,sg
 
-# s.cv08.169 absurd
+# s.cv08.169
 hbo-Hebr/tiberian: {הֶחָכָם} {בַּשָּׂדֶה}׃
-= ha,*chakham,ms be,ha,*sadeh,sg~1:nsubj
+= ha,*chakham,ms be,ha,*sadeh,sg
 
 # s.cv08.170
 hbo-Hebr/tiberian: {נָתַנּוּ} {כֶּסֶף} {לָאִישׁ}׃
@@ -10055,11 +10055,11 @@ hbo-Hebr/tiberian: {לָקַחַתְּ} {אֶת}־{הַגָּמָל}׃
 
 # s.cv08.180
 hbo-Hebr/tiberian: {הַמֶּלֶךְ} {טוֹב} {מִמֶּךָּ}׃
-= ha,*melekh,sg *tov,ms *min,energic,sfx-2ms
+= ha,*melekh,sg~2:nsubj *tov,ms *min,energic,sfx-2ms
 
 # s.cv08.181
 hbo-Hebr/tiberian: {הָאִישׁ} {טוֹב} {מִמֶּךָּ}׃
-= ha,*ish,sg *tov,ms *min,energic,sfx-2ms
+= ha,*ish,sg~2:nsubj *tov,ms *min,energic,sfx-2ms
 
 # s.cv08.182
 hbo-Hebr/tiberian: {בָּנָה} {לָנוּ} {עִיר}׃
@@ -10127,7 +10127,7 @@ hbo-Hebr/tiberian: {מִקְנֵיהֶם} {פֹּה}׃
 
 # s.cv08.199
 hbo-Hebr/tiberian: {בִּרְכַּת} {הַמֶּלֶךְ} {גְּדוֹלָה}׃
-= *berakhah,sg.cons ha,*melekh,sg *gadol,fs
+= *berakhah,sg.cons~3:nsubj ha,*melekh,sg~1:nmod:poss *gadol,fs
 
 # s.cv08.200
 hbo-Hebr/tiberian: {מִנְחַת} {הַמֶּלֶךְ} {פֹּה}׃

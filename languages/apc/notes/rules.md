@@ -186,3 +186,16 @@ Both lexemes stay, since the lexicon is North and South Levantine; a Lebanese co
 
 The drafter of `vocalizations/apc-Arab.standard.yaml` was unsure of these, so a reviewer should look at them first (moved here from
 the file's `uncertain`, 2026-12-30, #22): هيدا, هيدي, وهيدا, وهيدي, بهيدا; عيلة, عيلتي, عيلتك; الضهر, عالضهر; ترويقة; مية; تمانة; الليلة.
+
+## What makes a noun definite, and what is said of it (2026-12-31, Nabu #756)
+
+*Bet kbir* is a big house and *el bet kbir* is a sentence: an adjective is said of a definite noun, and describes one it matches
+(Kline 2022, pp. 11-12). So a noun is a subject of an adjective only where it is definite (`own: {Definite: Def}`) and the adjective is
+not. What makes it so, each of which brings `Definite=Def` onto it (`brings`): the article, inside the word or before it; a pronoun
+suffix (*betna 2arib*); a definite owner after it (*bet Rami kbir*). A name is definite of itself, as are *jeddo* and *teta* said
+of one's own (*teta b Beirut*). An article written with its preposition in Arabizi (*3al bet*) is the noun's (`det`); a
+preposition alone brings nothing. All REVIEW.
+
+- An ordinal stands before its noun and does not change (*tene marra*), so *awwal marra* is no "the first is a time".
+- An adjective between the article's noun and another reads as the nearer's: *hayda zalme 7elo* says he is a nice man.
+- Left unsettled: *el lele ana fadye*, where either could be *fadye*.

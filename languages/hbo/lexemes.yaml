@@ -1923,8 +1923,8 @@ lexemes:
   form: סְנֶה
 - id: lexeme:sfx-1cp
   pos: PRON
-  'on': {at: after, complete: true, pos: [NOUN], has: {Definite: Cons}, or: [{pos: [VERB, AUX, ADP, ADV, INTJ, NUM, PRON, DET, ADJ, PART, SCONJ]}, {pos: [NOUN], has: {Number: Sing}, lacks: ['lexeme:sg']}]}
-  feats: {Number: Plur, Person: '1', PronType: Prs}
+  'on': {brings: [Definite], at: after, complete: true, pos: [NOUN], has: {Definite: Cons}, or: [{pos: [VERB, AUX, ADP, ADV, INTJ, NUM, PRON, DET, ADJ, PART, SCONJ]}, {pos: [NOUN], has: {Number: Sing}, lacks: ['lexeme:sg']}]}
+  feats: {Definite: Def, Number: Plur, Person: '1', PronType: Prs}
   selects: [impf-s, inf-s, ptc-s, impv-s, perf-s]  # a verb's stem before a suffix that begins with a vowel where its conjugation has one, else the conjugation's own (JM § 61-62)
   gloss: {en: 'our; us (the suffix -ēnû, -nû)'}
   allomorphs:
@@ -1949,8 +1949,8 @@ lexemes:
   - {form: "נ\u05A4ו\u05BC", spelled: {hbo-Hebr/tiberian: [נו]}}
 - id: lexeme:sfx-1cs
   pos: PRON
-  'on': {at: after, complete: true, pos: [NOUN], has: {Definite: Cons}, or: [{pos: [VERB, AUX, ADP, ADV, INTJ, NUM, PRON, DET, ADJ, PART, SCONJ]}, {pos: [NOUN], has: {Number: Sing}, lacks: ['lexeme:sg']}]}
-  feats: {Number: Sing, Person: '1', PronType: Prs}
+  'on': {brings: [Definite], at: after, complete: true, pos: [NOUN], has: {Definite: Cons}, or: [{pos: [VERB, AUX, ADP, ADV, INTJ, NUM, PRON, DET, ADJ, PART, SCONJ]}, {pos: [NOUN], has: {Number: Sing}, lacks: ['lexeme:sg']}]}
+  feats: {Definite: Def, Number: Sing, Person: '1', PronType: Prs}
   selects: [perf-ani, impf-s, inf-s, ptc-s, impv-s, perf-s]  # a verb's stem before a suffix that begins with a vowel where its conjugation has one, else the conjugation's own (JM § 61-62)
   gloss: {en: 'my; me (the suffix -î, -nî)'}
   allomorphs:
@@ -1991,8 +1991,8 @@ lexemes:
   - {form: "ـ\u05B4י", spelled: {hbo-Hebr/tiberian: [י]}}  # elsewhere the same -î: the one a stem that is itself chosen before a suffix is read beside (הִנְנִי, בִּתִּי). No word of the course ends on it
 - id: lexeme:sfx-2fs
   pos: PRON
-  'on': {at: after, complete: true, pos: [NOUN], has: {Definite: Cons}, or: [{pos: [VERB, AUX, ADP, ADV, INTJ, NUM, PRON, DET, ADJ, PART, SCONJ]}, {pos: [NOUN], has: {Number: Sing}, lacks: ['lexeme:sg']}]}
-  feats: {Gender: Fem, Number: Sing, Person: '2', PronType: Prs}
+  'on': {brings: [Definite], at: after, complete: true, pos: [NOUN], has: {Definite: Cons}, or: [{pos: [VERB, AUX, ADP, ADV, INTJ, NUM, PRON, DET, ADJ, PART, SCONJ]}, {pos: [NOUN], has: {Number: Sing}, lacks: ['lexeme:sg']}]}
+  feats: {Definite: Def, Gender: Fem, Number: Sing, Person: '2', PronType: Prs}
   selects: [impf-s, inf-s, ptc-s, impv-s, perf-s]  # a verb's stem before a suffix that begins with a vowel where its conjugation has one, else the conjugation's own (JM § 61-62)
   gloss: {en: 'your; you (said to a woman: the suffix -ēḵ, -ḵ)'}
   allomorphs:
@@ -2009,8 +2009,8 @@ lexemes:
   - {form: "כ", spelled: {hbo-Hebr/tiberian: [ך]}}
 - id: lexeme:sfx-2mp
   pos: PRON
-  'on': {at: after, complete: true, pos: [NOUN], has: {Definite: Cons}, or: [{pos: [VERB, AUX, ADP, ADV, INTJ, NUM, PRON, DET, ADJ, PART, SCONJ]}, {pos: [NOUN], has: {Number: Sing}, lacks: ['lexeme:sg']}]}
-  feats: {Gender: Masc, Number: Plur, Person: '2', PronType: Prs}
+  'on': {brings: [Definite], at: after, complete: true, pos: [NOUN], has: {Definite: Cons}, or: [{pos: [VERB, AUX, ADP, ADV, INTJ, NUM, PRON, DET, ADJ, PART, SCONJ]}, {pos: [NOUN], has: {Number: Sing}, lacks: ['lexeme:sg']}]}
+  feats: {Definite: Def, Gender: Masc, Number: Plur, Person: '2', PronType: Prs}
   selects: [inf-c, inf-s]  # the infinitive's stem before a suffix: שָׁמְעֲכֶם, צֵאתְכֶם (JM § 65)
   gloss: {en: 'your; you (said to several people: the suffix -ḵem)'}
   allomorphs:
@@ -2025,8 +2025,8 @@ lexemes:
   - {form: "כ\u05B6מ", spelled: {hbo-Hebr/tiberian: [כם]}}
 - id: lexeme:sfx-2ms
   pos: PRON
-  'on': {at: after, complete: true, pos: [NOUN], has: {Definite: Cons}, or: [{pos: [VERB, AUX, ADP, ADV, INTJ, NUM, PRON, DET, ADJ, PART, SCONJ]}, {pos: [NOUN], has: {Number: Sing}, lacks: ['lexeme:sg']}]}
-  feats: {Gender: Masc, Number: Sing, Person: '2', PronType: Prs}
+  'on': {brings: [Definite], at: after, complete: true, pos: [NOUN], has: {Definite: Cons}, or: [{pos: [VERB, AUX, ADP, ADV, INTJ, NUM, PRON, DET, ADJ, PART, SCONJ]}, {pos: [NOUN], has: {Number: Sing}, lacks: ['lexeme:sg']}]}
+  feats: {Definite: Def, Gender: Masc, Number: Sing, Person: '2', PronType: Prs}
   selects: [inf-c, inf-s, ptc-s, impf-c, perf-k, perf-s]  # the infinitive's, participle's and perfect's stem before a suffix where they have one (נְתָנְךָ), else the conjugation's own (JM § 61-62); the imperfect keeps its own before -ḵā (rule:hbo-heavy-suffix)
   gloss: {en: 'your; you (said to a man: the suffix -ḵā)'}
   allomorphs:
@@ -2045,8 +2045,8 @@ lexemes:
   - {form: "כ\u05B8\u05A4", spelled: {hbo-Hebr/tiberian: [ך]}}
 - id: lexeme:sfx-3fs
   pos: PRON
-  'on': {at: after, complete: true, pos: [NOUN], has: {Definite: Cons}, or: [{pos: [VERB, AUX, ADP, ADV, INTJ, NUM, PRON, DET, ADJ, PART, SCONJ]}, {pos: [NOUN], has: {Number: Sing}, lacks: ['lexeme:sg']}]}
-  feats: {Gender: Fem, Number: Sing, Person: '3', PronType: Prs}
+  'on': {brings: [Definite], at: after, complete: true, pos: [NOUN], has: {Definite: Cons}, or: [{pos: [VERB, AUX, ADP, ADV, INTJ, NUM, PRON, DET, ADJ, PART, SCONJ]}, {pos: [NOUN], has: {Number: Sing}, lacks: ['lexeme:sg']}]}
+  feats: {Definite: Def, Gender: Fem, Number: Sing, Person: '3', PronType: Prs}
   selects: [impf-s, inf-s, ptc-s, impv-s, perf-s]  # a verb's stem before a suffix that begins with a vowel where its conjugation has one, else the conjugation's own (JM § 61-62)
   gloss: {en: 'her; it (f.) (the suffix -āh, -hā)'}
   allomorphs:
@@ -2079,8 +2079,8 @@ lexemes:
   - {form: "ה\u05BC", spelled: {hbo-Hebr/tiberian: [ה]}}
 - id: lexeme:sfx-3mp
   pos: PRON
-  'on': {at: after, complete: true, pos: [NOUN], has: {Definite: Cons}, or: [{pos: [VERB, AUX, ADP, ADV, INTJ, NUM, PRON, DET, ADJ, PART, SCONJ]}, {pos: [NOUN], has: {Number: Sing}, lacks: ['lexeme:sg']}]}
-  feats: {Gender: Masc, Number: Plur, Person: '3', PronType: Prs}
+  'on': {brings: [Definite], at: after, complete: true, pos: [NOUN], has: {Definite: Cons}, or: [{pos: [VERB, AUX, ADP, ADV, INTJ, NUM, PRON, DET, ADJ, PART, SCONJ]}, {pos: [NOUN], has: {Number: Sing}, lacks: ['lexeme:sg']}]}
+  feats: {Definite: Def, Gender: Masc, Number: Plur, Person: '3', PronType: Prs}
   selects: [impf-s, inf-s, ptc-s, impv-s, perf-s]  # a verb's stem before a suffix that begins with a vowel where its conjugation has one, else the conjugation's own (JM § 61-62)
   gloss: {en: 'their; them (the suffix -ām, -hem)'}
   allomorphs:
@@ -2107,8 +2107,8 @@ lexemes:
   - {form: "מ", spelled: {hbo-Hebr/tiberian: [ם]}}
 - id: lexeme:sfx-3ms
   pos: PRON
-  'on': {at: after, complete: true, pos: [NOUN], has: {Definite: Cons}, or: [{pos: [VERB, AUX, ADP, ADV, INTJ, NUM, PRON, DET, ADJ, PART, SCONJ]}, {pos: [NOUN], has: {Number: Sing}, lacks: ['lexeme:sg']}]}
-  feats: {Gender: Masc, Number: Sing, Person: '3', PronType: Prs}
+  'on': {brings: [Definite], at: after, complete: true, pos: [NOUN], has: {Definite: Cons}, or: [{pos: [VERB, AUX, ADP, ADV, INTJ, NUM, PRON, DET, ADJ, PART, SCONJ]}, {pos: [NOUN], has: {Number: Sing}, lacks: ['lexeme:sg']}]}
+  feats: {Definite: Def, Gender: Masc, Number: Sing, Person: '3', PronType: Prs}
   selects: [perf-hu, impf-s, inf-s, ptc-s, impv-s, perf-s]  # a verb's stem before a suffix that begins with a vowel where its conjugation has one, else the conjugation's own (JM § 61-62)
   gloss: {en: 'his; him (the suffix -ô, -w, -hû)'}
   allomorphs:

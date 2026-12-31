@@ -62,10 +62,10 @@ export const placeHeads = (lang: CompiledLanguage, words: readonly PhraseWord[],
     return [first, ...(or ?? []).map((c): MergeOn => ({ ...c, ...(c.at === undefined && on.at !== undefined && { at: on.at }), ...(c.rel === undefined && on.rel !== undefined && { rel: on.rel }) }))];
   };
   const takesPos = (c: MergeOn, pos: string | undefined): boolean => c.pos === undefined || (pos !== undefined && c.pos.some((p) => p === pos));
-  /** The relations of a word that agrees with its host itself, by the host's part of speech and side. */
+  /** The relations of a word that agrees with its host itself, or brings a value onto it (apc's article), by the host's part of speech and side. */
   const agreeing = (w: PhraseWord, host?: PhraseWord, side?: "before" | "after"): readonly string[] => {
     const rels = clausesOf(posOf(w))
-      .filter((c) => c.agrees !== undefined && c.controller === undefined && (side === undefined || c.at === undefined || c.at === side) && (host === undefined || takesPos(c, posOf(host))))
+      .filter((c) => (c.agrees !== undefined || OPENERS.includes(c.rel ?? "") && c.brings !== undefined) && c.controller === undefined && (side === undefined || c.at === undefined || c.at === side) && (host === undefined || takesPos(c, posOf(host))))
       .flatMap((c) => (c.rel === undefined ? [] : [c.rel]));
     return [...new Set(rels)];
   };
@@ -124,6 +124,11 @@ export const placeHeads = (lang: CompiledLanguage, words: readonly PhraseWord[],
         continue;
       }
       const up = heads.get(next.n);
+      // Its own article (apc el jem3a *el* madye).
+      if (step === -1 && up?.head === words[i]?.n && OPENERS.includes(up?.rel ?? "")) {
+        j -= 1;
+        continue;
+      }
       const to = up === undefined ? undefined : at.get(up.head);
       if (to !== undefined && (step === 1 ? to > j : to < j) && inside(next.n)) {
         // Before an article or a preposition of the noun's stands only another such word (es *¡Qué rico el congrí!*, *todo el día*).
@@ -139,20 +144,41 @@ export const placeHeads = (lang: CompiledLanguage, words: readonly PhraseWord[],
     }
     return undefined;
   };
+  /**
+   * Whether a word shares with its noun a value it would not have by default, of a feature no subject marks on what is
+   * said of it (hbo הָאִישׁ הַטּוֹב, the article on both): an attribute, though the same words may say so of a subject.
+   */
+  const sharesMore = (i: number, j: number): boolean => {
+    const w = words[i] as PhraseWord;
+    const h = words[j] as PhraseWord;
+    const usual = roles[posOf(w) ?? ""]?.default ?? {};
+    const marked = clausesOf(posOf(h)).filter((c) => c.rel === "nsubj" && takesPos(c, posOf(w))).flatMap((c) => Object.keys(c.marks ?? {}));
+    const features = Object.keys(usual).filter((f) => !marked.includes(f));
+    if (features.length === 0) return false;
+    return relsAt(i, j).some((rel) => {
+      const pair: PhraseWord[] = [{ n: w.n, lexemes: w.lexemes, head: h.n, rel }, { n: h.n, lexemes: h.lexemes }];
+      const made = realisePhrase(lang, i < j ? pair : pair.reverse(), options);
+      return made.ok && (made.value.find((r) => r.n === w.n)?.agrees ?? []).some((a) => features.includes(a.feature) && a.value !== usual[a.feature]);
+    });
+  };
   /** Whether a noun could as well be the word's own subject: the two merged the other way round. */
   const hasSubject = (i: number, j: number): boolean => {
     const w = words[i] as PhraseWord;
     const h = words[j] as PhraseWord;
+    if (sharesMore(i, j)) return false;
     return clausesOf(posOf(h)).some((c) => c.rel === "nsubj" && takesPos(c, posOf(w)) && (c.at === undefined || c.at === (j < i ? "before" : "after")) && joined(j, i, "nsubj"));
   };
   /** Whether a word could be what a copula with no such word yet says of its subject (es *estoy contento, primo*). */
   const isPredicate = (i: number): boolean =>
     clausesOf(posOf(words[i])).some((c) => c.controller !== undefined && c.rel === "xcomp" && words.some((h, j) => j !== i && takesPos(c, posOf(h)) && !words.some((d) => d.head === h.n && d.rel === c.rel)));
+  /** Whether a word says something of its noun (`brings`): an article, which is never what a noun is said of. */
+  const says = (w: PhraseWord): boolean => clausesOf(posOf(w)).some((c) => OPENERS.includes(c.rel ?? "") && c.brings !== undefined);
   const open: OpenHead[] = [];
   const placed: PlacedHead[] = [];
   const place = (i: number): void => {
     const w = words[i] as PhraseWord;
-    if (!free(w) || agreeing(w).length === 0) return;
+    // What has a subject is said of it, and describes no noun beside it (apc el man2oushe b za3tar tayybe).
+    if (!free(w) || heads.has(w.n) || agreeing(w).length === 0 || [...heads.values()].some((h) => h.head === w.n && h.rel === "nsubj")) return;
     const both = ([1, -1] as const).flatMap((step) => {
       const b = beside(i, step);
       return b === undefined ? [] : [{ ...b, step }];
@@ -163,13 +189,17 @@ export const placeHeads = (lang: CompiledLanguage, words: readonly PhraseWord[],
     const [only] = sides;
     // A word that opens the noun's phrase (its article, its preposition) stands before this one.
     const opened = only?.step === 1 && i > 0 && w.apart !== true && agreeing(words[i - 1] as PhraseWord, words[only.j] as PhraseWord, "before").some((r) => r !== only.rel && joined(i - 1, only.j, r));
-    if (sides.length === 1 && only !== undefined && (opened || (!(only.step === -1 && OPENERS.includes(only.rel)) && !hasSubject(i, only.j) && !isPredicate(i)))) {
+    if (sides.length === 1 && only !== undefined && (opened || (!(only.step === -1 && OPENERS.includes(only.rel)) && (says(w) || !hasSubject(i, only.j)) && !isPredicate(i)))) {
       const [claim] = claims as [PlacedHead];
       heads.set(w.n, claim);
       placed.push(claim);
     } else if (claims.length > 0) open.push({ n: w.n, heads: claims });
   };
   // The word nearest its noun first, that one further off may read its noun off it: before a noun, from the end.
+  // What an article says of its noun decides what an adjective beside it may be: those next to their noun before all,
+  // then those an adjective stands before (bar *in groaßn Hund*).
+  for (let i = words.length - 1; i >= 0; i--) if (says(words[i] as PhraseWord)) place(i);
+  open.length = 0;
   for (let i = words.length - 1; i >= 0; i--) place(i);
   return { placed: placed.sort((a, b) => a.n - b.n), open: open.sort((a, b) => a.n - b.n) };
 };

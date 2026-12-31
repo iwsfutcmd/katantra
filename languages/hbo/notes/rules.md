@@ -997,3 +997,15 @@ that one was wrong: הִנֵּה אַב הַמֶּלֶךְ is now אֲבִי. Th
   the infinitive הַאֲרִיךְ), נְאַף with its nun, אֱהַב with its a (Ho 3:1).
 
 All REVIEW.
+
+## What makes a noun definite, and what is said of it (2026-12-31, Nabu #756)
+
+An attribute shares its noun's definiteness, and an adjective with no article beside a definite noun is said of it (JM § 137, 138):
+הָאִישׁ הַטּוֹב, the good man; הָאִישׁ טוֹב, the man is good; אִישׁ טוֹב, a good man. So a noun is an adjective's subject only where it is
+definite (`own`). After its predicate it need not be (טוֹב לֶחֶם מִדְּבַשׁ, as in Ec 7:1), since no attribute stands
+before its noun. The article, a pronoun suffix and a definite owner after a construct each bring
+`Definite=Def` onto it (כֹּחַ יְהוָה גָּדוֹל; the owner is found with it, `nmod:poss`); a name is so of itself. All REVIEW.
+
+- **Nine sentences of the course stated a predicate as `amod`** (הָאוֹר טוֹב, הַיֶּלֶד חַי; וַיִּקְרָא לַיּוֹם טוֹב): no longer.
+- **A predicate with an article of its own** (בְּנִי הַחַי, my son is the living one: 1 K 3:22) is written as an attribute is, so it is read
+  as one unless its relation is stated, as the course states it.

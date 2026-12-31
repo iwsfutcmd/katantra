@@ -27,7 +27,7 @@ from pathlib import Path
 from typing import Any
 
 #: The format of the built files this reads.
-FORMAT = 2
+FORMAT = 3
 
 
 def nfc(text: str) -> str:

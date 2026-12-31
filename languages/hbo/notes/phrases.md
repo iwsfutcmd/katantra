@@ -11,6 +11,9 @@ merges onto its head's phrase as a lexeme merges onto its word, by its part of s
   have no gender (שָׁמַרְתִּי, שָׁמְרוּ).
 - Onto a participle or an adjective as predicate (a nominal clause, JM § 154) the subject marks gender and number
   alone; onto a noun, a name or an adverb as predicate it marks nothing (הוּא אָחִי).
+- An adjective without the article after a definite noun is its predicate, the noun its subject (הָאִישׁ טוֹב, the man is
+  good); one with the article is an attribute (הָאִישׁ הַטּוֹב; JM § 137, 138). A noun is definite by its article, a
+  suffix, or a definite owner after a construct (כֹּחַ יְהוָה גָּדוֹל). So a noun with none of them is no subject of an adjective.
 - A subject pronoun may be left out before a finite verb (`drop`), since the verb says who (JM § 146a); never before a
   participle or an adjective, whose clause would then have no subject. The course's accept sets take both
   (Nabu's courses/hbo/CLAUDE.md and ADR 0085); Nabu's `nabu variants ../courses/hbo --write` adds what they lacked.
@@ -95,9 +98,9 @@ The subject marks gender and number; a participle and an adjective have no perso
 | אִישׁ | a man | <bdi lang="hbo" dir="rtl">אִישׁ יֹשֵׁב</bdi> | **yashav** + ptc + ms |
 | אִשָּׁה | a woman | <bdi lang="hbo" dir="rtl">אִשָּׁה יֹשֶׁבֶת</bdi> | **yashav** + ptc + fs (in place of ms) |
 | אֲנָשִׁים | men | <bdi lang="hbo" dir="rtl">אֲנָשִׁים יֹשְׁבִים</bdi> | **yashav** + ptc + mp (in place of ms) |
-| אִישׁ | a man | <bdi lang="hbo" dir="rtl">אִישׁ טוֹב</bdi> | **tov** + ms |
-| אִשָּׁה | a woman | <bdi lang="hbo" dir="rtl">אִשָּׁה טוֹבָה</bdi> | **tov** + fs (in place of ms) |
-| אֲנָשִׁים | men | <bdi lang="hbo" dir="rtl">אֲנָשִׁים טוֹבִים</bdi> | **tov** + mp (in place of ms) |
+| אִישׁ | a man | <bdi lang="hbo" dir="rtl">הָאִישׁ טוֹב</bdi> | **tov** + ms |
+| אִשָּׁה | a woman | <bdi lang="hbo" dir="rtl">הָאִשָּׁה טוֹבָה</bdi> | **tov** + fs (in place of ms) |
+| אֲנָשִׁים | men | <bdi lang="hbo" dir="rtl">הָאֲנָשִׁים טוֹבִים</bdi> | **tov** + mp (in place of ms) |
 
 ## The adjective after its noun
 
@@ -142,6 +145,11 @@ course sentence's tokens.
 | frame-either: the subject or the object: unsettled, so nothing is found | `wayyiqtol,impf-3,*raah,ms.verb *elohim,sg` | none | 2: 1 nsubj or 1 obj |
 | s.01.17: a noun beside a finite verb: not proven | `impf-3,*hayah,jus,ms.verb *or,sg` | none |  |
 | s.03.20: a participle whose subject is stated takes no other (#30) | `ha,*adam,sg>2:nsubj *hithallekh,ptc,ms be,ha,*gan,sg` | none |  |
+| ish-tov: a definite noun beside an adjective with no article: the subject (JM § 137, 138) | `ha,*ish,sg *tov,ms` | 1 → 2 nsubj |  |
+| ish-tov-ind: a good man: an attribute, read off its place (`placeHeads`) | `*ish,sg *tov,ms` | none |  |
+| ish-ha-tov: the article on both: an attribute | `ha,*ish,sg ha,*tov,ms` | none |  |
+| koach-gadol: a noun a name owns is definite: the subject, never its owner | `*koach,sg.cons yhwh *gadol,ms` | 1 → 3 nsubj, 2 → 1 nmod:poss |  |
+| av-ish-tov: an adjective beside a noun it describes is said of no other | `*av,sg,sfx-3ms *ish,sg *tov,ms` | none |  |
 
 ## Left out
 
