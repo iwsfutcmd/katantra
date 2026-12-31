@@ -229,7 +229,7 @@ out += `
 
 What the prompt does not decide, the learner may choose (ADR 0085): the phrase says what a sentence may leave out (core
 \`phraseVariants\`, language.yaml \`drop\`), and the one merge makes each variant. A subject pronoun may be left out before a
-verb that says its person; never beside a participle or an adjective, which say none (ana ray7a, ana fer7ane); a noun
+verb that says its person; never before the w of a circumstance ("while"; Kline 2022, p. 177), and never beside a participle or an adjective, which say none (ana ray7a, ana fer7ane); a noun
 subject never is. A plural that names no person has its verb, predicate or adjective in the plural or the feminine singular
 (#474). A composed sentence (\`open\`, ADR 0171), which no persons tag decides, takes either gender after ana. Nabu's \`nabu variants ../courses/apc --write\` adds them to the accept sets. Every row is REVIEW.
 
@@ -242,6 +242,9 @@ const VARIANTS = [
   ["participle", "ana>2:nsubj *ra7,ptcp,fs", "a participle says no person: the pronoun stays"],
   ["predicate", "hiyye>2:nsubj *lebnene,fs", "a predicate says no person: the pronoun stays"],
   ["noun", "*bent,sg>2:nsubj *ra7,perf-3fs", "a noun subject stays"],
+  // The circumstance, "while" (Kline 2022, p. 177): the w of ana w 3am ekol follows its subject, which stays.
+  ["circumstance", "*de22,perf-3fs hiyye>1:nsubj w>5:cc 3am sub,impf-3fs,*natar", "a pronoun before the w of a circumstance stays"],
+  ["circumstance-apart", "*de22,perf-3fs hiyye>1:nsubj", "without it, the past's ending says she"],
   // Deflected agreement (#474): both ways, whichever the phrase was written in.
   ["things-past", "*siyyara,pl.sound>2:nsubj *ra7,perf-3pl", "a plural that names no person: its verb plural or feminine singular"],
   ["things-past-feminine", "*siyyara,pl.sound>2:nsubj *ra7,perf-3fs", "the same, written in the feminine singular"],

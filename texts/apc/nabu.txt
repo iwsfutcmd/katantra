@@ -3118,10 +3118,10 @@ apc-Latn/arabizi: {da2i2a}!
 = *da2i2a,sg
 
 # s.time.17
-apc-Arab/standard: {استنّى} {دقيقة}.
-apc-Arab/standard~vocalized: {اسْتَنّى} {دَقيقَة}.
-apc-Latn/arabizi: {stanna} {da2i2a}.
-= *stanna,imp,ms.verb *da2i2a,sg~1:obj
+apc-Arab/standard: {نطر} {دقيقة}.
+apc-Arab/standard~vocalized: {نْطُر} {دَقيقَة}.
+apc-Latn/arabizi: {ntor} {da2i2a}.
+= *natar,imp,ms.verb *da2i2a,sg~1:obj
 
 # s.time.18
 apc-Arab/standard: {قبل} {الشغل} {بشرب} {قهوة}.
@@ -3226,16 +3226,16 @@ apc-Latn/arabizi: {ana} {mashghoule} {el} {yom}.
 = ana~2:nsubj *mashghoul,fs el>4:det *yom,sg
 
 # s.time.31
-apc-Arab/standard: {استنّي} {دقيقة}.
-apc-Arab/standard~vocalized: {اسْتَنّي} {دَقيقَة}.
-apc-Latn/arabizi: {stanni} {da2i2a}.
-= *stanna,imp,fs.verb *da2i2a,sg~1:obj
+apc-Arab/standard: {نطري} {دقيقة}.
+apc-Arab/standard~vocalized: {نْطُري} {دَقيقَة}.
+apc-Latn/arabizi: {ntori} {da2i2a}.
+= *natar,imp,fs.verb *da2i2a,sg~1:obj
 
 # s.time.32
-apc-Arab/standard: {استنّوا} {دقيقة}.
-apc-Arab/standard~vocalized: {اسْتَنّوا} {دَقيقَة}.
-apc-Latn/arabizi: {stanno} {da2i2a}.
-= *stanna,imp,pl.verb *da2i2a,sg~1:obj
+apc-Arab/standard: {نطروا} {دقيقة}.
+apc-Arab/standard~vocalized: {نْطُروا} {دَقيقَة}.
+apc-Latn/arabizi: {ntoro} {da2i2a}.
+= *natar,imp,pl.verb *da2i2a,sg~1:obj
 
 # s.time.33
 apc-Arab/standard: {شو} {بتعملوا} {بالعطلة}؟
@@ -3499,6 +3499,21 @@ apc-Arab/standard~vocalized: {اِشْتَريت} {خِبِز} {وجِبْنِة
 apc-Latn/arabizi: {eshtarit} {khebz} {w} {jebne}.
 = *eshtara,perf-1sg *khebz,sg w *jebne,sg
 
+# s.past.354
+apc-Arab/standard: {نقّيت} {المطعم}.
+apc-Arab/standard~vocalized: {نَقَّيْت} {المَطْعَم}.
+= *na22a,perf-1sg el,*mat3am,sg~1:obj
+
+# s.past.354
+apc-Latn/arabizi: {na22ayt} {el} {mat3am}.
+= *na22a,perf-1sg el *mat3am,sg~1:obj
+
+# s.past.355
+apc-Arab/standard: {شو} {نقّيت}؟
+apc-Arab/standard~vocalized: {شو} {نَقَّيْت}؟
+apc-Latn/arabizi: {shu} {na22ayt}?
+= shu *na22a,perf-2ms
+
 # s.past.10
 apc-Arab/standard: {زرت} {تيتا}؟
 apc-Arab/standard~vocalized: {زِرِت} {تيتا}؟
@@ -3719,10 +3734,10 @@ apc-Latn/arabizi: {mbere7} {ghannayt}.
 = mbere7 *ghanne,perf-1sg
 
 # s.past.41
-apc-Arab/standard: {مبارح} {استنيت}.
-apc-Arab/standard~vocalized: {مْبارِح} {اسْتَنَّيْت}.
-apc-Latn/arabizi: {mbere7} {stannayt}.
-= mbere7 *stanna,perf-1sg
+apc-Arab/standard: {مبارح} {نطرت}.
+apc-Arab/standard~vocalized: {مْبارِح} {نَطَرِت}.
+apc-Latn/arabizi: {mbere7} {natart}.
+= mbere7 *natar,perf-1sg
 
 # s.past.53
 apc-Arab/standard: {تعبانين}؟
@@ -5771,10 +5786,10 @@ apc-Latn/arabizi: {rte7} {shway}!
 = *rte7,imp,ms.verb shway
 
 # s.health.355
-apc-Arab/standard: {فيّي} {استنى}.
-apc-Arab/standard~vocalized: {فِيّي} {اِسْتَنّى}.
-apc-Latn/arabizi: {fiyyi} {estanna}.
-= *fi.can,poss-1sg sub,impf-1sg,*stanna
+apc-Arab/standard: {فيّي} {انطر}.
+apc-Arab/standard~vocalized: {فِيّي} {اِنْطُر}.
+apc-Latn/arabizi: {fiyyi} {entor}.
+= *fi.can,poss-1sg sub,impf-1sg,*natar
 
 # apc.story.sick-day#0
 apc-Arab/standard: {مَرْحَبا} {مايا}، {كيفِك}؟
@@ -6216,16 +6231,16 @@ apc-Latn/arabizi: {fehmo}.
 = *fehem,obj-3ms,perf-3ms
 
 # s.phone.318
-apc-Arab/standard: {استنيني}.
-apc-Arab/standard~vocalized: {اسْتَنَّيْني}.
-apc-Latn/arabizi: {stannayni}.
-= *stanna,perf-3ms,obj-1sg
+apc-Arab/standard: {نطرني}.
+apc-Arab/standard~vocalized: {نَطَرْني}.
+apc-Latn/arabizi: {natarni}.
+= *natar,perf-3ms,obj-1sg
 
 # s.phone.325
-apc-Arab/standard: {استنك}.
-apc-Arab/standard~vocalized: {اسْتَنِّك}.
-apc-Latn/arabizi: {stannek}.
-= *stanna,perf-3ms,obj-2fs
+apc-Arab/standard: {نطرك}.
+apc-Arab/standard~vocalized: {نَطَرِك}.
+apc-Latn/arabizi: {natarek}.
+= *natar,perf-3ms,obj-2fs
 
 # s.phone.364
 apc-Arab/standard: {بعتوا} {رسالة}!
@@ -8224,13 +8239,13 @@ apc-Latn/arabizi: {rej3et} {da22etlak}.
 = *rje3,perf-3fs *de22,perf-3fs,la-2ms
 
 # s.work.278
-apc-Arab/standard: {دقتلك} {هي} {وعم} {تستنى} {الباص}.
-apc-Arab/standard~vocalized: {دَقِّتْلَك} {هِيّ} {وعَم} {تِسْتَنّى} {الباص}.
-= *de22,perf-3fs,la-2ms hiyye>1:nsubj w,*3am sub,impf-3fs,*stanna el,*bus,sg~4:obj
+apc-Arab/standard: {دقتلك} {هي} {وعم} {تنطر} {الباص}.
+apc-Arab/standard~vocalized: {دَقِّتْلَك} {هِيّ} {وعَم} {تِنْطُر} {الباص}.
+= *de22,perf-3fs,la-2ms hiyye>1:nsubj w,*3am>4:cc sub,impf-3fs,*natar el,*bus,sg~4:obj
 
 # s.work.278
-apc-Latn/arabizi: {da22etlak} {hiyye} {w} {3am} {testanna} {el} {bus}.
-= *de22,perf-3fs,la-2ms hiyye>1:nsubj w 3am sub,impf-3fs,*stanna el *bus,sg~5:obj
+apc-Latn/arabizi: {da22etlak} {hiyye} {w} {3am} {tentor} {el} {bus}.
+= *de22,perf-3fs,la-2ms hiyye>1:nsubj w>5:cc 3am sub,impf-3fs,*natar el *bus,sg~5:obj
 
 # s.work.279
 apc-Arab/standard: {عندي} {اجتماع} {بكرا}.
@@ -10104,10 +10119,10 @@ apc-Latn/arabizi: {ba3mel} {7afle} {kbire} {la} {kell} {el} {ahl}.
 = ind,impf-1sg,*3emel *7afle,sg~1:obj *kbir,fs la>5:case kell el>7:det *ahl,pl.noun
 
 # s.long.1
-apc-Arab/standard: {صارله} {ساعة} {عم} {يستنى}.
-apc-Arab/standard~vocalized: {صارْلُه} {ساعَة} {عَم} {يِسْتَنّى}.
-apc-Latn/arabizi: {sarlo} {sa3a} {3am} {yestanna}.
-= *sar,perf-3ms,la-3ms *sa3a,sg 3am sub,impf-3,*stanna,ms.verb
+apc-Arab/standard: {صارله} {ساعة} {عم} {ينطر}.
+apc-Arab/standard~vocalized: {صارْلُه} {ساعَة} {عَم} {يِنْطُر}.
+apc-Latn/arabizi: {sarlo} {sa3a} {3am} {yentor}.
+= *sar,perf-3ms,la-3ms *sa3a,sg 3am sub,impf-3,*natar,ms.verb
 
 # s.long.2
 apc-Arab/standard: {صارلها} {سنتين} {عم} {تدرس} {عربي}.
@@ -10167,10 +10182,10 @@ apc-Latn/arabizi: {sarlon} {fatra} {ma} {7ako} {ma3i}.
 = *sar,perf-3ms,la-3pl *fatra,sg ma *7aka,perf-3pl *ma3,poss-1sg
 
 # s.long.10
-apc-Arab/standard: {قدّيش} {صارلك} {عم} {تستنى}؟
-apc-Arab/standard~vocalized: {قَدّيش} {صارْلَك} {عَم} {تِسْتَنّى}؟
-apc-Latn/arabizi: {2addesh} {sarlak} {3am} {testanna}?
-= 2addesh *sar,perf-3ms,la-2ms 3am sub,impf-2,*stanna,ms.verb
+apc-Arab/standard: {قدّيش} {صارلك} {عم} {تنطر}؟
+apc-Arab/standard~vocalized: {قَدّيش} {صارْلَك} {عَم} {تِنْطُر}؟
+apc-Latn/arabizi: {2addesh} {sarlak} {3am} {tentor}?
+= 2addesh *sar,perf-3ms,la-2ms 3am sub,impf-2,*natar,ms.verb
 
 # s.long.11
 apc-Arab/standard: {صارلنا} {فترة} {عم} {نشتغل} {سوا}.
@@ -10374,9 +10389,9 @@ apc-Latn/arabizi: {2abelma} {netla3}, {lezem} {nekol}.
 = 2abelma sub,impf-1pl,*tele3 lezem sub,impf-1pl,*akal
 
 # apc.story.waiting#0
-apc-Arab/standard: {مايا}! {صارْلي} {ساعَة} {عَم} {اِسْتَنّى}!
-apc-Latn/arabizi: {Maya}! {sarli} {sa3a} {3am} {estanna}!
-= maya *sar,perf-3ms,la-1sg *sa3a,sg 3am sub,impf-1sg,*stanna
+apc-Arab/standard: {مايا}! {صارْلي} {ساعَة} {عَم} {اِنْطُر}!
+apc-Latn/arabizi: {Maya}! {sarli} {sa3a} {3am} {entor}!
+= maya *sar,perf-3ms,la-1sg *sa3a,sg 3am sub,impf-1sg,*natar
 
 # apc.story.waiting#1
 apc-Arab/standard: {مَعْليش}! {كِنِت} {بِالشُّغُل}، {وبَعِدْني} {واصْلِة}.
@@ -10412,9 +10427,9 @@ apc-Latn/arabizi: {akalt} {hon} {marrten}. {el} {akl} {ktir} {tayyeb}.
 = *akal,perf-1sg hon *marra@Number=Sing,dual el>5:det *akl,sg ktir *tayyeb,ms
 
 # apc.story.waiting#7
-apc-Arab/standard: {صارْلَك} {ساعَة} {عَم} {تِسْتَنّى}؟ {يا} {حَرام}!
-apc-Latn/arabizi: {sarlak} {sa3a} {3am} {testanna}? {ya} {7aram}!
-= *sar,perf-3ms,la-2ms *sa3a,sg 3am sub,impf-2,*stanna,ms.verb ya-7aram ya-7aram
+apc-Arab/standard: {صارْلَك} {ساعَة} {عَم} {تِنْطُر}؟ {يا} {حَرام}!
+apc-Latn/arabizi: {sarlak} {sa3a} {3am} {tentor}? {ya} {7aram}!
+= *sar,perf-3ms,la-2ms *sa3a,sg 3am sub,impf-2,*natar,ms.verb ya-7aram ya-7aram
 
 # apc.story.waiting#8
 apc-Arab/standard: {مَعْليش}، {هَلَّق} {إِنْتي} {هون}.
@@ -11241,43 +11256,43 @@ apc-Latn/arabizi: {shefta} {hiyye} {w} {raj3a} {men} {el} {shoghl}.
 = *shef,perf-1sg,obj-3fs hiyye~4:nsubj w *rje3,ptcp,fs men el>7:det *shoghl,sg
 
 # s.while.2
-apc-Arab/standard: {دقتلي} {هي} {و} {عم} {تستنى} {الباص}.
-apc-Arab/standard~vocalized: {دَقِّتْلي} {هِيّ} {و} {عَم} {تِسْتَنّى} {الباص}.
-= *de22,perf-3fs,la-1sg hiyye>1:nsubj w 3am sub,impf-3fs,*stanna el,*bus,sg~5:obj
+apc-Arab/standard: {دقتلي} {هي} {و} {عم} {تنطر} {الباص}.
+apc-Arab/standard~vocalized: {دَقِّتْلي} {هِيّ} {و} {عَم} {تِنْطُر} {الباص}.
+= *de22,perf-3fs,la-1sg hiyye>1:nsubj w>5:cc 3am sub,impf-3fs,*natar el,*bus,sg~5:obj
 
 # s.while.2
-apc-Latn/arabizi: {da22etli} {hiyye} {w} {3am} {testanna} {el} {bus}.
-= *de22,perf-3fs,la-1sg hiyye>1:nsubj w 3am sub,impf-3fs,*stanna el>7:det *bus,sg~5:obj
+apc-Latn/arabizi: {da22etli} {hiyye} {w} {3am} {tentor} {el} {bus}.
+= *de22,perf-3fs,la-1sg hiyye>1:nsubj w>5:cc 3am sub,impf-3fs,*natar el>7:det *bus,sg~5:obj
 
 # s.while.3
 apc-Arab/standard: {أكلنا} {نحنا} {و} {عم} {نحكي}.
 apc-Arab/standard~vocalized: {أَكَلْنا} {نِحْنا} {و} {عَم} {نِحْكي}.
 apc-Latn/arabizi: {akalna} {ne7na} {w} {3am} {ne7ki}.
-= *akal,perf-1pl nehna>1:nsubj w 3am sub,impf-1pl,*7aka
+= *akal,perf-1pl nehna>1:nsubj w>5:cc 3am sub,impf-1pl,*7aka
 
 # s.while.4
 apc-Arab/standard: {وصلت} {هي} {و} {تعبانة}.
 apc-Arab/standard~vocalized: {وِصْلِت} {هِيّ} {و} {تَعْبانِة}.
 apc-Latn/arabizi: {weslet} {hiyye} {w} {ta3bane}.
-= *wesel,perf-3fs hiyye>1:nsubj w *ta3ban,fs
+= *wesel,perf-3fs hiyye>1:nsubj w>4:cc *ta3ban,fs
 
 # s.while.5
 apc-Arab/standard: {ضحك} {هو} {و} {عم} {يقرا} {الكتاب}.
 apc-Arab/standard~vocalized: {ضِحِك} {هُوّ} {و} {عَم} {يِقْرا} {الكْتاب}.
-= *de7ek,perf-3ms huwwe>1:nsubj w 3am sub,impf-3,*2ara,ms.verb el,*ktab,sg~5:obj
+= *de7ek,perf-3ms huwwe>1:nsubj w>5:cc 3am sub,impf-3,*2ara,ms.verb el,*ktab,sg~5:obj
 
 # s.while.5
 apc-Latn/arabizi: {de7ek} {huwwe} {w} {3am} {ye2ra} {el} {ktab}.
-= *de7ek,perf-3ms huwwe>1:nsubj w 3am sub,impf-3,*2ara,ms.verb el>7:det *ktab,sg~5:obj
+= *de7ek,perf-3ms huwwe>1:nsubj w>5:cc 3am sub,impf-3,*2ara,ms.verb el>7:det *ktab,sg~5:obj
 
 # s.while.6
 apc-Arab/standard: {عرفت} {هيك} {أنا} {و} {ببيروت}.
 apc-Arab/standard~vocalized: {عْرِفِت} {هيك} {أَنا} {و} {بْبيروت}.
-= *3eref,perf-1sg hek ana>5:nsubj w b,*beirut
+= *3eref,perf-1sg hek ana>5:nsubj w>5:cc b,*beirut
 
 # s.while.6
 apc-Latn/arabizi: {3reft} {hek} {ana} {w} {b} {Beirut}.
-= *3eref,perf-1sg hek ana>6:nsubj w b>6:case beirut
+= *3eref,perf-1sg hek ana>6:nsubj w>6:cc b>6:case beirut
 
 # s.while.7
 apc-Arab/standard: {لمّا} {كنت} {زغير}، {كنت} {حب} {البحر}.
@@ -17319,10 +17334,10 @@ apc-Latn/arabizi: {el} {sa3a} {sab3a} {w} {rebe3}.
 = el *sa3a,sg sab3a w *rebe3,sg
 
 # s.cv04.15
-apc-Arab/standard: {استنّى} {دقيقة}!
-apc-Arab/standard~vocalized: {اسْتَنّى} {دَقيقَة}!
-apc-Latn/arabizi: {stanna} {da2i2a}!
-= *stanna,imp,ms.verb *da2i2a,sg~1:obj
+apc-Arab/standard: {نطر} {دقيقة}!
+apc-Arab/standard~vocalized: {نْطُر} {دَقيقَة}!
+apc-Latn/arabizi: {ntor} {da2i2a}!
+= *natar,imp,ms.verb *da2i2a,sg~1:obj
 
 # s.cv04.16
 apc-Arab/standard: {بكرا} {أنا} {فاضي}.
@@ -18010,6 +18025,18 @@ apc-Arab/standard: {شو} {اشترت} {نور}؟
 apc-Arab/standard~vocalized: {شو} {اِشْتَرِت} {نور}؟
 apc-Latn/arabizi: {shu} {eshtaret} {Nour}?
 = shu *eshtara,perf-3fs nour
+
+# s.cv06.379
+apc-Arab/standard: {نقّيت} {قميص} {أحمر}.
+apc-Arab/standard~vocalized: {نَقَّيْت} {قَميص} {أَحْمَر}.
+apc-Latn/arabizi: {na22ayt} {2amis} {a7mar}.
+= *na22a,perf-1sg *2amis,sg~1:obj *a7mar,ms
+
+# s.cv06.380
+apc-Arab/standard: {شو} {نقّت} {نور}؟
+apc-Arab/standard~vocalized: {شو} {نَقِّت} {نور}؟
+apc-Latn/arabizi: {shu} {na22et} {Nour}?
+= shu *na22a,perf-3fs nour~2:obj
 
 # s.cv06.23
 apc-Arab/standard: {منروح} {عالسوق} {نهار} {السبت}.

@@ -170,6 +170,18 @@ UD's `Deixis` says it: هيدا, هيدي, هيدول, هالـ and هون are n
 their tokens take `pl.noun`, so what agrees with them is plural. Before this a swap wrote *wlade zghir*, my children is small.
 Whether أهل and مصاري may ever take a singular is REVIEW.
 
+## While (2026-12-31, Nabu #587)
+
+A circumstance is a subject pronoun, the w and what was so: *kent 3am ed7ak ana w 3am ekol* (Kline 2022, p. 177). The pronoun comes
+before the w and stays: a clause that begins with w and its verb says "and". A bare participle or adjective may do alone (Kline,
+the same page's note): *weslet ta3bane*. The w is stated `cc` of its predicate, and a subject pronoun is never left out before it
+(`drop`, `notBefore: [{rel: cc}]`). REVIEW.
+
+## To wait (2026-12-31, Nabu #587)
+
+Kline (2022, p. 135) and Nitzany give نطر alone, and so do lists of Lebanese; استنّى is South Levantine and Egyptian (Wiktionary's labels).
+Both lexemes stay, since the lexicon is North and South Levantine; a Lebanese course writes `lexeme:natar`. REVIEW.
+
 ## The vocalization: check first
 
 The drafter of `vocalizations/apc-Arab.standard.yaml` was unsure of these, so a reviewer should look at them first (moved here from

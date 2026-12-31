@@ -104,7 +104,7 @@ phrase:
       pos: [VERB, AUX]
       has: {Aspect: 'Imp,Perf'}
       marks: {Person: Person, Gender: Gender, Number: Number}
-      drop: true
+      drop: {notBefore: [{rel: cc}]}
       or:
       - rel: nsubj
         pos: [VERB]
@@ -115,7 +115,7 @@ phrase:
         marks: {Gender: Gender, Number: Number}
       - rel: nsubj
         pos: [NOUN, PROPN, PRON, ADV, ADP, NUM, DET]
-    notes: {en: 'A subject pronoun marks its verb''s person, gender and number (ana ra7t, hiyye ra7et, henne ra7o) and its predicate''s gender and number (hiyye lebneniyye, henne lebneniyyin). It may be left out where the verb says its person (ra7t), never beside a predicate or a participle, which do not (ana fer7ane, ana ray7a; never fer7ane alone). REVIEW.'}
+    notes: {en: 'A subject pronoun marks its verb''s person, gender and number (ana ra7t, hiyye ra7et, henne ra7o) and its predicate''s gender and number (hiyye lebneniyye, henne lebneniyyin). It may be left out where the verb says its person (ra7t), never before the w (`cc`) of a circumstance, which follows its subject (kent 3am ed7ak ana w 3am ekol; Kline 2022, p. 177), never beside a predicate or a participle, which do not (ana fer7ane, ana ray7a; never fer7ane alone). REVIEW.'}
   NOUN:
     'on':
       rel: nsubj
@@ -190,6 +190,12 @@ phrase:
       pos: [NOUN, PROPN, ADJ, NUM, PRON, ADV]
       brings: [Definite]
     notes: {en: 'A determiner stands before its noun (kell yom, kam yom, nafs el shi) and shares nothing with it. The article, a word apart in Arabizi (el shay), brings Definite=Def onto its noun as it does inside one word (الشاي); kell and kam bring none (#560). REVIEW.'}
+  CCONJ:
+    'on':
+      rel: cc
+      at: before
+      pos: [VERB, AUX, ADJ, NOUN, PROPN, PRON, ADV, ADP, NUM, DET]
+    notes: {en: 'A conjunction stands before what it joins (huwwe w hiyye), and the w of a circumstance (while) before its predicate, after its subject (kent 3am ed7ak ana w 3am ekol; Kline 2022, p. 177). REVIEW.'}
   ADP:
     'on':
       rel: case

@@ -177,7 +177,7 @@ course sentence's tokens.
 
 What the prompt does not decide, the learner may choose (ADR 0085): the phrase says what a sentence may leave out (core
 `phraseVariants`, language.yaml `drop`), and the one merge makes each variant. A subject pronoun may be left out before a
-verb that says its person; never beside a participle or an adjective, which say none (ana ray7a, ana fer7ane); a noun
+verb that says its person; never before the w of a circumstance ("while"; Kline 2022, p. 177), and never beside a participle or an adjective, which say none (ana ray7a, ana fer7ane); a noun
 subject never is. A plural that names no person has its verb, predicate or adjective in the plural or the feminine singular
 (#474). A composed sentence (`open`, ADR 0171), which no persons tag decides, takes either gender after ana. Nabu's `nabu variants ../courses/apc --write` adds them to the accept sets. Every row is REVIEW.
 
@@ -188,6 +188,8 @@ subject never is. A plural that names no person has its verb, predicate or adjec
 | <bdi lang="apc-Arab" dir="rtl">أنا رايحة</bdi>: a participle says no person: the pronoun stays | none |
 | <bdi lang="apc-Arab" dir="rtl">هي لبنانية</bdi>: a predicate says no person: the pronoun stays | none |
 | <bdi lang="apc-Arab" dir="rtl">بنت راحت</bdi>: a noun subject stays | none |
+| <bdi lang="apc-Arab" dir="rtl">دقت هي و عم تنطر</bdi>: a pronoun before the w of a circumstance stays | none |
+| <bdi lang="apc-Arab" dir="rtl">دقت هي</bdi>: without it, the past's ending says she | <bdi lang="apc-Arab" dir="rtl">دقت</bdi> |
 | <bdi lang="apc-Arab" dir="rtl">سيارات راحوا</bdi>: a plural that names no person: its verb plural or feminine singular | <bdi lang="apc-Arab" dir="rtl">سيارات راحت</bdi> |
 | <bdi lang="apc-Arab" dir="rtl">سيارات راحت</bdi>: the same, written in the feminine singular | <bdi lang="apc-Arab" dir="rtl">سيارات راحوا</bdi> |
 | <bdi lang="apc-Arab" dir="rtl">سيارات بيروحوا</bdi>: the present | <bdi lang="apc-Arab" dir="rtl">سيارات بتروح</bdi> |
