@@ -22,7 +22,8 @@ its lexemes apart by commas, the base marked *, then `>head:rel`).
 | to | you (one, familiar) | <bdi lang="fa-Arab" dir="rtl">تو رفتی</bdi> | **raftan** + past + 2sg (in place of 1sg) |
 | u | he, she | <bdi lang="fa-Arab" dir="rtl">او رفت</bdi> | **raftan** + past + 3sg.zero (in place of 1sg) |
 | ma | we | <bdi lang="fa-Arab" dir="rtl">ما رفتیم</bdi> | **raftan** + past + 1pl (in place of 1sg) |
-| shoma | you (polite, or several) | <bdi lang="fa-Arab" dir="rtl">شما رفتید</bdi> | **raftan** + past + 2pl (in place of 1sg) |
+| shoma | you (several people) | <bdi lang="fa-Arab" dir="rtl">شما رفتید</bdi> | **raftan** + past + 2pl (in place of 1sg) |
+| shoma.formal | you (one person, politely) | <bdi lang="fa-Arab" dir="rtl">شما رفتید</bdi> | **raftan** + past + 2pl (in place of 1sg) |
 | ishan | they (polite: he, she) | <bdi lang="fa-Arab" dir="rtl">ایشان رفتند</bdi> | **raftan** + past + 3pl (in place of 1sg) |
 | bachche | the child | <bdi lang="fa-Arab" dir="rtl">بچه رفت</bdi> | **raftan** + past + 3sg.zero (in place of 1sg) |
 | bachche-hā | the children | <bdi lang="fa-Arab" dir="rtl">بچه&#x200C;ها رفتند</bdi> | **raftan** + past + 3pl (in place of 1sg) |
@@ -36,7 +37,8 @@ its lexemes apart by commas, the base marked *, then `>head:rel`).
 | to | you (one, familiar) | <bdi lang="fa-Arab" dir="rtl">تو می&#x200C;روی</bdi> | mi + **raftan** + pres + 2sg (in place of 1sg) |
 | u | he, she | <bdi lang="fa-Arab" dir="rtl">او می&#x200C;رود</bdi> | mi + **raftan** + pres + 3sg (in place of 1sg) |
 | ma | we | <bdi lang="fa-Arab" dir="rtl">ما می&#x200C;رویم</bdi> | mi + **raftan** + pres + 1pl (in place of 1sg) |
-| shoma | you (polite, or several) | <bdi lang="fa-Arab" dir="rtl">شما می&#x200C;روید</bdi> | mi + **raftan** + pres + 2pl (in place of 1sg) |
+| shoma | you (several people) | <bdi lang="fa-Arab" dir="rtl">شما می&#x200C;روید</bdi> | mi + **raftan** + pres + 2pl (in place of 1sg) |
+| shoma.formal | you (one person, politely) | <bdi lang="fa-Arab" dir="rtl">شما می&#x200C;روید</bdi> | mi + **raftan** + pres + 2pl (in place of 1sg) |
 | ishan | they (polite: he, she) | <bdi lang="fa-Arab" dir="rtl">ایشان می&#x200C;روند</bdi> | mi + **raftan** + pres + 3pl (in place of 1sg) |
 | bachche | the child | <bdi lang="fa-Arab" dir="rtl">بچه می&#x200C;رود</bdi> | mi + **raftan** + pres + 3sg (in place of 1sg) |
 | bachche-hā | the children | <bdi lang="fa-Arab" dir="rtl">بچه&#x200C;ها می&#x200C;روند</bdi> | mi + **raftan** + pres + 3pl (in place of 1sg) |
@@ -50,11 +52,25 @@ its lexemes apart by commas, the base marked *, then `>head:rel`).
 | to | you (one, familiar) | <bdi lang="fa-Arab" dir="rtl">تو هستی</bdi> | **budan** + pres + 2sg (in place of 1sg) |
 | u | he, she | <bdi lang="fa-Arab" dir="rtl">او است</bdi> | **budan** + pres + 3sg.zero (in place of 1sg) |
 | ma | we | <bdi lang="fa-Arab" dir="rtl">ما هستیم</bdi> | **budan** + pres + 1pl (in place of 1sg) |
-| shoma | you (polite, or several) | <bdi lang="fa-Arab" dir="rtl">شما هستید</bdi> | **budan** + pres + 2pl (in place of 1sg) |
+| shoma | you (several people) | <bdi lang="fa-Arab" dir="rtl">شما هستید</bdi> | **budan** + pres + 2pl (in place of 1sg) |
+| shoma.formal | you (one person, politely) | <bdi lang="fa-Arab" dir="rtl">شما هستید</bdi> | **budan** + pres + 2pl (in place of 1sg) |
 | ishan | they (polite: he, she) | <bdi lang="fa-Arab" dir="rtl">ایشان هستند</bdi> | **budan** + pres + 3pl (in place of 1sg) |
 | bachche | the child | <bdi lang="fa-Arab" dir="rtl">بچه است</bdi> | **budan** + pres + 3sg.zero (in place of 1sg) |
 | bachche-hā | the children | <bdi lang="fa-Arab" dir="rtl">بچه&#x200C;ها هستند</bdi> | **budan** + pres + 3pl (in place of 1sg) |
 | ketab-hā | the books | <bdi lang="fa-Arab" dir="rtl">کتاب&#x200C;ها هستند</bdi> | **budan** + pres + 3pl (in place of 1sg) |
+
+## A noun said of its subject
+
+Two lexemes شما, said and written alike (#10): `shoma` to several people, `shoma.formal` to one politely. Both take the plural
+verb. A noun said of the polite one is singular (Yousef 2018, p. 185); of any other subject the rules leave its number open.
+It is stated on its token (`xcomp` of the copula, whose subject it reads: `controller`).
+
+| | the phrase |
+|---|---|
+| to one person politely: a singular noun | <bdi lang="fa-Arab" dir="rtl">شما دانشجو هستید</bdi> |
+| refused: the polite شما, one person, with a plural noun | ✗ twice Number (pl, budan) |
+| to several people: the noun with no plural ending | <bdi lang="fa-Arab" dir="rtl">شما دانشجو هستید</bdi> |
+| to several people: a plural noun | <bdi lang="fa-Arab" dir="rtl">شما دانشجو&#x200C;ها هستید</bdi> |
 
 ## What the rules refuse
 
@@ -104,5 +120,7 @@ joined to its verb, nor the subject another clause has, nor a reflexive (ADR 018
 
 | phrase | the swaps |
 |---|---|
+| polite: I am a student: either شما, to several people or politely to one | <bdi lang="fa-Arab" dir="rtl">ایشان دانشجو هستند</bdi><br><bdi lang="fa-Arab" dir="rtl">ما دانشجو هستیم</bdi><br><bdi lang="fa-Arab" dir="rtl">شما دانشجو هستید</bdi><br><bdi lang="fa-Arab" dir="rtl">شما دانشجو هستید</bdi><br><bdi lang="fa-Arab" dir="rtl">تو دانشجو هستی</bdi><br><bdi lang="fa-Arab" dir="rtl">او دانشجو است</bdi> |
+| polite-verb: you (politely) went: never the plain شما, which would write the same line | <bdi lang="fa-Arab" dir="rtl">ایشان رفتند</bdi><br><bdi lang="fa-Arab" dir="rtl">ما رفتیم</bdi><br><bdi lang="fa-Arab" dir="rtl">من رفتم</bdi><br><bdi lang="fa-Arab" dir="rtl">تو رفتی</bdi><br><bdi lang="fa-Arab" dir="rtl">او رفت</bdi> |
 | contrast: we are men, you are women: never shoma, and never khod, a reflexive | <bdi lang="fa-Arab" dir="rtl">ایشان مرد هستند شما زن هستید</bdi><br><bdi lang="fa-Arab" dir="rtl">من مرد هستم شما زن هستید</bdi><br><bdi lang="fa-Arab" dir="rtl">تو مرد هستی شما زن هستید</bdi><br><bdi lang="fa-Arab" dir="rtl">او مرد است شما زن هستید</bdi> |
 | object: I went with you: never to or shoma | <bdi lang="fa-Arab" dir="rtl">ایشان با تو رفتند</bdi><br><bdi lang="fa-Arab" dir="rtl">ما با تو رفتیم</bdi><br><bdi lang="fa-Arab" dir="rtl">او با تو رفت</bdi> |

@@ -149,7 +149,7 @@ fa-Latn/transcription: {xub} {hástid}
 fa-Arab/standard: {شما} {خوب} {هستید}؟
 fa-Arab/standard~vocalized: {شُما} {خوب} {هَستید}؟
 fa-Latn/transcription: {šomā} {xub} {hástid}
-= shoma~3:nsubj khub *budan,pres,2pl
+= shoma.formal~3:nsubj khub *budan,pres,2pl
 
 # s.26
 fa-Arab/standard: {ممنون}، {خوب} {هستم}.
@@ -327,13 +327,13 @@ fa-Latn/transcription: {in} {ketāb-e} {man} {nist}
 fa-Arab/standard: {حالِ} {شما} {خوب} {است}؟
 fa-Arab/standard~vocalized: {حالِ} {شُما} {خوب} {اَست}؟
 fa-Latn/transcription: {hāl-e} {šomā} {xub} {ast}
-= *hal,ezafe shoma khub *budan,pres,3sg.zero
+= *hal,ezafe shoma.formal khub *budan,pres,3sg.zero
 
 # s.family.23
 fa-Arab/standard: {حالِ} {شما} {چطور} {است}؟
 fa-Arab/standard~vocalized: {حالِ} {شُما} {چِطُور} {اَست}؟
 fa-Latn/transcription: {hāl-e} {šomā} {četor} {ast}
-= *hal,ezafe shoma chetor *budan,pres,3sg.zero
+= *hal,ezafe shoma.formal chetor *budan,pres,3sg.zero
 
 # s.family.24
 fa-Arab/standard: {رضا} {و} {سارا} {دوستانِ} {ما} {هستند}.
@@ -375,7 +375,7 @@ fa-Latn/transcription: {in} {xānevāde-ye} {man} {ast}
 fa-Arab/standard: {خانوادهٔ} {شما} {خوب} {هستند}؟
 fa-Arab/standard~vocalized: {خانِوادِهٔ} {شُما} {خوب} {هَستَند}؟
 fa-Latn/transcription: {xānevāde-ye} {šomā} {xub} {hástand}
-= *khanevade,ezafe shoma khub *budan,pres,3pl
+= *khanevade,ezafe shoma.formal khub *budan,pres,3pl
 
 # s.family.31
 fa-Arab/standard: {من} {دانشجو} {هستم}.
@@ -399,7 +399,7 @@ fa-Latn/transcription: {pedar-e} {sārā} {pezešk} {ast}
 fa-Arab/standard: {شما} {هم} {دانشجو} {هستید}؟
 fa-Arab/standard~vocalized: {شُما} {هَم} {دانِشجو} {هَستید}؟
 fa-Latn/transcription: {šomā} {ham} {dānešju} {hástid}
-= shoma~4:nsubj ham daneshju *budan,pres,2pl
+= shoma.formal~4:nsubj ham daneshju *budan,pres,2pl
 
 # s.family.35
 fa-Arab/standard: {این} {آقا} {پزشک} {است}.
@@ -435,7 +435,7 @@ fa-Latn/transcription: {xānom-hā} {va} {āqāiān} {salām}
 fa-Arab/standard: {مادرِ} {شما} {چطور} {است}؟
 fa-Arab/standard~vocalized: {مادَرِ} {شُما} {چِطُور} {اَست}؟
 fa-Latn/transcription: {mādar-e} {šomā} {četor} {ast}
-= *madar,ezafe shoma chetor *budan,pres,3sg.zero
+= *madar,ezafe shoma.formal chetor *budan,pres,3sg.zero
 
 # s.family.39
 fa-Arab/standard: {تو} {چطور} {هستی}؟
@@ -489,19 +489,19 @@ fa-Latn/transcription: {man} {moʿallem} {hástam}
 fa-Arab/standard: {شما} {پزشک} {هستید}.
 fa-Arab/standard~vocalized: {شُما} {پِزِشک} {هَستید}.
 fa-Latn/transcription: {šomā} {pezešk} {hástid}
-= shoma~3:nsubj pezeshk *budan,pres,2pl
+= shoma.formal~3:nsubj pezeshk *budan,pres,2pl
 
 # s.family.50
 fa-Arab/standard: {شما} {معلم} {هستید}.
 fa-Arab/standard~vocalized: {شُما} {مُعَلِّم} {هَستید}.
 fa-Latn/transcription: {šomā} {moʿallem} {hástid}
-= shoma~3:nsubj moallem *budan,pres,2pl
+= shoma.formal~3:nsubj moallem *budan,pres,2pl
 
 # s.family.51
 fa-Arab/standard: {شما} {دانشجو} {هستید}.
 fa-Arab/standard~vocalized: {شُما} {دانِشجو} {هَستید}.
 fa-Latn/transcription: {šomā} {dānešju} {hástid}
-= shoma~3:nsubj daneshju *budan,pres,2pl
+= shoma.formal~3:nsubj daneshju *budan,pres,2pl
 
 # s.family.52
 fa-Arab/standard: {تو} {دانشجو} {هستی}.
@@ -711,7 +711,7 @@ fa-Latn/transcription: {man} {bist} {sāl} {dā́ram}
 fa-Arab/standard: {شما} {چند} {سال} {دارید}؟
 fa-Arab/standard~vocalized: {شُما} {چَند} {سال} {دارید}؟
 fa-Latn/transcription: {šomā} {čand} {sāl} {dā́rid}
-= shoma~4:nsubj chand sal~4:obj *dashtan,pres,2pl
+= shoma.formal~4:nsubj chand sal~4:obj *dashtan,pres,2pl
 
 # s.numbers.22
 fa-Arab/standard: {برادرم} {سی} {سال} {دارد}.
@@ -923,6 +923,18 @@ fa-Arab/standard~vocalized: {مَن} {سی} {خُودکار} {دارَم}.
 fa-Latn/transcription: {man} {si} {xodkār} {dā́ram}
 = man~4:nsubj si khodkar~4:obj *dashtan,pres,1sg
 
+# s.numbers.58
+fa-Arab/standard: {شما} {یک} {خودکار} {دارید}.
+fa-Arab/standard~vocalized: {شُما} {یِک} {خُودکار} {دارید}.
+fa-Latn/transcription: {šomā} {yek} {xodkār} {dā́rid}
+= shoma~4:nsubj yek khodkar~4:obj *dashtan,pres,2pl
+
+# s.numbers.59
+fa-Arab/standard: {شما} {پنج} {کتاب} {دارید}.
+fa-Arab/standard~vocalized: {شُما} {پَنج} {کِتاب} {دارید}.
+fa-Latn/transcription: {šomā} {panj} {ketāb} {dā́rid}
+= shoma~4:nsubj panj ketab~4:obj *dashtan,pres,2pl
+
 # fa.story.notebook#0
 fa-Arab/standard: {سلام} {آقا}!
 fa-Arab/standard~vocalized: {سَلام} {آقا}!
@@ -933,13 +945,13 @@ fa-Latn/transcription: {salām} {āqā}
 fa-Arab/standard: {سلام} {خانم}! {حالِ} {شما} {چطور} {است}؟
 fa-Arab/standard~vocalized: {سَلام} {خانُم}! {حالِ} {شُما} {چِطُور} {اَست}؟
 fa-Latn/transcription: {salām} {xānom} {hāl-e} {šomā} {četor} {ast}
-= salam khanom *hal,ezafe shoma chetor *budan,pres,3sg.zero
+= salam khanom *hal,ezafe shoma.formal chetor *budan,pres,3sg.zero
 
 # fa.story.notebook#2
 fa-Arab/standard: {ممنون}، {خوب} {هستم}. {شما} {دفتر} {دارید}؟
 fa-Arab/standard~vocalized: {مَمنون}، {خوب} {هَستَم}. {شُما} {دَفتَر} {دارید}؟
 fa-Latn/transcription: {mamnun} {xub} {hástam} {šomā} {daftar} {dā́rid}
-= mamnun khub *budan,pres,1sg shoma~6:nsubj daftar~6:obj *dashtan,pres,2pl
+= mamnun khub *budan,pres,1sg shoma.formal~6:nsubj daftar~6:obj *dashtan,pres,2pl
 
 # fa.story.notebook#3
 fa-Arab/standard: {بله}، {این} {دفتر} {خیلی} {خوب} {است}.
@@ -1023,7 +1035,7 @@ fa-Latn/transcription: {béfarmāyid} {čāy}
 fa-Arab/standard: {شما} {قهوه} {دارید}؟
 fa-Arab/standard~vocalized: {شُما} {قَهوِه} {دارید}؟
 fa-Latn/transcription: {šomā} {qahve} {dā́rid}
-= shoma~3:nsubj ghahve~3:obj *dashtan,pres,2pl
+= shoma.formal~3:nsubj ghahve~3:obj *dashtan,pres,2pl
 
 # s.food.7
 fa-Arab/standard: {چای} {یا} {قهوه}؟
@@ -1059,7 +1071,7 @@ fa-Latn/transcription: {ʿali} {šir} {dust} {dā́rad}
 fa-Arab/standard: {شما} {چای} {دوست} {دارید} {یا} {قهوه}؟
 fa-Arab/standard~vocalized: {شُما} {چای} {دوست} {دارید} {یا} {قَهوِه}؟
 fa-Latn/transcription: {šomā} {čāy} {dust} {dā́rid} {yā} {qahve}
-= shoma chay~3:obj doost-dashtan *doost-dashtan,pres,2pl ya ghahve
+= shoma.formal chay~3:obj doost-dashtan *doost-dashtan,pres,2pl ya ghahve
 
 # s.food.13
 fa-Arab/standard: {آب}، {لطفاً}.
@@ -1095,7 +1107,7 @@ fa-Latn/transcription: {sobhāne-ye} {mā} {nān} {va} {panir} {ast}
 fa-Arab/standard: {شما} {ماست} {دارید}؟
 fa-Arab/standard~vocalized: {شُما} {ماست} {دارید}؟
 fa-Latn/transcription: {šomā} {māst} {dā́rid}
-= shoma~3:nsubj mast~3:obj *dashtan,pres,2pl
+= shoma.formal~3:nsubj mast~3:obj *dashtan,pres,2pl
 
 # s.food.19
 fa-Arab/standard: {این} {غذا} {خیلی} {خوب} {است}.
@@ -1125,7 +1137,7 @@ fa-Latn/transcription: {ʿali} {kabāb} {dust} {dā́rad}
 fa-Arab/standard: {شما} {مرغ} {دارید}؟
 fa-Arab/standard~vocalized: {شُما} {مُرغ} {دارید}؟
 fa-Latn/transcription: {šomā} {morġ} {dā́rid}
-= shoma~3:nsubj morgh~3:obj *dashtan,pres,2pl
+= shoma.formal~3:nsubj morgh~3:obj *dashtan,pres,2pl
 
 # s.food.24
 fa-Arab/standard: {غذای} {ایرانی} {خیلی} {خوشمزه} {است}.
@@ -1148,7 +1160,7 @@ fa-Latn/transcription: {mā} {ġazā-ye} {irāni} {dust} {dā́rim}
 fa-Arab/standard: {شما} {میوه} {دوست} {دارید}؟
 fa-Arab/standard~vocalized: {شُما} {میوِه} {دوست} {دارید}؟
 fa-Latn/transcription: {šomā} {mive} {dust} {dā́rid}
-= shoma mive~3:obj doost-dashtan *doost-dashtan,pres,2pl
+= shoma.formal mive~3:obj doost-dashtan *doost-dashtan,pres,2pl
 
 # s.food.28
 fa-Arab/standard: {من} {سیب} {دوست} {دارم}.
@@ -1227,6 +1239,12 @@ fa-Arab/standard: {چای} {یا} {آب}؟
 fa-Latn/transcription: {čāy} {yā} {āb}
 = chay ya ab
 
+# s.food.42
+fa-Arab/standard: {شما} {ایرانی} {هستید}.
+fa-Arab/standard~vocalized: {شُما} {ایرانی} {هَستید}.
+fa-Latn/transcription: {šomā} {irāni} {hástid}
+= shoma~3:nsubj irani *budan,pres,2pl
+
 # fa.story.tea#0
 fa-Arab/standard: {سلام} {علی}! {بفرمایید}، {چای}!
 fa-Arab/standard~vocalized: {سَلام} {عَلی}! {بِفَرمایید}، {چای}!
@@ -1297,7 +1315,7 @@ fa-Latn/transcription: {āpārtemān-e} {mā} {kučak} {ast}
 fa-Arab/standard: {خانهٔ} {شما} {خیلی} {قشنگ} {است}!
 fa-Arab/standard~vocalized: {خانِهٔ} {شُما} {خِیلی} {قَشَنگ} {اَست}!
 fa-Latn/transcription: {xāne-ye} {šomā} {xeyli} {qašang} {ast}
-= *khane,ezafe shoma kheyli ghashang *budan,pres,3sg.zero
+= *khane,ezafe shoma.formal kheyli ghashang *budan,pres,3sg.zero
 
 # s.home.6
 fa-Arab/standard: {این} {خانه} {جدید} {است}.
@@ -2113,7 +2131,7 @@ fa-Latn/transcription: {pedar-am} {ham} {kār} {mí-konad}
 fa-Arab/standard: {شما} {کجا} {کار} {می\u200cکنید}؟
 fa-Arab/standard~vocalized: {شُما} {کُجا} {کار} {می\u200cکُنید}؟
 fa-Latn/transcription: {šomā} {kojā} {kār} {mí-konid}
-= shoma koja kar-kardan mi,*kar-kardan,pres,2pl
+= shoma.formal koja kar-kardan mi,*kar-kardan,pres,2pl
 
 # s.day.6
 fa-Arab/standard: {من} {در} {دانشگاه} {کار} {می\u200cکنم}.
@@ -2155,7 +2173,7 @@ fa-Latn/transcription: {ʿali} {be} {xāne} {mí-āyad}
 fa-Arab/standard: {شما} {هم} {می\u200cآیید}؟
 fa-Arab/standard~vocalized: {شُما} {هَم} {می\u200cآیید}؟
 fa-Latn/transcription: {šomā} {ham} {mí-āyid}
-= shoma~3:nsubj ham mi,*amadan,pres,2pl
+= shoma.formal~3:nsubj ham mi,*amadan,pres,2pl
 
 # s.day.13
 fa-Arab/standard: {بچه\u200cها} {به} {مدرسه} {می\u200cروند}.
@@ -2275,7 +2293,7 @@ fa-Latn/transcription: {man} {fārsi} {mí-xānam}
 fa-Arab/standard: {شما} {فارسی} {صحبت} {می\u200cکنید}؟
 fa-Arab/standard~vocalized: {شُما} {فارسی} {صُحبَت} {می\u200cکُنید}؟
 fa-Latn/transcription: {šomā} {fārsi} {sohbat} {mí-konid}
-= shoma farsi sohbat-kardan mi,*sohbat-kardan,pres,2pl
+= shoma.formal farsi sohbat-kardan mi,*sohbat-kardan,pres,2pl
 
 # s.day.33
 fa-Arab/standard: {بله}، {کمی} {فارسی} {صحبت} {می\u200cکنم}.
@@ -2419,7 +2437,7 @@ fa-Latn/transcription: {to} {har} {ruz} {be} {dānešgāh} {mí-ravi}
 fa-Arab/standard: {بله}، {من} {دانشجو} {هستم}. {در} {دانشگاه} {درس} {می\u200cخوانم}.
 fa-Arab/standard~vocalized: {بَلِه}، {مَن} {دانِشجو} {هَستَم}. {دَر} {دانِشگاه} {دَرس} {می\u200cخوانَم}.
 fa-Latn/transcription: {bále} {man} {dānešju} {hástam} {dar} {dānešgāh} {dars} {mí-xānam}
-= bale man>4:nsubj daneshju~7:nsubj *budan,pres,1sg dar daneshgah dars-khandan mi,*dars-khandan,pres,1sg
+= bale man>4:nsubj daneshju *budan,pres,1sg dar daneshgah dars-khandan mi,*dars-khandan,pres,1sg
 
 # fa.story.reza-day#5
 fa-Arab/standard: {ناهار} {کجا} {می\u200cخوری}؟
@@ -2791,7 +2809,7 @@ fa-Latn/transcription: {esfahān} {xeyli} {qašang} {ast}
 fa-Arab/standard: {شما} {اهلِ} {کجا} {هستید}؟
 fa-Arab/standard~vocalized: {شُما} {اَهلِ} {کُجا} {هَستید}؟
 fa-Latn/transcription: {šomā} {ahl-e} {kojā} {hástid}
-= shoma~4:nsubj *ahl,ezafe koja *budan,pres,2pl
+= shoma.formal~4:nsubj *ahl,ezafe koja *budan,pres,2pl
 
 # s.city.6
 fa-Arab/standard: {من} {اهلِ} {شیراز} {هستم}.
@@ -3094,7 +3112,7 @@ fa-Latn/transcription: {mā} {dar} {restorān} {hástim}
 fa-Arab/standard: {شما} {در} {رستوران} {هستید}.
 fa-Arab/standard~vocalized: {شُما} {دَر} {رِستُوران} {هَستید}.
 fa-Latn/transcription: {šomā} {dar} {restorān} {hástid}
-= shoma~4:nsubj dar restoran *budan,pres,2pl
+= shoma.formal~4:nsubj dar restoran *budan,pres,2pl
 
 # s.city.53
 fa-Arab/standard: {از} {اینجا} {تا} {بانک}.
@@ -3148,7 +3166,7 @@ fa-Latn/transcription: {man} {mí-pičam}
 fa-Arab/standard: {شما} {کتاب} {را} {می\u200cآورید}.
 fa-Arab/standard~vocalized: {شُما} {کِتاب} {را} {می\u200cآوَرید}.
 fa-Latn/transcription: {šomā} {ketāb} {rā} {mí-āvarid}
-= shoma~4:nsubj ketab~4:obj ra mi,*avardan,pres,2pl
+= shoma.formal~4:nsubj ketab~4:obj ra mi,*avardan,pres,2pl
 
 # s.city.62
 fa-Arab/standard: {تو} {کتاب} {را} {می\u200cآوری}.
@@ -3256,7 +3274,7 @@ fa-Latn/transcription: {mā} {ketāb} {rā} {mí-āvarim}
 fa-Arab/standard: {شما} {می\u200cپیچید}.
 fa-Arab/standard~vocalized: {شُما} {}.
 fa-Latn/transcription: {šomā} {mí-pičid}
-= shoma~2:nsubj mi,*pichidan,pres,2pl
+= shoma.formal~2:nsubj mi,*pichidan,pres,2pl
 
 # s.city.80
 fa-Arab/standard: {ما} {می\u200cپیچیم}.
@@ -3304,7 +3322,7 @@ fa-Latn/transcription: {na} {dah} {daqiqe} {piyāde}
 fa-Arab/standard: {ممنون}! {شما} {اهلِ} {تهران} {هستید}؟
 fa-Arab/standard~vocalized: {مَمنون}! {شُما} {اَهلِ} {تِهران} {هَستید}؟
 fa-Latn/transcription: {mamnun} {šomā} {ahl-e} {tehrān} {hástid}
-= mamnun shoma~5:nsubj *ahl,ezafe tehran *budan,pres,2pl
+= mamnun shoma.formal~5:nsubj *ahl,ezafe tehran *budan,pres,2pl
 
 # fa.story.metro#8
 fa-Arab/standard: {نه}، {من} {اهلِ} {اصفهان} {هستم}. {اصفهان} {خیلی} {قشنگ} {است}!
@@ -3328,7 +3346,7 @@ fa-Latn/transcription: {man} {čāy} {mí-xāham}
 fa-Arab/standard: {شما} {چه} {می\u200cخواهید}؟
 fa-Arab/standard~vocalized: {شُما} {چِه} {می\u200cخواهید}؟
 fa-Latn/transcription: {šomā} {če} {mí-xāhid}
-= shoma~3:nsubj che mi,*khastan,pres,2pl
+= shoma.formal~3:nsubj che mi,*khastan,pres,2pl
 
 # s.shopping.3
 fa-Arab/standard: {یک} {پیراهن} {می\u200cخواهم}.
@@ -3478,7 +3496,7 @@ fa-Latn/transcription: {arzān-tar} {dā́rid}
 fa-Arab/standard: {پول} {را} {به} {شما} {می\u200cدهم}.
 fa-Arab/standard~vocalized: {پول} {را} {بِه} {شُما} {می\u200cدَهَم}.
 fa-Latn/transcription: {pul} {rā} {be} {šomā} {mí-daham}
-= pool~5:obj ra be shoma mi,*dadan,pres,1sg
+= pool~5:obj ra be shoma.formal mi,*dadan,pres,1sg
 
 # s.shopping.28
 fa-Arab/standard: {تخفیف} {می\u200cدهید}؟
@@ -3615,7 +3633,7 @@ fa-Latn/transcription: {kif} {injāst}
 fa-Arab/standard: {شما} {چه} {می\u200cکنید}؟
 fa-Arab/standard~vocalized: {شُما} {چِه} {می\u200cکُنید}؟
 fa-Latn/transcription: {šomā} {če} {mí-konid}
-= shoma~3:nsubj che mi,*kardan,pres,2pl
+= shoma.formal~3:nsubj che mi,*kardan,pres,2pl
 
 # s.shopping.48
 fa-Arab/standard: {تو} {چه} {می\u200cکنی}؟
@@ -3717,7 +3735,7 @@ fa-Latn/transcription: {mā} {pul} {mí-dahim}
 fa-Arab/standard: {شما} {اتاق} {را} {می\u200cبینید}.
 fa-Arab/standard~vocalized: {شُما} {اُتاق} {را} {}.
 fa-Latn/transcription: {šomā} {otāq} {rā} {mí-binid}
-= shoma~4:nsubj otagh~4:obj ra mi,*didan,pres,2pl
+= shoma.formal~4:nsubj otagh~4:obj ra mi,*didan,pres,2pl
 
 # s.shopping.66
 fa-Arab/standard: {آن\u200cها} {پول} {می\u200cدهند}.
@@ -3741,7 +3759,7 @@ fa-Latn/transcription: {āšnā-yi} {ānjā} {ast}
 fa-Arab/standard: {شما} {متروی} {دارید}.
 fa-Arab/standard~vocalized: {شُما} {مِترُوی} {دارید}.
 fa-Latn/transcription: {šomā} {metro-i} {dā́rid}
-= shoma~3:nsubj *metro,indef~3:obj *dashtan,pres,2pl
+= shoma.formal~3:nsubj *metro,indef~3:obj *dashtan,pres,2pl
 
 # s.shopping.70
 fa-Arab/standard: {من} {آشپزخانه\u200cای} {دارم}.
@@ -3843,7 +3861,7 @@ fa-Latn/transcription: {mā} {mí-xāhim} {injā} {bí-yāyim}
 fa-Arab/standard: {شما} {می\u200cخواهید} {کتاب} {را} {بیاورید}.
 fa-Arab/standard~vocalized: {شُما} {می\u200cخواهید} {کِتاب} {را} {بیاوَرید}.
 fa-Latn/transcription: {šomā} {mí-xāhid} {ketāb} {rā} {bí-yāvarid}
-= shoma>2:nsubj mi,*khastan,pres,2pl ketab~5:obj ra subj,*avardan,pres,2pl
+= shoma.formal>2:nsubj mi,*khastan,pres,2pl ketab~5:obj ra subj,*avardan,pres,2pl
 
 # s.shopping.87
 fa-Arab/standard: {تو} {می\u200cخواهی} {نان} {بخوری}.
@@ -3873,7 +3891,7 @@ fa-Latn/transcription: {mā} {mí-xāhim} {ketāb} {rā} {bí-yāvarim}
 fa-Arab/standard: {شما} {پول} {می\u200cدهید}.
 fa-Arab/standard~vocalized: {شُما} {پول} {می\u200cدَهید}.
 fa-Latn/transcription: {šomā} {pul} {mí-dahid}
-= shoma~3:nsubj pool~3:obj mi,*dadan,pres,2pl
+= shoma.formal~3:nsubj pool~3:obj mi,*dadan,pres,2pl
 
 # s.shopping.92
 fa-Arab/standard: {من} {اتاق} {را} {می\u200cبینم}.
@@ -3903,7 +3921,7 @@ fa-Latn/transcription: {to} {panjare-i} {dā́ri}
 fa-Arab/standard: {شما} {آشپزخانه\u200cای} {دارید}.
 fa-Arab/standard~vocalized: {شُما} {آشپَزخانِه\u200cای} {دارید}.
 fa-Latn/transcription: {šomā} {āšpazxāne-i} {dā́rid}
-= shoma~3:nsubj *ashpazkhane,indef~3:obj *dashtan,pres,2pl
+= shoma.formal~3:nsubj *ashpazkhane,indef~3:obj *dashtan,pres,2pl
 
 # s.shopping.97
 fa-Arab/standard: {من} {دقیقه\u200cای} {دارم}.
@@ -3987,7 +4005,7 @@ fa-Latn/transcription: {mā} {lebās} {rā} {mí-šuyim}
 fa-Arab/standard: {شما} {لباس} {را} {می\u200cشویید}.
 fa-Arab/standard~vocalized: {شُما} {لِباس} {را} {}.
 fa-Latn/transcription: {šomā} {lebās} {rā} {mí-šuyid}
-= shoma~4:nsubj lebas~4:obj ra mi,*shostan,pres,2pl
+= shoma.formal~4:nsubj lebas~4:obj ra mi,*shostan,pres,2pl
 
 # s.shopping.111
 fa-Arab/standard: {تو} {آپارتمانی} {داری}.
@@ -3999,7 +4017,7 @@ fa-Latn/transcription: {to} {āpārtemān-i} {dā́ri}
 fa-Arab/standard: {شما} {بانکی} {دارید}.
 fa-Arab/standard~vocalized: {شُما} {} {دارید}.
 fa-Latn/transcription: {šomā} {bānk-i} {dā́rid}
-= shoma~3:nsubj *bank,indef~3:obj *dashtan,pres,2pl
+= shoma.formal~3:nsubj *bank,indef~3:obj *dashtan,pres,2pl
 
 # s.shopping.113
 fa-Arab/standard: {برادری} {آنجا} {است}.
@@ -4287,7 +4305,7 @@ fa-Latn/transcription: {xoš} {āmádid}
 fa-Arab/standard: {به} {شما} {خوش} {گذشت}؟
 fa-Arab/standard~vocalized: {بِه} {شُما} {خُوش} {گُذَشت}؟
 fa-Latn/transcription: {be} {šomā} {xoš} {gozašt}
-= be shoma khosh *gozashtan,past,3sg.zero
+= be shoma.formal khosh *gozashtan,past,3sg.zero
 
 # s.past.34
 fa-Arab/standard: {بله}، {خیلی} {خوش} {گذشت}!
@@ -4377,13 +4395,13 @@ fa-Latn/transcription: {to} {kabāb} {xorde-i}
 fa-Arab/standard: {شما} {این} {فیلم} {را} {دیده\u200cاید}؟
 fa-Arab/standard~vocalized: {شُما} {این} {فیلم} {را} {}؟
 fa-Latn/transcription: {šomā} {in} {film} {rā} {dide-id}
-= shoma~5:nsubj in film~5:obj ra *didan,ptcp,2pl
+= shoma.formal~5:nsubj in film~5:obj ra *didan,ptcp,2pl
 
 # s.past.p8
 fa-Arab/standard: {شما} {به} {تهران} {آمده\u200cاید}؟
 fa-Arab/standard~vocalized: {شُما} {بِه} {تِهران} {}؟
 fa-Latn/transcription: {šomā} {be} {tehrān} {āmade-id}
-= shoma~4:nsubj be tehran~4:obl *amadan,ptcp,2pl
+= shoma.formal~4:nsubj be tehran~4:obl *amadan,ptcp,2pl
 
 # s.past.p9
 fa-Arab/standard: {مریم} {و} {علی} {به} {شمال} {رفته\u200cاند}.
@@ -4449,7 +4467,7 @@ fa-Latn/transcription: {rāhnamā} {ānjā} {ast}
 fa-Arab/standard: {این} {کار} {شما} {را} {شایست}.
 fa-Arab/standard~vocalized: {این} {کار} {شُما} {را} {}.
 fa-Latn/transcription: {in} {kār} {šomā} {rā} {šāyest}
-= in kar shoma ra *shayestan,past,3sg.zero
+= in kar shoma.formal ra *shayestan,past,3sg.zero
 
 # s.past.561
 fa-Arab/standard: {چای} {از} {درد} {کاست}.
@@ -4737,49 +4755,49 @@ fa-Latn/transcription: {man} {ketāb} {rā} {rasā́ndam}
 fa-Arab/standard: {شما} {فارسی} {آموخته\u200cاید}.
 fa-Arab/standard~vocalized: {شُما} {فارسی} {آموختِه\u200cاید}.
 fa-Latn/transcription: {šomā} {fārsi} {āmuxte-id}
-= shoma~3:nsubj farsi~3:obj *amukhtan,ptcp,2pl
+= shoma.formal~3:nsubj farsi~3:obj *amukhtan,ptcp,2pl
 
 # s.past.424
 fa-Arab/standard: {شما} {کتاب} {را} {آورده\u200cاید}.
 fa-Arab/standard~vocalized: {شُما} {کِتاب} {را} {آوَردِه\u200cاید}.
 fa-Latn/transcription: {šomā} {ketāb} {rā} {āvarde-id}
-= shoma~4:nsubj ketab~4:obj ra *avardan,ptcp,2pl
+= shoma.formal~4:nsubj ketab~4:obj ra *avardan,ptcp,2pl
 
 # s.past.425
 fa-Arab/standard: {شما} {پول} {داده\u200cاید}.
 fa-Arab/standard~vocalized: {شُما} {پول} {دادِه\u200cاید}.
 fa-Latn/transcription: {šomā} {pul} {dāde-id}
-= shoma~3:nsubj pool~3:obj *dadan,ptcp,2pl
+= shoma.formal~3:nsubj pool~3:obj *dadan,ptcp,2pl
 
 # s.past.426
 fa-Arab/standard: {شما} {کتاب} {داشته\u200cاید}.
 fa-Arab/standard~vocalized: {شُما} {کِتاب} {داشتِه\u200cاید}.
 fa-Latn/transcription: {šomā} {ketāb} {dāšte-id}
-= shoma~3:nsubj ketab~3:obj *dashtan,ptcp,2pl
+= shoma.formal~3:nsubj ketab~3:obj *dashtan,ptcp,2pl
 
 # s.past.427
 fa-Arab/standard: {شما} {کیف} {را} {گرفته\u200cاید}.
 fa-Arab/standard~vocalized: {شُما} {کیف} {را} {گِرِفتِه\u200cاید}.
 fa-Latn/transcription: {šomā} {kif} {rā} {gerefte-id}
-= shoma~4:nsubj kif~4:obj ra *gereftan,ptcp,2pl
+= shoma.formal~4:nsubj kif~4:obj ra *gereftan,ptcp,2pl
 
 # s.past.428
 fa-Arab/standard: {شما} {فارسی} {آموختید}.
 fa-Arab/standard~vocalized: {شُما} {فارسی} {}.
 fa-Latn/transcription: {šomā} {fārsi} {āmúxtid}
-= shoma~3:nsubj farsi~3:obj *amukhtan,past,2pl
+= shoma.formal~3:nsubj farsi~3:obj *amukhtan,past,2pl
 
 # s.past.429
 fa-Arab/standard: {شما} {دانستید}.
 fa-Arab/standard~vocalized: {شُما} {دانِستید}.
 fa-Latn/transcription: {šomā} {dānéstid}
-= shoma~2:nsubj *danestan,past,2pl
+= shoma.formal~2:nsubj *danestan,past,2pl
 
 # s.past.430
 fa-Arab/standard: {شما} {کیف} {را} {گرفتید}.
 fa-Arab/standard~vocalized: {شُما} {کیف} {را} {گِرِفتید}.
 fa-Latn/transcription: {šomā} {kif} {rā} {geréftid}
-= shoma~4:nsubj kif~4:obj ra *gereftan,past,2pl
+= shoma.formal~4:nsubj kif~4:obj ra *gereftan,past,2pl
 
 # s.past.431
 fa-Arab/standard: {تو} {اینجا} {آمده\u200cای}.
@@ -4947,7 +4965,7 @@ fa-Latn/transcription: {to} {fārsi} {né-mi-āmuzi}
 fa-Arab/standard: {شما} {کیف} {را} {نمی\u200cگیرید}.
 fa-Arab/standard~vocalized: {شُما} {کیف} {را} {نِمی\u200cگیرید}.
 fa-Latn/transcription: {šomā} {kif} {rā} {né-mi-girid}
-= shoma~4:nsubj kif~4:obj ra neg,mi,*gereftan,pres,2pl
+= shoma.formal~4:nsubj kif~4:obj ra neg,mi,*gereftan,pres,2pl
 
 # s.past.460
 fa-Arab/standard: {من} {فارسی} {نیاموختم}.
@@ -4977,7 +4995,7 @@ fa-Latn/transcription: {mā} {otāq} {rā} {ná-didim}
 fa-Arab/standard: {شما} {کیف} {را} {نگرفتید}.
 fa-Arab/standard~vocalized: {شُما} {کیف} {را} {نَگِرِفتید}.
 fa-Latn/transcription: {šomā} {kif} {rā} {ná-gereftid}
-= shoma~4:nsubj kif~4:obj ra neg,*gereftan,past,2pl
+= shoma.formal~4:nsubj kif~4:obj ra neg,*gereftan,past,2pl
 
 # s.past.465
 fa-Arab/standard: {راهنمایان} {آنجا} {هستند}.
@@ -5037,7 +5055,7 @@ fa-Latn/transcription: {ʿaks-at} {injā} {ast}
 fa-Arab/standard: {شما} {کیف} {را} {می\u200cگیرید}.
 fa-Arab/standard~vocalized: {شُما} {کیف} {را} {}.
 fa-Latn/transcription: {šomā} {kif} {rā} {mí-girid}
-= shoma~4:nsubj kif~4:obj ra mi,*gereftan,pres,2pl
+= shoma.formal~4:nsubj kif~4:obj ra mi,*gereftan,pres,2pl
 
 # s.past.475
 fa-Arab/standard: {او} {فارسی} {آموخته} {است}.
@@ -5127,7 +5145,7 @@ fa-Latn/transcription: {mā} {ketāb} {rā} {xā́ndim}
 fa-Arab/standard: {شما} {چای} {خواستید}.
 fa-Arab/standard~vocalized: {شُما} {چای} {}.
 fa-Latn/transcription: {šomā} {čāy} {xā́stid}
-= shoma~3:nsubj chay~3:obj *khastan,past,2pl
+= shoma.formal~3:nsubj chay~3:obj *khastan,past,2pl
 
 # s.past.490
 fa-Arab/standard: {او} {پول} {داد}.
@@ -5151,7 +5169,7 @@ fa-Latn/transcription: {mā} {ketāb} {dā́štim}
 fa-Arab/standard: {شما} {کتاب} {را} {خواندید}.
 fa-Arab/standard~vocalized: {شُما} {کِتاب} {را} {}.
 fa-Latn/transcription: {šomā} {ketāb} {rā} {xā́ndid}
-= shoma~4:nsubj ketab~4:obj ra *khandan,past,2pl
+= shoma.formal~4:nsubj ketab~4:obj ra *khandan,past,2pl
 
 # s.past.494
 fa-Arab/standard: {آن\u200cها} {چای} {خواستند}.
@@ -5181,7 +5199,7 @@ fa-Latn/transcription: {u} {fārsi} {ná-yāmuxt}
 fa-Arab/standard: {شما} {کتاب} {را} {نیاوردید}.
 fa-Arab/standard~vocalized: {شُما} {کِتاب} {را} {نَیاوَردید}.
 fa-Latn/transcription: {šomā} {ketāb} {rā} {ná-yāvardid}
-= shoma~4:nsubj ketab~4:obj ra neg,*avardan,past,2pl
+= shoma.formal~4:nsubj ketab~4:obj ra neg,*avardan,past,2pl
 
 # s.past.499
 fa-Arab/standard: {من} {کتاب} {را} {می\u200cرسانم}.
@@ -5211,7 +5229,7 @@ fa-Latn/transcription: {mā} {mí-xāhim} {ketāb} {rā} {bé-rasānim}
 fa-Arab/standard: {شما} {کتاب} {را} {می\u200cرسانید}.
 fa-Arab/standard~vocalized: {شُما} {کِتاب} {را} {می\u200cرَسانید}.
 fa-Latn/transcription: {šomā} {ketāb} {rā} {mí-rasānid}
-= shoma~4:nsubj ketab~4:obj ra mi,*rasandan,pres,2pl
+= shoma.formal~4:nsubj ketab~4:obj ra mi,*rasandan,pres,2pl
 
 # s.past.504
 fa-Arab/standard: {تو} {می\u200cخواهی} {گل} {بکاری}.
@@ -5235,7 +5253,7 @@ fa-Latn/transcription: {mā} {mí-xāhim} {gol} {bé-kārim}
 fa-Arab/standard: {شما} {گل} {می\u200cکارید}.
 fa-Arab/standard~vocalized: {شُما} {} {}.
 fa-Latn/transcription: {šomā} {gol} {mí-kārid}
-= shoma~3:nsubj gol~3:obj mi,*kashtan,pres,2pl
+= shoma.formal~3:nsubj gol~3:obj mi,*kashtan,pres,2pl
 
 # s.past.508
 fa-Arab/standard: {آن\u200cها} {می\u200cخواهند} {گل} {بکارند}.
@@ -5283,13 +5301,13 @@ fa-Latn/transcription: {mā} {mí-xāhim} {be} {xāne} {bé-resim}
 fa-Arab/standard: {شما} {می\u200cپرسید}.
 fa-Arab/standard~vocalized: {شُما} {می\u200cپُرسید}.
 fa-Latn/transcription: {šomā} {mí-porsid}
-= shoma~2:nsubj mi,*pursidan,pres,2pl
+= shoma.formal~2:nsubj mi,*pursidan,pres,2pl
 
 # s.past.516
 fa-Arab/standard: {شما} {اینجا} {آمده\u200cاید}.
 fa-Arab/standard~vocalized: {شُما} {اینجا} {}.
 fa-Latn/transcription: {šomā} {injā} {āmade-id}
-= shoma~3:nsubj inja *amadan,ptcp,2pl
+= shoma.formal~3:nsubj inja *amadan,ptcp,2pl
 
 # s.past.517
 fa-Arab/standard: {ما} {کیف} {را} {گرفته\u200cایم}.
@@ -5313,7 +5331,7 @@ fa-Latn/transcription: {man} {xābide-am}
 fa-Arab/standard: {شما} {کتاب} {را} {خوانده\u200cاید}.
 fa-Arab/standard~vocalized: {شُما} {کِتاب} {را} {خواندِه\u200cاید}.
 fa-Latn/transcription: {šomā} {ketāb} {rā} {xānde-id}
-= shoma~4:nsubj ketab~4:obj ra *khandan,ptcp,2pl
+= shoma.formal~4:nsubj ketab~4:obj ra *khandan,ptcp,2pl
 
 # s.past.521
 fa-Arab/standard: {تو} {فارسی} {می\u200cآموزی}.
@@ -5457,7 +5475,7 @@ fa-Latn/transcription: {mā} {ketāb} {rā} {xānde-im}
 fa-Arab/standard: {شما} {میوه} {خریده\u200cاید}.
 fa-Arab/standard~vocalized: {شُما} {میوِه} {خَریدِه\u200cاید}.
 fa-Latn/transcription: {šomā} {mive} {xaride-id}
-= shoma~3:nsubj mive~3:obj *kharidan,ptcp,2pl
+= shoma.formal~3:nsubj mive~3:obj *kharidan,ptcp,2pl
 
 # s.past.545
 fa-Arab/standard: {من} {می\u200cخواهم} {فارسی} {بیاموزم}.
@@ -5475,7 +5493,7 @@ fa-Latn/transcription: {mā} {mí-xāhim} {kif} {rā} {bé-girim}
 fa-Arab/standard: {شما} {می\u200cخواهید} {گل} {بکارید}.
 fa-Arab/standard~vocalized: {شُما} {می\u200cخواهید} {} {بِکارید}.
 fa-Latn/transcription: {šomā} {mí-xāhid} {gol} {bé-kārid}
-= shoma>2:nsubj mi,*khastan,pres,2pl gol~4:obj subj,*kashtan,pres,2pl
+= shoma.formal>2:nsubj mi,*khastan,pres,2pl gol~4:obj subj,*kashtan,pres,2pl
 
 # s.past.548
 fa-Arab/standard: {نوروز} {شما} {مبارک}!
@@ -5541,7 +5559,7 @@ fa-Latn/transcription: {rāhnamāiān} {fārsi} {mí-dānand}
 fa-Arab/standard: {این} {کار} {شما} {را} {می\u200cشاید}.
 fa-Arab/standard~vocalized: {این} {کار} {شُما} {را} {می\u200cشایَد}.
 fa-Latn/transcription: {in} {kār} {šomā} {rā} {mí-šāyad}
-= in kar shoma ra mi,*shayestan,pres,3sg
+= in kar shoma.formal ra mi,*shayestan,pres,3sg
 
 # s.past.559
 fa-Arab/standard: {این} {کار} {تو} {را} {نمی\u200cشاید}.
@@ -5781,7 +5799,7 @@ fa-Latn/transcription: {išān} {xaste} {hástand}
 fa-Arab/standard: {شما} {شاد} {هستید}؟
 fa-Arab/standard~vocalized: {شُما} {شاد} {هَستید}؟
 fa-Latn/transcription: {šomā} {šād} {hástid}
-= shoma~3:nsubj shad *budan,pres,2pl
+= shoma.formal~3:nsubj shad *budan,pres,2pl
 
 # s.cf01.22
 fa-Arab/standard: {کاوه} {و} {نسرین} {شاد} {هستند}.
@@ -5823,7 +5841,7 @@ fa-Latn/transcription: {mā} {xaste} {nístim} {šād} {hástim}
 fa-Arab/standard: {شما} {مرد} {نیستید}.
 fa-Arab/standard~vocalized: {شُما} {مَرد} {نیستید}.
 fa-Latn/transcription: {šomā} {mard} {nístid}
-= shoma~3:nsubj mard neg,*budan,pres,2pl
+= shoma.formal~3:nsubj mard neg,*budan,pres,2pl
 
 # s.cf01.29
 fa-Arab/standard: {آن\u200cها} {خسته} {نیستند}.
@@ -5836,6 +5854,12 @@ fa-Arab/standard: {این} {زن} {نسرین} {نیست}.
 fa-Arab/standard~vocalized: {این} {زَن} {نَسرین} {نیست}.
 fa-Latn/transcription: {in} {zan} {nasrin} {nist}
 = in zan nasrin neg,*budan,pres,3sg.zero
+
+# s.cf01.31
+fa-Arab/standard: {شما} {شاد} {نیستید}.
+fa-Arab/standard~vocalized: {شُما} {شاد} {نیستید}.
+fa-Latn/transcription: {šomā} {šād} {nístid}
+= shoma~3:nsubj shad neg,*budan,pres,2pl
 
 # s.cf02.1
 fa-Arab/standard: {کاوه} {اینجاست}.
@@ -5918,7 +5942,7 @@ fa-Latn/transcription: {čerā} {xaste} {hásti}
 fa-Arab/standard: {شما} {چطور} {هستید}؟
 fa-Arab/standard~vocalized: {شُما} {چِطُور} {هَستید}؟
 fa-Latn/transcription: {šomā} {četor} {hástid}
-= shoma~3:nsubj chetor *budan,pres,2pl
+= shoma.formal~3:nsubj chetor *budan,pres,2pl
 
 # s.cf02.15
 fa-Arab/standard: {آیا} {او} {شاد} {است}؟
@@ -6002,6 +6026,18 @@ fa-Arab/standard~vocalized: {این} {زَن} {کیست}؟
 fa-Latn/transcription: {in} {zan} {kist}
 = in zan kist
 
+# s.cf02.31
+fa-Arab/standard: {شما} {اینجا} {هستید}.
+fa-Arab/standard~vocalized: {شُما} {اینجا} {هَستید}.
+fa-Latn/transcription: {šomā} {injā} {hástid}
+= shoma~3:nsubj inja *budan,pres,2pl
+
+# s.cf02.32
+fa-Arab/standard: {شما} {چرا} {اینجا} {هستید}؟
+fa-Arab/standard~vocalized: {شُما} {چِرا} {اینجا} {هَستید}؟
+fa-Latn/transcription: {šomā} {čerā} {injā} {hástid}
+= shoma~4:nsubj chera inja *budan,pres,2pl
+
 # s.cf03.1
 fa-Arab/standard: {کلیدِ} {من}
 fa-Arab/standard~vocalized: {کِلیدِ} {مَن}
@@ -6030,7 +6066,7 @@ fa-Latn/transcription: {nāme-ye} {mā} {kojāst}
 fa-Arab/standard: {صدای} {شما}
 fa-Arab/standard~vocalized: {صِدای} {شُما}
 fa-Latn/transcription: {sedā-ye} {šomā}
-= *seda,ezafe shoma
+= *seda,ezafe shoma.formal
 
 # s.cf03.6
 fa-Arab/standard: {این} {صدای} {کاوه} {است}.
@@ -6413,7 +6449,7 @@ fa-Latn/transcription: {in} {nāme} {az} {kāve} {ast}
 fa-Arab/standard: {شما} {از} {کجا} {هستید}؟
 fa-Arab/standard~vocalized: {شُما} {اَز} {کُجا} {هَستید}؟
 fa-Latn/transcription: {šomā} {az} {kojā} {hástid}
-= shoma~4:nsubj az koja *budan,pres,2pl
+= shoma.formal~4:nsubj az koja *budan,pres,2pl
 
 # s.cf05.13
 fa-Arab/standard: {نسرین} {با} {کاوه} {است}.
@@ -6539,7 +6575,7 @@ fa-Latn/transcription: {man} {mí-dānam}
 fa-Arab/standard: {شما} {می\u200cدانید}؟
 fa-Arab/standard~vocalized: {شُما} {می\u200cدانید}؟
 fa-Latn/transcription: {šomā} {mí-dānid}
-= shoma~2:nsubj mi,*danestan,pres,2pl
+= shoma.formal~2:nsubj mi,*danestan,pres,2pl
 
 # s.cf06.8
 fa-Arab/standard: {نسرین} {می\u200cداند}.
@@ -6647,7 +6683,7 @@ fa-Latn/transcription: {alān} {nāme} {mí-nevisam}
 fa-Arab/standard: {شما} {کی} {به} {او} {می\u200cگویید}؟
 fa-Arab/standard~vocalized: {شُما} {کِی} {بِه} {او} {می\u200cگویید}؟
 fa-Latn/transcription: {šomā} {key} {be} {u} {mí-guyid}
-= shoma~5:nsubj key be u mi,*goftan,pres,2pl
+= shoma.formal~5:nsubj key be u mi,*goftan,pres,2pl
 
 # s.cf06.26
 fa-Arab/standard: {الان} {می\u200cدانم}.
@@ -6767,7 +6803,7 @@ fa-Latn/transcription: {man} {bāyad} {be} {kāve} {bé-guyam}
 fa-Arab/standard: {شما} {باید} {نامه} {بنویسید}.
 fa-Arab/standard~vocalized: {شُما} {بایَد} {نامِه} {بِنِویسید}.
 fa-Latn/transcription: {šomā} {bāyad} {nāme} {bé-nevisid}
-= shoma~4:nsubj bayad name~4:obj subj,*neveshtan,pres,2pl
+= shoma.formal~4:nsubj bayad name~4:obj subj,*neveshtan,pres,2pl
 
 # s.cf07.17
 fa-Arab/standard: {کاوه} {باید} {بداند}.
@@ -6875,7 +6911,7 @@ fa-Latn/transcription: {man} {jaʿbe-i} {dā́ram}
 fa-Arab/standard: {شما} {کلیدی} {دارید}.
 fa-Arab/standard~vocalized: {شُما} {کِلیدی} {دارید}.
 fa-Latn/transcription: {šomā} {kelid-i} {dā́rid}
-= shoma~3:nsubj *kelid,indef~3:obj *dashtan,pres,2pl
+= shoma.formal~3:nsubj *kelid,indef~3:obj *dashtan,pres,2pl
 
 # s.cf08.1
 fa-Arab/standard: {من} {نامه} {نوشتم}.
@@ -7541,7 +7577,7 @@ fa-Latn/transcription: {man} {nāme} {nevešte-am}
 fa-Arab/standard: {شما} {از} {کاوه} {پرسیده\u200cاید}؟
 fa-Arab/standard~vocalized: {شُما} {اَز} {کاوِه} {پُرسیدِه\u200cاید}؟
 fa-Latn/transcription: {šomā} {az} {kāve} {porside-id}
-= shoma~4:nsubj az kaveh~4:iobj *pursidan,ptcp,2pl
+= shoma.formal~4:nsubj az kaveh~4:iobj *pursidan,ptcp,2pl
 
 # s.cf11.6
 fa-Arab/standard: {ما} {نامه\u200cها} {را} {نوشته\u200cایم}.
@@ -7685,7 +7721,7 @@ fa-Latn/transcription: {man} {porside-am}
 fa-Arab/standard: {شما} {نامه} {را} {نوشته\u200cاید}.
 fa-Arab/standard~vocalized: {شُما} {نامِه} {را} {نِوِشتِه\u200cاید}.
 fa-Latn/transcription: {šomā} {nāme} {rā} {nevešte-id}
-= shoma~4:nsubj name~4:obj ra *neveshtan,ptcp,2pl
+= shoma.formal~4:nsubj name~4:obj ra *neveshtan,ptcp,2pl
 
 # s.cf11.27
 fa-Arab/standard: {تو} {پرسیده\u200cای}.
@@ -7703,7 +7739,7 @@ fa-Latn/transcription: {ān-hā} {porside-and}
 fa-Arab/standard: {شما} {پرسیده\u200cاید}.
 fa-Arab/standard~vocalized: {شُما} {پُرسیدِه\u200cاید}.
 fa-Latn/transcription: {šomā} {porside-id}
-= shoma~2:nsubj *pursidan,ptcp,2pl
+= shoma.formal~2:nsubj *pursidan,ptcp,2pl
 
 # s.cv01.1
 fa-Arab/standard: {پدرم} {مهربان} {است}.
@@ -8021,7 +8057,7 @@ fa-Latn/transcription: {barādar-e} {ʿali} {ānjā} {ast}
 fa-Arab/standard: {شما} {صدایی} {دارید}.
 fa-Arab/standard~vocalized: {شُما} {صِدایی} {دارید}.
 fa-Latn/transcription: {šomā} {sedā-yi} {dā́rid}
-= shoma~3:nsubj *seda,indef~3:obj *dashtan,pres,2pl
+= shoma.formal~3:nsubj *seda,indef~3:obj *dashtan,pres,2pl
 
 # s.cv01.47
 fa-Arab/standard: {بچه\u200cای} {اینجا} {است}.
@@ -8435,7 +8471,7 @@ fa-Latn/transcription: {in} {restorān} {kabāb-e} {xub-i} {dā́rad}
 fa-Arab/standard: {بفرمایید}، {این} {کبابِ} {شما}.
 fa-Arab/standard~vocalized: {بِفَرمایید}، {این} {کَبابِ} {شُما}.
 fa-Latn/transcription: {béfarmāyid} {in} {kabāb-e} {šomā}
-= befarmayid in *kabab,ezafe shoma
+= befarmayid in *kabab,ezafe shoma.formal
 
 # s.cv02.24
 fa-Arab/standard: {من} {کباب} {و} {یک} {چای} {می\u200cخواهم}.
@@ -8554,7 +8590,7 @@ fa-Latn/transcription: {man} {nān} {xorde-am}
 fa-Arab/standard: {شما} {نان} {خورده\u200cاید}.
 fa-Arab/standard~vocalized: {شُما} {نان} {خُوردِه\u200cاید}.
 fa-Latn/transcription: {šomā} {nān} {xorde-id}
-= shoma~3:nsubj nan~3:obj *khordan,ptcp,2pl
+= shoma.formal~3:nsubj nan~3:obj *khordan,ptcp,2pl
 
 # s.cv02.41
 fa-Arab/standard: {تو} {میوه} {خریده\u200cای}.
@@ -8710,7 +8746,7 @@ fa-Latn/transcription: {u} {čāy} {xāst}
 fa-Arab/standard: {شما} {نان} {می\u200cخورید}.
 fa-Arab/standard~vocalized: {شُما} {نان} {می\u200cخُورید}.
 fa-Latn/transcription: {šomā} {nān} {mí-xorid}
-= shoma~3:nsubj nan~3:obj mi,*khordan,pres,2pl
+= shoma.formal~3:nsubj nan~3:obj mi,*khordan,pres,2pl
 
 # s.cv02.67
 fa-Arab/standard: {من} {میوه} {می\u200cخرم}.
@@ -8746,7 +8782,7 @@ fa-Latn/transcription: {mā} {mí-xāhim} {mive} {bé-xarim}
 fa-Arab/standard: {شما} {میوه} {می\u200cخرید}.
 fa-Arab/standard~vocalized: {شُما} {میوِه} {می\u200cخَرید}.
 fa-Latn/transcription: {šomā} {mive} {mí-xarid}
-= shoma~3:nsubj mive~3:obj mi,*kharidan,pres,2pl
+= shoma.formal~3:nsubj mive~3:obj mi,*kharidan,pres,2pl
 
 # s.cv02.73
 fa-Arab/standard: {ما} {میوه} {می\u200cخریم}.
@@ -8782,7 +8818,7 @@ fa-Latn/transcription: {mā} {nān} {mí-xorim}
 fa-Arab/standard: {شما} {می\u200cخواهید} {میوه} {بخرید}.
 fa-Arab/standard~vocalized: {شُما} {می\u200cخواهید} {میوِه} {}.
 fa-Latn/transcription: {šomā} {mí-xāhid} {mive} {bé-xarid}
-= shoma>2:nsubj mi,*khastan,pres,2pl mive~4:obj subj,*kharidan,pres,2pl
+= shoma.formal>2:nsubj mi,*khastan,pres,2pl mive~4:obj subj,*kharidan,pres,2pl
 
 # fa.story.cv02#0
 fa-Arab/standard: {نسرین}، {ناهار} {چه} {می\u200cخواهی}؟
@@ -8830,7 +8866,7 @@ fa-Latn/transcription: {ān-hā} {dar} {yek} {āpārtemān-e} {kučak} {zendegi}
 fa-Arab/standard: {شما} {کجا} {زندگی} {می\u200cکنید}؟
 fa-Arab/standard~vocalized: {شُما} {کُجا} {زِندِگی} {می\u200cکُنید}؟
 fa-Latn/transcription: {šomā} {kojā} {zendegi} {mí-konid}
-= shoma~4:nsubj koja zendegi~4:obj mi,*kardan,pres,2pl
+= shoma.formal~4:nsubj koja zendegi~4:obj mi,*kardan,pres,2pl
 
 # s.cv03.4
 fa-Arab/standard: {خانهٔ} {پدرم} {قدیمی} {است}.
@@ -9400,7 +9436,7 @@ fa-Latn/transcription: {mā} {sizdah} {miz} {dā́rim}
 fa-Arab/standard: {شما} {می\u200cتوانید} {اینجا} {بمانید}.
 fa-Arab/standard~vocalized: {شُما} {می\u200cتَوانید} {اینجا} {بِمانید}.
 fa-Latn/transcription: {šomā} {mí-tavānid} {injā} {bé-mānid}
-= shoma>2:nsubj mi,*tavanestan,pres,2pl inja subj,*mandan,pres,2pl
+= shoma.formal>2:nsubj mi,*tavanestan,pres,2pl inja subj,*mandan,pres,2pl
 
 # s.cv03.99
 fa-Arab/standard: {تو} {در} {اتاق} {هستی}.
@@ -9472,19 +9508,19 @@ fa-Latn/transcription: {man} {injā} {mí-mānam}
 fa-Arab/standard: {شما} {خوابیده\u200cاید}.
 fa-Arab/standard~vocalized: {شُما} {خوابیدِه\u200cاید}.
 fa-Latn/transcription: {šomā} {xābide-id}
-= shoma~2:nsubj *khabidan,ptcp,2pl
+= shoma.formal~2:nsubj *khabidan,ptcp,2pl
 
 # s.cv03.111
 fa-Arab/standard: {شما} {اینجا} {مانده\u200cاید}.
 fa-Arab/standard~vocalized: {شُما} {اینجا} {ماندِه\u200cاید}.
 fa-Latn/transcription: {šomā} {injā} {mānde-id}
-= shoma~3:nsubj inja *mandan,ptcp,2pl
+= shoma.formal~3:nsubj inja *mandan,ptcp,2pl
 
 # s.cv03.112
 fa-Arab/standard: {شما} {خوابیدید}.
 fa-Arab/standard~vocalized: {شُما} {}.
 fa-Latn/transcription: {šomā} {xābídid}
-= shoma~2:nsubj *khabidan,past,2pl
+= shoma.formal~2:nsubj *khabidan,past,2pl
 
 # s.cv03.113
 fa-Arab/standard: {تو} {اینجا} {مانده\u200cای}.
@@ -9998,13 +10034,13 @@ fa-Latn/transcription: {šāyad} {tāksi} {dir} {ast}
 fa-Arab/standard: {شما} {در} {بانک} {هستید}.
 fa-Arab/standard~vocalized: {شُما} {دَر} {بانک} {هَستید}.
 fa-Latn/transcription: {šomā} {dar} {bānk} {hástid}
-= shoma~4:nsubj dar bank *budan,pres,2pl
+= shoma.formal~4:nsubj dar bank *budan,pres,2pl
 
 # s.cv04.60
 fa-Arab/standard: {شما} {در} {پارک} {هستید}.
 fa-Arab/standard~vocalized: {شُما} {دَر} {پارک} {هَستید}.
 fa-Latn/transcription: {šomā} {dar} {pārk} {hástid}
-= shoma~4:nsubj dar park *budan,pres,2pl
+= shoma.formal~4:nsubj dar park *budan,pres,2pl
 
 # s.cv04.61
 fa-Arab/standard: {از} {اینجا} {تا} {مغازه}.
@@ -10166,7 +10202,7 @@ fa-Latn/transcription: {mā} {pičídim}
 fa-Arab/standard: {شما} {پیچیدید}.
 fa-Arab/standard~vocalized: {شُما} {}.
 fa-Latn/transcription: {šomā} {pičídid}
-= shoma~2:nsubj *pichidan,past,2pl
+= shoma.formal~2:nsubj *pichidan,past,2pl
 
 # s.cv04.88
 fa-Arab/standard: {تو} {می\u200cخواهی} {اینجا} {بیایی}.
@@ -10178,13 +10214,13 @@ fa-Latn/transcription: {to} {mí-xāhi} {injā} {bí-yāyi}
 fa-Arab/standard: {شما} {می\u200cخواهید} {اینجا} {بیایید}.
 fa-Arab/standard~vocalized: {شُما} {می\u200cخواهید} {اینجا} {}.
 fa-Latn/transcription: {šomā} {mí-xāhid} {injā} {bí-yāyid}
-= shoma>2:nsubj mi,*khastan,pres,2pl inja subj,*amadan,pres,2pl
+= shoma.formal>2:nsubj mi,*khastan,pres,2pl inja subj,*amadan,pres,2pl
 
 # s.cv04.90
 fa-Arab/standard: {شما} {اینجا} {می\u200cآیید}.
 fa-Arab/standard~vocalized: {شُما} {اینجا} {می\u200cآیید}.
 fa-Latn/transcription: {šomā} {injā} {mí-āyid}
-= shoma~3:nsubj inja mi,*amadan,pres,2pl
+= shoma.formal~3:nsubj inja mi,*amadan,pres,2pl
 
 # s.cv04.91
 fa-Arab/standard: {آن\u200cها} {می\u200cخواهند} {اینجا} {بیایند}.
@@ -10196,7 +10232,7 @@ fa-Latn/transcription: {ān-hā} {mí-xāhand} {injā} {bí-yāyand}
 fa-Arab/standard: {شما} {آنجا} {می\u200cروید}.
 fa-Arab/standard~vocalized: {شُما} {آنجا} {}.
 fa-Latn/transcription: {šomā} {ānjā} {mí-ravid}
-= shoma~3:nsubj anja mi,*raftan,pres,2pl
+= shoma.formal~3:nsubj anja mi,*raftan,pres,2pl
 
 # s.cv04.93
 fa-Arab/standard: {او} {اینجا} {می\u200cآید}.
@@ -10507,7 +10543,7 @@ fa-Latn/transcription: {šanbe-ye} {gozašte} {mā} {be} {pārk} {ráftim}
 fa-Arab/standard: {شما} {هفته\u200cای} {دارید}.
 fa-Arab/standard~vocalized: {شُما} {هَفتِه\u200cای} {دارید}.
 fa-Latn/transcription: {šomā} {hafte-i} {dā́rid}
-= shoma~3:nsubj *hafte,indef~3:obj *dashtan,pres,2pl
+= shoma.formal~3:nsubj *hafte,indef~3:obj *dashtan,pres,2pl
 
 # s.cv05.35
 fa-Arab/standard: {دقیقه\u200cمان} {آنجا} {است}.
@@ -10555,7 +10591,7 @@ fa-Latn/transcription: {u} {injā} {ná-yāmad}
 fa-Arab/standard: {شما} {اینجا} {نیامدید}.
 fa-Arab/standard~vocalized: {شُما} {اینجا} {نَیامَدید}.
 fa-Latn/transcription: {šomā} {injā} {ná-yāmadid}
-= shoma~3:nsubj inja neg,*amadan,past,2pl
+= shoma.formal~3:nsubj inja neg,*amadan,past,2pl
 
 # s.cv05.43
 fa-Arab/standard: {دقیقه\u200cها} {اینجا} {هستند}.
@@ -10603,7 +10639,7 @@ fa-Latn/transcription: {bále} {fardā} {sāʿat-e} {dah} {mí-āyam}
 fa-Arab/standard: {شما} {چه} {کار} {می\u200cکنید}؟
 fa-Arab/standard~vocalized: {شُما} {چِه} {کار} {می\u200cکُنید}؟
 fa-Latn/transcription: {šomā} {če} {kār} {mí-konid}
-= shoma che kar-kardan mi,*kar-kardan,pres,2pl
+= shoma.formal che kar-kardan mi,*kar-kardan,pres,2pl
 
 # s.cv06.2
 fa-Arab/standard: {من} {پزشک} {هستم}.
@@ -11364,7 +11400,7 @@ fa-Latn/transcription: {man} {šānzdah} {xodkār} {dā́ram}
 fa-Arab/standard: {شما} {در} {مدرسه} {هستید}.
 fa-Arab/standard~vocalized: {شُما} {دَر} {مَدرِسِه} {هَستید}.
 fa-Latn/transcription: {šomā} {dar} {madrese} {hástid}
-= shoma~4:nsubj dar madrese *budan,pres,2pl
+= shoma.formal~4:nsubj dar madrese *budan,pres,2pl
 
 # s.cv06.131
 fa-Arab/standard: {سیصد} {دفتر} {در} {اتاق} {است}.
@@ -11454,13 +11490,13 @@ fa-Latn/transcription: {man} {ketāb} {rā} {xānde-am}
 fa-Arab/standard: {شما} {کتاب} {را} {آوردید}.
 fa-Arab/standard~vocalized: {شُما} {کِتاب} {را} {آوَردید}.
 fa-Latn/transcription: {šomā} {ketāb} {rā} {āvárdid}
-= shoma~4:nsubj ketab~4:obj ra *avardan,past,2pl
+= shoma.formal~4:nsubj ketab~4:obj ra *avardan,past,2pl
 
 # s.cv06.146
 fa-Arab/standard: {شما} {کتاب} {را} {می\u200cخوانید}.
 fa-Arab/standard~vocalized: {شُما} {کِتاب} {را} {}.
 fa-Latn/transcription: {šomā} {ketāb} {rā} {mí-xānid}
-= shoma~4:nsubj ketab~4:obj ra mi,*khandan,pres,2pl
+= shoma.formal~4:nsubj ketab~4:obj ra mi,*khandan,pres,2pl
 
 # s.cv06.147
 fa-Arab/standard: {تو} {کتاب} {را} {خوانده\u200cای}.
@@ -11520,7 +11556,7 @@ fa-Latn/transcription: {man} {ketāb} {dā́štam}
 fa-Arab/standard: {شما} {کتاب} {داشتید}.
 fa-Arab/standard~vocalized: {شُما} {کِتاب} {}.
 fa-Latn/transcription: {šomā} {ketāb} {dā́štid}
-= shoma~3:nsubj ketab~3:obj *dashtan,past,2pl
+= shoma.formal~3:nsubj ketab~3:obj *dashtan,past,2pl
 
 # s.cv06.157
 fa-Arab/standard: {تو} {کتاب} {داشتی}.
@@ -11640,7 +11676,7 @@ fa-Latn/transcription: {daftar-hā} {ānjā} {hástand}
 fa-Arab/standard: {شما} {می\u200cخواهید} {کتاب} {را} {بخوانید}.
 fa-Arab/standard~vocalized: {شُما} {می\u200cخواهید} {کِتاب} {را} {بِخوانید}.
 fa-Latn/transcription: {šomā} {mí-xāhid} {ketāb} {rā} {bé-xānid}
-= shoma>2:nsubj mi,*khastan,pres,2pl ketab~5:obj ra subj,*khandan,pres,2pl
+= shoma.formal>2:nsubj mi,*khastan,pres,2pl ketab~5:obj ra subj,*khandan,pres,2pl
 
 # s.cv06.177
 fa-Arab/standard: {این} {آسان\u200cترین} {درس} {است}.
@@ -12143,7 +12179,7 @@ fa-Latn/transcription: {ān-hā} {kif} {rā} {xā́hand} {gereft}
 fa-Arab/standard: {شما} {پول} {خواهید} {داد}.
 fa-Arab/standard~vocalized: {شُما} {پول} {خواهید} {}.
 fa-Latn/transcription: {šomā} {pul} {xā́hid} {dād}
-= shoma~3:nsubj pool~3:obj *khastan,pres,2pl *dadan,inf.short
+= shoma.formal~3:nsubj pool~3:obj *khastan,pres,2pl *dadan,inf.short
 
 # s.cv07.81
 fa-Arab/standard: {من} {کیف} {را} {خواهم} {گرفت}.
@@ -12293,7 +12329,7 @@ fa-Latn/transcription: {daryā} {xeyli} {qašang} {bud}
 fa-Arab/standard: {شما} {به} {شیراز} {رفته\u200cاید}؟
 fa-Arab/standard~vocalized: {شُما} {بِه} {شیراز} {رَفتِه\u200cاید}؟
 fa-Latn/transcription: {šomā} {be} {širāz} {rafte-id}
-= shoma~4:nsubj be shiraz~4:obl *raftan,ptcp,2pl
+= shoma.formal~4:nsubj be shiraz~4:obl *raftan,ptcp,2pl
 
 # s.cv08.14
 fa-Arab/standard: {من} {به} {اصفهان} {خواهم} {رفت}.
@@ -12419,19 +12455,19 @@ fa-Latn/transcription: {man} {be} {xāne} {resídam}
 fa-Arab/standard: {شما} {گل} {کاشته\u200cاید}.
 fa-Arab/standard~vocalized: {شُما} {} {کاشتِه\u200cاید}.
 fa-Latn/transcription: {šomā} {gol} {kāšte-id}
-= shoma~3:nsubj gol~3:obj *kashtan,ptcp,2pl
+= shoma.formal~3:nsubj gol~3:obj *kashtan,ptcp,2pl
 
 # s.cv08.142
 fa-Arab/standard: {شما} {فارسی} {می\u200cآموزید}.
 fa-Arab/standard~vocalized: {شُما} {فارسی} {}.
 fa-Latn/transcription: {šomā} {fārsi} {mí-āmuzid}
-= shoma~3:nsubj farsi~3:obj mi,*amukhtan,pres,2pl
+= shoma.formal~3:nsubj farsi~3:obj mi,*amukhtan,pres,2pl
 
 # s.cv08.143
 fa-Arab/standard: {شما} {گل} {کاشتید}.
 fa-Arab/standard~vocalized: {شُما} {} {}.
 fa-Latn/transcription: {šomā} {gol} {kā́štid}
-= shoma~3:nsubj gol~3:obj *kashtan,past,2pl
+= shoma.formal~3:nsubj gol~3:obj *kashtan,past,2pl
 
 # s.cv08.144
 fa-Arab/standard: {تو} {گل} {کاشتی}.
@@ -12497,7 +12533,7 @@ fa-Latn/transcription: {to} {fārsi} {ná-yāmuxti}
 fa-Arab/standard: {شما} {گل} {نکاشتید}.
 fa-Arab/standard~vocalized: {شُما} {} {نَکاشتید}.
 fa-Latn/transcription: {šomā} {gol} {ná-kāštid}
-= shoma~3:nsubj gol~3:obj neg,*kashtan,past,2pl
+= shoma.formal~3:nsubj gol~3:obj neg,*kashtan,past,2pl
 
 # s.cv08.156
 fa-Arab/standard: {راهنمایمان} {آنجا} {است}.
@@ -12659,7 +12695,7 @@ fa-Latn/transcription: {u} {be} {xāne} {mí-resad}
 fa-Arab/standard: {شما} {به} {خانه} {می\u200cرسید}.
 fa-Arab/standard~vocalized: {شُما} {بِه} {خانِه} {می\u200cرِسید}.
 fa-Latn/transcription: {šomā} {be} {xāne} {mí-resid}
-= shoma~4:nsubj be khane~4:obl mi,*rasidan,pres,2pl
+= shoma.formal~4:nsubj be khane~4:obl mi,*rasidan,pres,2pl
 
 # s.cv08.183
 fa-Arab/standard: {آن\u200cها} {می\u200cخواهند} {به} {خانه} {برسند}.
@@ -12683,7 +12719,7 @@ fa-Latn/transcription: {u} {fārsi} {xā́had} {āmuxt}
 fa-Arab/standard: {شما} {کتاب} {را} {رسانده\u200cاید}.
 fa-Arab/standard~vocalized: {شُما} {کِتاب} {را} {رَساندِه\u200cاید}.
 fa-Latn/transcription: {šomā} {ketāb} {rā} {rasānde-id}
-= shoma~4:nsubj ketab~4:obj ra *rasandan,ptcp,2pl
+= shoma.formal~4:nsubj ketab~4:obj ra *rasandan,ptcp,2pl
 
 # s.cv08.187
 fa-Arab/standard: {آن\u200cها} {به} {خانه} {رسیده\u200cاند}.
@@ -12719,13 +12755,13 @@ fa-Latn/transcription: {to} {ketāb} {rā} {mí-rasāni}
 fa-Arab/standard: {شما} {دریایی} {دارید}.
 fa-Arab/standard~vocalized: {شُما} {دَریایی} {دارید}.
 fa-Latn/transcription: {šomā} {daryā-yi} {dā́rid}
-= shoma~3:nsubj *darya,indef~3:obj *dashtan,pres,2pl
+= shoma.formal~3:nsubj *darya,indef~3:obj *dashtan,pres,2pl
 
 # s.cv08.193
 fa-Arab/standard: {شما} {گلی} {دارید}.
 fa-Arab/standard~vocalized: {شُما} {گُلی} {دارید}.
 fa-Latn/transcription: {šomā} {gol-i} {dā́rid}
-= shoma~3:nsubj *gol,indef~3:obj *dashtan,pres,2pl
+= shoma.formal~3:nsubj *gol,indef~3:obj *dashtan,pres,2pl
 
 # s.cv08.194
 fa-Arab/standard: {ما} {کتاب} {را} {می\u200cرسانیم}.
@@ -12755,7 +12791,7 @@ fa-Latn/transcription: {mā} {ketāb} {rā} {rasānde-im}
 fa-Arab/standard: {شما} {به} {خانه} {رسیده\u200cاید}.
 fa-Arab/standard~vocalized: {شُما} {بِه} {خانِه} {رِسیدِه\u200cاید}.
 fa-Latn/transcription: {šomā} {be} {xāne} {reside-id}
-= shoma~4:nsubj be khane~4:obl *rasidan,ptcp,2pl
+= shoma.formal~4:nsubj be khane~4:obl *rasidan,ptcp,2pl
 
 # s.cv08.199
 fa-Arab/standard: {تو} {کتاب} {را} {رسانده\u200cای}.
@@ -12803,7 +12839,7 @@ fa-Latn/transcription: {injā} {bé-farmāyid}
 fa-Arab/standard: {شما} {چه} {می\u200cفرمایید}؟
 fa-Arab/standard~vocalized: {شُما} {چِه} {می\u200cفَرمایید}؟
 fa-Latn/transcription: {šomā} {če} {mí-farmāyid}
-= shoma~3:nsubj che mi,*farmudan,pres,2pl
+= shoma.formal~3:nsubj che mi,*farmudan,pres,2pl
 
 # s.cv08.207
 fa-Arab/standard: {غذا} {بفرمایید}.
@@ -12851,7 +12887,7 @@ fa-Latn/transcription: {rāhnamāiān} {āmádand}
 fa-Arab/standard: {آن} {کار} {شما} {را} {نمی\u200cشاید}.
 fa-Arab/standard~vocalized: {آن} {کار} {شُما} {را} {نِمی\u200cشایَد}.
 fa-Latn/transcription: {ān} {kār} {šomā} {rā} {né-mi-šāyad}
-= an kar shoma ra neg,mi,*shayestan,pres,3sg
+= an kar shoma.formal ra neg,mi,*shayestan,pres,3sg
 
 # s.cv08.217
 fa-Arab/standard: {این} {کار} {او} {را} {می\u200cشاید}.

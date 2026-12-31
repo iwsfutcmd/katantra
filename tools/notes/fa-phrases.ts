@@ -77,7 +77,8 @@ const SUBJECTS = [
   ["to", "you (one, familiar)"],
   ["u", "he, she"],
   ["ma", "we"],
-  ["shoma", "you (polite, or several)"],
+  ["shoma", "you (several people)"],
+  ["shoma.formal", "you (one person, politely)"],
   ["ishan", "they (polite: he, she)"],
   ["*bachche", "the child"],
   ["*bachche,pl", "the children"],
@@ -113,6 +114,23 @@ for (const [key, title, head] of HEADS) {
     out += `| ${name(s)} | ${gloss} | ${r.text} | ${how(r.words?.[1])} |\n`;
   }
 }
+out += `
+## A noun said of its subject
+
+Two lexemes شما, said and written alike (#10): \`shoma\` to several people, \`shoma.formal\` to one politely. Both take the plural
+verb. A noun said of the polite one is singular (Yousef 2018, p. 185); of any other subject the rules leave its number open.
+It is stated on its token (\`xcomp\` of the copula, whose subject it reads: \`controller\`).
+
+| | the phrase |
+|---|---|
+`;
+const PREDICATES = [
+  ["polite", "shoma.formal>3:nsubj *daneshju>3:xcomp *budan,pres,2pl", "to one person politely: a singular noun"],
+  ["refused/polite-plural", "shoma.formal>3:nsubj *daneshju,pl>3:xcomp *budan,pres,2pl", "refused: the polite شما, one person, with a plural noun"],
+  ["several", "shoma>3:nsubj *daneshju>3:xcomp *budan,pres,2pl", "to several people: the noun with no plural ending"],
+  ["several-plural", "shoma>3:nsubj *daneshju,pl>3:xcomp *budan,pres,2pl", "to several people: a plural noun"],
+] as const;
+for (const [key, spec, why] of PREDICATES) out += `| ${why} | ${phrase(`predicate/${key}`, spec).text} |\n`;
 out += `\n## What the rules refuse\n\n| | |\n|---|---|\n`;
 const refused = [
   ["after", "*raftan,past,1sg man>1:nsubj", "A subject after its verb: a subject stands before its head (`at: before`)."],
@@ -200,6 +218,8 @@ joined to its verb, nor the subject another clause has, nor a reflexive (ADR 018
 |---|---|
 `;
 const SWAPS = [
+  ["polite", "man>3:nsubj *daneshju>3:xcomp *budan,pres,1sg", "I am a student: either شما, to several people or politely to one"],
+  ["polite-verb", "shoma.formal>2:nsubj *raftan,past,2pl", "you (politely) went: never the plain شما, which would write the same line"],
   ["contrast", "ma>3:nsubj mard *budan,pres,1pl shoma>6:nsubj zan *budan,pres,2pl", "we are men, you are women: never shoma, and never khod, a reflexive"],
   ["object", "man>4:nsubj ba to *raftan,past,1sg", "I went with you: never to or shoma"],
 ] as const;

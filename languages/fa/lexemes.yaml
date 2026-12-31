@@ -2497,7 +2497,14 @@ lexemes:
 - id: lexeme:shoma
   pos: PRON
   feats: {Number: Plur, Person: '2', PronType: Prs}
-  gloss: {en: 'you (polite, or more than one)'}
+  gloss: {en: 'you (several people)'}
+  notes: {en: 'To several people; its verb is plural (Yousef 2018 pp. 61-62). Said and written as the polite شما to one person is. REVIEW.'}
+  form: شُما
+- id: lexeme:shoma.formal
+  pos: PRON
+  feats: {Number: Plur, Person: '2', Polite: Form, PronType: Prs}
+  gloss: {en: 'you (one person, politely)'}
+  notes: {en: 'To one person you do not know well, or older than you. Its verb is plural (شما هستید; Yousef 2018 pp. 61-62), and a noun said of it is singular (p. 185); colloquial speech may give it a singular verb, which شما to several never has (p. 62). REVIEW.'}
   form: شُما
 - id: lexeme:shomal
   pos: NOUN
