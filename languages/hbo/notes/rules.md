@@ -584,6 +584,11 @@ those by a free variant). What took the last 32:
 - **בֵּן and שֵׁם lose their vowel before a suffix alone** (`rule:hbo-short-tsere|suffix`): their entries share it as a quirk
   (the owner, 2026-12-25, #242), so no third noun is asked. מַיִם, שָׁמַיִם, פָּנִים and רַחֲמִים have only a plural (`cells`), and
   אֱלֹהִים a singular (God) and a plural (gods) of one form: no noun of these has a dual. REVIEW.
+- **אָב and אָח take -î before an owner alone** (אֲבִי, אָבִיךָ, אָחִיו; `sg.cons`'s allomorph by the class `construct-i`; JM § 98): their
+  entries share it as a quirk (the owner, 2026-12-31, nabu#738). חָם, the third noun with it, has no form in the Bible that shows the
+  word without it.
+- **ברך's resh takes hataf patah** (בֵּרֲכוּ, יְבָרֲכוּ; `rule:hbo-hataf|resh`, its class `resh-hataf`): that verb's own (the owner,
+  2026-12-31, nabu#723). In the Codex no other root does so more than twice (JM § 9c3).
 - **יהוה's reading is its own** (the owner, 2026-12-22, #242): its entry's `quirks` names the rewrite
   `rule:hbo-qere|adonay` and the scheme's two readings, so no second word is asked for them. The five final letters are
   the ordinary ones in another shape (the profile's `shapes`): what a letter says is one thing in either.
