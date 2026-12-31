@@ -1685,7 +1685,7 @@ lexemes:
   form: "yoʻq"
 - id: lexeme:yoqmoq
   pos: VERB
-  frame: {iobj: {at: before, pos: [NOUN, PROPN], as: {Case: Dat}, expects: [person, animal]}}  # REVIEW (ADR 0186)
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal, food, drink, place, nature, weather, time, vehicle, clothing, artefact, text, event]}, iobj: {at: before, pos: [NOUN, PROPN], as: {Case: Dat}, expects: [person, animal]}}  # REVIEW (ADR 0186)
   gloss: {en: 'to please, to be liked'}
   notes: {en: 'Menga uzum yoqadi: I like grapes (grapes please me). The person who likes takes -ga.'}
   form: "yoq"

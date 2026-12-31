@@ -274,6 +274,8 @@ taught); the two plurals' feature value is Number=Plur (the label, "command, ust
 - **hay** is a lexeme of its own (haber's impersonal), cited in the present's third person singular, its tokens `pres`
   + `3sg` since issue #106 (it was annotated `{VerbForm: Inf}`); its other tenses (había, habrá) are listed forms of
   hay. Whether it should be haber's impersonal cells instead stays open.
+  Its frame has no subject, only what there is (`obj`), so no noun is its subject, though había says no person: a head
+  whose frame states no `nsubj` has none (every language's rule; había luz, luz is its object). REVIEW (nabu#30).
   Since #368 (the owner, 2026-12-20: a defective paradigm) it states the cells it has (`cells`, lexicon schema; core
   `realise` refuses a word in any other cell as no-rule, complete or not): the third person singular, and the cells its
   stored forms stand in (había). So the empty endings 1sg, 2sg, 2pl, 1pl, 3pl and sg.verb had after a bare VERB (hay's

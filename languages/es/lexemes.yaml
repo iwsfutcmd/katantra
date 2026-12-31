@@ -2704,7 +2704,7 @@ lexemes:
   gloss: {en: 'to take away; to carry off; llevarse bien: to get along'}
   notes: {en: 'Llevar is to take or carry; llevarse is to take away for good: la corriente se lo lleva. Me llevo bien con mi primo: I get along with my cousin.'}
   form: llevar+se
-  frame: {'expl:pv': {pos: [PRON], required: true}}
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person, animal, nature]}, 'expl:pv': {pos: [PRON], required: true}}
 - id: lexeme:llorar
   pos: VERB
   frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person, animal]}}  # REVIEW (katantra#8)
@@ -3132,7 +3132,7 @@ lexemes:
   form: morir+se
   forms:
   - {feats: {Tense: Past, VerbForm: Part}, form: muerto, status: listed, statement: {author: 'llm:claude@rules-es', status: draft}}
-  frame: {'expl:pv': {pos: [PRON], required: true}}
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person, animal]}, 'expl:pv': {pos: [PRON], required: true}}
 - id: lexeme:morro
   pos: PROPN
   semantic: [place]  # REVIEW

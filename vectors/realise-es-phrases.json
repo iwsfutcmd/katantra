@@ -8233,6 +8233,65 @@
    "note": "frame-obj: the subject before, the object after: Lili ve la foto."
   },
   {
+   "id": "find-heads/es/no-subject",
+   "op": "find-heads",
+   "args": {
+    "lang": "es",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:no"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:hay",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:impf"
+       },
+       {
+        "lexeme": "lexeme:sg.verb"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:luz",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:sg"
+       }
+      ]
+     }
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "found": [
+      {
+       "n": 3,
+       "head": 2,
+       "rel": "obj"
+      }
+     ],
+     "unsettled": []
+    }
+   },
+   "note": "no-subject: hay's frame has no subject, so what there was is its object, though había says no person."
+  },
+  {
    "id": "find-heads/es/frame-person",
    "op": "find-heads",
    "args": {

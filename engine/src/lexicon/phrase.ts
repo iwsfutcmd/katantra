@@ -336,6 +336,10 @@ export const realisePhrase = (lang: CompiledLanguage, words: readonly PhraseWord
       if (!base.ok) return base;
       const headBase = baseLexemeOf(head);
       if (!headBase.ok) return headBase;
+      // A frame says all its word takes: one with no subject is an impersonal's, and no noun is its subject (es había
+      // música, where había says no person and the noun is what there was). A passive's frame is its verb's, moved.
+      const itself = headBase.value.frame;
+      if (word.rel === "nsubj" && itself !== undefined && itself["nsubj"] === undefined) return err({ kind: "word", n: word.n, error: { kind: "attach", lexeme: base.value.id, rel: "nsubj" } });
       const all = candidates(word, base.value);
       const side = words.indexOf(word) < words.indexOf(head) ? "before" : "after";
       // A relation its own part of speech states no host for stands where its head's frame has a slot it fits (ADR 0186:
