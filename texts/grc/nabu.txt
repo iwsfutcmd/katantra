@@ -5033,9 +5033,9 @@ grc-Grek/polytonic: {τὰ} {πρῶτα} {γράμματα} {ἐνταῦθά} 
 grc-Grek/polytonic: {τὰ} {τρίτα} {γράμματα} {ἐνταῦθά} {ἐστιν}.
 = *ho,np.dir *tritos,np.dir *gramma,dir.pl entautha *eimi,pres,3sg
 
-# s.10.539 absurd
+# s.10.539
 grc-Grek/polytonic: {οὐχ} {ὁρᾷ} {τὸ} {χρυσοῦν} {γράμμα}.
-= ou *horao,pres,3sg *ho,ns.dir *chrysous,ns.dir *gramma,dir.sg~2:nsubj
+= ou *horao,pres,3sg *ho,ns.dir *chrysous,ns.dir *gramma,dir.sg>2:obj
 
 # s.10.540
 grc-Grek/polytonic: {τὸ} {χρυσοῦν} {οἰκίδιον} {οὐκ} {ἐνταῦθά} {ἐστιν}.
@@ -10549,9 +10549,9 @@ grc-Grek/polytonic: {ἀκούεις} {τῶν} {γειτόνων} {λεγόντ
 grc-Grek/polytonic: {ὁ} {παῖς} {ἑλληνιεῖ}.
 = *ho,ms.nom *pais,masc,nom.sg~3:nsubj *hellenizo,fut,3sg
 
-# s.cv10.548 absurd
+# s.cv10.548
 grc-Grek/polytonic: {ὁρῶσι} {τὰ} {ἄλση}.
-= *horao,pres,3pl *ho,np.dir *alsos,dir.pl~1:nsubj
+= *horao,pres,3pl *ho,np.dir *alsos,dir.pl>1:obj
 
 # s.cv10.549
 grc-Grek/polytonic: {ἀκούω} {τοῦ} {φύλακος} {τοῦ} {ἄλσους}.

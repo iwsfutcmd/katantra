@@ -4224,7 +4224,7 @@ chg-Latn/schluessel: {Nilḫa·din} {ḫabar} {käldi} {köp} {Qalmaq} {laškari
 # chg.story.the-kalmyks-came#4
 chg-Arab/standard: … {تاش} {دابان} {دیکان} {یرده} {اوچ} {کون} {قاتتیق} {اوروش} {قیلیب}، {تورتونجی} {کونی} {قالماقلار} {غلبه} {قیلمای} {قاشتی}.
 chg-Latn/schluessel: {taš} {daban} {degän} {yärdä} {üč} {kün} {qattiq} {uruš} {qilip} {törtünči} {küni} {Qalmaqlar} {ǧalaba} {qilmay} {qašti}
-= *tash,nom *daban,nom *de,pcp *yar,loc uch>6:nummod *kun,nom qattiq *urush-qil,nom *urush-qil,cv-p tortunchi *kun,poss3,nom *qalmaq,pl,nom *ghalaba-qil,nom *ghalaba-qil,cv-may *qash,past,p3
+= *tash,nom *daban,nom *de,pcp *yar,loc uch>6:nummod *kun,nom qattiq *urush-qil,nom *urush-qil,cv-p tortunchi *kun,poss3,nom *qalmaq,pl,nom>13:nsubj *ghalaba-qil,nom *ghalaba-qil,cv-may *qash,past,p3
 
 # s.13.1
 chg-Arab/standard: {اوغول}.
