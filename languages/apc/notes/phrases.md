@@ -232,9 +232,10 @@ ever plural (class `plural-only`) is not put in a singular's, where nothing woul
 
 | in | offered | made |
 |---|---|---|
-| <bdi lang="apc-Arab" dir="rtl">التياب رخيصة</bdi>, word 1: clothes: a plural the class gives (dafeter) or a word cited as one (wlad), never grandpa or Thursday | `jeddo`, `khamis`, `dafter`, `wlad` | <bdi lang="apc-Arab" dir="rtl">الدفاتر رخيصة</bdi><br><bdi lang="apc-Arab" dir="rtl">الولاد رخاص</bdi> |
+| <bdi lang="apc-Arab" dir="rtl">التياب رخيصة</bdi>, word 1: clothes: a plural the class gives (dafeter) or a word cited as one (wlad), never grandpa or Thursday | `jeddo`, `khamis`, `dafter`, `wlad` | <bdi lang="apc-Arab" dir="rtl">الدفاتر رخيصة</bdi><br><bdi lang="apc-Arab" dir="rtl">الولاد رخاص</bdi> (absurd) |
 | <bdi lang="apc-Arab" dir="rtl">تيابك حلوة</bdi>, word 1: the same with an owner's ending, which writes letters of its own | `jeddo`, `khamis`, `dafter` | <bdi lang="apc-Arab" dir="rtl">دفاترك حلوة</bdi> |
 | <bdi lang="apc-Arab" dir="rtl">فستاني زغير</bdi>, word 1: a singular: never a noun that is only ever plural (Katantra #24) | `bet`, `wlad`, `masari` | <bdi lang="apc-Arab" dir="rtl">بيتي زغير</bdi> |
+| <bdi lang="apc-Arab" dir="rtl">الباب مسكر</bdi>, word 1: a passive participle's subject is what is shut (`alternations`): a window, and the boss is absurd | `shebbek`, `mudir` | <bdi lang="apc-Arab" dir="rtl">الشباك مسكر</bdi><br><bdi lang="apc-Arab" dir="rtl">المدير مسكر</bdi> (absurd) |
 
 ## A subject swapped
 

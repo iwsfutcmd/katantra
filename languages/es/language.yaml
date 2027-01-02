@@ -88,6 +88,10 @@ defaults:
 # (Lili no puede dormir: Lili is who cannot).
 alternations:
 - {has: {VerbForm: Inf}, drops: [nsubj]}
+# What is done to something is said of it (`moves`): by a participle that agrees (el arroz está cocinado, las hojas son cosechadas), and
+# beside the impersonal se (se cultiva caña), whose subject mostly follows. One that takes no object is said of who does it (está dormida).
+- {has: {VerbForm: Part, Gender: 'Fem,Masc'}, moves: {obj: {rel: nsubj, at: before}}}
+- {beside: ['lexeme:se.impersonal'], moves: {obj: {rel: nsubj}}}
 # Merging across words (ADR 0158): a word merges onto its head's phrase by its part of speech's `on`, as chg's
 # (notes/phrases.md, written by tools/notes/es-phrases.ts). Drafted 2026-12-18 (#48), every ruling REVIEW.
 phrase:

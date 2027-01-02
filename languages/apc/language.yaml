@@ -93,6 +93,10 @@ semanticClasses:
   money: {gloss: {en: 'money and prices'}}
   saying: {gloss: {en: 'what is said, sung or told: a word, a name, a language'}}
   event: {gloss: {en: 'what is done or happens: work, a journey, a meal'}}
+# A frame as its head is written (`alternations`; REVIEW): a passive participle is said of what it was done to (el beb
+# msakkar, the door is shut), so its subject is what the verb takes as its object.
+alternations:
+- {has: {Voice: Pass}, moves: {obj: {rel: nsubj, at: before}}}
 # Merging across words (ADR 0158 carried to phrases; notes/phrases.md). Drafted 2026-12-18 (#37), every
 # ruling REVIEW: a subject marks its verb's person, gender and number and its predicate's gender and number; a subject
 # pronoun may be left out, since the verb says its person (Kline p. 26, 60); an adjective agrees with its noun; an

@@ -17,12 +17,12 @@ const declared = parse(readFileSync(`${ROOT}/languages/yue/language.yaml`, "utf8
 const lexicon = parse(readFileSync(`${ROOT}/languages/yue/lexemes.yaml`, "utf8")) as Lexicon;
 
 /** yue with `frames` put on the lexemes named (ids without `lexeme:`), replacing any frame they had. */
-const withFrames = (frames: Readonly<Record<string, Lexeme["frame"]>>): CompiledLanguage => {
+const withFrames = (frames: Readonly<Record<string, Lexeme["frame"]>>, alternations: LanguageDeclaration["alternations"] = undefined): CompiledLanguage => {
   const lexemes = lexicon.lexemes.map((l) => {
     const frame = frames[l.id.replace(/^lexeme:/u, "")];
     return frame === undefined ? l : { ...l, frame };
   });
-  const made = compileLanguage(declared, { ...lexicon, lexemes });
+  const made = compileLanguage(alternations === undefined ? declared : { ...declared, alternations }, { ...lexicon, lexemes });
   if (!made.ok) throw new Error(made.error.join("; "));
   return made.value;
 };
@@ -81,5 +81,27 @@ describe("valency frames (ADR 0186)", () => {
     // 我要 already lacks its object: a subject swapped in adds nothing, so the swap stands.
     const r = putsAt(withFrames(wants), words("我 要"), 1, ["lexeme:你"], { spellings: false });
     expect(r.ok && r.value.map((s) => s.lexeme)).toEqual(["lexeme:你"]);
+  });
+
+  it("moves a slot into the place of another, beside a word that has it so", () => {
+    // 我 beside the verb, for a passive's word: what is drunk is the subject.
+    const drink: Lexeme["frame"] = { nsubj: { at: "before", alone: true, expects: ["person"] }, obj: { at: "after", required: true, expects: ["drink"] } };
+    const lang = withFrames({ 飲: drink, 去: { nsubj: { expects: ["person"] } } }, [{ beside: ["lexeme:我"], moves: { obj: { rel: "nsubj", at: "before" } } }]);
+    expect(frameFindings(lang, words("貓>3:nsubj 我 飲"))).toEqual([{ kind: "absurd", head: 3, rel: "nsubj", n: 1 }]);
+    // It stands as the slot it takes the place of did: no subject is required.
+    expect(frameFindings(lang, words("茶>3:nsubj 我 飲"))).toEqual([]);
+    expect(frameFindings(lang, words("我 飲"))).toEqual([]);
+    // Not beside it, the frame is as it was.
+    expect(frameFindings(lang, words("茶>2:nsubj 飲 雞>2:obj 我"))).toEqual([{ kind: "absurd", head: 2, rel: "nsubj", n: 1 }, { kind: "absurd", head: 2, rel: "obj", n: 3 }]);
+    // With nothing to move there, the slot is as it was.
+    expect(frameFindings(lang, words("茶>3:nsubj 我 去"))).toEqual([{ kind: "absurd", head: 3, rel: "nsubj", n: 1 }]);
+  });
+
+  it("judges an oblique only where it is marked as its slot is", () => {
+    // 去 with a slot for where from, marked by 喺: a cat without it is not where one goes from, and is not judged as such.
+    const lang = withFrames({ 去: { obl: { case: ["lexeme:喺"], expects: ["place"] } } });
+    expect(frameFindings(lang, words("喺>2:case 貓>3:obl 去"))).toEqual([{ kind: "absurd", head: 3, rel: "obl", n: 2 }]);
+    expect(frameFindings(lang, words("貓>2:obl 去"))).toEqual([]);
+    expect(frameFindings(lang, words("同>2:case 貓>3:obl 去"))).toEqual([]);
   });
 });

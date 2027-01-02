@@ -207,3 +207,8 @@ preposition alone brings nothing. All REVIEW.
 - An ordinal stands before its noun and does not change (*tene marra*), so *awwal marra* is no "the first is a time".
 - An adjective between the article's noun and another reads as the nearer's: *hayda zalme 7elo* says he is a nice man.
 - Left unsettled: *el lele ana fadye*, where either could be *fadye*.
+
+## What a passive participle is said of (2027-01-02, #8)
+
+*El beb msakkar* (the door is shut): the door is what was shut, not who shut it. Beside a passive participle the subject is
+what the verb takes as its object (language.yaml `alternations`), so *el mudir msakkar* is the absurd one. REVIEW.
