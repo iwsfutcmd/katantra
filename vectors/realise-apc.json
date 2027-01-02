@@ -546,10 +546,13 @@
    "expected": {
     "ok": true,
     "value": {
-     "form": "مْرِيضِ+ين"
+     "form": "مْرِيضِ+ين",
+     "free": [
+      "مَرْضَى"
+     ]
     }
    },
-   "note": "No source gives its broken plural yet: the regular ending."
+   "note": "mridin, and marda as well, a form of its own: both are right (#81). REVIEW."
   },
   {
    "id": "realise/apc/2arib/pl",

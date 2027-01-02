@@ -1882,6 +1882,8 @@ lexemes:
   gloss: {en: sick; ill}
   notes: {en: 'A woman: مريضة, mrida.'}
   form: "مْرِيض"
+  forms:
+  - {feats: {Number: Plur}, form: "مَرْضَى", free: true, status: listed, statement: {author: 'llm:claude@provisional', status: draft}}  # REVIEW (#81): marda beside mridin; its vowels from no Lebanese source (notes/rules.md)
 - id: lexeme:ms
   realises: {Gender: Masc, Number: Sing}
   'on': {at: after, pos: [ADJ, NOUN], or: [{pos: [VERB], has: {Aspect: Part}}]}  # a verb only as its participle
