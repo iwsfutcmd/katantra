@@ -817,6 +817,314 @@
     ]
    },
    "note": "*el,fem,sg *mesa,sg *ser,pres,3sg *bueno,fem,sg: good has no frame."
+  },
+  {
+   "id": "phrase-puts/es/adjective-participle",
+   "op": "phrase-puts",
+   "args": {
+    "lang": "es",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:el",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:masc"
+       },
+       {
+        "lexeme": "lexeme:sg"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:arroz",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:sg"
+       }
+      ],
+      "head": 4,
+      "rel": "nsubj"
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:estar",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:pres"
+       },
+       {
+        "lexeme": "lexeme:3sg"
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:cocinar",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:part"
+       },
+       {
+        "lexeme": "lexeme:masc"
+       },
+       {
+        "lexeme": "lexeme:sg"
+       }
+      ]
+     }
+    ],
+    "n": 2,
+    "lexemes": [
+     "lexeme:pollo",
+     "lexeme:cuchillo"
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": [
+     {
+      "lexeme": "lexeme:pollo",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "el"
+        }
+       },
+       {
+        "n": 2,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "pollo"
+        }
+       },
+       {
+        "n": 3,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "est+á"
+        }
+       },
+       {
+        "n": 4,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "cocin+ado"
+        }
+       }
+      ],
+      "absurd": null
+     },
+     {
+      "lexeme": "lexeme:cuchillo",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "el"
+        }
+       },
+       {
+        "n": 2,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "cuchillo"
+        }
+       },
+       {
+        "n": 3,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "est+á"
+        }
+       },
+       {
+        "n": 4,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "cocin+ado"
+        }
+       }
+      ],
+      "absurd": true
+     }
+    ]
+   },
+   "note": "*el,masc,sg *arroz,sg *estar,pres,3sg *cocinar,part,masc,sg: a participle that agrees is said of what the verb takes as its object (`alternations`): what is cooked."
+  },
+  {
+   "id": "phrase-puts/es/adjective-impersonal",
+   "op": "phrase-puts",
+   "args": {
+    "lang": "es",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:el",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:masc"
+       },
+       {
+        "lexeme": "lexeme:sg"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:tabaco",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:sg"
+       }
+      ],
+      "head": 4,
+      "rel": "nsubj"
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:se.impersonal"
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:cultivar",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:pres"
+       },
+       {
+        "lexeme": "lexeme:3sg"
+       }
+      ]
+     }
+    ],
+    "n": 2,
+    "lexemes": [
+     "lexeme:arroz",
+     "lexeme:pulóver"
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": [
+     {
+      "lexeme": "lexeme:arroz",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "el"
+        }
+       },
+       {
+        "n": 2,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "arroz"
+        }
+       },
+       {
+        "n": 3,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "se"
+        }
+       },
+       {
+        "n": 4,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "cultiv+a"
+        }
+       }
+      ],
+      "absurd": null
+     },
+     {
+      "lexeme": "lexeme:pulóver",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "el"
+        }
+       },
+       {
+        "n": 2,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "pulóver"
+        }
+       },
+       {
+        "n": 3,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "se"
+        }
+       },
+       {
+        "n": 4,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "cultiv+a"
+        }
+       }
+      ],
+      "absurd": true
+     }
+    ]
+   },
+   "note": "*el,masc,sg *tabaco,sg se.impersonal *cultivar,pres,3sg: beside the impersonal *se*: what is grown."
   }
  ]
 }

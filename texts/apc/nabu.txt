@@ -10571,21 +10571,21 @@ apc-Arab/standard~vocalized: {لَأ}، {مِش} {مَفْتوحَة}.
 apc-Latn/arabizi: {la2}, {mish} {maftu7a}.
 = la2 mish *fata7,ptcp,fs,pass
 
-# s.closed.4 absurd
+# s.closed.4
 apc-Arab/standard: {الباب} {مسكر}.
 apc-Arab/standard~vocalized: {الباب} {مْسَكَّر}.
 = el,*beb,sg~2:nsubj *sakkar,ptcp,ms,pass
 
-# s.closed.4 absurd
+# s.closed.4
 apc-Latn/arabizi: {el} {beb} {msakkar}.
 = el>2:det *beb,sg~3:nsubj *sakkar,ptcp,ms,pass
 
-# s.closed.5 absurd
+# s.closed.5
 apc-Arab/standard: {الشباك} {مفتوح}.
 apc-Arab/standard~vocalized: {الشِّبّاك} {مَفْتوح}.
 = el,*shebbek,sg~2:nsubj *fata7,ptcp,ms,pass
 
-# s.closed.5 absurd
+# s.closed.5
 apc-Latn/arabizi: {el} {shebbek} {maftu7}.
 = el>2:det *shebbek,sg~3:nsubj *fata7,ptcp,ms,pass
 
@@ -10598,16 +10598,16 @@ apc-Arab/standard~vocalized: {المَطْعَم} {مَفْتوح} {كِلّ} {�
 apc-Latn/arabizi: {el} {mat3am} {maftu7} {kell} {yom}.
 = el>2:det *mat3am,sg~3:nsubj *fata7,ptcp,ms,pass kell *yom,sg
 
-# s.closed.7 absurd
+# s.closed.7
 apc-Arab/standard: {الشباك} {مكسور}.
 apc-Arab/standard~vocalized: {الشِّبّاك} {مَكْسور}.
 = el,*shebbek,sg~2:nsubj *kasar,ptcp,ms,pass
 
-# s.closed.7 absurd
+# s.closed.7
 apc-Latn/arabizi: {el} {shebbek} {maksur}.
 = el>2:det *shebbek,sg~3:nsubj *kasar,ptcp,ms,pass
 
-# s.closed.8 absurd
+# s.closed.8
 apc-Arab/standard: {تلفوني} {مكسور}.
 apc-Arab/standard~vocalized: {تِلِفوني} {مَكْسور}.
 apc-Latn/arabizi: {telefoni} {maksur}.
@@ -10646,12 +10646,12 @@ apc-Arab/standard~vocalized: {شو} {مَكْتوب} {هون}؟
 apc-Latn/arabizi: {shu} {maktub} {hon}?
 = shu *katab,ptcp,ms,pass hon
 
-# s.closed.13 absurd
+# s.closed.13
 apc-Arab/standard: {اسمه} {مكتوب} {عالباب}.
 apc-Arab/standard~vocalized: {اِسْمُه} {مَكْتوب} {عَالباب}.
 = *esm,sg,poss-3ms>2:nsubj *katab,ptcp,ms,pass 3a,el,*beb,sg>2:obl
 
-# s.closed.13 absurd
+# s.closed.13
 apc-Latn/arabizi: {esmo} {maktub} {3al} {beb}.
 = *esm,sg,poss-3ms~2:nsubj *katab,ptcp,ms,pass *3a,el>4:det *beb,sg
 
@@ -10661,12 +10661,12 @@ apc-Arab/standard~vocalized: {كَتَبِت} {اِسْمي} {هون}.
 apc-Latn/arabizi: {katabt} {esmi} {hon}.
 = *katab,perf-1sg *esm,sg,poss-1sg~1:obj hon
 
-# s.closed.15 absurd
+# s.closed.15
 apc-Arab/standard: {هيدا} {المطعم} {كتير} {معروف}.
 apc-Arab/standard~vocalized: {هَيدا} {المَطْعَم} {كْتير} {مَعْروف}.
 = hayda el,*mat3am,sg~4:nsubj ktir *3eref,ptcp,ms,pass
 
-# s.closed.15 absurd
+# s.closed.15
 apc-Latn/arabizi: {hayda} {el} {mat3am} {ktir} {ma3ruf}.
 = hayda el>3:det *mat3am,sg~5:nsubj ktir *3eref,ptcp,ms,pass
 
@@ -10676,21 +10676,21 @@ apc-Arab/standard~vocalized: {مايا} {مَحْبوبِة} {كْتير}.
 apc-Latn/arabizi: {Maya} {ma7bube} {ktir}.
 = maya~2:nsubj *7abb,ptcp,fs,pass ktir
 
-# s.closed.17 absurd
+# s.closed.17
 apc-Arab/standard: {الكهربا} {مقطوعة}.
 apc-Arab/standard~vocalized: {الكَهْرَبا} {مَقْطوعَة}.
 = el,*kahraba,sg~2:nsubj *2ata3,ptcp,fs,pass
 
-# s.closed.17 absurd
+# s.closed.17
 apc-Latn/arabizi: {el} {kahraba} {ma2tu3a}.
 = el>2:det *kahraba,sg~3:nsubj *2ata3,ptcp,fs,pass
 
-# s.closed.18 absurd
+# s.closed.18
 apc-Arab/standard: {الأكل} {محطوط} {عالطاولة}.
 apc-Arab/standard~vocalized: {الأَكِل} {مَحْطوط} {عَالطّاوْلِة}.
 = el,*akl,sg~2:nsubj *7att,ptcp,ms,pass 3a,el,*tawle,sg
 
-# s.closed.18 absurd
+# s.closed.18
 apc-Latn/arabizi: {el} {akl} {ma7tut} {3al} {tawle}.
 = el>2:det *akl,sg~3:nsubj *7att,ptcp,ms,pass *3a,el>5:det *tawle,sg
 
@@ -10736,21 +10736,21 @@ apc-Arab/standard~vocalized: {هَيدا} {مَمْنوع}!
 apc-Latn/arabizi: {hayda} {mamnu3}!
 = hayda *mana3,ptcp,ms,pass
 
-# s.closed.24 absurd
+# s.closed.24
 apc-Arab/standard: {الباب} {كان} {مسكر}.
 apc-Arab/standard~vocalized: {الباب} {كان} {مْسَكَّر}.
 = el,*beb,sg~3:nsubj *kan,perf-3ms *sakkar,ptcp,ms,pass
 
-# s.closed.24 absurd
+# s.closed.24
 apc-Latn/arabizi: {el} {beb} {ken} {msakkar}.
 = el>2:det *beb,sg~4:nsubj *kan,perf-3ms *sakkar,ptcp,ms,pass
 
-# s.closed.25 absurd
+# s.closed.25
 apc-Arab/standard: {الكهربا} {كانت} {مقطوعة} {كلّ} {النهار}.
 apc-Arab/standard~vocalized: {الكَهْرَبا} {كانِت} {مَقْطوعَة} {كِلّ} {النّْهار}.
 = el,*kahraba,sg~3:nsubj *kan,perf-3fs *2ata3,ptcp,fs,pass kell el,*nhar,sg
 
-# s.closed.25 absurd
+# s.closed.25
 apc-Latn/arabizi: {el} {kahraba} {kenet} {ma2tu3a} {kell} {el} {nhar}.
 = el>2:det *kahraba,sg~4:nsubj *kan,perf-3fs *2ata3,ptcp,fs,pass kell el>7:det *nhar,sg
 
@@ -10772,30 +10772,30 @@ apc-Arab/standard~vocalized: {الكَهْرَبا} {مْعَطّْلِة}.
 apc-Latn/arabizi: {el} {kahraba} {m3attle}.
 = el *kahraba,sg~3:nsubj *m3attal,fs
 
-# s.closed.28 absurd
+# s.closed.28
 apc-Arab/standard: {الطاولة} {مأخودة}؟
 apc-Arab/standard~vocalized: {الطّاوْلِة} {مَأْخودِة}؟
 = el,*tawle,sg~2:nsubj *akhad,ptcp,fs,pass
 
-# s.closed.28 absurd
+# s.closed.28
 apc-Latn/arabizi: {el} {tawle} {ma2khude}?
 = el>2:det *tawle,sg~3:nsubj *akhad,ptcp,fs,pass
 
-# s.closed.29 absurd
+# s.closed.29
 apc-Arab/standard: {الخبز} {مأكول}.
 apc-Arab/standard~vocalized: {الخِبِز} {مَأْكول}.
 = el,*khebz,sg~2:nsubj *akal,ptcp,ms,pass
 
-# s.closed.29 absurd
+# s.closed.29
 apc-Latn/arabizi: {el} {khebz} {ma2kul}.
 = el *khebz,sg~3:nsubj *akal,ptcp,ms,pass
 
-# s.closed.30 absurd
+# s.closed.30
 apc-Arab/standard: {الجبنة} {مأكولة}؟
 apc-Arab/standard~vocalized: {الجِّبْنِة} {مَأْكولِة}؟
 = el,*jebne,sg~2:nsubj *akal,ptcp,fs,pass
 
-# s.closed.30 absurd
+# s.closed.30
 apc-Latn/arabizi: {el} {jebne} {ma2kule}?
 = el *jebne,sg~3:nsubj *akal,fs,ptcp,pass
 
@@ -10823,7 +10823,7 @@ apc-Arab/standard~vocalized: {بَدّي} {اِفْتَح} {الباب}.
 apc-Latn/arabizi: {baddi} {efta7} {elbeb}.
 = *badd,poss-1sg sub,impf-1sg,*fata7 *el,beb,sg
 
-# s.closed.34 absurd
+# s.closed.34
 apc-Arab/standard: {الخبز} {مش} {مأكول}.
 apc-Arab/standard~vocalized: {الخِبِز} {مِش} {مَأْكول}.
 = el,*khebz,sg~3:nsubj mish *akal,ptcp,ms,pass
@@ -10832,7 +10832,7 @@ apc-Arab/standard~vocalized: {الخِبِز} {مِش} {مَأْكول}.
 apc-Latn/arabizi: {elkhebz} {mish} {ma2kul}.
 = *el,khebz,sg mish *akal,ptcp,ms,pass
 
-# s.closed.35 absurd
+# s.closed.35
 apc-Arab/standard: {الجبنة} {مش} {مأكولة}.
 apc-Arab/standard~vocalized: {الجِّبْنِة} {مِش} {مَأْكولِة}.
 = el,*jebne,sg~3:nsubj mish *akal,ptcp,fs,pass
@@ -10861,7 +10861,7 @@ apc-Arab/standard: {والدِّكّانِة}؟
 apc-Latn/arabizi: {w} {el} {dekkene}?
 = w el>3:det *dekkene,sg
 
-# apc.story.closed#3 absurd
+# apc.story.closed#3
 apc-Arab/standard: {الدِّكّانِة} {مَفْتوحَة}، {بَسّ} {الكَهْرَبا} {مَقْطوعَة}.
 = el,*dekkene,sg>2:nsubj *fata7,ptcp,fs,pass bas el,*kahraba,sg>5:nsubj *2ata3,ptcp,fs,pass
 
@@ -10874,11 +10874,11 @@ apc-Arab/standard: {خَلَص}، {بِطْبُخ} {أَنا}.
 apc-Latn/arabizi: {khalas}, {betbokh} {ana}.
 = khalas ind,impf-1sg,*tabakh ana~2:nsubj
 
-# apc.story.closed#6 absurd
+# apc.story.closed#6
 apc-Arab/standard: {كيف}؟ {الكَهْرَبا} {مَقْطوعَة}!
 = kif el,*kahraba,sg~3:nsubj *2ata3,ptcp,fs,pass
 
-# apc.story.closed#6 absurd
+# apc.story.closed#6
 apc-Latn/arabizi: {kif}? {el} {kahraba} {ma2tu3a}!
 = kif el>3:det *kahraba,sg~4:nsubj *2ata3,ptcp,fs,pass
 
@@ -11441,12 +11441,12 @@ apc-Arab/standard~vocalized: {لَمّا} {كِنّا} {بْبيروت}، {شِ�
 apc-Latn/arabizi: {lamma} {kenna} {b} {Beirut}, {shefna} {Maya}.
 = lamma *kan,perf-1pl b>4:case beirut *shef,perf-1pl maya~5:obj
 
-# s.while.10 absurd
+# s.while.10
 apc-Arab/standard: {لمّا} {وصلنا}، {كانت} {الكهربا} {مقطوعة}.
 apc-Arab/standard~vocalized: {لَمّا} {وْصِلْنا}، {كانِت} {الكَهْرَبا} {مَقْطوعَة}.
 = lamma *wesel,perf-1pl *kan,perf-3fs el,*kahraba,sg~5:nsubj *2ata3,ptcp,fs,pass
 
-# s.while.10 absurd
+# s.while.10
 apc-Latn/arabizi: {lamma} {wselna}, {kenet} {el} {kahraba} {ma2tu3a}.
 = lamma *wesel,perf-1pl *kan,perf-3fs el>5:det *kahraba,sg~6:nsubj *2ata3,ptcp,fs,pass
 
@@ -11628,21 +11628,21 @@ apc-Arab/standard~vocalized: {البيت} {يَلّي} {عَالجَبَل} {ك�
 apc-Latn/arabizi: {el} {bet} {yalli} {3al} {jabal} {ktir} {kbir}.
 = el>2:det *bet,sg~7:nsubj yalli *3a,el>5:det *jabal,sg ktir *kbir,ms
 
-# s.mountains.8 absurd
+# s.mountains.8
 apc-Arab/standard: {بعدني} {واصلة}، {والباب} {مسكر}.
 apc-Arab/standard~vocalized: {بَعِدْني} {واصْلِة}، {والباب} {مْسَكَّر}.
 = *ba3d.still,obj-1sg *wesel,ptcp,fs w,el,*beb,sg~4:nsubj *sakkar,ptcp,ms,pass
 
-# s.mountains.8 absurd
+# s.mountains.8
 apc-Latn/arabizi: {ba3dni} {wasle}, {w} {el} {beb} {msakkar}.
 = *ba3d.still,obj-1sg *wesel,ptcp,fs w el>5:det *beb,sg~6:nsubj *sakkar,ptcp,ms,pass
 
-# s.mountains.9 absurd
+# s.mountains.9
 apc-Arab/standard: {الكهربا} {مقطوعة} {من} {مبارح}.
 apc-Arab/standard~vocalized: {الكَهْرَبا} {مَقْطوعَة} {مِن} {مْبارِح}.
 = el,*kahraba,sg~2:nsubj *2ata3,ptcp,fs,pass men mbere7
 
-# s.mountains.9 absurd
+# s.mountains.9
 apc-Latn/arabizi: {el} {kahraba} {ma2tu3a} {men} {mbere7}.
 = el>2:det *kahraba,sg~3:nsubj *2ata3,ptcp,fs,pass men mbere7
 
@@ -11673,12 +11673,12 @@ apc-Arab/standard~vocalized: {قَبِلْما} {نْروح}، {لازِم} {ن�
 apc-Latn/arabizi: {2abelma} {nru7}, {lezem} {nsakker} {el} {beb}.
 = 2abelma sub,impf-1pl,*ra7 lezem sub,impf-1pl,*sakkar el>6:det *beb,sg~4:obj
 
-# s.mountains.13 absurd
+# s.mountains.13
 apc-Arab/standard: {لو} {ما} {كانت} {الكهربا} {مقطوعة}، {كنّا} {شفنا} {فيلم}.
 apc-Arab/standard~vocalized: {لَو} {ما} {كانِت} {الكَهْرَبا} {مَقْطوعَة}، {كِنّا} {شِفْنا} {فيلِم}.
 = law ma *kan,perf-3fs el,*kahraba,sg~5:nsubj *2ata3,ptcp,fs,pass *kan,perf-1pl *shef,perf-1pl *film,sg~7:obj
 
-# s.mountains.13 absurd
+# s.mountains.13
 apc-Latn/arabizi: {law} {ma} {kenet} {el} {kahraba} {ma2tu3a}, {kenna} {shefna} {film}.
 = law ma *kan,perf-3fs el>5:det *kahraba,sg~6:nsubj *2ata3,ptcp,fs,pass *kan,perf-1pl *shef,perf-1pl *film,sg~8:obj
 
@@ -11749,13 +11749,13 @@ apc-Arab/standard: {إيه} {يا} {تيتا}، {صارْلْنا} {سِنِة} 
 apc-Latn/arabizi: {eh} {ya} {teta}, {sarlna} {sene} {ma} {tle3na} {3al} {jabal}.
 = eh ya *teta,sg *sar,perf-3ms,la-1pl *sene,sg ma *tele3,perf-1pl *3a,el>9:det *jabal,sg~7:obl
 
-# apc.story.mountains#2 absurd
+# apc.story.mountains#2
 apc-Arab/standard: {تيتا}، {الكَهْرَبا} {مَقْطوعَة}؟
 = *teta,sg>3:obl el,*kahraba,sg>3:nsubj *2ata3,ptcp,fs,pass
 
 # apc.story.mountains#2
 apc-Latn/arabizi: {teta}, {el} {kahraba} {ma2tu3a}?
-= *teta,sg~4:nsubj el>3:det *kahraba,sg *2ata3,ptcp,fs,pass
+= *teta,sg el>3:det *kahraba,sg~4:nsubj *2ata3,ptcp,fs,pass
 
 # apc.story.mountains#3
 apc-Arab/standard: {إيه}، {مِن} {مْبارِح}. {بَسّ} {مَعْليش}، {في} {خِبِز} {وجِبْنِة} {وعَسَل}.
@@ -16018,12 +16018,12 @@ apc-Arab/standard~vocalized: {إِنْتي} {ماشْيِة}؟
 apc-Latn/arabizi: {enti} {meshye}?
 = enti~2:nsubj *mesha,ptcp,fs
 
-# s.cf13.21 absurd
+# s.cf13.21
 apc-Arab/standard: {الدفتر} {مكتوب}.
 apc-Arab/standard~vocalized: {الدَّفْتَر} {مَكْتوب}.
 = el,*dafter,sg~2:nsubj *katab,ptcp,ms,pass
 
-# s.cf13.21 absurd
+# s.cf13.21
 apc-Latn/arabizi: {el} {daftar} {maktub}.
 = el *dafter,sg~3:nsubj *katab,ptcp,ms,pass
 
@@ -16036,12 +16036,12 @@ apc-Arab/standard~vocalized: {العِلْبِة} {مْرَتَّبِة}.
 apc-Latn/arabizi: {el} {3elbe} {mrattabe}.
 = el *3elbe,sg *rattab,ptcp,fs,pass
 
-# s.cf13.23 absurd
+# s.cf13.23
 apc-Arab/standard: {الدفاتر} {مرتّبين}.
 apc-Arab/standard~vocalized: {الدَّفاتِر} {مْرَتَّبين}.
 = el,*dafter,pl.noun~2:nsubj *rattab,ptcp,pl,pass
 
-# s.cf13.23 absurd
+# s.cf13.23
 apc-Latn/arabizi: {el} {dafeter} {mrattabin}.
 = el *dafter,pl.noun~3:nsubj *rattab,ptcp,pl,pass
 
@@ -16941,7 +16941,7 @@ apc-Arab/standard~vocalized: {بَدّي} {اِشْرَب} {قَهْوِة}.
 apc-Latn/arabizi: {baddi} {eshrab} {ahwe}.
 = *badd,poss-1sg sub,impf-1sg,*shereb *ahwe,sg~2:obj
 
-# s.cv02.179 absurd
+# s.cv02.179
 apc-Arab/standard: {المنقوشة} {مش} {مأكولة}.
 apc-Arab/standard~vocalized: {المَنْقوشِة} {مِش} {مَأْكولِة}.
 = el,*man2oushe,sg~3:nsubj mish *akal,ptcp,fs,pass
@@ -17050,21 +17050,21 @@ apc-Arab/standard~vocalized: {المْفاتيح} {عَالطّاوْلِة}.
 apc-Latn/arabizi: {el} {mfeti7} {3al} {tawle}.
 = el *mefte7,pl.noun *3a,el *tawle,sg
 
-# s.cv03.7 absurd
+# s.cv03.7
 apc-Arab/standard: {الباب} {مسكّر}.
 apc-Arab/standard~vocalized: {الباب} {مْسَكَّر}.
 = el,*beb,sg~2:nsubj *sakkar,ptcp,ms,pass
 
-# s.cv03.7 absurd
+# s.cv03.7
 apc-Latn/arabizi: {el} {beb} {msakkar}.
 = el *beb,sg~3:nsubj *sakkar,ptcp,ms,pass
 
-# s.cv03.8 absurd
+# s.cv03.8
 apc-Arab/standard: {الشبّاك} {مفتوح}.
 apc-Arab/standard~vocalized: {الشِّبّاك} {مَفْتوح}.
 = el,*shebbek,sg~2:nsubj *fata7,ptcp,ms,pass
 
-# s.cv03.8 absurd
+# s.cv03.8
 apc-Latn/arabizi: {el} {shebbek} {maftu7}.
 = el *shebbek,sg~3:nsubj *fata7,ptcp,ms,pass
 
@@ -18752,21 +18752,21 @@ apc-Arab/standard~vocalized: {شايْهُن} {سُخُن}.
 apc-Latn/arabizi: {shayon} {sokhn}.
 = *shay,sg,poss-3pl~2:nsubj *sokhn,ms
 
-# s.cv07.139 absurd
+# s.cv07.139
 apc-Arab/standard: {الطاولة} {مأخودة}.
 apc-Arab/standard~vocalized: {الطّاوْلِة} {مَأْخودِة}.
 = el,*tawle,sg~2:nsubj *akhad,ptcp,fs,pass
 
-# s.cv07.139 absurd
+# s.cv07.139
 apc-Latn/arabizi: {el} {tawle} {ma2khude}.
 = el>2:det *tawle,sg~3:nsubj *akhad,ptcp,fs,pass
 
-# s.cv07.140 absurd
+# s.cv07.140
 apc-Arab/standard: {المنقوشة} {مأكولة}؟
 apc-Arab/standard~vocalized: {المَنْقوشِة} {مَأْكولِة}؟
 = el,*man2oushe,sg~2:nsubj *akal,ptcp,fs,pass
 
-# s.cv07.140 absurd
+# s.cv07.140
 apc-Latn/arabizi: {el} {man2oushe} {ma2kule}?
 = el *man2oushe,sg~3:nsubj *akal,fs,ptcp,pass
 
@@ -19261,12 +19261,12 @@ apc-Arab/standard~vocalized: {الأَكِل} {سُخُن}.
 apc-Latn/arabizi: {el} {akl} {sokhn}.
 = el *akl,sg~3:nsubj *sokhn,ms
 
-# s.cv08.619 absurd
+# s.cv08.619
 apc-Arab/standard: {الأكل} {مأكول}.
 apc-Arab/standard~vocalized: {الأَكِل} {مَأْكول}.
 = el,*akl,sg~2:nsubj *akal,ptcp,ms,pass
 
-# s.cv08.619 absurd
+# s.cv08.619
 apc-Latn/arabizi: {el} {akl} {ma2kul}.
 = el *akl,sg~3:nsubj *akal,ptcp,ms,pass
 
@@ -19300,7 +19300,7 @@ apc-Arab/standard~vocalized: {بَدّي} {اَعْرِف}.
 apc-Latn/arabizi: {baddi} {a3ref}.
 = *badd,poss-1sg sub,impf-1sg,*3eref
 
-# s.cv08.626 absurd
+# s.cv08.626
 apc-Arab/standard: {الأكل} {مش} {مأكول}.
 apc-Arab/standard~vocalized: {الأَكِل} {مِش} {مَأْكول}.
 = el,*akl,sg~3:nsubj mish *akal,ptcp,ms,pass

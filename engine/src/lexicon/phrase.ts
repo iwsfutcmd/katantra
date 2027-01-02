@@ -142,29 +142,40 @@ const unmarkedFits = (u: Unmarked[number], entry: Lexeme, value: (feature: strin
 /** A slot of a head's frame (ADR 0186): what the head takes by one relation. */
 export type FrameSlot = NonNullable<Lexeme["frame"]>[string];
 
+/** What a slot says of the word in it: its part of speech, its values, its sense. The rest says how it stands there. */
+const TAKES: readonly string[] = ["pos", "has", "lacks", "expects", "of", "role"];
+
 /**
- * A word's frame as it is written: its base's (ADR 0186), changed by each of the language's `alternations` its lexemes
- * meet, in order (jv rotiné dipangan ibu: a passive's subject is what is eaten, and who eats stands after it).
+ * A word's frame as it is written in the phrase `words`: its base's (ADR 0186), changed by each of the language's `alternations` its lexemes
+ * and the words next to it meet, in order (jv rotiné dipangan ibu: a passive's subject is what is eaten, and who eats stands after it). A slot
+ * moved to a relation the head has a slot for already takes its place: it stands as that one did (its evidence, its marking), and takes what it
+ * took before (es el arroz está cocinado: the subject is what is cooked); with nothing to move there the slot is as it was (está dormido).
  */
-export const frameAs = (lang: CompiledLanguage, word: PhraseWord): Lexeme["frame"] => {
+export const frameAs = (lang: CompiledLanguage, word: PhraseWord, words: readonly PhraseWord[]): Lexeme["frame"] => {
   const base = baseOf(word);
   const frame = base === undefined ? undefined : lang.lexemes.get(lexemeId(base.lexeme))?.frame;
   const rules = lang.declared.alternations;
   if (frame === undefined || rules === undefined) return frame;
   const ids = new Set(word.lexemes.map((l) => lexemeId(l.lexeme)));
   const brought: Record<string, string> = Object.assign({}, ...word.lexemes.map((l) => lang.lexemes.get(lexemeId(l.lexeme))?.realises ?? {}));
+  const at = words.findIndex((w) => w.n === word.n);
+  const next = new Set([words[at - 1], words[at + 1]].flatMap((w) => (w === undefined ? [] : [lexemeId(baseOf(w)?.lexeme ?? "")])));
   return rules.reduce<NonNullable<Lexeme["frame"]>>((now, rule) => {
     if (rule.with !== undefined && !rule.with.some((l) => ids.has(lexemeId(l)))) return now;
+    if (rule.beside !== undefined && !rule.beside.some((l) => next.has(lexemeId(l)))) return now;
     if (!hasValues(brought, rule.has ?? {})) return now;
-    return Object.fromEntries(
-      Object.entries(now).flatMap(([rel, slot]) => {
-        if (rule.drops?.includes(rel) === true) return [];
-        const to = rule.moves?.[rel];
-        if (to === undefined) return [[rel, slot]];
-        const { at: _at, ...rest } = slot;
-        return [[to.rel, { ...rest, ...(to.at !== undefined && { at: to.at }) }]];
-      }),
-    );
+    const kept = Object.entries(now).filter(([rel]) => rule.drops?.includes(rel) !== true);
+    const stays = Object.fromEntries(kept.filter(([rel]) => rule.moves?.[rel] === undefined));
+    const moved = kept.flatMap(([rel, slot]) => {
+      const to = rule.moves?.[rel];
+      if (to === undefined) return [];
+      const { at: _at, ...rest } = slot;
+      const was = stays[to.rel];
+      const only = (s: FrameSlot, takes: boolean): FrameSlot => Object.fromEntries(Object.entries(s).filter(([k]) => k !== "at" && TAKES.includes(k) === takes));
+      const stood = was === undefined ? rest : { ...only(was, false), ...only(rest, true) };
+      return [[to.rel, { ...stood, ...(to.at !== undefined && { at: to.at }) }] as const];
+    });
+    return { ...stays, ...Object.fromEntries(moved) };
   }, frame);
 };
 
@@ -385,7 +396,7 @@ export const realisePhrase = (lang: CompiledLanguage, words: readonly PhraseWord
       const side = words.indexOf(word) < words.indexOf(head) ? "before" : "after";
       // A relation its own part of speech states no host for stands where its head's frame has a slot it fits (ADR 0186:
       // yue 雞 as 飲's object), merging nothing.
-      const slot = all.length === 0 && word.rel !== undefined ? frameAs(lang, head)?.[word.rel] : undefined;
+      const slot = all.length === 0 && word.rel !== undefined ? frameAs(lang, head, words)?.[word.rel] : undefined;
       if (slot !== undefined && fitsSlot(slot, base.value, side, () => writtenFeats(lang, word, options))) return ok({ conditions: { rel: word.rel as string }, index: 0, framed: true });
       if (all.length === 0) return err({ kind: "word", n: word.n, error: { kind: "attach", lexeme: base.value.id, rel: word.rel ?? "" } });
       const judged: { readonly host: Host; readonly kind: string; readonly error?: RealiseError; readonly waits?: readonly string[] }[] = [];
@@ -1223,7 +1234,7 @@ const searchHeads = (lang: CompiledLanguage, words: readonly PhraseWord[], optio
     for (const j of near) {
       const h = words[j] as PhraseWord;
       if (!own.some((c) => c.pos === undefined || c.pos.some((p) => p === posOf(h)))) continue;
-      const frame = frameAs(lang, h) ?? {};
+      const frame = frameAs(lang, h, words) ?? {};
       const rel = Object.keys(frame).find((r) => rels.has(r));
       if (rel === undefined) return undefined;
       if (filled.has(`${h.n} ${rel}`) || [...takes.values()].some((ts) => ts.some((t) => t.head === h.n && t.rel === rel))) continue;
@@ -1330,7 +1341,7 @@ const searchHeads = (lang: CompiledLanguage, words: readonly PhraseWord[], optio
     const at = words.findIndex((x) => x.n === n);
     if (only === undefined || more.length > 0 || !["NOUN", "PROPN"].includes(posOf(words[at] as PhraseWord) ?? "")) return false;
     const head = words.find((x) => x.n === only.head);
-    if (head === undefined || frameAs(lang, head)?.[only.rel]?.alone !== true) return false;
+    if (head === undefined || frameAs(lang, head, words)?.[only.rel]?.alone !== true) return false;
     return [...takes].some(([m, [other, ...others]]) => {
       const to = words.findIndex((x) => x.n === m);
       if (m === n || others.length > 0 || other?.head !== only.head || other.rel !== only.rel) return false;
@@ -1367,7 +1378,7 @@ const searchHeads = (lang: CompiledLanguage, words: readonly PhraseWord[], optio
     for (const [j, h] of words.entries()) {
       // An argument stands in its head's own clause (es quiere que Lili venga: Lili is no object of quiere's).
       if (h === w || clauses.get(h.n) !== clauses.get(w.n)) continue;
-      const frame = frameAs(lang, h);
+      const frame = frameAs(lang, h, words);
       if (frame === undefined) continue;
       const side = i < j ? "before" : "after";
       const merges = (rel: string): boolean => {
@@ -1408,7 +1419,7 @@ const searchHeads = (lang: CompiledLanguage, words: readonly PhraseWord[], optio
   const sensible = (n: number, x: { readonly head: number; readonly rel: string }): boolean => {
     const base = baseOf(words[indexOf.get(n) as number] as PhraseWord);
     const classes = base === undefined ? undefined : lang.lexemes.get(lexemeId(base.lexeme))?.semantic;
-    const expects = frameAs(lang, words[indexOf.get(x.head) as number] as PhraseWord)?.[x.rel]?.expects;
+    const expects = frameAs(lang, words[indexOf.get(x.head) as number] as PhraseWord, words)?.[x.rel]?.expects;
     return classes === undefined || expects === undefined || classes.some((c) => expects.includes(c));
   };
   const across = new Map<number, readonly { readonly head: number; readonly rel: string }[]>();
@@ -1505,7 +1516,7 @@ const searchHeads = (lang: CompiledLanguage, words: readonly PhraseWord[], optio
     if (rule === undefined || a === undefined || b === undefined || rivals.length !== 2) return undefined;
     const place = (n: number): number => at.get(n) as number;
     const head = words[place(a.head)] as PhraseWord;
-    const slots = Object.entries(frameAs(lang, head) ?? {}).filter(([, slot]) => slot.of === a.rel);
+    const slots = Object.entries(frameAs(lang, head, words) ?? {}).filter(([, slot]) => slot.of === a.rel);
     const [predicate] = slots;
     if (predicate === undefined || slots.length > 1) return undefined;
     const [rel, slot] = predicate;
@@ -1690,7 +1701,7 @@ const saidOf = (lang: CompiledLanguage, words: readonly PhraseWord[], options: P
   const out = new Map<number, number>();
   const posOf = (w: PhraseWord | undefined): string | undefined => lang.lexemes.get(lexemeId((w === undefined ? undefined : baseOf(w))?.lexeme ?? ""))?.pos;
   const isNoun = (w: PhraseWord | undefined): boolean => ["NOUN", "PROPN"].includes(posOf(w) ?? "");
-  const adjectives = words.filter((w) => posOf(w) === "ADJ" && frameAs(lang, w)?.["nsubj"] !== undefined && !words.some((d) => d.head === w.n && d.rel === "nsubj"));
+  const adjectives = words.filter((w) => posOf(w) === "ADJ" && frameAs(lang, w, words)?.["nsubj"] !== undefined && !words.some((d) => d.head === w.n && d.rel === "nsubj"));
   if (adjectives.length === 0) return out;
   const conditionsOf = (w: PhraseWord): readonly MergeOn[] => {
     const on = lang.declared.phrase?.[posOf(w) ?? ""]?.on;
@@ -1739,7 +1750,7 @@ const saidOf = (lang: CompiledLanguage, words: readonly PhraseWord[], options: P
     const copulas = clause.filter((j) => posOf(words[j]) === "AUX");
     const copula = copulas.length === 1 ? words[copulas[0] as number] : undefined;
     if (copula === undefined) {
-      const at = frameAs(lang, w)?.["nsubj"]?.at;
+      const at = frameAs(lang, w, words)?.["nsubj"]?.at;
       if (at === undefined || copulas.length > 0 || clause.some((j) => posOf(words[j]) === "VERB")) continue;
       const nominals = clause.filter((j) => (isNoun(words[j]) || posOf(words[j]) === "PRON") && at === (j < i ? "before" : "after"));
       if (nominals.length === 1) out.set(w.n, (words[nominals[0] as number] as PhraseWord).n);
@@ -1775,7 +1786,7 @@ export const frameFindings = (lang: CompiledLanguage, words: readonly PhraseWord
   };
   const out: FrameFinding[] = [];
   for (const h of words) {
-    const frame = frameAs(lang, h);
+    const frame = frameAs(lang, h, words);
     if (frame === undefined) continue;
     for (const [rel, slot] of Object.entries(frame)) {
       const in_ = words.filter((d) => d.head === h.n && d.rel === rel);
@@ -1860,7 +1871,7 @@ export const swapsAt = (lang: CompiledLanguage, words: readonly PhraseWord[], n:
   const reflexive = words.some((w) => !joinedPronoun(w) && w.lexemes.some((l) => isReflexive(lang.lexemes.get(lexemeId(l.lexeme)))));
   if (reflexive) return ok([]);
   const ownRels = new Set(ownPronoun.values());
-  const apart = words.some((w) => Object.keys(frameAs(lang, w) ?? {}).some((rel) => ownRels.has(rel) && !words.some((d) => d.head === w.n && d.rel === rel && joinedPronoun(d))));
+  const apart = words.some((w) => Object.keys(frameAs(lang, w, words) ?? {}).some((rel) => ownRels.has(rel) && !words.some((d) => d.head === w.n && d.rel === rel && joinedPronoun(d))));
   if (apart) return ok([]);
   const { or, ...first } = on;
   const conditions: readonly MergeOn[] = [first, ...(or ?? []).map((c) => ({ ...c, at: c.at ?? on.at }) as MergeOn)];

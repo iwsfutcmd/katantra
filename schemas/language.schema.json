@@ -411,7 +411,7 @@
   "$defs": {
     "Alternation": {
       "title": "Alternation",
-      "description": "One rule of a language's `alternations`: where the head's lexemes bring every value of `has` and one of them is in `with`, the slots of its frame named in `drops` are gone and those in `moves` stand by another relation, in another place.",
+      "description": "One rule of a language's `alternations`: where the head's lexemes bring every value of `has`, one of them is in `with` and a word next to it is in `beside`, the slots of its frame named in `drops` are gone and those in `moves` stand by another relation, in another place.",
       "type": "object",
       "additionalProperties": false,
       "properties": {
@@ -421,6 +421,15 @@
         },
         "with": {
           "description": "Lexemes merged onto the head, any one of them (jv -aké, -i: who it is done for is the object).",
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "common.schema.json#/$defs/LexemeId"
+          }
+        },
+        "beside": {
+          "description": "Words of their own, any one of them next to the head (es the impersonal se: se cultiva caña, what is grown is the subject).",
           "type": "array",
           "minItems": 1,
           "uniqueItems": true,
@@ -438,7 +447,7 @@
           }
         },
         "moves": {
-          "description": "Slots that stand by another relation (`rel`) and in another place (`at`; absent, either), keeping what they expect.",
+          "description": "Slots that stand by another relation (`rel`) and in another place (`at`; absent, either), keeping what they expect. One moved to a relation the head has a slot for takes that slot's place.",
           "type": "object",
           "minProperties": 1,
           "propertyNames": {

@@ -500,3 +500,9 @@ of is worked out for sense alone, so nothing is refused, and no accept set or ga
 (*el azúcar está alta*). The classes are the ones uz, jv, apc, mnc and chg have for the same meanings, and each was held to
 every line of Nabu's course: none is marked absurd but one, by what stands beside it (*Sí, mi vida. Está muy rica*).
 Adjectives said of nearly anything (good, new, big) have no frame. REVIEW.
+
+**What is done to something is said of it** (2027-01-02, #8). A participle that agrees (*el arroz está cocinado*, *las hojas son
+cosechadas*) and a verb beside the impersonal *se* (*se cultiva caña*) take as their subject what the verb takes as its object
+(language.yaml `alternations`): the rice is not who cooks. After *haber* the participle agrees with nothing, and its subject is
+still who did it. So the noun beside an impersonal *se* is found as its verb's subject, which its number shows (*se ven los mogotes*),
+and no longer as its object. REVIEW.

@@ -3455,7 +3455,7 @@ es-Latn/standard: {El} {mojo} {se} {hace} {con} {ajo} {y} {naranja} {agria}.
 
 # s.u14.17
 es-Latn/standard: {En} {Miami} {se} {vende} {mojo} {en} {pomos}, {pero} {Abuela} {lo} {hace}.
-= en>2:case miami se.impersonal *vender,pres,3sg *mojo,sg~4:obj en>7:case *pomo,pl pero *abuela,sg lo *hacer,pres,3sg
+= en>2:case miami se.impersonal *vender,pres,3sg *mojo,sg~4:nsubj en>7:case *pomo,pl pero *abuela,sg lo *hacer,pres,3sg
 
 # s.u14.18
 es-Latn/standard: {Pica} {el} {ajo} {y} {échalo} {en} {la} {naranja} {agria}.
@@ -3667,7 +3667,7 @@ es-Latn/standard: {Aquí} {se} {come} {bien}.
 
 # s.u14.70
 es-Latn/standard: {En} {Miami} {se} {habla} {español}.
-= en miami se.impersonal *hablar,pres,3sg *español,sg~4:obj
+= en miami se.impersonal *hablar,pres,3sg *español,sg~4:nsubj
 
 # s.u14.71
 es-Latn/standard: {Si} {tú} {quieres}, {yo} {cocino}.
@@ -3679,7 +3679,7 @@ es-Latn/standard: {Mi} {abuela} {siempre} {cocina} {arroz}.
 
 # s.u14.73
 es-Latn/standard: {En} {Cuba} {se} {toma} {mucho} {café}.
-= en cuba se.impersonal *tomar,pres,3sg *mucho,masc,sg *café,sg~4:obj
+= en cuba se.impersonal *tomar,pres,3sg *mucho,masc,sg *café,sg~4:nsubj
 
 # s.u14.74
 es-Latn/standard: {Aquí} {se} {vive} {bien}.
@@ -3711,7 +3711,7 @@ es-Latn/standard: {Después}, {fríe} {todo} {en} {un} {poco} {de} {aceite}.
 
 # es.story.u14#5
 es-Latn/standard: {Abuela}, ¿{cuánto} {comino} {se} {echa}?
-= *abuela,sg~5:nsubj *cuánto,masc,sg *comino,sg se.impersonal *echar,pres,3sg
+= *abuela,sg *cuánto,masc,sg *comino,sg~5:nsubj se.impersonal *echar,pres,3sg
 
 # es.story.u14#6
 es-Latn/standard: {Un} {poco}. ¡{No} {eches} {mucho}!
@@ -3731,7 +3731,7 @@ es-Latn/standard: {Una} {vez} {yo} {la} {abrí}, {y} {tu} {abuela} {no} {me} {ha
 
 # es.story.u14#12
 es-Latn/standard: {Los} {frijoles} {no} {se} {comen} {hoy}.
-= *el,masc,pl>2:det *frijol,pl no se.impersonal *comer,pres,3pl hoy
+= *el,masc,pl>2:det *frijol,pl~5:nsubj no se.impersonal *comer,pres,3pl hoy
 
 # es.story.u14#13
 es-Latn/standard: ¿{No}? ¿{Y} {cuándo} {se} {comen}?
@@ -3963,7 +3963,7 @@ es-Latn/standard: {Querida} {tía}: {te} {extraño} {mucho}. {Aquí} {en} {Miami
 
 # es.story.u15#4
 es-Latn/standard: ¡{Ay}, {Daniel}! {Hola} {se} {escribe} {con} {hache}.
-= ay daniel~5:nsubj hola se.impersonal *escribir,pres,3sg con>7:case *hache,sg
+= ay daniel hola se.impersonal *escribir,pres,3sg con>7:case *hache,sg
 
 # es.story.u15#5
 es-Latn/standard: ¿{Con} {hache}? ¿{Y} {la} {ola} {de} {la} {playa}?
@@ -4495,7 +4495,7 @@ es-Latn/standard: ¡{Yo}! {Y} {tengo} {una} {data} {muy} {buena}.
 
 # es.story.u17#7
 es-Latn/standard: ¡{Mi'jo}, {la} {data} {no} {se} {dice}!
-= *mijo,masc,sg~6:nsubj *el,fem,sg>3:det *data,sg no se.impersonal *decir,pres,3sg
+= *mijo,masc,sg *el,fem,sg>3:det *data,sg no se.impersonal *decir,pres,3sg
 
 # es.story.u17#8
 es-Latn/standard: {Paso}. {No} {tengo} {fichas} {con} {nueve}.
@@ -6827,7 +6827,7 @@ es-Latn/standard: {Los} {turistas} {con} {los} {que} {hablamos} {no} {hablaban} 
 
 # s.u25.22
 es-Latn/standard: {Desde} {el} {balcón} {de} {mi} {tía} {se} {ve} {el} {Capitolio}.
-= desde>3:case *el,masc,sg>3:det *balcón,sg de>6:case *mi,fem,sg>6:det *tío,fem,sg se.impersonal *ver,pres,3sg *el,masc,sg>10:det capitolio~8:obj
+= desde>3:case *el,masc,sg>3:det *balcón,sg de>6:case *mi,fem,sg>6:det *tío,fem,sg se.impersonal *ver,pres,3sg *el,masc,sg>10:det capitolio~8:nsubj
 
 # s.u25.23
 es-Latn/standard: {El} {Capitolio} {es} {el} {edificio} {más} {lindo} {que} {he} {visto} {en} {La} {Habana}.
@@ -6835,15 +6835,15 @@ es-Latn/standard: {El} {Capitolio} {es} {el} {edificio} {más} {lindo} {que} {he
 
 # s.u25.24
 es-Latn/standard: {Por} {la} {noche}, {desde} {el} {Malecón} {se} {ve} {la} {luz} {del} {Morro}.
-= por>3:case *el,fem,sg>3:det *noche,sg desde>6:case *el,masc,sg>6:det malecón se.impersonal *ver,pres,3sg *el,fem,sg>10:det *luz,sg~8:obj del>12:case morro
+= por>3:case *el,fem,sg>3:det *noche,sg desde>6:case *el,masc,sg>6:det malecón se.impersonal *ver,pres,3sg *el,fem,sg>10:det *luz,sg~8:nsubj del>12:case morro
 
 # s.u25.25
 es-Latn/standard: {Fuimos} {al} {Morro}, {desde} {el} {cual} {se} {ve} {toda} {la} {bahía}.
-= *ir,pret.1pl al>3:case morro~1:obl desde>6:case *el,masc,sg cual se.impersonal *ver,pres,3sg *todo,fem,sg>11:det *el,fem,sg>11:det *bahía,sg~8:obj
+= *ir,pret.1pl al>3:case morro~1:obl desde>6:case *el,masc,sg cual se.impersonal *ver,pres,3sg *todo,fem,sg>11:det *el,fem,sg>11:det *bahía,sg~8:nsubj
 
 # s.u25.26
 es-Latn/standard: {Marisol} {tiene} {un} {balcón} {desde} {el} {cual} {se} {ve} {todo} {el} {barrio}.
-= marisol~2:nsubj *tener,pres,3sg *un,masc,sg>4:det *balcón,sg~2:obj desde>7:case *el,masc,sg cual se.impersonal *ver,pres,3sg *todo,masc,sg>12:det *el,masc,sg>12:det *barrio,sg~9:obj
+= marisol~2:nsubj *tener,pres,3sg *un,masc,sg>4:det *balcón,sg desde>7:case *el,masc,sg cual se.impersonal *ver,pres,3sg *todo,masc,sg>12:det *el,masc,sg>12:det *barrio,sg~9:nsubj
 
 # s.u25.27
 es-Latn/standard: {El} {edificio} {en} {el} {cual} {vive} {Marisol} {tiene} {cien} {años}.
@@ -7031,7 +7031,7 @@ es-Latn/standard: {Viñales} {es} {un} {pueblo} {que} {está} {en} {Pinar} {del}
 
 # s.u26.2
 es-Latn/standard: {Desde} {el} {pueblo} {se} {ven} {los} {mogotes} {del} {valle}.
-= desde>3:case *el,masc,sg>3:det *pueblo,sg se.impersonal *ver,pres,3pl *el,masc,pl>7:det *mogote,pl~5:obj del>9:case *valle,sg
+= desde>3:case *el,masc,sg>3:det *pueblo,sg se.impersonal *ver,pres,3pl *el,masc,pl>7:det *mogote,pl~5:nsubj del>9:case *valle,sg
 
 # s.u26.3
 es-Latn/standard: {El} {valle} {de} {Viñales} {es} {visitado} {por} {muchos} {turistas}.
@@ -7051,7 +7051,7 @@ es-Latn/standard: {En} {el} {campo} {se} {trabaja} {mucho}, {pero} {se} {come} {
 
 # s.u26.7
 es-Latn/standard: {El} {tabaco} {se} {cultiva} {en} {Pinar} {del} {Río}.
-= *el,masc,sg>2:det *tabaco,sg se.impersonal *cultivar,pres,3sg en>6:case *pinar-del-río,sg pinar-del-río *pinar-del-río,sg
+= *el,masc,sg>2:det *tabaco,sg~4:nsubj se.impersonal *cultivar,pres,3sg en>6:case *pinar-del-río,sg pinar-del-río *pinar-del-río,sg
 
 # s.u26.8
 es-Latn/standard: {Dicen} {que} {el} {mejor} {tabaco} {del} {mundo} {es} {de} {Pinar} {del} {Río}.
@@ -7059,17 +7059,17 @@ es-Latn/standard: {Dicen} {que} {el} {mejor} {tabaco} {del} {mundo} {es} {de} {P
 
 # s.u26.9
 es-Latn/standard: {La} {vega} {es} {el} {campo} {donde} {se} {cultiva} {el} {tabaco}.
-= *el,fem,sg>2:det *vega,sg *ser,pres,3sg *el,masc,sg>5:det *campo,sg donde se.impersonal *cultivar,pres,3sg *el,masc,sg>10:det *tabaco,sg~8:obj
+= *el,fem,sg>2:det *vega,sg *ser,pres,3sg *el,masc,sg>5:det *campo,sg donde se.impersonal *cultivar,pres,3sg *el,masc,sg>10:det *tabaco,sg~8:nsubj
 
 # s.u26.10
 es-Latn/standard: {Primero} {se} {siembra} {el} {tabaco}, {y} {después} {se} {cosecha}.
-= *primero,masc,sg se.impersonal *sembrar,pres,3sg *el,masc,sg>5:det *tabaco,sg~3:obj y después se.impersonal *cosechar,pres,3sg
+= *primero,masc,sg se.impersonal *sembrar,pres,3sg *el,masc,sg>5:det *tabaco,sg y después se.impersonal *cosechar,pres,3sg
 
 # s.u26.11
 es-Latn/standard: {Las} {hojas} {de} {tabaco} {se} {secan} {en} {una} {casa} {de} {tabaco}.
-= *el,fem,pl>2:det *hoja,pl de>4:case *tabaco,sg se.impersonal *secar,pres,3pl en>9:case *un,fem,sg>9:det *casa,sg de>11:case *tabaco,sg
+= *el,fem,pl>2:det *hoja,pl~6:nsubj de>4:case *tabaco,sg se.impersonal *secar,pres,3pl en>9:case *un,fem,sg>9:det *casa,sg de>11:case *tabaco,sg
 
-# s.u26.12 absurd
+# s.u26.12
 es-Latn/standard: {En} {la} {vega}, {las} {hojas} {son} {cosechadas} {una} {por} {una}.
 = en>3:case *el,fem,sg>3:det *vega,sg *el,fem,pl>5:det *hoja,pl~7:nsubj *ser,pres,3pl *cosechar,part,fem,pl *uno,fem,sg por>10:case *uno,fem,sg
 
@@ -7081,7 +7081,7 @@ es-Latn/standard: {Abuelo} {Pepe} {siempre} {dice} {que} {el} {tabaco} {cubano} 
 es-Latn/standard: {En} {Matanzas} {visitamos} {el} {campo} {donde} {vivía} {Abuela} {de} {niña}.
 = en>2:case matanzas *visitar,pret.1pl *el,masc,sg>5:det *campo,sg>3:obj donde *vivir,impf,sg.verb *abuela,sg>7:nsubj de>10:case *niño,fem,sg>7:advcl
 
-# s.u26.15 absurd
+# s.u26.15
 es-Latn/standard: {En} {Matanzas} {se} {cultivaba} {mucha} {caña} {de} {azúcar}.
 = en>2:case matanzas se.impersonal *cultivar,impf,sg.verb *mucho,fem,sg *caña,sg~4:nsubj de>8:case *azúcar,masc,sg
 
@@ -7093,7 +7093,7 @@ es-Latn/standard: {La} {caña} {se} {llevaba} {al} {central}, {donde} {se} {hac�
 es-Latn/standard: {Mi} {bisabuelo} {cortaba} {caña} {en} {un} {central} {de} {Matanzas}.
 = *mi,masc,sg>2:det *bisabuelo,sg>3:nsubj *cortar,impf,sg.verb *caña,sg>3:obj en>7:case *un,masc,sg>7:det *central,sg de>9:case matanzas
 
-# s.u26.18 absurd
+# s.u26.18
 es-Latn/standard: {La} {caña} {se} {cortaba} {con} {machete}, {y} {era} {mucho} {trabajo}.
 = *el,fem,sg>2:det *caña,sg>4:nsubj se.impersonal *cortar,impf,sg.verb con>6:case *machete,sg y *ser,impf,sg.verb *mucho,masc,sg *trabajo,sg>8:xcomp
 
@@ -7181,19 +7181,19 @@ es-Latn/standard: ¿{Qué} {mango} {escoges}?
 es-Latn/standard: {Ella} {escogió} {el} {mango} {más} {grande}.
 = ella~2:nsubj *escoger,pret.3sg *el,masc,sg *mango,sg~2:obj más *grande,masc,sg
 
-# s.u26.40 absurd
+# s.u26.40
 es-Latn/standard: {El} {pollo} {está} {asado}.
 = *el,masc,sg *pollo,sg~4:nsubj *estar,pres,3sg *asar,part,masc,sg
 
-# s.u26.41 absurd
+# s.u26.41
 es-Latn/standard: {El} {arroz} {está} {cocinado}.
 = *el,masc,sg *arroz,sg~4:nsubj *estar,pres,3sg *cocinar,part,masc,sg
 
-# s.u26.42 absurd
+# s.u26.42
 es-Latn/standard: {La} {maleta} {está} {abierta}.
 = *el,fem,sg *maleta,sg~4:nsubj *estar,pres,3sg *abrir,part,fem,sg
 
-# s.u26.43 absurd
+# s.u26.43
 es-Latn/standard: {La} {maleta} {está} {preparada}.
 = *el,fem,sg *maleta,sg~4:nsubj *estar,pres,3sg *preparar,part,fem,sg
 
@@ -7255,15 +7255,15 @@ es-Latn/standard: {El} {niño} {vende} {maníes}.
 
 # es.story.u26#0
 es-Latn/standard: ¡{Buenos} {días}! {Esta} {es} {la} {vega} {donde} {se} {cultiva} {mi} {tabaco}.
-= *buenos-días,masc,pl *buenos-días,pl *este,fem,sg *ser,pres,3sg *el,fem,sg>6:det *vega,sg donde se.impersonal *cultivar,pres,3sg *mi,masc,sg>11:det *tabaco,sg~9:obj
+= *buenos-días,masc,pl *buenos-días,pl *este,fem,sg *ser,pres,3sg *el,fem,sg>6:det *vega,sg donde se.impersonal *cultivar,pres,3sg *mi,masc,sg>11:det *tabaco,sg
 
 # es.story.u26#1
 es-Latn/standard: {Mi} {primo} {es} {de} {Miami} {y} {quiere} {ver} {cómo} {se} {hace} {un} {tabaco}.
-= *mi,masc,sg>2:det *primo,masc,sg *ser,pres,3sg de>5:case miami y *querer,pres,3sg *ver,inf cómo se.impersonal *hacer,pres,3sg *un,masc,sg>13:det *tabaco,sg~11:obj
+= *mi,masc,sg>2:det *primo,masc,sg *ser,pres,3sg de>5:case miami y *querer,pres,3sg *ver,inf cómo se.impersonal *hacer,pres,3sg *un,masc,sg>13:det *tabaco,sg~11:nsubj
 
 # es.story.u26#2
 es-Latn/standard: {Primero} {se} {siembra} {el} {tabaco}, {y} {después} {se} {cosechan} {las} {hojas}.
-= *primero,masc,sg se.impersonal *sembrar,pres,3sg *el,masc,sg>5:det *tabaco,sg~3:obj y después se.impersonal *cosechar,pres,3pl *el,fem,pl>11:det *hoja,pl~9:obj
+= *primero,masc,sg se.impersonal *sembrar,pres,3sg *el,masc,sg>5:det *tabaco,sg~3:nsubj y después se.impersonal *cosechar,pres,3pl *el,fem,pl>11:det *hoja,pl~9:nsubj
 
 # es.story.u26#3
 es-Latn/standard: ¿{Y} {qué} {se} {hace} {con} {las} {hojas}?
@@ -7271,7 +7271,7 @@ es-Latn/standard: ¿{Y} {qué} {se} {hace} {con} {las} {hojas}?
 
 # es.story.u26#4
 es-Latn/standard: {Las} {hojas} {se} {secan} {en} {la} {casa} {de} {tabaco}.
-= *el,fem,pl>2:det *hoja,pl se.impersonal *secar,pres,3pl en>7:case *el,fem,sg>7:det *casa,sg de>9:case *tabaco,sg
+= *el,fem,pl>2:det *hoja,pl~4:nsubj se.impersonal *secar,pres,3pl en>7:case *el,fem,sg>7:det *casa,sg de>9:case *tabaco,sg
 
 # es.story.u26#6
 es-Latn/standard: {Daniel} {ve} {un} {ave} {azul}, {blanca} {y} {roja} {en} {una} {palma} {real}.
@@ -10187,7 +10187,7 @@ es-Latn/standard: {Así} {es}.
 
 # s.cf12.19
 es-Latn/standard: {Aquí} {se} {habla} {español}.
-= aquí se.impersonal *hablar,pres,3sg *español,sg~3:obj
+= aquí se.impersonal *hablar,pres,3sg *español,sg~3:nsubj
 
 # s.cf12.20
 es-Latn/standard: {A} {pesar} {de} {la} {hora}, {vamos}.
@@ -11049,7 +11049,7 @@ es-Latn/standard: ¿{Ustedes} {quieren} {agua} {o} {cerveza}?
 es-Latn/standard: {Para} {mí}, {agua}, {por} {favor}.
 = para *yo,prep *agua,sg por-favor por-favor
 
-# s.cv03.17 absurd
+# s.cv03.17
 es-Latn/standard: {El} {arroz} {ya} {está} {cocinado}.
 = *el,masc,sg *arroz,sg~5:nsubj ya *estar,pres,3sg *cocinar,part,masc,sg
 
@@ -11173,11 +11173,11 @@ es-Latn/standard: {Él} {está} {cocinando} {el} {arroz}.
 es-Latn/standard: {Este} {café} {es} {rico}.
 = *este,masc,sg *café,sg *ser,pres,3sg *rico,masc,sg
 
-# s.cv03.52 absurd
+# s.cv03.52
 es-Latn/standard: {La} {ropa} {está} {tendida}.
 = *el,fem,sg *ropa,sg~4:nsubj *estar,pres,3sg *tender,part,fem,sg
 
-# s.cv03.53 absurd
+# s.cv03.53
 es-Latn/standard: {El} {pollo} {está} {cocinado}.
 = *el,masc,sg *pollo,sg~4:nsubj *estar,pres,3sg *cocinar,part,masc,sg
 
@@ -11313,19 +11313,19 @@ es-Latn/standard: {Nosotros} {comemos} {arroz} {y} {pollo}.
 es-Latn/standard: {Esto} {es} {muy} {rico}.
 = *este,neut,sg *ser,pres,3sg muy *rico,masc,sg
 
-# s.cv03.88 absurd
+# s.cv03.88
 es-Latn/standard: {Los} {frijoles} {ya} {están} {cocinados}.
 = *el,masc,pl *frijol,pl~5:nsubj ya *estar,pres,3pl *cocinar,part,masc,pl
 
-# s.cv03.89 absurd
+# s.cv03.89
 es-Latn/standard: {La} {yuca} {ya} {está} {cocinada}.
 = *el,fem,sg *yuca,sg~5:nsubj ya *estar,pres,3sg *cocinar,part,fem,sg
 
-# s.cv03.90 absurd
+# s.cv03.90
 es-Latn/standard: {El} {café} {ya} {está} {servido}.
 = *el,masc,sg *café,sg~5:nsubj ya *estar,pres,3sg *servir,part,masc,sg
 
-# s.cv03.91 absurd
+# s.cv03.91
 es-Latn/standard: {El} {pollo} {ya} {está} {cocinado}.
 = *el,masc,sg *pollo,sg~5:nsubj ya *estar,pres,3sg *cocinar,part,masc,sg
 
@@ -11969,7 +11969,7 @@ es-Latn/standard: {A} {ella} {le} {gustan} {las} {flores}.
 es-Latn/standard: {Las} {flores} {son} {baratas}.
 = *el,fem,pl *flor,pl *ser,pres,3pl *barato,fem,pl
 
-# s.cv06.16 absurd
+# s.cv06.16
 es-Latn/standard: {El} {café} {ya} {está} {comprado}.
 = *el,masc,sg *café,sg~5:nsubj ya *estar,pres,3sg *comprar,part,masc,sg
 
@@ -12109,7 +12109,7 @@ es-Latn/standard: {Hay} {dos} {cumpleaños} {hoy} {en} {mi} {familia}.
 es-Latn/standard: {La} {playa} {es} {más} {linda} {que} {el} {parque}.
 = *el,fem,sg *playa,sg *ser,pres,3sg más *lindo,fem,sg que.than *el,masc,sg *parque,sg
 
-# s.cv06.52 absurd
+# s.cv06.52
 es-Latn/standard: {El} {regalo} {ya} {está} {comprado}.
 = *el,masc,sg *regalo,sg~5:nsubj ya *estar,pres,3sg *comprar,part,masc,sg
 

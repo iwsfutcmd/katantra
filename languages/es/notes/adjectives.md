@@ -13,3 +13,5 @@ Left with no frame, as they are said of nearly anything: *bueno, mejor, peor, nu
 | its relation to ser stated: the same | <bdi lang="es-Latn">la ropa es muy cara</bdi>, word 2 | <bdi lang="es-Latn">la cerveza es muy cara</bdi><br><bdi lang="es-Latn">la semana es muy cara</bdi> (absurd) |
 | young: a person or an animal | <bdi lang="es-Latn">mi mujer es muy joven</bdi>, word 2 | <bdi lang="es-Latn">mi mesa es muy joven</bdi> (absurd) |
 | good has no frame | <bdi lang="es-Latn">la mesa es buena</bdi>, word 2 | <bdi lang="es-Latn">la semana es buena</bdi><br><bdi lang="es-Latn">la cerveza es buena</bdi> |
+| a participle that agrees is said of what the verb takes as its object (`alternations`): what is cooked | <bdi lang="es-Latn">el arroz está cocinado</bdi>, word 2 | <bdi lang="es-Latn">el pollo está cocinado</bdi><br><bdi lang="es-Latn">el cuchillo está cocinado</bdi> (absurd) |
+| beside the impersonal *se*: what is grown | <bdi lang="es-Latn">el tabaco se cultiva</bdi>, word 2 | <bdi lang="es-Latn">el arroz se cultiva</bdi><br><bdi lang="es-Latn">el pulóver se cultiva</bdi> (absurd) |

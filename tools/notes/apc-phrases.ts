@@ -307,14 +307,15 @@ const PUTS = [
   ["plural", "el,*tyeb,pl.noun>2:nsubj *rkhis,fs", 1, ["jeddo", "khamis", "dafter", "wlad"], "clothes: a plural the class gives (dafeter) or a word cited as one (wlad), never grandpa or Thursday"],
   ["plural-owned", "*tyeb,pl.noun,poss-2fs>2:nsubj *7elo,fs", 1, ["jeddo", "khamis", "dafter"], "the same with an owner's ending, which writes letters of its own"],
   ["singular", "*fostan,sg,poss-1sg>2:nsubj *zghir,ms", 1, ["bet", "wlad", "masari"], "a singular: never a noun that is only ever plural (Katantra #24)"],
+  ["passive", "el,*beb,sg>2:nsubj *sakkar,ptcp,ms,pass", 1, ["shebbek", "mudir"], "a passive participle's subject is what is shut (`alternations`): a window, and the boss is absurd"],
 ] as const;
 for (const [id, spec, n, offered, why] of PUTS) {
   const words = parsePhrase(spec);
   const lexemes = offered.map((o) => `lexeme:${o}`);
   const r = putsAt(lang.value, words, n, lexemes, { spellings: false });
-  const shown = r.ok ? r.value.map((x) => ({ lexeme: x.lexeme, words: x.words.map((w) => ({ n: w.n, lexemes: w.lexemes, added: w.added, removed: w.removed, realisation: { form: w.realisation.form } })) })) : [];
+  const shown = r.ok ? r.value.map((x) => ({ lexeme: x.lexeme, ...(x.absurd === true && { absurd: true }), words: x.words.map((w) => ({ n: w.n, lexemes: w.lexemes, added: w.added, removed: w.removed, realisation: { form: w.realisation.form } })) })) : [];
   vectors.push({ id: `phrase-puts/apc/${id}`, op: "phrase-puts", args: { lang: "apc", words, n, lexemes, spellings: false }, expected: r.ok ? { ok: true, value: shown } : { ok: false, error: r.error }, note: `${spec}: ${why}.` });
-  const text = !r.ok ? `✗ ${r.error.kind}` : r.value.length === 0 ? "none" : r.value.map((x) => spelled(x.words)).join("<br>");
+  const text = !r.ok ? `✗ ${r.error.kind}` : r.value.length === 0 ? "none" : r.value.map((x) => `${spelled(x.words)}${x.absurd === true ? " (absurd)" : ""}`).join("<br>");
   const made = realisePhrase(lang.value, words);
   out += `| ${made.ok ? spelled(made.value) : "✗"}, word ${String(n)}: ${why} | ${offered.map((o) => `\`${o}\``).join(", ")} | ${text} |\n`;
 }

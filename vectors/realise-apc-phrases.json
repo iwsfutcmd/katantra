@@ -7486,6 +7486,7 @@
      },
      {
       "lexeme": "lexeme:wlad",
+      "absurd": true,
       "words": [
        {
         "n": 1,
@@ -7719,6 +7720,159 @@
     ]
    },
    "note": "*fostan,sg,poss-1sg>2:nsubj *zghir,ms: a singular: never a noun that is only ever plural (Katantra #24)."
+  },
+  {
+   "id": "phrase-puts/apc/passive",
+   "op": "phrase-puts",
+   "args": {
+    "lang": "apc",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:el"
+       },
+       {
+        "lexeme": "lexeme:beb",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:sg"
+       }
+      ],
+      "head": 2,
+      "rel": "nsubj"
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:sakkar",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:ptcp"
+       },
+       {
+        "lexeme": "lexeme:ms"
+       },
+       {
+        "lexeme": "lexeme:pass"
+       }
+      ]
+     }
+    ],
+    "n": 1,
+    "lexemes": [
+     "lexeme:shebbek",
+     "lexeme:mudir"
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": [
+     {
+      "lexeme": "lexeme:shebbek",
+      "words": [
+       {
+        "n": 1,
+        "lexemes": [
+         {
+          "lexeme": "lexeme:el"
+         },
+         {
+          "lexeme": "lexeme:shebbek",
+          "base": true
+         },
+         {
+          "lexeme": "lexeme:sg"
+         }
+        ],
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "ا۟ل۟+شِّبّٜاك"
+        }
+       },
+       {
+        "n": 2,
+        "lexemes": [
+         {
+          "lexeme": "lexeme:sakkar",
+          "base": true
+         },
+         {
+          "lexeme": "lexeme:ptcp"
+         },
+         {
+          "lexeme": "lexeme:ms"
+         },
+         {
+          "lexeme": "lexeme:pass"
+         }
+        ],
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "مْسَكَّر"
+        }
+       }
+      ]
+     },
+     {
+      "lexeme": "lexeme:mudir",
+      "absurd": true,
+      "words": [
+       {
+        "n": 1,
+        "lexemes": [
+         {
+          "lexeme": "lexeme:el"
+         },
+         {
+          "lexeme": "lexeme:mudir",
+          "base": true
+         },
+         {
+          "lexeme": "lexeme:sg"
+         }
+        ],
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "ا۟ل+مُدِير"
+        }
+       },
+       {
+        "n": 2,
+        "lexemes": [
+         {
+          "lexeme": "lexeme:sakkar",
+          "base": true
+         },
+         {
+          "lexeme": "lexeme:ptcp"
+         },
+         {
+          "lexeme": "lexeme:ms"
+         },
+         {
+          "lexeme": "lexeme:pass"
+         }
+        ],
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "مْسَكَّر"
+        }
+       }
+      ]
+     }
+    ]
+   },
+   "note": "el,*beb,sg>2:nsubj *sakkar,ptcp,ms,pass: a passive participle's subject is what is shut (`alternations`): a window, and the boss is absurd."
   },
   {
    "id": "phrase-swaps/apc/obj-1pl",
