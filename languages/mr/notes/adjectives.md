@@ -11,3 +11,4 @@ Left with no frame, as they are said of nearly anything: *चांगला, �
 | before आहे, whose subject nothing marks: sweet, no day | <bdi lang="mr-Deva">आंबा गोड आहे</bdi>, word 1 | <bdi lang="mr-Deva">चहा गोड आहे</bdi><br><bdi lang="mr-Deva">दिवस गोड आहे</bdi> (absurd) |
 | clever: a person or an animal, no room | <bdi lang="mr-Deva">माझी बहीण हुशार आहे</bdi>, word 2 | <bdi lang="mr-Deva">माझी मुलगी हुशार आहे</bdi><br><bdi lang="mr-Deva">माझी खोली हुशार आहे</bdi> (absurd) |
 | before its noun: a colour, no work | <bdi lang="mr-Deva">हे हिरवे घर आहे</bdi>, word 3 | <bdi lang="mr-Deva">हे हिरवे पुस्तक आहे</bdi><br><bdi lang="mr-Deva">हे हिरवे काम आहे</bdi> (absurd) |
+| white: no person, who would be गोरी | <bdi lang="mr-Deva">माझी खुर्ची पांढरी आहे</bdi>, word 2 | <bdi lang="mr-Deva">माझी गाडी पांढरी आहे</bdi><br><bdi lang="mr-Deva">माझी बहीण पांढरी आहे</bdi> (absurd) |

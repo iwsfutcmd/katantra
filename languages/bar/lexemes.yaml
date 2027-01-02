@@ -365,7 +365,7 @@ lexemes:
   - {form: '''s', after: {endsIn: '{L}'}}  # geat's, gip's: written onto the verb (Moser: ’s² [Personalpron.]; Weiß 101)
 - id: lexeme:essn
   pos: VERB
-  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}, expects: [food, dish]}}  # REVIEW (katantra#8)
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}, expects: [food, animal, dish]}}  # REVIEW (katantra#8)
   classes: [strong, e-i]
   gloss: {en: to eat}
   notes: {en: 'I iss, er isst, mir essn. The past: i hon gessn.'}
@@ -1244,7 +1244,7 @@ lexemes:
   form: Nocht
 - id: lexeme:nohent
   pos: ADJ
-  frame: {nsubj: {pos: [NOUN, PROPN], expects: [person, animal, place, nature, time, vehicle, event]}}  # REVIEW (katantra#8)
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [person, animal, place, nature, time, vehicle, artefact, event]}}  # REVIEW (katantra#8)
   gloss: {en: 'near, close by'}
   notes: {en: Nohent is nahe.}
   form: nohent
@@ -1476,7 +1476,7 @@ lexemes:
   form: Samstog
 - id: lexeme:schaugn
   pos: VERB
-  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person]}}  # REVIEW (katantra#8)
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: to look}
   notes: {en: Schaug! Look!}
   form: schaug
@@ -1846,7 +1846,7 @@ lexemes:
   spelled: {bar-Latn/moser: [vergelts Gott]}
 - id: lexeme:vergessn
   pos: VERB
-  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}}}  # REVIEW (katantra#8)
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}}}  # REVIEW (katantra#8)
   classes: [strong]
   gloss: {en: to forget}
   notes: {en: 'I vergiss, du vergisch, er vergisst; i hon vergessn, with no g- before ver-. REVIEW: Claude''s; Moser has no entry. Added for -sch after ss and for ver- (#42).'}
@@ -1860,7 +1860,7 @@ lexemes:
   form: verheiratet
 - id: lexeme:versteahn
   pos: VERB
-  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}, expects: [person, text, saying, event]}}  # REVIEW (katantra#8)
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}, expects: [person, text, saying, event]}}  # REVIEW (katantra#8)
   classes: [strong]
   gloss: {en: to understand}
   form: versteah
@@ -1988,7 +1988,7 @@ lexemes:
   form: wos
 - id: lexeme:woschn
   pos: VERB
-  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}, expects: [person, animal, body, food, dish, vehicle, clothing, artefact]}}  # REVIEW (katantra#8)
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}, expects: [person, animal, body, food, dish, vehicle, clothing, artefact]}}  # REVIEW (katantra#8)
   classes: [strong]
   gloss: {en: to wash}
   notes: {en: 'I wosch, du wosch, er woscht; i hon gwoschn (Moser: wåschn [wåschn]). Du wosch, as du ratsch: -sch after sch (#42).'}

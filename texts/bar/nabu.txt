@@ -1481,7 +1481,7 @@ bar-Latn/moser: {Di} {groaßn} {Kinder} {sein} {untn}.
 bar-Latn/moser: {I} {wosch} {mi}.
 = *i,nom~2:nsubj *woschn,pres,1sg *mi,acc>2:expl:pv
 
-# s.u05.127 absurd
+# s.u05.127
 bar-Latn/moser: {Di} {Kotz} {woscht} {si}.
 = *der,fs.dir *kotz,sg,nom~3:nsubj *woschn,pres,3sg *si,acc>3:expl:pv
 

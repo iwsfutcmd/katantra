@@ -253,3 +253,7 @@ none of them makes a sentence marked absurd. No head is found by it: which noun 
 so nothing is refused, and no accept set or gate moves. *जुना* has none, though glossed "of things": an old friend is जुना
 too. The classes are the ones uz, jv, apc, mnc and chg have for the same meanings, and each was held to every line of Nabu's
 course: none is marked absurd. Adjectives said of nearly anything (good, new, big) have no frame. REVIEW.
+
+Of people (2027-01-02, docs/frames.md): *काळा* is said of a dark-skinned person, *पांढरा* of none, who is *गोरा* (Molesworth 1857, s.v.
+*गोरा*: fair, of the complexion). So a white person put beside *पांढरा* is absurd. A made or cooked thing is done (*चहा कर*, make
+tea), a vehicle stops, and a language comes to one who knows it (*त्याला मराठी येत नाही*). REVIEW.

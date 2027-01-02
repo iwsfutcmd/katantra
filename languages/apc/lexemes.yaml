@@ -49,7 +49,7 @@ lexemes:
   note: 'His ''irregular defective'': the last vowel stays a (p. 78).'
 - id: lexeme:2arib
   pos: ADJ
-  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person, place, time, vehicle, event]}}  # REVIEW (katantra#8)
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person, animal, place, nature, time, vehicle, artefact, event]}}  # REVIEW (katantra#8)
   gloss: {en: near; close}
   form: "قَرِيب"
 - id: lexeme:2asir
@@ -195,7 +195,7 @@ lexemes:
   - {spelled: {apc-Arab/standard: [عند], apc-Latn/arabizi: [3en]}}
   - {form: "عِنْدْ\u06df", before: {startsIn: 'ن*'}}  # the d goes into the n of -na (Kline p. 115: 3enna)
 - id: lexeme:3eref
-  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN]}}  # REVIEW (katantra#8)
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person, animal]}, obj: {at: after, pos: [NOUN, PROPN]}}  # REVIEW (katantra#8)
   gloss: {en: know}
   lexemes: [lexeme:√عرف, lexeme:فعل, lexeme:فعل.past-i.present-i]
 - id: lexeme:3eshrin
@@ -240,7 +240,7 @@ lexemes:
   form: "حَقّ"
   spelled: {apc-Arab/standard: [حقّ]}
 - id: lexeme:7abb
-  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN]}}  # REVIEW (katantra#8)
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person, animal]}, obj: {at: after, pos: [NOUN, PROPN]}}  # REVIEW (katantra#8)
   gloss: {en: like; love}
   lexemes: [lexeme:√حبب, lexeme:فعل, lexeme:فعل.present-i]
   spelled: {apc-Arab/standard: [حبّ]}
@@ -392,7 +392,7 @@ lexemes:
   form: "قَهْو\u065cة"
   spelled: {apc-Latn/arabizi: [ahwe]}
 - id: lexeme:akal
-  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person, animal]}, obj: {at: after, pos: [NOUN, PROPN], expects: [food]}}  # REVIEW (katantra#8)
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person, animal]}, obj: {at: after, pos: [NOUN, PROPN], expects: [animal, food]}}  # REVIEW (katantra#8)
   gloss: {en: eat}
   notes: {en: 'kol! eat! (to a man); kili! (to a woman); kilo! (to several people). I eat: bekol (unit 6).'}
   lexemes: [lexeme:√ءكل, lexeme:فعل, lexeme:فعل.present-u]
@@ -541,7 +541,7 @@ lexemes:
   - {feats: {Aspect: Perf}, stem: "بْعَت", status: listed, statement: {author: 'llm:claude@rules-verbs', status: draft}}
 - id: lexeme:b3id
   classes: [f3il]
-  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person, place, time, vehicle, event]}}  # REVIEW (katantra#8)
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person, animal, place, nature, time, vehicle, artefact, event]}}  # REVIEW (katantra#8)
   gloss: {en: far}
   lexemes: [lexeme:√بعد, lexeme:فعيل]
 - id: lexeme:ba2dounes
@@ -936,7 +936,7 @@ lexemes:
   notes: {en: 'sarlon fatra: it''s been a while for them.'}
   form: فَتْرَة
 - id: lexeme:fehem
-  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], expects: [person, text, saying, event]}}  # REVIEW (katantra#8)
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person, animal]}, obj: {at: after, pos: [NOUN, PROPN], expects: [person, text, saying, event]}}  # REVIEW (katantra#8)
   gloss: {en: understand}
   notes: {en: 'fhemt: I understood; ma fhemt: I didn''t understand.'}
   lexemes: [lexeme:√فهم, lexeme:فعل, lexeme:فعل.present-a]
@@ -1934,7 +1934,7 @@ lexemes:
   gloss: {en: fire; the stove (cooking heat)}
   form: نَار
 - id: lexeme:natar
-  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], expects: [person, animal, time, vehicle, text, event]}}  # REVIEW (katantra#8)
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person, animal]}, obj: {at: after, pos: [NOUN, PROPN], expects: [person, animal, time, vehicle, text, event]}}  # REVIEW (katantra#8)
   gloss: {en: wait; wait for}
   notes: {en: 'byentor: he waits; ntor!: wait! (to a man). What you wait for follows with no word for "for": natart el bus.'}
   lexemes: [lexeme:√نطر, lexeme:فعل, lexeme:فعل.present-u]
@@ -1974,7 +1974,7 @@ lexemes:
   gloss: {en: April}
   form: "نِيسَان"
 - id: lexeme:nisi
-  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN]}}  # REVIEW (katantra#8)
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person, animal]}, obj: {at: after, pos: [NOUN, PROPN]}}  # REVIEW (katantra#8)
   gloss: {en: forget}
   notes: {en: 'ma tensa!: don''t forget! (to a woman: ma tensi!).'}
   lexemes: [lexeme:√نسي, lexeme:فعل, lexeme:فعل.present-a]
@@ -2311,7 +2311,7 @@ lexemes:
   notes: {en: 'w rebe3: and a quarter (quarter past).'}
   form: "رِبِع"
 - id: lexeme:rebe7
-  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], expects: [artefact, money, event]}}  # REVIEW (katantra#8)
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person, place]}, obj: {at: after, pos: [NOUN, PROPN], expects: [artefact, money, event]}}  # REVIEW (katantra#8)
   gloss: {en: win}
   lexemes: [lexeme:√ربح, lexeme:فعل, lexeme:فعل.present-a]
 - id: lexeme:resele
@@ -2436,7 +2436,7 @@ lexemes:
   gloss: {en: living room}
   form: "صَال\u065dون"
 - id: lexeme:sama3
-  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], expects: [person, animal, text, saying, event]}}  # REVIEW (katantra#8)
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person, animal]}, obj: {at: after, pos: [NOUN, PROPN], expects: [person, animal, text, saying, event]}}  # REVIEW (katantra#8)
   gloss: {en: listen; hear}
   lexemes: [lexeme:√سمع, lexeme:فعل, lexeme:فعل.present-a]
   note: The lexeme is named sama3; Kline cites seme3, and the course's sme3t agrees with him.
@@ -2701,7 +2701,7 @@ lexemes:
   form: "سُورِي"
 - id: lexeme:stanna
   pos: VERB
-  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], expects: [person, animal, time, vehicle, text, event]}}  # REVIEW (katantra#8)
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person, animal]}, obj: {at: after, pos: [NOUN, PROPN], expects: [person, animal, time, vehicle, text, event]}}  # REVIEW (katantra#8)
   gloss: {en: wait (to a man)}
   notes: {en: 'To a woman: استنّي, stanne. South Levantine; Lebanese says natar (Kline 2022, p. 135).'}
   form: "ا\u06dfسْتَنَّى"

@@ -539,7 +539,7 @@ tok-Qaap/sitelen-pona: {󱤑}{󱦐󱤩󱤎󱤿󱤀󱦑}{󱤧}{󱤶}{󱤉}{󱥪}
 # s.u03.5
 tok-Latn/standard: {waso} {li} {moku} {e} {pipi}.
 tok-Qaap/sitelen-pona: {󱥴}{󱤧}{󱤶}{󱤉}{󱥑}
-= waso~3:nsubj li moku e pipi
+= waso~3:nsubj li moku e pipi~3:obj
 
 # s.u03.6
 tok-Latn/standard: {ona} {li} {moku} {e} {kili} {e} {telo}.

@@ -1881,7 +1881,7 @@ mr-Deva/standard: {मी} {थोडे} {मराठी} {बोलते}.
 mr-Latn/transcription: {mī} {thoḍe} {marāṭhī} {bolte}
 = *mi,dir~4:nsubj *thoda,n,dir.sg *marathi,dir.sg *bol,prs,f,1sg
 
-# s.u05.21 absurd
+# s.u05.21
 mr-Deva/standard: {मला} {इंग्रजी} {येते}.
 mr-Latn/transcription: {malā} {iṁgraǰī} {yete}
 = *mi,obl,la *ingraji,dir.sg~3:nsubj *ye,prs,f,3sg
@@ -1889,7 +1889,7 @@ mr-Latn/transcription: {malā} {iṁgraǰī} {yete}
 # s.u05.22
 mr-Deva/standard: {त्याला} {मराठी} {येत} {नाही}.
 mr-Latn/transcription: {tyālā} {marāṭhī} {yet} {nāhī}
-= *to@Gender=Masc;Number=Sing,obl,la *marathi,dir.sg *ye,ipfv *nahi,prs,3sg
+= *to@Gender=Masc;Number=Sing,obl,la *marathi,dir.sg~3:nsubj *ye,ipfv *nahi,prs,3sg
 
 # s.u05.23
 mr-Deva/standard: {मराठी} {माझी} {भाषा} {आहे}.
@@ -3116,7 +3116,7 @@ mr-Deva/standard: {पावसात} {आम्ही} {घरी} {थां�
 mr-Latn/transcription: {pāvsāt} {āmhī} {gharī} {thāṁblo}
 = *paus,obl.sg,ta *amhi,dir~4:nsubj ghari *thamb,pst,1pl
 
-# s.u07.29 absurd
+# s.u07.29
 mr-Deva/standard: {गाडी} {थांबली}.
 mr-Latn/transcription: {gāḍī} {thāṁblī}
 = *gadi,dir.sg~2:nsubj *thamb,pst,f,3sg
@@ -3826,7 +3826,7 @@ mr-Deva/standard: {ती} {मुंबईला} {गेली} {आहे}.
 mr-Latn/transcription: {tī} {muṁbaīlā} {gelī} {āhe}
 = *to@Gender=Fem;Number=Sing,dir>3:nsubj *mumbai,obl.sg,la~3:obl *ja,pst,f,3sg *as,prs,3sg
 
-# s.u08.422 absurd
+# s.u08.422
 mr-Deva/standard: {आईने} {चहा} {केला} {आहे}.
 mr-Latn/transcription: {āīne} {čahā} {kelā} {āhe}
 = *ai,obl.sg,ne~3:nsubj *caha,dir.sg~3:obj *kar,pst,m,3sg *as,prs,3sg
@@ -4836,7 +4836,7 @@ mr-Deva/standard: {हे} {मोदक} {तुमच्यासाठी} {�
 mr-Latn/transcription: {he} {modak} {tumčyāsāṭhī} {āhet}
 = *ha@Gender=Masc;Number=Plur,dir~4:nsubj *modak,dir.pl *tumca,m,obl.sg,sathi *as,prs,3pl
 
-# s.u10.26 absurd
+# s.u10.26
 mr-Deva/standard: {आईने} {माझ्यासाठी} {लाडू} {केले}.
 mr-Latn/transcription: {āīne} {māǰhyāsāṭhī} {lāḍū} {kele}
 = *ai,obl.sg,ne~4:nsubj *maza,m,obl.sg,sathi *ladu,dir.pl~4:obj *kar,pst,m,3pl
@@ -4851,7 +4851,7 @@ mr-Deva/standard: {हे} {फूल} {गणपतीसाठी} {आहे}
 mr-Latn/transcription: {he} {phūl} {gaṇpatīsāṭhī} {āhe}
 = *ha@Gender=Neut;Number=Sing,dir~4:nsubj *phul,dir.sg *ganpati,obl.sg,sathi *as,prs,3sg
 
-# s.u10.29 absurd
+# s.u10.29
 mr-Deva/standard: {त्याने} {आमच्यासाठी} {चहा} {केला}.
 mr-Latn/transcription: {tyāne} {āmčyāsāṭhī} {čahā} {kelā}
 = *to@Gender=Masc;Number=Sing,obl,ne *amca,m,obl.sg,sathi *caha,dir.sg~4:obj *kar,pst,m,3sg
@@ -5116,7 +5116,7 @@ mr-Deva/standard: {मी} {गणपती} {पाहायला} {आणि}
 mr-Latn/transcription: {mī} {gaṇpatī} {pāhāylā} {āṇi} {modak} {khāylā} {ālo}
 = *mi,dir~7:nsubj *ganpati,dir.sg~3:obj *pah,sup ani *modak,dir.pl~6:obj *kha,sup *ye,pst,m,1sg
 
-# mr.story.u10#4 absurd
+# mr.story.u10#4
 mr-Deva/standard: {हे} {मोदक} {तुझ्यासाठी} {आहेत}. {माझ्या} {आईने} {मोदक} {केले}.
 mr-Latn/transcription: {he} {modak} {tuǰhyāsāṭhī} {āhet} {māǰhyā} {āīne} {modak} {kele}
 = *ha@Gender=Masc;Number=Plur,dir>4:nsubj *modak,dir.pl>4:nsubj *tuza,m,obl.sg,sathi *as,prs,3pl *maza,m,obl.sg *ai,obl.sg,ne~8:nsubj *modak,dir.pl>8:obj *kar,pst,m,3pl

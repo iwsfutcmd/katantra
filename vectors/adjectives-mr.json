@@ -420,6 +420,160 @@
     ]
    },
    "note": "*ha@Gender=Neut;Number=Sing,dir *hirva,dir.sg,n *ghar,dir.sg *as,prs,3sg: before its noun: a colour, no work."
+  },
+  {
+   "id": "phrase-puts/mr/adjective-white",
+   "op": "phrase-puts",
+   "args": {
+    "lang": "mr",
+    "words": [
+     {
+      "n": 1,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:maza",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:f"
+       },
+       {
+        "lexeme": "lexeme:dir.sg"
+       }
+      ]
+     },
+     {
+      "n": 2,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:khurci",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:dir.sg"
+       }
+      ]
+     },
+     {
+      "n": 3,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:pandhra",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:dir.sg"
+       },
+       {
+        "lexeme": "lexeme:f"
+       }
+      ]
+     },
+     {
+      "n": 4,
+      "lexemes": [
+       {
+        "lexeme": "lexeme:as",
+        "base": true
+       },
+       {
+        "lexeme": "lexeme:prs"
+       },
+       {
+        "lexeme": "lexeme:3sg"
+       }
+      ]
+     }
+    ],
+    "n": 2,
+    "lexemes": [
+     "lexeme:gadi",
+     "lexeme:bahin"
+    ],
+    "spellings": false
+   },
+   "expected": {
+    "ok": true,
+    "value": [
+     {
+      "lexeme": "lexeme:gadi",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "mājh+ī"
+        }
+       },
+       {
+        "n": 2,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "gāḍ+ī"
+        }
+       },
+       {
+        "n": 3,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "pāṁḍhr+ī"
+        }
+       },
+       {
+        "n": 4,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "āhe"
+        }
+       }
+      ],
+      "absurd": null
+     },
+     {
+      "lexeme": "lexeme:bahin",
+      "words": [
+       {
+        "n": 1,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "mājh+ī"
+        }
+       },
+       {
+        "n": 2,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "bahīṇ"
+        }
+       },
+       {
+        "n": 3,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "pāṁḍhr+ī"
+        }
+       },
+       {
+        "n": 4,
+        "added": [],
+        "removed": [],
+        "realisation": {
+         "form": "āhe"
+        }
+       }
+      ],
+      "absurd": true
+     }
+    ]
+   },
+   "note": "*maza,f,dir.sg *khurci,dir.sg *pandhra,dir.sg,f *as,prs,3sg: white: no person, who would be गोरी."
   }
  ]
 }

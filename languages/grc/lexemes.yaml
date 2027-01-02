@@ -1535,7 +1535,7 @@ lexemes:
   form: ὦ
 - id: lexeme:oida
   pos: VERB
-  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}}}  # REVIEW (katantra#8)
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}}}  # REVIEW (katantra#8)
   gloss: {en: to know}
   notes: {en: 'οἶδα is a perfect ("I have seen, and so know") used as a present: οἶδα I know, οἶσθα you know; to know εἰδέναι, knowing εἰδώς. REVIEW: tagged by form, as the treebanks tag it: οἶδα and οἶσθα are both perfects (the owner, 2026-12-20, #266; CGCG 18.23).'}
   form: οἶδᾰ

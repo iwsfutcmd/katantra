@@ -479,7 +479,7 @@ lexemes:
   form: Déwi
 - id: lexeme:dhahar
   pos: VERB
-  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], expects: [food]}}  # REVIEW (ADR 0186)
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], expects: [animal, food]}}  # REVIEW (ADR 0186)
   classes: [bare-active]
   feats: {Polite: Elev}
   concept: concept:eat
@@ -1369,7 +1369,7 @@ lexemes:
   citation: {Voice: Act}
 - id: lexeme:mangan
   pos: VERB
-  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person, animal]}, obj: {at: after, pos: [NOUN, PROPN], expects: [food]}}  # REVIEW (ADR 0186)
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person, animal]}, obj: {at: after, pos: [NOUN, PROPN], expects: [animal, food]}}  # REVIEW (ADR 0186)
   feats: {Polite: Infm}
   concept: concept:eat
   gloss: {en: eat}
@@ -1753,7 +1753,7 @@ lexemes:
   lexemes: ['lexeme:duwe', 'lexeme:i']
 - id: lexeme:nedha
   pos: VERB
-  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person, animal]}, obj: {at: after, pos: [NOUN, PROPN], expects: [food]}}  # REVIEW (ADR 0186)
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person, animal]}, obj: {at: after, pos: [NOUN, PROPN], expects: [animal, food]}}  # REVIEW (ADR 0186)
   feats: {Polite: Form}
   concept: concept:eat
   gloss: {en: eat}
@@ -1816,7 +1816,7 @@ lexemes:
   form: ngendika
 - id: lexeme:ngerti
   pos: VERB
-  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person]}}  # REVIEW (ADR 0186)
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person, animal]}}  # REVIEW (ADR 0186)
   requires: []
   classes: [no-voice]
   feats: {Polite: Infm}
@@ -1825,7 +1825,7 @@ lexemes:
   form: ngerti
 - id: lexeme:ngertos
   pos: VERB
-  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person]}}  # REVIEW (ADR 0186)
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], expects: [person, animal]}}  # REVIEW (ADR 0186)
   requires: []
   classes: [no-voice]
   feats: {Polite: Form}

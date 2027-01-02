@@ -1109,7 +1109,7 @@ lexemes:
   form: 忘
 - id: lexeme:思
   pos: VERB
-  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person, animal]}, obj: {at: after, pos: [NOUN, PROPN], alone: true}}  # REVIEW (katantra#8)
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], alone: true}}  # REVIEW (katantra#8)
   gloss: {en: 'to think, to reflect'}
   form: "思"
 - id: lexeme:恐
@@ -1922,7 +1922,7 @@ lexemes:
   form: "立"
 - id: lexeme:笑
   pos: VERB
-  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person, animal]}}  # REVIEW (katantra#8)
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person]}}  # REVIEW (katantra#8)
   gloss: {en: 'to laugh, to laugh at'}
   form: "笑"
 - id: lexeme:終
@@ -2452,7 +2452,7 @@ lexemes:
   form: "道"
 - id: lexeme:遠
   pos: ADJ
-  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [place, nature, time, saying]}}  # REVIEW (katantra#8)
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person, animal, place, nature, time, vehicle, artefact, saying, event]}}  # REVIEW (katantra#8)
   gloss: {en: 'far, distant'}
   form: "遠"
 - id: lexeme:適
@@ -2603,7 +2603,7 @@ lexemes:
   form: 飛
 - id: lexeme:食
   pos: VERB
-  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person, animal]}, obj: {at: after, pos: [NOUN, PROPN], alone: true, expects: [food]}}  # REVIEW (katantra#8)
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person, animal]}, obj: {at: after, pos: [NOUN, PROPN], alone: true, expects: [animal, food]}}  # REVIEW (katantra#8)
   gloss:
     en: eat; food
   notes:

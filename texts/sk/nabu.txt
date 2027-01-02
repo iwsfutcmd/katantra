@@ -733,7 +733,7 @@ sk-Latn/standard: {Dominik} {a} {Rudo} {sú} {kamaráti}.
 sk-Latn/standard: {Lucka} {a} {Tereza} {sú} {dobré} {kamarátky}.
 = *lucka,nom.sg a *tereza,nom.sg *byť,pres,3pl *dobrý,fn.dir.pl *kamarátka,nom.pl~4:nsubj
 
-# s.u04.26 absurd
+# s.u04.26
 sk-Latn/standard: {Žilina} {má} {dve} {nemocnice}.
 = *žilina,nom.sg~2:nsubj *mať,pres,3sg *dva,fn.dir.pl *nemocnica,acc.pl~2:obj
 
@@ -753,7 +753,7 @@ sk-Latn/standard: {Dvaja} {lekári} {sú} {tu}.
 sk-Latn/standard: {Štyria} {študenti} {sú} {z} {Poľska}.
 = *štyri,mp.nom.anim *študent,nom.pl~3:nsubj *byť,pres,3pl z *poľsko,gen.sg
 
-# s.u04.31 absurd
+# s.u04.31
 sk-Latn/standard: {Žilina} {má} {park} {a} {kostol}.
 = *žilina,nom.sg~2:nsubj *mať,pres,3sg *park,acc.sg a *kostol,acc.sg
 
@@ -877,7 +877,7 @@ sk-Latn/standard: {Kde} {je} {tvoja} {nemocnica}?
 sk-Latn/standard: {Nemocnica} {nie} {je} {tu}. {Je} {tam}.
 = *nemocnica,nom.sg>3:nsubj nie *byť,pres,3sg tu *byť,pres,3sg tam
 
-# sk.story.u04#7 absurd
+# sk.story.u04#7
 sk-Latn/standard: {Žilina} {má} {dve} {nemocnice}?
 = *žilina,nom.sg~2:nsubj *mať,pres,3sg *dva,fn.dir.pl *nemocnica,acc.pl~2:obj
 
@@ -4165,7 +4165,7 @@ sk-Latn/standard: {My} {sme} {žiaci}.
 sk-Latn/standard: {My} {hľadáme} {byt}.
 = *my,nom~2:nsubj *hľadať,pres,1pl *byt,acc.sg~2:obj
 
-# s.u12.82 absurd
+# s.u12.82
 sk-Latn/standard: {Byt} {má} {dva} {balkóny}.
 = *byt,nom.sg~2:nsubj *mať,pres,3sg *dva,mp.dir.inan *balkón,acc.pl~2:obj
 
@@ -4693,7 +4693,7 @@ sk-Latn/standard: {Kúpim} {kilo} {paradajok}.
 sk-Latn/standard: {V} {hoteli} {je} {veľa} {izieb}.
 = v *hotel,loc.sg *byť,pres,3sg veľa *izba,gen.pl
 
-# s.u14.25 absurd
+# s.u14.25
 sk-Latn/standard: {Hotel} {má} {päť} {kúpeľní}.
 = *hotel,nom.sg~2:nsubj *mať,pres,3sg päť *kúpeľňa,gen.pl
 
@@ -5865,7 +5865,7 @@ sk-Latn/standard: {Samko} {chce} {hrať} {hokej}.
 sk-Latn/standard: {Fandíme} {Slovensku}.
 = *fandiť,pres,1pl *slovensko,dat.sg
 
-# s.u16.7 absurd
+# s.u16.7
 sk-Latn/standard: {Slovensko} {vyhralo}!
 = *slovensko,nom.sg~2:nsubj *vyhrať,pst.n
 
@@ -6929,7 +6929,7 @@ sk-Latn/standard: {Keby} {bolo} {teplo}, {išli} {by} {sme} {k} {moru}.
 sk-Latn/standard: {Nemám} {veľa} {peňazí}.
 = neg,*mať,pres,1sg veľa *peniaze,gen.pl
 
-# s.u19.13 absurd
+# s.u19.13
 sk-Latn/standard: {Slovensko} {nemá} {more}.
 = *slovensko,nom.sg~2:nsubj neg,*mať,pres,3sg *more,acc.sg~2:obj
 
@@ -7081,7 +7081,7 @@ sk-Latn/standard: {A} {potom}?
 sk-Latn/standard: {Potom} {by} {som} {išla} {k} {moru}.
 = potom *by,cnd *byť,pres,1sg>4:aux *ísť,pst.f k *more,dat.sg~4:obl
 
-# sk.story.u19#4 absurd
+# sk.story.u19#4
 sk-Latn/standard: {Ale} {Slovensko} {nemá} {more}!
 = ale *slovensko,nom.sg~3:nsubj neg,*mať,pres,3sg *more,acc.sg~3:obj
 
@@ -8581,7 +8581,7 @@ sk-Latn/standard: {Vidím} {dedinu}.
 sk-Latn/standard: {Idem} {do} {dediny}.
 = *ísť,pres,1sg do *dedina,gen.sg~1:obl
 
-# s.cf10.25 absurd
+# s.cf10.25
 sk-Latn/standard: {Mesto} {má} {rado} {kávu}.
 = *mesto,nom.sg~2:nsubj *mať,pres,3sg *rád,ns.dir *káva,acc.sg~2:obj
 
@@ -8817,7 +8817,7 @@ sk-Latn/standard: {Stoly} {sú} {malé}.
 sk-Latn/standard: {Tu} {je} {jeden} {stôl}.
 = tu *byť,pres,3sg *jeden,ms.nom *stôl,nom.sg~2:nsubj
 
-# s.cf11.61 absurd
+# s.cf11.61
 sk-Latn/standard: {Mesto} {má} {rado} {knihy}.
 = *mesto,nom.sg~2:nsubj *mať,pres,3sg *rád,ns.dir *kniha,acc.pl~2:obj
 
@@ -10993,7 +10993,7 @@ sk-Latn/standard: {V} {nedeľu} {spím}.
 sk-Latn/standard: {Piatok} {je} {môj} {najlepší} {deň}.
 = *piatok,nom.sg~2:nsubj *byť,pres,3sg *môj,ms.nom *dobrý,sup,ms.nom *deň,nom.sg~2:xcomp
 
-# s.cv05.11 absurd
+# s.cv05.11
 sk-Latn/standard: {Týždeň} {má} {sedem} {dní}.
 = *týždeň,nom.sg~2:nsubj *mať,pres,3sg sedem *deň,gen.pl
 
