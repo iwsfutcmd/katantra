@@ -5506,7 +5506,7 @@ chg-Arab/standard: {اوزی} {بولغاسوندا} {ایردی}.
 chg-Latn/schluessel: {özi} {Bolǧasunda} {erdi}
 = *oz,poss3,nom *bolghasun,loc *er,past,p3
 
-# chg.story.the-call-at-dawn#2 absurd
+# chg.story.the-call-at-dawn#2
 chg-Arab/standard: {بر} {یل} {اردویل\u200cدین} {آوغه} {بر} {منک} {یته} {یوز} {کشی} {بیله} {کلدی}.
 chg-Latn/schluessel: {bir} {yil} {Ardawīl·din} {awǧa} {bir} {miŋ} {yättä} {yüz} {kiši} {bilä} {käldi}
 = bir *yil,nom>11:obl *ardawil,abl *aw,dat bir ming yatti yuz>9:nummod *kishi,nom>11:obl bila *kal,past,p3

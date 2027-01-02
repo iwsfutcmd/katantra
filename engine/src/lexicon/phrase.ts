@@ -1784,6 +1784,17 @@ export const frameFindings = (lang: CompiledLanguage, words: readonly PhraseWord
     const b = baseOf(w);
     return b === undefined ? undefined : lang.lexemes.get(lexemeId(b.lexeme));
   };
+  // An oblique is the slot's only as the slot marks it (its adposition, its case): tok tenpo kama la says when, and is not
+  // where one comes from (kama tan), nor chg bir yil where one comes to (the dative).
+  const standsIn = (rel: string, slot: FrameSlot, d: PhraseWord): boolean => {
+    if (rel !== "obl") return true;
+    const listed = (id: string): boolean => slot.case?.some((c) => lexemeId(c) === id) === true;
+    const beside = words.filter((w) => w.head === d.n && w.rel === "case").map((w) => lexemeId(baseOf(w)?.lexeme ?? ""));
+    const merged = d.lexemes.filter((l) => l.base !== true).map((l) => lexemeId(l.lexeme)).filter((id) => listed(id) || lang.lexemes.get(id)?.pos === "ADP");
+    const own = [...beside, ...merged];
+    const marked = own.length > 0 ? own.every(listed) : slot.case === undefined || slot.bare !== undefined;
+    return marked && (slot.as === undefined || mayHave(writtenFeats(lang, d, {}), slot.as));
+  };
   const out: FrameFinding[] = [];
   for (const h of words) {
     const frame = frameAs(lang, h, words);
@@ -1801,7 +1812,7 @@ export const frameFindings = (lang: CompiledLanguage, words: readonly PhraseWord
       const of = rel === "nsubj" && in_.length === 0 ? words.find((d) => d.n === said.get(h.n)) : undefined;
       for (const d of of === undefined ? in_ : [of]) {
         const classes = entryOf(d)?.semantic;
-        if (slot.expects !== undefined && classes !== undefined && !classes.some((c) => slot.expects?.includes(c) === true)) out.push({ kind: "absurd", head: h.n, rel, n: d.n });
+        if (slot.expects !== undefined && classes !== undefined && !classes.some((c) => slot.expects?.includes(c) === true) && standsIn(rel, slot, d)) out.push({ kind: "absurd", head: h.n, rel, n: d.n });
       }
     }
   }

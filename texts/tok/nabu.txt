@@ -1666,7 +1666,7 @@ tok-Latn/standard: {tenpo} {kama} {la} {mi} {tawa} {ma} {Kanata}.
 tok-Qaap/sitelen-pona: {󱥫}{󱤖}{󱤡}{󱤴}{󱥩}{󱤰}{󱦐󱤗󱤃󱤿󱤈󱥪󱤀󱦑}
 = tenpo kama la mi tawa ma kanata
 
-# s.u07.4 absurd
+# s.u07.4
 tok-Latn/standard: {tenpo} {kama} {la} {jan} {Lina} {li} {kama}.
 tok-Qaap/sitelen-pona: {󱥫}{󱤖}{󱤡}{󱤑}{󱦐󱤩󱤎󱤿󱤀󱦑}{󱤧}{󱤖}
 = tenpo>7:obl kama la jan>7:nsubj lina li kama
@@ -1681,7 +1681,7 @@ tok-Latn/standard: {mi} {jo} {ala} {e} {tenpo}.
 tok-Qaap/sitelen-pona: {󱤴}{󱤓}{󱤂}{󱤉}{󱥫}
 = mi~2:nsubj jo ala e tenpo~2:obj
 
-# s.u07.7 absurd
+# s.u07.7
 tok-Latn/standard: {tenpo} {seme} {la} {sina} {kama}?
 tok-Qaap/sitelen-pona: {󱥫}{󱥙}{󱤡}{󱥞}{󱤖}
 = tenpo>5:obl seme la sina>5:nsubj kama

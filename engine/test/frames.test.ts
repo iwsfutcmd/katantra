@@ -96,4 +96,12 @@ describe("valency frames (ADR 0186)", () => {
     // With nothing to move there, the slot is as it was.
     expect(frameFindings(lang, words("茶>3:nsubj 我 去"))).toEqual([{ kind: "absurd", head: 3, rel: "nsubj", n: 1 }]);
   });
+
+  it("judges an oblique only where it is marked as its slot is", () => {
+    // 去 with a slot for where from, marked by 喺: a cat without it is not where one goes from, and is not judged as such.
+    const lang = withFrames({ 去: { obl: { case: ["lexeme:喺"], expects: ["place"] } } });
+    expect(frameFindings(lang, words("喺>2:case 貓>3:obl 去"))).toEqual([{ kind: "absurd", head: 3, rel: "obl", n: 2 }]);
+    expect(frameFindings(lang, words("貓>2:obl 去"))).toEqual([]);
+    expect(frameFindings(lang, words("同>2:case 貓>3:obl 去"))).toEqual([]);
+  });
 });
