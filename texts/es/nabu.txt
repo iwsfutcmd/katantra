@@ -989,9 +989,9 @@ es-Latn/standard: ¿{Maduros}? ¡{Me} {gustan} {mucho} {los} {maduros}!
 es-Latn/standard: {Abuela}, {yo} {quiero} {fruta} {bomba}.
 = *abuela,sg yo~3:nsubj *querer,pres.1sg *fruta-bomba,sg *fruta-bomba,sg
 
-# es.story.u04#7 absurd
+# es.story.u04#7
 es-Latn/standard: ¿{Fruta} {bomba}? {Sí}, {mi} {vida}. ¡{Está} {muy} {rica}!
-= *fruta-bomba,sg *fruta-bomba,sg sí *mi,fem,sg>5:det *vida,sg *estar,pres,3sg muy *rico,fem,sg
+= *fruta-bomba,sg *fruta-bomba,sg sí *mi,fem,sg>5:det *vida,sg>6:vocative *estar,pres,3sg muy *rico,fem,sg
 
 # es.story.u04#8
 es-Latn/standard: {Daniel}, ¿{qué} {tú} {quieres} {tomar}? ¿{Agua}? ¿{Cerveza}?
@@ -3419,11 +3419,11 @@ es-Latn/standard: {Toma}, {mi'jo}, {pica} {tú} {la} {cebolla} {y} {yo} {pico} {
 
 # s.u14.8
 es-Latn/standard: ¿{Cómo} {se} {hace} {el} {picadillo}, {abuela}?
-= cómo se.impersonal *hacer,pres,3sg *el,masc,sg>5:det *picadillo,sg *abuela,sg
+= cómo se.impersonal *hacer,pres,3sg *el,masc,sg>5:det *picadillo,sg>3:nsubj *abuela,sg
 
 # s.u14.9
 es-Latn/standard: {Primero} {se} {pican} {la} {cebolla} {y} {el} {ají}.
-= *primero,masc,sg se.impersonal *picar,pres,3pl *el,fem,sg>5:det *cebolla,sg y *el,masc,sg>8:det *ají,sg
+= *primero,masc,sg se.impersonal *picar,pres,3pl *el,fem,sg>5:det *cebolla,sg>3:nsubj y *el,masc,sg>8:det *ají,sg
 
 # s.u14.10
 es-Latn/standard: {Después}, {todo} {se} {fríe} {en} {aceite}.
@@ -4949,9 +4949,9 @@ es-Latn/standard: {Mami} {llama} {por} {teléfono} {al} {consultorio}.
 es-Latn/standard: {Consultorio}, {buenos} {días}. ¿{En} {qué} {le} {puedo} {ayudar}?
 = *consultorio,sg *buenos-días,masc,pl *buenos-días,pl en>5:case qué le *poder,pres.1sg *ayudar,inf
 
-# s.u19.34 absurd
+# s.u19.34
 es-Latn/standard: {Buenos} {días}, {quisiera} {hacer} {una} {cita} {para} {mi} {abuelo}.
-= *buenos-días,masc,pl *buenos-días,pl *querer,subj.impf,sg.verb *hacer,inf *un,fem,sg>6:det *cita,sg~3:nsubj para>9:case *mi,masc,sg>9:det *abuelo,sg
+= *buenos-días,masc,pl *buenos-días,pl *querer,subj.impf,sg.verb *hacer,inf *un,fem,sg>6:det *cita,sg>4:obj para>9:case *mi,masc,sg>9:det *abuelo,sg
 
 # s.u19.35
 es-Latn/standard: ¿{Sería} {posible} {ir} {el} {lunes} {por} {la} {mañana}?
@@ -5085,9 +5085,9 @@ es-Latn/standard: ¡{Qué} {rico}! {Tu} {abuela} {es} {muy} {amable}.
 es-Latn/standard: {Mi'jo}, ¿{tú} {me} {podrías} {llamar} {al} {consultorio}? {Necesito} {una} {cita}.
 = *mijo,masc,sg tú~4:nsubj me *poder,cond,2sg *llamar,inf al>7:case *consultorio,sg *necesitar,pres.1sg *un,fem,sg>10:det *cita,sg~8:obj
 
-# es.story.u19#14 absurd
+# es.story.u19#14
 es-Latn/standard: {Buenos} {días}. {Quisiera} {hacer} {una} {cita} {para} {doña} {Ofelia}.
-= *buenos-días,masc,pl *buenos-días,pl *querer,subj.impf,sg.verb *hacer,inf *un,fem,sg>6:det *cita,sg~3:nsubj para>8:case *don,fem,sg ofelia
+= *buenos-días,masc,pl *buenos-días,pl *querer,subj.impf,sg.verb *hacer,inf *un,fem,sg>6:det *cita,sg>4:obj para>8:case *don,fem,sg ofelia
 
 # es.story.u19#15
 es-Latn/standard: ¿{Sería} {posible} {el} {martes} {a} {las} {diez}?
@@ -6843,7 +6843,7 @@ es-Latn/standard: {Fuimos} {al} {Morro}, {desde} {el} {cual} {se} {ve} {toda} {l
 
 # s.u25.26
 es-Latn/standard: {Marisol} {tiene} {un} {balcón} {desde} {el} {cual} {se} {ve} {todo} {el} {barrio}.
-= marisol~2:nsubj *tener,pres,3sg *un,masc,sg>4:det *balcón,sg desde>7:case *el,masc,sg cual se.impersonal *ver,pres,3sg *todo,masc,sg>12:det *el,masc,sg>12:det *barrio,sg~9:nsubj
+= marisol~2:nsubj *tener,pres,3sg *un,masc,sg>4:det *balcón,sg>2:obj desde>7:case *el,masc,sg cual se.impersonal *ver,pres,3sg *todo,masc,sg>12:det *el,masc,sg>12:det *barrio,sg~9:nsubj
 
 # s.u25.27
 es-Latn/standard: {El} {edificio} {en} {el} {cual} {vive} {Marisol} {tiene} {cien} {años}.
@@ -7063,7 +7063,7 @@ es-Latn/standard: {La} {vega} {es} {el} {campo} {donde} {se} {cultiva} {el} {tab
 
 # s.u26.10
 es-Latn/standard: {Primero} {se} {siembra} {el} {tabaco}, {y} {después} {se} {cosecha}.
-= *primero,masc,sg se.impersonal *sembrar,pres,3sg *el,masc,sg>5:det *tabaco,sg y después se.impersonal *cosechar,pres,3sg
+= *primero,masc,sg se.impersonal *sembrar,pres,3sg *el,masc,sg>5:det *tabaco,sg>3:nsubj y después se.impersonal *cosechar,pres,3sg
 
 # s.u26.11
 es-Latn/standard: {Las} {hojas} {de} {tabaco} {se} {secan} {en} {una} {casa} {de} {tabaco}.
@@ -7255,7 +7255,7 @@ es-Latn/standard: {El} {niño} {vende} {maníes}.
 
 # es.story.u26#0
 es-Latn/standard: ¡{Buenos} {días}! {Esta} {es} {la} {vega} {donde} {se} {cultiva} {mi} {tabaco}.
-= *buenos-días,masc,pl *buenos-días,pl *este,fem,sg *ser,pres,3sg *el,fem,sg>6:det *vega,sg donde se.impersonal *cultivar,pres,3sg *mi,masc,sg>11:det *tabaco,sg
+= *buenos-días,masc,pl *buenos-días,pl *este,fem,sg *ser,pres,3sg *el,fem,sg>6:det *vega,sg donde se.impersonal *cultivar,pres,3sg *mi,masc,sg>11:det *tabaco,sg>9:nsubj
 
 # es.story.u26#1
 es-Latn/standard: {Mi} {primo} {es} {de} {Miami} {y} {quiere} {ver} {cómo} {se} {hace} {un} {tabaco}.
@@ -7457,9 +7457,9 @@ es-Latn/standard: {Para} {serte} {franco}, {abuela}, {yo} {nunca} {había} {leí
 es-Latn/standard: {Para} {serte} {franca}, {mi'jo}, {yo} {lloro} {cuando} {leo} {ese} {poema}.
 = para *ser,inf,te *franco,fem,sg *mijo,masc,sg yo>6:nsubj *llorar,pres.1sg cuando *leer,pres.1sg *ese,masc,sg>10:det *poema,sg~8:obj
 
-# s.u27.35 absurd
+# s.u27.35
 es-Latn/standard: {Martí} {cultivaba} {la} {rosa} {blanca} {también} {para} {el} {hombre} {cruel}.
-= martí *cultivar,impf,sg.verb *el,fem,sg>4:det *rosa,sg~2:nsubj *blanco,fem,sg>4:amod también para>9:case *el,masc,sg>9:det *hombre,sg *cruel,masc,sg>9:amod
+= martí~2:nsubj *cultivar,impf,sg.verb *el,fem,sg>4:det *rosa,sg>2:obj *blanco,fem,sg>4:amod también para>9:case *el,masc,sg>9:det *hombre,sg *cruel,masc,sg>9:amod
 
 # s.u27.36
 es-Latn/standard: {En} {el} {poema}, {Martí} {perdona} {hasta} {al} {hombre} {cruel}.
@@ -7997,9 +7997,9 @@ es-Latn/standard: {Yunior} {no} {entiende} {muchas} {palabras} {de} {Miami}.
 es-Latn/standard: {Yunior} {dice} {que} {yo} {soy} {medio} {yuma} {porque} {hablo} {espanglish}.
 = yunior~2:nsubj *decir,pres,3sg que yo>5:nsubj *ser,pres.1sg *medio,masc,sg *yuma,fem,sg porque *hablar,pres.1sg *espanglish,sg~9:obj
 
-# s.u29.13 absurd
+# s.u29.13
 es-Latn/standard: {Yunior} {dijo} {que} {no} {entendía} {ni} {una} {palabra} {de} {mi} {espanglish}.
-= yunior~2:nsubj *decir,pret.3sg que no *entender,impf,sg.verb ni *un,fem,sg>8:det *palabra,sg~5:nsubj de>11:case *mi,masc,sg>11:det *espanglish,sg
+= yunior~2:nsubj *decir,pret.3sg que no *entender,impf,sg.verb ni *un,fem,sg>8:det *palabra,sg>5:obj de>11:case *mi,masc,sg>11:det *espanglish,sg
 
 # s.u29.14
 es-Latn/standard: {Abuela} {quiere} {una} {alfombra} {nueva} {para} {la} {sala}.
@@ -8549,9 +8549,9 @@ es-Latn/standard: {En} {español}. {Aunque} {me} {da} {miedo}, {lo} {voy} {a} {h
 es-Latn/standard: ¡{Oigan} {todos}! {Mi} {nieto} {quiere} {decir} {unas} {palabras}.
 = *oír,subj,3pl *todo,masc,pl *mi,masc,sg>4:det *nieto,sg>5:nsubj *querer,pres,3sg *decir,inf *un,fem,pl>8:det *palabra,pl~6:obj
 
-# es.story.u30#4 absurd
+# es.story.u30#4
 es-Latn/standard: {Buenas} {noches} {a} {todos}. {Quisiera} {hacer} {un} {brindis} {por} {abuela}.
-= *bueno,fem,pl>2:amod *noche,pl a *todo,masc,pl *querer,subj.impf,sg.verb *hacer,inf *un,masc,sg>8:det *brindis,sg~5:nsubj por>10:case *abuela,sg
+= *bueno,fem,pl>2:amod *noche,pl a *todo,masc,pl *querer,subj.impf,sg.verb *hacer,inf *un,masc,sg>8:det *brindis,sg>6:obj por>10:case *abuela,sg
 
 # es.story.u30#5
 es-Latn/standard: {En} {primer} {lugar}, {gracias} {a} {todos} {por} {venir} {esta} {noche}.

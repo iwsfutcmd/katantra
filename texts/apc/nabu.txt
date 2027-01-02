@@ -5486,6 +5486,12 @@ apc-Arab/standard~vocalized: {بَدّي} {شَنْطَة} {كْبيرِة}.
 apc-Latn/arabizi: {baddi} {shanta} {kbire}.
 = *badd,poss-1sg *shanta,sg~1:obj *kbir,fs
 
+# s.trip.403
+apc-Arab/standard: {عندي} {كتابين} {غاليين}.
+apc-Arab/standard~vocalized: {عِنْدي} {كْتابين} {غالْيين}.
+apc-Latn/arabizi: {3endi} {ktaben} {ghalyin}.
+= *3end,poss-1sg *ktab,dual *ghali,pl
+
 # apc.story.village#0
 apc-Arab/standard: {سامي}، {شو} {رَح} {تَعْمِل} {الجِمْعَة} {الجّايِة}؟
 = sami shu ra7.fut sub,impf-2,*3emel,ms.verb el,*jem3a,sg el,*jeye,fs>5:amod
@@ -6406,6 +6412,12 @@ apc-Arab/standard: {شافوني}.
 apc-Arab/standard~vocalized: {}.
 apc-Latn/arabizi: {shefuni}.
 = *shef,perf-3pl,obj-1sg
+
+# s.phone.380
+apc-Arab/standard: {عندي} {سيارتين} {معطلين}.
+apc-Arab/standard~vocalized: {عِنْدي} {سِيّارْتين} {مْعَطّْلين}.
+apc-Latn/arabizi: {3endi} {seyyarten} {m3attlin}.
+= *3end,poss-1sg *siyyara,dual *m3attal,pl
 
 # apc.story.teta-calls#0
 apc-Arab/standard: {أَلو}؟
@@ -11655,14 +11667,14 @@ apc-Arab/standard~vocalized: {شي} {مَرَّة} {طْلِعْتوا} {عَا�
 apc-Latn/arabizi: {shi} {marra} {tle3to} {3al} {jabal} {bel} {sheti}?
 = shi *marra,sg *tele3,perf-2pl *3a,el>5:det *jabal,sg~3:obl *b,el>7:det *shiti,sg
 
-# s.mountains.11 absurd
+# s.mountains.11
 apc-Arab/standard: {صاروا} {طالعين} {عالجبل} {مرتين}.
 apc-Arab/standard~vocalized: {صاروا} {طالْعين} {عَالجَبَل} {مَرّْتين}.
-= *sar,perf-3pl *tele3,ptcp,pl 3a,el,*jabal,sg~2:obl *marra@Number=Sing,dual~2:nsubj
+= *sar,perf-3pl *tele3,ptcp,pl 3a,el,*jabal,sg>2:obl *marra@Number=Sing,dual>2:obl
 
-# s.mountains.11 absurd
+# s.mountains.11
 apc-Latn/arabizi: {saro} {tal3in} {3al} {jabal} {marrten}.
-= *sar,perf-3pl *tele3,ptcp,pl *3a,el>4:det *jabal,sg~2:obl *marra@Number=Sing,dual~2:nsubj
+= *sar,perf-3pl *tele3,ptcp,pl *3a,el>4:det *jabal,sg>2:obl *marra@Number=Sing,dual>2:obl
 
 # s.mountains.12
 apc-Arab/standard: {قبلما} {نروح}، {لازم} {نسكر} {الباب}.

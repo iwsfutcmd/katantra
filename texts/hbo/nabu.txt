@@ -3361,9 +3361,9 @@ hbo-Hebr/tiberian: {וְהָיוּ}
 hbo-Hebr/tiberian: {וְהָיוּ} {הַדְּבָרִים} {הָאֵלֶּה} {עַל}־{לְבָבֶךָ}׃
 = weqatal,*hayah,perf-3cp ha,*davar,pl ha,*elleh@Number=Plur al!bound *levav,sg.cons,sfx-2ms!pause
 
-# s.12.22 absurd
+# s.12.22
 hbo-Hebr/tiberian: {אֲשֶׁר} {אָנֹכִי} {מְצַוְּךָ} {הַיּוֹם}
-= asher anokhi *tsivvah,ptc,ms,sfx-2ms ha,*yom,sg~3:nsubj
+= asher anokhi *tsivvah,ptc,ms,sfx-2ms ha,*yom,sg>3:obl
 
 # s.12.23
 hbo-Hebr/tiberian: {בָּנֶיךָ}
@@ -6940,6 +6940,10 @@ hbo-Hebr/tiberian: {שָׁמַעְתִּי} {אֶתְכֶם}׃
 # s.cf06.56
 hbo-Hebr/tiberian: {יָדַעְתִּי} {כִּי} {בָּא}׃
 = *yada,qatal,perf-1cs ki *bo,qatal,perf-3ms
+
+# s.cf06.57
+hbo-Hebr/tiberian: {הִנֵּה} {עִיר} {גְּדוֹלָה}׃
+= hinneh *ir,sg *gadol,fs
 
 # s.cf07.1
 hbo-Hebr/tiberian: {וַיֵּלֶךְ} {הָאִישׁ} {אֶל}־{הָעִיר}׃
