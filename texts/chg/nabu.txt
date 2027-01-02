@@ -2459,7 +2459,7 @@ chg-Latn/schluessel: {tört} {kiši} {yep} {tügätä} {almaydur}
 # s.07.27
 chg-Arab/standard: {قیرغاولنی} {ییب} {توکاتتی}.
 chg-Latn/schluessel: {qirǧawulni} {yep} {tügätti}
-= *qirghawul,acc *ye,cv-p *tugat,past,p3
+= *qirghawul,acc~2:obj *ye,cv-p *tugat,past,p3
 
 # s.07.28
 chg-Arab/standard: {انداق}.
@@ -2696,7 +2696,7 @@ chg-Arab/standard: {اول} {بو} {یرده} {اولتورمایدور}.
 chg-Latn/schluessel: {ul} {bu} {yärdä} {olturmaydur}
 = *ul,nom~4:nsubj bu *yar,loc *oltur,neg,pres,p3.dur
 
-# chg.story.four-men-and-a-pheasant#2 absurd
+# chg.story.four-men-and-a-pheasant#2
 chg-Arab/standard: {انداق} {روایت} {قیلدیلار} {کیم}، {بیر} {قیرغاولنی} {اشکنه\u200cسی} {بیله} {تورت} {کیشی} {ییب} {توکاتا} {المایدور}.
 chg-Latn/schluessel: {andaq} {riwāyat} {qildilar} {kim} {bir} {qirǧawulni} {iškina·si} {bilä} {tört} {kiši} {yep} {tügätä} {almaydur}
 = andaq *riwayat-qil,nom *riwayat-qil,past,p3,p3pl kim.that bir *qirghawul,acc>11:obj *ishkina,poss3,nom bila tort>10:nummod *kishi,nom>13:nsubj *ye,cv-p *tugat,cv-a *al,neg,pres,p3.dur
@@ -4224,7 +4224,7 @@ chg-Latn/schluessel: {Nilḫa·din} {ḫabar} {käldi} {köp} {Qalmaq} {laškari
 # chg.story.the-kalmyks-came#4
 chg-Arab/standard: … {تاش} {دابان} {دیکان} {یرده} {اوچ} {کون} {قاتتیق} {اوروش} {قیلیب}، {تورتونجی} {کونی} {قالماقلار} {غلبه} {قیلمای} {قاشتی}.
 chg-Latn/schluessel: {taš} {daban} {degän} {yärdä} {üč} {kün} {qattiq} {uruš} {qilip} {törtünči} {küni} {Qalmaqlar} {ǧalaba} {qilmay} {qašti}
-= *tash,nom *daban,nom *de,pcp *yar,loc uch>6:nummod *kun,nom qattiq *urush-qil,nom *urush-qil,cv-p tortunchi *kun,poss3,nom *qalmaq,pl,nom~13:nsubj *ghalaba-qil,nom *ghalaba-qil,cv-may *qash,past,p3
+= *tash,nom *daban,nom *de,pcp *yar,loc uch>6:nummod *kun,nom qattiq *urush-qil,nom *urush-qil,cv-p tortunchi *kun,poss3,nom *qalmaq,pl,nom *ghalaba-qil,nom *ghalaba-qil,cv-may *qash,past,p3
 
 # s.13.1
 chg-Arab/standard: {اوغول}.
@@ -10454,7 +10454,7 @@ chg-Latn/schluessel: {kiši}
 # s.cv08.8
 chg-Arab/standard: {تورت} {کشی} {بیر} {قیرغاول} {ییدیلار}.
 chg-Latn/schluessel: {tört} {kiši} {bir} {qirǧawul} {yedilär}
-= tort>2:nummod *kishi,nom bir *qirghawul,nom *ye,past,p3,p3pl
+= tort>2:nummod *kishi,nom bir *qirghawul,nom~5:obj *ye,past,p3,p3pl
 
 # s.cv08.9
 chg-Arab/standard: {اولار} {اشکنه\u200cنی} {توکاتا} {المادیلار}.
@@ -10781,7 +10781,7 @@ chg-Arab/standard: {اشکنه\u200cنی} {توکاتکالی} {کلدیم}.
 chg-Latn/schluessel: {iškina·ni} {tügätkäli} {käldim}
 = *ishkina,acc~2:obj *tugat,gali *kal,past,pp1s
 
-# chg.story.cv08#2 absurd
+# chg.story.cv08#2
 chg-Arab/standard: {انداق} {روایت} {قیلدیلار} {کیم}، {بیر} {قیرغاولنی} {اشکنه\u200cسی} {بیله} {تورت} {کیشی} {ییب} {توکاتا} {المایدور}.
 chg-Latn/schluessel: {andaq} {riwāyat} {qildilar} {kim} {bir} {qirǧawulni} {iškina·si} {bilä} {tört} {kiši} {yep} {tügätä} {almaydur}
 = andaq *riwayat,nom~3:obj *qil,past,p3,p3pl kim.that bir *qirghawul,acc>11:obj *ishkina,poss3,nom bila tort *kishi,nom>13:nsubj *ye,cv-p *tugat,cv-a *al,neg,pres,p3.dur

@@ -586,7 +586,7 @@ lexemes:
   form: دانِشجو
 - id: lexeme:danestan
   pos: VERB
-  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:ra'], bare: {Definite: Ind}, beside: true}}  # REVIEW (katantra#8)
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person, animal]}, obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:ra'], bare: {Definite: Ind}, beside: true}}  # REVIEW (katantra#8)
   gloss:
     en: to know (a fact; present stem دان-)
   notes:
@@ -763,7 +763,7 @@ lexemes:
   form: دُوُّمین
 - id: lexeme:dur
   pos: ADJ
-  frame: {nsubj: {pos: [NOUN, PROPN], expects: [person, animal, place, nature, time, vehicle, event]}}  # REVIEW (katantra#8)
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [person, animal, place, nature, time, vehicle, artefact, event]}}  # REVIEW (katantra#8)
   gloss: {en: far}
   form: دور
 - id: lexeme:em
@@ -1404,7 +1404,7 @@ lexemes:
   form: خُودکار
 - id: lexeme:khordan
   pos: VERB
-  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person, animal]}, obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:ra'], bare: {Definite: Ind}, beside: true, expects: [food, drink]}}  # REVIEW (katantra#8)
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person, animal]}, obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:ra'], bare: {Definite: Ind}, beside: true, expects: [animal, food, drink]}}  # REVIEW (katantra#8)
   classes: [dan]
   gloss: {en: to eat; to drink (present stem خور-)}
   notes: {en: "Everyday Persian 'eats' tea and water too: چای می\u200cخورم. نوشیدن (to drink) is more formal."}
@@ -1674,7 +1674,7 @@ lexemes:
   form: نَوَد
 - id: lexeme:nazdik
   pos: ADJ
-  frame: {nsubj: {pos: [NOUN, PROPN], expects: [person, animal, place, nature, time, vehicle, event]}}  # REVIEW (katantra#8)
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [person, animal, place, nature, time, vehicle, artefact, event]}}  # REVIEW (katantra#8)
   gloss: {en: near; close}
   notes: {en: 'With a place it takes the ezafe: نزدیکِ بانک, near the bank.'}
   form: نَزدیک

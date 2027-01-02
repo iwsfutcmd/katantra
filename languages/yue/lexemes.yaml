@@ -1487,7 +1487,7 @@ lexemes:
   form: 飛fei1
 - id: lexeme:食
   pos: VERB
-  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], expects: [person, animal]}, obj: {at: after, pos: [NOUN, PROPN], expects: [food]}}  # REVIEW (ADR 0186)
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], expects: [person, animal]}, obj: {at: after, pos: [NOUN, PROPN], expects: [animal, food]}}  # REVIEW (ADR 0186)
   gloss: {en: to eat}
   form: 食sik6
 - id: lexeme:飯

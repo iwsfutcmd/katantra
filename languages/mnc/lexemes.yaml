@@ -852,7 +852,7 @@ lexemes:
   form: golmin
 - id: lexeme:goro
   pos: ADJ
-  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [place, nature, time]}}  # REVIEW (katantra#8)
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person, animal, place, nature, time, vehicle, artefact, event]}}  # REVIEW (katantra#8)
   gloss: {en: 'far, distant'}
   form: goro
 - id: lexeme:gucu
@@ -867,7 +867,7 @@ lexemes:
   form: gurun
 - id: lexeme:gūnimbi
   pos: VERB
-  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person, animal]}, obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:be.acc'], bare: true, beside: true, alone: true}}  # REVIEW (katantra#8)
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:be.acc'], bare: true, beside: true, alone: true}}  # REVIEW (katantra#8)
   gloss: {en: to think}
   form: gūni
 - id: lexeme:gūsin
@@ -908,7 +908,7 @@ lexemes:
   form: han
 - id: lexeme:hanci
   pos: ADJ
-  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [place, nature, time]}}  # REVIEW (katantra#8)
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person, animal, place, nature, time, vehicle, artefact, event]}}  # REVIEW (katantra#8)
   gloss: {en: 'near, close'}
   form: hanci
 - id: lexeme:hecen
@@ -1066,7 +1066,7 @@ lexemes:
   form: inenggi
 - id: lexeme:injembi
   pos: VERB
-  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person, animal]}}  # REVIEW (katantra#8)
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person]}}  # REVIEW (katantra#8)
   classes: [e]
   gloss: {en: 'to laugh, to smile'}
   form: inje
@@ -1138,7 +1138,7 @@ lexemes:
   form: je
 - id: lexeme:jembi
   pos: VERB
-  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person, animal]}, obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:be.acc'], bare: true, beside: true, alone: true, expects: [food]}}  # REVIEW (katantra#8)
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person, animal]}, obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:be.acc'], bare: true, beside: true, alone: true, expects: [animal, food]}}  # REVIEW (katantra#8)
   classes: [e, ke]
   gloss: {en: to eat}
   notes: {en: 'Gorelova (2002) pp. 255, 298. REVIEW.'}
@@ -1823,7 +1823,7 @@ lexemes:
   form: uju
 - id: lexeme:ulhimbi
   pos: VERB
-  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:be.acc'], bare: true, beside: true, alone: true, expects: [person, text, saying, event]}}  # REVIEW (katantra#8)
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person, animal]}, obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:be.acc'], bare: true, beside: true, alone: true, expects: [person, text, saying, event]}}  # REVIEW (katantra#8)
   classes: [e]
   gloss: {en: to understand}
   notes: {en: Gorelova (2002) p. 96. REVIEW.}

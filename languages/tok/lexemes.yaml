@@ -378,7 +378,7 @@ lexemes:
   spelled: {tok-Qaap/sitelen-pona: [󱦐󱤱󱤎󱤪󱤀󱦑]}
 - id: lexeme:moku
   pos: VERB
-  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person, animal]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:e'], alone: true, expects: [food, drink]}}  # REVIEW (katantra#8)
+  frame: {nsubj: {at: before, pos: [PRON, NOUN, PROPN], alone: true, expects: [person, animal]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:e'], alone: true, expects: [animal, food, drink]}}  # REVIEW (katantra#8)
   gloss: {en: 'eat, drink; food'}
   form: "moku"
   spelled: {tok-Qaap/sitelen-pona: [󱤶]}

@@ -1107,7 +1107,7 @@ lexemes:
   form: jeseň
 - id: lexeme:jesť
   pos: VERB
-  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}, expects: [food]}}  # REVIEW (katantra#8)
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}, expects: [animal, food]}}  # REVIEW (katantra#8)
   feats: {Aspect: Imp}
   classes: [athematic]
   gloss: {en: to eat}
@@ -1504,7 +1504,7 @@ lexemes:
   form: maľov+a+ť
 - id: lexeme:mať
   pos: VERB
-  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}}}  # REVIEW (katantra#8)
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}}}  # REVIEW (katantra#8)
   feats: {Aspect: Imp}
   gloss: {en: to have}
   notes: {en: 'Mám, máš, má, máme, máte, majú. Not: nemám.'}
@@ -2464,7 +2464,7 @@ lexemes:
   form: počas+ie
 - id: lexeme:počkať
   pos: VERB
-  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person]}}  # REVIEW (katantra#8)
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal]}}  # REVIEW (katantra#8)
   feats: {Aspect: Perf}
   gloss: {en: to wait}
   form: počk+a+ť
@@ -2519,7 +2519,7 @@ lexemes:
   form: predavačk+a
 - id: lexeme:prehrať
   pos: VERB
-  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}, expects: [money, event]}}  # REVIEW (katantra#8)
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, place]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}, expects: [money, event]}}  # REVIEW (katantra#8)
   feats: {Aspect: Perf}
   gloss: {en: to lose (a game)}
   form: prehr+a+ť
@@ -3396,7 +3396,7 @@ lexemes:
   form: var+i+ť
 - id: lexeme:vedieť
   pos: VERB
-  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person]}}  # REVIEW (katantra#8)
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, animal]}}  # REVIEW (katantra#8)
   feats: {Aspect: Imp}
   classes: [athematic]
   gloss: {en: to know (a fact); to know how to}
@@ -3603,7 +3603,7 @@ lexemes:
   form: vyd+a+ť
 - id: lexeme:vyhrať
   pos: VERB
-  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}, expects: [money, event]}}  # REVIEW (katantra#8)
+  frame: {nsubj: {pos: [NOUN, PROPN], as: {Case: Nom}, expects: [person, place]}, obj: {pos: [NOUN, PROPN], as: {Case: Acc}, expects: [money, event]}}  # REVIEW (katantra#8)
   feats: {Aspect: Perf}
   gloss: {en: to win}
   form: vyhr+a+ť

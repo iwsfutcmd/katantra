@@ -59,7 +59,7 @@ lexemes:
   - {form: "א\u05B7ח\u05B2ר\u05B7י", before: {startsIn: ".*"}}  # its stem before a pronoun, in -ay (אַחֲרַי; JM § 103m; rule:hbo-ay). REVIEW
   - {spelled: {hbo-Hebr/tiberian: [אַחֲרָיִ, אַחֲרֵי]}}
 - id: lexeme:ahav
-  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:et'], bare: {Definite: Ind}}}  # REVIEW (katantra#8)
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person, animal]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:et'], bare: {Definite: Ind}}}  # REVIEW (katantra#8)
   gloss: {en: to love}
   lexemes: [lexeme:√אהב, lexeme:קל, lexeme:קל.perf-a.impf-a]
   classes: [alef-e]  # יֶאֱהַב, וַיֶּאֱהַב: the alef a guttural, not quiescent (JM § 73a). REVIEW
@@ -380,7 +380,7 @@ lexemes:
   gloss: {en: 'not (לְבִלְתִּי + infinitive: not to)'}
   form: בִלְתִּי
 - id: lexeme:biqqesh
-  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:et'], bare: {Definite: Ind}}}  # REVIEW (katantra#8)
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person, animal]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:et'], bare: {Definite: Ind}}}  # REVIEW (katantra#8)
   gloss: {en: 'to seek, look for (piel)'}
   lexemes: [lexeme:√בקשׁ, lexeme:פיעל, lexeme:פיעל.perf-ee]
   forms:
@@ -2414,7 +2414,7 @@ lexemes:
   gloss: {en: hand}
   form: יָד
 - id: lexeme:yada
-  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:et'], bare: {Definite: Ind}}}  # REVIEW (katantra#8)
+  frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person, animal]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:et'], bare: {Definite: Ind}}}  # REVIEW (katantra#8)
   gloss: {en: to know}
   lexemes: [lexeme:√ידע, lexeme:קל, lexeme:קל.perf-a.impf-a.pfx-ee]
 - id: lexeme:yafo

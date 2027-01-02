@@ -117,7 +117,7 @@ lexemes:
   form: "bilet"
 - id: lexeme:bilmoq
   pos: VERB
-  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], as: {Case: 'Nom,Acc'}, beside: {Case: Nom}, expects: [person, animal, body, food, drink, place, nature, time, vehicle, clothing, artefact, text, money, saying, event]}}  # REVIEW (ADR 0186)
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person, animal]}, obj: {at: before, pos: [NOUN, PROPN], as: {Case: 'Nom,Acc'}, beside: {Case: Nom}, expects: [person, animal, body, food, drink, place, nature, time, vehicle, clothing, artefact, text, money, saying, event]}}  # REVIEW (ADR 0186)
   gloss: {en: to know}
   form: "bil"
   citation: {Number: Sing, Person: '1', Polarity: Neg, Tense: Pres, VerbForm: Fin}  # the course's lemma is this cell's form, not the bare word (for the owner)
@@ -1470,7 +1470,7 @@ lexemes:
   form: "tushlik"
 - id: lexeme:tushunmoq
   pos: VERB
-  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], as: {Case: 'Nom,Acc'}, beside: {Case: Nom}, expects: [person, text, saying, event]}}  # REVIEW (ADR 0186)
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person, animal]}, obj: {at: before, pos: [NOUN, PROPN], as: {Case: 'Nom,Acc'}, beside: {Case: Nom}, expects: [person, text, saying, event]}}  # REVIEW (ADR 0186)
   gloss: {en: to understand}
   form: "tushun"
   allomorphs:
@@ -1573,7 +1573,7 @@ lexemes:
   form: "Xiva"
 - id: lexeme:xohlamoq
   pos: VERB
-  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person]}}  # REVIEW (ADR 0186)
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person, animal]}}  # REVIEW (ADR 0186)
   gloss: {en: 'to want, to wish'}
   form: "xohla"
   allomorphs:
@@ -1619,7 +1619,7 @@ lexemes:
   form: "yaxshi"
 - id: lexeme:yemoq
   pos: VERB
-  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person, animal]}, obj: {at: before, pos: [NOUN, PROPN], as: {Case: 'Nom,Acc'}, beside: {Case: Nom}, expects: [food, event]}}  # REVIEW (ADR 0186)
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person, animal]}, obj: {at: before, pos: [NOUN, PROPN], as: {Case: 'Nom,Acc'}, beside: {Case: Nom}, expects: [animal, food, event]}}  # REVIEW (ADR 0186)
   gloss: {en: to eat}
   form: "ye"
   allomorphs:

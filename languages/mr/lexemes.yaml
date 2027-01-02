@@ -99,7 +99,7 @@ lexemes:
   form: āī
 - id: lexeme:aik
   pos: VERB
-  frame: {nsubj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:ne'], bare: true, alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:la'], bare: {notSemantic: animate}, beside: true, alone: true, expects: [person, saying, event]}}  # REVIEW (katantra#8)
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:ne'], bare: true, alone: true, expects: [person, animal]}, obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:la'], bare: {notSemantic: animate}, beside: true, alone: true, expects: [person, saying, event]}}  # REVIEW (katantra#8)
   feats: {Subcat: Tran}
   gloss: {en: 'to hear, to listen'}
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
@@ -383,7 +383,7 @@ lexemes:
   lexemes: [lexeme:bhuk, lexeme:lag]
 - id: lexeme:bol
   pos: VERB
-  frame: {nsubj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:ne'], bare: true, alone: true, expects: [person, animal]}}  # REVIEW (katantra#8)
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:ne'], bare: true, alone: true, expects: [person]}}  # REVIEW (katantra#8)
   gloss: {en: 'to speak, to talk'}
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
   form: bol
@@ -837,7 +837,7 @@ lexemes:
   spelled: {mr-Deva/standard: []}  # never written alone
 - id: lexeme:javalcha
   pos: ADJ
-  frame: {nsubj: {pos: [NOUN, PROPN], expects: [person, animal, place, nature, time, vehicle, event]}}  # REVIEW (katantra#8)
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [person, animal, place, nature, time, vehicle, artefact, event]}}  # REVIEW (katantra#8)
   gloss: {en: 'near, nearby'}
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
   form: javaḷcā
@@ -948,7 +948,7 @@ lexemes:
   form: kapḍā
 - id: lexeme:kar
   pos: VERB
-  frame: {nsubj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:ne'], bare: true, alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:la'], bare: {notSemantic: animate}, beside: true, alone: true, expects: [event]}}  # REVIEW (katantra#8)
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:ne'], bare: true, alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:la'], bare: {notSemantic: animate}, beside: true, alone: true, expects: [food, drink, event]}}  # REVIEW (katantra#8)
   feats: {Subcat: Tran}
   gloss: {en: 'to do, to make'}
   notes: {en: 'केला: did. Deshpande & Salpekar (1991). REVIEW.'}
@@ -981,7 +981,7 @@ lexemes:
   form: keḷe
 - id: lexeme:kha
   pos: VERB
-  frame: {nsubj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:ne'], bare: true, alone: true, expects: [person, animal]}, obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:la'], bare: {notSemantic: animate}, beside: true, alone: true, expects: [food]}}  # REVIEW (katantra#8)
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:ne'], bare: true, alone: true, expects: [person, animal]}, obj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:la'], bare: {notSemantic: animate}, beside: true, alone: true, expects: [animal, food]}}  # REVIEW (katantra#8)
   feats: {Subcat: Tran}
   gloss: {en: to eat}
   notes: {en: 'खाल्ला: ate. Deshpande & Salpekar (1991). REVIEW.'}
@@ -1121,7 +1121,7 @@ lexemes:
 - id: lexeme:lamb
   pos: ADJ
   requires: []
-  frame: {nsubj: {pos: [NOUN, PROPN], expects: [place, nature, time, vehicle, clothing, artefact, text, event]}}  # REVIEW (katantra#8)
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [person, animal, place, nature, time, vehicle, clothing, artefact, text, event]}}  # REVIEW (katantra#8)
   gloss: {en: far; long}
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
   form: lāṁb
@@ -1560,7 +1560,7 @@ lexemes:
   form: paṇ
 - id: lexeme:pandhra
   pos: ADJ
-  frame: {nsubj: {pos: [NOUN, PROPN], expects: [person, animal, body, food, drink, place, nature, weather, vehicle, clothing, artefact, text]}}  # REVIEW (katantra#8)
+  frame: {nsubj: {pos: [NOUN, PROPN], expects: [animal, body, food, drink, place, nature, weather, vehicle, clothing, artefact, text]}}  # REVIEW (katantra#8)
   gloss: {en: white}
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
   form: pāṁḍhrā
@@ -1987,7 +1987,7 @@ lexemes:
   form: ṭebal
 - id: lexeme:thamb
   pos: VERB
-  frame: {nsubj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:ne'], bare: true, alone: true, expects: [person, animal]}}  # REVIEW (katantra#8)
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:ne'], bare: true, alone: true, expects: [person, animal, vehicle]}}  # REVIEW (katantra#8)
   gloss: {en: to wait; to stop}
   notes: {en: Deshpande & Salpekar (1991). REVIEW.}
   form: thāṁb
@@ -2173,7 +2173,7 @@ lexemes:
   form: vīs
 - id: lexeme:ye
   pos: VERB
-  frame: {nsubj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:ne'], bare: true, alone: true, expects: [person, animal, vehicle]}, obl: {at: before, pos: [NOUN, PROPN], case: ['lexeme:ta', 'lexeme:la'], alone: true, expects: [place, event]}}  # REVIEW (katantra#8)
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], case: ['lexeme:ne'], bare: true, alone: true, expects: [person, animal, vehicle, saying]}, obl: {at: before, pos: [NOUN, PROPN], case: ['lexeme:ta', 'lexeme:la'], alone: true, expects: [place, event]}}  # REVIEW (katantra#8)
   gloss: {en: to come}
   notes: {en: 'आला: came. Deshpande & Salpekar (1991). REVIEW.'}
   form: ye

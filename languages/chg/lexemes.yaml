@@ -591,7 +591,7 @@ lexemes:
   readings: {schluessel: bibi}
 - id: lexeme:bil
   pos: VERB
-  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], as: {Case: 'Nom,Acc'}, beside: {Case: Nom}}}  # REVIEW (katantra#8)
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person, animal]}, obj: {at: before, pos: [NOUN, PROPN], as: {Case: 'Nom,Acc'}, beside: {Case: Nom}}}  # REVIEW (katantra#8)
   gloss: {en: to know}
   form: "bi\u0329l-"
   readings: {schluessel: bil}
@@ -1102,7 +1102,7 @@ lexemes:
   readings: {schluessel: fikir}
 - id: lexeme:fikir-qil
   pos: VERB
-  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person, animal]}}  # REVIEW (katantra#8)
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person]}}  # REVIEW (katantra#8)
   gloss: {en: 'to think, consider'}
   lexemes: [lexeme:fikir, lexeme:qil]  # a phrase (ADR 0170): a light verb, its forms qïl-'s
 - id: lexeme:gac
@@ -1144,7 +1144,7 @@ lexemes:
   readings: {schluessel: ǧalaba}
 - id: lexeme:ghalaba-qil
   pos: VERB
-  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person, animal]}}  # REVIEW (katantra#8)
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person, animal, place]}}  # REVIEW (katantra#8)
   gloss: {en: 'to win, defeat'}
   lexemes: [lexeme:ghalaba, lexeme:qil]  # a phrase (ADR 0170): a light verb, its forms qïl-'s
 - id: lexeme:ghar
@@ -1348,7 +1348,7 @@ lexemes:
   readings: {schluessel: išik}
 - id: lexeme:ishit
   pos: VERB
-  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], as: {Case: 'Nom,Acc'}, beside: {Case: Nom}, expects: [saying, event]}}  # REVIEW (katantra#8)
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person, animal]}, obj: {at: before, pos: [NOUN, PROPN], as: {Case: 'Nom,Acc'}, beside: {Case: Nom}, expects: [saying, event]}}  # REVIEW (katantra#8)
   gloss: {en: to hear}
   form: "iši\u0329t-"
   readings: {schluessel: išit}
@@ -1369,7 +1369,7 @@ lexemes:
   readings: {schluessel: issiq}
 - id: lexeme:ista
   pos: VERB
-  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person]}, obj: {at: before, pos: [NOUN, PROPN], as: {Case: 'Nom,Acc'}, beside: {Case: Nom}}}  # REVIEW (katantra#8)
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person, animal]}, obj: {at: before, pos: [NOUN, PROPN], as: {Case: 'Nom,Acc'}, beside: {Case: Nom}}}  # REVIEW (katantra#8)
   gloss: {en: 'to want; to look for, seek'}
   form: "istä\u0329-"
   readings: {schluessel: istä}
@@ -1721,7 +1721,7 @@ lexemes:
   form: "köz"
 - id: lexeme:kul
   pos: VERB
-  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person, animal]}}  # REVIEW (katantra#8)
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person]}}  # REVIEW (katantra#8)
   gloss: {en: 'to laugh'}
   notes: {en: 'Schluessel Gl. 235. REVIEW (closed-first track).'}
   form: "kül-"
@@ -3055,7 +3055,7 @@ lexemes:
   readings: {schluessel: söz}
 - id: lexeme:sozla
   pos: VERB
-  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person, animal]}}  # REVIEW (katantra#8)
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person]}}  # REVIEW (katantra#8)
   gloss: {en: 'to speak, talk'}
   form: "sözlä\u0329-"
   readings: {schluessel: sözlä}
@@ -3597,7 +3597,7 @@ lexemes:
   - {form: "ya\u0329z", before: {startsIn: "{L}*"}, spelled: {chg-Arab/standard: ["یاز"]}}  # REVIEW: the stem before a suffix, its citation hyphen not written
 - id: lexeme:ye
   pos: VERB
-  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person, animal]}, obj: {at: before, pos: [NOUN, PROPN], as: {Case: 'Nom,Acc'}, beside: {Case: Nom}, expects: [food]}}  # REVIEW (katantra#8)
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], as: {Case: Nom}, alone: true, expects: [person, animal]}, obj: {at: before, pos: [NOUN, PROPN], as: {Case: 'Nom,Acc'}, beside: {Case: Nom}, expects: [animal, food]}}  # REVIEW (katantra#8)
   gloss: {en: to eat}
   form: "ye\u0329-"
   readings: {schluessel: ye}

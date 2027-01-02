@@ -677,7 +677,7 @@ lexemes:
   spelled: {es-Latn/standard: [buenos días]}
 - id: lexeme:buscar
   pos: VERB
-  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:a', 'lexeme:al'], bare: {notSemantic: name}, alone: true}}  # REVIEW (katantra#8)
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person, animal]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:a', 'lexeme:al'], bare: {notSemantic: name}, alone: true}}  # REVIEW (katantra#8)
   gloss: {en: to look for; to pick up (someone)}
   notes: {en: 'It already means look for: busco las llaves, with no para (that is English). Buscar a alguien: to pick someone up, te busco a las ocho. Busqué, with qu.'}
   form: buscar
@@ -1076,7 +1076,7 @@ lexemes:
   - {form: ''}  # the pronoun's listed forms hold the case
 - id: lexeme:comer
   pos: VERB
-  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person, animal]}, obj: {at: after, pos: [NOUN, PROPN], alone: true, expects: [food]}}  # REVIEW (katantra#8)
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person, animal]}, obj: {at: after, pos: [NOUN, PROPN], alone: true, expects: [animal, food]}}  # REVIEW (katantra#8)
   gloss: {en: to eat}
   notes: {en: 'Como, comes, come, comemos, comen: the model for regular -er verbs (beber, to drink, goes the same way). Como without an accent is I eat; cómo with one asks how.'}
   form: comer
@@ -1144,7 +1144,7 @@ lexemes:
   form: congrí
 - id: lexeme:conocer
   pos: VERB
-  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:a', 'lexeme:al'], bare: {notSemantic: name}, alone: true}}  # REVIEW (katantra#8)
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person, animal]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:a', 'lexeme:al'], bare: {notSemantic: name}, alone: true}}  # REVIEW (katantra#8)
   classes: [zco]
   gloss: {en: 'to know (a person, a place); to meet (conocí: I met)'}
   notes: {en: 'In the preterite it is to meet for the first time: conocí a tu abuelo. A before a person. To know a fact is saber. Conozco, I know, is spelled with zc.'}
@@ -1773,7 +1773,7 @@ lexemes:
   form: encantar
 - id: lexeme:encontrar
   pos: VERB
-  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:a', 'lexeme:al'], bare: {notSemantic: name}, alone: true}}  # REVIEW (katantra#8)
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person, animal]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:a', 'lexeme:al'], bare: {notSemantic: name}, alone: true}}  # REVIEW (katantra#8)
   classes: [o-ue]
   gloss: {en: to find}
   notes: {en: 'The o becomes ue when stressed: encuentro, encuentras, que encuentres. Encontrarse con alguien: to run into someone.'}
@@ -1793,7 +1793,7 @@ lexemes:
   form: enseñar
 - id: lexeme:entender
   pos: VERB
-  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:a', 'lexeme:al'], bare: {notSemantic: name}, alone: true}}  # REVIEW (katantra#8)
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person, animal]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:a', 'lexeme:al'], bare: {notSemantic: name}, alone: true}}  # REVIEW (katantra#8)
   classes: [e-ie]
   gloss: {en: to understand}
   notes: {en: 'E becomes ie: entiendo, entiendes, entiende, entienden (but entendemos). ¿Me entiendes? Comprender means the same and sounds a little more formal. Many heritage speakers say entiendo todo, pero no lo hablo bien: understanding comes first, and speaking follows.'}
@@ -1935,7 +1935,7 @@ lexemes:
   form: exilio
 - id: lexeme:extrañar
   pos: VERB
-  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:a', 'lexeme:al'], bare: {notSemantic: name}, alone: true}}  # REVIEW (katantra#8)
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person, animal]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:a', 'lexeme:al'], bare: {notSemantic: name}, alone: true}}  # REVIEW (katantra#8)
   gloss: {en: to miss (someone or something)}
   notes: {en: 'Te extraño: I miss you, as Cubans and most of Latin America say it; in Spain, te echo de menos. With x and ñ: ex-tra-ñar.'}
   form: extrañar
@@ -2115,7 +2115,7 @@ lexemes:
   form: gallina
 - id: lexeme:ganar
   pos: VERB
-  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], alone: true, expects: [money, event]}}  # REVIEW (katantra#8)
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person, place]}, obj: {at: after, pos: [NOUN, PROPN], alone: true, expects: [money, event]}}  # REVIEW (katantra#8)
   gloss: {en: to win; to earn}
   notes: {en: 'Ganar dinero: to earn money. Gané (I won) and ganó (he won) need their accents.'}
   form: ganar
@@ -3058,7 +3058,7 @@ lexemes:
   form: mil
 - id: lexeme:mirar
   pos: VERB
-  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:a', 'lexeme:al'], bare: {notSemantic: name}, alone: true}}  # REVIEW (katantra#8)
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person, animal]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:a', 'lexeme:al'], bare: {notSemantic: name}, alone: true}}  # REVIEW (katantra#8)
   gloss: {en: to look (at); to watch}
   notes: {en: 'Mirar is to look at, ver to see. A before a person (mirar a Pepe), not before a thing (mirar la máquina). Cubans open sentences with ¡Mira…!: look, listen.'}
   form: mirar
@@ -3269,7 +3269,7 @@ lexemes:
   form: Navidad
 - id: lexeme:necesitar
   pos: VERB
-  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:a', 'lexeme:al'], bare: {notSemantic: name}, alone: true}}  # REVIEW (katantra#8)
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person, animal]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:a', 'lexeme:al'], bare: {notSemantic: name}, alone: true}}  # REVIEW (katantra#8)
   gloss: {en: to need}
   notes: {en: 'A regular -ar verb: necesito, necesitas, necesita, necesitamos, necesitan.'}
   form: necesitar
@@ -3457,7 +3457,7 @@ lexemes:
   spelled: {es-Latn/standard: [olla de presión]}
 - id: lexeme:olvidar
   pos: VERB
-  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:a', 'lexeme:al'], bare: {notSemantic: name}, alone: true}}  # REVIEW (katantra#8)
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person, animal]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:a', 'lexeme:al'], bare: {notSemantic: name}, alone: true}}  # REVIEW (katantra#8)
   gloss: {en: to forget}
   notes: {en: 'Olvidar algo or olvidarse de algo: both are right. Cubans most often say se me olvidó: I forgot (it slipped my mind). ¡No te olvides!: don''t forget!'}
   form: olvidar
@@ -3698,7 +3698,7 @@ lexemes:
   form: pequeño
 - id: lexeme:perder
   pos: VERB
-  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], alone: true}}  # REVIEW (katantra#8)
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person, place]}, obj: {at: after, pos: [NOUN, PROPN], alone: true}}  # REVIEW (katantra#8)
   classes: [e-ie]
   gloss: {en: 'to lose; to miss (a bus, a flight)'}
   notes: {en: 'Pierdo, pierdes, pierde, pierden (e becomes ie), but perdemos. Perder con or perder contra: to lose to. Perderse: to get lost.'}
@@ -4085,7 +4085,7 @@ lexemes:
   form: quedar+se
 - id: lexeme:querer
   pos: VERB
-  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:a', 'lexeme:al'], bare: {notSemantic: name}, alone: true}}  # REVIEW (katantra#8)
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person, animal]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:a', 'lexeme:al'], bare: {notSemantic: name}, alone: true}}  # REVIEW (katantra#8)
   classes: [e-ie, strong, fut-syncope]
   gloss: {en: to want; to love}
   notes: {en: 'Quiero, quieres, quiere, quieren: e becomes ie, except in queremos. Te quiero: I love you (family, friends, a partner).'}
@@ -4189,7 +4189,7 @@ lexemes:
   form: recoger
 - id: lexeme:recordar
   pos: VERB
-  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:a', 'lexeme:al'], bare: {notSemantic: name}, alone: true}}  # REVIEW (katantra#8)
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person, animal]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:a', 'lexeme:al'], bare: {notSemantic: name}, alone: true}}  # REVIEW (katantra#8)
   classes: [o-ue]
   gloss: {en: to remember; to remind}
   notes: {en: 'O becomes ue: recuerdo, recuerdas. Recordar algo, or acordarse de algo: to remember it (me acuerdo de Cuba). Recordarle algo a alguien: to remind someone of it. Un recuerdo: a memory; a keepsake.'}
@@ -4301,7 +4301,7 @@ lexemes:
   form: río
 - id: lexeme:saber
   pos: VERB
-  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person]}}  # REVIEW (katantra#8)
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person, animal]}}  # REVIEW (katantra#8)
   classes: [strong, fut-syncope]
   gloss: {en: to know (a fact); to know how to}
   notes: {en: 'Sé (I know) has an accent, to tell it from se (himself, herself: se llama). Sabes, sabe, sabemos, saben. Knowing a person or a place is conocer.'}
@@ -5099,7 +5099,7 @@ lexemes:
   form: ventilador
 - id: lexeme:ver
   pos: VERB
-  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:a', 'lexeme:al'], bare: {notSemantic: name}, alone: true}}  # REVIEW (katantra#8)
+  frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person, animal]}, obj: {at: after, pos: [NOUN, PROPN], case: ['lexeme:a', 'lexeme:al'], bare: {notSemantic: name}, alone: true}}  # REVIEW (katantra#8)
   gloss: {en: to see; to watch}
   notes: {en: 'Veo, ves, ve; viendo. Ver la novela, ver la pelota: to watch the soap opera, the ball game.'}
   form: ver

@@ -2223,7 +2223,7 @@ es-Latn/standard: ¿{Y} {ganó} {Cuba}?
 
 # es.story.u09#10
 es-Latn/standard: {No}, {Cuba} {no} {ganó}. ¡{Y} {abuelo} {habló} {con} {la} {tele}!
-= no cuba no *ganar,pret.3sg y *abuelo,sg~7:nsubj *hablar,pret.3sg con>10:case *el,fem,sg>10:det *televisión,sg
+= no cuba~4:nsubj no *ganar,pret.3sg y *abuelo,sg~7:nsubj *hablar,pret.3sg con>10:case *el,fem,sg>10:det *televisión,sg
 
 # es.story.u09#12
 es-Latn/standard: ¡{Ese} {abuelo}!

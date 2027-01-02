@@ -893,7 +893,7 @@ lzh-Hant/standard: {孔子}{問}{老子}。
 lzh-Hant/standard: {吾}{學}{道}。
 = 吾~2:nsubj 學 道~2:obj
 
-# s.04.3 absurd
+# s.04.3
 lzh-Hant/standard: {道}{不}{遠}{人}。
 = 道 不 遠 人
 
@@ -2149,7 +2149,7 @@ lzh-Hant/standard: {有}{千}{人}。
 lzh-Hant/standard: {行}{百}{里}。
 = 行 百 里
 
-# s.09.9 absurd
+# s.09.9
 lzh-Hant/standard: {叟}{不}{遠}{千}{里}{而}{來}。
 = 叟>3:nsubj 不 遠 千 里>3:obj 而 來
 
@@ -2169,7 +2169,7 @@ lzh-Hant/standard: {何}{以}{利}{吾}{國}？
 lzh-Hant/standard: {亦}{將}{有}{以}{利}{吾}{國}{乎}？
 = 亦 將 有 以 利.profit 吾 國~3:obj 乎
 
-# s.09.14 absurd
+# s.09.14
 lzh-Hant/standard: {叟}{不}{遠}{千}{里}{而}{來}，{亦}{將}{有}{以}{利}{吾}{國}{乎}？
 = 叟>3:nsubj 不 遠 千 里>3:obj 而 來 亦 將 有 以 利.profit 吾 國~10:obj 乎
 

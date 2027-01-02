@@ -60,7 +60,7 @@ model from reference grammars, and REVIEW in the data marks what waits for a dec
 - `languages/`: the grammars, in YAML (`vocalizations/`, where a language has it, gives its words' vowel marks as Nabu's course writes them; the built grammar files do not carry it). `schemes/`: ways to write a reading, and how it is said. `keyboards/`: where keys are. `characters/`: tables of Chinese characters, and each script's full stop. `numbers/`: number words, 0 to 100. `words/`: lists of words, with counts, spellings and translations. `transforms/`: script to script, in CLDR's format. `schemas/`: what they may say. `vectors/`: what they must give. `languages/<lang>/notes/`: how the rules were settled (`rules.md`), and what they give, laid out for a reviewer.
 - `engine/`: the TypeScript engine. `python/`: the reader. `tables.yaml`: words the tables leave out.
 - `tools/`: what builds, checks and copies. `tests/schemas/`: what each schema must take and refuse. `texts/`: sentences the rules are held to, which do not ship.
-- `spec/`: what the data means, enough to write an engine in another language. `docs/plan.md`: what comes next.
+- `spec/`: what the data means, enough to write an engine in another language. `docs/plan.md`: what comes next. `docs/frames.md`: how wide a word's frame is drawn.
 
 Comments speak of Nabu, where this began: spec/README.md says what its words mean here.
 
