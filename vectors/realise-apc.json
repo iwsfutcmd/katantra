@@ -437,6 +437,121 @@
    "note": "The plural CuCC, the helping vowel the marked layer's (Kline p. 13: 7omor)."
   },
   {
+   "id": "realise/apc/kbir/pl",
+   "op": "realise-token",
+   "args": {
+    "lang": "apc",
+    "lexemes": [
+     {
+      "lexeme": "lexeme:kbir",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:pl"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "كْبَار"
+    }
+   },
+   "note": "CCaC, the plural of an adjective CCiC; pl writes nothing (Kline p. 13: kbar)."
+  },
+  {
+   "id": "realise/apc/zghir/pl",
+   "op": "realise-token",
+   "args": {
+    "lang": "apc",
+    "lexemes": [
+     {
+      "lexeme": "lexeme:zghir",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:pl"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "زْغَار"
+    }
+   },
+   "note": "Its a after a letter of the throat (Kline p. 13: S8ar)."
+  },
+  {
+   "id": "realise/apc/jdid/pl",
+   "op": "realise-token",
+   "args": {
+    "lang": "apc",
+    "lexemes": [
+     {
+      "lexeme": "lexeme:jdid",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:pl"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "جْد\u065cاد"
+    }
+   },
+   "note": "Said with e where no such letter stands beside it (Kline p. 13: jded)."
+  },
+  {
+   "id": "realise/apc/mni7/pl",
+   "op": "realise-token",
+   "args": {
+    "lang": "apc",
+    "lexemes": [
+     {
+      "lexeme": "lexeme:mni7",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:pl"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "مْن\u065cاح"
+    }
+   },
+   "note": "Nor does a last ح keep it a (Kline p. 13: mne7)."
+  },
+  {
+   "id": "realise/apc/mrid/pl",
+   "op": "realise-token",
+   "args": {
+    "lang": "apc",
+    "lexemes": [
+     {
+      "lexeme": "lexeme:mrid",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:pl"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "مْرِيضِ+ين"
+    }
+   },
+   "note": "No source gives its broken plural yet: the regular ending."
+  },
+  {
    "id": "realise/apc/aswad/pl",
    "op": "realise-token",
    "args": {
