@@ -571,10 +571,10 @@ uz-Latn/standard: {Stolim} {chiroyli}.
 uz-Cyrl/standard: {Столим} {чиройли}.
 = *stol,poss-1sg,nom chiroyli
 
-# s.home.38 absurd
-uz-Latn/standard: {Otam} {eski}.
-uz-Cyrl/standard: {Отам} {эски}.
-= *ota,poss-1sg,nom eski
+# s.home.38
+uz-Latn/standard: {Otam} {yaxshi}.
+uz-Cyrl/standard: {Отам} {яхши}.
+= *ota,poss-1sg,nom yaxshi
 
 # s.home.39
 uz-Latn/standard: {Bu} {deraza} {juda} {kichik}.
@@ -1434,10 +1434,10 @@ uz-Latn/standard: {Shahringiz} {chiroyli}.
 uz-Cyrl/standard: {Шаҳрингиз} {чиройли}.
 = *shahar,poss-2,nom chiroyli
 
-# s.city.47 absurd
-uz-Latn/standard: {Mashinalar} {mazali}.
-uz-Cyrl/standard: {Машиналар} {мазали}.
-= *mashina,pl,nom mazali
+# s.city.47
+uz-Latn/standard: {Mashinalar} {eski}.
+uz-Cyrl/standard: {Машиналар} {эски}.
+= *mashina,pl,nom~2:nsubj eski
 
 # s.city.48
 uz-Latn/standard: {Menda} {beshta} {mashina} {bor}.
@@ -2134,10 +2134,10 @@ uz-Latn/standard: {Mevangiz} {katta}.
 uz-Cyrl/standard: {Мевангиз} {катта}.
 = *meva,poss-2,nom~2:nsubj katta
 
-# s.bazaar.43 absurd
-uz-Latn/standard: {Oʻgʻlingiz} {qimmat}.
-uz-Cyrl/standard: {Ўғлингиз} {қиммат}.
-= *ogil,poss-2,nom qimmat
+# s.bazaar.43
+uz-Latn/standard: {Oʻgʻlingiz} {kichik}.
+uz-Cyrl/standard: {Ўғлингиз} {кичик}.
+= *ogil,poss-2,nom~2:nsubj kichik
 
 # s.bazaar.44
 uz-Latn/standard: {Piyozingiz} {tayyor}.
@@ -2150,14 +2150,14 @@ uz-Cyrl/standard: {Пиёзингиз} {иссиқ}.
 = *piyoz,poss-2,nom~2:nsubj issiq
 
 # s.bazaar.46
-uz-Latn/standard: {Oʻqituvchisi} {issiq}.
-uz-Cyrl/standard: {Ўқитувчиси} {иссиқ}.
-= *oqituvchi,poss-3,nom~2:nsubj issiq
+uz-Latn/standard: {Oʻqituvchisi} {chiroyli}.
+uz-Cyrl/standard: {Ўқитувчиси} {чиройли}.
+= *oqituvchi,poss-3,nom chiroyli
 
-# s.bazaar.47 absurd
-uz-Latn/standard: {Oʻqituvchisi} {shirin}.
-uz-Cyrl/standard: {Ўқитувчиси} {ширин}.
-= *oqituvchi,poss-3,nom shirin
+# s.bazaar.47
+uz-Latn/standard: {Oʻqituvchisi} {yaxshi}.
+uz-Cyrl/standard: {Ўқитувчиси} {яхши}.
+= *oqituvchi,poss-3,nom yaxshi
 
 # s.bazaar.48
 uz-Latn/standard: {Otasi} {toza}.
@@ -2214,10 +2214,10 @@ uz-Latn/standard: {Men} {goʻsht} {pishirmoqchiman}.
 uz-Cyrl/standard: {Мен} {гўшт} {пиширмоқчиман}.
 = *men,nom~3:nsubj *gosht,nom~3:obj *pishirmoq,want,cop-1sg
 
-# s.bazaar.59 absurd
-uz-Latn/standard: {Mashinalar} {shirin}.
-uz-Cyrl/standard: {Машиналар} {ширин}.
-= *mashina,pl,nom shirin
+# s.bazaar.59
+uz-Latn/standard: {Mashinalar} {qimmat}.
+uz-Cyrl/standard: {Машиналар} {қиммат}.
+= *mashina,pl,nom~2:nsubj qimmat
 
 # s.bazaar.60
 uz-Latn/standard: {Siz} {meva} {sotyapsiz}.
@@ -2269,10 +2269,10 @@ uz-Latn/standard: {Ha}, {sabzi} {yaqin}.
 uz-Cyrl/standard: {Ҳа}, {сабзи} {яқин}.
 = ha *sabzi,nom~3:nsubj yaqin
 
-# s.bazaar.70 absurd
-uz-Latn/standard: {Ha}, {deraza} {shirin}.
-uz-Cyrl/standard: {Ҳа}, {дераза} {ширин}.
-= ha *deraza,nom shirin
+# s.bazaar.70
+uz-Latn/standard: {Ha}, {deraza} {toza}.
+uz-Cyrl/standard: {Ҳа}, {дераза} {тоза}.
+= ha *deraza,nom toza
 
 # s.bazaar.71
 uz-Latn/standard: {Menda} {hech} {pomidor} {yoʻq}.
@@ -3656,9 +3656,9 @@ uz-Cyrl/standard: {Билет} {янги} {эди}.
 = *bilet,nom yangi *edi,past,p3
 
 # s.travel.62
-uz-Latn/standard: {Bu} {bilet} {shirin} {emas}.
-uz-Cyrl/standard: {Бу} {билет} {ширин} {эмас}.
-= *bu,nom *bilet,nom shirin emas
+uz-Latn/standard: {Bu} {bilet} {qimmat} {emas}.
+uz-Cyrl/standard: {Бу} {билет} {қиммат} {эмас}.
+= *bu,nom *bilet,nom~3:nsubj qimmat emas
 
 # s.travel.63
 uz-Latn/standard: {Menda} {hech} {rasm} {yoʻq}.
@@ -5601,10 +5601,10 @@ uz-Latn/standard: {Derazam} {katta}.
 uz-Cyrl/standard: {Деразам} {катта}.
 = *deraza,poss-1sg,nom~2:nsubj katta
 
-# s.cv02.26 absurd
-uz-Latn/standard: {Bolam} {eski}.
-uz-Cyrl/standard: {Болам} {эски}.
-= *bola,poss-1sg,nom eski
+# s.cv02.26
+uz-Latn/standard: {Bolam} {kichik}.
+uz-Cyrl/standard: {Болам} {кичик}.
+= *bola,poss-1sg,nom~2:nsubj kichik
 
 # s.cv02.27
 uz-Latn/standard: {Qutim} {yangi}.
@@ -6066,10 +6066,10 @@ uz-Latn/standard: {Bolam} {issiq}.
 uz-Cyrl/standard: {Болам} {иссиқ}.
 = *bola,poss-1sg,nom~2:nsubj issiq
 
-# s.cv03.21 absurd
-uz-Latn/standard: {Qutim} {mazali}.
-uz-Cyrl/standard: {Қутим} {мазали}.
-= *quti,poss-1sg,nom mazali
+# s.cv03.21
+uz-Latn/standard: {Qutim} {kichik}.
+uz-Cyrl/standard: {Қутим} {кичик}.
+= *quti,poss-1sg,nom~2:nsubj kichik
 
 # s.cv03.22
 uz-Latn/standard: {Olmang} {issiq}.
@@ -6096,15 +6096,15 @@ uz-Latn/standard: {Qalamingiz} {sovuq}.
 uz-Cyrl/standard: {Қаламингиз} {совуқ}.
 = *qalam,poss-2,nom~2:nsubj sovuq
 
-# s.cv03.27 absurd
-uz-Latn/standard: {Kitobi} {issiq}.
-uz-Cyrl/standard: {Китоби} {иссиқ}.
-= *kitob,poss-3,nom issiq
+# s.cv03.27
+uz-Latn/standard: {Kitobi} {yangi}.
+uz-Cyrl/standard: {Китоби} {янги}.
+= *kitob,poss-3,nom yangi
 
-# s.cv03.28 absurd
-uz-Latn/standard: {Kitobi} {sovuq}.
-uz-Cyrl/standard: {Китоби} {совуқ}.
-= *kitob,poss-3,nom sovuq
+# s.cv03.28
+uz-Latn/standard: {Kitobi} {eski}.
+uz-Cyrl/standard: {Китоби} {эски}.
+= *kitob,poss-3,nom~2:nsubj eski
 
 # s.cv03.29
 uz-Latn/standard: {Sen} {goʻsht} {yeyapsan}.
@@ -6162,9 +6162,9 @@ uz-Cyrl/standard: {Бу} {соат} {жуда} {иссиқ}.
 = *bu,nom *soat,nom~4:nsubj juda issiq
 
 # s.cv03.43
-uz-Latn/standard: {Bu} {stol} {juda} {mazali}.
-uz-Cyrl/standard: {Бу} {стол} {жуда} {мазали}.
-= *bu,nom *stol,nom juda mazali
+uz-Latn/standard: {Bu} {stol} {juda} {katta}.
+uz-Cyrl/standard: {Бу} {стол} {жуда} {катта}.
+= *bu,nom *stol,nom~4:nsubj juda katta
 
 # s.cv03.45
 uz-Latn/standard: {Siz} {nima} {pishirdingiz}?
@@ -6451,10 +6451,10 @@ uz-Latn/standard: {Bu} {divan} {yaqin} {ekan}.
 uz-Cyrl/standard: {Бу} {диван} {яқин} {экан}.
 = *bu,nom *divan,nom~3:nsubj yaqin ekan
 
-# s.cv04.59 absurd
-uz-Latn/standard: {Ha}, {mashina} {mazali}.
-uz-Cyrl/standard: {Ҳа}, {машина} {мазали}.
-= ha *mashina,nom mazali
+# s.cv04.59
+uz-Latn/standard: {Ha}, {mashina} {yangi}.
+uz-Cyrl/standard: {Ҳа}, {машина} {янги}.
+= ha *mashina,nom yangi
 
 # s.cv04.60
 uz-Latn/standard: {Menda} {hech} {mashina} {yoʻq}.
@@ -6906,10 +6906,10 @@ uz-Latn/standard: {Sabzimiz} {kichik}.
 uz-Cyrl/standard: {Сабзимиз} {кичик}.
 = *sabzi,poss-1pl,nom~2:nsubj kichik
 
-# s.cv06.33 absurd
-uz-Latn/standard: {Sotuvchim} {arzon}.
-uz-Cyrl/standard: {Сотувчим} {арзон}.
-= *sotuvchi,poss-1sg,nom arzon
+# s.cv06.33
+uz-Latn/standard: {Sotuvchim} {yaxshi}.
+uz-Cyrl/standard: {Сотувчим} {яхши}.
+= *sotuvchi,poss-1sg,nom yaxshi
 
 # s.cv06.34
 uz-Latn/standard: {Sotuvchim} {chiroyli}.
@@ -6946,10 +6946,10 @@ uz-Latn/standard: {Sotuvchingiz} {katta}.
 uz-Cyrl/standard: {Сотувчингиз} {катта}.
 = *sotuvchi,poss-2,nom~2:nsubj katta
 
-# s.cv06.41 absurd
-uz-Latn/standard: {Qalamingiz} {shirin}.
-uz-Cyrl/standard: {Қаламингиз} {ширин}.
-= *qalam,poss-2,nom shirin
+# s.cv06.41
+uz-Latn/standard: {Qalamingiz} {arzon}.
+uz-Cyrl/standard: {Қаламингиз} {арзон}.
+= *qalam,poss-2,nom~2:nsubj arzon
 
 # s.cv06.42
 uz-Latn/standard: {Sotuvchisi} {katta}.
