@@ -71,11 +71,17 @@ export const placeHeads = (lang: CompiledLanguage, words: readonly PhraseWord[],
    * The relations of a word that agrees with its host itself, or opens its phrase: brings a value onto it (apc's
    * article) or, a preposition or postposition, only stands at a side of it (es *en*, uz *uchun*: their nouns show
    * no case). A determiner that only stands before a noun may be a subject instead (mnc *ere boo*, this is a house), so
-   * its place says nothing. By the host's part of speech and side.
+   * its place says nothing; but one that its rules name (`among`) and give nothing else to be than a word at that side
+   * is its noun's (lzh 其, always an owner), a conjunction apart, which may join two words there (sk *brata ani sestru*).
+   * By the host's part of speech and side.
    */
   const agreeing = (w: PhraseWord, host?: PhraseWord, side?: "before" | "after"): readonly string[] => {
-    const rels = clausesOf(posOf(w))
-      .filter((c) => (c.agrees !== undefined || (OPENERS.includes(c.rel ?? "") && (c.brings !== undefined || (c.rel === "case" && c.at !== undefined)) && !holdsOwn(w))) && c.controller === undefined && (side === undefined || c.at === undefined || c.at === side) && (host === undefined || takesPos(c, posOf(host))))
+    const id = entryOf(w)?.id;
+    const clauses = clausesOf(posOf(w));
+    const own = clauses.filter((c) => c.among === undefined || c.among.some((l) => lexemeId(l) === id));
+    const only = posOf(w) !== "CCONJ" && own.length === 1 && own[0]?.among !== undefined && own[0].at !== undefined ? own[0] : undefined;
+    const rels = clauses
+      .filter((c) => (c === only || c.agrees !== undefined || (OPENERS.includes(c.rel ?? "") && (c.brings !== undefined || (c.rel === "case" && c.at !== undefined)) && !holdsOwn(w))) && c.controller === undefined && (side === undefined || c.at === undefined || c.at === side) && (host === undefined || takesPos(c, posOf(host))))
       .flatMap((c) => (c.rel === undefined ? [] : [c.rel]));
     return [...new Set(rels)];
   };
