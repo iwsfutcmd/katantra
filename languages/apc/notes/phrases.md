@@ -96,13 +96,13 @@ its lexemes apart by commas, the base marked *, then `>head:rel`).
 | enti | you (a woman) | <bdi lang="apc-Arab" dir="rtl">إنتي منيحة</bdi> | **mni7** + fs (in place of ms) |
 | huwwe | he | <bdi lang="apc-Arab" dir="rtl">هو منيح</bdi> | **mni7** + ms |
 | hiyye | she | <bdi lang="apc-Arab" dir="rtl">هي منيحة</bdi> | **mni7** + fs (in place of ms) |
-| nehna | we | <bdi lang="apc-Arab" dir="rtl">نحنا منيحين</bdi> | **mni7** + pl (in place of ms) |
-| ento | you (several) | <bdi lang="apc-Arab" dir="rtl">إنتو منيحين</bdi> | **mni7** + pl (in place of ms) |
-| henne | they | <bdi lang="apc-Arab" dir="rtl">هن منيحين</bdi> | **mni7** + pl (in place of ms) |
+| nehna | we | <bdi lang="apc-Arab" dir="rtl">نحنا مناح</bdi> | **mni7** + pl (in place of ms) |
+| ento | you (several) | <bdi lang="apc-Arab" dir="rtl">إنتو مناح</bdi> | **mni7** + pl (in place of ms) |
+| henne | they | <bdi lang="apc-Arab" dir="rtl">هن مناح</bdi> | **mni7** + pl (in place of ms) |
 | ebn | the son | <bdi lang="apc-Arab" dir="rtl">الإبن منيح</bdi> | **mni7** + ms |
 | bent | the daughter | <bdi lang="apc-Arab" dir="rtl">البنت منيحة</bdi> | **mni7** + fs (in place of ms) |
-| wlad | the children | <bdi lang="apc-Arab" dir="rtl">الولاد منيحين</bdi> | **mni7** + pl (in place of ms) |
-| siyyara | the cars | <bdi lang="apc-Arab" dir="rtl">السيارات منيحين</bdi> | **mni7** + pl (in place of ms) |
+| wlad | the children | <bdi lang="apc-Arab" dir="rtl">الولاد مناح</bdi> | **mni7** + pl (in place of ms) |
+| siyyara | the cars | <bdi lang="apc-Arab" dir="rtl">السيارات مناح</bdi> | **mni7** + pl (in place of ms) |
 | rami | Rami | <bdi lang="apc-Arab" dir="rtl">رامي منيح</bdi> | **mni7** + ms |
 
 ## Adjectives and owners
@@ -112,10 +112,10 @@ its lexemes apart by commas, the base marked *, then `>head:rel`).
 | a house, big | <bdi lang="apc-Arab" dir="rtl">بيت كبير</bdi> | **kbir** + ms |
 | a car, big: the feminine | <bdi lang="apc-Arab" dir="rtl">سيارة كبيرة</bdi> | **kbir** + fs |
 | a daughter, little: the feminine | <bdi lang="apc-Arab" dir="rtl">بنت زغيرة</bdi> | **zghir** + fs |
-| children, well: the plural | <bdi lang="apc-Arab" dir="rtl">ولاد منيحين</bdi> | **mni7** + pl |
+| children, well: the plural | <bdi lang="apc-Arab" dir="rtl">ولاد مناح</bdi> | **mni7** + pl |
 | Rami's house: the construct | <bdi lang="apc-Arab" dir="rtl">بيت رامي</bdi> | rami |
 | the big house: the article on both | <bdi lang="apc-Arab" dir="rtl">البيت الكبير</bdi> | el + **kbir** + ms |
-| cars, good: the plural | <bdi lang="apc-Arab" dir="rtl">سيارات منيحين</bdi> | **mni7** + pl |
+| cars, good: the plural | <bdi lang="apc-Arab" dir="rtl">سيارات مناح</bdi> | **mni7** + pl |
 | cars, good: the feminine singular, as a plural that names no person may take | <bdi lang="apc-Arab" dir="rtl">سيارات منيحة</bdi> | **mni7** + fs |
 | the good cars, in the feminine singular | <bdi lang="apc-Arab" dir="rtl">السيارات المنيحة</bdi> | el + **mni7** + fs |
 
@@ -205,16 +205,16 @@ subject never is. A plural that names no person has its verb, predicate or adjec
 | <bdi lang="apc-Arab" dir="rtl">سيارات راحت</bdi>: the same, written in the feminine singular | <bdi lang="apc-Arab" dir="rtl">سيارات راحوا</bdi> |
 | <bdi lang="apc-Arab" dir="rtl">سيارات بيروحوا</bdi>: the present | <bdi lang="apc-Arab" dir="rtl">سيارات بتروح</bdi> |
 | <bdi lang="apc-Arab" dir="rtl">سيارات رايحين</bdi>: a participle | <bdi lang="apc-Arab" dir="rtl">سيارات رايحة</bdi> |
-| <bdi lang="apc-Arab" dir="rtl">السيارات منيحين</bdi>: a predicate | <bdi lang="apc-Arab" dir="rtl">السيارات منيحة</bdi> |
-| <bdi lang="apc-Arab" dir="rtl">سيارات منيحين</bdi>: an adjective | <bdi lang="apc-Arab" dir="rtl">سيارات منيحة</bdi> |
-| <bdi lang="apc-Arab" dir="rtl">السيارات المنيحة</bdi>: an adjective with the article, written in the feminine singular | <bdi lang="apc-Arab" dir="rtl">السيارات المنيحين</bdi> |
-| <bdi lang="apc-Arab" dir="rtl">السيارات المنيحين راحوا</bdi>: an adjective and a verb, each either way | <bdi lang="apc-Arab" dir="rtl">السيارات المنيحة راحوا</bdi><br><bdi lang="apc-Arab" dir="rtl">السيارات المنيحين راحت</bdi><br><bdi lang="apc-Arab" dir="rtl">السيارات المنيحة راحت</bdi> |
+| <bdi lang="apc-Arab" dir="rtl">السيارات مناح</bdi>: a predicate | <bdi lang="apc-Arab" dir="rtl">السيارات منيحة</bdi> |
+| <bdi lang="apc-Arab" dir="rtl">سيارات مناح</bdi>: an adjective | <bdi lang="apc-Arab" dir="rtl">سيارات منيحة</bdi> |
+| <bdi lang="apc-Arab" dir="rtl">السيارات المنيحة</bdi>: an adjective with the article, written in the feminine singular | <bdi lang="apc-Arab" dir="rtl">السيارات المناح</bdi> |
+| <bdi lang="apc-Arab" dir="rtl">السيارات المناح راحوا</bdi>: an adjective and a verb, each either way | <bdi lang="apc-Arab" dir="rtl">السيارات المنيحة راحوا</bdi><br><bdi lang="apc-Arab" dir="rtl">السيارات المناح راحت</bdi><br><bdi lang="apc-Arab" dir="rtl">السيارات المنيحة راحت</bdi> |
 | <bdi lang="apc-Arab" dir="rtl">ولاد راحوا</bdi>: a plural that names people: the plural alone | none |
-| <bdi lang="apc-Arab" dir="rtl">ولاد منيحين</bdi>: its adjective too | none |
+| <bdi lang="apc-Arab" dir="rtl">ولاد مناح</bdi>: its adjective too | none |
 | <bdi lang="apc-Arab" dir="rtl">سيارة راحت</bdi>: one thing: its own gender | none |
-| <bdi lang="apc-Arab" dir="rtl">يومين منيحين</bdi>: a dual: its adjective is plural | none |
-| <bdi lang="apc-Arab" dir="rtl">اليومين المنيحين</bdi>: with the article | none |
-| <bdi lang="apc-Arab" dir="rtl">اليومين منيحين</bdi>: a dual's predicate | none |
+| <bdi lang="apc-Arab" dir="rtl">يومين مناح</bdi>: a dual: its adjective is plural | none |
+| <bdi lang="apc-Arab" dir="rtl">اليومين المناح</bdi>: with the article | none |
+| <bdi lang="apc-Arab" dir="rtl">اليومين مناح</bdi>: a dual's predicate | none |
 | <bdi lang="apc-Arab" dir="rtl">بنتين راحوا</bdi>: a dual's verb | none |
 | <bdi lang="apc-Arab" dir="rtl">بنتين بيروحوا</bdi>: the present | none |
 | <bdi lang="apc-Arab" dir="rtl">بنتين رايحين</bdi>: a participle | none |
@@ -232,7 +232,7 @@ ever plural (class `plural-only`) is not put in a singular's, where nothing woul
 
 | in | offered | made |
 |---|---|---|
-| <bdi lang="apc-Arab" dir="rtl">التياب رخيصة</bdi>, word 1: clothes: a plural the class gives (dafeter) or a word cited as one (wlad), never grandpa or Thursday | `jeddo`, `khamis`, `dafter`, `wlad` | <bdi lang="apc-Arab" dir="rtl">الدفاتر رخيصة</bdi><br><bdi lang="apc-Arab" dir="rtl">الولاد رخيصين</bdi> |
+| <bdi lang="apc-Arab" dir="rtl">التياب رخيصة</bdi>, word 1: clothes: a plural the class gives (dafeter) or a word cited as one (wlad), never grandpa or Thursday | `jeddo`, `khamis`, `dafter`, `wlad` | <bdi lang="apc-Arab" dir="rtl">الدفاتر رخيصة</bdi><br><bdi lang="apc-Arab" dir="rtl">الولاد رخاص</bdi> |
 | <bdi lang="apc-Arab" dir="rtl">تيابك حلوة</bdi>, word 1: the same with an owner's ending, which writes letters of its own | `jeddo`, `khamis`, `dafter` | <bdi lang="apc-Arab" dir="rtl">دفاترك حلوة</bdi> |
 | <bdi lang="apc-Arab" dir="rtl">فستاني زغير</bdi>, word 1: a singular: never a noun that is only ever plural (Katantra #24) | `bet`, `wlad`, `masari` | <bdi lang="apc-Arab" dir="rtl">بيتي زغير</bdi> |
 

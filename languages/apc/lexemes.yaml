@@ -53,10 +53,10 @@ lexemes:
   gloss: {en: near; close}
   form: "قَرِيب"
 - id: lexeme:2asir
-  pos: ADJ
+  classes: [f3il]
   gloss: {en: short}
   notes: {en: 'A woman: قصيرة, 2sire (its -e after r, as kbire). REVIEW (#39: a word the lessons write bare, so that a gate can ask that -e on a word never seen with it).'}
-  form: "قْصِير"
+  lexemes: [lexeme:√قصر, lexeme:فعيل]
 - id: lexeme:2ata3
   frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person]}, obj: {at: after, pos: [NOUN, PROPN], expects: [body, food, place, nature, artefact, text]}}  # REVIEW (katantra#8)
   gloss: {en: cut; cross (the street)}
@@ -540,10 +540,10 @@ lexemes:
   # REVIEW: Kline p. 75 cites b3at, with no vowel after its first radical (the owner: follow Kline, 2026-11-23).
   - {feats: {Aspect: Perf}, stem: "بْعَت", status: listed, statement: {author: 'llm:claude@rules-verbs', status: draft}}
 - id: lexeme:b3id
-  pos: ADJ
+  classes: [f3il]
   frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person, place, time, vehicle, event]}}  # REVIEW (katantra#8)
   gloss: {en: far}
-  form: "بْعِيد"
+  lexemes: [lexeme:√بعد, lexeme:فعيل]
 - id: lexeme:ba2dounes
   pos: NOUN
   semantic: [food]  # REVIEW
@@ -1255,10 +1255,10 @@ lexemes:
   basis: 'Kline gives its participle mjarreb (p. 125), not the verb. A form II verb''s citation forms follow from its radicals, as Kline cites them (p. 80: wa22af / ywa22ef), and the course''s jarrbi and jarrbo agree.'
   spelled: {apc-Arab/standard: [جرّب]}
 - id: lexeme:jdid
-  pos: ADJ
+  classes: [f3il]
   gloss: {en: new}
   notes: {en: 'Feminine: جديدة, jdide.'}
-  form: جْدِيد
+  lexemes: [lexeme:√جدد, lexeme:فعيل]
 - id: lexeme:jebne
   pos: NOUN
   semantic: [food]  # REVIEW
@@ -1352,10 +1352,10 @@ lexemes:
   notes: {en: 'maktoub: written.'}
   lexemes: [lexeme:√كتب, lexeme:فعل, lexeme:فعل.present-u]
 - id: lexeme:kbir
-  pos: ADJ
+  classes: [f3il]
   frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person, animal, body, food, place, nature, time, vehicle, clothing, artefact, text, money, saying, event]}}  # REVIEW (katantra#8)
   gloss: {en: big; old (of people); older}
-  form: "كْبِير"
+  lexemes: [lexeme:√كبر, lexeme:فعيل]
 - id: lexeme:kebbe
   pos: NOUN
   semantic: [food]  # REVIEW
@@ -1873,9 +1873,9 @@ lexemes:
   notes: {en: 'A woman: مجوّزة, mjawwze; several people: mjawwzin. enta mjawwaz? Are you married? REVIEW (#247: a second adjective in -aC whose a drops before an ending, beside m2akhkhar).'}
   form: "مْجَوَّز"
 - id: lexeme:mni7
-  pos: ADJ
+  classes: [f3il]
   gloss: {en: good; fine}
-  form: "مْنِيح"
+  lexemes: [lexeme:√منح, lexeme:فعيل]
 - id: lexeme:mrid
   pos: ADJ
   frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person, animal]}}  # REVIEW (katantra#8)
@@ -2142,6 +2142,7 @@ lexemes:
   - {form: "ـ\u0650\u0651ين", after: {class: nisba}}
   - {form: '', after: {class: invariable}}
   - {form: '', after: {class: colour}}  # 7omr: a broken plural
+  - {form: '', after: {class: f3il}}  # kbar: a broken plural
   - {form: "ـِين"}
 - id: lexeme:pl.noun
   realises: {Number: Plur}
@@ -2332,10 +2333,10 @@ lexemes:
   notes: {en: 'reje3: he came back; rje3t: I came back (the first vowel drops before an ending that starts with a consonant).'}
   lexemes: [lexeme:√رجع, lexeme:فعل, lexeme:فعل.present-a]
 - id: lexeme:rkhis
-  pos: ADJ
+  classes: [f3il]
   frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [animal, food, drink, place, nature, vehicle, clothing, artefact, text, money, event]}}  # REVIEW (katantra#8)
   gloss: {en: cheap}
-  form: "رْخِيص"
+  lexemes: [lexeme:√رخص, lexeme:فعيل]
 - id: lexeme:rte7
   frame: {nsubj: {pos: [NOUN, PROPN], alone: true, expects: [person, animal]}}  # REVIEW (katantra#8)
   gloss: {en: rest}
@@ -3102,10 +3103,10 @@ lexemes:
   gloss: {en: oil; olive oil}
   form: "ز\u065cيت"
 - id: lexeme:zghir
-  pos: ADJ
+  classes: [f3il]
   frame: {nsubj: {at: before, pos: [NOUN, PROPN], alone: true, expects: [person, animal, body, food, place, nature, time, vehicle, clothing, artefact, text, money, saying, event]}}  # REVIEW (katantra#8)
   gloss: {en: small; little; young}
-  form: "زْغِير"
+  lexemes: [lexeme:√زغر, lexeme:فعيل]
 - id: lexeme:أفعل
   head: {makes: ADJ, stems: colour, takes: [root]}
   gloss: {en: 'aCCaC: an adjective of colour or defect'}
@@ -3160,6 +3161,9 @@ lexemes:
 - id: lexeme:فعلل
   head: {makes: NOUN, stems: fa3lal, takes: [root]}
   gloss: {en: 'fa3lal: a noun of a doubled root''s pattern CaCCaC'}
+- id: lexeme:فعيل
+  head: {makes: ADJ, stems: f3il, takes: [root]}
+  gloss: {en: 'CCiC: an adjective of size or quality (kbir, jdid)'}
 - id: lexeme:فعّل
   head: {makes: VERB, stems: II, takes: [root]}
   gloss: {en: 'Form II: causative or intensive of Form I'}
@@ -3175,12 +3179,18 @@ lexemes:
 - id: lexeme:√بعت
   gloss: {en: 'sending'}
   form: {radicals: [ب, ع, ت], source: kline 75}
+- id: lexeme:√بعد
+  gloss: {en: 'distance'}
+  form: {radicals: [ب, ع, د]}  # REVIEW: its plural as the pattern's; not in Kline's table
 - id: lexeme:√بلش
   gloss: {en: 'beginning'}
   form: {radicals: [ب, ل, ش], source: 'kline 114, 159'}
 - id: lexeme:√بيض
   gloss: {en: 'whiteness'}
   form: {radicals: [ب, ي, ض], source: kline 13}
+- id: lexeme:√جدد
+  gloss: {en: 'newness'}
+  form: {radicals: [ج, د, د], source: kline 13}
 - id: lexeme:√جرب
   gloss: {en: 'trying, testing'}
   form: {radicals: [ج, ر, ب], source: deduced}
@@ -3232,6 +3242,9 @@ lexemes:
 - id: lexeme:√رجع
   gloss: {en: 'returning'}
   form: {radicals: [ر, ج, ع], source: kline 75}
+- id: lexeme:√رخص
+  gloss: {en: 'cheapness'}
+  form: {radicals: [ر, خ, ص]}  # REVIEW: its plural as the pattern's; not in Kline's table
 - id: lexeme:√رقص
   gloss: {en: 'dancing'}
   form: {radicals: [ر, ق, ص], source: deduced}
@@ -3241,6 +3254,9 @@ lexemes:
 - id: lexeme:√زرق
   gloss: {en: 'blueness'}
   form: {radicals: [ز, ر, ق], source: kline 13}
+- id: lexeme:√زغر
+  gloss: {en: 'smallness'}
+  form: {radicals: [ز, غ, ر], source: kline 13}
 - id: lexeme:√زور
   gloss: {en: 'visiting'}
   form: {radicals: [ز, و, ر], source: kline 77}
@@ -3337,6 +3353,9 @@ lexemes:
 - id: lexeme:√قري
   gloss: {en: 'reading'}
   form: {radicals: [ق, ر, ي], source: kline 78}
+- id: lexeme:√قصر
+  gloss: {en: 'shortness'}
+  form: {radicals: [ق, ص, ر], source: kline 13}
 - id: lexeme:√قطع
   gloss: {en: 'cutting, crossing'}
   form: {radicals: [ق, ط, ع], source: deduced}
@@ -3346,6 +3365,9 @@ lexemes:
 - id: lexeme:√قول
   gloss: {en: 'saying'}
   form: {radicals: [ق, و, ل], source: kline 77}
+- id: lexeme:√كبر
+  gloss: {en: 'bigness'}
+  form: {radicals: [ك, ب, ر], source: kline 13}
 - id: lexeme:√كتب
   gloss: {en: 'writing'}
   form: {radicals: [ك, ت, ب], source: kline 74}
@@ -3367,6 +3389,9 @@ lexemes:
 - id: lexeme:√مشي
   gloss: {en: 'walking'}
   form: {radicals: [م, ش, ي], source: deduced}
+- id: lexeme:√منح
+  gloss: {en: 'goodness'}
+  form: {radicals: [م, ن, ح], source: kline 13}
 - id: lexeme:√منع
   gloss: {en: 'forbidding, preventing'}
   form: {radicals: [م, ن, ع], source: the course; Kline p. 139-140 for the pattern}

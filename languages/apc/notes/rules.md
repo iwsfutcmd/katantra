@@ -46,6 +46,13 @@ present's prefixes bring their aspect themselves; the command is the null beside
   soud, biD). Nothing selects them: a radical base that nothing selects a stem for takes its Form's own stems where
   it has them (core `realise`). `fs` writes nothing after a stem in long a (`endsIn`, no class: a learner regularising
   says 7amra too), `pl` nothing after the class. REVIEW.
+- **Adjectives CCiC** (2027-01-02, #81; Kline p. 13, img): kbir, zghir, 2asir, jdid and mni7 have a broken plural CCaC (kbar,
+  zghar, 2sar, jded, mne7), and so have rkhis and b3id, which Kline's table of "the most common ones" leaves out: a book of
+  Syrian adjectives (rlf-arabiye, *Adjectival forms*, p. 19) puts both in the form whose plural is F3aaL. They are
+  radicals of the Form `f3il` and the class `f3il`, as the colours are of theirs. The plural's a is said e but beside r, an
+  emphatic or a letter of the throat; a last ح does not keep it (mne7). `pl` writes nothing after the class. Kline (p. 13
+  n. 2): a few speakers say kabireen, which most find odd, so it is no variant. **Left regular:** mrid and 2arib, for
+  which no book here gives a plural (mrad or marda, 2rab?): a speaker should say. REVIEW.
 - **7abibi** is 7abib (dear) + `ms` or `fs` + `poss-1sg` (7abibti: the ة as t, `rule:apc-feminine-t|vowel`), as jarti.
 - **Phrases made of lexemes** (2026-12-04, the owner: "a series of merges, which should allow it to be subject to
   morphology"): 3a-albak (3a + 2alb), shu-bak (shu + b) and 3mol-ma3rouf (3emel + 3eref) are lexemes whose form is
