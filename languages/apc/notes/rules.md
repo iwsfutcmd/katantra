@@ -51,8 +51,9 @@ present's prefixes bring their aspect themselves; the command is the null beside
   Syrian adjectives (rlf-arabiye, *Adjectival forms*, p. 19) puts both in the form whose plural is F3aaL. They are
   radicals of the Form `f3il` and the class `f3il`, as the colours are of theirs. The plural's a is said e but beside r, an
   emphatic or a letter of the throat; a last ح does not keep it (mne7). `pl` writes nothing after the class. Kline (p. 13
-  n. 2): a few speakers say kabireen, which most find odd, so it is no variant. **Left regular:** mrid and 2arib, for
-  which no book here gives a plural (mrad or marda, 2rab?): a speaker should say. REVIEW.
+  n. 2): a few speakers say kabireen, which most find odd, so it is no variant. REVIEW. Wiktionary's South
+  Levantine entries have rkhas and b3ad too. **Two more**, whose plural no book here gives (#81): 2arib is CaCiC and keeps 2aribin
+  (Wiktionary's South Levantine قريبين), and mrid keeps the lessons' mridin until a speaker says whether marda stands beside it. REVIEW.
 - **7abibi** is 7abib (dear) + `ms` or `fs` + `poss-1sg` (7abibti: the ة as t, `rule:apc-feminine-t|vowel`), as jarti.
 - **Phrases made of lexemes** (2026-12-04, the owner: "a series of merges, which should allow it to be subject to
   morphology"): 3a-albak (3a + 2alb), shu-bak (shu + b) and 3mol-ma3rouf (3emel + 3eref) are lexemes whose form is

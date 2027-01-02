@@ -552,6 +552,29 @@
    "note": "No source gives its broken plural yet: the regular ending."
   },
   {
+   "id": "realise/apc/2arib/pl",
+   "op": "realise-token",
+   "args": {
+    "lang": "apc",
+    "lexemes": [
+     {
+      "lexeme": "lexeme:2arib",
+      "base": true
+     },
+     {
+      "lexeme": "lexeme:pl"
+     }
+    ]
+   },
+   "expected": {
+    "ok": true,
+    "value": {
+     "form": "قَرِيبِ+ين"
+    }
+   },
+   "note": "CaCiC with its short a, so not of the class of kbir: 2aribin (#81). REVIEW."
+  },
+  {
    "id": "realise/apc/aswad/pl",
    "op": "realise-token",
    "args": {
